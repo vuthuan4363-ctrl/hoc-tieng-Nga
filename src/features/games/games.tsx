@@ -5,9 +5,9 @@
  * Tính giờ của Ghép cặp là đồng hồ bấm giờ đếm lên (không đếm ngược gây áp lực).
  */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { AudioButton } from '../../components/AudioButton';
 import { RuInput } from '../../components/RuInput';
-import { cls } from '../../components/ui';
+import { Button, cls } from '../../components/ui';
+import { Snail, Volume2 } from 'lucide-preact';
 import { play } from '../../lib/audio';
 import {
   SETTINGS,
@@ -193,7 +193,11 @@ export function ListenGame({
     const r = gradeListen(value, w);
     if (r.verdict === 'wrong') missed.current.push(w);
     else hit.current.push(w.id);
-    setRes({ verdict: r.verdict, messages: r.feedback.map((f) => f.message) });
+    setRes({
+      verdict: r.verdict,
+      // Đáp án đúng đã hiện riêng bên dưới → bỏ câu «Chưa đúng. Đáp án: …» chung.
+      messages: r.feedback.map((f) => f.message).filter((m) => !m.startsWith('Chưa đúng. Đáp án')),
+    });
   };
   const next = () => {
     if (i + 1 < n) setI(i + 1);
@@ -214,8 +218,20 @@ export function ListenGame({
       <div class={s.ex}>
         <p class={s.instruction}>Nghe rồi gõ lại từ tiếng Nga (không cần dấu trọng âm).</p>
         <div class={g.listenRow}>
-          <AudioButton {...req} round label="Nghe lại" />
-          <AudioButton {...req} rate={0.7} label="Nghe chậm" withText />
+          {/* Không dùng AudioButton: tên của nút đó chứa chính từ cần đoán. */}
+          <Button
+            variant="soft"
+            class="audio-round"
+            iconOnly
+            aria-label="Nghe lại"
+            onClick={() => void play(req)}
+          >
+            <Volume2 size={24} aria-hidden="true" />
+          </Button>
+          <Button variant="ghost" onClick={() => void play({ ...req, rate: 0.7 })}>
+            <Snail size={18} aria-hidden="true" />
+            Nghe chậm
+          </Button>
         </div>
         {difficulty === 'easy' && <p class="muted">{listenHint(w)}</p>}
         <RuInput
