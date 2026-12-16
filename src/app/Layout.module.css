@@ -16,8 +16,8 @@
   min-height: var(--header-h);
   padding: 0 var(--sp-4);
   padding-top: env(safe-area-inset-top);
-  background: var(--c-surface);
-  border-bottom: 1px solid var(--c-border);
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
 }
 
 .brand {
@@ -27,11 +27,11 @@
   min-height: var(--tap);
   font-weight: 700;
   font-size: var(--fs-lg);
-  color: var(--c-text);
+  color: var(--ink);
   text-decoration: none;
 }
 .brand:hover {
-  color: var(--c-primary);
+  color: var(--pri);
 }
 
 .topNav {
@@ -50,17 +50,17 @@
   min-height: var(--tap);
   padding: 0 var(--sp-3);
   border-radius: var(--r-md);
-  color: var(--c-text);
+  color: var(--ink);
   text-decoration: none;
   font-weight: 600;
 }
 .topNav a:hover {
-  background: var(--c-primary-soft);
-  color: var(--c-text);
+  background: var(--pri-soft);
+  color: var(--ink);
 }
 .topNav a[aria-current='page'] {
-  color: var(--c-primary);
-  box-shadow: inset 0 -3px 0 var(--c-primary);
+  color: var(--pri);
+  box-shadow: inset 0 -3px 0 var(--pri);
 }
 
 .main {
@@ -81,8 +81,8 @@
   right: 0;
   bottom: 0;
   z-index: 20;
-  background: var(--c-surface);
-  border-top: 1px solid var(--c-border);
+  background: var(--card);
+  border-top: 1px solid var(--line);
   padding-bottom: env(safe-area-inset-bottom);
 }
 .bottomNav ul {
@@ -100,13 +100,13 @@
   min-height: var(--bottom-nav-h);
   padding: var(--sp-1);
   font-size: var(--fs-xs);
-  color: var(--c-text-muted);
+  color: var(--mute);
   text-decoration: none;
   text-align: center;
   line-height: 1.2;
 }
 .bottomNav a[aria-current='page'] {
-  color: var(--c-primary);
+  color: var(--pri);
   font-weight: 700;
 }
 
@@ -121,10 +121,10 @@
   align-items: center;
   gap: var(--sp-2);
   padding: var(--sp-3) var(--sp-4);
-  background: var(--c-surface);
-  border: 1px solid var(--c-border);
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: var(--r-lg);
-  box-shadow: var(--shadow-2);
+  box-shadow: var(--shadow-pop);
   max-width: 560px;
   margin: 0 auto;
 }

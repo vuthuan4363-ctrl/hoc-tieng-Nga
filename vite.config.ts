@@ -30,8 +30,8 @@ export default defineConfig({
         start_url: './',
         scope: './',
         display: 'standalone',
-        background_color: '#f7f8fb',
-        theme_color: '#1f4fd1',
+        background_color: '#f4f6fb',
+        theme_color: '#2d4be0',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
@@ -95,5 +95,7 @@ export default defineConfig({
     include: ['tests/unit/**/*.test.{ts,tsx}'],
     environment: 'node',
     setupFiles: ['tests/unit/setup.ts'],
+    // Test tương phản đọc nội dung thật của tokens.css (?raw).
+    css: { include: [/tokens\.css/] },
   },
 });

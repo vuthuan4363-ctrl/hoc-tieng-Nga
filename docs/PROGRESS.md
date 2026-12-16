@@ -1,8 +1,34 @@
 # Tiến độ dự án
 
-## Trạng thái: Giai đoạn 1 (Nền móng) — xong phần mã nguồn, chờ duyệt và chờ chủ dự án bật triển khai
+## Trạng thái: Giai đoạn 2a đang làm (giao diện mới + lộ trình cá nhân hoá + A0)
 
-Cập nhật: 2026-12-16.
+Cập nhật: 2026-12-16. Chủ dự án đã duyệt kế hoạch Giai đoạn 2, chia làm hai PR:
+
+- **PR 2a**: A (design tokens), B (bố cục), C (thành phần và màn hình), D (planner), E (onboarding, xếp lớp,
+  mục tiêu, lộ trình), G (ngân hàng câu hỏi xếp lớp), I (3 trò chơi), 6 Unit A0 kèm audio.
+- **PR 2b**: 13 Unit A1 còn lại, thi thử Элементарный, phần còn lại của kiểm thử/tài liệu.
+
+Quyết định đã duyệt: chỉnh màu cho đạt AA; số giờ học lấy từ nguồn công khai và ghi rõ là ước tính; bỏ «tim»;
+danh sách cấp/Unit gộp vào trang Lộ trình, trang phụ nằm trong menu thanh trên; tên hiển thị tuỳ chọn trong
+Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo vượt 500 MB.
+
+### Giai đoạn 2a — từng bước
+
+- [x] **A. Design tokens** — `src/styles/tokens.css` theo DESIGN.md (đã chỉnh AA: `--ok` sáng `#0B7A4F`,
+      `--pri-soft` tối `#1B2349`, chữ tối trên nút chính/xanh lá ở chế độ tối); font Unbounded 600/700 + Manrope
+      biến thiên + Noto Sans dự phòng (IPA) tự host qua `npm run build:fonts`; logo chữ Я + chấm đỏ, favicon SVG và
+      icon PWA mới (`npm run build:icons`); test tương phản `tests/unit/contrast.test.ts` (53 cặp).
+- [ ] B. Bố cục: thanh trên, điều hướng đáy 5 mục, menu trang phụ, màn hình bài tập toàn màn hình.
+- [ ] C. Thành phần và màn hình theo mockup.
+- [ ] D. Planner + PlacementEngine thuần, unit test.
+- [ ] E. Onboarding, test xếp lớp, đặt mục tiêu, trang Lộ trình, «Hôm nay học gì».
+- [ ] G. Ngân hàng câu hỏi xếp lớp A0–A2.
+- [ ] I. 3 trò chơi.
+- [ ] 6 Unit A0 + audio.
+
+---
+
+# Giai đoạn 1 (đã gộp qua PR #1)
 
 ## Đã xong
 

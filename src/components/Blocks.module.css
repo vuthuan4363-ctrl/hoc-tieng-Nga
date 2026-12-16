@@ -10,7 +10,7 @@
   display: flex;
   align-items: flex-start;
   gap: var(--sp-2);
-  background: var(--c-surface-2);
+  background: var(--bg);
   border-radius: var(--r-md);
   padding: var(--sp-1) var(--sp-2);
 }
@@ -19,7 +19,7 @@
 }
 .literal {
   font-size: var(--fs-sm);
-  color: var(--c-text-muted);
+  color: var(--mute);
 }
 .diagram {
   display: flex;
@@ -31,13 +31,13 @@
   list-style: none;
 }
 .step {
-  border: 2px solid var(--c-primary);
+  border: 2px solid var(--pri);
   border-radius: var(--r-md);
   padding: var(--sp-2) var(--sp-3);
-  background: var(--c-surface);
+  background: var(--card);
 }
 .arrow {
-  color: var(--c-primary);
+  color: var(--pri);
   font-weight: 700;
 }
 .figcaption {

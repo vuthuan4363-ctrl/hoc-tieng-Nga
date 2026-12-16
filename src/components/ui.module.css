@@ -26,33 +26,33 @@
   cursor: not-allowed;
 }
 .primary {
-  background: var(--c-primary);
-  color: var(--c-on-primary);
+  background: var(--pri);
+  color: var(--on-pri);
 }
 .primary:hover:not(:disabled) {
-  background: var(--c-primary-hover);
-  color: var(--c-on-primary);
+  background: var(--pri-deep);
+  color: var(--on-pri);
 }
 .secondary {
-  background: var(--c-surface);
-  color: var(--c-text);
-  border-color: var(--c-border);
+  background: var(--card);
+  color: var(--ink);
+  border-color: var(--line);
 }
 .secondary:hover:not(:disabled) {
-  border-color: var(--c-primary);
-  color: var(--c-text);
+  border-color: var(--pri);
+  color: var(--ink);
 }
 .ghost {
   background: transparent;
-  color: var(--c-primary);
+  color: var(--pri);
 }
 .ghost:hover:not(:disabled) {
-  background: var(--c-primary-soft);
+  background: var(--pri-soft);
 }
 .danger {
-  background: var(--c-surface);
-  color: var(--c-error);
-  border-color: var(--c-error);
+  background: var(--card);
+  color: var(--bad);
+  border-color: var(--bad);
 }
 .small {
   min-height: 36px;
@@ -68,22 +68,22 @@
 }
 
 .card {
-  background: var(--c-surface);
-  border: 1px solid var(--c-border);
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: var(--r-lg);
   padding: var(--sp-4);
-  box-shadow: var(--shadow-1);
+  box-shadow: var(--shadow-card);
 }
 
 .progress {
   height: 8px;
   border-radius: var(--r-pill);
-  background: var(--c-surface-2);
+  background: var(--bg);
   overflow: hidden;
 }
 .progressFill {
   height: 100%;
-  background: var(--c-primary);
+  background: var(--pri);
   border-radius: inherit;
   transition: width var(--dur) var(--ease);
 }
@@ -96,27 +96,27 @@
   border-radius: var(--r-pill);
   font-size: var(--fs-xs);
   font-weight: 600;
-  background: var(--c-surface-2);
-  color: var(--c-text-muted);
+  background: var(--bg);
+  color: var(--mute);
 }
 .badgeWarn {
-  background: var(--c-warn-soft);
-  color: var(--c-warn);
+  background: var(--gold-soft);
+  color: var(--gold-ink);
 }
 .badgeOk {
-  background: var(--c-success-soft);
-  color: var(--c-success);
+  background: var(--ok-soft);
+  color: var(--ok);
 }
 
 .state {
   padding: var(--sp-6) var(--sp-4);
   text-align: center;
-  color: var(--c-text-muted);
+  color: var(--mute);
 }
 
 .note {
-  border-left: 4px solid var(--c-primary);
-  background: var(--c-primary-soft);
+  border-left: 4px solid var(--pri);
+  background: var(--pri-soft);
   padding: var(--sp-3) var(--sp-4);
   border-radius: var(--r-md);
   margin: 0 0 var(--sp-4);
@@ -125,12 +125,12 @@
   margin-bottom: 0;
 }
 .noteWarn {
-  border-left-color: var(--c-warn);
-  background: var(--c-warn-soft);
+  border-left-color: var(--gold-ink);
+  background: var(--gold-soft);
 }
 .noteVi {
-  border-left-color: var(--c-accent);
-  background: var(--c-surface-2);
+  border-left-color: var(--red);
+  background: var(--bg);
 }
 .noteTitle {
   font-weight: 700;

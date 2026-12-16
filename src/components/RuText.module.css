@@ -7,18 +7,18 @@
   font: inherit;
   color: inherit;
   cursor: pointer;
-  border-bottom: 1px dotted color-mix(in srgb, var(--c-text-muted) 60%, transparent);
+  border-bottom: 1px dotted color-mix(in srgb, var(--mute) 60%, transparent);
   border-radius: 2px;
   /* Vùng bấm được mở rộng theo chiều dọc mà không đổi bố cục dòng. */
   padding-block: 0.35em;
   margin-block: -0.35em;
 }
 .word:hover {
-  background: var(--c-primary-soft);
+  background: var(--pri-soft);
 }
 .word:focus-visible {
   outline-offset: 1px;
 }
 .stress {
-  color: var(--c-stress);
+  color: var(--red-ink);
 }
