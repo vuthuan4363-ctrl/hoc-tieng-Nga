@@ -1,5 +1,5 @@
 /** Trắc nghiệm, nghe rồi chọn, phân biệt cặp âm tối thiểu, đúng/sai/không có thông tin, chọn thể động từ. */
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import type { Exercise } from '../../../content/schema';
 import { AudioButton } from '../../components/AudioButton';
 import { RuText } from '../../components/RuText';
@@ -7,6 +7,7 @@ import { Button, cls } from '../../components/ui';
 import { gradeChoices } from '../../lib/grading';
 import { t } from '../../lib/i18n';
 import { stripStress } from '../../lib/russian';
+import { CheckButton, useChrome } from './chrome';
 import { Feedback } from './Feedback';
 import { verdictOf, seededShuffle, type ExProps } from './shared';
 import s from './Exercise.module.css';
@@ -27,6 +28,7 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
   const ok = gradeChoices(sel, correct);
   const audio = ex.audio;
   const name = `opt-${ex.id}`;
+  const { footer } = useChrome();
 
   const check = () => {
     setChecked(true);
@@ -41,6 +43,30 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
       explanation: [...wrongPicked, ...correct.map((i) => ex.options[i]!.explain)].join(' '),
     });
   };
+
+  // Phím tắt ở màn hình bài tập: 1–9 chọn đáp án, Enter để kiểm tra.
+  useEffect(() => {
+    if (!footer || checked) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === 'TEXTAREA' || (tag === 'INPUT' && (e.target as HTMLInputElement).type === 'text'))
+        return;
+      const n = Number(e.key);
+      if (n >= 1 && n <= order.length) {
+        e.preventDefault();
+        const i = order[n - 1]!;
+        setSel((cur) =>
+          multiple ? (cur.includes(i) ? cur.filter((x) => x !== i) : [...cur, i]) : [i],
+        );
+      } else if (e.key === 'Enter' && sel.length > 0 && tag !== 'BUTTON') {
+        e.preventDefault();
+        check();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
 
   return (
     <div class={s.ex}>
@@ -68,7 +94,7 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
           <RuText text={ex.prompt} />
           {multiple && <span class="muted"> (chọn nhiều đáp án)</span>}
         </legend>
-        {order.map((i) => {
+        {order.map((i, k) => {
           const o = ex.options[i]!;
           const picked = sel.includes(i);
           return (
@@ -80,7 +106,11 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
                 checked && picked && !o.correct && s.optWrong,
               )}
             >
+              <kbd class={s.key} aria-hidden="true">
+                {k + 1}
+              </kbd>
               <input
+                class={s.optInput}
                 type={multiple ? 'checkbox' : 'radio'}
                 name={name}
                 checked={picked}
@@ -98,9 +128,7 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
         })}
       </fieldset>
       {!checked ? (
-        <Button variant="primary" disabled={sel.length === 0} onClick={check}>
-          {t('common.check')}
-        </Button>
+        <CheckButton disabled={sel.length === 0} onClick={check} />
       ) : (
         <Feedback verdict={ok ? 'correct' : 'wrong'} explain={ex.explain} />
       )}
@@ -209,8 +237,7 @@ export function ReadingTfExercise({ ex, bucket, onDone }: ExProps<ReadingTf>) {
         </fieldset>
       ))}
       {!checked ? (
-        <Button
-          variant="primary"
+        <CheckButton
           disabled={ans.some((a) => a === null)}
           onClick={() => {
             setChecked(true);
@@ -225,9 +252,7 @@ export function ReadingTfExercise({ ex, bucket, onDone }: ExProps<ReadingTf>) {
                 .join(' '),
             });
           }}
-        >
-          {t('common.check')}
-        </Button>
+        />
       ) : (
         <Feedback
           verdict={verdictOf(score)}
@@ -297,8 +322,7 @@ export function AspectExercise({ ex, onDone }: ExProps<Aspect>) {
         </fieldset>
       ))}
       {!checked ? (
-        <Button
-          variant="primary"
+        <CheckButton
           disabled={ans.some((a) => a === null)}
           onClick={() => {
             setChecked(true);
@@ -312,9 +336,7 @@ export function AspectExercise({ ex, onDone }: ExProps<Aspect>) {
                 .join(' '),
             });
           }}
-        >
-          {t('common.check')}
-        </Button>
+        />
       ) : (
         <Feedback verdict={verdictOf(score)} explain={ex.explain} />
       )}

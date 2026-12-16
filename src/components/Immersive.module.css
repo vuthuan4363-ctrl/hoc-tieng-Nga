@@ -1,0 +1,66 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: var(--bg);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.frame {
+  max-width: var(--exercise-w);
+  min-height: 100%;
+  margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 14px) 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.exit {
+  width: var(--tap);
+  height: var(--tap);
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--mute);
+}
+.exit:hover {
+  color: var(--ink);
+}
+.prog {
+  flex: 1;
+}
+.counter {
+  flex: none;
+  font-weight: 800;
+  font-size: var(--fs-sm);
+  color: var(--mute);
+  white-space: nowrap;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+/* Chân màn hình: luôn ở đáy khung nhìn, trong tầm ngón cái. */
+.footer {
+  position: sticky;
+  bottom: 0;
+  margin-top: auto;
+  margin-inline: -16px;
+  padding: var(--sp-3) 16px calc(env(safe-area-inset-bottom) + var(--sp-4));
+  background: linear-gradient(to top, var(--bg) 75%, transparent);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.footer:empty {
+  padding: 0;
+}

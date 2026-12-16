@@ -222,30 +222,27 @@ function Pronunciation({ unit, onDone }: PartProps) {
           ))}
         </ul>
       </Card>
-      <h4>Bài nghe phân biệt</h4>
       <ExerciseRunner
         exercises={pickExercises(unit, pr.exercises)}
         bucket={unit.level}
         unitId={unit.id}
-        label="Phát âm"
+        label="Bài nghe phân biệt"
         onComplete={onDone}
       />
     </div>
   );
 }
 
-function Practice({ unit, onDone }: PartProps) {
+function Practice({ unit, onDone, progress }: PartProps) {
   return (
     <div class="stack">
-      <p>
-        {unit.practice.length} bài tập từ dễ đến khó. Mỗi câu đều có giải thích, kể cả khi bạn chọn
-        sai. Câu sai được đưa vào Sổ lỗi sai để luyện lại.
-      </p>
       <ExerciseRunner
         exercises={unit.practice}
         bucket={unit.level}
         unitId={unit.id}
         label="Luyện tập"
+        intro="Từ dễ đến khó. Mỗi câu đều có giải thích, kể cả khi bạn chọn sai. Câu sai được đưa vào Sổ lỗi sai để luyện lại."
+        best={progress?.practiceBest}
         onComplete={(percent) => {
           void recordScore(unit, 'practice', percent).then(onDone);
         }}
@@ -301,7 +298,7 @@ function Listening({ unit, onDone }: PartProps) {
         exercises={l.exercises}
         bucket={unit.level}
         unitId={unit.id}
-        label="Nghe"
+        label="Câu hỏi bài nghe"
         onComplete={onDone}
       />
     </div>
@@ -343,12 +340,11 @@ function Speaking({ unit, onDone }: PartProps) {
 function Writing({ unit, onDone }: PartProps) {
   return (
     <div class="stack">
-      <h3>{unit.writing.title}</h3>
       <ExerciseRunner
         exercises={unit.writing.exercises}
         bucket={unit.level}
         unitId={unit.id}
-        label="Viết"
+        label={unit.writing.title}
         onComplete={onDone}
       />
     </div>
@@ -405,16 +401,12 @@ function Summary({ unit, progress, locked }: PartProps) {
           </div>
         </Card>
       )}
-      <h3>Bài kiểm tra cuối Unit</h3>
-      <p>
-        {sm.test.length} câu · cần đạt {sm.passPercent}%
-        {progress?.testBest != null && ` · điểm cao nhất của bạn: ${progress.testBest}%`}
-      </p>
       <ExerciseRunner
         exercises={sm.test}
         bucket={unit.level}
         unitId={unit.id}
-        label="Kiểm tra"
+        label="Bài kiểm tra cuối Unit"
+        best={progress?.testBest}
         passPercent={sm.passPercent}
         onComplete={(percent) => void recordScore(unit, 'test', percent, { skippedByTest: locked })}
       />

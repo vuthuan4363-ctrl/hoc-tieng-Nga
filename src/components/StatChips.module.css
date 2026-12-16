@@ -1,0 +1,31 @@
+.chips {
+  display: flex;
+  gap: var(--sp-2);
+  flex: none;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 4px 12px;
+  border-radius: var(--r-pill);
+  font-weight: 800;
+  font-size: var(--fs-sm);
+  background: var(--card);
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+.flame {
+  color: #ff8a1f;
+  fill: var(--gold);
+}
+.star {
+  color: var(--gold);
+  fill: var(--gold);
+}
+@media (max-width: 380px) {
+  .chip {
+    padding: 4px 8px;
+  }
+}

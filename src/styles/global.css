@@ -197,3 +197,9 @@ button {
     scroll-behavior: auto !important;
   }
 }
+
+/* Khi có màn hình toàn màn hình (bài tập), khoá cuộn trang phía sau. */
+html.immersive-open,
+html.immersive-open body {
+  overflow: hidden;
+}

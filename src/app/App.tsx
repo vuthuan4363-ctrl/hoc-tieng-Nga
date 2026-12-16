@@ -74,25 +74,29 @@ export function App() {
     mainRef.current?.focus({ preventScroll: true });
   }, [route.path]);
 
-  return (
-    <Layout route={route} mainRef={mainRef}>
-      {failed ? (
-        <ErrorState message="Không khởi tạo được bộ nhớ của trình duyệt." />
-      ) : !store ? (
-        <Loading />
-      ) : (
-        <StoreContext.Provider value={store}>
-          {!storageIsPersistent && (
-            <p role="alert" class="muted">
-              Trình duyệt đang chặn lưu trữ (có thể do chế độ ẩn danh). Tiến độ sẽ mất khi đóng tab
-              — hãy xuất file sao lưu trong Cài đặt.
-            </p>
-          )}
-          {renderRoute(route)}
-          <WordPopup />
-        </StoreContext.Provider>
+  const body = failed ? (
+    <ErrorState message="Không khởi tạo được bộ nhớ của trình duyệt." />
+  ) : !store ? (
+    <Loading />
+  ) : (
+    <>
+      {!storageIsPersistent && (
+        <p role="alert" class="muted">
+          Trình duyệt đang chặn lưu trữ (có thể do chế độ ẩn danh). Tiến độ sẽ mất khi đóng tab —
+          hãy xuất file sao lưu trong Cài đặt.
+        </p>
       )}
-      <PwaPrompt />
-    </Layout>
+      {renderRoute(route)}
+      <WordPopup />
+    </>
+  );
+
+  return (
+    <StoreContext.Provider value={store}>
+      <Layout route={route} mainRef={mainRef} ready={!!store}>
+        {body}
+        <PwaPrompt />
+      </Layout>
+    </StoreContext.Provider>
   );
 }

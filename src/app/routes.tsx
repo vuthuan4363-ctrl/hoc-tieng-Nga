@@ -19,12 +19,15 @@ const Demo = lazyPage<PageProps>(() => import('../features/demo/DemoPage'));
 const About = lazyPage<PageProps>(() => import('../features/about/AboutPage'));
 const More = lazyPage<PageProps>(() => import('../features/about/MorePage'));
 const AdminReview = lazyPage<PageProps>(() => import('../features/admin/ReviewAdminPage'));
+const Games = lazyPage<PageProps>(() => import('../features/games/GamesPage'));
 const NotFound = lazyPage<PageProps>(() => import('./NotFound'));
 
 /** Bảng route: đoạn đầu của đường dẫn → trang. */
 const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
   '': (p) => <Home {...p} />,
+  path: (p) => <Learn {...p} />,
   learn: (p) => <Learn {...p} />,
+  games: (p) => <Games {...p} />,
   unit: (p) => <UnitPage {...p} />,
   review: (p) => <Review {...p} />,
   mistakes: (p) => <Mistakes {...p} />,
@@ -46,8 +49,10 @@ export function renderRoute(route: Route) {
 
 /** Tiêu đề tab trình duyệt theo route (trang con có thể đặt chi tiết hơn). */
 export const ROUTE_TITLES: Record<string, string> = {
-  '': 'Trang chủ',
-  learn: 'Học',
+  '': 'Hôm nay',
+  path: 'Lộ trình',
+  learn: 'Lộ trình',
+  games: 'Trò chơi',
   unit: 'Bài học',
   review: 'Ôn hôm nay',
   mistakes: 'Sổ lỗi sai',

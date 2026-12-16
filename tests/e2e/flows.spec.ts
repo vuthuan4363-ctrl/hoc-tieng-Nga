@@ -18,7 +18,7 @@ test('bài tập: trả lời sai → phản hồi cụ thể và vào Sổ lỗ
   expect(n).toBeGreaterThan(1);
   let wrongPicked = false;
   for (let i = 0; i < n && !wrongPicked; i++) {
-    await ex().getByRole('radio').nth(i).check();
+    await ex().locator('label').nth(i).click();
     await ex().getByRole('button', { name: 'Kiểm tra' }).click();
     wrongPicked = await ex().getByText('Chưa đúng.').isVisible();
     if (!wrongPicked) await page.getByRole('button', { name: 'Làm lại tất cả' }).click();
