@@ -301,3 +301,60 @@ Mỗi giai đoạn chỉ được coi là xong khi đạt **Định nghĩa hoàn
 ## Quy tắc mỗi phiên
 Đầu mỗi phiên: đọc CLAUDE.md và docs/PROGRESS.md.
 Cuối mỗi phiên: cập nhật docs/PROGRESS.md (đã xong gì, đang dở gì, bước tiếp theo), commit, push và tạo pull request.
+
+## 15. Lộ trình học cá nhân hoá (bổ sung)
+
+### 15.1 Luồng cho học viên mới (onboarding, tối đa 3 màn hình trước khi vào test)
+1. **Mục đích học**: du học Nga, thi ТРКИ, giao tiếp/du lịch, công việc, sở thích (chọn nhiều).
+2. **Tự đánh giá nhanh**: "Tôi chưa biết chữ Kirin" / "Biết đọc chữ" / "Đã học một ít" / "Đã học lâu".
+   Chọn "chưa biết chữ" thì bỏ qua test, xếp thẳng A0.
+3. **Bài test xếp lớp ~10 phút**:
+   - Dạng **thích ứng** (adaptive): câu sau khó hơn hoặc dễ hơn tuỳ câu trước, dừng khi đủ chắc chắn hoặc hết 10 phút.
+   - Ngân hàng câu hỏi gắn nhãn cấp độ (A0…C2) và kỹ năng (từ vựng, ngữ pháp, nghe, đọc). Mỗi cấp ít nhất 40 câu để không lặp.
+   - Kết quả: **cấp ước tính cho từng kỹ năng** và cấp chung, kèm mức độ tin cậy, giải thích bằng lời dễ hiểu
+     ("Bạn đọc tốt ở mức A2 nhưng nghe mới ở A1").
+   - Cho phép bỏ qua test và tự chọn cấp; làm lại test bất cứ lúc nào.
+
+### 15.2 Đặt mục tiêu
+- **Từ cấp** (lấy từ kết quả test, sửa được) → **đến cấp** (A1…C2), hoặc chọn mục tiêu theo kỳ thi ТРКИ cụ thể.
+- **Thời hạn**: 1, 2, 3, 4, 5, 6 tháng, 1 năm, hoặc chọn ngày cụ thể (ví dụ ngày thi).
+- **Quỹ thời gian**: số ngày học mỗi tuần và số phút mỗi ngày (15/30/45/60/90).
+- **Ưu tiên kỹ năng** (tuỳ chọn): nghe nói / đọc viết / cân bằng / luyện thi.
+
+### 15.3 Kiểm tra tính khả thi (bắt buộc, không hứa hão)
+- Số giờ học cần cho mỗi cấp lấy từ file cấu hình `content/config/level-hours.json`.
+  Giá trị khởi đầu dựa trên ước tính công khai (CEFR, ТРКИ, FSI; tiếng Nga khó với người nói tiếng Việt);
+  ghi rõ nguồn trong `docs/CURRICULUM.md`.
+- So sánh: **giờ cần** với **giờ có** (= phút/ngày × ngày/tuần × số tuần).
+- Nếu không đủ: nói thẳng và đưa ra 3 phương án để học viên chọn:
+  kéo dài thời hạn tới …, tăng lên … phút/ngày, hoặc hạ mục tiêu xuống cấp ….
+  Không bao giờ tạo lộ trình mà toán học cho thấy không thể hoàn thành.
+- Nếu mục tiêu vượt quá nội dung hiện có trên web: báo "Nội dung cấp này đang được bổ sung", vẫn lập lộ trình cho phần đã có.
+
+### 15.4 Tự sinh lộ trình
+- Chia thành **chặng theo tuần**: mỗi tuần có danh sách Unit cần học, mục tiêu từ vựng, một bài kiểm tra ngắn cuối tuần.
+- Mỗi **buổi học hằng ngày** được ghép tự động vừa khít số phút đã chọn, theo tỉ lệ:
+  ôn tập đến hạn (FSRS) → bài mới → luyện kỹ năng ưu tiên → trò chơi củng cố.
+  Ôn tập đến hạn luôn được ưu tiên trước bài mới.
+- Ước lượng thời gian của từng phần học dựa trên dữ liệu thật (thời gian trung bình học viên này đã dùng), lúc đầu dùng giá trị mặc định.
+- Trang chủ hiển thị **"Hôm nay học gì"** (một nút Bắt đầu), tiến độ tuần, và vị trí hiện tại trên lộ trình (dạng đường đi có các mốc).
+- Trang **Lộ trình**: xem theo tuần/tháng, ngày dự kiến đạt từng cấp, mốc thi thử.
+
+### 15.5 Tự điều chỉnh
+- Mỗi tuần: so sánh tiến độ thực tế với kế hoạch.
+  - Chậm hơn: dồn phần thiếu vào các tuần sau (không dồn quá 25% vào một tuần), nếu không đủ thì đề xuất các phương án như 15.3.
+  - Nhanh hơn: đề xuất rút ngắn thời hạn hoặc nâng mục tiêu.
+- Điểm kiểm tra cuối tuần thấp ở kỹ năng nào thì tăng tỉ lệ luyện kỹ năng đó tuần sau.
+- Bỏ lỡ ngày học: không phạt, tự sắp xếp lại. Có nút **Tạm nghỉ** (đi du lịch, thi cử) để dời toàn bộ lộ trình.
+- Học viên đổi mục tiêu, thời hạn, quỹ thời gian bất cứ lúc nào → sinh lại lộ trình, giữ nguyên tiến độ đã học.
+
+### 15.6 Kỹ thuật
+- Logic lập kế hoạch viết thành module thuần (`src/lib/planner/`), không phụ thuộc giao diện, có unit test đầy đủ:
+  tính khả thi, phân bổ tuần, ghép buổi học, điều chỉnh khi chậm/nhanh, tạm nghỉ.
+- Dữ liệu lộ trình lưu cùng tiến độ trong IndexedDB và nằm trong file sao lưu.
+- Ngân hàng câu hỏi xếp lớp tách riêng: `content/placement/`, có schema và được kiểm tra bởi `validate:content`.
+
+### 15.7 Đưa vào giai đoạn nào
+- **Giai đoạn 1**: thiết kế sẵn mô hình dữ liệu (mục tiêu, lộ trình, lịch sử) và interface của planner; chưa cần giao diện.
+- **Giai đoạn 2**: làm đầy đủ onboarding, test xếp lớp (câu hỏi A0–A2 trước), lập và điều chỉnh lộ trình.
+- Các giai đoạn sau: mở rộng ngân hàng câu hỏi xếp lớp lên tới C2 khi có nội dung tương ứng.
