@@ -23,7 +23,7 @@ import {
   suggestedFromLevel,
   type PlanData,
 } from '../../lib/plan-state';
-import { addDays, formatVi } from '../../lib/planner/dates';
+import { addDays, formatVi, numVi } from '../../lib/planner/dates';
 import {
   MINUTE_OPTIONS,
   deadlineOf,
@@ -320,15 +320,15 @@ function GoalForm({ data }: { data: PlanData }) {
             <div class={s.hours}>
               <span>
                 Giờ cần (ước tính)
-                <strong>{report.hoursNeeded}</strong>
+                <strong>{numVi(report.hoursNeeded)}</strong>
               </span>
               <span>
                 Giờ bạn có
-                <strong>{report.hoursAvailable}</strong>
+                <strong>{numVi(report.hoursAvailable)}</strong>
               </span>
               <span>
                 Số tuần
-                <strong>{report.weeks}</strong>
+                <strong>{numVi(report.weeks)}</strong>
               </span>
             </div>
             <p>{report.message}</p>

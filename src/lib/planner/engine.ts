@@ -4,7 +4,7 @@
  */
 import { LEVELS, type CatalogLevel, type Level } from '../../../content/schema';
 import type { UnitPart } from '../storage/types';
-import { addDays, addMonths, diffDays, formatVi, fromMs, toMs } from './dates';
+import { addDays, addMonths, diffDays, formatVi, fromMs, numVi, toMs } from './dates';
 import {
   PlannerError,
   type Planner,
@@ -335,13 +335,13 @@ function checkFeasibility(goal: Goal, ctx: PlannerContext): FeasibilityReport {
       weeks,
       levelsMissingContent: missing,
       options: [],
-      message: `Khả thi: cần khoảng ${hoursNeeded} giờ, bạn có khoảng ${hoursAvailable} giờ trong ${weeks} tuần.${note}`,
+      message: `Khả thi: cần khoảng ${numVi(hoursNeeded)} giờ, bạn có khoảng ${numVi(hoursAvailable)} giờ trong ${numVi(weeks)} tuần.${note}`,
     };
   const options = feasibilityOptions(goal, ctx, neededMin, deadline);
   const msg =
     days <= 0
       ? 'Chưa khả thi: thời hạn đã qua hoặc trùng hôm nay.'
-      : `Chưa khả thi: cần khoảng ${hoursNeeded} giờ nhưng bạn chỉ có khoảng ${hoursAvailable} giờ trong ${weeks} tuần.`;
+      : `Chưa khả thi: cần khoảng ${numVi(hoursNeeded)} giờ nhưng bạn chỉ có khoảng ${numVi(hoursAvailable)} giờ trong ${numVi(weeks)} tuần.`;
   return {
     feasible,
     hoursNeeded,

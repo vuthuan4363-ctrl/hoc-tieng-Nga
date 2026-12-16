@@ -45,6 +45,7 @@ export function goalSummary(goal: Goal): string {
 
 export function PlanPanel({ data, onChanged }: { data: PlanData; onChanged: () => void }) {
   const [view, setView] = useState<'week' | 'month'>('week');
+  const [allWeeks, setAllWeeks] = useState(false);
   const [pausing, setPausing] = useState(false);
   const [fresh, setFresh] = useState<PlanSuggestion[] | null>(null);
   const [checkpoints, setCheckpoints] = useState<Record<number, CheckpointResult>>({});
@@ -208,62 +209,73 @@ export function PlanPanel({ data, onChanged }: { data: PlanData; onChanged: () =
             columns={2}
           />
           {view === 'week' ? (
-            <ol class={s.weeks}>
-              {plan.weeks.map((w) => {
-                const now = cur?.index === w.index;
-                const past = w.end < today;
-                const cp = checkpoints[w.index];
-                return (
-                  <li
-                    key={w.index}
-                    class={`${s.week} ${now ? s.weekNow : ''} ${past ? s.weekPast : ''}`}
-                    aria-current={now ? 'step' : undefined}
-                  >
-                    <div class={s.weekHead}>
-                      <span>
-                        Tuần {w.index + 1} · {formatVi(w.start, false)} – {formatVi(w.end, false)}
-                        {now && ' · tuần này'}
-                      </span>
-                      <span>
-                        {w.paused ? (
-                          <Badge>Tạm nghỉ</Badge>
-                        ) : (
-                          <>
-                            {LV(w.level)} · ~{w.plannedMinutes} phút
-                          </>
-                        )}
-                      </span>
-                    </div>
-                    {!w.paused && (
-                      <>
-                        <p class={p.sub}>
-                          {w.units.length
-                            ? w.units.map((u) => unitTitle(catalog, u)).join(' · ')
-                            : 'Ôn tập và luyện kỹ năng'}
-                          {w.vocabTarget > 0 && ` · ~${Math.round(w.vocabTarget)} từ mới`}
-                          {w.carriedOver.minutes > 0 &&
-                            ` · dồn từ tuần trước ${w.carriedOver.minutes} phút`}
-                        </p>
-                        {w.contentMissing && (
-                          <p class={p.sub}>Nội dung cấp này đang được bổ sung.</p>
-                        )}
-                        {(now || past) && (
+            <>
+              <ol class={s.weeks}>
+                {visibleWeeks(plan.weeks, cur?.index ?? 0, allWeeks).map((w) => {
+                  const now = cur?.index === w.index;
+                  const past = w.end < today;
+                  const cp = checkpoints[w.index];
+                  return (
+                    <li
+                      key={w.index}
+                      class={`${s.week} ${now ? s.weekNow : ''} ${past ? s.weekPast : ''}`}
+                      aria-current={now ? 'step' : undefined}
+                    >
+                      <div class={s.weekHead}>
+                        <span>
+                          Tuần {w.index + 1} · {formatVi(w.start, false)} – {formatVi(w.end, false)}
+                          {now && ' · tuần này'}
+                        </span>
+                        <span>
+                          {w.paused ? (
+                            <Badge>Tạm nghỉ</Badge>
+                          ) : (
+                            <>
+                              {LV(w.level)} · ~{w.plannedMinutes} phút
+                            </>
+                          )}
+                        </span>
+                      </div>
+                      {!w.paused && (
+                        <>
                           <p class={p.sub}>
-                            {cp ? (
-                              `Kiểm tra cuối tuần: ${cp.percent}%`
-                            ) : (
-                              <a href={href('/checkpoint', { week: String(w.index) })}>
-                                Làm bài kiểm tra cuối tuần (5 phút)
-                              </a>
-                            )}
+                            {w.units.length
+                              ? w.units.map((u) => unitTitle(catalog, u)).join(' · ')
+                              : 'Ôn tập và luyện kỹ năng'}
+                            {w.vocabTarget > 0 && ` · ~${Math.round(w.vocabTarget)} từ mới`}
+                            {w.carriedOver.minutes > 0 &&
+                              ` · dồn từ tuần trước ${w.carriedOver.minutes} phút`}
                           </p>
-                        )}
-                      </>
-                    )}
-                  </li>
-                );
-              })}
-            </ol>
+                          {w.contentMissing && (
+                            <p class={p.sub}>Nội dung cấp này đang được bổ sung.</p>
+                          )}
+                          {(now || past) && (
+                            <p class={p.sub}>
+                              {cp ? (
+                                `Kiểm tra cuối tuần: ${cp.percent}%`
+                              ) : (
+                                <a href={href('/checkpoint', { week: String(w.index) })}>
+                                  Làm bài kiểm tra cuối tuần (5 phút)
+                                </a>
+                              )}
+                            </p>
+                          )}
+                        </>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+              {plan.weeks.length > WEEK_WINDOW && (
+                <Button
+                  variant="ghost"
+                  onClick={() => setAllWeeks((v) => !v)}
+                  aria-expanded={allWeeks}
+                >
+                  {allWeeks ? 'Thu gọn' : `Hiện tất cả ${plan.weeks.length} tuần`}
+                </Button>
+              )}
+            </>
           ) : (
             <MonthView plan={plan} today={today} />
           )}
@@ -271,6 +283,14 @@ export function PlanPanel({ data, onChanged }: { data: PlanData; onChanged: () =
       </Card>
     </div>
   );
+}
+
+/** Mặc định chỉ hiện tuần trước, tuần này và vài tuần tới để danh sách không dài vô tận. */
+const WEEK_WINDOW = 8;
+export function visibleWeeks(weeks: PlanWeek[], current: number, all: boolean): PlanWeek[] {
+  if (all || weeks.length <= WEEK_WINDOW) return weeks;
+  const from = Math.max(0, Math.min(current - 1, weeks.length - WEEK_WINDOW));
+  return weeks.slice(from, from + WEEK_WINDOW);
 }
 
 function MonthView({ plan, today }: { plan: Plan; today: string }) {

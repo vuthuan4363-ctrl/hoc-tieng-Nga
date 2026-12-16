@@ -47,6 +47,11 @@ export function localDateKey(date = new Date()): DateKey {
 }
 
 /** "12/2027" hoặc "05/03/2027" cho giao diện tiếng Việt. */
+/** Số kiểu Việt Nam: dấu phẩy thập phân, tối đa 1 chữ số lẻ (4,4 tuần). */
+export function numVi(n: number): string {
+  return (Math.round(n * 10) / 10).toString().replace('.', ',');
+}
+
 export function formatVi(d: DateKey, withDay = true): string {
   const [y, m, day] = d.split('-');
   return withDay ? `${day}/${m}/${y}` : `${m}/${y}`;
