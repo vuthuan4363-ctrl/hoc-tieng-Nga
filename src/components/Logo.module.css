@@ -35,13 +35,14 @@
   background: var(--red);
   border: 2px solid var(--bg);
 }
-@media (max-width: 400px) {
+/* Trên điện thoại hẹp chỉ giữ ô chữ Я; tên vẫn đọc được bằng trình đọc màn hình. */
+@media (max-width: 479px) {
   .name {
-    font-size: 0.9375rem;
-  }
-}
-@media (max-width: 340px) {
-  .name {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
   }
 }

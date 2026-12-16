@@ -2,8 +2,8 @@
 .pageHead {
   display: flex;
   flex-direction: column;
-  gap: var(--sp-1);
-  margin-bottom: var(--sp-4);
+  gap: 6px;
+  margin-bottom: var(--sp-5);
 }
 .pageHead h1 {
   margin: 0;
@@ -11,6 +11,7 @@
 .lead {
   color: var(--mute);
   margin: 0;
+  max-width: 70ch;
 }
 
 .stats {
@@ -22,15 +23,18 @@
   display: flex;
   flex-direction: column;
   gap: var(--sp-1);
-  padding: var(--sp-3) var(--sp-4);
-  border: 1px solid var(--line);
+  padding: var(--sp-4);
+  border: var(--border-card);
   border-radius: var(--r-md);
   background: var(--card);
+  box-shadow: var(--shadow-card);
 }
 .statValue {
+  font-family: var(--font-head);
   font-size: var(--fs-xl);
   font-weight: 700;
   line-height: 1.2;
+  color: var(--pri);
 }
 .statLabel {
   font-size: var(--fs-sm);
@@ -49,10 +53,14 @@
   display: flex;
   align-items: center;
   gap: var(--sp-3);
-  padding: var(--sp-3);
-  border: 1px solid var(--line);
+  padding: var(--sp-3) var(--sp-4);
+  border: var(--border-card);
   border-radius: var(--r-md);
   background: var(--card);
+  box-shadow: var(--shadow-card);
+  transition:
+    border-color var(--dur-fast) var(--ease),
+    transform var(--dur-fast) var(--ease);
 }
 .listItemMain {
   flex: 1;
@@ -69,6 +77,7 @@
 .linkItem:hover {
   border-color: var(--pri);
   color: inherit;
+  transform: translateY(-1px);
 }
 
 .title {
@@ -114,10 +123,11 @@
   gap: var(--sp-2);
   min-height: var(--tap);
   padding: var(--sp-2) var(--sp-3);
-  border: 1px solid var(--line);
-  border-radius: var(--r-md);
+  border: 2px solid var(--line);
+  border-radius: var(--r-sm);
   background: var(--card);
   cursor: pointer;
+  font-weight: 600;
 }
 .choice:has(input:checked) {
   border-color: var(--pri);
@@ -132,8 +142,9 @@
 .input {
   min-height: var(--tap);
   padding: var(--sp-2) var(--sp-3);
-  border: 1px solid var(--line);
-  border-radius: var(--r-md);
+  border: 2px solid var(--line);
+  border-radius: var(--r-sm);
+  color: var(--ink);
   background: var(--card);
   width: 100%;
 }
@@ -299,6 +310,7 @@ details.more > summary {
   padding: var(--sp-5) var(--sp-4);
 }
 .flashFront {
+  font-family: var(--font-head);
   font-size: var(--fs-2xl);
   font-weight: 700;
 }
@@ -347,4 +359,57 @@ details.more > summary {
   background: none;
   text-align: left;
   cursor: pointer;
+}
+
+/* Biểu tượng trạng thái Unit trong danh sách lộ trình. */
+.unitIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--mute);
+}
+.unit_open {
+  background: var(--pri);
+  color: var(--on-pri);
+  box-shadow: 0 0 0 5px var(--pri-soft);
+}
+.unit_passed {
+  background: var(--ok);
+  color: var(--on-ok);
+}
+.unit_locked {
+  border: 2px dashed var(--line);
+}
+
+/* Trang Unit: cột nội dung hẹp để dễ đọc. */
+.narrow {
+  max-width: var(--content-w);
+  margin-inline: auto;
+  width: 100%;
+}
+.unitTitle {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.unitTitleVi {
+  font-family: var(--font-sans);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--mute);
+}
+.partNo {
+  display: inline-grid;
+  place-items: center;
+  min-width: 3.2em;
+  padding: 2px 8px;
+  border-radius: var(--r-pill);
+  background: var(--pri-soft);
+  color: var(--pri);
+  font-size: var(--fs-sm);
+  vertical-align: middle;
 }

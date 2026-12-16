@@ -1,12 +1,25 @@
+/*
+ * Thẻ tra từ (DESIGN.md mục 4): nền đậm ngược màu với trang. Đặt lại các token bên trong
+ * thẻ để mọi thành phần con (nút, huy hiệu, chữ phụ) tự dùng bảng màu ngược.
+ */
 .dialog {
+  --card: var(--pop);
+  --ink: var(--pop-ink);
+  --mute: var(--pop-mute);
+  --line: var(--pop-line);
+  --bg: var(--pop-bg);
+  --pri: var(--pop-pri);
+  --pri-soft: var(--pop-pri-soft);
+  --on-pri: var(--pop-on-pri);
+  --pri-deep: color-mix(in srgb, var(--pop-pri) 60%, #000);
   border: none;
   padding: 0;
   margin: auto auto 0;
-  width: min(100%, 560px);
+  width: min(100%, 520px);
   max-height: 85vh;
   border-radius: var(--r-lg) var(--r-lg) 0 0;
-  background: var(--card);
-  color: var(--ink);
+  background: var(--pop);
+  color: var(--pop-ink);
   box-shadow: var(--shadow-pop);
 }
 @media (min-width: 720px) {
@@ -15,12 +28,26 @@
     border-radius: var(--r-lg);
   }
 }
+@media (prefers-reduced-motion: no-preference) {
+  .dialog[open] {
+    animation: pop var(--dur) var(--ease);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
 .dialog::backdrop {
-  background: rgb(0 0 0 / 0.4);
+  background: rgb(13 17 29 / 0.45);
 }
 .inner {
-  padding: var(--sp-4) var(--sp-4) var(--sp-5);
+  padding: 16px 18px 20px;
   overflow-y: auto;
+}
+.inner a:not([class]) {
+  color: var(--pri);
 }
 .head {
   display: flex;
@@ -29,11 +56,11 @@
   justify-content: space-between;
 }
 .lemma {
-  font-size: var(--fs-2xl);
-  font-weight: 700;
+  font: 700 calc(1.5rem * var(--font-scale)) / 1.35 var(--font-head);
   margin: 0;
 }
 .ipa {
+  font-family: var(--font-ipa);
   color: var(--mute);
   font-size: var(--fs-sm);
 }
@@ -45,7 +72,7 @@
 }
 .form {
   background: var(--bg);
-  border-radius: var(--r-md);
+  border-radius: var(--r-sm);
   padding: var(--sp-2) var(--sp-3);
   margin-bottom: var(--sp-3);
   font-size: var(--fs-sm);
@@ -53,16 +80,21 @@
 .meanings {
   margin: 0 0 var(--sp-3);
   padding-left: 1.2em;
+  font-weight: 600;
 }
 .forms {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: var(--sp-1) var(--sp-3);
   font-size: var(--fs-sm);
-  margin-bottom: var(--sp-3);
+  margin: 0 0 var(--sp-3);
 }
 .forms dt {
   color: var(--mute);
 }
 .forms dd {
-  margin: 0 0 var(--sp-1);
+  margin: 0;
+  font-weight: 700;
 }
 .actions {
   display: flex;

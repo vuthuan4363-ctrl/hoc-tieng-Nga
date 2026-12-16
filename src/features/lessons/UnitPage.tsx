@@ -8,7 +8,16 @@ import { AudioButton } from '../../components/AudioButton';
 import { Blocks } from '../../components/Blocks';
 import { RuText } from '../../components/RuText';
 import { EntryDetails } from '../../components/WordPopup';
-import { Badge, Button, Card, ErrorState, LinkButton, Loading, Note } from '../../components/ui';
+import {
+  Badge,
+  Button,
+  Card,
+  ErrorState,
+  LinkButton,
+  Loading,
+  Note,
+  ProgressBar,
+} from '../../components/ui';
 import { playSequence, stopAudio } from '../../lib/audio';
 import { unitStatuses } from '../../lib/course';
 import { levelOfUnit, loadCatalog, loadUnit } from '../../lib/data';
@@ -469,14 +478,22 @@ export default function UnitPage({ route }: PageProps) {
   };
 
   return (
-    <article class="stack">
+    <article class={`stack ${p.narrow}`}>
       <div class={p.pageHead}>
         <p class={p.sub}>
-          <a href={href('/learn')}>Học</a> › {unit.level.toUpperCase()} · Unit {unit.order}
+          <a href={href('/path')}>Lộ trình</a> › {unit.level.toUpperCase()} · Unit {unit.order}
         </p>
-        <h1>
-          <span lang="ru">{unit.titleRu}</span> — {unit.titleVi}
+        <h1 class={p.unitTitle}>
+          <span lang="ru">{unit.titleRu}</span>
+          <span class={p.unitTitleVi}>{unit.titleVi}</span>
         </h1>
+        {!locked && (
+          <ProgressBar
+            tone="ok"
+            value={(progress?.done.length ?? 0) / UNIT_PARTS.length}
+            label={`Đã xong ${progress?.done.length ?? 0}/${UNIT_PARTS.length} phần của bài`}
+          />
+        )}
         {!unit.reviewed && (
           <p>
             <Badge tone="warn">Nội dung đang chờ giáo viên duyệt</Badge>
@@ -515,7 +532,12 @@ export default function UnitPage({ route }: PageProps) {
             </nav>
           )}
           <section aria-label={PART_LABELS[part]} class="stack">
-            <h2>{PART_LABELS[part]}</h2>
+            <h2>
+              <span class={p.partNo}>
+                {idx + 1}/{UNIT_PARTS.length}
+              </span>{' '}
+              {PART_LABELS[part]}
+            </h2>
             <Part
               key={`${unit.id}-${part}`}
               unit={unit}

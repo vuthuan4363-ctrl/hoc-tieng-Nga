@@ -568,6 +568,7 @@ export interface CatalogUnit {
   titleRu: string;
   titleVi: string;
   minutes: number;
+  topics: string[];
   vocabCount: number;
   exerciseCount: number;
 }

@@ -19,12 +19,19 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
       biến thiên + Noto Sans dự phòng (IPA) tự host qua `npm run build:fonts`; logo chữ Я + chấm đỏ, favicon SVG và
       icon PWA mới (`npm run build:icons`); test tương phản `tests/unit/contrast.test.ts` (53 cặp).
 - [x] **B. Bố cục** — thanh trên (logo, chip chuỗi ngày/XP, nút menu trang phụ: Tiến độ, Sổ lỗi sai, Bảng tra,
-  Cài đặt, Dạng bài tập, Giới thiệu); điều hướng 5 mục (Hôm nay, Lộ trình, Ôn tập, Trò chơi, Từ điển) ở đáy trên
-  điện thoại, dạng nút bo tròn giữa thanh trên ở máy tính; màn hình bài tập toàn màn hình (`Immersive`): nút thoát,
-  thanh tiến độ, «Câu 4/12», nút Kiểm tra cố định ở đáy, thẻ phản hồi trượt lên kèm «Tiếp tục»; ô đáp án có số
-  phím tắt 1–9 và Enter. Bộ thành phần mới trong `src/components/ui.tsx` (nút nổi, Segmented, Ring, Chip…).
-  Trang Trò chơi tạm là khung trống tới bước I; `#/learn` và `#/path` đều mở danh sách cấp/Unit tới bước E.
-- [ ] C. Thành phần và màn hình theo mockup.
+      Cài đặt, Dạng bài tập, Giới thiệu); điều hướng 5 mục (Hôm nay, Lộ trình, Ôn tập, Trò chơi, Từ điển) ở đáy trên
+      điện thoại, dạng nút bo tròn giữa thanh trên ở máy tính; màn hình bài tập toàn màn hình (`Immersive`): nút thoát,
+      thanh tiến độ, «Câu 4/12», nút Kiểm tra cố định ở đáy, thẻ phản hồi trượt lên kèm «Tiếp tục»; ô đáp án có số
+      phím tắt 1–9 và Enter. Bộ thành phần mới trong `src/components/ui.tsx` (nút nổi, Segmented, Ring, Chip…).
+      Trang Trò chơi tạm là khung trống tới bước I; `#/learn` và `#/path` đều mở danh sách cấp/Unit tới bước E.
+- [x] **C. Thành phần và màn hình** — trang Hôm nay theo mockup: lời chào theo giờ (kèm tên hiển thị nếu có),
+      thẻ bài tiếp theo nền `--pri` với thanh 11 phần và minh hoạ SVG theo chủ đề (`Illustration.tsx`, 9 hình tự vẽ),
+      vòng mục tiêu ngày + 7 ô ngày trong tuần, thẻ ôn tập (số thẻ đến hạn, ước tính phút, chip phân loại), lộ trình
+      theo cấp nối bằng đường dọc, từ của ngày; bố cục 2 cột ≥ 960px. Thẻ tra từ nền tối ngược màu (token `--pop-*`,
+      có test tương phản riêng), nút nghe tròn. Trang Unit: cột hẹp 760px, breadcrumb về Lộ trình, thanh tiến độ
+      các phần, số thứ tự phần. Danh sách Unit có biểu tượng trạng thái (xong/đang học/khoá). Cài đặt thêm «Tên
+      hiển thị» (chỉ lưu trên máy). Kiểu chung của mọi trang (tiêu đề, thẻ thống kê, danh sách, ô chọn, ô nhập) dùng
+      token mới. Catalog có thêm `topics` để chọn minh hoạ. Test tương phản: 65 cặp.
 - [ ] D. Planner + PlacementEngine thuần, unit test.
 - [ ] E. Onboarding, test xếp lớp, đặt mục tiêu, trang Lộ trình, «Hôm nay học gì».
 - [ ] G. Ngân hàng câu hỏi xếp lớp A0–A2.

@@ -154,6 +154,7 @@ for (const info of c.levels) {
       titleRu: u.data.titleRu,
       titleVi: u.data.titleVi,
       minutes: u.data.minutes,
+      topics: u.data.topics,
       vocabCount: u.data.vocab.length,
       exerciseCount: unitExercises(u.data).length,
     })),

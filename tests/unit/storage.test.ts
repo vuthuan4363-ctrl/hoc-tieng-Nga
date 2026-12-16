@@ -80,6 +80,7 @@ describe('backup', () => {
   const data = {
     settings: {
       theme: 'light' as const,
+      displayName: '',
       readableFont: false,
       fontScale: 1,
       dailyGoalMin: 20 as const,

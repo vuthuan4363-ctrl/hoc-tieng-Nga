@@ -322,6 +322,7 @@ export function Ring({
           cy="50"
           r={r}
           class={s.ringFill}
+          opacity={pct > 0 ? 1 : 0}
           stroke-dasharray={`${(c * pct).toFixed(1)} ${c.toFixed(1)}`}
         />
       </svg>

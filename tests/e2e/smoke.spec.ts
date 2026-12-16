@@ -1,7 +1,7 @@
 import { expect, expectNoSeriousA11y, gotoApp, test } from './fixtures';
 
 const PAGES: [string, RegExp][] = [
-  ['/', /Hôm nay học gì/],
+  ['/', /^Chào buổi (sáng|trưa|chiều|tối)/],
   ['/learn', /Lộ trình học/],
   ['/review', /Ôn hôm nay/],
   ['/mistakes', /Sổ lỗi sai/],

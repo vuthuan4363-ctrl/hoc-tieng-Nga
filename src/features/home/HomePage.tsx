@@ -1,23 +1,84 @@
-import { Flame, Repeat, Target, Trophy } from 'lucide-preact';
-import {
-  Badge,
-  Card,
-  ErrorState,
-  LinkButton,
-  Loading,
-  Note,
-  ProgressBar,
-} from '../../components/ui';
+/** Trang chủ «Hôm nay» theo mockup: cột trái là việc chính, cột phải là thông tin hỗ trợ. */
+import type { Catalog, DictEntry } from '../../../content/schema';
 import { href } from '../../app/router';
-import { computeStreak, dayKey } from '../../lib/activity';
-import { nextPart, nextUnit } from '../../lib/course';
-import { loadCatalog } from '../../lib/data';
+import { Card, CardTitle, ErrorState, LinkButton, Loading, Note } from '../../components/ui';
+import { dayKey } from '../../lib/activity';
+import { nextUnit, unitStatuses } from '../../lib/course';
+import { loadCatalog, loadLexicon } from '../../lib/data';
+import { cyrb53 } from '../../lib/hash';
+import { GENDER_VI, POS_VI } from '../../lib/morph-labels';
 import { buildTodayQueue } from '../../lib/srs';
 import { shouldRemindBackup } from '../../lib/storage/backup';
+import type { UnitProgress } from '../../lib/storage/types';
 import { useProgressVersion, useSettings, useStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
-import { PART_LABELS } from '../lessons/parts';
-import p from '../pages.module.css';
+import { GoalCard, HeroCard, PathList, ReviewCard, WordOfDay, type PathStep } from './widgets';
+import s from './Home.module.css';
+
+export function greeting(d: Date, name: string): string {
+  const h = d.getHours();
+  const part =
+    h >= 4 && h < 11
+      ? 'buổi sáng'
+      : h < 13 && h >= 11
+        ? 'buổi trưa'
+        : h >= 13 && h < 18
+          ? 'buổi chiều'
+          : 'buổi tối';
+  return `Chào ${part}${name.trim() ? `, ${name.trim()}` : ''}`;
+}
+
+/** Mốc lộ trình theo cấp từ danh mục và tiến độ thật. */
+export function pathSteps(catalog: Catalog, units: UnitProgress[]): PathStep[] {
+  const st = unitStatuses(catalog, units);
+  const next = nextUnit(catalog, units);
+  const out: PathStep[] = [];
+  let seenEmpty = 0;
+  for (const L of catalog.levels) {
+    const total = L.units.length;
+    if (total === 0) {
+      if (seenEmpty++ >= 2) break;
+      out.push({
+        level: L.id,
+        title: L.title.replace(/^[A-C][0-2] — /, ''),
+        sub: 'Nội dung đang được bổ sung',
+        pct: null,
+        state: 'todo',
+      });
+      continue;
+    }
+    const passed = L.units.filter((u) => st.get(u.id) === 'passed').length;
+    const isNow = next?.level === L.id;
+    out.push({
+      level: L.id,
+      title:
+        L.title.replace(/^[A-C][0-2] — /, '') +
+        (L.exam !== '—' ? ` · ${L.exam.replace(/^ТРКИ /, '').split(' ')[0]}` : ''),
+      sub: `Đạt ${passed}/${total} Unit`,
+      pct: Math.round((passed / total) * 100),
+      state: passed === total ? 'done' : isNow ? 'now' : 'todo',
+    });
+  }
+  return out;
+}
+
+/** Chọn từ của ngày cố định theo ngày, trong các cấp người học đang/đã học. */
+export function pickWordOfDay(all: DictEntry[], levels: string[], day: string): DictEntry | null {
+  const pool = all.filter(
+    (e) => levels.includes(e.level) && e.examples.length > 0 && e.pos !== 'phrase',
+  );
+  const list = pool.length ? pool : all.filter((e) => e.examples.length > 0);
+  if (!list.length) return null;
+  return list[cyrb53(day) % list.length] ?? null;
+}
+
+export function entryInfo(e: DictEntry): string {
+  const bits = [POS_VI[e.pos] ?? e.pos];
+  if (e.gender) bits[0] += ` ${GENDER_VI[e.gender]}`;
+  if (e.forms?.nomPl) bits.push(`số nhiều: ${e.forms.nomPl}`);
+  if (e.aspect) bits.push(e.aspect === 'pf' ? 'thể hoàn thành' : 'thể chưa hoàn thành');
+  return bits.join(' · ');
+}
 
 export default function HomePage() {
   const store = useStore();
@@ -34,128 +95,87 @@ export default function HomePage() {
     ]);
     return { catalog, units, cards, mistakes, activity, lastBackupAt };
   }, [v]);
+  const lex = useAsync(() => loadLexicon(), []);
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
   const { catalog, units, cards, mistakes, activity, lastBackupAt } = st.data;
   const now = Date.now();
-  const today = activity.find((a) => a.day === dayKey(new Date()));
+  const todayK = dayKey(new Date());
+  const today = activity.find((a) => a.day === todayK);
   const minutes = Math.floor((today?.seconds ?? 0) / 60);
-  const streak = computeStreak(activity, new Date());
+  const goal = settings.dailyGoalMin;
   const queue = buildTodayQueue({ cards, mistakes, now, newLimit: settings.newPerDay });
+  const words = queue.filter((q) => q.kind === 'card' && q.card.kind === 'word').length;
+  const grammar = queue.filter((q) => q.kind === 'card' && q.card.kind !== 'word').length;
+  const wrong = queue.filter((q) => q.kind === 'mistake').length;
   const next = nextUnit(catalog, units);
   const nextProg = next ? units.find((u) => u.unitId === next.id) : undefined;
-  const fresh = units.length === 0 && cards.length === 0;
   const remind = shouldRemindBackup({ cards, units, activity }, lastBackupAt, now);
-  const wordsKnown = cards.filter(
-    (c) => c.kind === 'word' && c.direction === 'ru-vi' && c.fsrs.state === 2,
-  ).length;
+  const steps = pathSteps(catalog, units);
+  const learnedLevels = [
+    ...new Set([...units.map((u) => u.level), next?.level ?? catalog.levels[0]?.id ?? 'a1']),
+  ];
+  const wod = lex.status === 'ok' ? pickWordOfDay(lex.data.all, learnedLevels, todayK) : null;
+  const left = Math.max(0, goal - minutes);
 
   return (
-    <section class="stack">
-      <div class={p.pageHead}>
-        <h1>Hôm nay học gì?</h1>
-        <p class={p.lead}>
-          {fresh
-            ? 'Chào bạn! Bắt đầu từ Unit đầu tiên — mọi tiến độ chỉ lưu trên máy này, không cần tài khoản.'
-            : streak.todayDone
-              ? 'Bạn đã học hôm nay. Giữ nhịp nhé!'
-              : 'Một buổi ngắn mỗi ngày hiệu quả hơn một buổi dài mỗi tuần.'}
-        </p>
-      </div>
-
-      <Card>
-        <div class={p.vocabHead}>
-          <Target size={20} aria-hidden="true" />
-          <h2 style={{ margin: 0, fontSize: 'var(--fs-lg)' }}>Mục tiêu ngày</h2>
-        </div>
-        <p>
-          {minutes} / {settings.dailyGoalMin} phút{minutes >= settings.dailyGoalMin && ' — đã đạt!'}
-        </p>
-        <ProgressBar
-          value={Math.min(1, minutes / settings.dailyGoalMin)}
-          label="Tiến độ mục tiêu ngày"
-        />
-      </Card>
-
-      <div class={p.stats}>
-        <div class={p.stat}>
-          <span class={p.statValue}>
-            <Flame size={20} aria-hidden="true" /> {streak.days}
-          </span>
-          <span class={p.statLabel}>
-            ngày liên tiếp
-            {streak.frozen.length > 0 && ` (đã dùng ${streak.frozen.length} ngày đóng băng)`}
-          </span>
-        </div>
-        <div class={p.stat}>
-          <span class={p.statValue}>
-            <Trophy size={20} aria-hidden="true" /> {today?.xp ?? 0}
-          </span>
-          <span class={p.statLabel}>XP hôm nay</span>
-        </div>
-        <div class={p.stat}>
-          <span class={p.statValue}>{wordsKnown}</span>
-          <span class={p.statLabel}>từ đã thuộc</span>
-        </div>
-      </div>
-
-      {next ? (
-        <Card>
-          <p class={p.sub}>
-            {nextProg ? 'Học tiếp' : 'Bài tiếp theo'} · {next.level.toUpperCase()} · Unit{' '}
-            {next.order}
-          </p>
-          <h2 style={{ fontSize: 'var(--fs-lg)' }}>
-            <span lang="ru">{next.titleRu}</span> — {next.titleVi}
-          </h2>
-          {nextProg && <p class="muted">Phần tiếp theo: {PART_LABELS[nextPart(nextProg)]}</p>}
-          <LinkButton variant="primary" block href={href(`/unit/${next.id}/${nextPart(nextProg)}`)}>
-            {nextProg ? 'Học tiếp' : 'Bắt đầu'}
-          </LinkButton>
-        </Card>
-      ) : (
-        <Card>
-          <h2 style={{ fontSize: 'var(--fs-lg)' }}>Bạn đã hoàn thành mọi Unit hiện có</h2>
+    <section>
+      <div class={s.hello}>
+        <div>
+          <h1>{greeting(new Date(), settings.displayName)}</h1>
           <p>
-            Nội dung các cấp tiếp theo đang được bổ sung. Trong lúc chờ, hãy ôn tập và luyện lại các
-            câu sai.
+            {left > 0
+              ? `Còn ${left} phút nữa là đạt mục tiêu hôm nay.`
+              : 'Bạn đã đạt mục tiêu hôm nay. Giữ nhịp nhé!'}
           </p>
-        </Card>
-      )}
-
-      <Card>
-        <div class={p.vocabHead}>
-          <Repeat size={20} aria-hidden="true" />
-          <h2 style={{ margin: 0, fontSize: 'var(--fs-lg)' }}>Ôn hôm nay</h2>
-          {queue.length > 0 && <Badge>{queue.length}</Badge>}
         </div>
-        <p>
-          {queue.length > 0
-            ? `${queue.length} mục đang chờ: thẻ đến hạn, từ mới và câu đã làm sai.`
-            : 'Không có gì đến hạn. Học bài mới để có thêm thẻ ôn.'}
-        </p>
-        <div class="row">
-          <LinkButton href={href('/review')} variant={queue.length > 0 ? 'primary' : 'secondary'}>
-            Ôn ngay
-          </LinkButton>
-          <LinkButton href={href('/mistakes')}>
-            Sổ lỗi sai ({mistakes.filter((m) => !m.fixed).length})
-          </LinkButton>
+      </div>
+      <div class={s.grid}>
+        <div class={s.col}>
+          {next ? (
+            <HeroCard
+              unit={next}
+              progress={nextProg}
+              label={nextProg ? 'Đang học' : 'Bài tiếp theo'}
+            />
+          ) : (
+            <Card>
+              <CardTitle>Bạn đã hoàn thành mọi Unit hiện có</CardTitle>
+              <p>
+                Nội dung các cấp tiếp theo đang được bổ sung. Trong lúc chờ, hãy ôn tập và luyện lại
+                các câu sai.
+              </p>
+            </Card>
+          )}
+          <div class={s.duo}>
+            <GoalCard minutes={minutes} goal={goal} activity={activity} />
+            <ReviewCard words={words} grammar={grammar} mistakes={wrong} />
+          </div>
+          {remind && (
+            <Note tone="warn" title="Nên sao lưu tiến độ">
+              Tiến độ của bạn chỉ nằm trên trình duyệt này. Hãy xuất file sao lưu hoặc mã chuyển máy
+              để không mất dữ liệu. <a href={href('/settings', { tab: 'backup' })}>Sao lưu ngay</a>
+            </Note>
+          )}
         </div>
-      </Card>
-
-      {remind && (
-        <Note tone="warn" title="Nên sao lưu tiến độ">
-          Tiến độ của bạn chỉ nằm trên trình duyệt này. Hãy xuất file sao lưu hoặc mã chuyển máy để
-          không mất dữ liệu. <a href={href('/settings', { tab: 'backup' })}>Sao lưu ngay</a>
-        </Note>
-      )}
-
-      <Note tone="info" title="Lộ trình cá nhân hoá">
-        Bài kiểm tra xếp lớp và lộ trình theo mục tiêu (thời hạn, số phút mỗi ngày) sẽ có ở giai
-        đoạn tiếp theo. Hiện bạn có thể học lần lượt từng Unit.
-      </Note>
+        <div class={s.col}>
+          <Card>
+            <CardTitle>Lộ trình của bạn</CardTitle>
+            <PathList steps={steps} />
+            <div class={s.plan}>
+              <p>
+                <strong>Học theo thứ tự Unit.</strong> Đạt ≥ 80% bài kiểm tra cuối Unit để mở Unit
+                tiếp theo.
+              </p>
+              <LinkButton small variant="secondary" href={href('/path')}>
+                Xem lộ trình
+              </LinkButton>
+            </div>
+          </Card>
+          {wod && <WordOfDay entry={wod} info={entryInfo(wod)} />}
+        </div>
+      </div>
     </section>
   );
 }

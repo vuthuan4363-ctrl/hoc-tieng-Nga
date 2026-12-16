@@ -99,8 +99,12 @@ export default function LearnPage() {
                   {L.title}
                 </h2>
                 <p class={p.sub}>
-                  <span lang="ru">{L.exam}</span> · khoảng {L.vocabTarget.toLocaleString('vi-VN')}{' '}
-                  từ
+                  {L.exam !== '—' && (
+                    <>
+                      <span lang="ru">{L.exam}</span> ·{' '}
+                    </>
+                  )}
+                  khoảng {L.vocabTarget.toLocaleString('vi-VN')} từ
                 </p>
                 <p>{L.canDo}</p>
               </div>
@@ -122,7 +126,9 @@ export default function LearnPage() {
                       return (
                         <li key={u.id}>
                           <a class={`${p.listItem} ${p.linkItem}`} href={href(target)}>
-                            <Icon size={24} aria-hidden="true" />
+                            <span class={`${p.unitIcon} ${p[`unit_${s}`]}`} aria-hidden="true">
+                              <Icon size={22} />
+                            </span>
                             <span class={p.listItemMain}>
                               <span class={p.title}>
                                 Unit {u.order}: <span lang="ru">{u.titleRu}</span> — {u.titleVi}

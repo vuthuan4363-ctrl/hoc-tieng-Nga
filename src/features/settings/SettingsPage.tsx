@@ -298,7 +298,30 @@ export default function SettingsPage(_: PageProps) {
     <section class="stack">
       <div class={p.pageHead}>
         <h1>Cài đặt</h1>
+        <p class={p.lead}>Mọi cài đặt chỉ lưu trên thiết bị này.</p>
       </div>
+      <Card>
+        <section aria-labelledby="me-h">
+          <h2 id="me-h">Bạn</h2>
+          <div class={p.field}>
+            <label class={p.fieldLabel} for="display-name">
+              Tên hiển thị (tuỳ chọn)
+            </label>
+            <input
+              id="display-name"
+              class={p.input}
+              type="text"
+              maxLength={30}
+              autoComplete="nickname"
+              value={s.displayName}
+              onChange={(e) => set({ displayName: e.currentTarget.value.trim() })}
+            />
+            <span class={p.sub}>
+              Chỉ dùng để chào bạn ở trang Hôm nay. Không gửi đi đâu, không cần tên thật.
+            </span>
+          </div>
+        </section>
+      </Card>
       <Card>
         <section aria-labelledby="look-h">
           <h2 id="look-h">Giao diện</h2>

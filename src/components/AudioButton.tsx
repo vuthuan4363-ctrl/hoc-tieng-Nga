@@ -9,23 +9,30 @@ interface Props extends PlayRequest {
   /** Hiện chữ cạnh biểu tượng. */
   withText?: boolean;
   small?: boolean;
+  /** Nút tròn lớn, nền nhạt màu chính (Từ của ngày, thẻ tra từ). */
+  round?: boolean;
 }
 
-export function AudioButton({ label, withText, small, ...req }: Props) {
+export function AudioButton({ label, withText, small, round, ...req }: Props) {
   const id = requestId(req);
   const [playing, setPlaying] = useState(false);
   useEffect(() => onAudioState((s) => setPlaying(s.playing === id)), [id]);
   const name = label ?? `${t('common.listen')}: ${req.text}`;
   return (
     <Button
-      variant="ghost"
+      variant={round ? 'soft' : 'ghost'}
+      class={round ? 'audio-round' : undefined}
       small={small}
       iconOnly={!withText}
       aria-label={playing ? `${t('common.playing')}: ${req.text}` : name}
       aria-pressed={playing}
       onClick={() => (playing ? stopAudio() : void play(req))}
     >
-      {playing ? <Square size={18} aria-hidden="true" /> : <Volume2 size={20} aria-hidden="true" />}
+      {playing ? (
+        <Square size={18} aria-hidden="true" />
+      ) : (
+        <Volume2 size={round ? 22 : 20} aria-hidden="true" />
+      )}
       {withText && <span>{playing ? t('common.playing') : t('common.listen')}</span>}
     </Button>
   );

@@ -58,6 +58,12 @@ const PAIRS: [string, string, number][] = [
   ['gold-ink', 'gold-soft', 4.5],
   ['hero-ink', 'hero', 4.5],
   ['pop-ink', 'pop', 4.5],
+  ['pop-mute', 'pop', 4.5],
+  ['pop-ink', 'pop-bg', 4.5],
+  ['pop-mute', 'pop-bg', 4.5],
+  ['pop-pri', 'pop', 4.5],
+  ['pop-pri', 'pop-pri-soft', 4.5],
+  ['pop-on-pri', 'pop-pri', 4.5],
   // Thành phần giao diện (viền ô đang chọn, vòng focus): ≥ 3:1.
   ['pri', 'card', 3],
   ['ok', 'card', 3],
