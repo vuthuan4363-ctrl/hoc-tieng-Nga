@@ -1,0 +1,379 @@
+import qrcode from 'qrcode-generator';
+import { useRef, useState } from 'preact/hooks';
+import type { PageProps } from '../../app/routes';
+import { Button, Card, Note } from '../../components/ui';
+import {
+  BackupError,
+  decodeTransfer,
+  encodeTransfer,
+  makeBackup,
+  parseBackup,
+  slimForTransfer,
+} from '../../lib/storage/backup';
+import type { BackupData, Settings } from '../../lib/storage/types';
+import {
+  loadSettings,
+  notifyProgress,
+  storageIsPersistent,
+  updateSettings,
+  useSettings,
+  useStore,
+} from '../../lib/store';
+import p from '../pages.module.css';
+import { ConfirmRestore } from './backupUi';
+
+/** Dung lượng tối đa của một mã QR phiên bản 40, mức sửa lỗi L, chế độ byte. */
+const QR_MAX_BYTES = 2953;
+
+function Radio<T extends string | number>({
+  legend,
+  name,
+  value,
+  options,
+  onChange,
+}: {
+  legend: string;
+  name: string;
+  value: T;
+  options: readonly (readonly [T, string])[];
+  onChange: (v: T) => void;
+}) {
+  return (
+    <fieldset class={p.field}>
+      <legend>{legend}</legend>
+      <div class={p.choiceRow}>
+        {options.map(([v, l]) => (
+          <label key={String(v)} class={p.choice}>
+            <input type="radio" name={name} checked={value === v} onChange={() => onChange(v)} />
+            {l}
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
+function Toggle({
+  label,
+  checked,
+  onChange,
+  hint,
+}: {
+  label: string;
+  checked: boolean;
+  onChange: (v: boolean) => void;
+  hint?: string;
+}) {
+  return (
+    <div class={p.field}>
+      <label class={p.choice}>
+        <input
+          type="checkbox"
+          checked={checked}
+          onChange={(e) => onChange((e.target as HTMLInputElement).checked)}
+        />
+        {label}
+      </label>
+      {hint && <span class={p.sub}>{hint}</span>}
+    </div>
+  );
+}
+
+function download(name: string, text: string) {
+  const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function BackupSection() {
+  const store = useStore();
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [msg, setMsg] = useState<string | null>(null);
+  const [pending, setPending] = useState<BackupData | null>(null);
+  const [transfer, setTransfer] = useState<{
+    code: string;
+    url: string;
+    svg: string | null;
+  } | null>(null);
+  const [pasted, setPasted] = useState('');
+
+  const exportFile = async () => {
+    const data = await store.exportAll();
+    const file = makeBackup(data, __APP_VERSION__);
+    download(`hoc-tieng-nga-${file.exportedAt.slice(0, 10)}.json`, JSON.stringify(file, null, 1));
+    await store.setMeta('lastBackupAt', Date.now());
+    notifyProgress();
+    setMsg('Đã xuất file sao lưu. Hãy giữ file ở nơi an toàn (Drive, email cho chính mình…).');
+  };
+
+  const makeTransfer = async () => {
+    const data = slimForTransfer(await store.exportAll());
+    const code = await encodeTransfer(makeBackup(data, __APP_VERSION__));
+    const url = `${location.origin}${location.pathname}#/import?c=${code}`;
+    let svg: string | null = null;
+    if (new TextEncoder().encode(url).length <= QR_MAX_BYTES) {
+      const qr = qrcode(0, 'L');
+      qr.addData(url, 'Byte');
+      qr.make();
+      svg = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+    }
+    setTransfer({ code, url, svg });
+    await store.setMeta('lastBackupAt', Date.now());
+    notifyProgress();
+  };
+
+  const importFile = async (f: File) => {
+    setMsg(null);
+    try {
+      setPending(parseBackup(JSON.parse(await f.text())));
+    } catch (e) {
+      setMsg(
+        e instanceof BackupError
+          ? e.message
+          : 'File không đọc được — có thể không phải file JSON sao lưu.',
+      );
+    }
+  };
+
+  return (
+    <Card>
+      <section aria-labelledby="backup-h" class="stack">
+        <h2 id="backup-h">Sao lưu và chuyển máy</h2>
+        <p>
+          Tiến độ chỉ lưu trong trình duyệt này (IndexedDB), không gửi lên máy chủ nào.
+          {!storageIsPersistent &&
+            ' Trình duyệt đang không cho lưu lâu dài — hãy sao lưu thường xuyên.'}
+        </p>
+        <div class="row">
+          <Button variant="primary" onClick={() => void exportFile()}>
+            Xuất file sao lưu (.json)
+          </Button>
+          <Button onClick={() => fileRef.current?.click()}>Nhập file sao lưu…</Button>
+          <input
+            ref={fileRef}
+            type="file"
+            accept="application/json,.json"
+            class="visually-hidden"
+            tabIndex={-1}
+            aria-hidden="true"
+            onChange={(e) => {
+              const f = (e.target as HTMLInputElement).files?.[0];
+              if (f) void importFile(f);
+              (e.target as HTMLInputElement).value = '';
+            }}
+          />
+        </div>
+        {msg && <p role="status">{msg}</p>}
+        {pending && (
+          <ConfirmRestore
+            data={pending}
+            onCancel={() => setPending(null)}
+            onDone={() => {
+              setPending(null);
+              setMsg('Đã khôi phục tiến độ.');
+            }}
+          />
+        )}
+        <h3>Chuyển sang điện thoại khác</h3>
+        <p>
+          Tạo mã chứa tiến độ (đã nén). Quét QR bằng máy kia, hoặc chép mã chữ rồi dán vào ô bên
+          dưới trên máy kia.
+        </p>
+        <Button onClick={() => void makeTransfer()}>Tạo mã chuyển máy</Button>
+        {transfer && (
+          <div class="stack">
+            {transfer.svg ? (
+              <div
+                class={p.qr}
+                role="img"
+                aria-label="Mã QR chứa đường dẫn nhập tiến độ"
+                dangerouslySetInnerHTML={{ __html: transfer.svg }}
+              />
+            ) : (
+              <Note tone="info" title="Tiến độ quá nhiều để vừa một mã QR">
+                Hãy dùng mã chữ bên dưới hoặc file sao lưu .json.
+              </Note>
+            )}
+            <label class={p.fieldLabel} for="transfer-out">
+              Mã chữ ({transfer.code.length.toLocaleString('vi-VN')} ký tự)
+            </label>
+            <textarea
+              id="transfer-out"
+              class={p.input}
+              readOnly
+              value={transfer.code}
+              onFocus={(e) => (e.target as HTMLTextAreaElement).select()}
+            />
+            <Button
+              small
+              onClick={() =>
+                void navigator.clipboard?.writeText(transfer.code).then(
+                  () => setMsg('Đã chép mã vào bộ nhớ tạm.'),
+                  () => setMsg('Không chép được — hãy chọn ô mã và chép thủ công.'),
+                )
+              }
+            >
+              Chép mã
+            </Button>
+          </div>
+        )}
+        <form
+          class="stack"
+          onSubmit={async (e) => {
+            e.preventDefault();
+            setMsg(null);
+            try {
+              setPending(await decodeTransfer(pasted));
+            } catch (err) {
+              setMsg(err instanceof BackupError ? err.message : 'Mã không hợp lệ.');
+            }
+          }}
+        >
+          <label class={p.fieldLabel} for="transfer-in">
+            Dán mã chuyển máy (bắt đầu bằng HTN1.)
+          </label>
+          <textarea
+            id="transfer-in"
+            class={p.input}
+            value={pasted}
+            onInput={(e) => setPasted((e.target as HTMLTextAreaElement).value)}
+          />
+          <Button type="submit" disabled={!pasted.trim()}>
+            Nhập mã
+          </Button>
+        </form>
+      </section>
+    </Card>
+  );
+}
+
+function DangerSection() {
+  const store = useStore();
+  const [ask, setAsk] = useState(false);
+  const [done, setDone] = useState(false);
+  return (
+    <Card>
+      <section aria-labelledby="danger-h" class="stack">
+        <h2 id="danger-h">Xoá dữ liệu</h2>
+        <p>
+          Xoá toàn bộ tiến độ, thẻ ôn, sổ lỗi sai và cài đặt trên trình duyệt này. Không thể hoàn
+          tác.
+        </p>
+        {done && <p role="status">Đã xoá toàn bộ dữ liệu.</p>}
+        {!ask ? (
+          <Button variant="danger" onClick={() => setAsk(true)}>
+            Xoá toàn bộ dữ liệu…
+          </Button>
+        ) : (
+          <div class="row" role="group" aria-label="Xác nhận xoá">
+            <Button
+              variant="danger"
+              onClick={async () => {
+                await store.clearAll();
+                await loadSettings();
+                notifyProgress();
+                setAsk(false);
+                setDone(true);
+              }}
+            >
+              Có, xoá hết
+            </Button>
+            <Button onClick={() => setAsk(false)}>Huỷ</Button>
+          </div>
+        )}
+      </section>
+    </Card>
+  );
+}
+
+export default function SettingsPage(_: PageProps) {
+  const s = useSettings();
+  const set = (patch: Partial<Settings>) => void updateSettings(patch);
+  return (
+    <section class="stack">
+      <div class={p.pageHead}>
+        <h1>Cài đặt</h1>
+      </div>
+      <Card>
+        <section aria-labelledby="look-h">
+          <h2 id="look-h">Giao diện</h2>
+          <Radio
+            legend="Chế độ màu"
+            name="theme"
+            value={s.theme}
+            options={[
+              ['system', 'Theo hệ thống'],
+              ['light', 'Sáng'],
+              ['dark', 'Tối'],
+            ]}
+            onChange={(theme) => set({ theme })}
+          />
+          <Radio
+            legend="Cỡ chữ"
+            name="font-scale"
+            value={s.fontScale}
+            options={[
+              [1, 'Vừa'],
+              [1.15, 'Lớn'],
+              [1.3, 'Rất lớn'],
+            ]}
+            onChange={(fontScale) => set({ fontScale })}
+          />
+          <Toggle
+            label="Chế độ font dễ đọc"
+            hint="Chữ lớn hơn, giãn dòng và giãn chữ — hữu ích khi mỏi mắt hoặc khó đọc."
+            checked={s.readableFont}
+            onChange={(readableFont) => set({ readableFont })}
+          />
+        </section>
+      </Card>
+      <Card>
+        <section aria-labelledby="study-h">
+          <h2 id="study-h">Học tập</h2>
+          <Radio
+            legend="Mục tiêu mỗi ngày"
+            name="goal"
+            value={s.dailyGoalMin}
+            options={[
+              [10, '10 phút'],
+              [20, '20 phút'],
+              [30, '30 phút'],
+              [60, '60 phút'],
+            ]}
+            onChange={(dailyGoalMin) => set({ dailyGoalMin })}
+          />
+          <Radio
+            legend="Số thẻ từ mới mỗi ngày"
+            name="new-per-day"
+            value={s.newPerDay}
+            options={[
+              [10, '10'],
+              [15, '15'],
+              [25, '25'],
+              [40, '40'],
+            ]}
+            onChange={(newPerDay) => set({ newPerDay })}
+          />
+          <Toggle
+            label="Gõ chuyển tự Latin → Kirin"
+            hint="Gõ zh ra ж, sh ra ш, shch ra щ, ch ra ч, ya ra я, y ra ы, ' ra ь… dùng khi chưa cài bàn phím Nga."
+            checked={s.translit}
+            onChange={(translit) => set({ translit })}
+          />
+          <Toggle
+            label="Hiện bản dịch hội thoại ngay từ đầu"
+            checked={s.showTranslation}
+            onChange={(showTranslation) => set({ showTranslation })}
+          />
+        </section>
+      </Card>
+      <BackupSection />
+      <DangerSection />
+    </section>
+  );
+}

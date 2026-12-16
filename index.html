@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Tự học tiếng Nga cho người Việt từ con số 0 (A0) đến C2: bài học, phát âm, ngữ pháp, ôn tập ngắt quãng. Chạy offline, không cần tài khoản."
+    />
+    <meta name="theme-color" content="#1f4fd1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f141c" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <title>Học tiếng Nga — tự học từ A0 đến C2</title>
+    <script>
+      // Áp dụng giao diện đã chọn trước khi vẽ trang để tránh nháy màu (không phải dữ liệu cá nhân).
+      try {
+        var s = JSON.parse(localStorage.getItem('htn-theme') || 'null');
+        if (s) {
+          var r = document.documentElement;
+          if (s.theme && s.theme !== 'system') r.setAttribute('data-theme', s.theme);
+          r.setAttribute('data-readable', String(!!s.readable));
+          if (s.scale) r.style.setProperty('--font-scale', String(s.scale));
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>
+      <p style="padding: 1rem; font-family: sans-serif">
+        Ứng dụng cần bật JavaScript để chạy. Mọi dữ liệu học chỉ lưu trên máy của bạn.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

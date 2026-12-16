@@ -1,0 +1,94 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.field {
+  display: flex;
+  gap: var(--sp-2);
+  align-items: stretch;
+}
+.input {
+  flex: 1;
+  min-width: 0;
+  min-height: var(--tap);
+  padding: var(--sp-2) var(--sp-3);
+  border: 2px solid var(--c-border);
+  border-radius: var(--r-md);
+  background: var(--c-surface);
+  font-size: var(--fs-ru);
+}
+.input:focus {
+  border-color: var(--c-primary);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--c-primary-soft);
+}
+textarea.input {
+  min-height: 7rem;
+  resize: vertical;
+}
+.inline {
+  display: inline-flex;
+  vertical-align: middle;
+  margin: 0 var(--sp-1);
+}
+.inline .input {
+  width: 9em;
+  flex: none;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+  font-size: var(--fs-sm);
+}
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: var(--tap);
+  cursor: pointer;
+}
+.toggle input {
+  width: 20px;
+  height: 20px;
+}
+.kb {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: var(--sp-2);
+  background: var(--c-surface-2);
+  border-radius: var(--r-md);
+  user-select: none;
+}
+.kbRow {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}
+.key {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 48px;
+  height: 44px;
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-sm);
+  background: var(--c-surface);
+  font-size: var(--fs-md);
+  cursor: pointer;
+  padding: 0;
+}
+.key:active {
+  background: var(--c-primary-soft);
+}
+.wide {
+  max-width: 96px;
+  flex-grow: 2;
+  font-size: var(--fs-sm);
+}
+.space {
+  max-width: 260px;
+  flex-grow: 6;
+}

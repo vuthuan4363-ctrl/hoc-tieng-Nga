@@ -1,0 +1,79 @@
+name: Deploy
+
+# Triển khai HAI bản giống hệt nhau từ cùng một lần build:
+#  1. GitHub Pages (Việt Nam và quốc tế)
+#  2. Yandex Object Storage (người học ở Nga) — chỉ chạy khi đã cấu hình secrets.
+# Hướng dẫn chi tiết: docs/DEPLOY.md
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run validate:content
+      # BASE_PATH mặc định './' (tương đối) nên cùng một bản build chạy được ở mọi đường dẫn con.
+      - run: npm run build
+      - run: npm run size
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 7
+
+  github-pages:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  yandex:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: yandex
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.YC_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.YC_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: ru-central1
+      YC_BUCKET: ${{ vars.YC_BUCKET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - name: Bỏ qua nếu chưa cấu hình Yandex
+        id: cfg
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$YC_BUCKET" ]; then
+            echo "Chưa có secrets YC_ACCESS_KEY_ID / YC_SECRET_ACCESS_KEY hoặc biến YC_BUCKET — bỏ qua bản Yandex."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.cfg.outputs.skip != 'true'
+        run: bash scripts/deploy-yandex.sh dist

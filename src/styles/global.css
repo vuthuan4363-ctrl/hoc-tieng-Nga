@@ -1,0 +1,165 @@
+@import './fonts.css';
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--fs-md);
+  line-height: var(--lh);
+  letter-spacing: var(--letter);
+  word-spacing: var(--word);
+  color: var(--c-text);
+  background: var(--c-bg);
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.25;
+  margin: 0 0 var(--sp-3);
+}
+h1 {
+  font-size: var(--fs-2xl);
+}
+h2 {
+  font-size: var(--fs-xl);
+}
+h3 {
+  font-size: var(--fs-lg);
+}
+p {
+  margin: 0 0 var(--sp-3);
+}
+a {
+  color: var(--c-primary);
+  text-underline-offset: 2px;
+}
+a:hover {
+  color: var(--c-primary-hover);
+}
+img,
+svg,
+canvas {
+  max-width: 100%;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+table {
+  border-collapse: collapse;
+}
+
+/* Focus nhìn thấy rõ cho bàn phím. */
+:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Chữ Kirin to hơn chữ Latin một chút cho dễ đọc; tương đối theo ngữ cảnh (tiêu đề vẫn là tiêu đề). */
+[lang='ru'] {
+  font-size: 1.06em;
+}
+[lang='ru'] [lang='ru'] {
+  font-size: 1em;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--sp-3);
+  top: -100px;
+  z-index: 100;
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-md);
+}
+.skip-link:focus {
+  top: var(--sp-2);
+  color: var(--c-on-primary);
+}
+
+.muted {
+  color: var(--c-text-muted);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+}
+
+/* Bảng dữ liệu dùng chung */
+.table-wrap {
+  overflow-x: auto;
+  margin: 0 0 var(--sp-4);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+}
+.data-table {
+  width: 100%;
+  font-size: var(--fs-sm);
+}
+.data-table caption {
+  text-align: left;
+  font-weight: 600;
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--c-surface-2);
+}
+.data-table th,
+.data-table td {
+  text-align: left;
+  padding: var(--sp-2) var(--sp-3);
+  border-top: 1px solid var(--c-border);
+  vertical-align: top;
+}
+.data-table th {
+  background: var(--c-surface-2);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

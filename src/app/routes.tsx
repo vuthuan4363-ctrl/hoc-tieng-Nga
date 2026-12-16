@@ -1,0 +1,63 @@
+import type { Route } from './router';
+import { lazyPage } from './lazy';
+
+export interface PageProps {
+  route: Route;
+}
+
+const Home = lazyPage<PageProps>(() => import('../features/home/HomePage'));
+const Learn = lazyPage<PageProps>(() => import('../features/lessons/LearnPage'));
+const UnitPage = lazyPage<PageProps>(() => import('../features/lessons/UnitPage'));
+const Review = lazyPage<PageProps>(() => import('../features/srs/ReviewPage'));
+const Mistakes = lazyPage<PageProps>(() => import('../features/srs/MistakesPage'));
+const Dictionary = lazyPage<PageProps>(() => import('../features/dictionary/DictionaryPage'));
+const Reference = lazyPage<PageProps>(() => import('../features/reference/ReferencePage'));
+const Settings = lazyPage<PageProps>(() => import('../features/settings/SettingsPage'));
+const Import = lazyPage<PageProps>(() => import('../features/settings/ImportPage'));
+const Progress = lazyPage<PageProps>(() => import('../features/progress/ProgressPage'));
+const Demo = lazyPage<PageProps>(() => import('../features/demo/DemoPage'));
+const About = lazyPage<PageProps>(() => import('../features/about/AboutPage'));
+const More = lazyPage<PageProps>(() => import('../features/about/MorePage'));
+const AdminReview = lazyPage<PageProps>(() => import('../features/admin/ReviewAdminPage'));
+const NotFound = lazyPage<PageProps>(() => import('./NotFound'));
+
+/** Bảng route: đoạn đầu của đường dẫn → trang. */
+const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
+  '': (p) => <Home {...p} />,
+  learn: (p) => <Learn {...p} />,
+  unit: (p) => <UnitPage {...p} />,
+  review: (p) => <Review {...p} />,
+  mistakes: (p) => <Mistakes {...p} />,
+  dictionary: (p) => <Dictionary {...p} />,
+  reference: (p) => <Reference {...p} />,
+  settings: (p) => <Settings {...p} />,
+  import: (p) => <Import {...p} />,
+  progress: (p) => <Progress {...p} />,
+  demo: (p) => <Demo {...p} />,
+  about: (p) => <About {...p} />,
+  more: (p) => <More {...p} />,
+  admin: (p) => (p.route.segments[1] === 'review' ? <AdminReview {...p} /> : <NotFound {...p} />),
+};
+
+export function renderRoute(route: Route) {
+  const r = TABLE[route.segments[0] ?? ''];
+  return r ? r({ route }) : <NotFound route={route} />;
+}
+
+/** Tiêu đề tab trình duyệt theo route (trang con có thể đặt chi tiết hơn). */
+export const ROUTE_TITLES: Record<string, string> = {
+  '': 'Trang chủ',
+  learn: 'Học',
+  unit: 'Bài học',
+  review: 'Ôn hôm nay',
+  mistakes: 'Sổ lỗi sai',
+  dictionary: 'Từ điển',
+  reference: 'Bảng tra nhanh',
+  settings: 'Cài đặt',
+  import: 'Nhập tiến độ',
+  progress: 'Tiến độ',
+  demo: 'Các dạng bài tập',
+  about: 'Giới thiệu & bản quyền',
+  more: 'Thêm',
+  admin: 'Duyệt nội dung',
+};

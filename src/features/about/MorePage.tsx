@@ -1,0 +1,60 @@
+import { BarChart3, BookMarked, Info, LayoutList, NotebookPen, Settings } from 'lucide-preact';
+import { href } from '../../app/router';
+import p from '../pages.module.css';
+
+const ITEMS = [
+  {
+    path: '/progress',
+    label: 'Tiến độ',
+    sub: 'Phần trăm từng cấp, từ đã thuộc, lịch học',
+    icon: BarChart3,
+  },
+  {
+    path: '/reference',
+    label: 'Bảng tra nhanh',
+    sub: 'Cách, chia động từ, giới từ, số đếm',
+    icon: BookMarked,
+  },
+  {
+    path: '/mistakes',
+    label: 'Sổ lỗi sai',
+    sub: 'Các câu đã sai kèm giải thích',
+    icon: NotebookPen,
+  },
+  { path: '/demo', label: 'Các dạng bài tập', sub: 'Thử đủ 16 dạng bài tập', icon: LayoutList },
+  {
+    path: '/settings',
+    label: 'Cài đặt',
+    sub: 'Giao diện, mục tiêu ngày, sao lưu, chuyển máy',
+    icon: Settings,
+  },
+  {
+    path: '/about',
+    label: 'Giới thiệu & bản quyền',
+    sub: 'Nguồn dữ liệu, giấy phép, quyền riêng tư',
+    icon: Info,
+  },
+];
+
+export default function MorePage() {
+  return (
+    <section class="stack">
+      <div class={p.pageHead}>
+        <h1>Thêm</h1>
+      </div>
+      <ul class={p.list}>
+        {ITEMS.map(({ path, label, sub, icon: Icon }) => (
+          <li key={path}>
+            <a class={`${p.listItem} ${p.linkItem}`} href={href(path)}>
+              <Icon size={22} aria-hidden="true" />
+              <span class={p.listItemMain}>
+                <span class={p.title}>{label}</span>
+                <span class={p.sub}>{sub}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}

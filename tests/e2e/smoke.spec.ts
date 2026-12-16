@@ -1,0 +1,77 @@
+import { expect, expectNoSeriousA11y, gotoApp, test } from './fixtures';
+
+const PAGES: [string, RegExp][] = [
+  ['/', /Hôm nay học gì/],
+  ['/learn', /Lộ trình học/],
+  ['/review', /Ôn hôm nay/],
+  ['/mistakes', /Sổ lỗi sai/],
+  ['/dictionary', /Từ điển/],
+  ['/reference', /Bảng tra nhanh/],
+  ['/progress', /Tiến độ/],
+  ['/settings', /Cài đặt/],
+  ['/demo', /Thư viện dạng bài tập/],
+  ['/about', /Giới thiệu/],
+  ['/more', /Thêm/],
+  ['/admin/review', /Duyệt nội dung/],
+  ['/khong-co-trang-nay', /404/],
+];
+
+for (const [path, title] of PAGES) {
+  test(`trang ${path} mở được, không lỗi a11y nghiêm trọng`, async ({ page }) => {
+    await gotoApp(page, path);
+    await expect(page.locator('main h1').first()).toHaveText(title);
+    await page.waitForLoadState('networkidle');
+    await expectNoSeriousA11y(page, path);
+  });
+}
+
+test('đủ 11 phần của Unit mẫu đều mở được và không lỗi a11y nghiêm trọng', async ({ page }) => {
+  const parts = [
+    'goals',
+    'vocab',
+    'dialogue',
+    'grammar',
+    'pronunciation',
+    'practice',
+    'listening',
+    'speaking',
+    'writing',
+    'culture',
+    'summary',
+  ];
+  for (const part of parts) {
+    await gotoApp(page, `/unit/a1-01/${part}`);
+    await expect(page.locator('main h2').first()).toBeVisible();
+    await page.waitForLoadState('networkidle');
+    await expectNoSeriousA11y(page, part);
+  }
+});
+
+test('không có thanh cuộn ngang ở khổ hiện tại', async ({ page }) => {
+  for (const path of [
+    '/',
+    '/learn',
+    '/unit/a1-01/vocab',
+    '/unit/a1-01/summary',
+    '/reference',
+    '/settings',
+  ]) {
+    await gotoApp(page, path);
+    await page.waitForLoadState('networkidle');
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow, path).toBeLessThanOrEqual(1);
+  }
+});
+
+test('phóng chữ 200% không vỡ bố cục', async ({ page }) => {
+  await gotoApp(page, '/unit/a1-01/dialogue');
+  await page.evaluate(() => (document.documentElement.style.fontSize = '200%'));
+  await page.waitForTimeout(100);
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - window.innerWidth,
+  );
+  // Bảng rộng được cuộn trong khung riêng (.table-wrap), trang không được tràn ngang.
+  expect(overflow).toBeLessThanOrEqual(1);
+});

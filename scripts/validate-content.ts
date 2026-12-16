@@ -1,0 +1,336 @@
+/**
+ * npm run validate:content
+ *
+ * Kiểm tra toàn bộ nội dung học:
+ *  1. đúng schema (Zod);
+ *  2. id không trùng, liên kết (bài tập, điểm ngữ pháp, người nói, cặp thể) hợp lệ;
+ *  3. tiếng Nga có dấu trọng âm (trừ từ một âm tiết), có ё khi cần;
+ *  4. mọi từ đều có trong từ điển; từ ngoài cấp độ bị cảnh báo;
+ *  5. bài tập có đáp án hợp lệ (đúng số đáp án đúng, chỗ trống khớp, bẫy khác đáp án…);
+ *  6. bảng dạng từ trong từ điển khớp với pymorphy3;
+ *  7. mọi văn bản cần audio đều đã có file audio;
+ *  8. trạng thái duyệt (reviewed/reviewer) nhất quán.
+ *
+ * Thoát với mã 1 nếu có lỗi. `--strict` coi cảnh báo là lỗi.
+ */
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { LEVELS, type Exercise, type Level } from '../content/schema';
+import { normalizeAnswer } from '../src/lib/normalize';
+import { audioKey } from '../src/lib/hash';
+import {
+  countVowels,
+  lookupKey,
+  missingStress,
+  stressedVowelIndex,
+  tokenize,
+} from '../src/lib/russian';
+import {
+  NON_TEXT_KEYS,
+  ROOT,
+  collectAudio,
+  dictionaryItems,
+  loadContent,
+  unitExercises,
+  walkStrings,
+  type Issue,
+} from './lib/content';
+import { DictIndex, loadMorph } from './lib/dict';
+
+const strict = process.argv.includes('--strict');
+const c = loadContent();
+const issues: Issue[] = [...c.issues];
+const err = (file: string, path: string, message: string) =>
+  issues.push({ level: 'error', file, path, message });
+const warn = (file: string, path: string, message: string) =>
+  issues.push({ level: 'warning', file, path, message });
+
+const morph = loadMorph();
+if (!morph)
+  err('content/_generated/morph.json', '', 'Chưa có morph.json — chạy `npm run build:lemmas`.');
+const dict = new DictIndex(dictionaryItems(c));
+
+/* ---------- 2. id và liên kết ---------- */
+const globalIds = new Map<string, string>();
+const claim = (id: string, file: string, path: string) => {
+  const prev = globalIds.get(id);
+  if (prev) err(file, path, `id "${id}" bị trùng (đã dùng ở ${prev})`);
+  else globalIds.set(id, `${file}#${path}`);
+};
+const entryIds = new Set<string>();
+for (const it of dict.items) {
+  if (entryIds.has(it.entry.id)) err(it.file, it.path, `id mục từ "${it.entry.id}" bị trùng`);
+  entryIds.add(it.entry.id);
+}
+for (const it of dict.items)
+  if (it.entry.aspectPair && !entryIds.has(it.entry.aspectPair))
+    err(it.file, it.path, `aspectPair "${it.entry.aspectPair}" không tồn tại`);
+// Trùng nguyên văn (cả trọng âm) giữa hai mục.
+const exact = new Map<string, string>();
+for (const it of dict.items) {
+  const k = `${it.entry.ru.normalize('NFC')}|${it.entry.pos}`;
+  if (exact.has(k)) err(it.file, it.path, `"${it.entry.ru}" trùng với ${exact.get(k)}`);
+  else exact.set(k, `${it.file}#${it.path}`);
+}
+
+for (const { file, data: u } of c.units) {
+  claim(u.id, file, 'id');
+  for (const g of u.grammar) claim(g.id, file, `grammar.${g.id}`);
+  claim(u.pronunciation.id, file, 'pronunciation.id');
+  const exIds = new Set<string>();
+  for (const { ex, path } of unitExercises(u)) {
+    claim(ex.id, file, path);
+    exIds.add(ex.id);
+    if (!ex.id.startsWith(`${u.id}.`)) warn(file, path, `id bài tập nên bắt đầu bằng "${u.id}."`);
+  }
+  const practiceIds = new Set(u.practice.map((e) => e.id));
+  for (const id of u.pronunciation.exercises)
+    if (!practiceIds.has(id))
+      err(file, 'pronunciation.exercises', `"${id}" không có trong phần luyện tập`);
+  const grammarIds = new Set(u.grammar.map((g) => g.id));
+  for (const { ex, path } of unitExercises(u))
+    if (ex.grammarPoint && !grammarIds.has(ex.grammarPoint))
+      warn(file, path, `grammarPoint "${ex.grammarPoint}" không thuộc Unit này`);
+  const speakers = new Set(u.dialogue.speakers.map((s) => s.id));
+  u.dialogue.lines.forEach((l, i) => {
+    if (!speakers.has(l.speaker))
+      err(file, `dialogue.lines[${i}]`, `người nói "${l.speaker}" không tồn tại`);
+  });
+  const total = unitExercises(u).length;
+  if (u.practice.length < 15) err(file, 'practice', 'cần ít nhất 15 bài luyện tập');
+  if (total > 80) warn(file, '', `Unit có ${total} bài tập — có thể quá dài`);
+}
+if (c.demo)
+  for (const [i, ex] of c.demo.data.exercises.entries())
+    claim(ex.id, c.demo.file, `exercises[${i}]`);
+
+// Thứ tự Unit trong một cấp phải liên tục 1, 2, 3…
+for (const L of LEVELS) {
+  const orders = c.units.filter((u) => u.data.level === L).map((u) => u.data.order);
+  orders.forEach((o, i) => {
+    if (o !== i + 1) err(`content/${L}`, '', `thứ tự Unit không liên tục: ${orders.join(', ')}`);
+  });
+}
+
+/* ---------- 3 & 4. tiếng Nga: trọng âm, ё, từ điển, cấp độ ---------- */
+const reportedMissing = new Set<string>();
+/** Giới từ hai âm tiết luôn đọc lướt, không mang trọng âm riêng (обо мне́). */
+const UNSTRESSED_OK = new Set(['обо', 'ото', 'изо', 'подо', 'надо', 'передо', 'предо']);
+function checkRussian(obj: unknown, file: string, level: Level | null, base = '') {
+  walkStrings(obj, (s, path, key) => {
+    if (NON_TEXT_KEYS.has(key)) return;
+    const where = base ? `${base}.${path}` : path;
+    for (const t of tokenize(s)) {
+      if (!t.ru) continue;
+      const w = t.text;
+      const isAbbr = w.length > 1 && w === w.toUpperCase();
+      if (isAbbr) continue;
+      if (missingStress(w) && !UNSTRESSED_OK.has(w.toLowerCase()))
+        err(file, where, `thiếu dấu trọng âm: «${w}»`);
+      const k = lookupKey(w);
+      if (morph && !/[ёЁ]/.test(w) && morph.yo[k])
+        warn(file, where, `nên viết ё: «${w}» → «${morph.yo[k]}»`);
+      if (w.length === 1) continue; // chữ cái đơn lẻ khi nói về chữ viết
+      if (morph && !morph.tokens[k]) {
+        err(file, where, `morph.json chưa có «${w}» — chạy \`npm run build:lemmas\``);
+        continue;
+      }
+      const lvl = dict.lowestLevel(w, morph);
+      if (lvl === null) {
+        const id = `${file}|${k}`;
+        if (!reportedMissing.has(id)) {
+          reportedMissing.add(id);
+          err(file, where, `từ «${w}» chưa có trong từ điển (thêm vào Unit hoặc content/lexicon)`);
+        }
+      } else if (level && LEVELS.indexOf(lvl) > LEVELS.indexOf(level)) {
+        warn(
+          file,
+          where,
+          `từ «${w}» thuộc cấp ${lvl.toUpperCase()}, cao hơn cấp ${level.toUpperCase()} của bài`,
+        );
+      }
+    }
+  });
+}
+for (const u of c.units) checkRussian(u.data, u.file, u.data.level);
+for (const l of c.lexicons) checkRussian(l.data, l.file, l.data.level);
+for (const r of c.references) checkRussian(r.data, r.file, r.data.level);
+if (c.demo) checkRussian(c.demo.data, c.demo.file, null);
+for (const L of c.levels)
+  checkRussian({ exam: L.exam, canDo: L.canDo }, 'content/config/levels.json', null, L.id);
+
+/* ---------- 5. bài tập ---------- */
+function gapMarkers(text: string): number[] {
+  return [...text.matchAll(/\[\[(\d+)\]\]/g)].map((m) => Number(m[1]));
+}
+function checkExercise(ex: Exercise, file: string, path: string) {
+  const n = (s: string) => normalizeAnswer(s);
+  switch (ex.type) {
+    case 'mcq':
+    case 'listen-choose': {
+      const k = ex.options.filter((o) => o.correct).length;
+      const multiple = ex.type === 'mcq' && ex.multiple;
+      if (k === 0) err(file, path, 'trắc nghiệm không có đáp án đúng');
+      if (!multiple && k !== 1) err(file, path, `trắc nghiệm một đáp án nhưng có ${k} đáp án đúng`);
+      if (multiple && k < 2)
+        warn(file, path, 'trắc nghiệm nhiều đáp án nhưng chỉ có 1 đáp án đúng');
+      const texts = ex.options.map((o) => n(o.text));
+      if (new Set(texts).size !== texts.length) err(file, path, 'các lựa chọn bị trùng');
+      break;
+    }
+    case 'gap':
+    case 'inflect':
+    case 'aspect': {
+      const marks = gapMarkers(ex.text);
+      const expected = ex.gaps.map((_, i) => i);
+      if (marks.join(',') !== expected.join(','))
+        err(
+          file,
+          path,
+          `chỗ trống [[i]] (${marks.join(',')}) không khớp số gaps (${ex.gaps.length})`,
+        );
+      if (ex.type !== 'aspect')
+        ex.gaps.forEach((g, i) => {
+          if (g.options && !g.answers.some((a) => g.options!.some((o) => n(o) === n(a))))
+            err(file, `${path}.gaps[${i}]`, 'danh sách thả xuống không chứa đáp án đúng');
+          for (const t of g.traps)
+            if (g.answers.some((a) => n(a) === n(t.answer)))
+              err(file, `${path}.gaps[${i}]`, `bẫy «${t.answer}» trùng với đáp án đúng`);
+        });
+      break;
+    }
+    case 'translate':
+    case 'transform':
+      for (const t of ex.traps)
+        if (ex.answers.some((a) => n(a) === n(t.answer)))
+          err(file, path, `bẫy «${t.answer}» trùng với đáp án đúng`);
+      break;
+    case 'order-words': {
+      const words = ex.sentence.split(/\s+/);
+      if (words.length < 2) err(file, path, 'câu cần ít nhất 2 từ');
+      const sig = (s: string) => n(s).split(' ').sort().join(' ');
+      for (const a of ex.alternatives)
+        if (sig(a) !== sig(ex.sentence))
+          err(file, path, `trật tự thay thế «${a}» dùng từ khác câu gốc`);
+      break;
+    }
+    case 'order-paragraph':
+      if (ex.translation && ex.translation.length !== ex.items.length)
+        err(file, path, 'số câu dịch khác số câu');
+      break;
+    case 'stress':
+      ex.words.forEach((w, i) => {
+        if (stressedVowelIndex(w) === null)
+          err(file, `${path}.words[${i}]`, `không xác định được trọng âm của «${w}»`);
+        if (countVowels(w) < 2)
+          warn(file, `${path}.words[${i}]`, `«${w}» chỉ có một âm tiết — bài đánh trọng âm quá dễ`);
+      });
+      break;
+    case 'minimal-pair':
+      if (ex.pair[0].normalize('NFC') === ex.pair[1].normalize('NFC'))
+        err(file, path, 'hai từ trong cặp giống hệt nhau');
+      break;
+    case 'fix-error': {
+      const toks = ex.sentence.split(/\s+/);
+      const wrong = toks[ex.errorIndex];
+      if (wrong === undefined)
+        err(file, path, `errorIndex ${ex.errorIndex} vượt quá số từ (${toks.length})`);
+      else if (ex.corrections.some((x) => n(x) === n(wrong)))
+        err(file, path, 'từ sửa giống hệt từ sai');
+      break;
+    }
+    case 'match': {
+      const l = ex.pairs.map((p) => n(p.left));
+      const r = ex.pairs.map((p) => p.right.trim().toLowerCase());
+      if (new Set(l).size !== l.length || new Set(r).size !== r.length)
+        err(file, path, 'cặp nối bị trùng');
+      break;
+    }
+    case 'reading-tf':
+    case 'dictation':
+    case 'writing':
+      break;
+  }
+}
+for (const u of c.units)
+  for (const { ex, path } of unitExercises(u.data)) checkExercise(ex, u.file, path);
+if (c.demo)
+  c.demo.data.exercises.forEach((ex, i) => checkExercise(ex, c.demo!.file, `exercises[${i}]`));
+
+/* ---------- 6. bảng dạng từ ---------- */
+if (morph)
+  for (const it of dict.items) {
+    if (!it.entry.forms) continue;
+    const fc = morph.formChecks[it.entry.id];
+    if (!fc) {
+      err(
+        it.file,
+        it.path,
+        `chưa kiểm tra dạng từ của «${it.entry.ru}» — chạy \`npm run build:lemmas\``,
+      );
+      continue;
+    }
+    if (!fc.known) {
+      warn(
+        it.file,
+        it.path,
+        `pymorphy3 không biết «${it.entry.ru}» — cần người duyệt kiểm tra bảng dạng`,
+      );
+      continue;
+    }
+    for (const [field, r] of Object.entries(fc.forms)) {
+      if (r.ok === false)
+        err(it.file, `${it.path}.forms.${field}`, `«${r.given}» khác pymorphy3 («${r.pymorphy}»)`);
+      else if (r.ok === null)
+        warn(it.file, `${it.path}.forms.${field}`, `pymorphy3 không sinh được dạng ${field}`);
+    }
+  }
+
+/* ---------- 7. audio ---------- */
+let audioMissing = 0;
+const audioItems = collectAudio(c);
+for (const a of audioItems) {
+  const f = join(ROOT, 'public', 'audio', a.bucket, `${audioKey(a.voice, a.text)}.mp3`);
+  if (!existsSync(f)) {
+    audioMissing++;
+    if (audioMissing <= 10)
+      err(a.source, '', `thiếu audio cho «${a.text}» (${a.voice}) — chạy \`npm run build:audio\``);
+  }
+}
+if (audioMissing > 10)
+  err('public/audio', '', `… và ${audioMissing - 10} đoạn audio khác còn thiếu`);
+
+/* ---------- 8. trạng thái duyệt ---------- */
+let unreviewed = 0;
+let reviewedCount = 0;
+function checkReview(obj: unknown, file: string, path = '') {
+  if (Array.isArray(obj)) obj.forEach((x, i) => checkReview(x, file, `${path}[${i}]`));
+  else if (obj && typeof obj === 'object') {
+    const o = obj as Record<string, unknown>;
+    if ('reviewed' in o) {
+      if (o.reviewed === true) {
+        reviewedCount++;
+        if (!o.reviewer) err(file, path, 'reviewed: true nhưng thiếu reviewer');
+      } else unreviewed++;
+    }
+    for (const [k, v] of Object.entries(o)) checkReview(v, file, path ? `${path}.${k}` : k);
+  }
+}
+for (const u of c.units) checkReview(u.data, u.file);
+for (const l of c.lexicons) checkReview(l.data, l.file);
+for (const r of c.references) checkReview(r.data, r.file);
+if (c.demo) checkReview(c.demo.data, c.demo.file);
+
+/* ---------- Báo cáo ---------- */
+const errors = issues.filter((i) => i.level === 'error');
+const warnings = issues.filter((i) => i.level === 'warning');
+for (const i of issues)
+  console.log(
+    `${i.level === 'error' ? '✗ LỖI' : '⚠ CẢNH BÁO'}  ${i.file}${i.path ? ` › ${i.path}` : ''}: ${i.message}`,
+  );
+console.log(
+  `\nUnit: ${c.units.length} · mục từ điển: ${dict.items.length} · đoạn audio: ${audioItems.length} · ` +
+    `đơn vị nội dung chờ duyệt: ${unreviewed}, đã duyệt: ${reviewedCount}`,
+);
+console.log(`Kết quả: ${errors.length} lỗi, ${warnings.length} cảnh báo.`);
+if (errors.length || (strict && warnings.length)) process.exit(1);

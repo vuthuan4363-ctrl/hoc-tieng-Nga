@@ -1,0 +1,2250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "$ref": "#/$defs/__schema0"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "a0",
+        "a1",
+        "a2",
+        "b1",
+        "b2",
+        "c1",
+        "c2"
+      ]
+    },
+    "order": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "titleRu": {
+      "$ref": "#/$defs/__schema1"
+    },
+    "titleVi": {
+      "$ref": "#/$defs/__schema2"
+    },
+    "minutes": {
+      "type": "integer",
+      "minimum": 15,
+      "maximum": 90
+    },
+    "topics": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema3"
+      }
+    },
+    "goals": {
+      "minItems": 3,
+      "maxItems": 5,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema4"
+      }
+    },
+    "vocab": {
+      "minItems": 10,
+      "maxItems": 25,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema5"
+      }
+    },
+    "dialogue": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "situation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "speakers": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema11"
+          }
+        },
+        "lines": {
+          "minItems": 4,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema12"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "title",
+        "situation",
+        "speakers",
+        "lines",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "grammar": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema13"
+      }
+    },
+    "pronunciation": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "id": {
+          "$ref": "#/$defs/__schema0"
+        },
+        "blocks": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema14"
+          }
+        },
+        "drill": {
+          "minItems": 3,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema19"
+          }
+        },
+        "exercises": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema0"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "title",
+        "id",
+        "blocks",
+        "drill",
+        "exercises",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "practice": {
+      "minItems": 15,
+      "maxItems": 40,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema21"
+      }
+    },
+    "listening": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audio": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema27"
+          }
+        },
+        "translation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exercises": {
+          "minItems": 2,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema21"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "title",
+        "intro",
+        "audio",
+        "translation",
+        "exercises",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "speaking": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lines": {
+          "minItems": 3,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema44"
+          }
+        },
+        "tasks": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema45"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "title",
+        "intro",
+        "lines",
+        "tasks",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "writing": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exercises": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema21"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "title",
+        "exercises",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "culture": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "blocks": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema14"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "title",
+        "blocks",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "table": {
+          "type": "object",
+          "properties": {
+            "head": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "rows": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema46"
+              }
+            }
+          },
+          "required": [
+            "head",
+            "rows"
+          ],
+          "additionalProperties": false
+        },
+        "passPercent": {
+          "default": 80,
+          "type": "integer",
+          "minimum": 50,
+          "maximum": 100
+        },
+        "test": {
+          "minItems": 8,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema21"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "title",
+        "table",
+        "test",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "reviewed": {
+      "$ref": "#/$defs/__schema8"
+    },
+    "reviewer": {
+      "$ref": "#/$defs/__schema9"
+    },
+    "reviewNote": {
+      "$ref": "#/$defs/__schema10"
+    }
+  },
+  "required": [
+    "id",
+    "level",
+    "order",
+    "titleRu",
+    "titleVi",
+    "minutes",
+    "topics",
+    "goals",
+    "vocab",
+    "dialogue",
+    "grammar",
+    "pronunciation",
+    "practice",
+    "listening",
+    "speaking",
+    "writing",
+    "culture",
+    "summary",
+    "reviewed",
+    "reviewer"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "__schema0": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "__schema1": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema2": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema3": {
+      "type": "string"
+    },
+    "__schema4": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema5": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/__schema0"
+        },
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "ipa": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vi": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema2"
+          }
+        },
+        "pos": {
+          "type": "string",
+          "enum": [
+            "noun",
+            "verb",
+            "adj",
+            "adv",
+            "pron",
+            "num",
+            "prep",
+            "conj",
+            "part",
+            "interj",
+            "phrase",
+            "name",
+            "pred"
+          ]
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "m",
+            "f",
+            "n",
+            "pl"
+          ]
+        },
+        "animate": {
+          "type": "boolean"
+        },
+        "aspect": {
+          "type": "string",
+          "enum": [
+            "ipf",
+            "pf"
+          ]
+        },
+        "aspectPair": {
+          "$ref": "#/$defs/__schema0"
+        },
+        "forms": {
+          "type": "object",
+          "properties": {
+            "genSg": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "nomPl": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "genPl": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "pres1sg": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "pres2sg": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "pres3pl": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "pastM": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "pastF": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "pastPl": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "fem": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "neut": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "plural": {
+              "$ref": "#/$defs/__schema1"
+            }
+          },
+          "additionalProperties": false
+        },
+        "note": {
+          "type": "string"
+        },
+        "viNote": {
+          "type": "string"
+        },
+        "examples": {
+          "default": [],
+          "maxItems": 3,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema6"
+          }
+        },
+        "voice": {
+          "$ref": "#/$defs/__schema7"
+        },
+        "tags": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "id",
+        "ru",
+        "ipa",
+        "vi",
+        "pos",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "__schema6": {
+      "type": "object",
+      "properties": {
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "vi": {
+          "$ref": "#/$defs/__schema2"
+        },
+        "literal": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ru",
+        "vi"
+      ]
+    },
+    "__schema7": {
+      "type": "string",
+      "enum": [
+        "denis",
+        "dmitri"
+      ]
+    },
+    "__schema8": {
+      "type": "boolean"
+    },
+    "__schema9": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "__schema10": {
+      "type": "string"
+    },
+    "__schema11": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/__schema0"
+        },
+        "name": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voice": {
+          "$ref": "#/$defs/__schema7"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "role",
+        "voice"
+      ],
+      "additionalProperties": false
+    },
+    "__schema12": {
+      "type": "object",
+      "properties": {
+        "speaker": {
+          "$ref": "#/$defs/__schema0"
+        },
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "vi": {
+          "$ref": "#/$defs/__schema2"
+        },
+        "literal": {
+          "type": "string"
+        },
+        "sceneNote": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "speaker",
+        "ru",
+        "vi"
+      ],
+      "additionalProperties": false
+    },
+    "__schema13": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "id": {
+          "$ref": "#/$defs/__schema0"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "blocks": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema14"
+          }
+        },
+        "compareVi": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema18"
+          }
+        },
+        "reviewed": {
+          "$ref": "#/$defs/__schema8"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/__schema9"
+        },
+        "reviewNote": {
+          "$ref": "#/$defs/__schema10"
+        }
+      },
+      "required": [
+        "title",
+        "id",
+        "summary",
+        "blocks",
+        "compareVi",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "__schema14": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "const": "p"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "const": "h"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "const": "table"
+            },
+            "caption": {
+              "type": "string",
+              "minLength": 1
+            },
+            "head": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "rows": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema15"
+              }
+            }
+          },
+          "required": [
+            "kind",
+            "caption",
+            "head",
+            "rows"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "const": "examples"
+            },
+            "items": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema6"
+              }
+            }
+          },
+          "required": [
+            "kind",
+            "items"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "const": "note"
+            },
+            "tone": {
+              "type": "string",
+              "enum": [
+                "info",
+                "warn",
+                "vi"
+              ]
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "kind",
+            "tone",
+            "title",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "const": "list"
+            },
+            "items": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema16"
+              }
+            }
+          },
+          "required": [
+            "kind",
+            "items"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "const": "diagram"
+            },
+            "caption": {
+              "type": "string",
+              "minLength": 1
+            },
+            "steps": {
+              "minItems": 2,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema17"
+              }
+            }
+          },
+          "required": [
+            "kind",
+            "caption",
+            "steps"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "__schema15": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "__schema16": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema17": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema18": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema19": {
+      "type": "object",
+      "properties": {
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "voice": {
+          "$ref": "#/$defs/__schema20"
+        },
+        "vi": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ru"
+      ],
+      "additionalProperties": false
+    },
+    "__schema20": {
+      "$ref": "#/$defs/__schema7"
+    },
+    "__schema21": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "mcq"
+            },
+            "prompt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "audio": {
+              "$ref": "#/$defs/__schema27"
+            },
+            "multiple": {
+              "default": false,
+              "type": "boolean"
+            },
+            "options": {
+              "minItems": 2,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema28"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "prompt",
+            "options"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "gap"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "translation": {
+              "type": "string"
+            },
+            "gaps": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema29"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "text",
+            "gaps"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "inflect"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "translation": {
+              "type": "string"
+            },
+            "gaps": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema38"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "text",
+            "gaps"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "match"
+            },
+            "pairs": {
+              "minItems": 3,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema39"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "pairs"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "order-words"
+            },
+            "sentence": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "alternatives": {
+              "default": [],
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema1"
+              }
+            },
+            "translation": {
+              "$ref": "#/$defs/__schema2"
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "sentence",
+            "translation"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "order-paragraph"
+            },
+            "items": {
+              "minItems": 3,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema1"
+              }
+            },
+            "translation": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema2"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "items"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "dictation"
+            },
+            "audio": {
+              "$ref": "#/$defs/__schema27"
+            },
+            "answers": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema40"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "audio",
+            "answers"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "listen-choose"
+            },
+            "audio": {
+              "$ref": "#/$defs/__schema27"
+            },
+            "prompt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "options": {
+              "minItems": 2,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema28"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "audio",
+            "prompt",
+            "options"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "stress"
+            },
+            "words": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema1"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "words"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "minimal-pair"
+            },
+            "pair": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "$ref": "#/$defs/__schema1"
+                },
+                {
+                  "$ref": "#/$defs/__schema1"
+                }
+              ],
+              "items": false,
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "play": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "const": 0
+                },
+                {
+                  "type": "number",
+                  "const": 1
+                }
+              ]
+            },
+            "explainPair": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "pair",
+            "play",
+            "explainPair"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "translate"
+            },
+            "prompt": {
+              "$ref": "#/$defs/__schema2"
+            },
+            "answers": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema1"
+              }
+            },
+            "traps": {
+              "default": [],
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema34"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "prompt",
+            "answers"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "fix-error"
+            },
+            "sentence": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "errorIndex": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "corrections": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema1"
+              }
+            },
+            "translation": {
+              "$ref": "#/$defs/__schema2"
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "sentence",
+            "errorIndex",
+            "corrections",
+            "translation"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "aspect"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "translation": {
+              "type": "string"
+            },
+            "gaps": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema41"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "text",
+            "gaps"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "transform"
+            },
+            "source": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "task": {
+              "type": "string",
+              "minLength": 1
+            },
+            "answers": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema1"
+              }
+            },
+            "traps": {
+              "default": [],
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema34"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "source",
+            "task",
+            "answers"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "reading-tf"
+            },
+            "text": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "translation": {
+              "type": "string"
+            },
+            "statements": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema42"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "text",
+            "statements"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "instruction": {
+              "$ref": "#/$defs/__schema22"
+            },
+            "skill": {
+              "$ref": "#/$defs/__schema23"
+            },
+            "grammarPoint": {
+              "$ref": "#/$defs/__schema24"
+            },
+            "explain": {
+              "$ref": "#/$defs/__schema25"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema26"
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            },
+            "type": {
+              "type": "string",
+              "const": "writing"
+            },
+            "prompt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sample": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "sampleTranslation": {
+              "$ref": "#/$defs/__schema2"
+            },
+            "criteria": {
+              "minItems": 2,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema43"
+              }
+            },
+            "minWords": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "id",
+            "instruction",
+            "skill",
+            "reviewed",
+            "reviewer",
+            "type",
+            "prompt",
+            "sample",
+            "sampleTranslation",
+            "criteria"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "__schema22": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema23": {
+      "type": "string",
+      "enum": [
+        "vocab",
+        "grammar",
+        "pronunciation",
+        "listening",
+        "reading",
+        "writing",
+        "speaking"
+      ]
+    },
+    "__schema24": {
+      "type": "string"
+    },
+    "__schema25": {
+      "type": "string"
+    },
+    "__schema26": {
+      "default": 1,
+      "anyOf": [
+        {
+          "type": "number",
+          "const": 1
+        },
+        {
+          "type": "number",
+          "const": 2
+        },
+        {
+          "type": "number",
+          "const": 3
+        }
+      ]
+    },
+    "__schema27": {
+      "type": "object",
+      "properties": {
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "voice": {
+          "$ref": "#/$defs/__schema20"
+        }
+      },
+      "required": [
+        "ru"
+      ],
+      "additionalProperties": false
+    },
+    "__schema28": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "correct": {
+          "type": "boolean"
+        },
+        "explain": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "text",
+        "correct",
+        "explain"
+      ],
+      "additionalProperties": false
+    },
+    "__schema29": {
+      "type": "object",
+      "properties": {
+        "answers": {
+          "$ref": "#/$defs/__schema30"
+        },
+        "options": {
+          "$ref": "#/$defs/__schema32"
+        },
+        "traps": {
+          "$ref": "#/$defs/__schema33"
+        },
+        "hint": {
+          "$ref": "#/$defs/__schema35"
+        },
+        "base": {
+          "$ref": "#/$defs/__schema36"
+        },
+        "form": {
+          "$ref": "#/$defs/__schema37"
+        }
+      },
+      "required": [
+        "answers"
+      ],
+      "additionalProperties": false
+    },
+    "__schema30": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema31"
+      }
+    },
+    "__schema31": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema32": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "__schema33": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema34"
+      }
+    },
+    "__schema34": {
+      "type": "object",
+      "properties": {
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "explain": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "answer",
+        "explain"
+      ],
+      "additionalProperties": false
+    },
+    "__schema35": {
+      "type": "string"
+    },
+    "__schema36": {
+      "type": "string"
+    },
+    "__schema37": {
+      "type": "string"
+    },
+    "__schema38": {
+      "type": "object",
+      "properties": {
+        "answers": {
+          "$ref": "#/$defs/__schema30"
+        },
+        "options": {
+          "$ref": "#/$defs/__schema32"
+        },
+        "traps": {
+          "$ref": "#/$defs/__schema33"
+        },
+        "hint": {
+          "$ref": "#/$defs/__schema35"
+        },
+        "base": {
+          "$ref": "#/$defs/__schema36"
+        },
+        "form": {
+          "$ref": "#/$defs/__schema37"
+        }
+      },
+      "required": [
+        "answers",
+        "base",
+        "form"
+      ],
+      "additionalProperties": false
+    },
+    "__schema39": {
+      "type": "object",
+      "properties": {
+        "left": {
+          "type": "string",
+          "minLength": 1
+        },
+        "right": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "left",
+        "right"
+      ],
+      "additionalProperties": false
+    },
+    "__schema40": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema41": {
+      "type": "object",
+      "properties": {
+        "ipf": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "pf": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "answer": {
+          "type": "string",
+          "enum": [
+            "ipf",
+            "pf"
+          ]
+        },
+        "explainIpf": {
+          "type": "string",
+          "minLength": 1
+        },
+        "explainPf": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ipf",
+        "pf",
+        "answer",
+        "explainIpf",
+        "explainPf"
+      ],
+      "additionalProperties": false
+    },
+    "__schema42": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "answer": {
+          "type": "string",
+          "enum": [
+            "true",
+            "false",
+            "ni"
+          ]
+        },
+        "explain": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "text",
+        "answer",
+        "explain"
+      ],
+      "additionalProperties": false
+    },
+    "__schema43": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema44": {
+      "type": "object",
+      "properties": {
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "voice": {
+          "$ref": "#/$defs/__schema20"
+        },
+        "vi": {
+          "$ref": "#/$defs/__schema2"
+        }
+      },
+      "required": [
+        "ru",
+        "vi"
+      ],
+      "additionalProperties": false
+    },
+    "__schema45": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema46": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+/**
+ * npm run build:audio
+ * Sinh audio còn thiếu cho mọi văn bản tiếng Nga trong nội dung (xem collectAudio).
+ * File: public/audio/<cấp>/<hash>.mp3 — hash = audioKey(giọng, văn bản có trọng âm).
+ * `--prune` xoá file audio không còn được dùng.
+ */
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, relative } from 'node:path';
+import { audioKey } from '../src/lib/hash';
+import { CONTENT, ROOT, collectAudio, loadContent } from './lib/content';
+
+interface Override {
+  match: string;
+  say: string;
+}
+const overrides = (
+  JSON.parse(readFileSync(join(CONTENT, 'audio', 'overrides.json'), 'utf8')) as {
+    replacements: Override[];
+  }
+).replacements;
+
+function sayText(text: string): string {
+  let s = text.normalize('NFC');
+  for (const o of overrides) {
+    const re = new RegExp(o.match.normalize('NFC').replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    s = s.replace(re, (m) =>
+      m[0] === m[0]!.toUpperCase() ? o.say[0]!.toUpperCase() + o.say.slice(1) : o.say,
+    );
+  }
+  return s;
+}
+
+const c = loadContent();
+if (c.issues.length) {
+  console.error('Nội dung chưa hợp lệ — chạy npm run validate:content trước.');
+  process.exit(1);
+}
+const items = collectAudio(c);
+const AUDIO = join(ROOT, 'public', 'audio');
+const wanted = new Set<string>();
+const jobs: { voice: string; text: string; say: string; out: string }[] = [];
+for (const it of items) {
+  const out = join(AUDIO, it.bucket, `${audioKey(it.voice, it.text)}.mp3`);
+  wanted.add(out);
+  if (!existsSync(out))
+    jobs.push({ voice: it.voice, text: it.text, say: sayText(it.text), out: relative(ROOT, out) });
+}
+console.log(`${items.length} đoạn audio, cần sinh mới ${jobs.length}.`);
+if (jobs.length) {
+  const dir = mkdtempSync(join(tmpdir(), 'htn-audio-'));
+  const jobsFile = join(dir, 'jobs.json');
+  writeFileSync(jobsFile, JSON.stringify(jobs));
+  const py = existsSync(join(ROOT, '.venv', 'bin', 'python'))
+    ? join(ROOT, '.venv', 'bin', 'python')
+    : 'python3';
+  execFileSync(py, [join(ROOT, 'scripts', 'tts_piper.py'), jobsFile], { stdio: 'inherit' });
+  rmSync(dir, { recursive: true });
+}
+if (process.argv.includes('--prune') && existsSync(AUDIO)) {
+  let n = 0;
+  for (const bucket of readdirSync(AUDIO))
+    for (const f of readdirSync(join(AUDIO, bucket))) {
+      const p = join(AUDIO, bucket, f);
+      if (f.endsWith('.mp3') && !wanted.has(p)) {
+        rmSync(p);
+        n++;
+      }
+    }
+  console.log(`Đã xoá ${n} file audio không dùng.`);
+}
