@@ -1,0 +1,1615 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a0-04",
+  "level": "a0",
+  "order": 4,
+  "titleRu": "Щи и борщ",
+  "titleVi": "ш ж щ ч ц, р rung, л/[ль], ъ và ь",
+  "minutes": 45,
+  "topics": ["food", "family"],
+  "goals": [
+    "Đọc đúng năm phụ âm ш, ж, щ, ч, ц và biết chữ nào luôn cứng, chữ nào luôn mềm.",
+    "Áp dụng quy tắc chính tả sau ж, ш, ч, щ, ц (viết и sau ж, ш; viết а, у sau ч, щ).",
+    "Tập phát âm р rung, phân biệt л cứng và [ль] mềm.",
+    "Hiểu tác dụng của dấu mềm ь và dấu cứng ъ."
+  ],
+  "vocab": [
+    {
+      "id": "shkola",
+      "ru": "шко́ла",
+      "ipa": "ˈʂkolə",
+      "vi": ["trường học (phổ thông)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "шко́лы",
+        "nomPl": "шко́лы"
+      },
+      "viNote": "Cụm шк- đọc liền; ш là [s] uốn lưỡi, môi hơi tròn, giống «s» giọng Bắc Trung Bộ.",
+      "examples": [
+        {
+          "ru": "Вот шко́ла.",
+          "vi": "Trường học đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shapka",
+      "ru": "ша́пка",
+      "ipa": "ˈʂapkə",
+      "vi": ["mũ (mũ len, mũ lông)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ша́пки",
+        "nomPl": "ша́пки"
+      },
+      "examples": [
+        {
+          "ru": "Э́то ша́пка.",
+          "vi": "Đây là cái mũ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhuk",
+      "ru": "жук",
+      "ipa": "ʐuk",
+      "vi": ["con bọ cánh cứng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "жука́",
+        "nomPl": "жуки́"
+      },
+      "examples": [
+        {
+          "ru": "Там жук.",
+          "vi": "Ở kia có con bọ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhurnal",
+      "ru": "журна́л",
+      "ipa": "ʐʊrˈnal",
+      "vi": ["tạp chí"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "журна́ла",
+        "nomPl": "журна́лы"
+      },
+      "examples": [
+        {
+          "ru": "Вот журна́л и газе́та.",
+          "vi": "Tạp chí và tờ báo đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shchi",
+      "ru": "щи",
+      "ipa": "ɕːi",
+      "vi": ["món canh bắp cải (щи)"],
+      "pos": "noun",
+      "gender": "pl",
+      "note": "Danh từ chỉ dùng ở số nhiều.",
+      "viNote": "щ đọc như [ш] mềm và dài: [щщи]. Không đọc thành «sơ-chi».",
+      "examples": [
+        {
+          "ru": "Вот щи.",
+          "vi": "Canh bắp cải đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "borshch",
+      "ru": "борщ",
+      "ipa": "borɕː",
+      "vi": ["món súp củ dền (borsch)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "борща́",
+        "nomPl": "борщи́"
+      },
+      "examples": [
+        {
+          "ru": "Тут борщ.",
+          "vi": "Ở đây có súp borsch."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chaj",
+      "ru": "чай",
+      "ipa": "tɕaj",
+      "vi": ["trà, chè"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ча́я",
+        "nomPl": "чаи́"
+      },
+      "viNote": "ч luôn mềm, gần như «ch» tiếng Việt nhưng đầu lưỡi chạm lợi và nâng lưỡi nhiều hơn.",
+      "examples": [
+        {
+          "ru": "Вот чай.",
+          "vi": "Trà đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chashka",
+      "ru": "ча́шка",
+      "ipa": "ˈtɕaʂkə",
+      "vi": ["cái chén, cái tách"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ча́шки",
+        "nomPl": "ча́шки"
+      },
+      "examples": [
+        {
+          "ru": "Вот ча́шка и чай.",
+          "vi": "Cái tách và trà đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chas",
+      "ru": "час",
+      "ipa": "tɕas",
+      "vi": ["giờ, tiếng đồng hồ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ча́са",
+        "nomPl": "часы́"
+      },
+      "examples": [
+        {
+          "ru": "Вот час.",
+          "vi": "Một tiếng đồng hồ đây (trên đồng hồ cát)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "noch",
+      "ru": "ночь",
+      "ipa": "notɕ",
+      "vi": ["ban đêm, đêm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "но́чи",
+        "nomPl": "но́чи"
+      },
+      "note": "Danh từ giống cái tận cùng bằng -ь.",
+      "examples": [
+        {
+          "ru": "Там ночь и снег.",
+          "vi": "Ở kia là đêm và tuyết."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doch",
+      "ru": "дочь",
+      "ipa": "dotɕ",
+      "vi": ["con gái"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "до́чери",
+        "nomPl": "до́чери"
+      },
+      "examples": [
+        {
+          "ru": "Э́то дочь.",
+          "vi": "Đây là con gái (tôi)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "cirk",
+      "ru": "цирк",
+      "ipa": "tsɨrk",
+      "vi": ["rạp xiếc"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ци́рка",
+        "nomPl": "ци́рки"
+      },
+      "viNote": "ц luôn cứng: и sau ц đọc như [ы] — [цырк].",
+      "examples": [
+        {
+          "ru": "Там цирк.",
+          "vi": "Ở kia có rạp xiếc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ulica",
+      "ru": "у́лица",
+      "ipa": "ˈulʲɪtsə",
+      "vi": ["đường phố, phố"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "у́лицы",
+        "nomPl": "у́лицы"
+      },
+      "examples": [
+        {
+          "ru": "Э́то у́лица.",
+          "vi": "Đây là đường phố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ruka",
+      "ru": "рука́",
+      "ipa": "rʊˈka",
+      "vi": ["bàn tay, cánh tay"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "руки́",
+        "nomPl": "ру́ки"
+      },
+      "note": "Trọng âm thay đổi: рука́ — ру́ки (số nhiều).",
+      "examples": [
+        {
+          "ru": "Вот рука́.",
+          "vi": "Bàn tay đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "reka",
+      "ru": "река́",
+      "ipa": "rʲɪˈka",
+      "vi": ["dòng sông"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "реки́",
+        "nomPl": "ре́ки"
+      },
+      "examples": [
+        {
+          "ru": "Там река́.",
+          "vi": "Ở kia có dòng sông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lampa",
+      "ru": "ла́мпа",
+      "ipa": "ˈlampə",
+      "vi": ["cái đèn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ла́мпы",
+        "nomPl": "ла́мпы"
+      },
+      "examples": [
+        {
+          "ru": "Тут ла́мпа.",
+          "vi": "Ở đây có cái đèn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sol",
+      "ru": "соль",
+      "ipa": "solʲ",
+      "vi": ["muối"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "со́ли"
+      },
+      "viNote": "[ль] cuối từ: lưỡi áp lên vòm miệng, như có «i» rất nhẹ ở cuối.",
+      "examples": [
+        {
+          "ru": "Вот соль.",
+          "vi": "Muối đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "den",
+      "ru": "день",
+      "ipa": "dʲenʲ",
+      "vi": ["ngày, ban ngày"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "дня",
+        "nomPl": "дни"
+      },
+      "examples": [
+        {
+          "ru": "Э́то день, а э́то ночь.",
+          "vi": "Đây là ban ngày, còn đây là ban đêm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mat",
+      "ru": "мать",
+      "ipa": "matʲ",
+      "vi": ["mẹ (trang trọng)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ма́тери",
+        "nomPl": "ма́тери"
+      },
+      "note": "Trong giao tiếp hằng ngày người Nga thường nói ма́ма; мать dùng trong văn viết, giấy tờ.",
+      "examples": [
+        {
+          "ru": "Э́то мать и дочь.",
+          "vi": "Đây là mẹ và con gái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ugol",
+      "ru": "у́гол",
+      "ipa": "ˈuɡəl",
+      "vi": ["góc"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "угла́",
+        "nomPl": "углы́"
+      },
+      "examples": [
+        {
+          "ru": "Там у́гол.",
+          "vi": "Ở kia là góc (phố, phòng)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ugol-coal",
+      "ru": "у́голь",
+      "ipa": "ˈuɡəlʲ",
+      "vi": ["than (đá)"],
+      "pos": "noun",
+      "gender": "m",
+      "viNote": "у́гол và у́голь chỉ khác nhau ở л cứng và [ль] mềm.",
+      "examples": [
+        {
+          "ru": "Вот у́голь.",
+          "vi": "Than đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podjezd",
+      "ru": "подъе́зд",
+      "ipa": "pɐdˈjest",
+      "vi": ["lối vào chung cư, cầu thang chung"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "подъе́зда",
+        "nomPl": "подъе́зды"
+      },
+      "viNote": "ъ tách д và е: đọc [пад-йе́ст], không đọc д mềm.",
+      "examples": [
+        {
+          "ru": "Вот подъе́зд.",
+          "vi": "Lối vào toà nhà đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "semja",
+      "ru": "семья́",
+      "ipa": "sʲɪˈmʲja",
+      "vi": ["gia đình"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": false,
+      "forms": {
+        "genSg": "семьи́",
+        "nomPl": "се́мьи",
+        "genPl": "семе́й"
+      },
+      "examples": [
+        {
+          "ru": "Э́то семья́: ма́ма, па́па и сын.",
+          "vi": "Đây là gia đình: mẹ, bố và con trai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "viNote": "Dấu mềm ь đứng trước я tách hai âm: [сим-йа́]. Đọc м mềm, rồi [j] rõ ràng, không đọc thành «xê-mi-a»."
+    },
+    {
+      "id": "mashina",
+      "ru": "маши́на",
+      "ipa": "mɐˈʂɨnə",
+      "vi": ["xe ô tô; cái máy"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "маши́ны",
+        "nomPl": "маши́ны"
+      },
+      "viNote": "[ши] viết и nhưng đọc [ы] vì ш luôn cứng: [машы́на].",
+      "examples": [
+        {
+          "ru": "Вот маши́на.",
+          "vi": "Xe ô tô đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Bữa tối",
+    "situation": "Buổi tối, con trai giúp bố dọn bữa tối.",
+    "speakers": [
+      {
+        "id": "papa",
+        "name": "Па́па",
+        "role": "người bố",
+        "voice": "dmitri"
+      },
+      {
+        "id": "syn",
+        "name": "Сын",
+        "role": "cậu con trai",
+        "voice": "denis"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "syn",
+        "ru": "Па́па, э́то борщ?",
+        "vi": "Bố ơi, đây là súp borsch ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Нет, э́то щи. Борщ там.",
+        "vi": "Không, đây là canh bắp cải. Borsch ở kia."
+      },
+      {
+        "speaker": "syn",
+        "ru": "А соль? Где соль?",
+        "vi": "Còn muối? Muối đâu ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Вот соль. И хлеб тут.",
+        "vi": "Muối đây. Bánh mì cũng ở đây."
+      },
+      {
+        "speaker": "syn",
+        "ru": "А чай? Ча́шка тут?",
+        "vi": "Còn trà? Tách ở đây chưa ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Да, вот ча́шка и чай. А ма́ма? Ма́ма до́ма?",
+        "vi": "Rồi, tách và trà đây. Còn mẹ? Mẹ về chưa?"
+      },
+      {
+        "speaker": "syn",
+        "ru": "Да, вот маши́на! Ма́ма тут.",
+        "vi": "Rồi ạ, xe ô tô kìa! Mẹ về rồi."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Năm phụ âm ш, ж, щ, ч, ц và quy tắc chính tả",
+      "id": "a0-04.g.hushing",
+      "summary": "ш, ж, ц luôn đọc cứng; ч, щ luôn đọc mềm. Vì vậy có quy tắc chính tả riêng: sau ж, ш viết и nhưng đọc [жы], [шы].",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Năm phụ âm đặc biệt",
+          "head": ["Chữ", "Âm", "Luôn", "Ví dụ"],
+          "rows": [
+            ["ш", "[ʂ] s uốn lưỡi", "cứng", "шко́ла, ша́пка"],
+            ["ж", "[ʐ] gi uốn lưỡi, rung", "cứng", "жук, журна́л"],
+            ["ц", "[ts] t + s liền", "cứng", "цирк, у́лица"],
+            ["ч", "[tɕ] ch mềm", "mềm", "чай, ночь"],
+            ["щ", "[ɕː] s mềm, dài", "mềm", "щи, борщ"]
+          ]
+        },
+        {
+          "kind": "h",
+          "text": "Quy tắc chính tả"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Sau ж, ш viết и, không viết ы — nhưng đọc [ы]: маши́на [машы́на].",
+            "Sau ч, щ viết а, у — không viết я, ю: чай, ча́шка, щи.",
+            "Sau ц thường viết и nhưng đọc [ы]: цирк [цырк]."
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Ш và Щ không phải «s» và «x»",
+          "text": "Tiếng Việt miền Bắc không phân biệt s/x; tiếng Nga có hai âm khác nhau: ш (cứng, lưỡi uốn, môi tròn) và щ (mềm, dài, lưỡi áp phẳng). Từ щи đọc như «ssi» kéo dài và mềm."
+        }
+      ],
+      "compareVi": [
+        "ч gần với «ch» tiếng Việt, nhưng mềm hơn và bật hơi nhẹ.",
+        "ш, ж giống «s», «r» của người miền Trung khi uốn lưỡi; người Bắc cần chú ý uốn lưỡi.",
+        "ц không có trong tiếng Việt: đọc t và s liền một lúc, như «ts» trong từ tiếng Anh cats."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Р rung, Л và ЛЬ, dấu mềm ь và dấu cứng ъ",
+      "id": "a0-04.g.r-l-signs",
+      "summary": "р là âm rung đầu lưỡi; л cứng khác [ль] mềm; ь làm phụ âm trước nó mềm, ъ tách phụ âm với nguyên âm mềm phía sau.",
+      "blocks": [
+        {
+          "kind": "h",
+          "text": "Р rung"
+        },
+        {
+          "kind": "p",
+          "text": "Đầu lưỡi chạm nhẹ vào lợi trên rồi rung 2–3 lần nhờ luồng hơi. Mẹo: đọc nhanh «đ-đ-đ» liên tục, rồi thổi mạnh hơi ra. р mềm (река́) đọc với lưỡi nâng lên về phía vòm miệng."
+        },
+        {
+          "kind": "h",
+          "text": "Л cứng và ЛЬ mềm"
+        },
+        {
+          "kind": "table",
+          "caption": "Hai âm л",
+          "head": ["Cứng", "Mềm", "Cách đặt lưỡi"],
+          "rows": [
+            [
+              "у́гол (góc)",
+              "у́голь (than)",
+              "л: lưỡi hạ, cuống lưỡi nâng (như «l» trong tiếng Anh «ball»); [ль]: lưỡi áp vào vòm miệng"
+            ]
+          ]
+        },
+        {
+          "kind": "h",
+          "text": "Dấu mềm ь và dấu cứng ъ"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "ь không có âm riêng. Đứng sau phụ âm → phụ âm đó mềm: соль, день, мать, ночь.",
+            "ь đứng giữa phụ âm và я, е, ё, ю → tách ra, đọc rõ [j]: семья́ [сим-йа́].",
+            "ъ cũng tách như vậy nhưng phụ âm phía trước giữ cứng: подъе́зд [пад-йе́ст]."
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Dấu mềm cuối từ",
+          "steps": ["соль", "л + ь", "→ [ль] mềm"]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt không có âm r rung (r giọng Nam gần với ж hơn). Đây là âm khó nhất với nhiều người Việt — cần luyện hằng ngày.",
+        "Phụ âm cuối tiếng Việt chỉ có vài âm (-m, -n, -ng, -nh, -p, -t, -c, -ch). Tiếng Nga có cả phụ âm mềm ở cuối: соль, день, мать."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Р rung và ЛЬ mềm",
+    "id": "a0-04.pr.r-l",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nghe và đọc theo, chú ý р rung ở đầu từ và [ль] mềm ở cuối từ."
+      },
+      {
+        "kind": "table",
+        "caption": "Cặp luyện tập",
+        "head": ["Cứng", "Mềm"],
+        "rows": [
+          ["рука́", "река́"],
+          ["у́гол", "у́голь"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Chưa rung được р?",
+        "text": "Đừng thay р bằng l hay [ɣ] như «gờ». Tạm thời đọc р chạm một lần (như «đ» rất nhẹ và nhanh) — người Nga vẫn hiểu; luyện dần để rung được."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "рука́",
+        "vi": "bàn tay"
+      },
+      {
+        "ru": "река́",
+        "vi": "dòng sông"
+      },
+      {
+        "ru": "у́гол",
+        "vi": "góc"
+      },
+      {
+        "ru": "у́голь",
+        "vi": "than"
+      },
+      {
+        "ru": "соль",
+        "vi": "muối"
+      },
+      {
+        "ru": "Вот щи и борщ.",
+        "vi": "Canh bắp cải và súp borsch đây."
+      }
+    ],
+    "exercises": ["a0-04.p04", "a0-04.p05", "a0-04.p07"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a0-04.p01",
+      "type": "match",
+      "instruction": "Nối chữ với cách đọc.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ш",
+          "right": "s uốn lưỡi, cứng"
+        },
+        {
+          "left": "щ",
+          "right": "s mềm, kéo dài"
+        },
+        {
+          "left": "ч",
+          "right": "ch mềm"
+        },
+        {
+          "left": "ц",
+          "right": "t + s liền"
+        },
+        {
+          "left": "ж",
+          "right": "gi uốn lưỡi, rung"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "шко́ла",
+          "right": "trường học"
+        },
+        {
+          "left": "чай",
+          "right": "trà"
+        },
+        {
+          "left": "соль",
+          "right": "muối"
+        },
+        {
+          "left": "ночь",
+          "right": "ban đêm"
+        },
+        {
+          "left": "у́лица",
+          "right": "đường phố"
+        },
+        {
+          "left": "маши́на",
+          "right": "xe ô tô"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p03",
+      "type": "mcq",
+      "instruction": "Chọn cách đọc đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Từ маши́на đọc là gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[машы́на]",
+          "correct": true,
+          "explain": "Đúng. ш luôn cứng nên и sau ш đọc [ы]."
+        },
+        {
+          "text": "[маши́на] với ш mềm",
+          "correct": false,
+          "explain": "ш không bao giờ mềm; и sau ш đọc như [ы]."
+        },
+        {
+          "text": "[масина]",
+          "correct": false,
+          "explain": "ш là [s] uốn lưỡi, không phải [с]."
+        },
+        {
+          "text": "[машина] nhấn âm đầu",
+          "correct": false,
+          "explain": "Trọng âm rơi vào âm tiết thứ hai: маши́на."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p04",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["у́гол", "у́голь"],
+      "play": 1,
+      "explainPair": "у́гол — góc, л cứng; у́голь — than, [ль] mềm ở cuối.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p05",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn từ đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "река́"
+      },
+      "prompt": "Bạn nghe thấy từ nào?",
+      "options": [
+        {
+          "text": "река́",
+          "correct": true,
+          "explain": "Đúng: р mềm + е — dòng sông."
+        },
+        {
+          "text": "рука́",
+          "correct": false,
+          "explain": "рука́ có nguyên âm [у] sau р."
+        },
+        {
+          "text": "ру́ки",
+          "correct": false,
+          "explain": "ру́ки nhấn âm tiết đầu."
+        },
+        {
+          "text": "ла́мпа",
+          "correct": false,
+          "explain": "ла́мпа bắt đầu bằng [л]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p06",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Dấu ь trong từ соль có tác dụng gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Làm л đọc mềm",
+          "correct": true,
+          "explain": "Đúng. ь không có âm riêng, chỉ làm phụ âm trước nó mềm."
+        },
+        {
+          "text": "Thêm một nguyên âm [i] ở cuối",
+          "correct": false,
+          "explain": "ь không phải nguyên âm; đọc соль một âm tiết."
+        },
+        {
+          "text": "Không có tác dụng gì",
+          "correct": false,
+          "explain": "Có tác dụng: không có ь thì л đọc cứng."
+        },
+        {
+          "text": "Làm о đọc dài",
+          "correct": false,
+          "explain": "ь không ảnh hưởng tới nguyên âm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p07",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn từ đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "щи"
+      },
+      "prompt": "Bạn nghe thấy từ nào?",
+      "options": [
+        {
+          "text": "щи",
+          "correct": true,
+          "explain": "Đúng: [щщи] — mềm và dài."
+        },
+        {
+          "text": "чай",
+          "correct": false,
+          "explain": "чай có [ч] và [ай]."
+        },
+        {
+          "text": "шар",
+          "correct": false,
+          "explain": "шар có ш cứng và [ар]."
+        },
+        {
+          "text": "цирк",
+          "correct": false,
+          "explain": "цирк bắt đầu bằng [ц]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p08",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "words": ["шко́ла", "у́лица", "рука́", "река́", "подъе́зд", "маши́на", "семья́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p09",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Вот ча́шка и [[0]].",
+      "translation": "Cái tách và trà đây.",
+      "gaps": [
+        {
+          "answers": ["чай"],
+          "options": ["чай", "соль", "жук"],
+          "traps": [
+            {
+              "answer": "соль",
+              "explain": "Tách để đựng trà, không đựng muối."
+            },
+            {
+              "answer": "жук",
+              "explain": "жук là con bọ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p10",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Э́то день, а там [[0]].",
+      "translation": "Đây là ban ngày, còn ở kia là ban đêm.",
+      "gaps": [
+        {
+          "answers": ["ночь"],
+          "options": ["ночь", "дочь", "мать"],
+          "traps": [
+            {
+              "answer": "дочь",
+              "explain": "дочь là con gái — gần giống ночь nhưng khác chữ đầu."
+            },
+            {
+              "answer": "мать",
+              "explain": "мать là mẹ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p11",
+      "type": "dictation",
+      "instruction": "Nghe và viết từ bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 1,
+      "explain": "Cuối từ là щ — mềm và dài.",
+      "audio": {
+        "ru": "борщ"
+      },
+      "answers": ["борщ"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p12",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 2,
+      "explain": "Đừng quên ь ở cuối соль.",
+      "audio": {
+        "ru": "Вот соль."
+      },
+      "answers": ["Вот соль."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p13",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Э́то мать и дочь.",
+      "alternatives": [],
+      "translation": "Đây là mẹ và con gái.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Ở kia có rạp xiếc.",
+      "answers": ["Там цирк."],
+      "traps": [
+        {
+          "answer": "Там церк.",
+          "explain": "«Rạp xiếc» là цирк: sau ц viết и."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p15",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ночь. Тут у́лица и подъе́зд. Там шко́ла. Тут маши́на, а там цирк.",
+      "translation": "Đêm. Ở đây có đường phố và lối vào toà nhà. Ở kia có trường học. Ở đây có xe ô tô, còn ở kia có rạp xiếc.",
+      "statements": [
+        {
+          "text": "Bây giờ là ban đêm.",
+          "answer": "true",
+          "explain": "Câu đầu: Ночь."
+        },
+        {
+          "text": "Rạp xiếc ở ngay đây.",
+          "answer": "false",
+          "explain": "Там цирк — rạp xiếc ở đằng kia."
+        },
+        {
+          "text": "Trường học rất to.",
+          "answer": "ni",
+          "explain": "Đoạn văn không tả trường học."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p16",
+      "type": "fix-error",
+      "instruction": "Người nói muốn nói «Đây là mẹ và con gái». Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "ночь là «ban đêm». «Con gái» là дочь.",
+      "sentence": "Э́то мать и ночь.",
+      "errorIndex": 3,
+      "corrections": ["дочь"],
+      "translation": "Đây là mẹ và con gái.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-04.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Э́то семья́."
+      },
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Đây là gia đình.",
+          "correct": true,
+          "explain": "Đúng: Э́то семья́."
+        },
+        {
+          "text": "Đây là trường học.",
+          "correct": false,
+          "explain": "«Trường học» là шко́ла."
+        },
+        {
+          "text": "Đây là con gái.",
+          "correct": false,
+          "explain": "«Con gái» là дочь."
+        },
+        {
+          "text": "Đây là đường phố.",
+          "correct": false,
+          "explain": "«Đường phố» là у́лица."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: một buổi tối",
+    "intro": "Một người kể về buổi tối ở nhà.",
+    "audio": [
+      {
+        "ru": "Ночь. Семья́ до́ма. Тут щи и хлеб, а там чай. Дочь и сын тут. Как ми́ло!",
+        "voice": "dmitri"
+      }
+    ],
+    "translation": "Đêm. Cả nhà ở nhà. Ở đây có canh bắp cải và bánh mì, còn ở kia có trà. Con gái và con trai ở đây. Thật dễ chịu!",
+    "exercises": [
+      {
+        "id": "a0-04.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Ночь. Семья́ до́ма. Тут щи и хлеб, а там чай. Дочь и сын тут. Как ми́ло!"
+        },
+        "prompt": "Có món gì để ăn?",
+        "options": [
+          {
+            "text": "Canh bắp cải và bánh mì",
+            "correct": true,
+            "explain": "Тут щи и хлеб."
+          },
+          {
+            "text": "Súp borsch và cá",
+            "correct": false,
+            "explain": "Không có борщ hay ры́ба."
+          },
+          {
+            "text": "Chỉ có trà",
+            "correct": false,
+            "explain": "Có cả щи и хлеб."
+          },
+          {
+            "text": "Thịt và hành",
+            "correct": false,
+            "explain": "Không có мя́со hay лук."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Ночь. Семья́ до́ма. Тут щи и хлеб, а там чай. Дочь и сын тут. Как ми́ло!"
+        },
+        "prompt": "Ai ở nhà?",
+        "options": [
+          {
+            "text": "Cả gia đình",
+            "correct": true,
+            "explain": "Семья́ до́ма — cả nhà ở nhà."
+          },
+          {
+            "text": "Chỉ có con gái",
+            "correct": false,
+            "explain": "Дочь и сын тут — cả con gái và con trai."
+          },
+          {
+            "text": "Không có ai",
+            "correct": false,
+            "explain": "Семья́ до́ма."
+          },
+          {
+            "text": "Bà",
+            "correct": false,
+            "explain": "Bài nghe không nhắc tới bà."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Дочь и сын тут."
+        },
+        "answers": ["Дочь и сын тут."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: luyện ш, щ, ч, р",
+    "intro": "Nghe mẫu rồi đọc theo. Ghi âm và so sánh, nhất là р và щ.",
+    "lines": [
+      {
+        "ru": "Вот щи и борщ.",
+        "vi": "Canh bắp cải và súp borsch đây."
+      },
+      {
+        "ru": "Э́то шко́ла.",
+        "vi": "Đây là trường học."
+      },
+      {
+        "ru": "Вот ча́шка и чай.",
+        "vi": "Cái tách và trà đây."
+      },
+      {
+        "ru": "Там река́.",
+        "vi": "Ở kia có dòng sông."
+      },
+      {
+        "ru": "Э́то семья́: мать, дочь и сын.",
+        "vi": "Đây là gia đình: mẹ, con gái và con trai."
+      }
+    ],
+    "tasks": [
+      "Đọc theo mẫu, phóng đại độ dài của щ trong щи và борщ.",
+      "Ghi âm рука́ — река́ rồi nghe lại: р có rung không?",
+      "Giới thiệu gia đình bạn bằng 2–3 câu: Э́то семья́. Вот ма́ма … "
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: chính tả sau ш, ж, ч, щ, ц",
+    "exercises": [
+      {
+        "id": "a0-04.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6 từ trong bài có ш, ж, ч, щ hoặc ц. Gạch chân nguyên âm đứng sau các chữ này và giải thích vì sao viết như vậy.",
+        "sample": "маши́на, шко́ла, жук, чай, щи, цирк",
+        "sampleTranslation": "xe ô tô, trường học, con bọ, trà, canh bắp cải, rạp xiếc",
+        "criteria": [
+          "Sau ш, ж viết и (không viết ы).",
+          "Sau ч, щ viết а, у (không viết я, ю).",
+          "Sau ц trong цирк viết и.",
+          "Viết đúng ь ở cuối ночь, дочь nếu dùng."
+        ],
+        "minWords": 6,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Muối và bánh mì đây.",
+        "answers": ["Вот соль и хлеб."],
+        "traps": [
+          {
+            "answer": "Вот сол и хлеб.",
+            "explain": "«Muối» là соль — cần ь để л mềm."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: щи và борщ",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "щи là món canh bắp cải lâu đời nhất của người Nga, nấu với bắp cải tươi hoặc bắp cải muối chua, thường ăn với kem chua (smetana) và bánh mì đen. Một câu tục ngữ quen thuộc nói đại ý «canh bắp cải và cháo kiều mạch là món ăn của chúng ta»."
+      },
+      {
+        "kind": "p",
+        "text": "борщ màu đỏ vì có củ dền. Món này phổ biến ở Nga, Ukraina, Belarus, Ba Lan… và mỗi gia đình có công thức riêng. Ở Việt Nam, «súp Nga» trong nhiều nhà hàng chính là một biến thể của борщ."
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Bữa trưa kiểu Nga",
+        "text": "Bữa trưa truyền thống có ba món: món súp nóng (щи, борщ), món chính và đồ uống (trà, nước ép). Súp là món «bắt buộc» trong bữa trưa của nhiều gia đình."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Chữ", "Đặc điểm", "Ví dụ"],
+      "rows": [
+        ["ш, ж, ц", "luôn cứng; и sau chúng đọc [ы]", "маши́на, цирк"],
+        ["ч, щ", "luôn mềm; sau chúng viết а, у (không viết я, ю)", "чай, щи"],
+        ["р", "rung đầu lưỡi", "рука́, река́"],
+        ["л / [ль]", "cứng / mềm", "у́гол — у́голь"],
+        ["ь", "làm mềm phụ âm; tách trước я, е, ё, ю", "соль, семья́"],
+        ["ъ", "tách, phụ âm trước giữ cứng", "подъе́зд"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a0-04.t01",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["у́гол", "у́голь"],
+        "play": 0,
+        "explainPair": "у́гол — góc, л cứng.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn từ đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "борщ"
+        },
+        "prompt": "Bạn nghe thấy từ nào?",
+        "options": [
+          {
+            "text": "борщ",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "щи",
+            "correct": false,
+            "explain": "щи chỉ có một âm tiết [щщи]."
+          },
+          {
+            "text": "шар",
+            "correct": false,
+            "explain": "шар bắt đầu bằng ш."
+          },
+          {
+            "text": "дочь",
+            "correct": false,
+            "explain": "дочь bắt đầu bằng д."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t03",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Chữ nào LUÔN đọc mềm?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ч",
+            "correct": true,
+            "explain": "Đúng: ч và щ luôn mềm."
+          },
+          {
+            "text": "ш",
+            "correct": false,
+            "explain": "ш luôn cứng."
+          },
+          {
+            "text": "ж",
+            "correct": false,
+            "explain": "ж luôn cứng."
+          },
+          {
+            "text": "ц",
+            "correct": false,
+            "explain": "ц luôn cứng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t04",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "дочь",
+            "right": "con gái"
+          },
+          {
+            "left": "мать",
+            "right": "mẹ"
+          },
+          {
+            "left": "семья́",
+            "right": "gia đình"
+          },
+          {
+            "left": "рука́",
+            "right": "bàn tay"
+          },
+          {
+            "left": "река́",
+            "right": "dòng sông"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t05",
+        "type": "mcq",
+        "instruction": "Chọn cách đọc đúng.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "prompt": "Từ подъе́зд đọc là gì?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "[пад-йе́ст]",
+            "correct": true,
+            "explain": "Đúng: ъ tách д với е; о không nhấn → [а]; [зд] cuối từ → [ст]."
+          },
+          {
+            "text": "[подьезд] với д mềm",
+            "correct": false,
+            "explain": "ъ giữ д cứng, chỉ tách ra."
+          },
+          {
+            "text": "[подэ́зд]",
+            "correct": false,
+            "explain": "Sau ъ phải nghe rõ [j]: [йе]."
+          },
+          {
+            "text": "[подъе́зд] đọc rõ [зд]",
+            "correct": false,
+            "explain": "[зд] cuối từ bị vô thanh hoá thành [ст]."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t06",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Вот чай."
+        },
+        "answers": ["Вот чай."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Đây là trường học.",
+        "answers": ["Э́то шко́ла."],
+        "traps": [
+          {
+            "answer": "Тут шко́ла.",
+            "explain": "Тут шко́ла nghĩa là «Ở đây có trường học». «Đây là …» dùng Э́то."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["у́лица", "маши́на", "река́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t09",
+        "type": "gap",
+        "instruction": "Chọn từ phù hợp.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "Тут хлеб и [[0]].",
+        "translation": "Ở đây có bánh mì và muối.",
+        "gaps": [
+          {
+            "answers": ["соль"],
+            "options": ["соль", "ночь", "цирк"],
+            "traps": [
+              {
+                "answer": "ночь",
+                "explain": "ночь là ban đêm."
+              },
+              {
+                "answer": "цирк",
+                "explain": "цирк là rạp xiếc."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-04.t10",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Там у́лица и шко́ла."
+        },
+        "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Ở kia có đường phố và trường học.",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "Ở đây có đường phố và trường học.",
+            "correct": false,
+            "explain": "«Ở đây» là тут."
+          },
+          {
+            "text": "Ở kia có rạp xiếc và dòng sông.",
+            "correct": false,
+            "explain": "Không có цирк hay река́."
+          },
+          {
+            "text": "Đây là gia đình.",
+            "correct": false,
+            "explain": "Câu đó là Э́то семья́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

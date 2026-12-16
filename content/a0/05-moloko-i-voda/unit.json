@@ -1,0 +1,1563 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a0-05",
+  "level": "a0",
+  "order": 5,
+  "titleRu": "Молоко́ и вода́",
+  "titleVi": "Trọng âm, а́канье và и́канье",
+  "minutes": 45,
+  "topics": ["nature", "family"],
+  "goals": [
+    "Nhận ra và đánh đúng trọng âm trong từ nhiều âm tiết.",
+    "Đọc đúng о, а không nhấn (а́канье) và е, я không nhấn (и́канье).",
+    "Biết vì sao cách viết khác cách đọc và viết đúng các từ như молоко́, сестра́.",
+    "Gọi tên bốn mùa và một số con vật, đồ vật quen thuộc."
+  ],
+  "vocab": [
+    {
+      "id": "moloko",
+      "ru": "молоко́",
+      "ipa": "məlɐˈko",
+      "vi": ["sữa"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "молока́"
+      },
+      "viNote": "Ba chữ о nhưng chỉ о cuối được nhấn: [мəлако́]. Đừng đọc «mô-lô-cô».",
+      "examples": [
+        {
+          "ru": "Вот молоко́ и хлеб.",
+          "vi": "Sữa và bánh mì đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "voda",
+      "ru": "вода́",
+      "ipa": "vɐˈda",
+      "vi": ["nước"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "воды́",
+        "nomPl": "во́ды"
+      },
+      "viNote": "о không nhấn ngay trước âm nhấn đọc [а]: [вада́].",
+      "examples": [
+        {
+          "ru": "Вот вода́.",
+          "vi": "Nước đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "okno",
+      "ru": "окно́",
+      "ipa": "ɐkˈno",
+      "vi": ["cửa sổ"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "окна́",
+        "nomPl": "о́кна"
+      },
+      "note": "Trọng âm đổi ở số nhiều: окно́ — о́кна.",
+      "examples": [
+        {
+          "ru": "Там окно́.",
+          "vi": "Ở kia là cửa sổ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "golova",
+      "ru": "голова́",
+      "ipa": "ɡəlɐˈva",
+      "vi": ["cái đầu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "головы́",
+        "nomPl": "го́ловы"
+      },
+      "examples": [
+        {
+          "ru": "Вот голова́ и нос.",
+          "vi": "Cái đầu và cái mũi đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sestra",
+      "ru": "сестра́",
+      "ipa": "sʲɪˈstra",
+      "vi": ["chị gái, em gái"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "сестры́",
+        "nomPl": "сёстры"
+      },
+      "note": "Số nhiều сёстры: е thành ё và mang trọng âm.",
+      "viNote": "е không nhấn đọc gần [и]: [систра́].",
+      "examples": [
+        {
+          "ru": "Э́то сестра́.",
+          "vi": "Đây là chị (em) gái tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "more",
+      "ru": "мо́ре",
+      "ipa": "ˈmorʲe",
+      "vi": ["biển"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "мо́ря",
+        "nomPl": "моря́"
+      },
+      "examples": [
+        {
+          "ru": "Там мо́ре.",
+          "vi": "Ở kia là biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mesto",
+      "ru": "ме́сто",
+      "ipa": "ˈmʲestə",
+      "vi": ["chỗ, nơi, chỗ ngồi"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "ме́ста",
+        "nomPl": "места́"
+      },
+      "viNote": "о cuối không nhấn đọc rất nhẹ, như [ə]: [ме́стə].",
+      "examples": [
+        {
+          "ru": "Тут ме́сто.",
+          "vi": "Ở đây có chỗ (ngồi)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "jazyk",
+      "ru": "язы́к",
+      "ipa": "jɪˈzɨk",
+      "vi": ["ngôn ngữ, tiếng", "cái lưỡi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "языка́",
+        "nomPl": "языки́"
+      },
+      "viNote": "я không nhấn đọc [йи]: [йизы́к].",
+      "examples": [
+        {
+          "ru": "Э́то язы́к.",
+          "vi": "Đây là cái lưỡi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "telefon",
+      "ru": "телефо́н",
+      "ipa": "tʲɪlʲɪˈfon",
+      "vi": ["điện thoại"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "телефо́на",
+        "nomPl": "телефо́ны"
+      },
+      "viNote": "Hai chữ е đầu không nhấn đều đọc gần [и]: [тилифо́н].",
+      "examples": [
+        {
+          "ru": "Вот телефо́н.",
+          "vi": "Điện thoại đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sobaka",
+      "ru": "соба́ка",
+      "ipa": "sɐˈbakə",
+      "vi": ["con chó"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "соба́ки",
+        "nomPl": "соба́ки"
+      },
+      "examples": [
+        {
+          "ru": "Тут соба́ка.",
+          "vi": "Ở đây có con chó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "koshka",
+      "ru": "ко́шка",
+      "ipa": "ˈkoʂkə",
+      "vi": ["con mèo (cái)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ко́шки",
+        "nomPl": "ко́шки"
+      },
+      "note": "Con mèo nói chung thường gọi là ко́шка; кот là mèo đực.",
+      "examples": [
+        {
+          "ru": "Вот ко́шка и кот.",
+          "vi": "Mèo cái và mèo đực đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "malchik",
+      "ru": "ма́льчик",
+      "ipa": "ˈmalʲtɕɪk",
+      "vi": ["cậu bé, bé trai"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ма́льчика",
+        "nomPl": "ма́льчики"
+      },
+      "examples": [
+        {
+          "ru": "Тут ма́льчик.",
+          "vi": "Ở đây có một cậu bé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "devochka",
+      "ru": "де́вочка",
+      "ipa": "ˈdʲevətɕkə",
+      "vi": ["cô bé, bé gái"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "де́вочки",
+        "nomPl": "де́вочки"
+      },
+      "viNote": "о giữa từ, sau âm nhấn, đọc rất nhẹ: [де́вəчкə].",
+      "examples": [
+        {
+          "ru": "Там де́вочка и соба́ка.",
+          "vi": "Ở kia có cô bé và con chó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gora",
+      "ru": "гора́",
+      "ipa": "ɡɐˈra",
+      "vi": ["núi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "горы́",
+        "nomPl": "го́ры"
+      },
+      "examples": [
+        {
+          "ru": "Там гора́.",
+          "vi": "Ở kia có ngọn núi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zima",
+      "ru": "зима́",
+      "ipa": "zʲɪˈma",
+      "vi": ["mùa đông"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "зимы́",
+        "nomPl": "зи́мы"
+      },
+      "examples": [
+        {
+          "ru": "Зима́. Тут снег и лёд.",
+          "vi": "Mùa đông. Ở đây có tuyết và băng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vesna",
+      "ru": "весна́",
+      "ipa": "vʲɪˈsna",
+      "vi": ["mùa xuân"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "весны́",
+        "nomPl": "вёсны"
+      },
+      "viNote": "е không nhấn → [и]: [висна́].",
+      "examples": [
+        {
+          "ru": "Весна́! Как ми́ло!",
+          "vi": "Mùa xuân! Thật dễ chịu!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "leto",
+      "ru": "ле́то",
+      "ipa": "ˈlʲetə",
+      "vi": ["mùa hè"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "ле́та"
+      },
+      "examples": [
+        {
+          "ru": "Ле́то, мо́ре и сок.",
+          "vi": "Mùa hè, biển và nước ép."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "osen",
+      "ru": "о́сень",
+      "ipa": "ˈosʲɪnʲ",
+      "vi": ["mùa thu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "о́сени",
+        "nomPl": "о́сени"
+      },
+      "note": "Danh từ giống cái tận cùng bằng -ь.",
+      "examples": [
+        {
+          "ru": "Э́то о́сень, а э́то зима́.",
+          "vi": "Đây là mùa thu, còn đây là mùa đông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pogoda",
+      "ru": "пого́да",
+      "ipa": "pɐˈɡodə",
+      "vi": ["thời tiết"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пого́ды"
+      },
+      "examples": [
+        {
+          "ru": "Вот пого́да!",
+          "vi": "Thời tiết thế này đây!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "minuta",
+      "ru": "мину́та",
+      "ipa": "mʲɪˈnutə",
+      "vi": ["phút"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "мину́ты",
+        "nomPl": "мину́ты"
+      },
+      "examples": [
+        {
+          "ru": "Вот мину́та и час.",
+          "vi": "Đây là một phút, còn đây là một giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở biển",
+    "situation": "Mùa hè, hai bố con đi chơi ở biển.",
+    "speakers": [
+      {
+        "id": "papa",
+        "name": "Па́па",
+        "role": "người bố",
+        "voice": "dmitri"
+      },
+      {
+        "id": "syn",
+        "name": "Сын",
+        "role": "cậu con trai",
+        "voice": "denis"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "syn",
+        "ru": "Па́па, вот мо́ре!",
+        "vi": "Bố ơi, biển kìa!"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Да, э́то мо́ре. А там гора́.",
+        "vi": "Ừ, biển đấy. Còn đằng kia là núi."
+      },
+      {
+        "speaker": "syn",
+        "ru": "Как ми́ло! А где соба́ка?",
+        "vi": "Đẹp quá! Thế con chó đâu ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Соба́ка тут. А вот вода́ и молоко́.",
+        "vi": "Con chó ở đây. Còn đây là nước và sữa."
+      },
+      {
+        "speaker": "syn",
+        "ru": "А где телефо́н?",
+        "vi": "Thế điện thoại đâu ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Телефо́н до́ма. Ле́то, мо́ре — вот пого́да!",
+        "vi": "Điện thoại để ở nhà rồi. Mùa hè, biển — thời tiết thế mới tuyệt chứ!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Trọng âm (ударе́ние)",
+      "id": "a0-05.g.stress",
+      "summary": "Mỗi từ nhiều âm tiết có đúng một âm tiết được nhấn: đọc mạnh hơn, dài hơn và rõ hơn. Vị trí trọng âm không cố định và phải học cùng từ.",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Trong sách học, nguyên âm được nhấn có dấu sắc nhỏ: молоко́, ле́то. Sách báo bình thường không ghi dấu này — người Nga tự biết. Vì vậy khi học từ mới, hãy học luôn trọng âm."
+        },
+        {
+          "kind": "table",
+          "caption": "Trọng âm có thể rơi vào bất kỳ âm tiết nào",
+          "head": ["Âm tiết đầu", "Âm tiết giữa", "Âm tiết cuối"],
+          "rows": [
+            ["ле́то", "соба́ка", "вода́"],
+            ["о́сень", "пого́да", "молоко́"],
+            ["ко́шка", "мину́та", "язы́к"]
+          ]
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Chữ ё luôn được nhấn: мёд, ёлка, сёстры.",
+            "Trọng âm có thể đổi khi từ biến đổi: окно́ — о́кна, сестра́ — сёстры, гора́ — го́ры.",
+            "Từ một âm tiết không cần dấu: дом, сыр, чай."
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Trọng âm không phải thanh điệu",
+          "text": "Dấu sắc trên chữ Nga không phải thanh sắc tiếng Việt. Đừng «lên giọng» ở âm nhấn; hãy đọc âm đó mạnh hơn và dài hơn, còn các âm khác đọc nhanh, nhẹ."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: mỗi âm tiết có thanh riêng và đọc rõ như nhau. Tiếng Nga: một âm tiết mạnh, các âm khác yếu và ngắn.",
+        "Người Việt hay đọc từng âm tiết tách rời «mô-lô-cô». Hãy đọc liền cả từ như một khối, dồn sức vào âm nhấn: [мəлако́]."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Giảm nguyên âm: а́канье và и́канье",
+      "id": "a0-05.g.reduction",
+      "summary": "о và а không nhấn đọc thành [а] hoặc [ə]; е và я không nhấn đọc gần [и]. Chữ viết giữ nguyên, chỉ cách đọc thay đổi.",
+      "blocks": [
+        {
+          "kind": "h",
+          "text": "а́канье: о không nhấn → [а] hoặc [ə]"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Ngay trước âm nhấn hoặc ở đầu từ: о → [а]: вода́ [вада́], окно́ [акно́].",
+            "Ở các vị trí khác: о, а → [ə] rất ngắn, như «ơ» lướt nhanh: молоко́ [мəлако́], ле́то [ле́тə]."
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "молоко́ đọc thế nào?",
+          "steps": ["[мо] → [мə]", "[ло] → [ла]", "[ко́] → [ко́] nhấn"]
+        },
+        {
+          "kind": "h",
+          "text": "и́канье: е, я không nhấn → [и]"
+        },
+        {
+          "kind": "table",
+          "caption": "Ví dụ и́канье",
+          "head": ["Viết", "Đọc"],
+          "rows": [
+            ["сестра́", "[систра́]"],
+            ["весна́", "[висна́]"],
+            ["телефо́н", "[тилифо́н]"],
+            ["язы́к", "[йизы́к]"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Vì sao vẫn viết о?",
+          "text": "Chính tả Nga giữ chữ gốc của từ. Ở dạng khác, chữ о có thể được nhấn và đọc rõ: вода́ [вада́] nhưng во́ды [во́ды]. Học trọng âm giúp bạn đoán đúng cách viết."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt đọc nguyên âm đúng như viết. Tiếng Nga không như vậy: đừng đọc «xét-xờ-ra» cho сестра́ mà đọc [систра́]."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Nhịp điệu của từ",
+    "id": "a0-05.pr.rhythm",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Vỗ tay theo số âm tiết, vỗ mạnh ở âm nhấn: [со-БА́-ка], [мо-ло-КО́], [ЛЕ́-то]. Âm tiết trước âm nhấn hơi rõ, âm tiết sau âm nhấn rất yếu."
+      },
+      {
+        "kind": "table",
+        "caption": "Mẫu nhịp",
+        "head": ["Mẫu", "Từ"],
+        "rows": [
+          ["ta-TA", "вода́, окно́, зима́"],
+          ["TA-ta", "ле́то, ко́шка, мо́ре"],
+          ["ta-TA-ta", "соба́ка, пого́да, мину́та"],
+          ["ta-ta-TA", "молоко́, голова́, телефо́н"]
+        ]
+      }
+    ],
+    "drill": [
+      {
+        "ru": "вода́",
+        "vi": "nước"
+      },
+      {
+        "ru": "ле́то",
+        "vi": "mùa hè"
+      },
+      {
+        "ru": "соба́ка",
+        "vi": "con chó"
+      },
+      {
+        "ru": "молоко́",
+        "vi": "sữa"
+      },
+      {
+        "ru": "сестра́",
+        "vi": "chị/em gái"
+      },
+      {
+        "ru": "Вот молоко́ и вода́.",
+        "vi": "Sữa và nước đây."
+      }
+    ],
+    "exercises": ["a0-05.p01", "a0-05.p04", "a0-05.p06"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a0-05.p01",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "words": ["вода́", "ле́то", "соба́ка", "молоко́", "ко́шка", "мину́та"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "молоко́",
+          "right": "sữa"
+        },
+        {
+          "left": "вода́",
+          "right": "nước"
+        },
+        {
+          "left": "окно́",
+          "right": "cửa sổ"
+        },
+        {
+          "left": "мо́ре",
+          "right": "biển"
+        },
+        {
+          "left": "гора́",
+          "right": "núi"
+        },
+        {
+          "left": "соба́ка",
+          "right": "con chó"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p03",
+      "type": "match",
+      "instruction": "Nối mùa với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "зима́",
+          "right": "mùa đông"
+        },
+        {
+          "left": "весна́",
+          "right": "mùa xuân"
+        },
+        {
+          "left": "ле́то",
+          "right": "mùa hè"
+        },
+        {
+          "left": "о́сень",
+          "right": "mùa thu"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p04",
+      "type": "mcq",
+      "instruction": "Chọn cách đọc đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Từ молоко́ đọc là gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[мəлако́]",
+          "correct": true,
+          "explain": "Đúng: chỉ о cuối được nhấn; о ngay trước âm nhấn → [а]; о xa hơn → [ə]."
+        },
+        {
+          "text": "[молоко]",
+          "correct": false,
+          "explain": "Đọc rõ cả ba о là lỗi điển hình. о không nhấn phải giảm."
+        },
+        {
+          "text": "[мо́лако]",
+          "correct": false,
+          "explain": "Trọng âm ở âm tiết cuối: молоко́."
+        },
+        {
+          "text": "[малако́] với hai [а] rõ",
+          "correct": false,
+          "explain": "Âm tiết đầu cách xa âm nhấn nên chỉ là [ə] rất ngắn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p05",
+      "type": "mcq",
+      "instruction": "Chọn cách đọc đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Từ сестра́ đọc là gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[систра́]",
+          "correct": true,
+          "explain": "Đúng: е không nhấn đọc gần [и]."
+        },
+        {
+          "text": "[сестра́] với е rõ",
+          "correct": false,
+          "explain": "е không nhấn bị giảm thành [и]."
+        },
+        {
+          "text": "[се́стра]",
+          "correct": false,
+          "explain": "Trọng âm ở âm cuối: сестра́."
+        },
+        {
+          "text": "[састра́]",
+          "correct": false,
+          "explain": "е giảm thành [и], không phải [а]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p06",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn từ đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "вода́"
+      },
+      "prompt": "Bạn nghe thấy từ nào?",
+      "options": [
+        {
+          "text": "вода́",
+          "correct": true,
+          "explain": "Đúng: [вада́]."
+        },
+        {
+          "text": "во́ды",
+          "correct": false,
+          "explain": "во́ды nhấn âm tiết đầu, đọc rõ [о]."
+        },
+        {
+          "text": "ва́за",
+          "correct": false,
+          "explain": "ва́за có [з] và nhấn âm tiết đầu."
+        },
+        {
+          "text": "гора́",
+          "correct": false,
+          "explain": "гора́ bắt đầu bằng [г]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p07",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Там окно́."
+      },
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Ở kia là cửa sổ.",
+          "correct": true,
+          "explain": "Đúng: Там окно́."
+        },
+        {
+          "text": "Ở đây là cửa sổ.",
+          "correct": false,
+          "explain": "«Ở đây» là тут."
+        },
+        {
+          "text": "Ở kia là biển.",
+          "correct": false,
+          "explain": "«Biển» là мо́ре."
+        },
+        {
+          "text": "Đây là cái đầu.",
+          "correct": false,
+          "explain": "«Cái đầu» là голова́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p08",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Trong từ ле́то, chữ о cuối đọc thế nào?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Rất nhẹ, như [ə]",
+          "correct": true,
+          "explain": "Đúng: о sau âm nhấn giảm mạnh thành [ə]."
+        },
+        {
+          "text": "Rõ [о] như trong дом",
+          "correct": false,
+          "explain": "Chỉ о được nhấn mới đọc rõ [о]."
+        },
+        {
+          "text": "[у]",
+          "correct": false,
+          "explain": "о không bao giờ giảm thành [у]."
+        },
+        {
+          "text": "Không đọc",
+          "correct": false,
+          "explain": "Vẫn đọc, nhưng rất nhẹ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p09",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "words": ["пого́да", "телефо́н", "о́сень", "язы́к", "де́вочка", "ма́льчик"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p10",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Зима́, весна́, ле́то, [[0]].",
+      "translation": "Mùa đông, mùa xuân, mùa hè, mùa thu.",
+      "gaps": [
+        {
+          "answers": ["о́сень"],
+          "options": ["о́сень", "пого́да", "мину́та"],
+          "traps": [
+            {
+              "answer": "пого́да",
+              "explain": "пого́да là thời tiết."
+            },
+            {
+              "answer": "мину́та",
+              "explain": "мину́та là phút."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p11",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Вот ко́шка, а там [[0]].",
+      "translation": "Con mèo đây, còn ở kia là con chó.",
+      "gaps": [
+        {
+          "answers": ["соба́ка"],
+          "options": ["соба́ка", "сестра́", "голова́"],
+          "traps": [
+            {
+              "answer": "сестра́",
+              "explain": "сестра́ là chị/em gái."
+            },
+            {
+              "answer": "голова́",
+              "explain": "голова́ là cái đầu."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p12",
+      "type": "dictation",
+      "instruction": "Nghe và viết từ bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 1,
+      "explain": "Nghe [мəлако́] nhưng viết ba chữ о — đây là а́канье.",
+      "audio": {
+        "ru": "молоко́"
+      },
+      "answers": ["молоко́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p13",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 2,
+      "explain": "Nghe [вада́] nhưng viết вода́.",
+      "audio": {
+        "ru": "Вот вода́."
+      },
+      "answers": ["Вот вода́."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p14",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Там мо́ре и гора́.",
+      "alternatives": [],
+      "translation": "Ở kia có biển và núi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Đây là chị gái tôi.",
+      "answers": ["Э́то сестра́."],
+      "traps": [
+        {
+          "answer": "Э́то систра́.",
+          "explain": "Đọc [систра́] nhưng viết сестра́ — е không nhấn vẫn viết е."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p16",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ле́то. Тут мо́ре, а там гора́. Ма́льчик и де́вочка тут. Соба́ка там. Вот вода́ и молоко́.",
+      "translation": "Mùa hè. Ở đây có biển, còn ở kia có núi. Cậu bé và cô bé ở đây. Con chó ở kia. Nước và sữa đây.",
+      "statements": [
+        {
+          "text": "Bây giờ là mùa hè.",
+          "answer": "true",
+          "explain": "Câu đầu: Ле́то."
+        },
+        {
+          "text": "Con chó ở ngay cạnh hai bạn nhỏ.",
+          "answer": "false",
+          "explain": "Соба́ка там — con chó ở đằng kia."
+        },
+        {
+          "text": "Nước biển rất lạnh.",
+          "answer": "ni",
+          "explain": "Đoạn văn không nói nước lạnh hay ấm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p17",
+      "type": "fix-error",
+      "instruction": "Người nói muốn nói «Ở kia có ngọn núi». Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "голова́ là cái đầu. «Núi» là гора́.",
+      "sentence": "Там голова́.",
+      "errorIndex": 1,
+      "corrections": ["гора́"],
+      "translation": "Ở kia có ngọn núi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-05.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Э́то о́сень."
+      },
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Đây là mùa thu.",
+          "correct": true,
+          "explain": "Đúng."
+        },
+        {
+          "text": "Đây là mùa đông.",
+          "correct": false,
+          "explain": "«Mùa đông» là зима́."
+        },
+        {
+          "text": "Đây là mùa hè.",
+          "correct": false,
+          "explain": "«Mùa hè» là ле́то."
+        },
+        {
+          "text": "Đây là thời tiết.",
+          "correct": false,
+          "explain": "«Thời tiết» là пого́да."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: bốn mùa",
+    "intro": "Một người giới thiệu các bức ảnh về bốn mùa.",
+    "audio": [
+      {
+        "ru": "Вот зима́: тут снег и лёд. Вот весна́. А э́то ле́то: мо́ре и гора́. Вот о́сень. Как ми́ло!",
+        "voice": "dmitri"
+      }
+    ],
+    "translation": "Đây là mùa đông: có tuyết và băng. Đây là mùa xuân. Còn đây là mùa hè: biển và núi. Đây là mùa thu. Đẹp thật!",
+    "exercises": [
+      {
+        "id": "a0-05.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот зима́: тут снег и лёд. Вот весна́. А э́то ле́то: мо́ре и гора́. Вот о́сень. Как ми́ло!"
+        },
+        "prompt": "Trong ảnh mùa đông có gì?",
+        "options": [
+          {
+            "text": "Tuyết và băng",
+            "correct": true,
+            "explain": "Тут снег и лёд."
+          },
+          {
+            "text": "Biển và núi",
+            "correct": false,
+            "explain": "Biển và núi là ảnh mùa hè."
+          },
+          {
+            "text": "Con chó",
+            "correct": false,
+            "explain": "Bài nghe không nhắc tới соба́ка."
+          },
+          {
+            "text": "Không có gì",
+            "correct": false,
+            "explain": "Có снег и лёд."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот зима́: тут снег и лёд. Вот весна́. А э́то ле́то: мо́ре и гора́. Вот о́сень. Как ми́ло!"
+        },
+        "prompt": "Người nói nhắc tới mấy mùa?",
+        "options": [
+          {
+            "text": "Bốn mùa",
+            "correct": true,
+            "explain": "зима́, весна́, ле́то, о́сень."
+          },
+          {
+            "text": "Hai mùa",
+            "correct": false,
+            "explain": "Có đủ bốn mùa."
+          },
+          {
+            "text": "Ba mùa",
+            "correct": false,
+            "explain": "Nghe lại: có cả о́сень ở cuối."
+          },
+          {
+            "text": "Một mùa",
+            "correct": false,
+            "explain": "Có đủ bốn mùa."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Nghe [висна́] nhưng viết весна́.",
+        "audio": {
+          "ru": "Вот весна́."
+        },
+        "answers": ["Вот весна́."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: nhấn đúng, giảm đúng",
+    "intro": "Nghe mẫu rồi đọc theo. Ghi âm và so sánh: âm nhấn có mạnh, dài hơn không? Các о không nhấn có được giảm không?",
+    "lines": [
+      {
+        "ru": "Вот молоко́ и вода́.",
+        "vi": "Sữa và nước đây."
+      },
+      {
+        "ru": "Там мо́ре и гора́.",
+        "vi": "Ở kia có biển và núi."
+      },
+      {
+        "ru": "Э́то сестра́.",
+        "vi": "Đây là chị (em) gái tôi."
+      },
+      {
+        "ru": "Вот соба́ка и ко́шка.",
+        "vi": "Con chó và con mèo đây."
+      },
+      {
+        "ru": "Зима́, весна́, ле́то, о́сень.",
+        "vi": "Mùa đông, mùa xuân, mùa hè, mùa thu."
+      }
+    ],
+    "tasks": [
+      "Đọc молоко́ ba lần: lần đầu vỗ tay theo nhịp ta-ta-TA, lần sau đọc liền.",
+      "Ghi âm bốn mùa rồi nghe lại: có đọc «có dấu» như tiếng Việt không?",
+      "Nói về một bức ảnh bằng 2–3 câu: Вот ле́то. Тут мо́ре …"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: nghe một đằng, viết một nẻo",
+    "exercises": [
+      {
+        "id": "a0-05.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6 từ trong bài mà cách đọc khác cách viết vì а́канье hoặc и́канье. Đánh dấu trọng âm và ghi cách đọc trong ngoặc vuông.",
+        "sample": "вода́ [вада́], молоко́ [мəлако́], окно́ [акно́], сестра́ [систра́], весна́ [висна́], телефо́н [тилифо́н]",
+        "sampleTranslation": "nước, sữa, cửa sổ, chị/em gái, mùa xuân, điện thoại",
+        "criteria": [
+          "Mỗi từ có dấu trọng âm đúng chỗ.",
+          "Chữ viết giữ о, е dù đọc là [а], [и].",
+          "Có ít nhất 2 từ minh hoạ и́канье (е, я → [и])."
+        ],
+        "minWords": 6,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Sữa và nước đây.",
+        "answers": ["Вот молоко́ и вода́.", "Вот вода́ и молоко́."],
+        "traps": [
+          {
+            "answer": "Вот малако́ и вада́.",
+            "explain": "Đọc [мəлако́], [вада́] nhưng viết молоко́, вода́ với chữ о."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: bốn mùa ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở phần lớn nước Nga, mùa đông dài và lạnh: tuyết có thể phủ từ tháng 11 đến tháng 3, nhiều nơi nhiệt độ xuống dưới 0 °C hàng tháng liền. Người Nga quen với điều đó: trẻ em trượt băng, trượt tuyết, nhà nào cũng có hệ thống sưởi ấm."
+      },
+      {
+        "kind": "p",
+        "text": "Mùa xuân đến muộn và ngắn; mùa hè ấm, ngày rất dài — ở Saint Petersburg cuối tháng 6 có «đêm trắng», trời gần như không tối. Mùa thu lá vàng rực rỡ, là đề tài yêu thích của thơ ca Nga."
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Nói chuyện thời tiết",
+        "text": "Như người Việt, người Nga hay mở đầu câu chuyện bằng thời tiết. Sau này bạn sẽ học cách nói «Hôm nay lạnh quá!» — một câu cực kỳ hữu ích vào mùa đông."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Hiện tượng", "Quy tắc", "Ví dụ"],
+      "rows": [
+        ["Trọng âm", "một âm tiết mạnh, dài; vị trí phải học thuộc", "соба́ка, молоко́"],
+        ["ё", "luôn được nhấn", "мёд, сёстры"],
+        ["а́канье", "о không nhấn → [а] (trước âm nhấn) / [ə]", "вода́ [вада́], ле́то [ле́тə]"],
+        ["и́канье", "е, я không nhấn → [и]", "сестра́ [систра́], язы́к [йизы́к]"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a0-05.t01",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["соба́ка", "молоко́", "ле́то", "пого́да"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t02",
+        "type": "mcq",
+        "instruction": "Chọn cách đọc đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Từ вода́ đọc là gì?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "[вада́]",
+            "correct": true,
+            "explain": "Đúng: о ngay trước âm nhấn → [а]."
+          },
+          {
+            "text": "[вода́] với о rõ",
+            "correct": false,
+            "explain": "о không nhấn phải giảm."
+          },
+          {
+            "text": "[во́да]",
+            "correct": false,
+            "explain": "Trọng âm ở âm tiết cuối."
+          },
+          {
+            "text": "[вуда́]",
+            "correct": false,
+            "explain": "о giảm thành [а], không phải [у]."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn từ đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "сестра́"
+        },
+        "prompt": "Bạn nghe thấy từ nào?",
+        "options": [
+          {
+            "text": "сестра́",
+            "correct": true,
+            "explain": "Đúng: [систра́]."
+          },
+          {
+            "text": "весна́",
+            "correct": false,
+            "explain": "весна́ bắt đầu bằng [в]."
+          },
+          {
+            "text": "гора́",
+            "correct": false,
+            "explain": "гора́ bắt đầu bằng [г]."
+          },
+          {
+            "text": "зима́",
+            "correct": false,
+            "explain": "зима́ bắt đầu bằng [з]."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t04",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "мо́ре",
+            "right": "biển"
+          },
+          {
+            "left": "окно́",
+            "right": "cửa sổ"
+          },
+          {
+            "left": "ма́льчик",
+            "right": "cậu bé"
+          },
+          {
+            "left": "де́вочка",
+            "right": "cô bé"
+          },
+          {
+            "left": "мину́та",
+            "right": "phút"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t05",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "prompt": "Câu nào ĐÚNG về trọng âm tiếng Nga?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Vị trí trọng âm không cố định, cần học cùng từ.",
+            "correct": true,
+            "explain": "Đúng: соба́ка nhấn giữa, молоко́ nhấn cuối, ле́то nhấn đầu."
+          },
+          {
+            "text": "Trọng âm luôn ở âm tiết cuối.",
+            "correct": false,
+            "explain": "ле́то, ко́шка nhấn âm tiết đầu."
+          },
+          {
+            "text": "Trọng âm là thanh sắc như tiếng Việt.",
+            "correct": false,
+            "explain": "Trọng âm là đọc mạnh, dài, không phải lên giọng."
+          },
+          {
+            "text": "Từ nào cũng có hai âm nhấn.",
+            "correct": false,
+            "explain": "Mỗi từ chỉ có một âm tiết được nhấn."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t06",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Вот молоко́."
+        },
+        "answers": ["Вот молоко́."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Ở kia có biển.",
+        "answers": ["Там мо́ре."],
+        "traps": [
+          {
+            "answer": "Тут мо́ре.",
+            "explain": "«Ở kia» là там; тут là «ở đây»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t08",
+        "type": "gap",
+        "instruction": "Chọn từ phù hợp.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "Вот зима́, а э́то [[0]].",
+        "translation": "Đây là mùa đông, còn đây là mùa hè.",
+        "gaps": [
+          {
+            "answers": ["ле́то"],
+            "options": ["ле́то", "окно́", "ме́сто"],
+            "traps": [
+              {
+                "answer": "окно́",
+                "explain": "окно́ là cửa sổ."
+              },
+              {
+                "answer": "ме́сто",
+                "explain": "ме́сто là chỗ, nơi."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t09",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Тут ко́шка и соба́ка."
+        },
+        "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Ở đây có con mèo và con chó.",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "Ở kia có con mèo và con chó.",
+            "correct": false,
+            "explain": "«Ở kia» là там."
+          },
+          {
+            "text": "Đây là cậu bé và cô bé.",
+            "correct": false,
+            "explain": "Đó là ма́льчик и де́вочка."
+          },
+          {
+            "text": "Ở đây có sữa và nước.",
+            "correct": false,
+            "explain": "Đó là молоко́ и вода́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-05.t10",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Trong từ телефо́н, hai chữ е đầu đọc gần với âm nào?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "[и]",
+            "correct": true,
+            "explain": "Đúng: и́канье — [тилифо́н]."
+          },
+          {
+            "text": "[е] rõ",
+            "correct": false,
+            "explain": "е không nhấn bị giảm."
+          },
+          {
+            "text": "[а]",
+            "correct": false,
+            "explain": "е giảm thành [и], không phải [а]."
+          },
+          {
+            "text": "[о]",
+            "correct": false,
+            "explain": "Không có [о] ở đây."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

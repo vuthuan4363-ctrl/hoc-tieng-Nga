@@ -59,19 +59,26 @@ export interface Lexicon {
 }
 
 let lexiconP: Promise<Lexicon> | null = null;
+let partialLexicon = false;
 
-/** Từ điển + bảng dạng từ của mọi cấp hiện có. */
+/**
+ * Từ điển + bảng dạng từ của mọi cấp hiện có.
+ * Khi offline mà mới tải một vài cấp, vẫn dùng được phần đã có; lần gọi sau sẽ thử tải lại phần thiếu.
+ */
 export function loadLexicon(): Promise<Lexicon> {
   lexiconP ??= (async () => {
     const c = await loadCatalog();
-    const [dicts, morphs] = await Promise.all([
-      Promise.all(
-        levelsWith(c, 'dict.json').map((L) => getJson<DictEntry[]>(`data/${L}/dict.json`)),
-      ),
-      Promise.all(
-        levelsWith(c, 'morph.json').map((L) => getJson<MorphTable>(`data/${L}/morph.json`)),
-      ),
+    const settle = <T>(ps: Promise<T>[]) => Promise.allSettled(ps);
+    const [dictR, morphR] = await Promise.all([
+      settle(levelsWith(c, 'dict.json').map((L) => getJson<DictEntry[]>(`data/${L}/dict.json`))),
+      settle(levelsWith(c, 'morph.json').map((L) => getJson<MorphTable>(`data/${L}/morph.json`))),
     ]);
+    const ok = <T>(rs: PromiseSettledResult<T>[]) =>
+      rs.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
+    const dicts = ok(dictR);
+    const morphs = ok(morphR);
+    if (!dicts.length) throw new Error('Không tải được từ điển');
+    if (dicts.length < dictR.length || morphs.length < morphR.length) partialLexicon = true;
     const all = dicts.flat();
     const entries = new Map(all.map((e) => [e.id, e]));
     const morph = new Map<string, MorphParse[]>();
@@ -79,8 +86,20 @@ export function loadLexicon(): Promise<Lexicon> {
       for (const [k, v] of Object.entries(t)) if (!morph.has(k)) morph.set(k, v);
     return { entries, all, morph };
   })();
-  lexiconP.catch(() => (lexiconP = null));
-  return lexiconP;
+  const p = lexiconP;
+  p.then(
+    () => {
+      // Thiếu cấp nào thì lần sau tải lại (ví dụ khi có mạng trở lại).
+      if (partialLexicon && lexiconP === p) {
+        partialLexicon = false;
+        lexiconP = null;
+      }
+    },
+    () => {
+      if (lexiconP === p) lexiconP = null;
+    },
+  );
+  return p;
 }
 
 export interface WordLookup {

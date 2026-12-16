@@ -40,7 +40,13 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
 - [ ] E. Onboarding, test xếp lớp, đặt mục tiêu, trang Lộ trình, «Hôm nay học gì».
 - [ ] G. Ngân hàng câu hỏi xếp lớp A0–A2.
 - [ ] I. 3 trò chơi.
-- [ ] 6 Unit A0 + audio.
+- [x] **6 Unit A0 + audio** — `content/a0/01…06`: Алфави́т; Сыр, мир, мёд (nguyên âm cứng/mềm, ы/и);
+  Хлеб и друг (hữu thanh/vô thanh, vô thanh hoá, đồng hoá); Щи и борщ (ш ж щ ч ц, р rung, л/ль, ъ/ь);
+  Молоко́ и вода́ (trọng âm, а́канье, и́канье); Кто э́то? Что э́то? (ИК-1…ИК-4, chữ viết tay). Mỗi Unit đủ 11 phần,
+  18–24 từ, 17–18 bài luyện, bài kiểm tra 10 câu. Các từ chức năng э́то, да, нет, вот, кто, что, а, мы, семья́, как,
+  и, а́канье chuyển từ A1 xuống A0 (A1-01 còn 21 từ mới). Audio MP3 32 kbps mono: A0 3,5 MB, A1 1,4 MB,
+  chung 28 KB. Từ điển offline dùng được khi mới tải một phần các cấp. E2E: mọi Unit mở được, không lỗi a11y.
+  Chưa có font chữ viết tay (chưa tìm được font Kirin viết tay giấy phép OFL phù hợp) — phần chữ viết tay mô tả bằng lời.
 
 ---
 

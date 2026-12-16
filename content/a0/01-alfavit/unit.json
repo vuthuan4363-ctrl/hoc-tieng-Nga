@@ -1,0 +1,1640 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a0-01",
+  "level": "a0",
+  "order": 1,
+  "titleRu": "Алфави́т",
+  "titleVi": "Chữ quen và chữ lạ",
+  "minutes": 40,
+  "topics": ["alphabet", "city"],
+  "goals": [
+    "Nhận ra 33 chữ cái tiếng Nga và chia chúng thành ba nhóm.",
+    "Đọc đúng các «bạn giả» В, Н, Р, С, У, Х — không đọc theo chữ Việt.",
+    "Đọc và viết 20 từ ngắn chỉ người, vật, địa điểm quen thuộc.",
+    "Giới thiệu đồ vật, địa điểm bằng Э́то … / Вот … và trả lời Да / Нет."
+  ],
+  "vocab": [
+    {
+      "id": "alfavit",
+      "ru": "алфави́т",
+      "ipa": "ɐlfɐˈvʲit",
+      "vi": ["bảng chữ cái"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "алфави́та",
+        "nomPl": "алфави́ты"
+      },
+      "note": "Bảng chữ cái tiếng Nga có 33 chữ.",
+      "examples": [
+        {
+          "ru": "Вот алфави́т.",
+          "vi": "Bảng chữ cái đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bukva",
+      "ru": "бу́ква",
+      "ipa": "ˈbukvə",
+      "vi": ["chữ cái"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "бу́квы",
+        "nomPl": "бу́квы"
+      },
+      "examples": [
+        {
+          "ru": "Э́то бу́ква «м».",
+          "vi": "Đây là chữ «m»."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mama",
+      "ru": "ма́ма",
+      "ipa": "ˈmamə",
+      "vi": ["mẹ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ма́мы",
+        "nomPl": "ма́мы"
+      },
+      "viNote": "Âm tiết sau đọc nhẹ, gần như [мамơ] — không đọc «ma-ma» đều nhau như tiếng Việt.",
+      "examples": [
+        {
+          "ru": "Вот ма́ма.",
+          "vi": "Mẹ đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "papa",
+      "ru": "па́па",
+      "ipa": "ˈpapə",
+      "vi": ["bố"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "па́пы",
+        "nomPl": "па́пы"
+      },
+      "note": "Па́па tận cùng bằng -а nhưng là giống đực (vì chỉ người đàn ông).",
+      "examples": [
+        {
+          "ru": "Э́то па́па.",
+          "vi": "Đây là bố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dom",
+      "ru": "дом",
+      "ipa": "dom",
+      "vi": ["ngôi nhà, nhà"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "до́ма",
+        "nomPl": "дома́"
+      },
+      "examples": [
+        {
+          "ru": "Вот дом.",
+          "vi": "Ngôi nhà đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kot",
+      "ru": "кот",
+      "ipa": "kot",
+      "vi": ["con mèo (đực)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "кота́",
+        "nomPl": "коты́"
+      },
+      "examples": [
+        {
+          "ru": "Там кот.",
+          "vi": "Ở kia có con mèo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sok",
+      "ru": "сок",
+      "ipa": "sok",
+      "vi": ["nước ép, nước hoa quả"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "со́ка",
+        "nomPl": "со́ки"
+      },
+      "viNote": "С đọc là [s], không phải [k] như chữ c trong tiếng Việt.",
+      "examples": [
+        {
+          "ru": "Э́то сок.",
+          "vi": "Đây là nước ép."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sup",
+      "ru": "суп",
+      "ipa": "sup",
+      "vi": ["món súp, canh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "су́па",
+        "nomPl": "супы́"
+      },
+      "examples": [
+        {
+          "ru": "Вот суп.",
+          "vi": "Súp đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nos",
+      "ru": "нос",
+      "ipa": "nos",
+      "vi": ["cái mũi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "но́са",
+        "nomPl": "носы́"
+      },
+      "viNote": "Н đọc là [n], С đọc là [s]: нос = [nos], không phải «hoc».",
+      "examples": [
+        {
+          "ru": "Э́то нос.",
+          "vi": "Đây là cái mũi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rot",
+      "ru": "рот",
+      "ipa": "rot",
+      "vi": ["cái miệng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "рта",
+        "nomPl": "рты"
+      },
+      "viNote": "Р là âm [r] rung đầu lưỡi, không phải [p]. Chữ cái p của tiếng Việt ứng với П trong tiếng Nga.",
+      "examples": [
+        {
+          "ru": "Вот рот.",
+          "vi": "Miệng đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "most",
+      "ru": "мост",
+      "ipa": "most",
+      "vi": ["cây cầu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "моста́",
+        "nomPl": "мосты́"
+      },
+      "viNote": "Đọc liền cụm -ст ở cuối, đừng thêm nguyên âm thành «mốt-sơ-tơ».",
+      "examples": [
+        {
+          "ru": "Там мост.",
+          "vi": "Ở kia có cây cầu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tort",
+      "ru": "торт",
+      "ipa": "tort",
+      "vi": ["bánh ga-tô, bánh kem"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "то́рта",
+        "nomPl": "то́рты"
+      },
+      "examples": [
+        {
+          "ru": "Э́то торт.",
+          "vi": "Đây là bánh kem."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "metro",
+      "ru": "метро́",
+      "ipa": "mʲɪˈtro",
+      "vi": ["tàu điện ngầm"],
+      "pos": "noun",
+      "gender": "n",
+      "note": "Danh từ mượn, không biến đổi đuôi.",
+      "viNote": "Е không nhấn đọc nhẹ gần như [и]: [митро́].",
+      "examples": [
+        {
+          "ru": "Там метро́.",
+          "vi": "Ở kia có ga tàu điện ngầm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kafe",
+      "ru": "кафе́",
+      "ipa": "kɐˈfɛ",
+      "vi": ["quán cà phê, quán ăn nhỏ"],
+      "pos": "noun",
+      "gender": "n",
+      "note": "Danh từ mượn, không biến đổi đuôi. Chữ е sau ф ở đây đọc cứng [э].",
+      "examples": [
+        {
+          "ru": "Тут кафе́.",
+          "vi": "Ở đây có quán cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "taksi",
+      "ru": "такси́",
+      "ipa": "tɐkˈsʲi",
+      "vi": ["tắc-xi"],
+      "pos": "noun",
+      "gender": "n",
+      "note": "Danh từ mượn, không biến đổi đuôi.",
+      "examples": [
+        {
+          "ru": "Вот такси́.",
+          "vi": "Tắc-xi đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "park",
+      "ru": "парк",
+      "ipa": "park",
+      "vi": ["công viên"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "па́рка",
+        "nomPl": "па́рки"
+      },
+      "examples": [
+        {
+          "ru": "Там парк.",
+          "vi": "Ở kia có công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bank",
+      "ru": "банк",
+      "ipa": "bank",
+      "vi": ["ngân hàng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ба́нка",
+        "nomPl": "ба́нки"
+      },
+      "examples": [
+        {
+          "ru": "Тут банк.",
+          "vi": "Ở đây có ngân hàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sport",
+      "ru": "спорт",
+      "ipa": "sport",
+      "vi": ["thể thao"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "спо́рта"
+      },
+      "examples": [
+        {
+          "ru": "Э́то спорт.",
+          "vi": "Đây là thể thao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "eto",
+      "ru": "э́то",
+      "ipa": "ˈɛtə",
+      "vi": ["đây là, đó là, kia là"],
+      "pos": "part",
+      "note": "Dùng để giới thiệu, chỉ người hoặc vật: Э́то ма́ма. Không dùng э́то thay cho «là» giữa chủ ngữ và vị ngữ.",
+      "examples": [
+        {
+          "ru": "Э́то дом.",
+          "vi": "Đây là ngôi nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "da",
+      "ru": "да",
+      "ipa": "da",
+      "vi": ["vâng, có, đúng, ừ"],
+      "pos": "part",
+      "examples": [
+        {
+          "ru": "Э́то кафе́? — Да.",
+          "vi": "Đây là quán cà phê à? — Vâng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "net",
+      "ru": "нет",
+      "ipa": "nʲet",
+      "vi": ["không"],
+      "pos": "part",
+      "examples": [
+        {
+          "ru": "Э́то банк? — Нет, э́то кафе́.",
+          "vi": "Đây là ngân hàng à? — Không, đây là quán cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vot",
+      "ru": "вот",
+      "ipa": "vot",
+      "vi": ["đây, kìa (chỉ vào vật/người)"],
+      "pos": "part",
+      "examples": [
+        {
+          "ru": "Вот метро́.",
+          "vi": "Ga tàu điện ngầm đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tam",
+      "ru": "там",
+      "ipa": "tam",
+      "vi": ["ở đó, ở kia"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Там парк.",
+          "vi": "Ở kia có công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tut",
+      "ru": "тут",
+      "ipa": "tut",
+      "vi": ["ở đây"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Тут кафе́.",
+          "vi": "Ở đây có quán cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Trên đường phố",
+    "situation": "Bố và con trai mới sang Moskva, đi dạo và đọc các biển hiệu. Toàn bộ từ trong bài đều viết bằng những chữ bạn học hôm nay.",
+    "speakers": [
+      {
+        "id": "papa",
+        "name": "Па́па",
+        "role": "người bố",
+        "voice": "dmitri"
+      },
+      {
+        "id": "syn",
+        "name": "Сын",
+        "role": "cậu con trai",
+        "voice": "denis"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "syn",
+        "ru": "Па́па, э́то банк?",
+        "vi": "Bố ơi, đây là ngân hàng ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Да, э́то банк.",
+        "vi": "Ừ, đây là ngân hàng."
+      },
+      {
+        "speaker": "syn",
+        "ru": "А там? Там кафе́?",
+        "vi": "Còn ở kia? Ở kia là quán cà phê ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Нет, там метро́.",
+        "vi": "Không, ở kia là ga tàu điện ngầm."
+      },
+      {
+        "speaker": "syn",
+        "ru": "А кафе́ тут?",
+        "vi": "Thế quán cà phê ở đây ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Да, вот кафе́. Тут сок и торт.",
+        "vi": "Ừ, quán cà phê đây. Ở đây có nước ép và bánh kem."
+      },
+      {
+        "speaker": "syn",
+        "ru": "Сок и торт! Па́па, вот такси́!",
+        "vi": "Nước ép và bánh kem! Bố ơi, tắc-xi kìa!",
+        "sceneNote": "Một chiếc tắc-xi dừng lại bên đường"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Нет, нет. Там парк и мост.",
+        "vi": "Thôi, thôi. Ở kia có công viên và cây cầu (mình đi bộ thôi)."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Ba nhóm chữ cái",
+      "id": "a0-01.g.letters",
+      "summary": "33 chữ cái tiếng Nga chia làm ba nhóm: giống chữ Latin và đọc giống; giống chữ Latin nhưng đọc khác («bạn giả»); và chữ hoàn toàn mới.",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Chữ Nga (chữ Kirin) có 33 chữ cái. Bạn đã biết chữ quốc ngữ — vốn dùng chữ Latin — nên đã nhận ra được nhiều chữ. Nhưng cần cẩn thận: có những chữ trông quen mà đọc khác hẳn."
+        },
+        {
+          "kind": "table",
+          "caption": "Nhóm 1 — trông quen, đọc giống",
+          "head": ["Chữ in hoa / thường", "Âm", "Ví dụ"],
+          "rows": [
+            ["А а", "[a]", "ма́ма"],
+            ["К к", "[k]", "кот"],
+            ["М м", "[m]", "метро́"],
+            ["О о", "[o] khi được nhấn", "дом"],
+            ["Т т", "[t]", "торт"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Nhóm 2 — «bạn giả»: trông quen nhưng đọc khác",
+          "head": ["Chữ", "Âm thật", "Dễ nhầm với", "Ví dụ"],
+          "rows": [
+            ["В в", "[v]", "b", "вот"],
+            ["Е е", "[je] / [e]", "e", "метро́"],
+            ["Н н", "[n]", "h", "нос"],
+            ["Р р", "[r] rung", "p", "рот"],
+            ["С с", "[s]", "c đọc [k]", "сок"],
+            ["У у", "[u]", "y", "суп"],
+            ["Х х", "[x] như kh", "x đọc [s]", "—"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Nhóm 3 — chữ mới",
+          "head": ["Chữ", "Âm", "Ghi nhớ"],
+          "rows": [
+            ["Б б", "[b]", "giống số 6"],
+            ["Г г", "[g]", "như chữ r ngược"],
+            ["Д д", "[d]", "như ngôi nhà có chân"],
+            ["Ж ж", "[ʐ] như gi", "con bọ có 6 chân"],
+            ["З з", "[z]", "giống số 3"],
+            ["И и", "[i]", "như N viết ngược"],
+            ["Й й", "[j] ngắn", "и có mũ"],
+            ["Л л", "[l]", "mái nhà"],
+            ["П п", "[p]", "cái cổng"],
+            ["Ф ф", "[f]", "vòng tròn có que"],
+            ["Ц ц", "[ts]", "có đuôi nhỏ"],
+            ["Ч ч", "[tɕ] như ch", "như số 4"],
+            ["Ш ш", "[ʂ] như s nặng", "cái lược 3 răng"],
+            ["Щ щ", "[ɕː] như s mềm, dài", "ш có đuôi"],
+            ["Ъ ъ", "không có âm", "dấu cứng"],
+            ["Ы ы", "[ɨ] như ư", "hai nét"],
+            ["Ь ь", "không có âm", "dấu mềm"],
+            ["Э э", "[e] như e", "số 3 ngược"],
+            ["Ю ю", "[ju] như iu", "IO"],
+            ["Я я", "[ja] như ia", "R ngược"],
+            ["Ё ё", "[jo] như iô", "е có hai chấm"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Ba cặp người Việt hay nhầm nhất",
+          "text": "Р là [r], không phải [p]; Н là [n], không phải [h]; С là [s], không phải [k]. Đọc chậm từ рот, нос, сок rồi so với cách đọc theo chữ Việt: «pốt», «hốc», «cốc» — hoàn toàn sai."
+        },
+        {
+          "kind": "p",
+          "text": "Mỗi chữ có dạng in hoa và in thường. Phần lớn chữ thường chỉ là chữ hoa thu nhỏ (К — к, М — м, Т — т), trừ Б — б và một vài chữ khác."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt cũng dùng chữ, nhưng là chữ Latin có thêm dấu. Chữ Kirin là một bảng chữ khác, chỉ có một số chữ trùng hình.",
+        "Trong tiếng Việt, «c» đọc [k], «x» đọc [s], «p» đọc [p]. Trong tiếng Nga, С đọc [s], Х đọc [kh], Р đọc [r] — đừng để thói quen đọc chữ Việt đánh lừa.",
+        "Tiếng Nga không có dấu thanh. Dấu ´ trong sách học chỉ đánh dấu trọng âm (học kỹ ở Unit 5)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Đọc theo chữ: «viết sao đọc gần vậy»",
+      "id": "a0-01.g.reading",
+      "summary": "Tiếng Nga khá gần với nguyên tắc «viết sao đọc vậy»: đọc lần lượt từng chữ, nối liền các âm, nhấn vào âm tiết có dấu ´.",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Muốn đọc một từ mới, hãy đọc từng chữ một rồi nối liền lại, không ngắt quãng giữa các phụ âm."
+        },
+        {
+          "kind": "diagram",
+          "caption": "Đọc từ торт",
+          "steps": ["т [t]", "о [o]", "р [r]", "т [t]", "→ торт"]
+        },
+        {
+          "kind": "p",
+          "text": "Từ nhiều âm tiết luôn có một âm tiết được nhấn (có dấu ´). Âm tiết đó đọc dài và rõ hơn: ма́ма, метро́, такси́."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Э́то дом.",
+              "vi": "Đây là ngôi nhà."
+            },
+            {
+              "ru": "Вот парк.",
+              "vi": "Công viên đây."
+            },
+            {
+              "ru": "Там мост.",
+              "vi": "Ở kia có cây cầu."
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Câu «Đây là …» không cần động từ «là»",
+          "text": "Э́то дом. = «Đây là ngôi nhà.» Tiếng Nga không cần từ «là» ở thì hiện tại."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt đọc mỗi âm tiết tách rời. Tiếng Nga đọc liền các âm trong một từ, kể cả khi có nhiều phụ âm đứng cạnh nhau như -ст trong мост.",
+        "Câu «Đây là …» trong tiếng Việt có chữ «là»; tiếng Nga chỉ cần Э́то …"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Phân biệt Р, Н, С với cách đọc chữ Việt",
+    "id": "a0-01.pr.false-friends",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ba chữ Р, Н, С rất dễ đọc nhầm theo thói quen chữ Việt. Hãy nghe kỹ và đọc theo."
+      },
+      {
+        "kind": "table",
+        "caption": "Đọc đúng và đọc sai",
+        "head": ["Từ", "Đọc đúng", "Đọc sai theo chữ Việt"],
+        "rows": [
+          ["рот", "[rot]", "«pốt»"],
+          ["нос", "[nos]", "«hốc»"],
+          ["сок", "[sok]", "«cốc»"],
+          ["суп", "[sup]", "«cúp»"]
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Р là âm r rung: đầu lưỡi chạm nhẹ vào lợi trên rồi rung. Nếu chưa rung được, tạm thời đọc như r của giọng miền Nam, nhưng đừng bao giờ đọc thành [p]."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Phụ âm cuối phải nghe rõ",
+        "text": "Trong tiếng Việt, -t, -p, -c cuối từ bị «nuốt» (không bật hơi). Trong tiếng Nga, phụ âm cuối được phát âm rõ: кот, суп, сок — bật nhẹ âm cuối ra."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "рот",
+        "vi": "cái miệng"
+      },
+      {
+        "ru": "нос",
+        "vi": "cái mũi"
+      },
+      {
+        "ru": "сок",
+        "vi": "nước ép"
+      },
+      {
+        "ru": "суп",
+        "vi": "món súp"
+      },
+      {
+        "ru": "торт",
+        "vi": "bánh kem"
+      },
+      {
+        "ru": "Э́то нос, а э́то рот.",
+        "vi": "Đây là mũi, còn đây là miệng."
+      }
+    ],
+    "exercises": ["a0-01.p05", "a0-01.p06"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a0-01.p01",
+      "type": "match",
+      "instruction": "Nối chữ Nga với âm đúng của nó.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Đây là sáu «bạn giả»: trông giống chữ Latin nhưng đọc khác.",
+      "pairs": [
+        {
+          "left": "Р",
+          "right": "[r] rung"
+        },
+        {
+          "left": "Н",
+          "right": "[n]"
+        },
+        {
+          "left": "С",
+          "right": "[s]"
+        },
+        {
+          "left": "В",
+          "right": "[v]"
+        },
+        {
+          "left": "У",
+          "right": "[u]"
+        },
+        {
+          "left": "Х",
+          "right": "[kh]"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p02",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Chữ Н đọc như thế nào?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[n] như n trong «nam»",
+          "correct": true,
+          "explain": "Đúng. Н là [n]: нос, нет."
+        },
+        {
+          "text": "[h] như h trong «hoa»",
+          "correct": false,
+          "explain": "Н trông giống chữ H Latin nhưng đọc là [n]. Tiếng Nga dùng Х cho âm gần với kh."
+        },
+        {
+          "text": "[i]",
+          "correct": false,
+          "explain": "Âm [i] được viết bằng chữ И, không phải Н."
+        },
+        {
+          "text": "[m]",
+          "correct": false,
+          "explain": "Âm [m] là chữ М."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Từ сок đọc là gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[sok]",
+          "correct": true,
+          "explain": "Đúng. С = [s], о = [o], к = [k]."
+        },
+        {
+          "text": "[kok]",
+          "correct": false,
+          "explain": "С trong tiếng Nga luôn đọc [s], không phải [k] như chữ c tiếng Việt."
+        },
+        {
+          "text": "[sop]",
+          "correct": false,
+          "explain": "Chữ cuối là к = [k], không phải п."
+        },
+        {
+          "text": "[cốc]",
+          "correct": false,
+          "explain": "Đây là cách đọc theo chữ Việt. Chữ С là [s]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p04",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ма́ма",
+          "right": "mẹ"
+        },
+        {
+          "left": "па́па",
+          "right": "bố"
+        },
+        {
+          "left": "дом",
+          "right": "ngôi nhà"
+        },
+        {
+          "left": "кот",
+          "right": "con mèo"
+        },
+        {
+          "left": "мост",
+          "right": "cây cầu"
+        },
+        {
+          "left": "банк",
+          "right": "ngân hàng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p05",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["рот", "кот"],
+      "play": 0,
+      "explainPair": "рот (miệng) bắt đầu bằng [r] rung; кот (con mèo) bắt đầu bằng [k]. Hãy nghe phụ âm đầu.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p06",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn từ đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "нос"
+      },
+      "prompt": "Bạn nghe thấy từ nào?",
+      "options": [
+        {
+          "text": "нос",
+          "correct": true,
+          "explain": "Đúng: [nos] — cái mũi."
+        },
+        {
+          "text": "сок",
+          "correct": false,
+          "explain": "сок là [sok]: bắt đầu bằng [s]."
+        },
+        {
+          "text": "суп",
+          "correct": false,
+          "explain": "суп là [sup]: nguyên âm [u]."
+        },
+        {
+          "text": "рот",
+          "correct": false,
+          "explain": "рот bắt đầu bằng [r]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p07",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Từ có hai âm tiết trở lên luôn có một âm tiết được nhấn. Ở từ mượn như метро́, кафе́, такси́, trọng âm rơi vào âm tiết cuối.",
+      "words": ["ма́ма", "па́па", "метро́", "кафе́", "такси́", "алфави́т"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p08",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Chữ nào KHÔNG có trong tiếng Việt?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ж",
+          "correct": true,
+          "explain": "Đúng. Ж là chữ mới, đọc gần như gi trong «gia» (giọng Bắc cũ)."
+        },
+        {
+          "text": "К",
+          "correct": false,
+          "explain": "К có hình và âm giống k trong tiếng Việt."
+        },
+        {
+          "text": "О",
+          "correct": false,
+          "explain": "О giống chữ o."
+        },
+        {
+          "text": "Т",
+          "correct": false,
+          "explain": "Т giống chữ t."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p09",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Э́то кафе́."
+      },
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Đây là quán cà phê.",
+          "correct": true,
+          "explain": "Đúng: Э́то кафе́."
+        },
+        {
+          "text": "Đây là ngân hàng.",
+          "correct": false,
+          "explain": "«Ngân hàng» là банк."
+        },
+        {
+          "text": "Ở kia có công viên.",
+          "correct": false,
+          "explain": "Câu đó là Там парк."
+        },
+        {
+          "text": "Tắc-xi đây.",
+          "correct": false,
+          "explain": "Câu đó là Вот такси́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p10",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Э́то [[0]]? — Нет, э́то банк.",
+      "translation": "Đây là quán cà phê à? — Không, đây là ngân hàng.",
+      "gaps": [
+        {
+          "answers": ["кафе́"],
+          "options": ["кафе́", "банк", "да"],
+          "traps": [
+            {
+              "answer": "банк",
+              "explain": "Người trả lời nói «Không, đây là ngân hàng», nên câu hỏi không thể là «Đây là ngân hàng à?»."
+            },
+            {
+              "answer": "да",
+              "explain": "да nghĩa là «vâng», không phải tên một địa điểm."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p11",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "a0-01.g.reading",
+      "difficulty": 1,
+      "text": "Э́то метро́? — [[0]], э́то метро́.",
+      "translation": "Đây là tàu điện ngầm à? — Vâng, đây là tàu điện ngầm.",
+      "gaps": [
+        {
+          "answers": ["Да"],
+          "options": ["Да", "Нет", "Вот"],
+          "traps": [
+            {
+              "answer": "Нет",
+              "explain": "Phần sau khẳng định «đây là tàu điện ngầm», nên phải trả lời Да (vâng)."
+            },
+            {
+              "answer": "Вот",
+              "explain": "Вот nghĩa là «đây, kìa», không dùng để trả lời có/không."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p12",
+      "type": "dictation",
+      "instruction": "Nghe và viết từ bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "кот"
+      },
+      "answers": ["кот"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p13",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 2,
+      "explain": "Ba chữ В, о, т: chữ В đọc [v], không phải [b].",
+      "audio": {
+        "ru": "Вот дом."
+      },
+      "answers": ["Вот дом."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p14",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "explain": "а nghĩa là «còn» — dùng để đối chiếu hai người, hai vật.",
+      "sentence": "Э́то па́па, а э́то ма́ма.",
+      "alternatives": [],
+      "translation": "Đây là bố, còn đây là mẹ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Đây là công viên.",
+      "answers": ["Э́то парк."],
+      "traps": [
+        {
+          "answer": "Тут парк.",
+          "explain": "Тут парк nghĩa là «Ở đây có công viên». Câu giới thiệu «Đây là …» dùng Э́то: Э́то парк."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p16",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то дом. Тут банк и кафе́. Там парк и мост.",
+      "translation": "Đây là ngôi nhà. Ở đây có ngân hàng và quán cà phê. Ở kia có công viên và cây cầu.",
+      "statements": [
+        {
+          "text": "Ở đây có quán cà phê.",
+          "answer": "true",
+          "explain": "Тут банк и кафе́ — ở đây có ngân hàng và quán cà phê."
+        },
+        {
+          "text": "Cây cầu ở ngay đây.",
+          "answer": "false",
+          "explain": "Там парк и мост — cây cầu ở đằng kia (там), không phải ở đây (тут)."
+        },
+        {
+          "text": "Quán cà phê có bánh kem.",
+          "answer": "ni",
+          "explain": "Đoạn văn không nói quán cà phê bán gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-01.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Trả lời «Да» thì phải nhắc lại đúng vật được hỏi: кот.",
+      "sentence": "Э́то кот? — Да, э́то нос.",
+      "errorIndex": 3,
+      "corrections": ["кот"],
+      "translation": "Đây là con mèo à? — Vâng, đây là con mèo.",
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: biển hiệu trên phố",
+    "intro": "Một người đi dạo đọc to các biển hiệu. Nghe hai lần, lần đầu chỉ nghe, lần hai trả lời câu hỏi.",
+    "audio": [
+      {
+        "ru": "Вот банк. Тут кафе́. Там метро́ и парк.",
+        "voice": "dmitri"
+      }
+    ],
+    "translation": "Ngân hàng đây. Ở đây có quán cà phê. Ở kia có ga tàu điện ngầm và công viên.",
+    "exercises": [
+      {
+        "id": "a0-01.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот банк. Тут кафе́. Там метро́ и парк."
+        },
+        "prompt": "Cái gì ở «đây» (тут)?",
+        "options": [
+          {
+            "text": "Quán cà phê",
+            "correct": true,
+            "explain": "Тут кафе́ — ở đây có quán cà phê."
+          },
+          {
+            "text": "Công viên",
+            "correct": false,
+            "explain": "Công viên ở đằng kia: Там … парк."
+          },
+          {
+            "text": "Tàu điện ngầm",
+            "correct": false,
+            "explain": "Tàu điện ngầm ở đằng kia: Там метро́."
+          },
+          {
+            "text": "Cây cầu",
+            "correct": false,
+            "explain": "Bài nghe không nhắc tới cây cầu."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот банк. Тут кафе́. Там метро́ и парк."
+        },
+        "prompt": "Bài nghe nhắc tới mấy địa điểm?",
+        "options": [
+          {
+            "text": "Bốn",
+            "correct": true,
+            "explain": "банк, кафе́, метро́, парк — bốn địa điểm."
+          },
+          {
+            "text": "Ba",
+            "correct": false,
+            "explain": "Đếm lại: банк, кафе́, метро́, парк."
+          },
+          {
+            "text": "Hai",
+            "correct": false,
+            "explain": "Đếm lại: банк, кафе́, метро́, парк."
+          },
+          {
+            "text": "Năm",
+            "correct": false,
+            "explain": "Chỉ có bốn: банк, кафе́, метро́, парк."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: đọc to biển hiệu",
+    "intro": "Nghe câu mẫu rồi đọc theo ngay (shadowing). Sau đó tự ghi âm và nghe lại để so sánh. Âm thanh chỉ nằm trên máy của bạn.",
+    "lines": [
+      {
+        "ru": "Э́то банк.",
+        "vi": "Đây là ngân hàng."
+      },
+      {
+        "ru": "Вот метро́.",
+        "vi": "Ga tàu điện ngầm đây."
+      },
+      {
+        "ru": "Там парк и мост.",
+        "vi": "Ở kia có công viên và cây cầu."
+      },
+      {
+        "ru": "Тут кафе́: сок и торт.",
+        "vi": "Ở đây có quán cà phê: nước ép và bánh kem."
+      },
+      {
+        "ru": "Э́то нос, а э́то рот.",
+        "vi": "Đây là mũi, còn đây là miệng."
+      }
+    ],
+    "tasks": [
+      "Đọc theo mẫu từng câu, chú ý Р rung trong рот, торт, парк.",
+      "Ghi âm rồi nghe lại: bạn đã đọc rõ phụ âm cuối (-т, -к, -п) chưa?",
+      "Chỉ vào đồ vật quanh bạn hoặc ảnh trên điện thoại và nói Э́то … / Вот … với những từ đã học."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: chép chữ và từ",
+    "exercises": [
+      {
+        "id": "a0-01.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chép lại bằng chữ in thường: ДОМ, КОТ, СОК, МОСТ, ПАРК, БАНК. Sau đó viết ba câu «Đây là …» với ba từ bất kỳ.",
+        "sample": "дом, кот, сок, мост, парк, банк. Э́то дом. Э́то кот. Э́то парк.",
+        "sampleTranslation": "nhà, mèo, nước ép, cầu, công viên, ngân hàng. Đây là ngôi nhà. Đây là con mèo. Đây là công viên.",
+        "criteria": [
+          "Viết đúng chữ thường: к, м, т nhỏ hơn chữ hoa nhưng cùng hình.",
+          "Không lẫn Р với П, Н với И.",
+          "Câu bắt đầu bằng chữ hoa Э và kết thúc bằng dấu chấm.",
+          "Không thêm «là» vào câu."
+        ],
+        "minWords": 6,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Ở kia có ga tàu điện ngầm.",
+        "answers": ["Там метро́."],
+        "traps": [
+          {
+            "answer": "Тут метро́.",
+            "explain": "тут là «ở đây»; «ở kia» là там."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: chữ Kirin đến từ đâu",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Chữ Kirin mang tên thánh Cyril (tiếng Nga gọi là Kirill), một nhà truyền giáo thế kỷ 9. Cyril và anh trai Methodius soạn ra bảng chữ Glagolitic để dịch kinh sách sang tiếng Slav; học trò của họ sau đó tạo ra bảng chữ dựa nhiều vào chữ Hy Lạp — đó là tiền thân của chữ Kirin ngày nay."
+      },
+      {
+        "kind": "p",
+        "text": "Vì gốc Hy Lạp, nhiều chữ Kirin giống chữ Latin (cũng có gốc Hy Lạp) nhưng âm đã khác. Chữ Р (r) chính là chữ rho của Hy Lạp, chữ С là sigma viết tròn."
+      },
+      {
+        "kind": "p",
+        "text": "Năm 1918, nước Nga cải cách chính tả, bỏ bớt vài chữ cổ. Bảng chữ hiện nay có 33 chữ. Nhiều nước khác cũng dùng chữ Kirin: Ukraina, Belarus, Bulgaria, Serbia, Kazakhstan, Mông Cổ…"
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Ngày chữ viết Slav",
+        "text": "Ngày 24 tháng 5 hằng năm, Nga và nhiều nước Slav kỷ niệm Ngày chữ viết và văn hoá Slav để tưởng nhớ Cyril và Methodius."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Nhóm", "Chữ", "Ghi nhớ"],
+      "rows": [
+        ["Trông quen, đọc giống", "А К М О Т", "đọc như tiếng Việt"],
+        ["«Bạn giả»", "В Е Н Р С У Х", "В [v], Н [n], Р [r], С [s], У [u], Х [kh]"],
+        ["Chữ mới", "Б Г Д Ж З И Й Л П Ф Ц Ч Ш Щ Ъ Ы Ь Э Ю Я Ё", "học dần ở Unit 2–4"],
+        ["Câu giới thiệu", "Э́то дом. Вот парк.", "không cần «là»"],
+        ["Có / không", "Да. Нет.", "vâng / không"],
+        ["Ở đây / ở kia", "тут / там", ""]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a0-01.t01",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Chữ Р đọc là gì?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "[r] rung",
+            "correct": true,
+            "explain": "Đúng: рот, торт."
+          },
+          {
+            "text": "[p]",
+            "correct": false,
+            "explain": "Âm [p] là chữ П."
+          },
+          {
+            "text": "[b]",
+            "correct": false,
+            "explain": "Âm [b] là chữ Б."
+          },
+          {
+            "text": "[n]",
+            "correct": false,
+            "explain": "Âm [n] là chữ Н."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t02",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Chữ С đọc là gì?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "[s]",
+            "correct": true,
+            "explain": "Đúng: сок, суп."
+          },
+          {
+            "text": "[k]",
+            "correct": false,
+            "explain": "Âm [k] là chữ К."
+          },
+          {
+            "text": "[ts]",
+            "correct": false,
+            "explain": "Âm [ts] là chữ Ц."
+          },
+          {
+            "text": "[z]",
+            "correct": false,
+            "explain": "Âm [z] là chữ З."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn từ đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "мост"
+        },
+        "prompt": "Bạn nghe thấy từ nào?",
+        "options": [
+          {
+            "text": "мост",
+            "correct": true,
+            "explain": "Đúng: [most]."
+          },
+          {
+            "text": "нос",
+            "correct": false,
+            "explain": "нос bắt đầu bằng [n]."
+          },
+          {
+            "text": "торт",
+            "correct": false,
+            "explain": "торт bắt đầu bằng [t]."
+          },
+          {
+            "text": "рот",
+            "correct": false,
+            "explain": "рот không có [s]."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t04",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "сок",
+            "right": "nước ép"
+          },
+          {
+            "left": "суп",
+            "right": "món súp"
+          },
+          {
+            "left": "нос",
+            "right": "cái mũi"
+          },
+          {
+            "left": "рот",
+            "right": "cái miệng"
+          },
+          {
+            "left": "торт",
+            "right": "bánh kem"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t05",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["метро́", "ма́ма", "такси́", "бу́ква"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t06",
+        "type": "gap",
+        "instruction": "Chọn từ phù hợp.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "Тут кафе́, а [[0]] парк.",
+        "translation": "Ở đây có quán cà phê, còn ở kia có công viên.",
+        "gaps": [
+          {
+            "answers": ["там"],
+            "options": ["там", "тут", "да"],
+            "traps": [
+              {
+                "answer": "тут",
+                "explain": "Đã nói тут (ở đây) cho quán cà phê; phần đối chiếu «còn ở kia» phải là там."
+              },
+              {
+                "answer": "да",
+                "explain": "да nghĩa là «vâng», không chỉ nơi chốn."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t07",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Э́то парк."
+        },
+        "answers": ["Э́то парк."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Đây là bố, còn đây là mẹ.",
+        "answers": ["Э́то па́па, а э́то ма́ма."],
+        "traps": [
+          {
+            "answer": "Э́то па́па, и э́то ма́ма.",
+            "explain": "Khi đối chiếu «còn …» dùng а, không phải и (và)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t09",
+        "type": "mcq",
+        "instruction": "Chọn câu trả lời phù hợp.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Э́то банк? (Thực ra đó là quán cà phê.)",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Нет, э́то кафе́.",
+            "correct": true,
+            "explain": "Đúng: phủ định rồi nói đúng tên địa điểm."
+          },
+          {
+            "text": "Да, э́то кафе́.",
+            "correct": false,
+            "explain": "Nói «Vâng» rồi lại nói tên khác là mâu thuẫn. Phải trả lời Нет."
+          },
+          {
+            "text": "Нет, э́то банк.",
+            "correct": false,
+            "explain": "Nói «Không» thì phải nêu địa điểm đúng: кафе́."
+          },
+          {
+            "text": "Вот банк.",
+            "correct": false,
+            "explain": "Câu này khẳng định đó là ngân hàng — sai với tình huống."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-01.t10",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Там метро́."
+        },
+        "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Ở kia có ga tàu điện ngầm.",
+            "correct": true,
+            "explain": "Đúng: Там метро́."
+          },
+          {
+            "text": "Ở đây có ga tàu điện ngầm.",
+            "correct": false,
+            "explain": "«Ở đây» là тут."
+          },
+          {
+            "text": "Tắc-xi đây.",
+            "correct": false,
+            "explain": "Câu đó là Вот такси́."
+          },
+          {
+            "text": "Đây là quán cà phê.",
+            "correct": false,
+            "explain": "Câu đó là Э́то кафе́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

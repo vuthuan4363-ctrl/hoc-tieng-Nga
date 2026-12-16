@@ -54,3 +54,36 @@ export async function gotoApp(page: Page, hash = '/') {
   await expect(page).toHaveURL(new RegExp(`#${hash.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`));
   await expect(page.locator('main h1').first()).toBeVisible();
 }
+
+/**
+ * Đánh dấu các Unit đã đạt (ghi thẳng vào IndexedDB của app) để mở khoá Unit phía sau.
+ * Cần gọi sau khi app đã mở ít nhất một lần (cơ sở dữ liệu đã được tạo).
+ */
+export async function markUnitsPassed(page: Page, units: { id: string; level: string }[]) {
+  await page.evaluate(async (list) => {
+    const db = await new Promise<IDBDatabase>((res, rej) => {
+      const r = indexedDB.open('hoc-tieng-nga');
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => rej(r.error);
+    });
+    const tx = db.transaction('units', 'readwrite');
+    const now = Date.now();
+    for (const u of list)
+      tx.objectStore('units').put({
+        unitId: u.id,
+        level: u.level,
+        done: [],
+        practiceBest: null,
+        testBest: 100,
+        passed: true,
+        skippedByTest: true,
+        startedAt: now,
+        updatedAt: now,
+      });
+    await new Promise((res, rej) => {
+      tx.oncomplete = res;
+      tx.onerror = () => rej(tx.error);
+    });
+    db.close();
+  }, units);
+}

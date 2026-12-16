@@ -1,4 +1,4 @@
-import { expect, expectNoSeriousA11y, gotoApp, test } from './fixtures';
+import { expect, expectNoSeriousA11y, gotoApp, markUnitsPassed, test } from './fixtures';
 
 const PAGES: [string, RegExp][] = [
   ['/', /^Chào buổi (sáng|trưa|chiều|tối)/],
@@ -40,19 +40,34 @@ test('đủ 11 phần của Unit mẫu đều mở được và không lỗi a11
     'summary',
   ];
   for (const part of parts) {
-    await gotoApp(page, `/unit/a1-01/${part}`);
+    await gotoApp(page, `/unit/a0-01/${part}`);
     await expect(page.locator('main h2').first()).toBeVisible();
     await page.waitForLoadState('networkidle');
     await expectNoSeriousA11y(page, part);
   }
 });
 
+const ORDER = ['a0-01', 'a0-02', 'a0-03', 'a0-04', 'a0-05', 'a0-06', 'a1-01'];
+for (const unit of ORDER.slice(1)) {
+  test(`Unit ${unit}: các phần chính mở được, không lỗi a11y nghiêm trọng`, async ({ page }) => {
+    await gotoApp(page, '/');
+    const before = ORDER.slice(0, ORDER.indexOf(unit));
+    await markUnitsPassed(page, before.map((id) => ({ id, level: id.slice(0, 2) })));
+    for (const part of ['vocab', 'dialogue', 'grammar', 'practice', 'summary']) {
+      await gotoApp(page, `/unit/${unit}/${part}`);
+      await expect(page.locator('main h2').first()).toBeVisible();
+      await page.waitForLoadState('networkidle');
+      await expectNoSeriousA11y(page, `${unit}/${part}`);
+    }
+  });
+}
+
 test('không có thanh cuộn ngang ở khổ hiện tại', async ({ page }) => {
   for (const path of [
     '/',
     '/learn',
-    '/unit/a1-01/vocab',
-    '/unit/a1-01/summary',
+    '/unit/a0-01/vocab',
+    '/unit/a0-01/summary',
     '/reference',
     '/settings',
   ]) {
@@ -66,7 +81,7 @@ test('không có thanh cuộn ngang ở khổ hiện tại', async ({ page }) =>
 });
 
 test('phóng chữ 200% không vỡ bố cục', async ({ page }) => {
-  await gotoApp(page, '/unit/a1-01/dialogue');
+  await gotoApp(page, '/unit/a0-01/dialogue');
   await page.evaluate(() => (document.documentElement.style.fontSize = '200%'));
   await page.waitForTimeout(100);
   const overflow = await page.evaluate(

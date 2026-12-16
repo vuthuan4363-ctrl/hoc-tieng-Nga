@@ -1,0 +1,1468 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a0-02",
+  "level": "a0",
+  "order": 2,
+  "titleRu": "Сыр, мир, мёд",
+  "titleVi": "Nguyên âm cứng và mềm, ы và и",
+  "minutes": 40,
+  "topics": ["food", "market"],
+  "goals": [
+    "Đọc đúng 10 nguyên âm và xếp chúng thành 5 cặp cứng – mềm.",
+    "Phân biệt ы và и, у và ю khi nghe và khi đọc (мы́ло — ми́ло, лук — люк).",
+    "Đọc phụ âm mềm trước я, ё, ю, и, е.",
+    "Gọi tên 20 món ăn, đồ vật và người thân quen thuộc."
+  ],
+  "vocab": [
+    {
+      "id": "my",
+      "ru": "мы",
+      "ipa": "mɨ",
+      "vi": ["chúng tôi, chúng ta"],
+      "pos": "pron",
+      "examples": [
+        {
+          "ru": "Мы до́ма.",
+          "vi": "Chúng tôi ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "viNote": "ы là nguyên âm [ɨ] gần như «ư» của tiếng Việt, nhưng lưỡi lùi sâu hơn. Đừng đọc мы thành «mi»."
+    },
+    {
+      "id": "syn",
+      "ru": "сын",
+      "ipa": "sɨn",
+      "vi": ["con trai"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сы́на",
+        "nomPl": "сыновья́"
+      },
+      "examples": [
+        {
+          "ru": "Э́то сын.",
+          "vi": "Đây là con trai (tôi)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "syr",
+      "ru": "сыр",
+      "ipa": "sɨr",
+      "vi": ["phô mai"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сы́ра",
+        "nomPl": "сыры́"
+      },
+      "examples": [
+        {
+          "ru": "Вот сыр и сок.",
+          "vi": "Phô mai và nước ép đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ryba",
+      "ru": "ры́ба",
+      "ipa": "ˈrɨbə",
+      "vi": ["con cá; món cá"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ры́бы",
+        "nomPl": "ры́бы"
+      },
+      "examples": [
+        {
+          "ru": "Тут ры́ба.",
+          "vi": "Ở đây có cá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mylo",
+      "ru": "мы́ло",
+      "ipa": "ˈmɨlə",
+      "vi": ["xà phòng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "мы́ла",
+        "nomPl": "мы́ла"
+      },
+      "examples": [
+        {
+          "ru": "Вот мы́ло.",
+          "vi": "Xà phòng đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "milo",
+      "ru": "ми́ло",
+      "ipa": "ˈmʲilə",
+      "vi": ["dễ thương, đáng yêu (nói về sự việc)", "thật dễ thương!"],
+      "pos": "adv",
+      "note": "Hay gặp trong câu cảm thán: Как ми́ло! — Dễ thương quá!",
+      "viNote": "мы́ло và ми́ло chỉ khác nhau ở ы/и. Đọc nhầm sẽ thành «xà phòng» thay vì «dễ thương».",
+      "examples": [
+        {
+          "ru": "Как ми́ло!",
+          "vi": "Dễ thương quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mir",
+      "ru": "мир",
+      "ipa": "mʲir",
+      "vi": ["thế giới", "hoà bình"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ми́ра",
+        "nomPl": "миры́"
+      },
+      "examples": [
+        {
+          "ru": "Э́то мир.",
+          "vi": "Đây là thế giới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "luk",
+      "ru": "лук",
+      "ipa": "luk",
+      "vi": ["hành (củ hành)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "лу́ка"
+      },
+      "examples": [
+        {
+          "ru": "Тут лук и ры́ба.",
+          "vi": "Ở đây có hành và cá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ljuk",
+      "ru": "люк",
+      "ipa": "lʲuk",
+      "vi": ["nắp cống, cửa sập"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "лю́ка",
+        "nomPl": "лю́ки"
+      },
+      "viNote": "лук và люк chỉ khác nhau ở у/ю: với ю, phụ âm л đứng trước đọc mềm.",
+      "examples": [
+        {
+          "ru": "Там люк.",
+          "vi": "Ở kia có nắp cống."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mjaso",
+      "ru": "мя́со",
+      "ipa": "ˈmʲasə",
+      "vi": ["thịt"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "мя́са"
+      },
+      "examples": [
+        {
+          "ru": "Вот мя́со и лук.",
+          "vi": "Thịt và hành đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mjach",
+      "ru": "мяч",
+      "ipa": "mʲætɕ",
+      "vi": ["quả bóng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "мяча́",
+        "nomPl": "мячи́"
+      },
+      "examples": [
+        {
+          "ru": "Э́то мяч.",
+          "vi": "Đây là quả bóng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "njanja",
+      "ru": "ня́ня",
+      "ipa": "ˈnʲænʲə",
+      "vi": ["cô trông trẻ, bảo mẫu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ня́ни",
+        "nomPl": "ня́ни"
+      },
+      "examples": [
+        {
+          "ru": "Э́то ня́ня.",
+          "vi": "Đây là cô trông trẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tjotja",
+      "ru": "тётя",
+      "ipa": "ˈtʲɵtʲə",
+      "vi": ["cô, dì, bác gái"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "тёти",
+        "nomPl": "тёти"
+      },
+      "note": "Trẻ con cũng gọi người phụ nữ lạ là тётя.",
+      "examples": [
+        {
+          "ru": "Вот тётя и дя́дя.",
+          "vi": "Cô và chú đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "djadja",
+      "ru": "дя́дя",
+      "ipa": "ˈdʲædʲə",
+      "vi": ["chú, cậu, bác trai"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "дя́ди",
+        "nomPl": "дя́ди"
+      },
+      "note": "Tận cùng bằng -я nhưng là giống đực (chỉ người đàn ông), giống như па́па.",
+      "examples": [
+        {
+          "ru": "Э́то дя́дя.",
+          "vi": "Đây là chú."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "jubka",
+      "ru": "ю́бка",
+      "ipa": "ˈjupkə",
+      "vi": ["chân váy"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ю́бки",
+        "nomPl": "ю́бки"
+      },
+      "examples": [
+        {
+          "ru": "Вот ю́бка.",
+          "vi": "Chân váy đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "jolka",
+      "ru": "ёлка",
+      "ipa": "ˈjɵlkə",
+      "vi": ["cây thông Noel, cây thông năm mới"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ёлки",
+        "nomPl": "ёлки"
+      },
+      "note": "Chữ ё luôn được nhấn, nên từ có ё không cần đánh dấu trọng âm.",
+      "examples": [
+        {
+          "ru": "Там ёлка.",
+          "vi": "Ở kia có cây thông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mjod",
+      "ru": "мёд",
+      "ipa": "mʲɵt",
+      "vi": ["mật ong"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "мёда"
+      },
+      "viNote": "Д cuối từ đọc thành [т] (học ở Unit 3): мёд = [мёт].",
+      "examples": [
+        {
+          "ru": "Вот мёд.",
+          "vi": "Mật ong đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ljod",
+      "ru": "лёд",
+      "ipa": "lʲɵt",
+      "vi": ["băng, nước đá"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "льда",
+        "nomPl": "льды"
+      },
+      "examples": [
+        {
+          "ru": "Тут лёд.",
+          "vi": "Ở đây có băng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "jug",
+      "ru": "юг",
+      "ipa": "juk",
+      "vi": ["phía nam, miền nam"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ю́га"
+      },
+      "examples": [
+        {
+          "ru": "Там юг.",
+          "vi": "Phía kia là phía nam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "jabloko",
+      "ru": "я́блоко",
+      "ipa": "ˈjæbləkə",
+      "vi": ["quả táo"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "я́блока",
+        "nomPl": "я́блоки"
+      },
+      "examples": [
+        {
+          "ru": "Вот я́блоко.",
+          "vi": "Quả táo đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở chợ",
+    "situation": "Bố và con trai đi chợ, xem các món bày bán.",
+    "speakers": [
+      {
+        "id": "papa",
+        "name": "Па́па",
+        "role": "người bố",
+        "voice": "dmitri"
+      },
+      {
+        "id": "syn",
+        "name": "Сын",
+        "role": "cậu con trai",
+        "voice": "denis"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "papa",
+        "ru": "Вот ры́ба, а там мя́со.",
+        "vi": "Cá đây, còn ở kia là thịt."
+      },
+      {
+        "speaker": "syn",
+        "ru": "Па́па, а тут сыр?",
+        "vi": "Bố ơi, còn ở đây có phô mai không ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Да, вот сыр и мёд.",
+        "vi": "Có, phô mai và mật ong đây."
+      },
+      {
+        "speaker": "syn",
+        "ru": "Мёд! А я́блоко?",
+        "vi": "Mật ong! Thế còn táo ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Я́блоко там. И лук там.",
+        "vi": "Táo ở đằng kia. Hành cũng ở đằng kia."
+      },
+      {
+        "speaker": "syn",
+        "ru": "Па́па, там мяч! Как ми́ло!",
+        "vi": "Bố ơi, ở kia có quả bóng! Đẹp quá!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Mười nguyên âm: năm cặp cứng – mềm",
+      "id": "a0-02.g.vowels",
+      "summary": "Tiếng Nga có 10 chữ nguyên âm chia thành 5 cặp. Nguyên âm hàng «mềm» làm phụ âm đứng trước đọc mềm, hoặc thêm âm [j] khi đứng đầu từ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Năm cặp nguyên âm",
+          "head": ["Hàng cứng", "Hàng mềm", "Mềm đọc như", "Ví dụ"],
+          "rows": [
+            ["а [a]", "я [ja]", "ia", "мя́со, я́блоко"],
+            ["о [o]", "ё [jo]", "iô", "мёд, ёлка"],
+            ["у [u]", "ю [ju]", "iu", "люк, юг"],
+            ["ы [ɨ]", "и [i]", "i", "мир, ми́ло"],
+            ["э [e]", "е [je]", "ie", "метро́"]
+          ]
+        },
+        {
+          "kind": "h",
+          "text": "Nguyên âm mềm làm gì?"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Đứng đầu từ hoặc sau nguyên âm: đọc thêm [j] phía trước — я́блоко [jabləkə], юг [juk], ёлка [jolkə].",
+            "Đứng sau phụ âm: làm phụ âm đó «mềm» — đọc với lưỡi nâng lên về phía vòm miệng, như có một chút [i] ẩn: мя́со, люк, тётя."
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Phụ âm + nguyên âm mềm",
+          "steps": ["м + я", "→ [mʲa]", "мя́со"]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Chữ ё",
+          "text": "ё luôn được nhấn. Trong sách báo người Nga thường viết е thay cho ё, nhưng ứng dụng này luôn viết ё để bạn đọc đúng."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt có vần «ia», «iu», «iê» nên âm я, ю, ё đầu từ không khó.",
+        "Khái niệm phụ âm «mềm» không có trong tiếng Việt. Gần nhất là cách đọc «nh» (ня́ня ≈ «nha-nhơ») — lưỡi áp lên vòm miệng."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Ы và И",
+      "id": "a0-02.g.y-i",
+      "summary": "ы là nguyên âm [ɨ] gần như «ư», đi sau phụ âm cứng; и là [i], làm phụ âm trước nó mềm. Hai âm này phân biệt nghĩa của từ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cặp từ khác nhau chỉ vì ы/и",
+          "head": ["Với ы", "Nghĩa", "Với и", "Nghĩa"],
+          "rows": [
+            ["мы́ло", "xà phòng", "ми́ло", "dễ thương"],
+            ["мы", "chúng tôi", "мир", "thế giới (khác cả phụ âm cuối)"]
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "Cách đọc ы: nói «ư» rồi kéo lưỡi lùi về phía sau thêm một chút, môi không tròn. Một mẹo khác: đọc nhanh «ư-i» liền nhau."
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Đừng đọc мы thành «mi»",
+          "text": "Người Việt hay đọc ы thành «i» vì quen chữ Latin y. Trong tiếng Nga, [mɨ] và [mʲi] là hai âm khác hẳn nhau."
+        },
+        {
+          "kind": "p",
+          "text": "Quy tắc chính tả: sau ж, ш, ц luôn viết и hoặc ы theo quy định riêng (học sau); sau к, г, х không bao giờ viết ы."
+        }
+      ],
+      "compareVi": [
+        "ы gần với «ư» trong tiếng Việt — người Việt có lợi thế so với nhiều người nước ngoài khác.",
+        "Nhưng chữ y trong tiếng Việt đọc [i], đừng nhìn ы mà liên tưởng tới y."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Phân biệt ы / и và у / ю",
+    "id": "a0-02.pr.y-i",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nghe các cặp từ và đọc theo. Chú ý môi và lưỡi: với ы lưỡi lùi sau; với и lưỡi đưa ra trước, phụ âm trước đó mềm."
+      },
+      {
+        "kind": "table",
+        "caption": "Cặp luyện tập",
+        "head": ["Cứng", "Mềm"],
+        "rows": [
+          ["мы́ло", "ми́ло"],
+          ["лук", "люк"],
+          ["мы", "мир"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Mẹo với ю sau phụ âm",
+        "text": "люк đọc gần như «liúc» nhưng nhanh, liền một hơi, không tách thành hai âm tiết «li-úc»."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "мы́ло",
+        "vi": "xà phòng"
+      },
+      {
+        "ru": "ми́ло",
+        "vi": "dễ thương"
+      },
+      {
+        "ru": "лук",
+        "vi": "củ hành"
+      },
+      {
+        "ru": "люк",
+        "vi": "nắp cống"
+      },
+      {
+        "ru": "сыр",
+        "vi": "phô mai"
+      },
+      {
+        "ru": "Мы до́ма.",
+        "vi": "Chúng tôi ở nhà."
+      }
+    ],
+    "exercises": ["a0-02.p04", "a0-02.p05", "a0-02.p06"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a0-02.p01",
+      "type": "match",
+      "instruction": "Nối nguyên âm hàng cứng với nguyên âm hàng mềm cùng cặp.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "а",
+          "right": "я"
+        },
+        {
+          "left": "о",
+          "right": "ё"
+        },
+        {
+          "left": "у",
+          "right": "ю"
+        },
+        {
+          "left": "ы",
+          "right": "и"
+        },
+        {
+          "left": "э",
+          "right": "е"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "сыр",
+          "right": "phô mai"
+        },
+        {
+          "left": "ры́ба",
+          "right": "con cá"
+        },
+        {
+          "left": "мя́со",
+          "right": "thịt"
+        },
+        {
+          "left": "мёд",
+          "right": "mật ong"
+        },
+        {
+          "left": "я́блоко",
+          "right": "quả táo"
+        },
+        {
+          "left": "лук",
+          "right": "củ hành"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Chữ я ở đầu từ я́блоко đọc thế nào?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[ja] như «ia»",
+          "correct": true,
+          "explain": "Đúng. Nguyên âm mềm ở đầu từ đọc thêm [j] phía trước."
+        },
+        {
+          "text": "[a]",
+          "correct": false,
+          "explain": "[a] là chữ а. Chữ я ở đầu từ có thêm [j]."
+        },
+        {
+          "text": "[r]",
+          "correct": false,
+          "explain": "я trông như chữ R viết ngược nhưng là nguyên âm [ja]."
+        },
+        {
+          "text": "[e]",
+          "correct": false,
+          "explain": "[e] là chữ э."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p04",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["мы́ло", "ми́ло"],
+      "play": 1,
+      "explainPair": "мы́ло [mɨlə] = xà phòng, với ы như «ư»; ми́ло [mʲilə] = dễ thương, với и và м mềm.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p05",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["лук", "люк"],
+      "play": 1,
+      "explainPair": "лук [luk] = củ hành, л cứng; люк [lʲuk] = nắp cống, л mềm vì có ю.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p06",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "pair": ["мы́ло", "ми́ло"],
+      "play": 0,
+      "explainPair": "Lần này là мы́ло — xà phòng: nguyên âm [ɨ] gần như «ư».",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p07",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn từ đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "сыр"
+      },
+      "prompt": "Bạn nghe thấy từ nào?",
+      "options": [
+        {
+          "text": "сыр",
+          "correct": true,
+          "explain": "Đúng: [sɨr] — phô mai."
+        },
+        {
+          "text": "мир",
+          "correct": false,
+          "explain": "мир bắt đầu bằng [mʲ]."
+        },
+        {
+          "text": "сын",
+          "correct": false,
+          "explain": "сын kết thúc bằng [n]."
+        },
+        {
+          "text": "мы",
+          "correct": false,
+          "explain": "мы chỉ có hai âm [mɨ]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p08",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Trong từ nào phụ âm đầu đọc MỀM?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ня́ня",
+          "correct": true,
+          "explain": "Đúng. н đứng trước я nên đọc mềm."
+        },
+        {
+          "text": "нос",
+          "correct": false,
+          "explain": "н đứng trước о (hàng cứng) nên đọc cứng."
+        },
+        {
+          "text": "мы",
+          "correct": false,
+          "explain": "ы là nguyên âm hàng cứng; м đọc cứng."
+        },
+        {
+          "text": "суп",
+          "correct": false,
+          "explain": "у là nguyên âm hàng cứng; с đọc cứng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p09",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Trong các từ này trọng âm đều rơi vào âm tiết đầu. Ở Unit 5 bạn sẽ gặp từ có trọng âm ở cuối.",
+      "words": ["ры́ба", "мы́ло", "я́блоко", "ня́ня", "ю́бка", "мя́со"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p10",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "text": "Вот [[0]].",
+      "translation": "Xà phòng đây.",
+      "gaps": [
+        {
+          "answers": ["мы́ло"],
+          "options": ["мы́ло", "ми́ло"],
+          "traps": [
+            {
+              "answer": "ми́ло",
+              "explain": "ми́ло nghĩa là «dễ thương». «Xà phòng» là мы́ло, với ы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p11",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Вот сыр, а там [[0]].",
+      "translation": "Phô mai đây, còn ở kia là mật ong.",
+      "gaps": [
+        {
+          "answers": ["мёд"],
+          "options": ["мёд", "мяч", "люк"],
+          "traps": [
+            {
+              "answer": "мяч",
+              "explain": "мяч là quả bóng, không phải mật ong."
+            },
+            {
+              "answer": "люк",
+              "explain": "люк là nắp cống."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p12",
+      "type": "dictation",
+      "instruction": "Nghe và viết từ bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "мир"
+      },
+      "answers": ["мир"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p13",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 2,
+      "explain": "Nhớ viết hai chấm trên ё. Hệ thống chấp nhận cả е, nhưng sẽ nhắc bạn.",
+      "audio": {
+        "ru": "Вот ёлка."
+      },
+      "answers": ["Вот ёлка."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p14",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Вот тётя и дя́дя.",
+      "alternatives": [],
+      "translation": "Cô và chú đây.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Chúng tôi ở nhà.",
+      "answers": ["Мы до́ма."],
+      "traps": [
+        {
+          "answer": "Ми до́ма.",
+          "explain": "Sai chính tả: «chúng tôi» là мы với ы, không phải и."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p16",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Тут ры́ба и мя́со. Там сыр и мёд. Я́блоко там.",
+      "translation": "Ở đây có cá và thịt. Ở kia có phô mai và mật ong. Táo ở kia.",
+      "statements": [
+        {
+          "text": "Cá ở đây.",
+          "answer": "true",
+          "explain": "Тут ры́ба — cá ở đây."
+        },
+        {
+          "text": "Mật ong ở đây.",
+          "answer": "false",
+          "explain": "Там сыр и мёд — mật ong ở đằng kia."
+        },
+        {
+          "text": "Táo rất ngon.",
+          "answer": "ni",
+          "explain": "Đoạn văn không nói táo ngon hay không."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p17",
+      "type": "fix-error",
+      "instruction": "Người nói muốn nói «Xà phòng và mật ong đây». Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "ми́ло là «dễ thương». «Xà phòng» là мы́ло, với ы.",
+      "sentence": "Вот ми́ло и мёд.",
+      "errorIndex": 1,
+      "corrections": ["мы́ло"],
+      "translation": "Xà phòng và mật ong đây.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-02.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Как ми́ло!"
+      },
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Dễ thương quá!",
+          "correct": true,
+          "explain": "Đúng: Как ми́ло!"
+        },
+        {
+          "text": "Xà phòng đây!",
+          "correct": false,
+          "explain": "«Xà phòng đây» là Вот мы́ло."
+        },
+        {
+          "text": "Chúng tôi ở nhà.",
+          "correct": false,
+          "explain": "Câu đó là Мы до́ма."
+        },
+        {
+          "text": "Thế giới!",
+          "correct": false,
+          "explain": "«Thế giới» là мир."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: trong tủ lạnh có gì?",
+    "intro": "Một người kể xem trong tủ lạnh và trên bàn có những gì.",
+    "audio": [
+      {
+        "ru": "Тут сыр, мя́со и ры́ба. Там я́блоко и мёд. А лук? Лук тут.",
+        "voice": "dmitri"
+      }
+    ],
+    "translation": "Ở đây có phô mai, thịt và cá. Ở kia có táo và mật ong. Còn hành? Hành ở đây.",
+    "exercises": [
+      {
+        "id": "a0-02.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Тут сыр, мя́со и ры́ба. Там я́блоко и мёд. А лук? Лук тут."
+        },
+        "prompt": "Mật ong ở đâu?",
+        "options": [
+          {
+            "text": "Ở kia (там)",
+            "correct": true,
+            "explain": "Там я́блоко и мёд."
+          },
+          {
+            "text": "Ở đây (тут)",
+            "correct": false,
+            "explain": "Ở đây chỉ có phô mai, thịt, cá và hành."
+          },
+          {
+            "text": "Không có mật ong",
+            "correct": false,
+            "explain": "Có: Там … мёд."
+          },
+          {
+            "text": "Ở nhà bà",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Тут сыр, мя́со и ры́ба. Там я́блоко и мёд. А лук? Лук тут."
+        },
+        "prompt": "Món nào KHÔNG có trong bài nghe?",
+        "options": [
+          {
+            "text": "Bánh kem",
+            "correct": true,
+            "explain": "Đúng: không có торт."
+          },
+          {
+            "text": "Củ hành",
+            "correct": false,
+            "explain": "Có: Лук тут."
+          },
+          {
+            "text": "Cá",
+            "correct": false,
+            "explain": "Có: ры́ба."
+          },
+          {
+            "text": "Táo",
+            "correct": false,
+            "explain": "Có: я́блоко."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Лук тут."
+        },
+        "answers": ["Лук тут."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: luyện ы và и",
+    "intro": "Nghe mẫu rồi đọc theo ngay. Ghi âm và nghe lại để kiểm tra ы có nghe như «ư» chưa.",
+    "lines": [
+      {
+        "ru": "Мы до́ма.",
+        "vi": "Chúng tôi ở nhà."
+      },
+      {
+        "ru": "Вот сыр и ры́ба.",
+        "vi": "Phô mai và cá đây."
+      },
+      {
+        "ru": "Как ми́ло!",
+        "vi": "Dễ thương quá!"
+      },
+      {
+        "ru": "Вот мы́ло.",
+        "vi": "Xà phòng đây."
+      },
+      {
+        "ru": "Там ёлка.",
+        "vi": "Ở kia có cây thông."
+      },
+      {
+        "ru": "Тётя и дя́дя тут.",
+        "vi": "Cô và chú ở đây."
+      }
+    ],
+    "tasks": [
+      "Đọc theo mẫu, phóng đại sự khác nhau giữa мы́ло và ми́ло.",
+      "Ghi âm rồi nghe lại: phụ âm trước я, ю, ё, и có mềm không?",
+      "Mở tủ lạnh (hoặc nhìn bàn ăn) và nói 3 câu: Тут … / Там … / Вот …"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: nguyên âm cứng và mềm",
+    "exercises": [
+      {
+        "id": "a0-02.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5 từ có nguyên âm hàng mềm (я, ё, ю, и, е) và 5 từ có nguyên âm hàng cứng (а, о, у, ы, э) từ bài học.",
+        "sample": "Mềm: мя́со, мёд, люк, мир, ня́ня. Cứng: сыр, мы́ло, лук, ры́ба, мы.",
+        "sampleTranslation": "Mềm: thịt, mật ong, nắp cống, thế giới, cô trông trẻ. Cứng: phô mai, xà phòng, hành, cá, chúng tôi.",
+        "criteria": [
+          "Viết đủ 10 từ, mỗi từ có đúng nguyên âm theo yêu cầu.",
+          "ы viết hai nét (ь và một nét thẳng).",
+          "ё có hai chấm.",
+          "Không viết ы sau к, г, х."
+        ],
+        "minWords": 10,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cá và thịt ở đây.",
+        "answers": ["Ры́ба и мя́со тут.", "Тут ры́ба и мя́со."],
+        "traps": [
+          {
+            "answer": "Риба и мя́со тут.",
+            "explain": "«Cá» là ры́ба với ы."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: ёлка và Năm mới",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, ngày lễ lớn nhất trong năm là Năm mới (đêm 31 tháng 12). Gia đình trang trí ёлка — cây thông — và đặt quà dưới gốc cây. Ông già Tuyết của Nga tên là Ded Moroz (Ông Sương Giá), đi cùng cháu gái Snegurochka (Cô bé Tuyết)."
+      },
+      {
+        "kind": "p",
+        "text": "Lễ Giáng sinh Chính thống giáo rơi vào ngày 7 tháng 1, nên nhiều gia đình để cây thông tới giữa tháng 1."
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Bàn tiệc Năm mới",
+        "text": "Trên bàn thường có salad Olivier, cá trích, ры́ба các loại, сыр và nước ép. Đúng nửa đêm mọi người nâng ly và nghe tiếng chuông điện Kremli."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Hàng cứng", "Hàng mềm", "Ví dụ"],
+      "rows": [
+        ["а", "я", "мя́со, я́блоко"],
+        ["о", "ё", "мёд, ёлка"],
+        ["у", "ю", "лук — люк"],
+        ["ы", "и", "мы́ло — ми́ло"],
+        ["э", "е", "метро́"],
+        ["Quy tắc", "Nguyên âm mềm sau phụ âm → phụ âm mềm; đầu từ → thêm [j]", "ня́ня, юг"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a0-02.t01",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["лук", "люк"],
+        "play": 0,
+        "explainPair": "лук [luk] — củ hành; люк [lʲuk] — nắp cống.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t02",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["мы́ло", "ми́ло"],
+        "play": 1,
+        "explainPair": "ми́ло — dễ thương, với и.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t03",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Nguyên âm nào là hàng MỀM?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ю",
+            "correct": true,
+            "explain": "Đúng: ю là cặp mềm của у."
+          },
+          {
+            "text": "у",
+            "correct": false,
+            "explain": "у là hàng cứng."
+          },
+          {
+            "text": "ы",
+            "correct": false,
+            "explain": "ы là hàng cứng."
+          },
+          {
+            "text": "о",
+            "correct": false,
+            "explain": "о là hàng cứng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t04",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "мы",
+            "right": "chúng tôi"
+          },
+          {
+            "left": "мир",
+            "right": "thế giới"
+          },
+          {
+            "left": "мяч",
+            "right": "quả bóng"
+          },
+          {
+            "left": "ёлка",
+            "right": "cây thông"
+          },
+          {
+            "left": "сын",
+            "right": "con trai"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t05",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn từ đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "мёд"
+        },
+        "prompt": "Bạn nghe thấy từ nào?",
+        "options": [
+          {
+            "text": "мёд",
+            "correct": true,
+            "explain": "Đúng: [mʲot]."
+          },
+          {
+            "text": "мост",
+            "correct": false,
+            "explain": "мост có [st] ở cuối."
+          },
+          {
+            "text": "мяч",
+            "correct": false,
+            "explain": "мяч có [a] và [tɕ]."
+          },
+          {
+            "text": "лёд",
+            "correct": false,
+            "explain": "лёд bắt đầu bằng [lʲ]."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t06",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "[[0]] до́ма.",
+        "translation": "Chúng tôi ở nhà.",
+        "gaps": [
+          {
+            "answers": ["Мы"],
+            "options": ["Мы", "Мир", "Мы́ло"],
+            "traps": [
+              {
+                "answer": "Мир",
+                "explain": "мир là «thế giới». «Chúng tôi» là мы."
+              },
+              {
+                "answer": "Мы́ло",
+                "explain": "мы́ло là «xà phòng». «Chúng tôi» là мы."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t07",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Вот ры́ба."
+        },
+        "answers": ["Вот ры́ба."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Phô mai ở đây.",
+        "answers": ["Сыр тут.", "Тут сыр."],
+        "traps": [
+          {
+            "answer": "Сир тут.",
+            "explain": "«Phô mai» là сыр với ы."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["я́блоко", "ю́бка", "мя́со"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-02.t10",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот тётя и дя́дя."
+        },
+        "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Cô và chú đây.",
+            "correct": true,
+            "explain": "Đúng: тётя — cô, дя́дя — chú."
+          },
+          {
+            "text": "Bố và mẹ đây.",
+            "correct": false,
+            "explain": "Bố mẹ là па́па и ма́ма."
+          },
+          {
+            "text": "Cô trông trẻ ở đây.",
+            "correct": false,
+            "explain": "Cô trông trẻ là ня́ня."
+          },
+          {
+            "text": "Chúng tôi ở nhà.",
+            "correct": false,
+            "explain": "Câu đó là Мы до́ма."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

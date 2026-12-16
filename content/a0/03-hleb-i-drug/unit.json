@@ -1,0 +1,1516 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a0-03",
+  "level": "a0",
+  "order": 3,
+  "titleRu": "Хлеб и друг",
+  "titleVi": "Hữu thanh, vô thanh và đồng hoá",
+  "minutes": 40,
+  "topics": ["station", "city", "winter"],
+  "goals": [
+    "Phân biệt 6 cặp phụ âm hữu thanh – vô thanh (б/п, в/ф, г/к, д/т, ж/ш, з/с).",
+    "Đọc đúng phụ âm hữu thanh ở cuối từ: хлеб [хлеп], друг [друк].",
+    "Nhận ra hiện tượng đồng hoá trong cụm phụ âm: вокза́л [вагза́л].",
+    "Viết đúng chính tả dù cách đọc khác chữ viết."
+  ],
+  "vocab": [
+    {
+      "id": "hleb",
+      "ru": "хлеб",
+      "ipa": "xlʲep",
+      "vi": ["bánh mì"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "хле́ба"
+      },
+      "viNote": "б cuối từ đọc thành [п]: [хлеп]. Bật nhẹ âm cuối ra, đừng nuốt như «-p» tiếng Việt.",
+      "examples": [
+        {
+          "ru": "Вот хлеб и сыр.",
+          "vi": "Bánh mì và phô mai đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "drug",
+      "ru": "друг",
+      "ipa": "druk",
+      "vi": ["người bạn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "дру́га",
+        "nomPl": "друзья́"
+      },
+      "viNote": "г cuối từ đọc thành [к]: [друк]. Cụm др- đầu từ đọc liền, không thêm «đơ».",
+      "examples": [
+        {
+          "ru": "Э́то друг.",
+          "vi": "Đây là bạn tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "god",
+      "ru": "год",
+      "ipa": "got",
+      "vi": ["năm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "го́да",
+        "nomPl": "го́ды"
+      },
+      "examples": [
+        {
+          "ru": "Вот год.",
+          "vi": "Đây là một năm (trên lịch)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zub",
+      "ru": "зуб",
+      "ipa": "zup",
+      "vi": ["cái răng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "зу́ба",
+        "nomPl": "зу́бы"
+      },
+      "examples": [
+        {
+          "ru": "Э́то зуб.",
+          "vi": "Đây là cái răng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sad",
+      "ru": "сад",
+      "ipa": "sat",
+      "vi": ["khu vườn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "са́да",
+        "nomPl": "сады́"
+      },
+      "examples": [
+        {
+          "ru": "Там сад.",
+          "vi": "Ở kia có khu vườn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "glaz",
+      "ru": "глаз",
+      "ipa": "glas",
+      "vi": ["con mắt"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "гла́за",
+        "nomPl": "глаза́"
+      },
+      "examples": [
+        {
+          "ru": "Вот глаз и нос.",
+          "vi": "Mắt và mũi đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nozh",
+      "ru": "нож",
+      "ipa": "noʂ",
+      "vi": ["con dao"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ножа́",
+        "nomPl": "ножи́"
+      },
+      "viNote": "ж cuối từ đọc thành [ш]: [нош].",
+      "examples": [
+        {
+          "ru": "Тут нож.",
+          "vi": "Ở đây có con dao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "grib",
+      "ru": "гриб",
+      "ipa": "ɡrʲip",
+      "vi": ["cây nấm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "гриба́",
+        "nomPl": "грибы́"
+      },
+      "examples": [
+        {
+          "ru": "Э́то гриб.",
+          "vi": "Đây là cây nấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sneg",
+      "ru": "снег",
+      "ipa": "sʲnʲek",
+      "vi": ["tuyết"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сне́га"
+      },
+      "examples": [
+        {
+          "ru": "Там снег.",
+          "vi": "Ở kia có tuyết."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gorod",
+      "ru": "го́род",
+      "ipa": "ˈɡorət",
+      "vi": ["thành phố"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "го́рода",
+        "nomPl": "города́"
+      },
+      "examples": [
+        {
+          "ru": "Э́то го́род.",
+          "vi": "Đây là thành phố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vaza",
+      "ru": "ва́за",
+      "ipa": "ˈvazə",
+      "vi": ["cái bình (cắm hoa)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ва́зы",
+        "nomPl": "ва́зы"
+      },
+      "examples": [
+        {
+          "ru": "Вот ва́за.",
+          "vi": "Cái bình đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vokzal",
+      "ru": "вокза́л",
+      "ipa": "vɐɡˈzal",
+      "vi": ["nhà ga (tàu hoả)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вокза́ла",
+        "nomPl": "вокза́лы"
+      },
+      "viNote": "к đứng trước з đọc thành [г]: [вагза́л]. о không nhấn đọc như [а].",
+      "examples": [
+        {
+          "ru": "Вот вокза́л.",
+          "vi": "Nhà ga đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "futbol",
+      "ru": "футбо́л",
+      "ipa": "fʊdˈbol",
+      "vi": ["bóng đá"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "футбо́ла"
+      },
+      "viNote": "т đứng trước б đọc thành [д]: [фудбо́л].",
+      "examples": [
+        {
+          "ru": "Э́то футбо́л.",
+          "vi": "Đây là bóng đá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tom",
+      "ru": "том",
+      "ipa": "tom",
+      "vi": ["tập (sách)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "то́ма"
+      },
+      "examples": [
+        {
+          "ru": "Вот том.",
+          "vi": "Tập sách đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhar",
+      "ru": "жар",
+      "ipa": "ʐar",
+      "vi": ["hơi nóng", "cơn sốt"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "жа́ра"
+      },
+      "examples": [
+        {
+          "ru": "Тут жар.",
+          "vi": "Ở đây nóng hầm hập."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shar",
+      "ru": "шар",
+      "ipa": "ʂar",
+      "vi": ["quả bóng bay", "quả cầu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ша́ра",
+        "nomPl": "шары́"
+      },
+      "examples": [
+        {
+          "ru": "Вот шар.",
+          "vi": "Quả bóng bay đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "par",
+      "ru": "пар",
+      "ipa": "par",
+      "vi": ["hơi nước"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "па́ра"
+      },
+      "examples": [
+        {
+          "ru": "Там пар.",
+          "vi": "Ở kia có hơi nước."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kod",
+      "ru": "код",
+      "ipa": "kot",
+      "vi": ["mã, mật mã"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ко́да",
+        "nomPl": "ко́ды"
+      },
+      "viNote": "код và кот đọc giống hệt nhau: [кот]. Chỉ khi thêm đuôi (ко́да — кота́) mới nghe ra khác.",
+      "examples": [
+        {
+          "ru": "Вот код.",
+          "vi": "Mã đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gazeta",
+      "ru": "газе́та",
+      "ipa": "ɡɐˈzʲetə",
+      "vi": ["tờ báo"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "газе́ты",
+        "nomPl": "газе́ты"
+      },
+      "examples": [
+        {
+          "ru": "Вот газе́та.",
+          "vi": "Tờ báo đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "babushka",
+      "ru": "ба́бушка",
+      "ipa": "ˈbabʊʂkə",
+      "vi": ["bà (nội, ngoại)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ба́бушки",
+        "nomPl": "ба́бушки"
+      },
+      "examples": [
+        {
+          "ru": "Э́то ба́бушка.",
+          "vi": "Đây là bà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở nhà ga",
+    "situation": "Con trai đến nhà ga đón bà. Bố gọi điện hỏi tình hình.",
+    "speakers": [
+      {
+        "id": "papa",
+        "name": "Па́па",
+        "role": "người bố (nói qua điện thoại)",
+        "voice": "dmitri"
+      },
+      {
+        "id": "syn",
+        "name": "Сын",
+        "role": "cậu con trai",
+        "voice": "denis"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "papa",
+        "ru": "Сын, вокза́л там?",
+        "vi": "Con ơi, nhà ga ở đó chứ?"
+      },
+      {
+        "speaker": "syn",
+        "ru": "Да, вот вокза́л. Тут снег!",
+        "vi": "Vâng, nhà ga đây ạ. Ở đây có tuyết!"
+      },
+      {
+        "speaker": "papa",
+        "ru": "А ба́бушка? Ба́бушка там?",
+        "vi": "Còn bà? Bà ở đó chưa?"
+      },
+      {
+        "speaker": "syn",
+        "ru": "Да, вот ба́бушка. И друг тут.",
+        "vi": "Rồi ạ, bà đây. Bạn con cũng ở đây."
+      },
+      {
+        "speaker": "papa",
+        "ru": "Друг? Как ми́ло!",
+        "vi": "Bạn con à? Thật tốt quá!"
+      },
+      {
+        "speaker": "syn",
+        "ru": "Па́па, а хлеб? Хлеб до́ма?",
+        "vi": "Bố ơi, còn bánh mì? Ở nhà có bánh mì chưa ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Да, хлеб до́ма. И сыр, и суп.",
+        "vi": "Có rồi, ở nhà có bánh mì. Cả phô mai, cả súp nữa."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Sáu cặp phụ âm hữu thanh – vô thanh",
+      "id": "a0-03.g.pairs",
+      "summary": "Tiếng Nga có 6 cặp phụ âm chỉ khác nhau ở chỗ dây thanh có rung hay không.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Sáu cặp",
+          "head": ["Hữu thanh (dây thanh rung)", "Vô thanh (không rung)", "Ví dụ"],
+          "rows": [
+            ["б [b]", "п [p]", "ба́бушка — па́па"],
+            ["в [v]", "ф [f]", "ва́за — футбо́л"],
+            ["г [g]", "к [k]", "го́род — кот"],
+            ["д [d]", "т [t]", "дом — том"],
+            ["ж [ʐ]", "ш [ʂ]", "жар — шар"],
+            ["з [z]", "с [s]", "зуб — суп"]
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "Đặt tay lên cổ họng và đọc kéo dài «zzzz» rồi «ssss»: khi đọc з bạn cảm thấy rung, khi đọc с thì không. Đó là khác biệt giữa hữu thanh và vô thanh."
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Chú ý б và д",
+          "text": "Trong tiếng Việt, «b» và «đ» phát âm kiểu hút hơi vào. Б và Д tiếng Nga đọc thẳng, gọn, không hút hơi. Còn «d» miền Bắc đọc như [z] — đừng nhầm д với «d» tiếng Việt."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt có b, đ, v, d/gi (miền Bắc đọc [z]) nhưng không có cặp ж/ш như tiếng Nga.",
+        "Tiếng Việt gần như không có p đứng đầu từ (trừ từ mượn như «pin»), nên người Việt hay đọc п thành б. Hãy luyện cặp ба́бушка — па́па cho thật rõ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Vô thanh hoá cuối từ và đồng hoá",
+      "id": "a0-03.g.devoicing",
+      "summary": "Phụ âm hữu thanh ở cuối từ đọc thành vô thanh. Trong cụm phụ âm, phụ âm trước «bắt chước» phụ âm sau.",
+      "blocks": [
+        {
+          "kind": "h",
+          "text": "1. Cuối từ: hữu thanh → vô thanh"
+        },
+        {
+          "kind": "table",
+          "caption": "Viết một đằng, đọc một nẻo",
+          "head": ["Viết", "Đọc", "Nghĩa"],
+          "rows": [
+            ["хлеб", "[хлеп]", "bánh mì"],
+            ["друг", "[друк]", "bạn"],
+            ["год", "[гот]", "năm"],
+            ["зуб", "[зуп]", "răng"],
+            ["глаз", "[глас]", "mắt"],
+            ["нож", "[нош]", "dao"],
+            ["снег", "[снек]", "tuyết"],
+            ["мёд", "[мёт]", "mật ong"]
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "Vì vậy код (mã) và кот (con mèo) đọc giống hệt nhau. Khi từ có thêm đuôi, phụ âm không còn ở cuối nên đọc lại hữu thanh: дру́га, гла́за, ко́да."
+        },
+        {
+          "kind": "h",
+          "text": "2. Trong cụm phụ âm: phụ âm sau quyết định"
+        },
+        {
+          "kind": "table",
+          "caption": "Đồng hoá",
+          "head": ["Viết", "Đọc", "Vì sao"],
+          "rows": [
+            ["вокза́л", "[вагза́л]", "к đứng trước з (hữu thanh) → [г]"],
+            ["футбо́л", "[фудбо́л]", "т đứng trước б (hữu thanh) → [д]"],
+            ["ба́бушка", "[ба́бушкъ]", "ш, к đều vô thanh: không đổi"]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Đồng hoá trong вокза́л",
+          "steps": ["к + з", "з rung", "→ к cũng rung", "[гз]"]
+        }
+      ],
+      "compareVi": [
+        "Phụ âm cuối tiếng Việt (-p, -t, -c) được «nuốt», không bật ra. Phụ âm cuối tiếng Nga bật ra rõ: хлеб [хлеп] có tiếng [p] nhẹ ở cuối.",
+        "Tiếng Việt không có hiện tượng đổi phụ âm theo phụ âm đứng sau. Ở tiếng Nga, hiện tượng này xảy ra trong mọi từ, cần nghe nhiều để quen."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Cặp hữu thanh – vô thanh ở đầu từ",
+    "id": "a0-03.pr.voicing",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở đầu từ, hữu thanh và vô thanh phân biệt nghĩa. Nghe kỹ và đọc theo từng cặp."
+      },
+      {
+        "kind": "table",
+        "caption": "Cặp tối thiểu",
+        "head": ["Hữu thanh", "Vô thanh"],
+        "rows": [
+          ["дом — ngôi nhà", "том — tập sách"],
+          ["жар — hơi nóng", "шар — quả bóng bay"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Còn cuối từ thì sao?",
+        "text": "Ở cuối từ, cặp код — кот đọc giống nhau. Đừng cố «đọc cho đúng chữ д» ở cuối — người Nga không làm vậy."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "дом",
+        "vi": "ngôi nhà"
+      },
+      {
+        "ru": "том",
+        "vi": "tập sách"
+      },
+      {
+        "ru": "жар",
+        "vi": "hơi nóng"
+      },
+      {
+        "ru": "шар",
+        "vi": "quả bóng bay"
+      },
+      {
+        "ru": "хлеб",
+        "vi": "bánh mì"
+      },
+      {
+        "ru": "вокза́л",
+        "vi": "nhà ga"
+      },
+      {
+        "ru": "Вот хлеб и мёд.",
+        "vi": "Bánh mì và mật ong đây."
+      }
+    ],
+    "exercises": ["a0-03.p04", "a0-03.p05", "a0-03.p08"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a0-03.p01",
+      "type": "match",
+      "instruction": "Nối phụ âm hữu thanh với phụ âm vô thanh cùng cặp.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "б",
+          "right": "п"
+        },
+        {
+          "left": "в",
+          "right": "ф"
+        },
+        {
+          "left": "г",
+          "right": "к"
+        },
+        {
+          "left": "д",
+          "right": "т"
+        },
+        {
+          "left": "ж",
+          "right": "ш"
+        },
+        {
+          "left": "з",
+          "right": "с"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "хлеб",
+          "right": "bánh mì"
+        },
+        {
+          "left": "друг",
+          "right": "người bạn"
+        },
+        {
+          "left": "глаз",
+          "right": "con mắt"
+        },
+        {
+          "left": "зуб",
+          "right": "cái răng"
+        },
+        {
+          "left": "снег",
+          "right": "tuyết"
+        },
+        {
+          "left": "го́род",
+          "right": "thành phố"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p03",
+      "type": "mcq",
+      "instruction": "Chọn cách đọc đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Từ хлеб đọc là gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[хлеп]",
+          "correct": true,
+          "explain": "Đúng. б ở cuối từ đọc thành [п]."
+        },
+        {
+          "text": "[хлеб]",
+          "correct": false,
+          "explain": "Phụ âm hữu thanh ở cuối từ bị vô thanh hoá: б → [п]."
+        },
+        {
+          "text": "[хлеба]",
+          "correct": false,
+          "explain": "Không thêm nguyên âm vào cuối từ."
+        },
+        {
+          "text": "[клеп]",
+          "correct": false,
+          "explain": "х đọc [kh], không phải [к]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p04",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["дом", "том"],
+      "play": 1,
+      "explainPair": "дом — ngôi nhà, д hữu thanh; том — tập sách, т vô thanh.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p05",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["жар", "шар"],
+      "play": 0,
+      "explainPair": "жар — hơi nóng, ж rung dây thanh; шар — quả bóng bay, ш không rung.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p06",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Hai từ код và кот khi đọc riêng lẻ thì…",
+      "multiple": false,
+      "options": [
+        {
+          "text": "đọc giống hệt nhau: [кот]",
+          "correct": true,
+          "explain": "Đúng. д cuối từ đọc thành [т]."
+        },
+        {
+          "text": "khác nhau ở âm cuối",
+          "correct": false,
+          "explain": "Ở cuối từ, д vô thanh hoá thành [т], nên hai từ đọc như nhau."
+        },
+        {
+          "text": "khác nhau ở nguyên âm",
+          "correct": false,
+          "explain": "Cả hai đều có о được nhấn."
+        },
+        {
+          "text": "код đọc là [код] rõ chữ д",
+          "correct": false,
+          "explain": "Người Nga không đọc rõ д ở cuối từ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p07",
+      "type": "mcq",
+      "instruction": "Chọn cách đọc đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Từ вокза́л đọc là gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[вагза́л]",
+          "correct": true,
+          "explain": "Đúng: к trước з → [г], о không nhấn → [а]."
+        },
+        {
+          "text": "[вокза́л]",
+          "correct": false,
+          "explain": "к đứng trước з hữu thanh nên đọc thành [г]; о không nhấn đọc [а]."
+        },
+        {
+          "text": "[факса́л]",
+          "correct": false,
+          "explain": "в đầu từ đứng trước nguyên âm nên vẫn là [в]."
+        },
+        {
+          "text": "[вогза́л]",
+          "correct": false,
+          "explain": "Gần đúng, nhưng о không nhấn đọc như [а]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p08",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn từ đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "глаз"
+      },
+      "prompt": "Bạn nghe thấy từ nào?",
+      "options": [
+        {
+          "text": "глаз",
+          "correct": true,
+          "explain": "Đúng: [глас] — mắt."
+        },
+        {
+          "text": "гриб",
+          "correct": false,
+          "explain": "гриб kết thúc bằng [п]; nghe kỹ cụm гл- ở đầu."
+        },
+        {
+          "text": "нос",
+          "correct": false,
+          "explain": "нос bắt đầu bằng [n]."
+        },
+        {
+          "text": "го́род",
+          "correct": false,
+          "explain": "го́род có hai âm tiết."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p09",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "words": ["го́род", "ва́за", "вокза́л", "футбо́л", "газе́та", "ба́бушка"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p10",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Вот хлеб, а тут [[0]].",
+      "translation": "Bánh mì đây, còn ở đây có con dao.",
+      "gaps": [
+        {
+          "answers": ["нож"],
+          "options": ["нож", "снег", "зуб"],
+          "traps": [
+            {
+              "answer": "снег",
+              "explain": "снег là tuyết."
+            },
+            {
+              "answer": "зуб",
+              "explain": "зуб là cái răng."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p11",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "text": "Там [[0]]: ба́бушка и па́па.",
+      "translation": "Ở kia là nhà ga: bà và bố (đang đợi).",
+      "gaps": [
+        {
+          "answers": ["вокза́л"],
+          "options": ["вокза́л", "сад", "код"],
+          "traps": [
+            {
+              "answer": "сад",
+              "explain": "сад là khu vườn; ngữ cảnh đón người là nhà ga."
+            },
+            {
+              "answer": "код",
+              "explain": "код là mã số."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p12",
+      "type": "dictation",
+      "instruction": "Nghe và viết từ bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 1,
+      "explain": "Nghe thấy [друк] nhưng viết друг — chính tả giữ nguyên chữ г.",
+      "audio": {
+        "ru": "друг"
+      },
+      "answers": ["друг"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p13",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 2,
+      "explain": "Nghe [го́рат] nhưng viết го́род.",
+      "audio": {
+        "ru": "Вот го́род."
+      },
+      "answers": ["Вот го́род."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p14",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Вот хлеб, сыр и мёд.",
+      "alternatives": ["Вот сыр, хлеб и мёд."],
+      "translation": "Bánh mì, phô mai và mật ong đây.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Ở kia có tuyết.",
+      "answers": ["Там снег."],
+      "traps": [
+        {
+          "answer": "Тут снег.",
+          "explain": "тут là «ở đây». «Ở kia» là там."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p16",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то го́род. Тут вокза́л. Там сад и парк. Там снег.",
+      "translation": "Đây là thành phố. Ở đây có nhà ga. Ở kia có khu vườn và công viên. Ở kia có tuyết.",
+      "statements": [
+        {
+          "text": "Nhà ga ở đây.",
+          "answer": "true",
+          "explain": "Тут вокза́л."
+        },
+        {
+          "text": "Khu vườn ở ngay cạnh nhà ga.",
+          "answer": "false",
+          "explain": "Там сад — khu vườn ở đằng kia."
+        },
+        {
+          "text": "Thành phố này rất lớn.",
+          "answer": "ni",
+          "explain": "Đoạn văn không nói thành phố lớn hay nhỏ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p17",
+      "type": "fix-error",
+      "instruction": "Người nói muốn nói «Bánh mì và phô mai đây». Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "год là «năm». «Bánh mì» là хлеб — đọc [хлеп].",
+      "sentence": "Вот год и сыр.",
+      "errorIndex": 1,
+      "corrections": ["хлеб"],
+      "translation": "Bánh mì và phô mai đây.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-03.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Ба́бушка до́ма."
+      },
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Bà ở nhà.",
+          "correct": true,
+          "explain": "Đúng: Ба́бушка до́ма."
+        },
+        {
+          "text": "Bà ở nhà ga.",
+          "correct": false,
+          "explain": "«Nhà ga» là вокза́л."
+        },
+        {
+          "text": "Đây là bà.",
+          "correct": false,
+          "explain": "Câu đó là Э́то ба́бушка."
+        },
+        {
+          "text": "Bố ở nhà.",
+          "correct": false,
+          "explain": "«Bố» là па́па."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: trên đường về nhà",
+    "intro": "Một người con đi từ nhà ga về nhà và kể những gì nhìn thấy.",
+    "audio": [
+      {
+        "ru": "Вот вокза́л. Там го́род и снег. Тут сад. А вот дом. Ба́бушка до́ма. Тут хлеб и мёд.",
+        "voice": "denis"
+      }
+    ],
+    "translation": "Nhà ga đây. Ở kia là thành phố và tuyết. Ở đây có khu vườn. Còn đây là ngôi nhà. Bà ở nhà. Ở đây có bánh mì và mật ong.",
+    "exercises": [
+      {
+        "id": "a0-03.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот вокза́л. Там го́род и снег. Тут сад. А вот дом. Ба́бушка до́ма. Тут хлеб и мёд."
+        },
+        "prompt": "Bà ở đâu?",
+        "options": [
+          {
+            "text": "Ở nhà",
+            "correct": true,
+            "explain": "Ба́бушка до́ма."
+          },
+          {
+            "text": "Ở nhà ga",
+            "correct": false,
+            "explain": "Nhà ga chỉ được nhắc đến đầu tiên, bà không ở đó."
+          },
+          {
+            "text": "Ở khu vườn",
+            "correct": false,
+            "explain": "Bài nghe chỉ nói Тут сад."
+          },
+          {
+            "text": "Ở thành phố khác",
+            "correct": false,
+            "explain": "Không có thông tin đó."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот вокза́л. Там го́род и снег. Тут сад. А вот дом. Ба́бушка до́ма. Тут хлеб и мёд."
+        },
+        "prompt": "Trong nhà có gì để ăn?",
+        "options": [
+          {
+            "text": "Bánh mì và mật ong",
+            "correct": true,
+            "explain": "Тут хлеб и мёд."
+          },
+          {
+            "text": "Phô mai và cá",
+            "correct": false,
+            "explain": "Không có сыр hay ры́ба."
+          },
+          {
+            "text": "Súp và bánh kem",
+            "correct": false,
+            "explain": "Không có суп hay торт."
+          },
+          {
+            "text": "Không có gì",
+            "correct": false,
+            "explain": "Có: хлеб и мёд."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Nghe [сат] nhưng viết сад.",
+        "audio": {
+          "ru": "Тут сад."
+        },
+        "answers": ["Тут сад."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: phụ âm cuối từ",
+    "intro": "Nghe mẫu rồi đọc theo ngay. Chú ý phụ âm cuối: rõ, ngắn và vô thanh.",
+    "lines": [
+      {
+        "ru": "Вот хлеб.",
+        "vi": "Bánh mì đây."
+      },
+      {
+        "ru": "Э́то друг.",
+        "vi": "Đây là bạn tôi."
+      },
+      {
+        "ru": "Там снег.",
+        "vi": "Ở kia có tuyết."
+      },
+      {
+        "ru": "Вот вокза́л.",
+        "vi": "Nhà ga đây."
+      },
+      {
+        "ru": "Ба́бушка до́ма.",
+        "vi": "Bà ở nhà."
+      },
+      {
+        "ru": "Э́то футбо́л!",
+        "vi": "Đây là bóng đá!"
+      }
+    ],
+    "tasks": [
+      "Đọc theo mẫu; với từng từ, đặt tay lên cổ họng để cảm nhận phụ âm cuối không rung.",
+      "Ghi âm cặp дом — том và жар — шар rồi nghe lại: phụ âm đầu có khác nhau rõ không?",
+      "Kể ngắn: trên đường từ nhà ga về nhà bạn thấy gì? Dùng Вот …, Тут …, Там …"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: viết đúng dù đọc khác",
+    "exercises": [
+      {
+        "id": "a0-03.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết các từ sau đúng chính tả (bạn chỉ nghe thấy cách đọc): [хлеп], [друк], [гот], [зуп], [сат], [нош].",
+        "sample": "хлеб, друг, год, зуб, сад, нож",
+        "sampleTranslation": "bánh mì, bạn, năm, răng, khu vườn, con dao",
+        "criteria": [
+          "Viết đúng phụ âm hữu thanh ở cuối (б, г, д, ж).",
+          "Mẹo: nghĩ tới dạng có đuôi (хле́ба, дру́га) để biết chữ đúng.",
+          "Không viết dấu ngoặc vuông — đó chỉ là cách ghi âm."
+        ],
+        "minWords": 6,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bà ở nhà.",
+        "answers": ["Ба́бушка до́ма."],
+        "traps": [
+          {
+            "answer": "Ба́бушка дом.",
+            "explain": "дом là danh từ «ngôi nhà». «Ở nhà» là до́ма."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: vì sao nhà ga gọi là вокза́л",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tuyến đường sắt đầu tiên của Nga (1837) nối Saint Petersburg với Tsarskoye Selo và Pavlovsk. Ở ga Pavlovsk có một nhà hát – nhà hàng mở cửa cho công chúng nghe hoà nhạc, theo mô hình khu vui chơi Vauxhall Gardens nổi tiếng ở London."
+      },
+      {
+        "kind": "p",
+        "text": "Theo cách giải thích phổ biến nhất, tên «Vauxhall» được người Nga đọc thành вокза́л, rồi dần dần dùng cho cả nhà ga. Ngày nay вокза́л chỉ nhà ga lớn của tàu hoả, còn bến xe buýt liên tỉnh gọi là «nhà ga xe buýt»."
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Các nhà ga ở Moskva",
+        "text": "Moskva có chín nhà ga lớn, mỗi ga mang tên hướng tàu chạy tới (ga Kursk, ga Kazan, ga Yaroslavl…). Ba nhà ga nằm cạnh nhau ở một quảng trường được gọi vui là «quảng trường ba nhà ga»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Quy tắc", "Ví dụ", "Đọc"],
+      "rows": [
+        ["6 cặp hữu thanh – vô thanh", "б/п, в/ф, г/к, д/т, ж/ш, з/с", ""],
+        ["Cuối từ: hữu thanh → vô thanh", "хлеб, друг, глаз", "[хлеп], [друк], [глас]"],
+        ["Trước phụ âm hữu thanh → hữu thanh", "вокза́л, футбо́л", "[вагза́л], [фудбо́л]"],
+        ["Viết theo gốc từ", "хлеб (хле́ба), друг (дру́га)", "kiểm tra bằng dạng có đuôi"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a0-03.t01",
+        "type": "mcq",
+        "instruction": "Chọn cách đọc đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Từ друг đọc là gì?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "[друк]",
+            "correct": true,
+            "explain": "Đúng: г cuối từ → [к]."
+          },
+          {
+            "text": "[друг]",
+            "correct": false,
+            "explain": "Phụ âm hữu thanh cuối từ bị vô thanh hoá."
+          },
+          {
+            "text": "[дырук]",
+            "correct": false,
+            "explain": "Không chèn nguyên âm vào cụm др-."
+          },
+          {
+            "text": "[трук]",
+            "correct": false,
+            "explain": "д đầu từ đứng trước р vẫn là [д]."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t02",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["дом", "том"],
+        "play": 0,
+        "explainPair": "дом — ngôi nhà.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t03",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["жар", "шар"],
+        "play": 1,
+        "explainPair": "шар — quả bóng bay, ш vô thanh.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t04",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "нож",
+            "right": "con dao"
+          },
+          {
+            "left": "сад",
+            "right": "khu vườn"
+          },
+          {
+            "left": "вокза́л",
+            "right": "nhà ga"
+          },
+          {
+            "left": "ба́бушка",
+            "right": "bà"
+          },
+          {
+            "left": "газе́та",
+            "right": "tờ báo"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t05",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Trong từ nào phụ âm cuối KHÔNG bị đổi khi đọc?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "торт",
+            "correct": true,
+            "explain": "т đã là vô thanh nên giữ nguyên."
+          },
+          {
+            "text": "хлеб",
+            "correct": false,
+            "explain": "б → [п]."
+          },
+          {
+            "text": "глаз",
+            "correct": false,
+            "explain": "з → [с]."
+          },
+          {
+            "text": "нож",
+            "correct": false,
+            "explain": "ж → [ш]."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t06",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Nghe [нош] nhưng viết нож.",
+        "audio": {
+          "ru": "Вот нож."
+        },
+        "answers": ["Вот нож."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Đây là bạn tôi.",
+        "answers": ["Э́то друг."],
+        "traps": [
+          {
+            "answer": "Э́то друк.",
+            "explain": "Đọc [друк] nhưng viết друг."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["вокза́л", "го́род", "газе́та"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t09",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Там вокза́л."
+        },
+        "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Ở kia là nhà ga.",
+            "correct": true,
+            "explain": "Đúng: Там вокза́л."
+          },
+          {
+            "text": "Ở kia là thành phố.",
+            "correct": false,
+            "explain": "«Thành phố» là го́род."
+          },
+          {
+            "text": "Ở đây là nhà ga.",
+            "correct": false,
+            "explain": "«Ở đây» là тут."
+          },
+          {
+            "text": "Ở kia có tuyết.",
+            "correct": false,
+            "explain": "«Tuyết» là снег."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-03.t10",
+        "type": "gap",
+        "instruction": "Chọn từ phù hợp.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "Вот [[0]] и сыр.",
+        "translation": "Bánh mì và phô mai đây.",
+        "gaps": [
+          {
+            "answers": ["хлеб"],
+            "options": ["хлеб", "глаз", "год"],
+            "traps": [
+              {
+                "answer": "глаз",
+                "explain": "глаз là con mắt."
+              },
+              {
+                "answer": "год",
+                "explain": "год là năm."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
