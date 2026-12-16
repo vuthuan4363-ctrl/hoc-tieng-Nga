@@ -298,3 +298,6 @@ Mỗi giai đoạn chỉ được coi là xong khi đạt **Định nghĩa hoàn
 - Không thu thập dữ liệu cá nhân, không bắt đăng ký tài khoản.
 - Không để chỗ trống kiểu "TODO: thêm nội dung sau" trong phần đã báo là xong.
 - Không bịa số liệu, nguồn hay giấy phép. Không chắc thì ghi vào `docs/QUESTIONS.md`.
+## Quy tắc mỗi phiên
+Đầu mỗi phiên: đọc CLAUDE.md và docs/PROGRESS.md.
+Cuối mỗi phiên: cập nhật docs/PROGRESS.md (đã xong gì, đang dở gì, bước tiếp theo), commit, push và tạo pull request.
