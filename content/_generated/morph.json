@@ -1935,6 +1935,26 @@
    },
    "known": true
   },
+  "poehat": {
+   "forms": {
+    "pres1sg": {
+     "given": "пое́ду",
+     "ok": true,
+     "pymorphy": "поеду"
+    },
+    "pres2sg": {
+     "given": "пое́дешь",
+     "ok": true,
+     "pymorphy": "поедешь"
+    },
+    "pres3pl": {
+     "given": "пое́дут",
+     "ok": true,
+     "pymorphy": "поедут"
+    }
+   },
+   "known": true
+  },
   "pogoda": {
    "forms": {
     "genSg": {
@@ -22194,6 +22214,54 @@
     ]
    }
   ],
+  "поедешь": [
+   {
+    "lemma": "поехать",
+    "lemmaYo": "поехать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "futr",
+     "indc",
+     "intr",
+     "perf",
+     "sing"
+    ]
+   }
+  ],
+  "поеду": [
+   {
+    "lemma": "поехать",
+    "lemmaYo": "поехать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "futr",
+     "indc",
+     "intr",
+     "perf",
+     "sing"
+    ]
+   }
+  ],
+  "поедут": [
+   {
+    "lemma": "поехать",
+    "lemmaYo": "поехать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "futr",
+     "indc",
+     "intr",
+     "perf",
+     "plur"
+    ]
+   }
+  ],
   "поехать": [
    {
     "lemma": "поехать",
@@ -24644,16 +24712,6 @@
      "inan",
      "loct",
      "plur"
-    ]
-   }
-  ],
-  "со-ба-ка": [
-   {
-    "lemma": "со-ба-ка",
-    "lemmaYo": "со-ба-ка",
-    "score": 1.0,
-    "tags": [
-     "INTJ"
     ]
    }
   ],

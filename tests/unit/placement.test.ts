@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import a0 from '../../content/placement/a0.json';
+import a1 from '../../content/placement/a1.json';
+import a2 from '../../content/placement/a2.json';
 import { LEVELS, type Level } from '../../content/schema';
 import type { PlacementQuestionRef, PlacementSession } from '../../src/lib/planner/planner';
 import {
@@ -135,12 +136,13 @@ describe('bài test xếp lớp thích ứng', () => {
 });
 
 describe('ngân hàng câu hỏi thật (content/placement)', () => {
-  const real: PlacementQuestionRef[] = (['a0', 'a1', 'a2'] as Level[]).flatMap((level) => {
-    const file = JSON.parse(
-      readFileSync(join(__dirname, `../../content/placement/${level}.json`), 'utf8'),
-    ) as { level: Level; questions: { id: string; skill: PlacementSkill }[] };
-    return file.questions.map((q) => ({ id: q.id, level: file.level, skill: q.skill }));
-  });
+  const real: PlacementQuestionRef[] = [a0, a1, a2].flatMap((file) =>
+    file.questions.map((q) => ({
+      id: q.id,
+      level: file.level as Level,
+      skill: q.skill as PlacementSkill,
+    })),
+  );
 
   it('đủ câu cho mỗi cấp và mỗi kỹ năng, id không trùng', () => {
     expect(new Set(real.map((q) => q.id)).size).toBe(real.length);

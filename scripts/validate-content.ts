@@ -316,7 +316,7 @@ let audioMissing = 0;
         `thiếu ngân hàng câu hỏi xếp lớp cấp ${L.toUpperCase()}`,
       );
   for (const { file, data: pf } of c.placements) {
-    checkRussian(pf.data, file, pf.level);
+    checkRussian(pf, file, pf.level);
     if (pf.questions.length < PLACEMENT_MIN_PER_LEVEL)
       err(
         file,
