@@ -1,0 +1,24 @@
+.word {
+  display: inline;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border-bottom: 1px dotted color-mix(in srgb, var(--c-text-muted) 60%, transparent);
+  border-radius: 2px;
+  /* Vùng bấm được mở rộng theo chiều dọc mà không đổi bố cục dòng. */
+  padding-block: 0.35em;
+  margin-block: -0.35em;
+}
+.word:hover {
+  background: var(--c-primary-soft);
+}
+.word:focus-visible {
+  outline-offset: 1px;
+}
+.stress {
+  color: var(--c-stress);
+}

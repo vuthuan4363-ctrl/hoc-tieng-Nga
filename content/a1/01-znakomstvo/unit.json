@@ -1,0 +1,1539 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-01",
+  "level": "a1",
+  "order": 1,
+  "titleRu": "Знако́мство",
+  "titleVi": "Làm quen",
+  "minutes": 45,
+  "topics": ["chào hỏi", "giới thiệu bản thân", "xưng hô ты/вы"],
+  "reviewed": false,
+  "reviewer": null,
+  "goals": [
+    "Chào và tạm biệt một cách lịch sự (Здра́вствуйте, До свида́ния) và thân mật (Приве́т, Пока́).",
+    "Hỏi tên người khác và nói tên mình: Как вас зову́т? — Меня́ зову́т …",
+    "Nói mình là ai và đến từ đâu: Я студе́нт. Я из Вьетна́ма.",
+    "Đặt câu hỏi có/không chỉ bằng ngữ điệu và trả lời Да / Нет.",
+    "Biết khi nào xưng ты, khi nào xưng вы, và cách gọi tên kèm phụ danh."
+  ],
+  "vocab": [
+    {
+      "id": "zdravstvujte",
+      "ru": "здра́вствуйте",
+      "ipa": "ˈzdrastvʊjtʲɪ",
+      "vi": ["xin chào (lịch sự: với người lớn tuổi, người lạ, hoặc nhiều người)"],
+      "pos": "interj",
+      "viNote": "Chữ в thứ nhất không đọc: nghe như [здра́ствуйте]. Người Việt hay chèn nguyên âm vào cụm здр- (thành «dơ-đơ-ra…»); hãy đọc liền ba phụ âm, không thêm âm nào.",
+      "examples": [
+        { "ru": "Здра́вствуйте, Серге́й Ива́нович!", "vi": "Em chào thầy Sergey Ivanovich ạ!" }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "privet",
+      "ru": "приве́т",
+      "ipa": "prʲɪˈvʲet",
+      "vi": ["chào (thân mật: với bạn bè, người cùng tuổi)"],
+      "pos": "interj",
+      "examples": [{ "ru": "Приве́т, Макси́м!", "vi": "Chào cậu, Maxim!" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "do-svidanija",
+      "ru": "до свида́ния",
+      "ipa": "də svʲɪˈdanʲɪjə",
+      "vi": ["tạm biệt (lịch sự)"],
+      "pos": "phrase",
+      "note": "Nghĩa đen: «cho tới lần gặp lại». Đọc liền như một từ, trọng âm ở -да-.",
+      "examples": [{ "ru": "До свида́ния, Минь!", "vi": "Tạm biệt em, Minh!" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poka",
+      "ru": "пока́",
+      "ipa": "pɐˈka",
+      "vi": ["chào nhé, tạm biệt (thân mật)"],
+      "pos": "interj",
+      "examples": [{ "ru": "Пока́, Макси́м!", "vi": "Chào nhé, Maxim!" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "izvinite",
+      "ru": "извини́те",
+      "ipa": "ɪzvʲɪˈnʲitʲɪ",
+      "vi": ["xin lỗi (lịch sự)", "xin lỗi cho hỏi… (để bắt chuyện)"],
+      "pos": "interj",
+      "examples": [
+        { "ru": "Извини́те, вы студе́нт?", "vi": "Xin lỗi, anh là sinh viên phải không?" }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spasibo",
+      "ru": "спаси́бо",
+      "ipa": "spɐˈsʲibə",
+      "vi": ["cảm ơn"],
+      "pos": "interj",
+      "viNote": "Chữ о cuối không nhấn nên đọc nhẹ, gần như [ơ]: [спаси́бъ], không đọc tròn «bô».",
+      "examples": [{ "ru": "Спаси́бо, Макси́м!", "vi": "Cảm ơn cậu, Maxim!" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "menja-zovut",
+      "ru": "меня́ зову́т",
+      "ipa": "mʲɪˈnʲa zɐˈvut",
+      "vi": ["tôi tên là …"],
+      "pos": "phrase",
+      "note": "Nghĩa đen: «(người ta) gọi tôi là …». Động từ зову́т không đổi theo người nói.",
+      "examples": [
+        { "ru": "Меня́ зову́т Минь.", "vi": "Tôi tên là Minh.", "literal": "Gọi tôi là Minh." }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kak-vas-zovut",
+      "ru": "как вас зову́т",
+      "ipa": "kak vas zɐˈvut",
+      "vi": ["anh/chị/ông/bà tên là gì? (lịch sự)"],
+      "pos": "phrase",
+      "examples": [{ "ru": "Здра́вствуйте! Как вас зову́т?", "vi": "Chào chị! Chị tên là gì ạ?" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kak-tebja-zovut",
+      "ru": "как тебя́ зову́т",
+      "ipa": "kak tʲɪˈbʲa zɐˈvut",
+      "vi": ["bạn tên là gì? (thân mật)"],
+      "pos": "phrase",
+      "examples": [{ "ru": "Приве́т! Как тебя́ зову́т?", "vi": "Chào cậu! Cậu tên là gì?" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ochen-prijatno",
+      "ru": "о́чень прия́тно",
+      "ipa": "ˈot͡ɕɪnʲ prʲɪˈjatnə",
+      "vi": ["rất vui được làm quen"],
+      "pos": "phrase",
+      "note": "Nghĩa đen: «rất dễ chịu». Nói ngay sau khi biết tên người kia.",
+      "examples": [
+        {
+          "ru": "Меня́ зову́т Макси́м. — О́чень прия́тно!",
+          "vi": "Mình tên là Maxim. — Rất vui được làm quen!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kak-dela",
+      "ru": "как дела́",
+      "ipa": "kaɡ dʲɪˈla",
+      "vi": ["dạo này thế nào? bạn khoẻ không? (thân mật)"],
+      "pos": "phrase",
+      "viNote": "к trước д bị hữu thanh hoá: đọc [каг дела́]. Đây là câu hỏi thăm khi đã quen, không dùng thay câu chào.",
+      "examples": [{ "ru": "Приве́т, Минь! Как дела́?", "vi": "Chào Minh! Dạo này thế nào?" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khorosho",
+      "ru": "хорошо́",
+      "ipa": "xərɐˈʂo",
+      "vi": ["tốt, ổn", "được rồi"],
+      "pos": "adv",
+      "viNote": "Ba chữ о nhưng chỉ chữ cuối được nhấn: [хъраша́]. Đừng đọc đều «khô-rô-sô».",
+      "examples": [
+        { "ru": "Как дела́? — Хорошо́, спаси́бо.", "vi": "Dạo này thế nào? — Tốt, cảm ơn." }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ja",
+      "ru": "я",
+      "ipa": "ja",
+      "vi": ["tôi, mình, em, cháu… (ngôi thứ nhất)"],
+      "pos": "pron",
+      "examples": [{ "ru": "Я студе́нт.", "vi": "Tôi là sinh viên." }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ty",
+      "ru": "ты",
+      "ipa": "tɨ",
+      "vi": ["bạn, cậu, em… (thân mật, một người)"],
+      "pos": "pron",
+      "examples": [{ "ru": "Ты студе́нт?", "vi": "Cậu là sinh viên à?" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vy",
+      "ru": "вы",
+      "ipa": "vɨ",
+      "vi": [
+        "anh, chị, ông, bà, thầy, cô… (lịch sự, một người)",
+        "các bạn, các anh chị (số nhiều)"
+      ],
+      "pos": "pron",
+      "examples": [{ "ru": "Вы преподава́тель?", "vi": "Thầy là giảng viên ạ?" }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "on",
+      "ru": "он",
+      "ipa": "on",
+      "vi": ["anh ấy, ông ấy, cậu ấy (giống đực)"],
+      "pos": "pron",
+      "examples": [{ "ru": "Он студе́нт.", "vi": "Cậu ấy là sinh viên." }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ona",
+      "ru": "она́",
+      "ipa": "ɐˈna",
+      "vi": ["chị ấy, cô ấy, bà ấy (giống cái)"],
+      "pos": "pron",
+      "examples": [{ "ru": "Она́ студе́нтка.", "vi": "Cô ấy là sinh viên." }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kto",
+      "ru": "кто",
+      "ipa": "kto",
+      "vi": ["ai"],
+      "pos": "pron",
+      "examples": [{ "ru": "Кто э́то? — Э́то Макси́м.", "vi": "Đây là ai? — Đây là Maxim." }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "eto",
+      "ru": "э́то",
+      "ipa": "ˈɛtə",
+      "vi": ["đây là, đó là, kia là"],
+      "pos": "part",
+      "note": "Dùng để giới thiệu, chỉ người hoặc vật: Э́то А́нна. Không dùng э́то thay cho «là» giữa chủ ngữ và vị ngữ.",
+      "examples": [{ "ru": "Э́то Серге́й Ива́нович.", "vi": "Đây là thầy Sergey Ivanovich." }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "student",
+      "ru": "студе́нт",
+      "ipa": "stʊˈdʲent",
+      "vi": ["sinh viên (nam)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": { "genSg": "студе́нта", "nomPl": "студе́нты", "genPl": "студе́нтов" },
+      "examples": [{ "ru": "Макси́м — студе́нт.", "vi": "Maxim là sinh viên." }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "studentka",
+      "ru": "студе́нтка",
+      "ipa": "stʊˈdʲentkə",
+      "vi": ["sinh viên (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": { "genSg": "студе́нтки", "nomPl": "студе́нтки", "genPl": "студе́нток" },
+      "examples": [{ "ru": "А́нна — студе́нтка.", "vi": "Anna là sinh viên." }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prepodavatel",
+      "ru": "преподава́тель",
+      "ipa": "prʲɪpədɐˈvatʲɪlʲ",
+      "vi": ["giảng viên, giáo viên (dạy ở đại học, trung tâm)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": { "genSg": "преподава́теля", "nomPl": "преподава́тели", "genPl": "преподава́телей" },
+      "note": "Từ giống đực nhưng dùng được cho cả nam lẫn nữ: Она́ преподава́тель.",
+      "examples": [
+        { "ru": "Серге́й Ива́нович — преподава́тель.", "vi": "Thầy Sergey Ivanovich là giảng viên." }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "da",
+      "ru": "да",
+      "ipa": "da",
+      "vi": ["vâng, có, đúng, ừ"],
+      "pos": "part",
+      "examples": [{ "ru": "Вы студе́нт? — Да.", "vi": "Anh là sinh viên à? — Vâng." }],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "net",
+      "ru": "нет",
+      "ipa": "nʲet",
+      "vi": ["không"],
+      "pos": "part",
+      "examples": [
+        {
+          "ru": "Вы из Кита́я? — Нет, я из Вьетна́ма.",
+          "vi": "Anh đến từ Trung Quốc à? — Không, tôi đến từ Việt Nam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tozhe",
+      "ru": "то́же",
+      "ipa": "ˈtoʐɨ",
+      "vi": ["cũng"],
+      "pos": "adv",
+      "examples": [
+        { "ru": "Я студе́нт. Он то́же студе́нт.", "vi": "Tôi là sinh viên. Cậu ấy cũng là sinh viên." }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ngày đầu ở trường",
+    "situation": "Minh, sinh viên Việt Nam, đến khoa tiếng Nga ở một trường đại học tại Moskva. Cảnh 1: Minh gặp thầy giáo trong lớp. Cảnh 2: Minh làm quen với Maxim ngoài hành lang.",
+    "speakers": [
+      { "id": "minh", "name": "Минь", "role": "sinh viên Việt Nam", "voice": "dmitri" },
+      { "id": "sergey", "name": "Серге́й Ива́нович", "role": "giảng viên", "voice": "denis" },
+      { "id": "maxim", "name": "Макси́м", "role": "sinh viên Nga", "voice": "denis" }
+    ],
+    "lines": [
+      {
+        "speaker": "minh",
+        "ru": "Здра́вствуйте! Извини́те, вы Серге́й Ива́нович?",
+        "vi": "Em chào thầy ạ! Xin lỗi, thầy có phải là thầy Sergey Ivanovich không ạ?",
+        "sceneNote": "Cảnh 1 — Trong lớp học"
+      },
+      {
+        "speaker": "sergey",
+        "ru": "Да, э́то я. Здра́вствуйте! Как вас зову́т?",
+        "vi": "Đúng rồi, là tôi đây. Chào em! Em tên là gì?",
+        "literal": "Vâng, đó là tôi. … Người ta gọi anh thế nào?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Меня́ зову́т Минь. Я студе́нт.",
+        "vi": "Em tên là Minh. Em là sinh viên ạ."
+      },
+      {
+        "speaker": "sergey",
+        "ru": "О́чень прия́тно, Минь. Вы из Кита́я?",
+        "vi": "Rất vui được gặp em, Minh. Em đến từ Trung Quốc phải không?"
+      },
+      { "speaker": "minh", "ru": "Нет, я из Вьетна́ма.", "vi": "Dạ không, em đến từ Việt Nam." },
+      {
+        "speaker": "sergey",
+        "ru": "Хорошо́. До свида́ния, Минь!",
+        "vi": "Được rồi. Tạm biệt em, Minh!"
+      },
+      { "speaker": "minh", "ru": "До свида́ния!", "vi": "Em chào thầy ạ!" },
+      {
+        "speaker": "maxim",
+        "ru": "Приве́т! Ты то́же студе́нт?",
+        "vi": "Chào cậu! Cậu cũng là sinh viên à?",
+        "sceneNote": "Cảnh 2 — Ngoài hành lang"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да. Меня́ зову́т Минь. А как тебя́ зову́т?",
+        "vi": "Ừ. Mình tên là Minh. Còn cậu tên gì?"
+      },
+      {
+        "speaker": "maxim",
+        "ru": "Я Макси́м. О́чень прия́тно!",
+        "vi": "Mình là Maxim. Rất vui được làm quen!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "О́чень прия́тно! А кто э́то?",
+        "vi": "Rất vui được làm quen! À, còn kia là ai vậy?"
+      },
+      {
+        "speaker": "maxim",
+        "ru": "Э́то Серге́й Ива́нович. Он преподава́тель.",
+        "vi": "Đó là thầy Sergey Ivanovich. Thầy ấy là giảng viên."
+      },
+      { "speaker": "minh", "ru": "Спаси́бо, Макси́м! Пока́!", "vi": "Cảm ơn cậu, Maxim! Chào nhé!" },
+      { "speaker": "maxim", "ru": "Пока́!", "vi": "Chào nhé!" }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "id": "a1-01.g.zero-copula",
+      "title": "Đại từ nhân xưng và câu không có «là»",
+      "summary": "Ở thì hiện tại, tiếng Nga không dùng động từ «là»: Я студе́нт. Câu hỏi có/không giữ nguyên trật tự từ, chỉ lên giọng.",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Trong tiếng Nga, ở thì hiện tại người ta KHÔNG nói động từ «là». Câu «Tôi là sinh viên» chỉ gồm hai từ: Я студе́нт. (nghĩa đen: «Tôi sinh viên»)."
+        },
+        {
+          "kind": "table",
+          "caption": "Đại từ nhân xưng (cách 1)",
+          "head": ["Tiếng Nga", "Nghĩa", "Ghi chú"],
+          "rows": [
+            ["я", "tôi, mình, em…", "ngôi 1 số ít"],
+            ["ты", "bạn, cậu, em…", "thân mật, một người"],
+            ["он", "anh ấy, ông ấy", "giống đực"],
+            ["она́", "chị ấy, cô ấy", "giống cái"],
+            ["оно́", "nó", "giống trung (đồ vật)"],
+            ["мы", "chúng tôi, chúng ta", "ngôi 1 số nhiều"],
+            ["вы", "các bạn; anh, chị, thầy… (lịch sự)", "số nhiều hoặc lịch sự"],
+            ["они́", "họ, chúng nó", "ngôi 3 số nhiều"]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            { "ru": "Я студе́нт.", "vi": "Tôi là sinh viên." },
+            { "ru": "Она́ преподава́тель.", "vi": "Cô ấy là giảng viên." },
+            { "ru": "Макси́м — студе́нт.", "vi": "Maxim là sinh viên." },
+            { "ru": "Э́то Минь.", "vi": "Đây là Minh." }
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Khi nào viết dấu gạch ngang?",
+          "text": "Khi cả chủ ngữ và vị ngữ đều là danh từ, chỗ «là» được viết bằng dấu gạch ngang: Макси́м — студе́нт. Khi chủ ngữ là đại từ thì thường không viết gạch: Он студе́нт."
+        },
+        { "kind": "h", "text": "Câu hỏi có/không" },
+        {
+          "kind": "p",
+          "text": "Muốn hỏi «có phải… không?», chỉ cần giữ nguyên câu và lên giọng ở từ mình hỏi. Trên chữ viết, chỉ khác dấu chấm hỏi."
+        },
+        {
+          "kind": "diagram",
+          "caption": "Từ câu kể sang câu hỏi rồi trả lời",
+          "steps": [
+            "Вы студе́нт.",
+            "Вы студе́нт? (lên giọng ở «студе́нт»)",
+            "Да, я студе́нт. / Нет, я преподава́тель."
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt cần từ «là»: «Tôi là sinh viên». Tiếng Nga bỏ hẳn: Я студе́нт. Lỗi hay gặp của người Việt là chèn есть hoặc э́то vào chỗ «là» (✗ Я есть студе́нт).",
+        "Tiếng Việt hỏi bằng từ ở cuối câu: «…phải không?», «…à?», «…không ạ?». Tiếng Nga không thêm từ nào, chỉ thay đổi ngữ điệu.",
+        "Tiếng Việt có rất nhiều cách xưng hô theo vai vế (anh, chị, em, cô, chú…). Tiếng Nga chỉ phân biệt thân mật (ты) và lịch sự (вы) — xem phần Văn hoá."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.g.gender-people",
+      "title": "Giống của danh từ chỉ người: студе́нт — студе́нтка",
+      "summary": "Danh từ tiếng Nga có ba giống. Nhiều danh từ chỉ người có cặp nam/nữ; он thay cho giống đực, она́ thay cho giống cái.",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Mỗi danh từ tiếng Nga thuộc một trong ba giống: đực, cái hoặc trung. Với danh từ chỉ người, nhiều từ có cặp nam/nữ: студе́нт (nam) → студе́нтка (nữ)."
+        },
+        {
+          "kind": "table",
+          "caption": "Nhận biết giống qua đuôi từ (cách 1, số ít)",
+          "head": ["Giống", "Đuôi thường gặp", "Ví dụ"],
+          "rows": [
+            ["đực", "phụ âm, -й, -ь", "студе́нт, Серге́й, преподава́тель"],
+            ["cái", "-а, -я", "студе́нтка, А́нна"],
+            ["trung", "-о, -е", "де́ло, свида́ние"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đuôi -ь",
+          "text": "Danh từ tận cùng bằng -ь có thể là giống đực (преподава́тель) hoặc giống cái. Hãy học mỗi từ cùng với giống của nó."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Макси́м — студе́нт. Он студе́нт.",
+              "vi": "Maxim là sinh viên. Cậu ấy là sinh viên."
+            },
+            {
+              "ru": "А́нна — студе́нтка. Она́ студе́нтка.",
+              "vi": "Anna là sinh viên. Cô ấy là sinh viên."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt không có giống ngữ pháp: «sinh viên» dùng cho cả nam và nữ. Tiếng Nga phải chọn: Он студе́нт, nhưng Она́ студе́нтка.",
+        "Giống quyết định đuôi của tính từ và động từ quá khứ ở các bài sau, nên hãy học mỗi danh từ cùng giống của nó ngay từ đầu."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "id": "a1-01.pr.stress-akanje",
+    "title": "Trọng âm và nguyên âm không nhấn",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tiếng Việt có thanh điệu: mỗi âm tiết có «dấu» riêng và được đọc rõ, đều nhau. Tiếng Nga không có thanh điệu. Thay vào đó, trong mỗi từ có MỘT âm tiết được nhấn: đọc dài hơn, mạnh hơn và rõ hơn. Các âm tiết khác đọc ngắn và nhẹ."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc tiếng Nga «có dấu»",
+        "text": "Người Việt hay đọc mỗi âm tiết như một tiếng riêng, ví dụ đọc хорошо́ thành «khô-rô-sô» đều nhau. Hãy dồn sức vào âm tiết có dấu ´ và lướt nhanh các âm tiết còn lại."
+      },
+      { "kind": "h", "text": "Trọng âm có thể đổi nghĩa" },
+      {
+        "kind": "table",
+        "caption": "Hai từ chỉ khác vị trí trọng âm",
+        "head": ["Từ", "Nghĩa"],
+        "rows": [
+          ["за́мок", "lâu đài"],
+          ["замо́к", "ổ khoá"]
+        ]
+      },
+      { "kind": "h", "text": "О và А không nhấn đọc nhẹ đi (а́канье)" },
+      {
+        "kind": "table",
+        "caption": "Chữ viết và cách đọc",
+        "head": ["Từ", "Đọc gần như", "Ghi chú"],
+        "rows": [
+          ["она́", "[ана́]", "о trước trọng âm → [а]"],
+          ["хорошо́", "[хъраша́]", "chỉ о cuối được nhấn"],
+          ["спаси́бо", "[спаси́бъ]", "о cuối rất nhẹ, như [ơ]"],
+          ["Москва́", "[масква́]", "о → [а]"]
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Tương tự, е và я không nhấn đọc gần như [и]: меня́ [миня́], преподава́тель [припадава́тиль]."
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Dấu ´ chỉ có trong sách học",
+        "text": "Sách báo, biển hiệu của người Nga không đánh dấu trọng âm. Trong ứng dụng này mọi từ đều có dấu ´ để bạn học thuộc vị trí trọng âm ngay từ đầu."
+      }
+    ],
+    "drill": [
+      { "ru": "она́", "vi": "cô ấy" },
+      { "ru": "хорошо́", "vi": "tốt" },
+      { "ru": "спаси́бо", "vi": "cảm ơn" },
+      { "ru": "Москва́", "vi": "Moskva" },
+      { "ru": "меня́", "vi": "tôi (trong «меня́ зову́т»)" },
+      { "ru": "преподава́тель", "vi": "giảng viên" },
+      { "ru": "здра́вствуйте", "vi": "xin chào" },
+      { "ru": "за́мок", "vi": "lâu đài" },
+      { "ru": "замо́к", "vi": "ổ khoá" }
+    ],
+    "exercises": ["a1-01.p05", "a1-01.p06", "a1-01.p07"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-01.p01",
+      "type": "match",
+      "instruction": "Nối câu tiếng Nga với nghĩa tiếng Việt.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        { "left": "Здра́вствуйте!", "right": "Xin chào! (lịch sự)" },
+        { "left": "Приве́т!", "right": "Chào! (thân mật)" },
+        { "left": "До свида́ния!", "right": "Tạm biệt! (lịch sự)" },
+        { "left": "Пока́!", "right": "Chào nhé! (thân mật, khi chia tay)" },
+        { "left": "Спаси́бо!", "right": "Cảm ơn!" },
+        { "left": "Извини́те!", "right": "Xin lỗi!" }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p02",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Bạn gặp thầy giáo lần đầu tiên. Bạn chào thế nào?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Здра́вствуйте!",
+          "correct": true,
+          "explain": "Đúng. Здра́вствуйте là lời chào lịch sự, dùng với thầy cô, người lớn tuổi và người lạ."
+        },
+        {
+          "text": "Приве́т!",
+          "correct": false,
+          "explain": "Приве́т là lời chào thân mật, chỉ dùng với bạn bè, người cùng tuổi. Với thầy giáo sẽ bị coi là suồng sã."
+        },
+        {
+          "text": "Пока́!",
+          "correct": false,
+          "explain": "Пока́ dùng khi chia tay (và cũng là thân mật), không dùng để chào khi gặp."
+        },
+        {
+          "text": "Спаси́бо!",
+          "correct": false,
+          "explain": "Спаси́бо nghĩa là «cảm ơn», không phải lời chào."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p03",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-01.g.zero-copula",
+      "difficulty": 1,
+      "prompt": "Макси́м hỏi bạn: «Как тебя́ зову́т?» Bạn trả lời:",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Меня́ зову́т Минь.",
+          "correct": true,
+          "explain": "Đúng. Меня́ зову́т … = «Tôi tên là …»."
+        },
+        {
+          "text": "Тебя́ зову́т Минь.",
+          "correct": false,
+          "explain": "Тебя́ là «bạn» — câu này nghĩa là «Bạn tên là Minh». Nói về mình phải dùng меня́."
+        },
+        {
+          "text": "Как вас зову́т?",
+          "correct": false,
+          "explain": "Đây là câu hỏi lại «Anh/chị tên gì?», chưa trả lời câu hỏi của Maxim."
+        },
+        {
+          "text": "Хорошо́, спаси́бо.",
+          "correct": false,
+          "explain": "Câu này trả lời cho «Как дела́?» (Dạo này thế nào?), không phải câu hỏi tên."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p04",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn nghĩa đúng.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": { "ru": "О́чень прия́тно!" },
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "options": [
+        { "text": "Rất vui được làm quen!", "correct": true, "explain": "Đúng: О́чень прия́тно!" },
+        {
+          "text": "Cảm ơn rất nhiều!",
+          "correct": false,
+          "explain": "«Cảm ơn» là спаси́бо — bạn không nghe thấy từ này."
+        },
+        {
+          "text": "Tạm biệt!",
+          "correct": false,
+          "explain": "«Tạm biệt» là до свида́ния hoặc пока́."
+        },
+        { "text": "Dạo này thế nào?", "correct": false, "explain": "Câu hỏi thăm là Как дела́?" }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p05",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "words": ["хорошо́", "студе́нт", "преподава́тель", "извини́те", "спаси́бо"],
+      "explain": "Mỗi từ chỉ có một trọng âm. Các nguyên âm không nhấn đọc nhẹ đi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p06",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "pair": ["за́мок", "замо́к"],
+      "play": 1,
+      "explainPair": "за́мок (nhấn âm tiết 1) là «lâu đài»; замо́к (nhấn âm tiết 2) là «ổ khoá». Hai từ viết giống nhau, chỉ khác trọng âm. Ở замо́к, chữ а đầu đọc ngắn, nhẹ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p07",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy: ы hay и?",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "pair": ["был", "бил"],
+      "play": 0,
+      "explainPair": "был (đã là, đã ở) có ы: lưỡi lùi về sau, môi không bè ra. бил (đã đánh) có и: lưỡi đưa ra trước và б mềm đi. Tiếng Việt không có âm ы — gần giống «ư» nhưng môi hơi bè, lưỡi đặt sau.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p08",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp điền vào chỗ trống.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "text": "[[0]] зову́т Минь.",
+      "translation": "Tôi tên là Minh.",
+      "gaps": [
+        {
+          "answers": ["Меня́"],
+          "options": ["Меня́", "Тебя́", "Вас"],
+          "traps": [
+            {
+              "answer": "Тебя́",
+              "explain": "Тебя́ зову́т … = «Bạn tên là …». Nói về mình phải dùng меня́."
+            },
+            {
+              "answer": "Вас",
+              "explain": "Вас зову́т … = «Anh/chị tên là …». Nói về mình phải dùng меня́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p09",
+      "type": "gap",
+      "instruction": "Gõ từ còn thiếu. Bạn đang hỏi tên một thầy giáo.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "text": "Здра́вствуйте! Как [[0]] зову́т?",
+      "translation": "Em chào thầy! Thầy tên là gì ạ?",
+      "gaps": [
+        {
+          "answers": ["вас"],
+          "hint": "dạng lịch sự",
+          "traps": [
+            {
+              "answer": "тебя́",
+              "explain": "Тебя́ là dạng thân mật. Với thầy giáo, người lớn tuổi phải dùng вас."
+            },
+            {
+              "answer": "вы",
+              "explain": "Đúng là phải lịch sự, nhưng trong cụm «как … зову́т» dùng dạng вас, không dùng вы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p10",
+      "type": "gap",
+      "instruction": "Chọn đại từ thay thế cho tên người.",
+      "skill": "grammar",
+      "grammarPoint": "a1-01.g.gender-people",
+      "difficulty": 1,
+      "text": "Э́то Макси́м. [[0]] студе́нт. Э́то А́нна. [[1]] студе́нтка.",
+      "translation": "Đây là Maxim. Cậu ấy là sinh viên. Đây là Anna. Cô ấy là sinh viên.",
+      "gaps": [
+        {
+          "answers": ["Он"],
+          "options": ["Он", "Она́", "Оно́"],
+          "traps": [
+            { "answer": "Она́", "explain": "Макси́м là tên nam (giống đực) → dùng он." },
+            {
+              "answer": "Оно́",
+              "explain": "Оно́ dùng cho danh từ giống trung, không dùng cho người."
+            }
+          ]
+        },
+        {
+          "answers": ["Она́"],
+          "options": ["Он", "Она́", "Оно́"],
+          "traps": [
+            {
+              "answer": "Он",
+              "explain": "А́нна là tên nữ, kết thúc bằng -а (giống cái) → dùng она́."
+            },
+            {
+              "answer": "Оно́",
+              "explain": "Оно́ dùng cho danh từ giống trung, không dùng cho người."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p11",
+      "type": "inflect",
+      "instruction": "Viết dạng đúng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-01.g.gender-people",
+      "difficulty": 2,
+      "text": "Он студе́нт, а она́ [[0]].",
+      "translation": "Anh ấy là sinh viên, còn cô ấy là sinh viên (nữ).",
+      "gaps": [
+        {
+          "base": "студе́нт",
+          "form": "giống cái",
+          "answers": ["студе́нтка"],
+          "traps": [
+            {
+              "answer": "студе́нт",
+              "explain": "Она́ là nữ, nên danh từ cũng phải ở dạng nữ: thêm đuôi -ка vào студе́нт → студе́нтка."
+            },
+            {
+              "answer": "студе́нта",
+              "explain": "Студе́нта là dạng cách 2 của студе́нт (sẽ học sau), không phải dạng nữ. Dạng nữ là студе́нтка."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p12",
+      "type": "inflect",
+      "instruction": "Viết dạng đúng của đại từ trong ngoặc.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "text": "Приве́т! Как [[0]] зову́т?",
+      "translation": "Chào cậu! Cậu tên là gì?",
+      "gaps": [
+        {
+          "base": "ты",
+          "form": "dạng dùng trong cụm «как … зову́т»",
+          "answers": ["тебя́"],
+          "traps": [
+            {
+              "answer": "ты",
+              "explain": "Trong cụm «как … зову́т» đại từ đổi dạng: ты → тебя́, вы → вас, я → меня́."
+            },
+            {
+              "answer": "вас",
+              "explain": "Вас là dạng lịch sự. Từ trong ngoặc là ты (thân mật) → тебя́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p13",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Меня́ зову́т Минь.",
+      "alternatives": [],
+      "translation": "Tôi tên là Minh.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p14",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu hỏi.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Как вас зову́т?",
+      "alternatives": [],
+      "translation": "Anh/chị tên là gì?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p15",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Здра́вствуйте! Как вас зову́т?",
+        "Меня́ зову́т Минь. А вас?",
+        "Меня́ зову́т Серге́й Ива́нович.",
+        "О́чень прия́тно!"
+      ],
+      "translation": [
+        "Chào em! Em tên là gì?",
+        "Em tên là Minh. Còn thầy ạ?",
+        "Thầy tên là Sergey Ivanovich.",
+        "Em rất vui được gặp thầy!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p16",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại câu bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 2,
+      "audio": { "ru": "Я студе́нт." },
+      "answers": ["Я студе́нт."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p17",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại câu hỏi.",
+      "skill": "listening",
+      "difficulty": 2,
+      "audio": { "ru": "Как дела́?" },
+      "answers": ["Как дела́?"],
+      "explain": "Nghe như [каг дела́] vì к trước д bị hữu thanh hoá, nhưng vẫn viết как.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p18",
+      "type": "gap",
+      "instruction": "Gõ từ còn thiếu.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Я студе́нт. Макси́м [[0]] студе́нт.",
+      "translation": "Tôi là sinh viên. Maxim cũng là sinh viên.",
+      "gaps": [{ "answers": ["то́же"], "hint": "cũng", "traps": [] }],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p19",
+      "type": "mcq",
+      "instruction": "Chọn TẤT CẢ các đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "Câu nào dùng để chào khi GẶP mặt?",
+      "multiple": true,
+      "options": [
+        { "text": "Здра́вствуйте!", "correct": true, "explain": "Lời chào lịch sự khi gặp." },
+        { "text": "Приве́т!", "correct": true, "explain": "Lời chào thân mật khi gặp." },
+        { "text": "Пока́!", "correct": false, "explain": "Пока́ dùng khi chia tay." },
+        { "text": "До свида́ния!", "correct": false, "explain": "До свида́ния dùng khi chia tay." }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p20",
+      "type": "transform",
+      "instruction": "Biến đổi câu theo yêu cầu.",
+      "skill": "grammar",
+      "grammarPoint": "a1-01.g.gender-people",
+      "difficulty": 2,
+      "source": "Он студе́нт.",
+      "task": "Viết lại câu để nói về một bạn nữ (dùng она́).",
+      "answers": ["Она́ студе́нтка."],
+      "traps": [
+        {
+          "answer": "Она́ студе́нт.",
+          "explain": "Đại từ đã đổi nhưng danh từ chưa đổi: nữ sinh viên là студе́нтка."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p21",
+      "type": "transform",
+      "instruction": "Biến đổi câu theo yêu cầu.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "source": "Как вас зову́т?",
+      "task": "Hỏi lại câu này một cách thân mật (với bạn cùng tuổi).",
+      "answers": ["Как тебя́ зову́т?"],
+      "traps": [
+        {
+          "answer": "Как ты зову́т?",
+          "explain": "Trong cụm «как … зову́т» dùng тебя́, không dùng ты."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p22",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "grammar",
+      "grammarPoint": "a1-01.g.zero-copula",
+      "difficulty": 2,
+      "prompt": "Tôi là sinh viên.",
+      "answers": ["Я студе́нт.", "Я студе́нтка."],
+      "traps": [
+        {
+          "answer": "Я есть студе́нт.",
+          "explain": "Tiếng Nga không dùng есть làm «là» ở thì hiện tại. Chỉ cần: Я студе́нт."
+        },
+        {
+          "answer": "Я э́то студе́нт.",
+          "explain": "Э́то nghĩa là «đây là», không thay được cho «là». Chỉ cần: Я студе́нт."
+        }
+      ],
+      "explain": "Nếu bạn là nữ, nói Я студе́нтка.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p23",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "grammar",
+      "grammarPoint": "a1-01.g.zero-copula",
+      "difficulty": 2,
+      "prompt": "Cô ấy là giảng viên.",
+      "answers": ["Она́ преподава́тель."],
+      "traps": [
+        {
+          "answer": "Она́ есть преподава́тель.",
+          "explain": "Bỏ есть: tiếng Nga không nói «là» ở thì hiện tại."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Rất vui được làm quen!",
+      "answers": ["О́чень прия́тно!"],
+      "traps": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p25",
+      "type": "fix-error",
+      "instruction": "Bạn là sinh viên, đang hỏi tên một ông lớn tuổi. Bấm vào từ dùng sai rồi sửa lại.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Здра́вствуйте! Как тебя́ зову́т?",
+      "errorIndex": 2,
+      "corrections": ["вас"],
+      "translation": "Cháu chào ông ạ! Ông tên là gì ạ?",
+      "explain": "Với người lớn tuổi phải xưng lịch sự: тебя́ → вас.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p26",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ dùng sai rồi sửa lại.",
+      "skill": "grammar",
+      "grammarPoint": "a1-01.g.gender-people",
+      "difficulty": 2,
+      "sentence": "А́нна — студе́нт.",
+      "errorIndex": 2,
+      "corrections": ["студе́нтка"],
+      "translation": "Anna là sinh viên.",
+      "explain": "А́нна là nữ → студе́нтка.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-01.p27",
+      "type": "reading-tf",
+      "instruction": "Đọc đoạn văn và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то Минь. Он студе́нт. Минь из Вьетна́ма. А э́то Макси́м. Он то́же студе́нт. Макси́м из Москвы́.",
+      "translation": "Đây là Minh. Cậu ấy là sinh viên. Minh đến từ Việt Nam. Còn đây là Maxim. Cậu ấy cũng là sinh viên. Maxim đến từ Moskva.",
+      "statements": [
+        {
+          "text": "Minh là sinh viên.",
+          "answer": "true",
+          "explain": "Он студе́нт — Minh là sinh viên."
+        },
+        {
+          "text": "Maxim đến từ Việt Nam.",
+          "answer": "false",
+          "explain": "Макси́м из Москвы́ — Maxim đến từ Moskva."
+        },
+        {
+          "text": "Maxim là giảng viên.",
+          "answer": "false",
+          "explain": "Он то́же студе́нт — Maxim cũng là sinh viên."
+        },
+        {
+          "text": "Minh 19 tuổi.",
+          "answer": "ni",
+          "explain": "Đoạn văn không nói gì về tuổi của Minh."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Ivan giới thiệu",
+    "intro": "Ivan, một sinh viên Nga, giới thiệu bản thân và những người xung quanh. Nghe ít nhất hai lần rồi trả lời câu hỏi. Lần đầu đừng xem bản dịch.",
+    "audio": [
+      { "ru": "Приве́т! Меня́ зову́т Ива́н." },
+      { "ru": "Я студе́нт. Я из Москвы́." },
+      { "ru": "А э́то А́нна. Она́ то́же студе́нтка." },
+      { "ru": "А́нна из Кита́я? Нет, она́ из Вьетна́ма." },
+      { "ru": "А э́то Серге́й Ива́нович. Он преподава́тель." }
+    ],
+    "translation": "Chào các bạn! Mình tên là Ivan. Mình là sinh viên. Mình đến từ Moskva. Còn đây là Anna. Bạn ấy cũng là sinh viên. Anna đến từ Trung Quốc à? Không, bạn ấy đến từ Việt Nam. Còn đây là thầy Sergey Ivanovich. Thầy là giảng viên.",
+    "exercises": [
+      {
+        "id": "a1-01.l01",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "prompt": "Ivan là ai?",
+        "multiple": false,
+        "options": [
+          { "text": "Sinh viên", "correct": true, "explain": "Ivan nói: Я студе́нт." },
+          {
+            "text": "Giảng viên",
+            "correct": false,
+            "explain": "Giảng viên (преподава́тель) là Sergey Ivanovich."
+          },
+          { "text": "Không rõ", "correct": false, "explain": "Ivan nói rõ: Я студе́нт." }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.l02",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "Anna đến từ đâu?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Việt Nam",
+            "correct": true,
+            "explain": "Нет, она́ из Вьетна́ма — Không, bạn ấy đến từ Việt Nam."
+          },
+          {
+            "text": "Trung Quốc",
+            "correct": false,
+            "explain": "Ivan hỏi «А́нна из Кита́я?» rồi tự trả lời «Нет» — tức là KHÔNG phải Trung Quốc."
+          },
+          {
+            "text": "Moskva",
+            "correct": false,
+            "explain": "Người đến từ Moskva là Ivan: Я из Москвы́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe lại câu và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": { "ru": "А э́то Серге́й Ива́нович. Он преподава́тель." },
+        "prompt": "Sergey Ivanovich là ai?",
+        "options": [
+          {
+            "text": "Giảng viên",
+            "correct": true,
+            "explain": "Он преподава́тель — Thầy là giảng viên."
+          },
+          {
+            "text": "Sinh viên",
+            "correct": false,
+            "explain": "Sinh viên là студе́нт / студе́нтка; ở câu này là преподава́тель."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.l04",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại câu.",
+        "skill": "listening",
+        "difficulty": 3,
+        "audio": { "ru": "Она́ то́же студе́нтка." },
+        "answers": ["Она́ то́же студе́нтка."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: nghe và nhại lại",
+    "intro": "Bấm nghe câu mẫu, rồi đọc theo ngay — cố gắng bắt chước cả nhịp và trọng âm (shadowing). Sau đó tự ghi âm và nghe lại để so sánh với mẫu. Âm thanh của bạn chỉ nằm trên máy, không gửi đi đâu.",
+    "lines": [
+      { "ru": "Здра́вствуйте!", "vi": "Xin chào!" },
+      { "ru": "Меня́ зову́т Минь.", "vi": "Tôi tên là Minh." },
+      { "ru": "О́чень прия́тно!", "vi": "Rất vui được làm quen!" },
+      { "ru": "Как вас зову́т?", "vi": "Anh/chị tên là gì?" },
+      { "ru": "Я из Вьетна́ма.", "vi": "Tôi đến từ Việt Nam." },
+      { "ru": "Хорошо́, спаси́бо.", "vi": "Tốt, cảm ơn." }
+    ],
+    "tasks": [
+      "Nghe mỗi câu mẫu 2–3 lần, rồi đọc theo cùng lúc với mẫu.",
+      "Ghi âm giọng bạn và nghe lại: trọng âm đã rơi đúng âm tiết chưa? Bạn có chèn thêm nguyên âm vào cụm здр- không?",
+      "Tự giới thiệu trong 3–4 câu (lời chào, tên, bạn là ai, bạn từ đâu đến), ghi âm và nghe lại."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: giới thiệu bản thân",
+    "exercises": [
+      {
+        "id": "a1-01.w01",
+        "type": "writing",
+        "instruction": "Viết đoạn ngắn theo gợi ý, rồi tự chấm theo danh sách tiêu chí.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 4–6 câu giới thiệu bản thân bằng chữ Kirin: lời chào, tên của bạn, bạn là ai (sinh viên…), bạn đến từ đâu, và một câu kết.",
+        "sample": "Здра́вствуйте! Меня́ зову́т Лан. Я студе́нтка. Я из Вьетна́ма. О́чень прия́тно!",
+        "sampleTranslation": "Xin chào! Tôi tên là Lan. Tôi là sinh viên. Tôi đến từ Việt Nam. Rất vui được làm quen!",
+        "criteria": [
+          "Có lời chào phù hợp (Здра́вствуйте hoặc Приве́т).",
+          "Có câu «Меня́ зову́т …».",
+          "Không chèn есть hay э́то vào chỗ «là».",
+          "Dùng đúng giống: студе́нт (nam) hoặc студе́нтка (nữ).",
+          "Viết hoa chữ đầu câu và tên riêng; cuối câu có dấu chấm."
+        ],
+        "minWords": 10,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga. Bạn đang hỏi một bạn cùng lớp.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Xin lỗi, cậu là Maxim phải không?",
+        "answers": ["Извини́те, ты Макси́м?", "Извини́, ты Макси́м?"],
+        "traps": [
+          {
+            "answer": "Извини́те, ты есть Макси́м?",
+            "explain": "Không dùng есть làm «là»: Извини́те, ты Макси́м?"
+          }
+        ],
+        "explain": "Câu hỏi có/không không cần thêm từ để hỏi: chỉ cần dấu «?» và lên giọng ở «Макси́м».",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: ты hay вы? Tên và phụ danh",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tên đầy đủ của người Nga gồm ba phần: tên (и́мя), phụ danh (о́тчество — tạo từ tên của bố) và họ (фами́лия). Ví dụ: Серге́й Ива́нович Петро́в — tên là Sergey, bố tên là Ivan, họ là Petrov."
+      },
+      {
+        "kind": "p",
+        "text": "Gọi bằng tên + phụ danh là cách lịch sự với thầy cô, người lớn tuổi, cấp trên: «Серге́й Ива́нович, здра́вствуйте!». Người Nga không gọi «thầy + tên» như tiếng Việt."
+      },
+      {
+        "kind": "table",
+        "caption": "Chọn cách xưng hô",
+        "head": ["Nói với ai", "Đại từ", "Lời chào"],
+        "rows": [
+          ["thầy cô, người lớn tuổi, người lạ", "вы", "Здра́вствуйте!"],
+          ["bạn bè, người cùng tuổi, trẻ em, người thân", "ты", "Приве́т!"],
+          ["nhiều người cùng lúc", "вы", "Здра́вствуйте!"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt xưng hô theo vai vế (em – thầy, cháu – bác…). Tiếng Nga chỉ có hai lựa chọn: ты và вы. Chuyển từ вы sang ты là một bước «thân hơn», thường do người lớn tuổi hoặc người ở vị trí cao hơn đề nghị."
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Ở trường đại học",
+        "text": "Giảng viên Nga thường xưng вы với sinh viên, kể cả sinh viên năm nhất. Sinh viên gọi giảng viên bằng tên + phụ danh."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết và kiểm tra",
+    "table": {
+      "head": ["Tình huống", "Tiếng Nga", "Nghĩa"],
+      "rows": [
+        ["Chào (lịch sự)", "Здра́вствуйте!", "Xin chào!"],
+        ["Chào (thân mật)", "Приве́т!", "Chào!"],
+        ["Hỏi tên", "Как вас зову́т? / Как тебя́ зову́т?", "Anh/chị tên gì? / Bạn tên gì?"],
+        ["Nói tên", "Меня́ зову́т …", "Tôi tên là …"],
+        ["Làm quen", "О́чень прия́тно!", "Rất vui được làm quen!"],
+        ["Nói mình là ai", "Я студе́нт. / Я студе́нтка.", "Tôi là sinh viên."],
+        ["Nói mình từ đâu", "Я из Вьетна́ма.", "Tôi đến từ Việt Nam."],
+        ["Hỏi có/không", "Вы студе́нт?", "Anh là sinh viên à?"],
+        ["Chia tay", "До свида́ния! / Пока́!", "Tạm biệt! / Chào nhé!"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-01.t01",
+        "type": "mcq",
+        "instruction": "Chọn câu phù hợp.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Bạn chia tay một người bạn cùng lớp. Bạn nói:",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Пока́!",
+            "correct": true,
+            "explain": "Пока́ là lời tạm biệt thân mật, hợp với bạn cùng lớp."
+          },
+          {
+            "text": "Приве́т!",
+            "correct": false,
+            "explain": "Приве́т dùng khi gặp, không dùng khi chia tay."
+          },
+          {
+            "text": "Здра́вствуйте!",
+            "correct": false,
+            "explain": "Здра́вствуйте là lời chào khi gặp (lịch sự)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t02",
+        "type": "gap",
+        "instruction": "Chọn từ phù hợp.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Как [[0]] зову́т? — Меня́ зову́т Ива́н.",
+        "translation": "Bạn tên là gì? — Mình tên là Ivan.",
+        "gaps": [
+          {
+            "answers": ["тебя́"],
+            "options": ["тебя́", "меня́", "ты"],
+            "traps": [
+              { "answer": "меня́", "explain": "Как меня́ зову́т? = «Tôi tên là gì?» — không hợp lý." },
+              { "answer": "ты", "explain": "Trong cụm «как … зову́т» dùng тебя́, không dùng ты." }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t03",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "grammar",
+        "grammarPoint": "a1-01.g.zero-copula",
+        "difficulty": 2,
+        "prompt": "Anh ấy là giảng viên.",
+        "answers": ["Он преподава́тель."],
+        "traps": [
+          {
+            "answer": "Он есть преподава́тель.",
+            "explain": "Bỏ есть: tiếng Nga không nói «là» ở thì hiện tại."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t04",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn câu trả lời phù hợp.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": { "ru": "Как дела́?" },
+        "prompt": "Bạn trả lời thế nào?",
+        "options": [
+          {
+            "text": "Хорошо́, спаси́бо.",
+            "correct": true,
+            "explain": "Как дела́? — Хорошо́, спаси́бо. (Dạo này thế nào? — Tốt, cảm ơn.)"
+          },
+          {
+            "text": "Меня́ зову́т Минь.",
+            "correct": false,
+            "explain": "Đây là câu trả lời cho «Как тебя́ зову́т?»."
+          },
+          { "text": "До свида́ния.", "correct": false, "explain": "До свида́ния là lời tạm biệt." }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t05",
+        "type": "order-words",
+        "instruction": "Sắp xếp các từ thành câu đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "sentence": "Я из Вьетна́ма.",
+        "alternatives": [],
+        "translation": "Tôi đến từ Việt Nam.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t06",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["она́", "о́чень", "прия́тно"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t07",
+        "type": "inflect",
+        "instruction": "Viết dạng đúng của từ trong ngoặc.",
+        "skill": "grammar",
+        "grammarPoint": "a1-01.g.gender-people",
+        "difficulty": 2,
+        "text": "А́нна — [[0]].",
+        "translation": "Anna là sinh viên.",
+        "gaps": [
+          {
+            "base": "студе́нт",
+            "form": "giống cái",
+            "answers": ["студе́нтка"],
+            "traps": [{ "answer": "студе́нт", "explain": "А́нна là nữ → студе́нтка." }]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t08",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ dùng sai rồi sửa lại.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "sentence": "Приве́т, Серге́й Ива́нович!",
+        "errorIndex": 0,
+        "corrections": ["Здра́вствуйте"],
+        "translation": "Em chào thầy Sergey Ivanovich!",
+        "explain": "Gọi bằng tên + phụ danh là cách nói lịch sự, nên lời chào cũng phải lịch sự: Здра́вствуйте, không dùng Приве́т.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t09",
+        "type": "mcq",
+        "instruction": "Chọn câu phù hợp.",
+        "skill": "vocab",
+        "difficulty": 2,
+        "prompt": "Bạn gọi giảng viên О́льга Никола́евна. Câu nào lịch sự nhất?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "О́льга Никола́евна, здра́вствуйте!",
+            "correct": true,
+            "explain": "Tên + phụ danh + Здра́вствуйте — rất lịch sự và tự nhiên."
+          },
+          {
+            "text": "Приве́т, О́льга!",
+            "correct": false,
+            "explain": "Gọi tên không kèm phụ danh và dùng Приве́т là quá thân mật với giảng viên."
+          },
+          {
+            "text": "Пока́, О́льга Никола́евна!",
+            "correct": false,
+            "explain": "Пока́ dùng khi chia tay và là lời thân mật."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-01.t10",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Bạn là sinh viên à? (hỏi thân mật một bạn nam)",
+        "answers": ["Ты студе́нт?"],
+        "traps": [
+          {
+            "answer": "Вы студе́нт?",
+            "explain": "Câu đúng ngữ pháp, nhưng đề yêu cầu hỏi thân mật → ты."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  }
+}

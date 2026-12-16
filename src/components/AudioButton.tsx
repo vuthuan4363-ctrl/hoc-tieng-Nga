@@ -1,0 +1,32 @@
+import { Square, Volume2 } from 'lucide-preact';
+import { useEffect, useState } from 'preact/hooks';
+import { onAudioState, play, requestId, stopAudio, type PlayRequest } from '../lib/audio';
+import { t } from '../lib/i18n';
+import { Button } from './ui';
+
+interface Props extends PlayRequest {
+  label?: string;
+  /** Hiện chữ cạnh biểu tượng. */
+  withText?: boolean;
+  small?: boolean;
+}
+
+export function AudioButton({ label, withText, small, ...req }: Props) {
+  const id = requestId(req);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => onAudioState((s) => setPlaying(s.playing === id)), [id]);
+  const name = label ?? `${t('common.listen')}: ${req.text}`;
+  return (
+    <Button
+      variant="ghost"
+      small={small}
+      iconOnly={!withText}
+      aria-label={playing ? `${t('common.playing')}: ${req.text}` : name}
+      aria-pressed={playing}
+      onClick={() => (playing ? stopAudio() : void play(req))}
+    >
+      {playing ? <Square size={18} aria-hidden="true" /> : <Volume2 size={20} aria-hidden="true" />}
+      {withText && <span>{playing ? t('common.playing') : t('common.listen')}</span>}
+    </Button>
+  );
+}

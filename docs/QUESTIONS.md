@@ -1,0 +1,25 @@
+# Câu hỏi cho chủ dự án
+
+Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an toàn nhất (ghi ở từng mục).
+
+1. **Giọng nữ cho hội thoại.** Trong piper-voices, giọng nữ tiếng Nga `irina` không ghi rõ giấy phép; `ruslan`
+   là CC BY-NC-SA (cấm thương mại). → Tạm dùng hai giọng nam `denis` và `dmitri` (dữ liệu CC0). Chủ dự án có muốn
+   thu âm giọng nữ (người bản ngữ, giấy phép rõ ràng) hoặc chấp nhận một giọng khác không?
+2. **Chuỗi giấy phép của giọng `dmitri`.** Dữ liệu tinh chỉnh là CC0, nhưng mô hình gốc huấn luyện trên bộ
+   Hi-Fi TTS (người đọc số 92). Cần xác minh giấy phép bộ dữ liệu gốc cho phép phân phối audio đầu ra. Nếu không,
+   chạy lại `npm run build:audio` chỉ với `denis`.
+3. **Tài liệu chính thức về tối thiểu từ vựng và yêu cầu ТРКИ.** Số từ ở `content/config/levels.json` lấy đúng theo
+   bảng trong CLAUDE.md (mục 4.1, «xấp xỉ»). Agent chưa đối chiếu được với văn bản hiện hành của Минобрнауки /
+   Институт Пушкина (môi trường phát triển không truy cập được các trang đó). Xin chủ dự án cung cấp hoặc xác nhận
+   nguồn để ghi vào `docs/CURRICULUM.md`.
+4. **Số giờ học cho từng cấp (`content/config/level-hours.json`, mục 15.3).** Chưa tạo vì chưa có nguồn công khai
+   đã kiểm chứng — CLAUDE.md cấm bịa số liệu. Cần nguồn (CEFR guided learning hours, FSI, khuyến nghị ТРКИ…) trước
+   Giai đoạn 2. Interface planner đã có trường `sources` bắt buộc.
+5. **Giấy phép nội dung tự soạn.** Đề xuất CC BY-SA 4.0 (tương thích với dữ liệu OpenCorpora CC BY-SA mà bảng dạng
+   từ dẫn xuất). Chủ dự án chọn giấy phép nào? Mã nguồn đang là MIT (file LICENSE có sẵn).
+6. **Người duyệt nội dung.** Toàn bộ 157 đơn vị nội dung đang `reviewed: false`. Ai sẽ duyệt (giáo viên / người bản
+   ngữ)? Quy trình: mở `#/admin/review`, đánh dấu, xuất file, chạy `npm run apply:review -- <file>`.
+7. **Triển khai.** Cần chủ dự án: bật GitHub Pages (Source: GitHub Actions); tạo bucket Yandex Object Storage,
+   service account và thêm secrets `YC_ACCESS_KEY_ID`, `YC_SECRET_ACCESS_KEY`, biến `YC_BUCKET` vào environment
+   `yandex` (hướng dẫn: `docs/DEPLOY.md`). Agent không có quyền làm các bước này.
+8. **Tên miền.** Có dùng tên miền riêng (ví dụ một tên miền .ru cho bản Yandex) không?

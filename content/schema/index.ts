@@ -1,0 +1,623 @@
+/**
+ * Lược đồ (schema) cho toàn bộ dữ liệu học.
+ *
+ * - Dùng Zod để kiểm tra lúc build (`npm run validate:content`) và để xuất JSON Schema
+ *   (`npm run schema:json` → content/schema/json/*.schema.json) cho trình soạn thảo.
+ * - Mã chạy trong trình duyệt chỉ `import type` từ file này, nên Zod KHÔNG vào bundle.
+ *
+ * Quy ước chung:
+ * - Mọi chữ tiếng Nga phải có dấu trọng âm (U+0301) ở từ nhiều âm tiết và dùng ё khi cần.
+ * - Mọi đơn vị nội dung có `reviewed` (đã được người duyệt) và `reviewer`.
+ *   Nội dung do AI soạn luôn bắt đầu với `reviewed: false, reviewer: null`.
+ */
+import { z } from 'zod';
+
+export const LEVELS = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const;
+export const levelSchema = z.enum(LEVELS);
+export type Level = z.infer<typeof levelSchema>;
+
+/** Giọng đọc TTS đã kiểm tra giấy phép (xem CREDITS.md). */
+export const VOICES = ['denis', 'dmitri'] as const;
+export const voiceSchema = z.enum(VOICES);
+export type Voice = z.infer<typeof voiceSchema>;
+
+const id = z.string().regex(/^[a-z0-9][a-z0-9._-]*$/, 'id chỉ gồm chữ thường Latin, số, dấu . _ -');
+
+/** Văn bản tiếng Nga (có trọng âm). */
+const ru = z.string().min(1);
+/** Văn bản tiếng Việt. */
+const vi = z.string().min(1);
+
+export const reviewSchema = z.object({
+  reviewed: z.boolean(),
+  reviewer: z.string().nullable(),
+  reviewNote: z.string().optional(),
+});
+export type Review = z.infer<typeof reviewSchema>;
+
+export const exampleSchema = z.object({
+  ru,
+  vi,
+  /** Nghĩa đen, khi bản dịch tự nhiên khác xa cấu trúc tiếng Nga. */
+  literal: z.string().optional(),
+});
+export type Example = z.infer<typeof exampleSchema>;
+
+export const POS = [
+  'noun',
+  'verb',
+  'adj',
+  'adv',
+  'pron',
+  'num',
+  'prep',
+  'conj',
+  'part',
+  'interj',
+  'phrase',
+  'name',
+  'pred',
+] as const;
+export const posSchema = z.enum(POS);
+export type Pos = z.infer<typeof posSchema>;
+
+/** Các dạng quan trọng của từ — được kiểm tra chéo bằng pymorphy3 lúc build. */
+export const formsSchema = z
+  .object({
+    genSg: ru.optional(),
+    nomPl: ru.optional(),
+    genPl: ru.optional(),
+    /** Động từ: ngôi 1 số ít, ngôi 2 số ít, ngôi 3 số nhiều (thì hiện tại/tương lai đơn). */
+    pres1sg: ru.optional(),
+    pres2sg: ru.optional(),
+    pres3pl: ru.optional(),
+    pastM: ru.optional(),
+    pastF: ru.optional(),
+    pastPl: ru.optional(),
+    /** Tính từ: giống cái, giống trung, số nhiều (cách 1). */
+    fem: ru.optional(),
+    neut: ru.optional(),
+    plural: ru.optional(),
+  })
+  .strict();
+export type Forms = z.infer<typeof formsSchema>;
+
+export const entrySchema = z
+  .object({
+    id,
+    /** Dạng từ điển có trọng âm, ví dụ "студе́нт", "меня́ зову́т". */
+    ru,
+    ipa: z.string().min(1),
+    /** Nghĩa tiếng Việt (nhiều nghĩa thì nhiều phần tử). */
+    vi: z.array(vi).min(1),
+    pos: posSchema,
+    gender: z.enum(['m', 'f', 'n', 'pl']).optional(),
+    animate: z.boolean().optional(),
+    aspect: z.enum(['ipf', 'pf']).optional(),
+    /** id của từ cặp thể (động từ). */
+    aspectPair: id.optional(),
+    forms: formsSchema.optional(),
+    /** Ghi chú cách dùng (tiếng Việt). */
+    note: z.string().optional(),
+    /** Ghi chú cho người Việt: lỗi hay gặp, so sánh với tiếng Việt. */
+    viNote: z.string().optional(),
+    examples: z.array(exampleSchema).max(3).default([]),
+    /** Giọng đọc dùng cho audio của mục này. */
+    voice: voiceSchema.optional(),
+    tags: z.array(z.string()).default([]),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type Entry = z.infer<typeof entrySchema>;
+
+export const lexiconFileSchema = z
+  .object({
+    $schema: z.string().optional(),
+    level: levelSchema,
+    description: z.string(),
+    entries: z.array(entrySchema),
+  })
+  .strict();
+export type LexiconFile = z.infer<typeof lexiconFileSchema>;
+
+/* ------------------------------------------------------------------ */
+/* Bài tập                                                             */
+/* ------------------------------------------------------------------ */
+
+const optionSchema = z
+  .object({
+    text: z.string().min(1),
+    correct: z.boolean(),
+    /** Giải thích — bắt buộc cho CẢ đáp án đúng lẫn sai. */
+    explain: z.string().min(1),
+  })
+  .strict();
+
+const trapSchema = z
+  .object({
+    answer: z.string().min(1),
+    explain: z.string().min(1),
+  })
+  .strict();
+
+/** Văn bản kèm audio. */
+const audioTextSchema = z
+  .object({
+    ru,
+    voice: voiceSchema.optional(),
+  })
+  .strict();
+export type AudioText = z.infer<typeof audioTextSchema>;
+
+const exerciseBase = {
+  id,
+  /** Đề bài bằng tiếng Việt. */
+  instruction: z.string().min(1),
+  skill: z.enum([
+    'vocab',
+    'grammar',
+    'pronunciation',
+    'listening',
+    'reading',
+    'writing',
+    'speaking',
+  ]),
+  /** id điểm ngữ pháp liên quan — dùng để đưa vào ôn tập khi làm sai. */
+  grammarPoint: z.string().optional(),
+  /** Giải thích chung hiện sau khi trả lời. */
+  explain: z.string().optional(),
+  difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]).default(1),
+  ...reviewSchema.shape,
+};
+
+const gapSchema = z
+  .object({
+    answers: z.array(z.string().min(1)).min(1),
+    /** Có `options` → hiển thị danh sách thả xuống; không có → ô gõ. */
+    options: z.array(z.string().min(1)).optional(),
+    traps: z.array(trapSchema).default([]),
+    hint: z.string().optional(),
+    /** Chỉ dùng cho "chia đúng dạng": từ gốc và dạng cần chia. */
+    base: z.string().optional(),
+    form: z.string().optional(),
+  })
+  .strict();
+export type Gap = z.infer<typeof gapSchema>;
+
+export const exerciseSchema = z.discriminatedUnion('type', [
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('mcq'),
+      prompt: z.string().min(1),
+      audio: audioTextSchema.optional(),
+      multiple: z.boolean().default(false),
+      options: z.array(optionSchema).min(2),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('gap'),
+      /** Câu có chỗ trống đánh dấu [[0]], [[1]]… */
+      text: z.string().min(1),
+      translation: z.string().optional(),
+      gaps: z.array(gapSchema).min(1),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('inflect'),
+      text: z.string().min(1),
+      translation: z.string().optional(),
+      gaps: z.array(gapSchema.required({ base: true, form: true })).min(1),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('match'),
+      pairs: z
+        .array(z.object({ left: z.string().min(1), right: z.string().min(1) }).strict())
+        .min(3),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('order-words'),
+      /** Câu đúng chuẩn; các từ được tách theo khoảng trắng rồi xáo trộn. */
+      sentence: ru,
+      /** Các trật tự khác cũng chấp nhận. */
+      alternatives: z.array(ru).default([]),
+      translation: vi,
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('order-paragraph'),
+      /** Các câu theo đúng thứ tự. */
+      items: z.array(ru).min(3),
+      translation: z.array(vi).optional(),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('dictation'),
+      audio: audioTextSchema,
+      answers: z.array(z.string().min(1)).min(1),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('listen-choose'),
+      audio: audioTextSchema,
+      prompt: z.string().min(1),
+      options: z.array(optionSchema).min(2),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('stress'),
+      /** Các từ có dấu trọng âm đúng; người học bấm vào nguyên âm được nhấn. */
+      words: z.array(ru).min(1),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('minimal-pair'),
+      pair: z.tuple([ru, ru]),
+      /** Từ nào được phát (0 hoặc 1). */
+      play: z.union([z.literal(0), z.literal(1)]),
+      explainPair: z.string().min(1),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('translate'),
+      /** Câu tiếng Việt cần dịch sang tiếng Nga. */
+      prompt: vi,
+      answers: z.array(ru).min(1),
+      traps: z.array(trapSchema).default([]),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('fix-error'),
+      /** Câu có lỗi; các từ tách bằng khoảng trắng. */
+      sentence: ru,
+      errorIndex: z.number().int().min(0),
+      corrections: z.array(ru).min(1),
+      translation: vi,
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('aspect'),
+      text: z.string().min(1),
+      translation: z.string().optional(),
+      gaps: z
+        .array(
+          z
+            .object({
+              ipf: ru,
+              pf: ru,
+              answer: z.enum(['ipf', 'pf']),
+              explainIpf: z.string().min(1),
+              explainPf: z.string().min(1),
+            })
+            .strict(),
+        )
+        .min(1),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('transform'),
+      source: ru,
+      /** Yêu cầu biến đổi, ví dụ "Chuyển sang câu bị động". */
+      task: z.string().min(1),
+      answers: z.array(ru).min(1),
+      traps: z.array(trapSchema).default([]),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('reading-tf'),
+      text: ru,
+      translation: z.string().optional(),
+      statements: z
+        .array(
+          z
+            .object({
+              text: z.string().min(1),
+              answer: z.enum(['true', 'false', 'ni']),
+              explain: z.string().min(1),
+            })
+            .strict(),
+        )
+        .min(1),
+    })
+    .strict(),
+  z
+    .object({
+      ...exerciseBase,
+      type: z.literal('writing'),
+      prompt: z.string().min(1),
+      sample: ru,
+      sampleTranslation: vi,
+      criteria: z.array(z.string().min(1)).min(2),
+      minWords: z.number().int().min(1).optional(),
+    })
+    .strict(),
+]);
+export type Exercise = z.infer<typeof exerciseSchema>;
+export type ExerciseType = Exercise['type'];
+export const EXERCISE_TYPES: readonly ExerciseType[] = [
+  'mcq',
+  'gap',
+  'inflect',
+  'match',
+  'order-words',
+  'order-paragraph',
+  'dictation',
+  'listen-choose',
+  'stress',
+  'minimal-pair',
+  'translate',
+  'fix-error',
+  'aspect',
+  'transform',
+  'reading-tf',
+  'writing',
+];
+
+/* ------------------------------------------------------------------ */
+/* Unit                                                                */
+/* ------------------------------------------------------------------ */
+
+/** Khối nội dung trong phần giải thích (ngữ pháp, phát âm, văn hoá…). */
+export const blockSchema = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('p'), text: z.string().min(1) }).strict(),
+  z.object({ kind: z.literal('h'), text: z.string().min(1) }).strict(),
+  z
+    .object({
+      kind: z.literal('table'),
+      caption: z.string().min(1),
+      head: z.array(z.string()),
+      rows: z.array(z.array(z.string())).min(1),
+    })
+    .strict(),
+  z.object({ kind: z.literal('examples'), items: z.array(exampleSchema).min(1) }).strict(),
+  z
+    .object({
+      kind: z.literal('note'),
+      tone: z.enum(['info', 'warn', 'vi']),
+      title: z.string().min(1),
+      text: z.string().min(1),
+    })
+    .strict(),
+  z.object({ kind: z.literal('list'), items: z.array(z.string().min(1)).min(1) }).strict(),
+  z
+    .object({
+      /** Sơ đồ đơn giản dạng các hộp nối bằng mũi tên. */
+      kind: z.literal('diagram'),
+      caption: z.string().min(1),
+      steps: z.array(z.string().min(1)).min(2),
+    })
+    .strict(),
+]);
+export type Block = z.infer<typeof blockSchema>;
+
+export const speakerSchema = z
+  .object({
+    id,
+    name: ru,
+    /** Mô tả ngắn bằng tiếng Việt. */
+    role: z.string().min(1),
+    voice: voiceSchema,
+  })
+  .strict();
+
+export const dialogueLineSchema = z
+  .object({
+    speaker: id,
+    ru,
+    vi,
+    literal: z.string().optional(),
+    /** Ghi chú cảnh mới (hiện trước câu này), ví dụ "Ngoài hành lang". */
+    sceneNote: z.string().optional(),
+  })
+  .strict();
+
+const section = <T extends z.ZodRawShape>(shape: T) =>
+  z.object({ title: z.string().min(1), ...shape, ...reviewSchema.shape }).strict();
+
+export const unitSchema = z
+  .object({
+    $schema: z.string().optional(),
+    id,
+    level: levelSchema,
+    order: z.number().int().min(1),
+    /** Tên tiếng Nga và tiếng Việt. */
+    titleRu: ru,
+    titleVi: vi,
+    minutes: z.number().int().min(15).max(90),
+    topics: z.array(z.string()).min(1),
+    /** 1. Mục tiêu: 3–5 câu "Sau bài này bạn có thể…". */
+    goals: z.array(z.string().min(1)).min(3).max(5),
+    /** 2. Từ mới: 10–25 mục. */
+    vocab: z.array(entrySchema).min(10).max(25),
+    /** 3. Hội thoại mở đầu. */
+    dialogue: section({
+      situation: z.string().min(1),
+      speakers: z.array(speakerSchema).min(1),
+      lines: z.array(dialogueLineSchema).min(4),
+    }),
+    /** 4. Ngữ pháp. */
+    grammar: z
+      .array(
+        section({
+          id,
+          summary: z.string().min(1),
+          blocks: z.array(blockSchema).min(1),
+          /** Mục "So với tiếng Việt" (bắt buộc). */
+          compareVi: z.array(z.string().min(1)).min(1),
+        }),
+      )
+      .min(1),
+    /** 5. Phát âm. */
+    pronunciation: section({
+      id,
+      blocks: z.array(blockSchema).min(1),
+      drill: z.array(audioTextSchema.extend({ vi: z.string().optional() })).min(3),
+      exercises: z.array(id).min(1),
+    }),
+    /** 6. Luyện tập: 15–40 bài, thứ tự từ dễ đến khó. */
+    practice: z.array(exerciseSchema).min(15).max(40),
+    /** 7. Nghe. */
+    listening: section({
+      intro: z.string().min(1),
+      audio: z.array(audioTextSchema).min(1),
+      translation: z.string().min(1),
+      exercises: z.array(exerciseSchema).min(2),
+    }),
+    /** 8. Nói: shadowing + tự ghi âm. */
+    speaking: section({
+      intro: z.string().min(1),
+      lines: z.array(audioTextSchema.extend({ vi })).min(3),
+      tasks: z.array(z.string().min(1)).min(1),
+    }),
+    /** 9. Viết. */
+    writing: section({
+      exercises: z.array(exerciseSchema).min(1),
+    }),
+    /** 10. Văn hoá. */
+    culture: section({
+      blocks: z.array(blockSchema).min(1),
+    }),
+    /** 11. Tổng kết + bài kiểm tra cuối Unit (đạt ≥ passPercent mới mở Unit sau). */
+    summary: section({
+      table: z
+        .object({ head: z.array(z.string()), rows: z.array(z.array(z.string())).min(1) })
+        .strict(),
+      passPercent: z.number().int().min(50).max(100).default(80),
+      test: z.array(exerciseSchema).min(8),
+    }),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type Unit = z.infer<typeof unitSchema>;
+export type Speaker = z.infer<typeof speakerSchema>;
+export type DialogueLine = z.infer<typeof dialogueLineSchema>;
+
+/** Thư viện mẫu cho mọi dạng bài tập (trang #/demo). */
+export const demoFileSchema = z
+  .object({
+    $schema: z.string().optional(),
+    title: z.string(),
+    description: z.string(),
+    exercises: z.array(exerciseSchema).min(1),
+  })
+  .strict();
+export type DemoFile = z.infer<typeof demoFileSchema>;
+
+/* ------------------------------------------------------------------ */
+/* Bảng tra nhanh                                                      */
+/* ------------------------------------------------------------------ */
+
+export const referenceFileSchema = z
+  .object({
+    $schema: z.string().optional(),
+    sections: z
+      .array(
+        z
+          .object({
+            id,
+            title: z.string().min(1),
+            intro: z.string().min(1),
+            blocks: z.array(blockSchema).min(1),
+            ...reviewSchema.shape,
+          })
+          .strict(),
+      )
+      .min(1),
+  })
+  .strict();
+export type ReferenceFile = z.infer<typeof referenceFileSchema>;
+
+/* ------------------------------------------------------------------ */
+/* Dữ liệu đã biên dịch (public/data) — dùng ở runtime                 */
+/* ------------------------------------------------------------------ */
+
+export interface CatalogUnit {
+  id: string;
+  level: Level;
+  order: number;
+  titleRu: string;
+  titleVi: string;
+  minutes: number;
+  vocabCount: number;
+  exerciseCount: number;
+}
+
+export interface CatalogLevel {
+  id: Level;
+  title: string;
+  exam: string;
+  canDo: string;
+  vocabTarget: number;
+  units: CatalogUnit[];
+}
+
+export interface Catalog {
+  version: string;
+  builtAt: string;
+  levels: CatalogLevel[];
+  /** Danh sách file của từng cấp — dùng để tải trước cho học offline. */
+  files: Partial<Record<Level, string[]>>;
+}
+
+/** Một cách phân tích hình thái của một dạng từ (sinh bằng pymorphy3). */
+export interface MorphParse {
+  /** id mục từ điển nếu khớp, null nếu chưa có trong từ điển. */
+  entry: string | null;
+  lemma: string;
+  /** Các grammeme OpenCorpora, ví dụ ["NOUN","masc","sing","gent"]. */
+  tags: string[];
+}
+
+/** Bảng tra dạng biến đổi → từ gốc của một cấp. */
+export type MorphTable = Record<string, MorphParse[]>;
+
+export interface DictEntry extends Entry {
+  level: Level;
+  /** Unit đã giới thiệu từ này (nếu có). */
+  unit: string | null;
+  /** Khoá tìm kiếm tiếng Nga: dạng từ điển + mọi dạng biến đổi đã gặp (không trọng âm, ё→е). */
+  keys: string[];
+  /** Nghĩa tiếng Việt không dấu, chữ thường — để tìm kiếm không dấu. */
+  viKey: string;
+}
+
+/** Một mục trong danh sách duyệt nội dung (#/admin/review). */
+export interface ReviewItem {
+  id: string;
+  file: string;
+  path: string;
+  kind: string;
+  title: string;
+  reviewed: boolean;
+  reviewer: string | null;
+}

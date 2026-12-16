@@ -1,0 +1,82 @@
+# Chương trình học
+
+Khung: **CEFR** (A1–C2) và hệ thống thi **ТРКИ / TORFL** của Nga. Chỉ dùng **danh sách chủ điểm và khung ngữ pháp**
+làm định hướng; mọi bài học, câu ví dụ, bài tập đều tự soạn — không chép giáo trình hay đề thi.
+
+## Cấp độ
+
+| Cấp         | Kỳ thi                  | Mục tiêu "làm được gì"                                          | Từ vựng tích luỹ (xấp xỉ) |
+| ----------- | ----------------------- | --------------------------------------------------------------- | ------------------------- |
+| A0 Nhập môn | —                       | Đọc, viết chữ Kirin; phát âm; trọng âm; ngữ điệu ИК-1…ИК-4      | ~150                      |
+| A1          | ТРКИ Элементарный (ТЭУ) | Chào hỏi, giới thiệu, mua sắm, hỏi đường, kể về bản thân        | ~780                      |
+| A2          | ТРКИ Базовый (ТБУ)      | Đời sống hằng ngày, quá khứ, kế hoạch tương lai                 | ~1 300                    |
+| B1          | ТРКИ-1                  | Học tập, làm việc ở Nga; đọc báo đơn giản; bày tỏ ý kiến        | ~2 300                    |
+| B2          | ТРКИ-2                  | Thảo luận, tranh luận, phim ảnh, văn bản chuyên ngành phổ thông | ~10 000                   |
+| C1          | ТРКИ-3                  | Văn bản học thuật, báo chí, văn học; nói trôi chảy              | ~12 000                   |
+| C2          | ТРКИ-4                  | Gần bản ngữ: sắc thái, thành ngữ, phong cách, văn học kinh điển | ~20 000                   |
+
+Dữ liệu máy đọc: `content/config/levels.json`.
+
+### Nguồn và mức độ chắc chắn
+
+- Số từ ở cột cuối lấy **nguyên văn từ bảng trong yêu cầu dự án (CLAUDE.md mục 4.1)**, vốn ghi «theo tối thiểu từ vựng
+  ТРКИ thường được công bố, xấp xỉ». Các bộ «Лексический минимум по русскому языку как иностранному» cho từng cấp là
+  tài liệu tham chiếu dự kiến.
+- **Chưa đối chiếu** được với văn bản chính thức hiện hành của Минобрнауки России / Государственный институт русского
+  языка им. А. С. Пушкина (môi trường phát triển không truy cập được). Đây là việc mở — `docs/QUESTIONS.md` mục 3.
+  Khi có nguồn, ghi tên văn bản, năm, nơi ban hành vào đây và sửa `levels.json` nếu cần.
+- Số giờ học cần cho mỗi cấp (mục 15.3) **chưa đưa vào** vì chưa có nguồn đã kiểm chứng (`docs/QUESTIONS.md` mục 4).
+
+## Phạm vi ngữ pháp theo cấp
+
+**A0** — bảng chữ cái in và viết tay; nguyên âm cứng/mềm (а/я, о/ё, у/ю, ы/и, э/е); ъ, ь; giảm nguyên âm không
+nhấn (аканье: о → [а]; иканье: е, я → [и]); vô thanh hoá phụ âm cuối từ (хлеб [хлеп]); đồng hoá phụ âm (вход [фхот]);
+ngữ điệu ИК-1 (câu kể), ИК-2 (câu hỏi có từ để hỏi), ИК-3 (câu hỏi có/không), ИК-4 (câu hỏi đối chiếu «А вы?»).
+
+**A1** — giống và số của danh từ; đại từ nhân xưng, sở hữu (мой, твой, наш, ваш, его, её, их); động từ hiện tại
+nhóm 1 (-ешь), nhóm 2 (-ишь), bất quy tắc thường gặp (хотеть, есть, жить, идти); thì quá khứ; cách 1, cách 4
+(đối tượng), cách 6 với в/на/о; cách 2 cơ bản (у меня есть / нет, из, от, số lượng); số đếm 1–1000, giờ; câu hỏi
+(кто, что, где, куда, когда, почему, сколько), phủ định не / нет; câu không có động từ «là».
+
+**A2** — đủ **6 cách** của danh từ, tính từ, đại từ số ít và số nhiều; **thể động từ** (НСВ/СВ) ở quá khứ, tương
+lai, mệnh lệnh; thì tương lai (буду + НСВ; СВ chia ngôi); động từ chuyển động không tiền tố (идти/ходить,
+ехать/ездить, нести/носить…); so sánh hơn (больше, интереснее, чем…); câu phức với что, где, когда, потому что,
+поэтому, если; мочь, хотеть, нужно, можно, нельзя, надо + nguyên thể; cách 3 (мне нравится, мне 20 лет).
+
+**B1** — động từ chuyển động **có tiền tố** (при-, у-, в-, вы-, по-, про-, пере-, под-, от-, до-, за-, об-);
+mệnh lệnh thức hai thể; giả định (бы, если бы, чтобы); mệnh đề который ở mọi cách; động từ -ся (phản thân, tương
+hỗ, bị động); thể trong mệnh lệnh và phủ định (не забудь / не надо звонить); trật tự từ và trọng tâm thông tin
+(тема–рема); số đếm đủ cách; số thứ tự, ngày tháng.
+
+**B2** — phân từ chủ động/bị động, hiện tại/quá khứ, đầy đủ/ngắn; trạng động từ (делая / сделав); câu bị động
+(построен, строится); liên từ phức hợp (несмотря на то что, в то время как, для того чтобы, по мере того как);
+lối nói gián tiếp; danh từ hoá (решать → решение); văn phong khẩu ngữ và viết.
+
+**C1** — phong cách học thuật, báo chí, hành chính; câu phức nhiều tầng; tiểu từ và sắc thái (же, ведь, -то, ли,
+разве, неужели, вот, ну); cấu tạo từ (tiền tố, hậu tố); cụm từ cố định, kết hợp từ (принимать решение,
+оказывать влияние).
+
+**C2** — thành ngữ, tục ngữ, chơi chữ; văn phong cổ và văn học (tác phẩm đã hết bản quyền, có chú giải); phương ngữ
+và tiếng lóng phổ thông (không thô tục); chuẩn chính âm (орфоэпия), trọng âm từ khó (звони́т, догово́р); tu từ học.
+
+## Điểm người Việt hay sai (mục 4.3) — mỗi điểm có bài hoặc ghi chú riêng
+
+| Điểm                                                                           | Nơi dạy                                                      |
+| ------------------------------------------------------------------------------ | ------------------------------------------------------------ |
+| Trọng âm động thay cho thanh điệu; không đọc «có dấu»                          | A0 (nhập môn ngữ âm); A1-01 phần Phát âm (trọng âm + аканье) |
+| Tổ hợp phụ âm (здравствуйте, взгляд): không chèn nguyên âm, không nuốt âm cuối | A0; A1-01 phần Nói (здр-)                                    |
+| ы/и, л/ль, р rung, ш/щ, ж/з, б/п, cặp cứng/mềm                                 | A0, mỗi cặp một bài nghe phân biệt (`minimal-pair`)          |
+| Cách, giống, thể, hoà hợp (tiếng Việt không biến hình)                         | Từ A1; Bảng tra nhanh; trò «Chuỗi cách» (Giai đoạn 2)        |
+| Trật tự từ mang nghĩa                                                          | B1 (тема–рема), ghi chú từ A1                                |
+| ты/вы, tên và phụ danh (имя-отчество), văn hoá giao tiếp                       | A1-01 (ngữ pháp, hội thoại, văn hoá)                         |
+
+## Kế hoạch Unit
+
+**Đã có (Giai đoạn 1):** A1-01 «Знако́мство — Làm quen» — đủ 11 phần, 25 từ, 27 bài luyện tập, 4 bài nghe,
+2 bài viết, 10 câu kiểm tra.
+
+**Giai đoạn 2 (dự kiến, chủ điểm tự chọn theo khung A1):**
+A0: chữ cái và âm (3–4 Unit), trọng âm và giảm nguyên âm, phụ âm cứng/mềm và vô thanh hoá, ngữ điệu ИК-1…4.
+A1: gia đình; nghề nghiệp và học tập; nhà ở và thành phố (cách 6); mua sắm, giá cả (số đếm, cách 2); đồ ăn, quán
+cà phê; thời gian và lịch (giờ, ngày trong tuần); một ngày của tôi (động từ nhóm 1/2); hỏi đường (куда / где);
+sở thích (quá khứ); sức khoẻ; thời tiết; du lịch, ga tàu; ôn tập + thi thử Элементарный.

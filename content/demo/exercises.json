@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/json/demo.schema.json",
+  "title": "Thư viện dạng bài tập",
+  "description": "Trang minh hoạ đủ 16 dạng bài tập dùng chung. Phần lớn lấy từ Unit A1-01; riêng dạng «chọn thể động từ» là ví dụ của cấp A2 vì Unit A1-01 chưa học thể động từ.",
+  "exercises": [
+    {
+      "id": "demo.aspect01",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh (ví dụ cấp A2).",
+      "skill": "grammar",
+      "difficulty": 2,
+      "text": "Вчера́ я до́лго [[0]] письмо́. Вот оно́! Я уже́ [[1]] его́.",
+      "translation": "Hôm qua tôi viết thư rất lâu. Nó đây! Tôi đã viết xong rồi.",
+      "gaps": [
+        {
+          "ipf": "писа́л",
+          "pf": "написа́л",
+          "answer": "ipf",
+          "explainIpf": "Đúng: до́лго (lâu) nhấn vào QUÁ TRÌNH hành động → thể chưa hoàn thành писа́л.",
+          "explainPf": "Написа́л nói về KẾT QUẢ (viết xong). Nhưng до́лго nhấn vào quá trình kéo dài → cần писа́л."
+        },
+        {
+          "ipf": "писа́л",
+          "pf": "написа́л",
+          "answer": "pf",
+          "explainIpf": "Писа́л chỉ nói hành động đã diễn ra. Ở đây уже́ và «Вот оно́!» cho thấy thư đã xong → cần написа́л.",
+          "explainPf": "Đúng: уже́ (đã… rồi) và kết quả có thật (lá thư đây) → thể hoàn thành написа́л."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ]
+}

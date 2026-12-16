@@ -1,0 +1,98 @@
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
+import { WordPopup } from '../components/WordPopup';
+import { ErrorState, Loading } from '../components/ui';
+import { t } from '../lib/i18n';
+import { addStudySeconds } from '../lib/progress';
+import type { ProgressStore } from '../lib/storage/types';
+import { StoreContext, initStore, loadSettings, storageIsPersistent } from '../lib/store';
+import { Layout } from './Layout';
+import { PwaPrompt } from './PwaPrompt';
+import { ROUTE_TITLES, renderRoute } from './routes';
+import { useRoute } from './router';
+
+/** Đếm thời gian học thật: chỉ khi tab đang hiển thị và có thao tác trong 2 phút gần nhất. */
+function useStudyTimer(enabled: boolean) {
+  useEffect(() => {
+    if (!enabled) return;
+    let lastInput = Date.now();
+    let pending = 0;
+    const mark = () => (lastInput = Date.now());
+    const evs = ['pointerdown', 'keydown', 'scroll', 'input'] as const;
+    evs.forEach((e) => window.addEventListener(e, mark, { passive: true, capture: true }));
+    const tick = window.setInterval(() => {
+      if (document.visibilityState === 'visible' && Date.now() - lastInput < 120_000) pending += 5;
+      if (pending >= 30) {
+        void addStudySeconds(pending);
+        pending = 0;
+      }
+    }, 5000);
+    const flush = () => {
+      if (document.visibilityState === 'hidden' && pending > 0) {
+        void addStudySeconds(pending);
+        pending = 0;
+      }
+    };
+    document.addEventListener('visibilitychange', flush);
+    return () => {
+      evs.forEach((e) => window.removeEventListener(e, mark, { capture: true }));
+      window.clearInterval(tick);
+      document.removeEventListener('visibilitychange', flush);
+    };
+  }, [enabled]);
+}
+
+export function App() {
+  const route = useRoute();
+  const [store, setStore] = useState<ProgressStore | null>(null);
+  const [failed, setFailed] = useState(false);
+  const mainRef = useRef<HTMLElement>(null);
+  const first = useRef(true);
+
+  useEffect(() => {
+    initStore()
+      .then(async (s) => {
+        await loadSettings();
+        setStore(s);
+      })
+      .catch(() => setFailed(true));
+  }, []);
+
+  useStudyTimer(!!store);
+
+  // Đổi trang: cập nhật tiêu đề, cuộn lên đầu và chuyển focus tới nội dung chính (cho trình đọc màn hình).
+  const section = route.segments[0] ?? '';
+  // useLayoutEffect chạy trước useEffect của trang con, nên trang con có thể đặt tiêu đề chi tiết hơn.
+  useLayoutEffect(() => {
+    document.title = `${ROUTE_TITLES[section] ?? t('appName')} · ${t('appName')}`;
+  }, [section, route.path]);
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    window.scrollTo(0, 0);
+    mainRef.current?.focus({ preventScroll: true });
+  }, [route.path]);
+
+  return (
+    <Layout route={route} mainRef={mainRef}>
+      {failed ? (
+        <ErrorState message="Không khởi tạo được bộ nhớ của trình duyệt." />
+      ) : !store ? (
+        <Loading />
+      ) : (
+        <StoreContext.Provider value={store}>
+          {!storageIsPersistent && (
+            <p role="alert" class="muted">
+              Trình duyệt đang chặn lưu trữ (có thể do chế độ ẩn danh). Tiến độ sẽ mất khi đóng tab
+              — hãy xuất file sao lưu trong Cài đặt.
+            </p>
+          )}
+          {renderRoute(route)}
+          <WordPopup />
+        </StoreContext.Provider>
+      )}
+      <PwaPrompt />
+    </Layout>
+  );
+}

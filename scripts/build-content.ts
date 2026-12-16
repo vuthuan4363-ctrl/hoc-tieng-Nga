@@ -1,0 +1,229 @@
+/**
+ * npm run build:content
+ * Biên dịch nội dung đã kiểm tra trong /content thành các file tĩnh trong public/data,
+ * chia theo cấp để tải lười (lazy) và cache offline theo từng cấp:
+ *
+ *   data/catalog.json            danh mục cấp + Unit + danh sách file từng cấp
+ *   data/<cấp>/<unit>.json       một Unit
+ *   data/<cấp>/dict.json         từ điển của cấp (kèm khoá tìm kiếm)
+ *   data/<cấp>/morph.json        bảng tra dạng biến đổi → từ gốc (sinh từ pymorphy3)
+ *   data/<cấp>/reference.json    bảng tra nhanh
+ *   data/common/demo.json        thư viện dạng bài tập
+ *   data/common/review-index.json  danh sách đơn vị nội dung cho trang duyệt
+ */
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import {
+  type Catalog,
+  type DictEntry,
+  type Level,
+  type MorphTable,
+  type ReviewItem,
+} from '../content/schema';
+import { stripVietnamese } from '../src/lib/normalize';
+import { lookupKey, tokenize } from '../src/lib/russian';
+import {
+  NON_TEXT_KEYS,
+  ROOT,
+  dictionaryItems,
+  loadContent,
+  unitExercises,
+  walkStrings,
+} from './lib/content';
+import { DictIndex, loadMorph } from './lib/dict';
+import pkg from '../package.json' with { type: 'json' };
+
+const c = loadContent();
+if (c.issues.length) {
+  for (const i of c.issues) console.error(`${i.file} › ${i.path}: ${i.message}`);
+  process.exit(1);
+}
+const morph = loadMorph();
+if (!morph) {
+  console.error('Thiếu content/_generated/morph.json — chạy npm run build:lemmas');
+  process.exit(1);
+}
+const dict = new DictIndex(dictionaryItems(c));
+const OUT = join(ROOT, 'public', 'data');
+rmSync(OUT, { recursive: true, force: true });
+mkdirSync(join(OUT, 'common'), { recursive: true });
+
+const write = (rel: string, data: unknown) => {
+  const p = join(OUT, rel);
+  mkdirSync(join(p, '..'), { recursive: true });
+  writeFileSync(p, JSON.stringify(data));
+  return `data/${rel}`;
+};
+
+function tokensOf(obj: unknown, into: Set<string>) {
+  walkStrings(obj, (s, _p, key) => {
+    if (NON_TEXT_KEYS.has(key)) return;
+    for (const t of tokenize(s)) if (t.ru) into.add(lookupKey(t.text));
+  });
+}
+
+const tokensByLevel = new Map<Level, Set<string>>();
+const levelTokens = (L: Level) => {
+  let s = tokensByLevel.get(L);
+  if (!s) tokensByLevel.set(L, (s = new Set()));
+  return s;
+};
+for (const u of c.units) tokensOf(u.data, levelTokens(u.data.level));
+for (const l of c.lexicons) tokensOf(l.data, levelTokens(l.data.level));
+for (const r of c.references) tokensOf(r.data, levelTokens(r.data.level));
+if (c.demo) tokensOf(c.demo.data, levelTokens('a1'));
+
+// Mọi dạng đã gặp của từng mục từ điển (để tìm theo dạng biến đổi).
+const formsOf = new Map<string, Set<string>>();
+for (const set of tokensByLevel.values())
+  for (const k of set)
+    for (const it of dict.resolve(k, morph)) {
+      let f = formsOf.get(it.entry.id);
+      if (!f) formsOf.set(it.entry.id, (f = new Set()));
+      f.add(k);
+    }
+
+const files: Catalog['files'] = {};
+const catalog: Catalog = {
+  version: '',
+  builtAt: new Date().toISOString(),
+  levels: [],
+  files,
+};
+
+for (const info of c.levels) {
+  const L = info.id;
+  const list: string[] = [];
+  const units = c.units.filter((u) => u.data.level === L);
+  for (const u of units) list.push(write(`${L}/${u.data.id}.json`, u.data));
+
+  const entries: DictEntry[] = dict.items
+    .filter((it) => it.level === L)
+    .map((it) => {
+      const keys = new Set([lookupKey(it.entry.ru), ...(formsOf.get(it.entry.id) ?? [])]);
+      for (const f of Object.values(it.entry.forms ?? {})) if (f) keys.add(lookupKey(f));
+      return {
+        ...it.entry,
+        level: it.level,
+        unit: it.unit,
+        keys: [...keys],
+        viKey: stripVietnamese(it.entry.vi.join(' ; ')).toLowerCase(),
+      };
+    });
+  if (entries.length) list.push(write(`${L}/dict.json`, entries));
+
+  const tokens = tokensByLevel.get(L);
+  if (tokens?.size) {
+    const table: MorphTable = {};
+    for (const k of [...tokens].sort()) {
+      const parses = morph.tokens[k] ?? [];
+      const direct = dict.byKey.get(k) ?? [];
+      const rows = parses.map((p) => ({
+        entry: (dict.byKey.get(p.lemma) ?? direct)[0]?.entry.id ?? null,
+        lemma: p.lemmaYo,
+        tags: p.tags,
+      }));
+      // Mục khớp trực tiếp (thán từ, cụm cố định) luôn đứng đầu.
+      if (direct.length && !rows.some((r) => r.entry === direct[0]!.entry.id))
+        rows.unshift({ entry: direct[0]!.entry.id, lemma: k, tags: [] });
+      table[k] = rows;
+    }
+    list.push(write(`${L}/morph.json`, table));
+  }
+
+  const ref = c.references.find((r) => r.data.level === L);
+  if (ref) list.push(write(`${L}/reference.json`, ref.data));
+
+  const audioDir = join(ROOT, 'public', 'audio', L);
+  if (existsSync(audioDir))
+    for (const f of readdirSync(audioDir).sort())
+      if (f.endsWith('.mp3')) list.push(`audio/${L}/${f}`);
+
+  if (list.length) files[L] = list;
+  catalog.levels.push({
+    id: L,
+    title: info.title,
+    exam: info.exam,
+    canDo: info.canDo,
+    vocabTarget: info.vocabTarget,
+    units: units.map((u) => ({
+      id: u.data.id,
+      level: L,
+      order: u.data.order,
+      titleRu: u.data.titleRu,
+      titleVi: u.data.titleVi,
+      minutes: u.data.minutes,
+      vocabCount: u.data.vocab.length,
+      exerciseCount: unitExercises(u.data).length,
+    })),
+  });
+}
+
+if (c.demo) write('common/demo.json', c.demo.data);
+
+// Danh sách duyệt nội dung.
+const review: ReviewItem[] = [];
+const R = (
+  x: Omit<ReviewItem, 'reviewed' | 'reviewer'>,
+  o: { reviewed: boolean; reviewer: string | null },
+) => review.push({ ...x, reviewed: o.reviewed, reviewer: o.reviewer });
+for (const { file, data: u } of c.units) {
+  R({ id: u.id, file, path: '', kind: 'Unit', title: `${u.titleRu} — ${u.titleVi}` }, u);
+  u.vocab.forEach((e, i) =>
+    R({ id: `${u.id}.vocab.${e.id}`, file, path: `vocab[${i}]`, kind: 'Từ mới', title: e.ru }, e),
+  );
+  R(
+    { id: `${u.id}.dialogue`, file, path: 'dialogue', kind: 'Hội thoại', title: u.dialogue.title },
+    u.dialogue,
+  );
+  u.grammar.forEach((g, i) =>
+    R({ id: g.id, file, path: `grammar[${i}]`, kind: 'Ngữ pháp', title: g.title }, g),
+  );
+  R(
+    {
+      id: u.pronunciation.id,
+      file,
+      path: 'pronunciation',
+      kind: 'Phát âm',
+      title: u.pronunciation.title,
+    },
+    u.pronunciation,
+  );
+  for (const { ex, path } of unitExercises(u))
+    R({ id: ex.id, file, path, kind: `Bài tập (${ex.type})`, title: ex.instruction }, ex);
+  for (const k of ['listening', 'speaking', 'writing', 'culture', 'summary'] as const)
+    R({ id: `${u.id}.${k}`, file, path: k, kind: 'Phần', title: u[k].title }, u[k]);
+}
+for (const { file, data: l } of c.lexicons)
+  l.entries.forEach((e, i) =>
+    R({ id: `lex.${e.id}`, file, path: `entries[${i}]`, kind: 'Từ điển', title: e.ru }, e),
+  );
+for (const { file, data: r } of c.references)
+  r.sections.forEach((s, i) =>
+    R({ id: `ref.${s.id}`, file, path: `sections[${i}]`, kind: 'Bảng tra', title: s.title }, s),
+  );
+if (c.demo)
+  c.demo.data.exercises.forEach((ex, i) =>
+    R(
+      {
+        id: ex.id,
+        file: c.demo!.file,
+        path: `exercises[${i}]`,
+        kind: `Bài tập (${ex.type})`,
+        title: ex.instruction,
+      },
+      ex,
+    ),
+  );
+write('common/review-index.json', review);
+
+const hash = createHash('sha1')
+  .update(JSON.stringify({ catalog, files }))
+  .digest('hex')
+  .slice(0, 10);
+catalog.version = `${pkg.version}+${hash}`;
+write('catalog.json', catalog);
+console.log(
+  `public/data: ${c.units.length} Unit, ${dict.items.length} mục từ điển, ${review.length} đơn vị duyệt — phiên bản ${catalog.version}`,
+);

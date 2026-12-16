@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""
+Sinh bảng tra dạng biến đổi → từ gốc và kiểm tra hình thái bằng pymorphy3 (chạy lúc build).
+
+Đầu vào : content/_generated/tokens.json   (do scripts/collect-tokens.ts tạo)
+Đầu ra  : content/_generated/morph.json    (được commit; validate và build-content đọc file này)
+
+- tokens: mỗi dạng từ (chữ thường, không trọng âm, ё→е) → các cách phân tích {lemma, tags}.
+- yo: dạng từ mà MỌI cách phân tích đều có ё → gợi ý viết ё.
+- formChecks: so sánh các dạng ghi trong từ điển (cách 2, số nhiều, chia ngôi…) với pymorphy3.
+
+Từ điển pymorphy3 dựa trên OpenCorpora (CC BY-SA 3.0) — xem CREDITS.md.
+"""
+import json
+import sys
+from pathlib import Path
+
+import pymorphy3
+
+ROOT = Path(__file__).resolve().parent.parent
+GEN = ROOT / "content" / "_generated"
+
+STRESS = "́"
+
+
+def plain(s: str) -> str:
+    return s.replace(STRESS, "").replace("̀", "").lower()
+
+
+def key(s: str) -> str:
+    return plain(s).replace("ё", "е")
+
+
+FORM_GRAMMEMES = {
+    "genSg": ({"gent", "sing"}, "NOUN"),
+    "nomPl": ({"nomn", "plur"}, "NOUN"),
+    "genPl": ({"gent", "plur"}, "NOUN"),
+    "pastM": ({"past", "masc", "sing"}, "VERB"),
+    "pastF": ({"past", "femn", "sing"}, "VERB"),
+    "pastPl": ({"past", "plur"}, "VERB"),
+    "fem": ({"femn", "sing", "nomn"}, "ADJF"),
+    "neut": ({"neut", "sing", "nomn"}, "ADJF"),
+    "plural": ({"plur", "nomn"}, "ADJF"),
+}
+PERSON_FORMS = {"pres1sg": {"1per", "sing"}, "pres2sg": {"2per", "sing"}, "pres3pl": {"3per", "plur"}}
+
+
+def lemma_parse(morph, lemma: str, pos: str):
+    want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
+    cands = [p for p in morph.parse(lemma) if p.normal_form == lemma]
+    if want:
+        cands = [p for p in cands if p.tag.POS in want] or cands
+    return cands[0] if cands else None
+
+
+def main() -> int:
+    data = json.loads((GEN / "tokens.json").read_text(encoding="utf-8"))
+    morph = pymorphy3.MorphAnalyzer()
+    tokens = {}
+    yo = {}
+    for t in data["tokens"]:
+        parses = morph.parse(t)
+        seen = set()
+        lst = []
+        for p in parses:
+            if p.score < 0.0001 and lst:
+                continue
+            tags = sorted(str(p.tag).replace(" ", ",").split(","))
+            sig = (p.normal_form, tuple(tags))
+            if sig in seen:
+                continue
+            seen.add(sig)
+            lst.append({"lemma": p.normal_form.replace("ё", "е"), "lemmaYo": p.normal_form, "tags": tags, "score": round(p.score, 4)})
+        tokens[t] = lst
+        words = {p.word for p in parses}
+        if words and all("ё" in w for w in words) and "ё" not in t:
+            yo[t] = sorted(words)[0]
+
+    checks = {}
+    for e in data["entries"]:
+        forms = e.get("forms") or {}
+        if not forms:
+            continue
+        lemma = plain(e["ru"])
+        p = lemma_parse(morph, lemma, e["pos"])
+        res = {}
+        for field, value in forms.items():
+            got = None
+            if p is not None:
+                if field in FORM_GRAMMEMES:
+                    gr, _ = FORM_GRAMMEMES[field]
+                    f = p.inflect(gr)
+                    got = f.word if f else None
+                elif field in PERSON_FORMS:
+                    tense = "futr" if "perf" in p.tag else "pres"
+                    f = p.inflect(PERSON_FORMS[field] | {tense})
+                    got = f.word if f else None
+            ok = None if got is None else key(got) == key(value)
+            res[field] = {"given": value, "pymorphy": got, "ok": ok}
+        checks[e["id"]] = {"known": p is not None, "forms": res}
+
+    out = {
+        "generator": f"pymorphy3 {pymorphy3.__version__}",
+        "tokens": tokens,
+        "yo": yo,
+        "formChecks": checks,
+    }
+    (GEN / "morph.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"morph.json: {len(tokens)} dạng từ, {len(checks)} mục có bảng dạng.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

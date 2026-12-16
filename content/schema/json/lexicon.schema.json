@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "a0",
+        "a1",
+        "a2",
+        "b1",
+        "b2",
+        "c1",
+        "c2"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/__schema0"
+          },
+          "ru": {
+            "$ref": "#/$defs/__schema1"
+          },
+          "ipa": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vi": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/__schema2"
+            }
+          },
+          "pos": {
+            "type": "string",
+            "enum": [
+              "noun",
+              "verb",
+              "adj",
+              "adv",
+              "pron",
+              "num",
+              "prep",
+              "conj",
+              "part",
+              "interj",
+              "phrase",
+              "name",
+              "pred"
+            ]
+          },
+          "gender": {
+            "type": "string",
+            "enum": [
+              "m",
+              "f",
+              "n",
+              "pl"
+            ]
+          },
+          "animate": {
+            "type": "boolean"
+          },
+          "aspect": {
+            "type": "string",
+            "enum": [
+              "ipf",
+              "pf"
+            ]
+          },
+          "aspectPair": {
+            "$ref": "#/$defs/__schema0"
+          },
+          "forms": {
+            "type": "object",
+            "properties": {
+              "genSg": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "nomPl": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "genPl": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "pres1sg": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "pres2sg": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "pres3pl": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "pastM": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "pastF": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "pastPl": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "fem": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "neut": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "plural": {
+                "$ref": "#/$defs/__schema1"
+              }
+            },
+            "additionalProperties": false
+          },
+          "note": {
+            "type": "string"
+          },
+          "viNote": {
+            "type": "string"
+          },
+          "examples": {
+            "default": [],
+            "maxItems": 3,
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/__schema3"
+            }
+          },
+          "voice": {
+            "type": "string",
+            "enum": [
+              "denis",
+              "dmitri"
+            ]
+          },
+          "tags": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "reviewed": {
+            "type": "boolean"
+          },
+          "reviewer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reviewNote": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "ru",
+          "ipa",
+          "vi",
+          "pos",
+          "reviewed",
+          "reviewer"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "level",
+    "description",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "__schema0": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "__schema1": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema2": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema3": {
+      "type": "object",
+      "properties": {
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "vi": {
+          "$ref": "#/$defs/__schema2"
+        },
+        "literal": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ru",
+        "vi"
+      ]
+    }
+  }
+}

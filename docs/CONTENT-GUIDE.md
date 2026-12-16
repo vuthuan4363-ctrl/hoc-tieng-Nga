@@ -1,0 +1,78 @@
+# Hướng dẫn soạn nội dung
+
+Nội dung học tách khỏi mã nguồn, nằm trong `content/`. Schema (Zod) ở `content/schema/index.ts`; JSON Schema sinh ra
+ở `content/schema/json/` (VS Code tự gợi ý khi file có dòng `"$schema"`).
+
+## Cấu trúc
+
+```
+content/
+  config/levels.json          cấp độ A0–C2: tên, kỳ thi, "làm được gì", số từ mục tiêu
+  a1/01-znakomstvo/unit.json  một Unit = một thư mục <cấp>/<số thứ tự>-<tên>
+  lexicon/a1.json             từ dùng trong ví dụ/bài tập nhưng chưa dạy ở phần Từ mới (đại từ, giới từ, tên riêng…)
+  reference/a1.json           Bảng tra nhanh (cách, chia động từ, giới từ, số đếm…)
+  demo/exercises.json         bài mẫu cho trang #/demo (dạng chưa có trong Unit)
+  audio/overrides.json        sửa cách đọc của TTS cho từ khó (văn bản hiển thị không đổi)
+  _generated/morph.json       sinh bởi `npm run build:lemmas` (pymorphy3) — commit cùng nội dung
+```
+
+## Một Unit gồm 11 phần (CLAUDE.md mục 4.4)
+
+`goals` (3–5) · `vocab` (10–25 mục) · `dialogue` · `grammar` (có `compareVi` bắt buộc) · `pronunciation`
+(`drill` ≥ 3, `exercises` là id bài luyện phát âm trong `practice`) · `practice` (15–40, dễ → khó) · `listening`
+(≥ 2 bài) · `speaking` (câu shadowing + nhiệm vụ tự nói) · `writing` (có bài mẫu + tiêu chí tự chấm) · `culture` ·
+`summary` (bảng tóm tắt + bài kiểm tra ≥ 8 câu, `passPercent` mặc định 80).
+
+## Quy tắc tiếng Nga
+
+- **Mọi từ ≥ 2 nguyên âm phải có dấu trọng âm** U+0301 đặt **sau** nguyên âm được nhấn: `студе́нт`. Cách gõ: gõ
+  nguyên âm rồi dấu (bàn phím ảo trong app có phím ◌́).
+- Miễn trọng âm: từ một âm tiết; chữ viết tắt viết hoa toàn bộ (ТРКИ); phiên âm trong `[...]`; mảnh từ có gạch nối
+  (`-ка`); giới từ không mang trọng âm `обо, ото, изо, подо, надо, передо, предо`.
+- Dùng **ё** khi phát âm là ё (`всё`, `ещё`). Validator gợi ý nếu pymorphy3 biết từ đó có ё.
+- Mọi từ trong câu phải có trong từ điển (Từ mới của Unit hoặc `content/lexicon/<cấp>.json`). Từ của cấp cao hơn
+  xuất hiện ở cấp thấp → cảnh báo.
+- Dạng từ ghi trong `forms` (cách 2, số nhiều, chia động từ…) được kiểm tra chéo với pymorphy3.
+
+## Quy tắc tiếng Việt
+
+- Dịch **tự nhiên**, không word-by-word. Khi cấu trúc khác xa, thêm `literal` (nghĩa đen).
+- Giải thích ngắn, có ví dụ, có mục «So với tiếng Việt» và lỗi người Việt hay mắc (`viNote`).
+
+## Bài tập (16 dạng, mục 5)
+
+`mcq`, `gap`, `inflect`, `match`, `order-words`, `order-paragraph`, `dictation`, `listen-choose`, `stress`,
+`minimal-pair`, `translate`, `fix-error`, `aspect`, `transform`, `reading-tf`, `writing`.
+
+- Mỗi lựa chọn trắc nghiệm có `explain` — **kể cả lựa chọn sai** (vì sao sai).
+- Chỗ trống đánh dấu `[[0]]`, `[[1]]`… trong `text`; mỗi chỗ có `answers` (nhiều đáp án đúng) và `traps`
+  (câu trả lời sai hay gặp + giải thích riêng).
+- `id` bài tập: `<id Unit>.<mã>` (ví dụ `a1-01.p05`), không trùng trong toàn bộ nội dung.
+- `grammarPoint`: id điểm ngữ pháp để câu sai được đưa vào lịch ôn FSRS.
+
+## Âm thanh
+
+Mọi văn bản cần đọc (từ, câu ví dụ, hội thoại, bài nghe, shadowing, bài tập nghe) được thu thập tự động. Sau khi sửa
+nội dung:
+
+```bash
+bash scripts/fetch-voices.sh        # lần đầu: tải 2 giọng Piper (cần mạng tới huggingface.co)
+python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements-audio.txt -r scripts/requirements-lemmas.txt
+npm run build:lemmas                # cập nhật bảng dạng từ
+npm run build:audio -- --prune      # sinh audio còn thiếu, xoá file không còn dùng
+npm run validate:content
+```
+
+Giọng: thuộc tính `voice` (`denis` | `dmitri`) ở mục từ, người nói hoặc câu; mặc định `denis`.
+
+## Duyệt nội dung
+
+Nội dung mới luôn có `"reviewed": false, "reviewer": null`. Người duyệt dùng trang ẩn `#/admin/review`, xuất file và
+`npm run apply:review -- <file>` sẽ ghi `reviewed`, `reviewer`, `reviewNote` vào đúng chỗ.
+
+## Kiểm tra trước khi commit
+
+```bash
+npm run validate:content   # schema, liên kết, trọng âm, từ điển, đáp án, pymorphy3, audio, trạng thái duyệt
+npm run build
+```

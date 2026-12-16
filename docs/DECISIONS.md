@@ -1,0 +1,48 @@
+# Quyết định kỹ thuật
+
+Mỗi mục: quyết định — lý do — hệ quả.
+
+1. **Preact thay vì React.** Đúng gợi ý của CLAUDE.md; nhẹ (~4 KB gzip) giúp giữ ngân sách 200 KB JS. Không dùng
+   `preact/compat` hay thư viện router: route và lazy-load tự viết (`src/app/router.ts`, `src/app/lazy.tsx`).
+2. **Router kiểu hash + `BASE_PATH` tương đối (`./`).** Một bản build chạy được ở mọi đường dẫn con (GitHub Pages,
+   Yandex, thư mục bất kỳ) mà không cần cấu hình máy chủ hay trang 404 fallback.
+3. **TypeScript 6 (strict, `noUncheckedIndexedAccess`).** typescript-eslint chưa hỗ trợ TS 7 tại thời điểm viết.
+4. **CSS Modules + design tokens (biến CSS)** trong `src/styles/tokens.css`: màu sáng/tối, cỡ chữ (nhân với
+   `--font-scale`), khoảng cách, bo góc, vùng bấm 44px, thời lượng chuyển động (tắt khi `prefers-reduced-motion`).
+   Chế độ font dễ đọc tăng cỡ chữ, giãn dòng và giãn chữ.
+5. **Nội dung là JSON, kiểm tra bằng Zod chỉ lúc build.** `content/schema/index.ts` là nguồn duy nhất của schema;
+   JSON Schema (`content/schema/json/`) sinh ra từ đó để trình soạn thảo gợi ý. Ứng dụng chỉ `import type` từ schema
+   nên Zod không vào bundle.
+6. **Biên dịch nội dung** (`scripts/build-content.ts`) ra `public/data/<cấp>/…` (mỗi Unit một file, từ điển, bảng
+   dạng từ, bảng tra) và `public/data/catalog.json` (danh mục + danh sách file theo cấp). Service worker cache
+   **theo từng cấp** (`level-a1`…), nút «Tải cấp … để học offline» tải sẵn cả cấp.
+7. **Service worker chỉ precache vỏ ứng dụng** (JS, CSS, font, icon). Dữ liệu và audio cache khi dùng
+   (StaleWhileRevalidate cho dữ liệu, CacheFirst cho audio vì tên file là băm nội dung). Cập nhật theo kiểu
+   _prompt_: người dùng bấm «Cập nhật», không tự tải lại giữa bài.
+8. **Audio sinh sẵn bằng Piper lúc build**, mp3 mono 40 kbps; tên file = `cyrb53("v1|giọng|văn bản NFC")` →
+   văn bản đổi thì tên đổi, cache không bao giờ cũ. Văn bản đưa vào TTS giữ dấu trọng âm U+0301 (Piper đọc đúng
+   trọng âm); ngoại lệ phát âm trong `content/audio/overrides.json`. Thiếu file → Web Speech API.
+9. **Chỉ hai giọng nam (denis, dmitri).** Không có giọng nữ tiếng Nga có giấy phép rõ ràng trong piper-voices
+   (xem CREDITS.md, QUESTIONS.md).
+10. **Lưu trữ qua interface `ProgressStore`** (`src/lib/storage/types.ts`), cài đặt IndexedDB (`idb`) và bộ nhớ
+    (fallback khi trình duyệt chặn IndexedDB, và cho unit test). Ngày giờ lưu dạng epoch ms để sao lưu JSON không
+    mất kiểu. Sau này thêm store đồng bộ đám mây mà không phải sửa tính năng.
+11. **Sao lưu có phiên bản + migration** (`src/lib/storage/backup.ts`): `BACKUP_VERSION`, bảng `MIGRATIONS[n]`.
+    **Mã chuyển máy**: JSON → deflate-raw (`CompressionStream`) → base64url, tiền tố `HTN1.`; nếu vừa 2 953 byte thì
+    hiện QR (đường dẫn `#/import?c=…`), không thì dùng mã chữ / file. Không có máy chủ trung gian.
+12. **FSRS bằng ts-fsrs** (retention 0,9, bật fuzz và bước ngắn hạn). Thẻ: từ (hai chiều), điểm ngữ pháp đã sai,
+    bài tập đã sai. Hàng đợi «Ôn hôm nay»: đến hạn → mới, xen 1 câu sai sau mỗi 4 thẻ.
+13. **Chấm điểm** (`src/lib/grading.ts`): chuẩn hoá bỏ trọng âm, е = ё (nhưng nhắc nếu thiếu ё), bỏ hoa/thường và
+    dấu câu; nhiều đáp án đúng; "bẫy" có giải thích riêng; phát hiện sai đuôi, thiếu/thừa từ, sai trật tự. Lỗi gõ
+    nhẹ chỉ chấp nhận ở dạng chép chính tả/dịch/biến đổi câu, **không bao giờ** bỏ qua lỗi sai đuôi.
+14. **Bàn phím ảo ЙЦУКЕН và gõ chuyển tự** (`zh→ж`, `shch→щ`, `e'→э`…) trong `RuInput`; bỏ các tổ hợp mơ hồ.
+15. **Tra từ**: mỗi từ tiếng Nga là một nút (mẫu roving tabindex — cả đoạn là một điểm Tab). Bảng dạng biến đổi → từ
+    gốc sinh lúc build bằng pymorphy3/OpenCorpora, kiểm tra chéo với các dạng ghi trong nội dung.
+16. **Ghi âm (MediaRecorder) và dạng sóng** chỉ trong bộ nhớ tab, không lưu, không gửi đi. **Không làm nhận dạng
+    giọng nói**: Web Speech API nhận dạng trên Chrome gửi âm thanh lên máy chủ của Google (vi phạm mục 2.2/2.3), và
+    chưa có mô hình nhận dạng tiếng Nga đủ nhỏ để chạy hoàn toàn trong trình duyệt trong ngân sách hiện tại.
+17. **Không có giao diện planner ở Giai đoạn 1** (mục 15.7): chỉ mô hình dữ liệu (`src/lib/planner/types.ts`) và
+    interface (`src/lib/planner/planner.ts`), đã nằm trong IndexedDB và file sao lưu. Thiết kế: `docs/PLANNER.md`.
+18. **Kiểm thử**: Vitest cho logic; Playwright trên bản build thật ở 375px và 1280px, mọi test đều chặn request ra
+    ngoài origin và bắt lỗi JS; axe-core (fail với serious/critical); test offline với service worker thật;
+    Lighthouse (`npm run lighthouse`) ≥ 90 cả bốn mục trên khổ điện thoại.

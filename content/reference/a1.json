@@ -1,0 +1,224 @@
+{
+  "$schema": "../schema/json/reference.schema.json",
+  "sections": [
+    {
+      "id": "cases",
+      "title": "Đuôi 6 cách của danh từ",
+      "intro": "Danh từ tiếng Nga đổi đuôi theo vai trò trong câu (cách). Bảng dưới dùng ba từ mẫu: студе́нт (giống đực, động vật), де́ло (giống trung), студе́нтка (giống cái).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Số ít",
+          "head": ["Cách", "Câu hỏi", "Giống đực", "Giống trung", "Giống cái"],
+          "rows": [
+            ["1 — chủ cách", "кто? что?", "студе́нт", "де́ло", "студе́нтка"],
+            ["2 — sở hữu cách", "кого́? чего́?", "студе́нта", "де́ла", "студе́нтки"],
+            ["3 — tặng cách", "кому́? чему́?", "студе́нту", "де́лу", "студе́нтке"],
+            ["4 — đối cách", "кого́? что?", "студе́нта", "де́ло", "студе́нтку"],
+            ["5 — công cụ cách", "кем? чем?", "студе́нтом", "де́лом", "студе́нткой"],
+            ["6 — giới cách", "о ком? о чём?", "о студе́нте", "о де́ле", "о студе́нтке"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Số nhiều",
+          "head": ["Cách", "Giống đực", "Giống trung", "Giống cái"],
+          "rows": [
+            ["1", "студе́нты", "дела́", "студе́нтки"],
+            ["2", "студе́нтов", "дел", "студе́нток"],
+            ["3", "студе́нтам", "дела́м", "студе́нткам"],
+            ["4", "студе́нтов", "дела́", "студе́нток"],
+            ["5", "студе́нтами", "дела́ми", "студе́нтками"],
+            ["6", "о студе́нтах", "о дела́х", "о студе́нтках"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Cách 4 của giống đực",
+          "text": "Danh từ giống đực chỉ người hoặc động vật có cách 4 giống cách 2 (студе́нта). Danh từ giống đực chỉ đồ vật có cách 4 giống cách 1."
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "So với tiếng Việt",
+          "text": "Tiếng Việt dùng giới từ và trật tự từ để biết ai làm gì. Tiếng Nga dùng đuôi từ, nên trật tự từ tự do hơn nhưng phải chia đúng đuôi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pronouns",
+      "title": "Đại từ nhân xưng theo cách",
+      "intro": "Đại từ thay đổi hoàn toàn ở các cách khác nhau — cần học thuộc. Sau giới từ, các đại từ он, она́, они́ thêm н- (о нём, о ней, о них).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đại từ",
+          "head": ["Cách 1", "Cách 2", "Cách 3", "Cách 4", "Cách 5", "Cách 6"],
+          "rows": [
+            ["я", "меня́", "мне", "меня́", "мной", "обо мне"],
+            ["ты", "тебя́", "тебе́", "тебя́", "тобо́й", "о тебе́"],
+            ["он", "его́", "ему́", "его́", "им", "о нём"],
+            ["она́", "её", "ей", "её", "ей", "о ней"],
+            ["мы", "нас", "нам", "нас", "на́ми", "о нас"],
+            ["вы", "вас", "вам", "вас", "ва́ми", "о вас"],
+            ["они́", "их", "им", "их", "и́ми", "о них"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ghi nhớ",
+          "text": "Cụm «Меня́ зову́т …», «Как вас зову́т?» dùng đại từ ở cách 4."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "conjugation",
+      "title": "Chia động từ thì hiện tại",
+      "intro": "Hầu hết động từ thuộc một trong hai nhóm. Nhóm I có nguyên âm е (ё) trong đuôi, nhóm II có nguyên âm и.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai nhóm chia",
+          "head": ["Ngôi", "Nhóm I: знать", "Nhóm II: говори́ть"],
+          "rows": [
+            ["я", "зна́ю", "говорю́"],
+            ["ты", "зна́ешь", "говори́шь"],
+            ["он, она́", "зна́ет", "говори́т"],
+            ["мы", "зна́ем", "говори́м"],
+            ["вы", "зна́ете", "говори́те"],
+            ["они́", "зна́ют", "говоря́т"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Thì quá khứ: đuôi theo giống và số, không theo ngôi",
+          "head": ["Giống đực", "Giống cái", "Giống trung", "Số nhiều"],
+          "rows": [
+            ["знал", "зна́ла", "зна́ло", "зна́ли"],
+            ["говори́л", "говори́ла", "говори́ло", "говори́ли"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Động từ bất quy tắc",
+          "text": "Một số động từ đổi gốc khi chia: писа́ть → пишу́, пи́шешь; идти́ → иду́, идёшь. Hãy học thuộc ba dạng: я, ты, они́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "motion",
+      "title": "Động từ chuyển động",
+      "intro": "Tiếng Nga phân biệt đi theo MỘT chiều (đang trên đường đi) và NHIỀU chiều (đi lại, đi thường xuyên, đi rồi về). Đồng thời phân biệt đi bộ và đi bằng xe.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai cặp cơ bản",
+          "head": ["", "Một chiều", "Nhiều chiều"],
+          "rows": [
+            ["đi bộ", "идти́: иду́, идёшь, иду́т", "ходи́ть: хожу́, хо́дишь, хо́дят"],
+            ["đi xe", "е́хать: е́ду, е́дешь, е́дут", "е́здить: е́зжу, е́здишь, е́здят"]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Một chiều và nhiều chiều",
+          "steps": [
+            "идти́ / е́хать: A → B (đang đi, một lần, một hướng)",
+            "ходи́ть / е́здить: A ⇄ B (đi lại, thói quen, đi rồi về)"
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "So với tiếng Việt",
+          "text": "Tiếng Việt chỉ có «đi» và thêm từ chỉ phương tiện. Tiếng Nga bắt buộc chọn động từ theo cả phương tiện lẫn hướng đi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prepositions",
+      "title": "Giới từ và cách đi kèm",
+      "intro": "Mỗi giới từ đòi hỏi danh từ sau nó ở một cách nhất định.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Giới từ thường gặp ở A1",
+          "head": ["Giới từ", "Cách", "Nghĩa", "Ví dụ"],
+          "rows": [
+            ["в, на", "6", "ở đâu?", "в Москве́"],
+            ["в, на", "4", "đi đâu?", "в Москву́"],
+            ["из", "2", "từ đâu?", "из Москвы́"],
+            ["до", "2", "đến, cho đến", "до свида́ния"],
+            ["у", "2", "ở chỗ ai; ai có", "у студе́нта"],
+            ["к", "3", "đến chỗ ai", "к студе́нту"],
+            ["с", "5", "cùng với ai", "со студе́нтом"],
+            ["о", "6", "về ai, về cái gì", "о студе́нте"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Dạng phụ của giới từ",
+          "text": "Trước một số tổ hợp phụ âm, giới từ thêm -о cho dễ đọc: со студе́нтом, обо мне."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "numbers",
+      "title": "Số đếm và danh từ đi kèm",
+      "intro": "Sau số đếm, danh từ đổi dạng theo số: 1 dùng cách 1 số ít; 2, 3, 4 dùng cách 2 số ít; từ 5 đến 20 dùng cách 2 số nhiều.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Số từ 1 đến 10, 20, 100",
+          "head": ["Số", "Tiếng Nga"],
+          "rows": [
+            ["1", "оди́н"],
+            ["2", "два"],
+            ["3", "три"],
+            ["4", "четы́ре"],
+            ["5", "пять"],
+            ["6", "шесть"],
+            ["7", "семь"],
+            ["8", "во́семь"],
+            ["9", "де́вять"],
+            ["10", "де́сять"],
+            ["20", "два́дцать"],
+            ["100", "сто"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Danh từ sau số đếm",
+          "head": ["Số", "Giống đực", "Giống cái"],
+          "rows": [
+            ["1", "оди́н студе́нт", "одна́ студе́нтка"],
+            ["2, 3, 4", "два студе́нта", "две студе́нтки"],
+            ["5–20", "пять студе́нтов", "пять студе́нток"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Lưu ý",
+          "text": "Số tận cùng bằng 1, 2, 3, 4 (trừ 11–14) theo quy tắc của 1, 2, 3, 4: два́дцать оди́н студе́нт, два́дцать два студе́нта."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ]
+}
