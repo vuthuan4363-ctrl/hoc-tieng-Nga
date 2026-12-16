@@ -28,7 +28,7 @@ const NAV = [
     path: '/path',
     key: 'path',
     icon: RouteIcon,
-    match: ['path', 'learn', 'unit', 'goal', 'start', 'placement'],
+    match: ['path', 'learn', 'unit', 'goal', 'start', 'placement', 'checkpoint'],
   },
   { path: '/review', key: 'review', icon: Repeat, match: ['review'] },
   { path: '/games', key: 'games', icon: Gamepad2, match: ['games'] },

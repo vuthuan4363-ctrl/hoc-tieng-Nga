@@ -37,7 +37,17 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
       `src/lib/planner/engine.ts` (khả thi + 3 phương án đã kiểm chứng, sinh lộ trình rải đều tới hạn, buổi học hằng
       ngày, đánh giá tuần dồn ≤ 25%, tạm nghỉ, sinh lại); `placement.ts` (Bayes thích ứng, theo kỹ năng, độ tin cậy,
       lời giải thích). 38 unit test mới. Thiết kế: `docs/PLANNER.md`.
-- [ ] E. Onboarding, test xếp lớp, đặt mục tiêu, trang Lộ trình, «Hôm nay học gì».
+- [x] **E. Onboarding, test xếp lớp, mục tiêu, Lộ trình, «Hôm nay học gì»** — `#/start` (3 bước: mục đích,
+      tự đánh giá — «chưa biết chữ Kirin» xếp thẳng A0 —, làm test hoặc tự chọn cấp); `#/placement` (test thích ứng
+      ~10 phút, đáp án xáo trộn cố định, câu nghe có audio, câu đọc có đoạn văn, dừng sớm được; kết quả: cấp chung,
+      độ tin cậy, cấp từng kỹ năng, lời giải thích, xem lại câu sai); `#/goal` (từ cấp → đến cấp hoặc kỳ thi ТРКИ,
+      thời hạn 1–6/12 tháng hoặc ngày cụ thể, ngày/tuần, phút/ngày, ưu tiên kỹ năng; kiểm tra khả thi trực tiếp, chỉ
+      cho tạo lộ trình khi khả thi, 3 phương án bấm là áp dụng; mặc định luôn khả thi); trang Lộ trình có khung mục
+      tiêu, gợi ý điều chỉnh, mốc dự kiến từng cấp, xem theo tuần/tháng, Tạm nghỉ (dời lộ trình), tự đánh giá các tuần
+      đã qua; `#/checkpoint?week=N` (8 câu từ bài kiểm tra các Unit của tuần, điểm theo kỹ năng đưa vào điều chỉnh tuần
+      sau); trang chủ có thẻ «Hôm nay học gì» (ôn tập → bài mới → kỹ năng ưu tiên → trò chơi, vừa khít số phút) và một
+      nút Bắt đầu. Logic trạng thái ở `src/lib/plan-state.ts`. E2E hai luồng (test xếp lớp → mục tiêu chưa khả thi →
+      áp phương án → lộ trình → trang chủ; chưa biết chữ → A0 → tạm nghỉ) ở 375/1280 px, kiểm axe từng màn hình.
 - [x] **G. Ngân hàng câu hỏi xếp lớp** — `content/placement/{a0,a1,a2}.json`: 120 câu tự soạn (mỗi cấp 40 câu,
       10 câu mỗi kỹ năng từ vựng/ngữ pháp/đọc/nghe), schema `placementFileSchema`, validate (số câu, đúng 1 đáp án,
       câu nghe có audio, câu đọc có đoạn văn, id, trùng lặp, trọng âm, từ điển, cấp độ), build ra

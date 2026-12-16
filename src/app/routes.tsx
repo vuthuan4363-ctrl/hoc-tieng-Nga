@@ -20,6 +20,10 @@ const About = lazyPage<PageProps>(() => import('../features/about/AboutPage'));
 const More = lazyPage<PageProps>(() => import('../features/about/MorePage'));
 const AdminReview = lazyPage<PageProps>(() => import('../features/admin/ReviewAdminPage'));
 const Games = lazyPage<PageProps>(() => import('../features/games/GamesPage'));
+const Onboarding = lazyPage<PageProps>(() => import('../features/plan/OnboardingPage'));
+const Placement = lazyPage<PageProps>(() => import('../features/plan/PlacementPage'));
+const Goal = lazyPage<PageProps>(() => import('../features/plan/GoalPage'));
+const Checkpoint = lazyPage<PageProps>(() => import('../features/plan/CheckpointPage'));
 const NotFound = lazyPage<PageProps>(() => import('./NotFound'));
 
 /** Bảng route: đoạn đầu của đường dẫn → trang. */
@@ -28,6 +32,10 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
   path: (p) => <Learn {...p} />,
   learn: (p) => <Learn {...p} />,
   games: (p) => <Games {...p} />,
+  start: (p) => <Onboarding {...p} />,
+  placement: (p) => <Placement {...p} />,
+  goal: (p) => <Goal {...p} />,
+  checkpoint: (p) => <Checkpoint {...p} />,
   unit: (p) => <UnitPage {...p} />,
   review: (p) => <Review {...p} />,
   mistakes: (p) => <Mistakes {...p} />,
@@ -53,6 +61,10 @@ export const ROUTE_TITLES: Record<string, string> = {
   path: 'Lộ trình',
   learn: 'Lộ trình',
   games: 'Trò chơi',
+  start: 'Bắt đầu học',
+  placement: 'Test xếp lớp',
+  goal: 'Mục tiêu',
+  checkpoint: 'Kiểm tra cuối tuần',
   unit: 'Bài học',
   review: 'Ôn hôm nay',
   mistakes: 'Sổ lỗi sai',

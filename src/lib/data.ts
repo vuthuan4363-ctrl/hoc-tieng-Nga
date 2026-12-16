@@ -10,6 +10,7 @@ import type {
   Level,
   MorphParse,
   MorphTable,
+  PlacementItem,
   ReferenceFile,
   ReviewItem,
   Unit,
@@ -42,6 +43,7 @@ export const loadReference = (level: Level) =>
   getJson<ReferenceFile>(`data/${level}/reference.json`);
 export const loadDemo = () => getJson<DemoFile>('data/common/demo.json');
 export const loadReviewIndex = () => getJson<ReviewItem[]>('data/common/review-index.json');
+export const loadPlacementBank = () => getJson<PlacementItem[]>('data/common/placement.json');
 
 export function levelOfUnit(unitId: string): Level {
   return unitId.split('-')[0] as Level;

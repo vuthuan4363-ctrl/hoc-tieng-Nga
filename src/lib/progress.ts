@@ -82,10 +82,19 @@ export async function markPartDone(unit: Unit, part: UnitPart): Promise<UnitProg
 }
 
 /** Ghi kết quả một bài tập: XP, sổ lỗi sai, thẻ ôn điểm ngữ pháp. */
+/** Unit chứa bài tập, suy từ id dạng «a0-04.t05» (bài tập của nhiều Unit chạy chung một loạt). */
+export function unitIdOfExercise(id: string): string | null {
+  return /^([a-c][0-2]-\d{2})\./.exec(id)?.[1] ?? null;
+}
+
 export async function recordExercise(
   o: ExerciseOutcome,
-  ctx: { unitId: string | null; source: 'unit' | 'demo' },
+  given: { unitId: string | null; source: 'unit' | 'demo' },
 ): Promise<void> {
+  const ctx =
+    given.unitId === null && given.source === 'unit'
+      ? { ...given, unitId: unitIdOfExercise(o.exercise.id) }
+      : given;
   const s = getStore();
   const now = Date.now();
   const ex = o.exercise;

@@ -7,7 +7,9 @@ import { nextPart, unitPercent, unitStatuses, type UnitStatus } from '../../lib/
 import { downloadLevel, isLevelCached, loadCatalog } from '../../lib/data';
 import type { UnitProgress } from '../../lib/storage/types';
 import { useProgressVersion, useStore } from '../../lib/store';
+import { loadPlanData } from '../../lib/plan-state';
 import { useAsync } from '../../lib/useAsync';
+import { PlanPanel } from '../plan/PlanPanel';
 import p from '../pages.module.css';
 
 function OfflineButton({ level }: { level: CatalogLevel }) {
@@ -71,8 +73,12 @@ export default function LearnPage() {
   const store = useStore();
   const v = useProgressVersion();
   const st = useAsync(async () => {
-    const [catalog, units] = await Promise.all([loadCatalog(), store.listUnits()]);
-    return { catalog, units };
+    const [catalog, units, plan] = await Promise.all([
+      loadCatalog(),
+      store.listUnits(),
+      loadPlanData(),
+    ]);
+    return { catalog, units, plan };
   }, [v]);
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
@@ -89,6 +95,8 @@ export default function LearnPage() {
           theo; Unit đang khoá vẫn có thể làm bài kiểm tra để vượt qua.
         </p>
       </div>
+      <PlanPanel data={st.data.plan} onChanged={st.reload} />
+      <h2 style={{ marginTop: 'var(--sp-4)' }}>Tất cả bài học</h2>
       {catalog.levels.map((L) => {
         const passed = L.units.filter((u) => statuses.get(u.id) === 'passed').length;
         return (

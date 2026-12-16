@@ -11,7 +11,9 @@ import { buildTodayQueue } from '../../lib/srs';
 import { shouldRemindBackup } from '../../lib/storage/backup';
 import type { UnitProgress } from '../../lib/storage/types';
 import { useProgressVersion, useSettings, useStore } from '../../lib/store';
+import { loadPlanData } from '../../lib/plan-state';
 import { useAsync } from '../../lib/useAsync';
+import { TodayCard, todaySession } from '../plan/TodayCard';
 import { GoalCard, HeroCard, PathList, ReviewCard, WordOfDay, type PathStep } from './widgets';
 import s from './Home.module.css';
 
@@ -85,21 +87,22 @@ export default function HomePage() {
   const settings = useSettings();
   const v = useProgressVersion();
   const st = useAsync(async () => {
-    const [catalog, units, cards, mistakes, activity, lastBackupAt] = await Promise.all([
+    const [catalog, units, cards, mistakes, activity, lastBackupAt, plan] = await Promise.all([
       loadCatalog(),
       store.listUnits(),
       store.listCards(),
       store.listMistakes(),
       store.listActivity(),
       store.getMeta<number>('lastBackupAt'),
+      loadPlanData(),
     ]);
-    return { catalog, units, cards, mistakes, activity, lastBackupAt };
+    return { catalog, units, cards, mistakes, activity, lastBackupAt, plan };
   }, [v]);
   const lex = useAsync(() => loadLexicon(), []);
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
-  const { catalog, units, cards, mistakes, activity, lastBackupAt } = st.data;
+  const { catalog, units, cards, mistakes, activity, lastBackupAt, plan } = st.data;
   const now = Date.now();
   const todayK = dayKey(new Date());
   const today = activity.find((a) => a.day === todayK);
@@ -117,7 +120,14 @@ export default function HomePage() {
     ...new Set([...units.map((u) => u.level), next?.level ?? catalog.levels[0]?.id ?? 'a1']),
   ];
   const wod = lex.status === 'ok' ? pickWordOfDay(lex.data.all, learnedLevels, todayK) : null;
-  const left = Math.max(0, goal - minutes);
+  const session = todaySession(plan, {
+    dueCards: words + grammar,
+    openMistakes: wrong,
+    minutesDoneToday: minutes,
+  });
+  // Có lộ trình thì mục tiêu ngày lấy theo quỹ thời gian của lộ trình.
+  const dayGoal = plan.state.goal ? plan.state.goal.budget.minutesPerDay : goal;
+  const left = Math.max(0, dayGoal - minutes);
 
   return (
     <section>
@@ -133,6 +143,7 @@ export default function HomePage() {
       </div>
       <div class={s.grid}>
         <div class={s.col}>
+          <TodayCard data={plan} session={session} />
           {next ? (
             <HeroCard
               unit={next}
@@ -149,7 +160,7 @@ export default function HomePage() {
             </Card>
           )}
           <div class={s.duo}>
-            <GoalCard minutes={minutes} goal={goal} activity={activity} />
+            <GoalCard minutes={minutes} goal={dayGoal} activity={activity} />
             <ReviewCard words={words} grammar={grammar} mistakes={wrong} />
           </div>
           {remind && (
