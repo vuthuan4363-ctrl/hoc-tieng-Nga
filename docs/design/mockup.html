@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup giao diện Học tiếng Nga</title>
+<meta name="claude:search" content="Bản mockup giao diện cho web tự học tiếng Nga: trang chủ hai cột với bài học tiếp theo, mục tiêu ngày, lộ trình cấp độ và từ của ngày, cùng các màn hình điện thoại cho bài tập, phản hồi đúng sai và đặt mục tiêu. Phong cách hiện đại, màu xanh cô-ban, đỏ và vàng, thẻ bo tròn, hình minh hoạ mái vòm Nga.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F4F6FB,#0D111D);--card:light-dark(#FFFFFF,#161C2D);--ink:light-dark(#111726,#EEF1F8);--mute:light-dark(#5B6478,#9AA3B8);--line:light-dark(#E3E7F0,#262E45);
+--pri:light-dark(#2D4BE0,#6F86FF);--pri-soft:light-dark(#E8ECFF,#1E2750);--red:#E63946;--red-ink:light-dark(#C1121F,#FF7A84);--gold:#FFC23D;--gold-soft:light-dark(#FFF4D6,#3A3118);--ok:light-dark(#11895A,#4DD69B);--ok-soft:light-dark(#E2F7EE,#143327);--bad-soft:light-dark(#FDE7E9,#3A1A1E)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.1;margin:0;font-weight:700}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--pri);outline-offset:3px}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1200px;margin:0 auto;padding:12px max(4vw,16px);display:flex;align-items:center;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font:700 18px Unbounded,sans-serif;color:var(--ink);text-decoration:none;flex:none}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--pri);color:#fff;display:grid;place-items:center;font:700 20px Unbounded,sans-serif;position:relative}
+.mark::after{content:"";position:absolute;top:-3px;right:-3px;width:11px;height:11px;border-radius:50%;background:var(--red);border:2px solid var(--bg)}
+.nav{display:flex;gap:4px;overflow-x:auto;margin-inline:auto}
+.nav a{flex:none;padding:9px 16px;border-radius:99px;color:var(--mute);text-decoration:none;font-weight:700;font-size:15px}
+.nav a.on{background:var(--pri-soft);color:var(--pri)}
+.chips{display:flex;gap:8px;flex:none}
+.chip{display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:99px;font-weight:800;font-size:14px;background:var(--card);border:1px solid var(--line)}
+.chip svg{width:18px;height:18px}
+@media(max-width:860px){.nav{display:none}.top .in{justify-content:space-between}}
+</style>
+<header class="top"><div class="in">
+  <a class="logo" href="#"><span class="mark">Я</span>Học tiếng Nga</a>
+  <nav class="nav"><a class="on" href="#">Hôm nay</a><a href="#">Lộ trình</a><a href="#">Ôn tập</a><a href="#">Trò chơi</a><a href="#">Từ điển</a></nav>
+  <div class="chips">
+    <span class="chip" title="Chuỗi ngày học"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z" fill="#FF8A1F"/><path d="M12 13c1 1.5 2 2.3 2 3.8a2 2 0 0 1-4 0c0-1.2.8-2 2-3.8z" fill="#FFC23D"/></svg>12</span>
+    <span class="chip" title="Điểm kinh nghiệm"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#FFC23D"/></svg>1 240</span>
+  </div>
+</div></header>
+
+<style>
+.wrap{max-width:1200px;margin:0 auto;padding:28px max(4vw,16px) 40px}
+.hello{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.hello h1{font-size:clamp(26px,3.4vw,38px)}.hello p{margin:6px 0 0;color:var(--mute)}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:20px}
+@media(max-width:960px){.grid{grid-template-columns:minmax(0,1fr)}}
+.col{display:grid;gap:20px;align-content:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 1px 2px rgba(17,23,38,.04),0 8px 24px -12px rgba(17,23,38,.12)}
+.card h3{font-size:17px;margin-bottom:12px}
+.hero{background:var(--pri);color:#fff;border:0;padding:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:320px}
+@media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.hero svg.art{height:170px}}
+.hero .txt{padding:28px;display:flex;flex-direction:column;gap:12px}
+.tag{align-self:flex-start;background:rgba(255,255,255,.16);padding:5px 12px;border-radius:99px;font-size:13px;font-weight:700}
+.hero h2{font-size:clamp(28px,3.6vw,40px)}.hero .vi{font-size:18px;opacity:.9;margin-top:-4px}
+.steps{display:flex;gap:6px;margin-top:auto}.steps i{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.25)}.steps i.d{background:var(--gold)}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:16px;border:0;background:#fff;color:#1B2B8F;font-weight:800;font-size:17px;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.go:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.hero svg.art{width:100%;height:100%;display:block}
+</style>
+<main class="wrap">
+  <div class="hello"><div><h1>Chào buổi chiều, Thuận</h1><p>Còn 8 phút nữa là đạt mục tiêu hôm nay.</p></div><span class="note">Dữ liệu mẫu để minh hoạ giao diện</span></div>
+  <div class="grid">
+   <div class="col">
+    <section class="card hero" aria-label="Bài tiếp theo">
+      <div class="txt">
+        <span class="tag">A1 · Unit 3 · Bài 2/5</span>
+        <h2>Моя́ семья́</h2><div class="vi">Gia đình tôi: đại từ sở hữu và giống của danh từ</div>
+        <div class="steps" aria-label="Đã xong 2 trên 5 phần"><i class="d"></i><i class="d"></i><i></i><i></i><i></i></div>
+        <div><button class="go">Học tiếp <svg width="20" height="20" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      </div>
+      <svg class="art" viewBox="0 0 400 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D5BF0"/><stop offset="1" stop-color="#7A8CFF"/></linearGradient>
+        <linearGradient id="dome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A64"/><stop offset="1" stop-color="#C1121F"/></linearGradient>
+        <linearGradient id="dome2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD873"/><stop offset="1" stop-color="#F2A900"/></linearGradient></defs>
+        <rect width="400" height="320" fill="url(#sky)"/>
+        <circle cx="320" cy="70" r="34" fill="#FFE59A" opacity=".9"/>
+        <path d="M0 250 Q100 225 200 245 T400 235 V320 H0z" fill="#5670F5" opacity=".6"/>
+        <g fill="#E9EDFF"><rect x="60" y="170" width="70" height="110"/><rect x="150" y="140" width="96" height="140"/><rect x="262" y="180" width="64" height="100"/></g>
+        <g fill="#C9D1FF"><rect x="60" y="170" width="18" height="110"/><rect x="150" y="140" width="22" height="140"/><rect x="262" y="180" width="16" height="100"/></g>
+        <g fill="#2D4BE0" opacity=".55"><rect x="90" y="200" width="12" height="20" rx="6"/><rect x="185" y="175" width="12" height="22" rx="6"/><rect x="210" y="175" width="12" height="22" rx="6"/><rect x="185" y="215" width="12" height="22" rx="6"/><rect x="210" y="215" width="12" height="22" rx="6"/><rect x="290" y="210" width="12" height="20" rx="6"/></g>
+        <path d="M95 170 C60 150 72 118 95 100 C118 118 130 150 95 170z" fill="url(#dome)"/>
+        <path d="M198 140 C150 112 166 66 198 40 C230 66 246 112 198 140z" fill="url(#dome2)"/>
+        <path d="M294 180 C266 162 274 136 294 120 C314 136 322 162 294 180z" fill="url(#dome)"/>
+        <g stroke="#FFE59A" stroke-width="3" stroke-linecap="round"><path d="M95 100V84M88 90h14M198 40V18M190 26h16M294 120V104M287 110h14"/></g>
+        <path d="M0 280 H400 V320 H0z" fill="#1F36B8"/>
+      </svg>
+    </section>
+
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:620px){.duo{grid-template-columns:minmax(0,1fr)}}
+.goal{display:flex;align-items:center;gap:18px}
+.ring{--p:60;width:96px;height:96px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--ok-soft) 0)}
+.ring b{width:74px;height:74px;border-radius:50%;background:var(--card);display:grid;place-items:center;font:700 18px Unbounded,sans-serif}
+.goal p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.week{display:flex;gap:6px;margin-top:14px}.week span{flex:1;text-align:center;font-size:12px;color:var(--mute);font-weight:700}
+.week span i{display:block;height:30px;border-radius:9px;background:var(--bg);margin-bottom:4px;border:1px solid var(--line)}
+.week span.d i{background:var(--gold);border-color:var(--gold)}.week span.t i{background:var(--pri-soft);border:2px dashed var(--pri)}
+.rev{display:flex;justify-content:space-between;align-items:center;gap:12px}.big{font:700 40px/1 Unbounded,sans-serif;color:var(--pri)}
+.btn{min-height:44px;padding:0 18px;white-space:nowrap;flex:none;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:800}
+.btn.p{background:var(--pri);border-color:var(--pri);color:#fff}
+.mini{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.mini span{font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--bg)}
+</style>
+    <div class="duo">
+      <section class="card"><h3>Mục tiêu hôm nay</h3>
+        <div class="goal"><div class="ring" style="--p:60"><b>12′</b></div><div><strong>12 / 20 phút</strong><p>Thêm 1 bài ôn là đạt.</p></div></div>
+        <div class="week" aria-label="Tuần này"><span class="d"><i></i>T2</span><span class="d"><i></i>T3</span><span class="d"><i></i>T4</span><span class="t"><i></i>T5</span><span><i></i>T6</span><span><i></i>T7</span><span><i></i>CN</span></div>
+      </section>
+      <section class="card"><h3>Ôn tập đến hạn</h3>
+        <div class="rev"><div><div class="big">24</div><div class="note">thẻ cần ôn · khoảng 6 phút</div></div><button class="btn p">Ôn ngay</button></div>
+        <div class="mini"><span>Từ vựng 18</span><span>Ngữ pháp 4</span><span>Lỗi sai 2</span></div>
+      </section>
+    </div>
+   </div>
+
+<style>
+.path{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.path li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;position:relative}
+.path li:not(:last-child)::before{content:"";position:absolute;left:21px;top:46px;bottom:-12px;width:3px;background:var(--line);border-radius:2px}
+.path li.d:not(:last-child)::before{background:var(--ok)}
+.dot{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font:700 14px Unbounded,sans-serif;background:var(--bg);color:var(--mute);border:1px solid var(--line);position:relative;z-index:1}
+.path .d .dot{background:var(--ok);color:#fff;border-color:var(--ok)}.path .n .dot{background:var(--pri);color:#fff;border-color:var(--pri);box-shadow:0 0 0 5px var(--pri-soft)}
+.path b{display:block}.path small{color:var(--mute)}.pct{font-weight:800;font-size:14px;color:var(--mute)}
+.plan{margin-top:14px;padding:12px 14px;border-radius:16px;background:var(--gold-soft);font-size:14px}
+.wod .ru{font:700 34px/1.1 Unbounded,sans-serif;color:var(--pri)}.wod .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.say{width:48px;height:48px;border-radius:50%;border:0;background:var(--pri-soft);color:var(--pri);display:grid;place-items:center}
+.wod p{margin:8px 0 0}.wod .ex{margin-top:12px;padding:12px;border-radius:14px;background:var(--bg);font-size:15px}
+</style>
+   <div class="col">
+    <section class="card"><h3>Lộ trình của bạn</h3>
+      <ol class="path">
+        <li class="d"><span class="dot">A0</span><span><b>Nhập môn ngữ âm</b><small>Hoàn thành 2/12</small></span><span class="pct">100%</span></li>
+        <li class="n"><span class="dot">A1</span><span><b>Sơ cấp · Элементарный</b><small>Unit 3/18 · dự kiến xong 28/2</small></span><span class="pct" style="color:var(--pri)">16%</span></li>
+        <li><span class="dot">A2</span><span><b>Cơ bản · Базовый</b><small>Dự kiến tháng 6</small></span><span class="pct">—</span></li>
+        <li><span class="dot">B1</span><span><b>ТРКИ-1</b><small>Mục tiêu: 12/2027</small></span><span class="pct">—</span></li>
+      </ol>
+      <div class="plan"><strong>Đang đúng tiến độ.</strong> 20 phút × 5 ngày/tuần, mục tiêu B1 trong 12 tháng.</div>
+    </section>
+    <section class="card wod"><h3>Từ của ngày</h3>
+      <div class="row"><span class="ru">пра́здник</span><button class="say" aria-label="Nghe"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button></div>
+      <p><strong>ngày lễ</strong> · danh từ giống đực · số nhiều: пра́здники</p>
+      <div class="ex">С пра́здником! — Chúc mừng ngày lễ!</div>
+    </section>
+   </div>
+  </div>
+</main>
+
+<style>
+.screens{background:var(--card);border-top:1px solid var(--line)}
+.screens .in{max-width:1200px;margin:0 auto;padding:40px max(4vw,16px)}
+.screens h2{font-size:clamp(22px,2.6vw,30px)}.screens .lead{color:var(--mute);margin:8px 0 24px;max-width:70ch}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;justify-items:center}
+.phone{width:100%;max-width:340px;border-radius:40px;border:10px solid #111726;background:var(--bg);overflow:hidden;box-shadow:0 30px 60px -30px rgba(17,23,38,.45)}
+.phone .scr{height:640px;display:flex;flex-direction:column;padding:18px 16px 16px;gap:14px;position:relative}
+.phone figcaption{text-align:center;font-weight:700;margin-top:12px}
+.bar{display:flex;align-items:center;gap:10px}.bar .x{width:36px;height:36px;border-radius:12px;border:0;background:var(--card);color:var(--mute);font-size:18px}
+.prog{flex:1;height:12px;border-radius:6px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;width:55%;background:var(--ok);border-radius:6px}
+.hearts{font-weight:800;color:var(--red-ink);font-size:14px}
+.ask{font-size:14px;font-weight:700;color:var(--mute)}
+.q{font:700 22px/1.3 Unbounded,sans-serif}
+.sent{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;font-size:20px;font-weight:700;line-height:1.7}
+.w{border-bottom:2px dotted var(--pri);cursor:pointer}.gap{display:inline-block;min-width:84px;border-bottom:3px solid var(--pri);text-align:center;color:var(--pri)}
+.opts{display:grid;gap:10px}
+.opt{min-height:54px;border-radius:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;font-weight:700;text-align:start;padding:0 16px;display:flex;align-items:center;gap:12px;box-shadow:0 3px 0 var(--line)}
+.opt kbd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font:700 13px Manrope;color:var(--mute)}
+.opt.sel{border-color:var(--pri);background:var(--pri-soft);box-shadow:0 3px 0 var(--pri)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft);box-shadow:0 3px 0 var(--ok)}
+.foot{margin-top:auto}.cta{width:100%;min-height:54px;border-radius:16px;border:0;background:var(--pri);color:#fff;font-weight:800;font-size:17px;box-shadow:0 4px 0 #1B2B8F}
+.cta.g{background:var(--ok);box-shadow:0 4px 0 #0A5E3D}
+.sheet{position:absolute;left:0;right:0;bottom:0;padding:18px 16px 16px;border-radius:24px 24px 0 0;background:var(--ok-soft);display:grid;gap:10px}
+.sheet h4{margin:0;font:700 18px Unbounded,sans-serif;color:var(--ok);display:flex;align-items:center;gap:8px}
+.sheet p{margin:0;font-size:15px}
+.pop{position:absolute;top:186px;left:28px;right:28px;background:var(--ink);color:var(--bg);border-radius:18px;padding:14px 16px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.pop .ru{font:700 22px Unbounded,sans-serif}.pop .meta{font-size:13px;opacity:.75}.pop .acts{display:flex;gap:8px;margin-top:10px}
+.pop .acts span{font-size:13px;font-weight:800;padding:6px 10px;border-radius:10px;background:color-mix(in srgb,var(--bg) 18%,transparent)}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.seg span{min-height:46px;border-radius:14px;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;font-weight:800}
+.seg span.on{border-color:var(--pri);background:var(--pri-soft);color:var(--pri)}
+.lv{display:flex;align-items:center;gap:10px;font:700 18px Unbounded,sans-serif}.lv span{padding:10px 14px;border-radius:14px;background:var(--card);border:2px solid var(--line)}.lv span.on{border-color:var(--pri);color:var(--pri)}
+.feas{border-radius:16px;padding:14px;background:var(--gold-soft);font-size:14px}
+.lbl{font-weight:800;font-size:14px;margin-bottom:-6px}
+</style>
+<section class="screens"><div class="in">
+  <h2>Màn hình điện thoại</h2>
+  <p class="lead">Trên điện thoại, thanh điều hướng chuyển xuống đáy màn hình. Bài tập chiếm toàn màn hình, chỉ có một nút chính ở dưới cùng, trong tầm ngón cái.</p>
+  <div class="phones">
+    <figure style="margin:0;width:100%;max-width:340px"><div class="phone"><div class="scr">
+      <div class="bar"><button class="x" aria-label="Thoát">✕</button><div class="prog"><i></i></div><span class="hearts">♥ 5</span></div>
+      <div class="ask">Chọn từ đúng</div><div class="q">Điền đại từ sở hữu</div>
+      <div class="sent"><span class="w">Э́то</span> <span class="gap">моя́</span> <span class="w">сестра́</span>. <span class="w">Её</span> <span class="w">зову́т</span> <span class="w">А́нна</span>.</div>
+      <div class="opts"><div class="opt"><kbd>1</kbd>мой</div><div class="opt sel"><kbd>2</kbd>моя́</div><div class="opt"><kbd>3</kbd>моё</div></div>
+      <div class="foot"><button class="cta">Kiểm tra</button></div>
+    </div></div><figcaption>Bài tập điền từ</figcaption></figure>
+
+    <figure style="margin:0;width:100%;max-width:340px"><div class="phone"><div class="scr">
+      <div class="bar"><button class="x" aria-label="Thoát">✕</button><div class="prog"><i style="width:62%"></i></div><span class="hearts">♥ 5</span></div>
+      <div class="ask">Chọn từ đúng</div><div class="q">Điền đại từ sở hữu</div>
+      <div class="sent"><span class="w">Э́то</span> <span class="gap">моя́</span> <span class="w">сестра́</span>. <span class="w">Её</span> <span class="w">зову́т</span> <span class="w">А́нна</span>.</div>
+      <div class="opts"><div class="opt"><kbd>1</kbd>мой</div><div class="opt ok"><kbd>2</kbd>моя́</div><div class="opt"><kbd>3</kbd>моё</div></div>
+      <div class="pop"><div class="ru">сестра́</div><div class="meta">danh từ · giống cái · số nhiều: сёстры</div><div>chị gái, em gái</div><div class="acts"><span>Nghe</span><span>+ Ôn tập</span></div></div>
+      <div class="sheet"><h4>✓ Chính xác!</h4><p>сестра́ tận cùng bằng -а nên là giống cái, đi với <strong>моя́</strong>.</p><button class="cta g">Tiếp tục</button></div>
+    </div></div><figcaption>Phản hồi đúng và thẻ tra từ</figcaption></figure>
+
+    <figure style="margin:0;width:100%;max-width:340px"><div class="phone"><div class="scr">
+      <div class="bar"><button class="x" aria-label="Quay lại">←</button><div class="prog"><i style="width:75%;background:var(--pri)"></i></div></div>
+      <div class="q">Đặt mục tiêu của bạn</div>
+      <div class="lbl">Từ cấp → đến cấp</div>
+      <div class="lv"><span>A1</span>→<span class="on">B1</span></div>
+      <div class="lbl">Trong bao lâu?</div>
+      <div class="seg"><span>3 tháng</span><span>6 tháng</span><span class="on">12 tháng</span></div>
+      <div class="lbl">Mỗi ngày học</div>
+      <div class="seg"><span>10′</span><span class="on">20′</span><span>45′</span></div>
+      <div class="feas"><strong>Khả thi.</strong> Cần khoảng 330 giờ, bạn có khoảng 340 giờ với 20 phút × 5 ngày/tuần. Dự kiến đạt B1 vào 12/2027.</div>
+      <div class="foot"><button class="cta">Tạo lộ trình</button></div>
+    </div></div><figcaption>Đặt mục tiêu sau bài test xếp lớp</figcaption></figure>
+  </div>
+  <p class="note" style="margin-top:20px">Mọi số liệu, tên và lộ trình trên trang là dữ liệu mẫu để minh hoạ thiết kế.</p>
+</div></section>
+</body>
+</html>
