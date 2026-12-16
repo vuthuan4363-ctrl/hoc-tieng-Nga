@@ -38,7 +38,11 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
       ngày, đánh giá tuần dồn ≤ 25%, tạm nghỉ, sinh lại); `placement.ts` (Bayes thích ứng, theo kỹ năng, độ tin cậy,
       lời giải thích). 38 unit test mới. Thiết kế: `docs/PLANNER.md`.
 - [ ] E. Onboarding, test xếp lớp, đặt mục tiêu, trang Lộ trình, «Hôm nay học gì».
-- [ ] G. Ngân hàng câu hỏi xếp lớp A0–A2.
+- [x] **G. Ngân hàng câu hỏi xếp lớp** — `content/placement/{a0,a1,a2}.json`: 120 câu tự soạn (mỗi cấp 40 câu,
+  10 câu mỗi kỹ năng từ vựng/ngữ pháp/đọc/nghe), schema `placementFileSchema`, validate (số câu, đúng 1 đáp án,
+  câu nghe có audio, câu đọc có đoạn văn, id, trùng lặp, trọng âm, từ điển, cấp độ), build ra
+  `public/data/common/placement.json`, audio câu nghe ở `public/audio/common`. Thêm 43 từ A1 và 32 từ A2 vào
+  `content/lexicon` (sẽ chuyển vào Unit khi soạn A1/A2). Unit test chạy engine với ngân hàng thật.
 - [ ] I. 3 trò chơi.
 - [x] **6 Unit A0 + audio** — `content/a0/01…06`: Алфави́т; Сыр, мир, мёд (nguyên âm cứng/mềm, ы/и);
   Хлеб и друг (hữu thanh/vô thanh, vô thanh hoá, đồng hoá); Щи и борщ (ш ж щ ч ц, р rung, л/ль, ъ/ь);

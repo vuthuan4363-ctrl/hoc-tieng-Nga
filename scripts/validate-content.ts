@@ -15,7 +15,14 @@
  */
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { LEVELS, type Exercise, type Level } from '../content/schema';
+import {
+  LEVELS,
+  PLACEMENT_MIN_PER_LEVEL,
+  PLACEMENT_MIN_PER_SKILL,
+  PLACEMENT_SKILLS,
+  type Exercise,
+  type Level,
+} from '../content/schema';
 import { normalizeAnswer } from '../src/lib/normalize';
 import { audioKey } from '../src/lib/hash';
 import {
@@ -297,6 +304,54 @@ if (morph)
 
 /* ---------- 7. audio ---------- */
 let audioMissing = 0;
+/* ---------- 6b. ngân hàng câu hỏi xếp lớp ---------- */
+{
+  // Phải đo được tới cấp ngay trên cấp cao nhất đã có nội dung (để biết người học «vượt» nội dung).
+  const top = Math.max(...c.units.map((u) => LEVELS.indexOf(u.data.level)), 0);
+  for (const L of LEVELS.slice(0, Math.min(top + 2, LEVELS.length)))
+    if (!c.placements.some((pf) => pf.data.level === L))
+      err(
+        `content/placement/${L}.json`,
+        '',
+        `thiếu ngân hàng câu hỏi xếp lớp cấp ${L.toUpperCase()}`,
+      );
+  for (const { file, data: pf } of c.placements) {
+    checkRussian(pf.data, file, pf.level);
+    if (pf.questions.length < PLACEMENT_MIN_PER_LEVEL)
+      err(
+        file,
+        'questions',
+        `cần ít nhất ${PLACEMENT_MIN_PER_LEVEL} câu, mới có ${pf.questions.length}`,
+      );
+    for (const sk of PLACEMENT_SKILLS) {
+      const n = pf.questions.filter((q) => q.skill === sk).length;
+      if (n < PLACEMENT_MIN_PER_SKILL)
+        err(
+          file,
+          'questions',
+          `kỹ năng ${sk}: cần ít nhất ${PLACEMENT_MIN_PER_SKILL} câu, mới có ${n}`,
+        );
+    }
+    const seenPrompt = new Map<string, string>();
+    pf.questions.forEach((q, i) => {
+      const path = `questions[${i}]`;
+      claim(q.id, file, path);
+      if (!q.id.startsWith(`pl.${pf.level}.`))
+        err(file, path, `id phải bắt đầu bằng «pl.${pf.level}.»`);
+      const nOk = q.options.filter((o) => o.correct).length;
+      if (nOk !== 1) err(file, path, `cần đúng 1 đáp án đúng, đang có ${nOk}`);
+      const texts = q.options.map((o) => normalizeAnswer(o.text));
+      if (new Set(texts).size !== texts.length) err(file, path, 'có hai lựa chọn trùng nhau');
+      if (q.skill === 'listening' && !q.audio) err(file, path, 'câu nghe phải có audio');
+      if (q.skill !== 'listening' && q.audio) err(file, path, 'chỉ câu nghe mới có audio');
+      if (q.skill === 'reading' && !q.text) err(file, path, 'câu đọc hiểu phải có đoạn văn (text)');
+      const key = `${q.prompt}|${q.text ?? ''}|${q.audio?.ru ?? ''}`;
+      if (seenPrompt.has(key)) err(file, path, `trùng câu hỏi với ${seenPrompt.get(key)}`);
+      seenPrompt.set(key, path);
+    });
+  }
+}
+
 const audioItems = collectAudio(c);
 for (const a of audioItems) {
   const f = join(ROOT, 'public', 'audio', a.bucket, `${audioKey(a.voice, a.text)}.mp3`);
@@ -328,6 +383,7 @@ function checkReview(obj: unknown, file: string, path = '') {
 for (const u of c.units) checkReview(u.data, u.file);
 for (const l of c.lexicons) checkReview(l.data, l.file);
 for (const r of c.references) checkReview(r.data, r.file);
+for (const pf of c.placements) checkReview(pf.data, pf.file);
 if (c.demo) checkReview(c.demo.data, c.demo.file);
 
 /* ---------- Báo cáo ---------- */

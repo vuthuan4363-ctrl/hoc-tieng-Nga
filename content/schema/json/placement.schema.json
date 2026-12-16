@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "a0",
+        "a1",
+        "a2",
+        "b1",
+        "b2",
+        "c1",
+        "c2"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "questions": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/__schema0"
+      }
+    }
+  },
+  "required": [
+    "level",
+    "description",
+    "questions"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "__schema0": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "skill": {
+          "type": "string",
+          "enum": [
+            "vocab",
+            "grammar",
+            "reading",
+            "listening"
+          ]
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "audio": {
+          "type": "object",
+          "properties": {
+            "ru": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "voice": {
+              "type": "string",
+              "enum": [
+                "denis",
+                "dmitri"
+              ]
+            }
+          },
+          "required": [
+            "ru"
+          ],
+          "additionalProperties": false
+        },
+        "options": {
+          "minItems": 3,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema2"
+          }
+        },
+        "explain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed": {
+          "type": "boolean"
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewNote": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "skill",
+        "prompt",
+        "options",
+        "explain",
+        "reviewed",
+        "reviewer"
+      ],
+      "additionalProperties": false
+    },
+    "__schema1": {
+      "type": "string",
+      "minLength": 1
+    },
+    "__schema2": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "correct": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "text",
+        "correct"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

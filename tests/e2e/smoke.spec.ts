@@ -52,7 +52,10 @@ for (const unit of ORDER.slice(1)) {
   test(`Unit ${unit}: các phần chính mở được, không lỗi a11y nghiêm trọng`, async ({ page }) => {
     await gotoApp(page, '/');
     const before = ORDER.slice(0, ORDER.indexOf(unit));
-    await markUnitsPassed(page, before.map((id) => ({ id, level: id.slice(0, 2) })));
+    await markUnitsPassed(
+      page,
+      before.map((id) => ({ id, level: id.slice(0, 2) })),
+    );
     for (const part of ['vocab', 'dialogue', 'grammar', 'practice', 'summary']) {
       await gotoApp(page, `/unit/${unit}/${part}`);
       await expect(page.locator('main h2').first()).toBeVisible();

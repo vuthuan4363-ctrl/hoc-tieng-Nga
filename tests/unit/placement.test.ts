@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { LEVELS, type Level } from '../../content/schema';
 import type { PlacementQuestionRef, PlacementSession } from '../../src/lib/planner/planner';
 import {
@@ -129,5 +131,53 @@ describe('bài test xếp lớp thích ứng', () => {
     const r = skippedPlacement('a0', 5);
     expect(r.skipped).toBe(true);
     expect(explainPlacement(r)).toMatch(/tự chọn bắt đầu ở cấp A0/);
+  });
+});
+
+describe('ngân hàng câu hỏi thật (content/placement)', () => {
+  const real: PlacementQuestionRef[] = (['a0', 'a1', 'a2'] as Level[]).flatMap((level) => {
+    const file = JSON.parse(
+      readFileSync(join(__dirname, `../../content/placement/${level}.json`), 'utf8'),
+    ) as { level: Level; questions: { id: string; skill: PlacementSkill }[] };
+    return file.questions.map((q) => ({ id: q.id, level: file.level, skill: q.skill }));
+  });
+
+  it('đủ câu cho mỗi cấp và mỗi kỹ năng, id không trùng', () => {
+    expect(new Set(real.map((q) => q.id)).size).toBe(real.length);
+    for (const level of ['a0', 'a1', 'a2'] as Level[]) {
+      expect(real.filter((q) => q.level === level).length).toBeGreaterThanOrEqual(40);
+      for (const skill of SKILLS)
+        expect(
+          real.filter((q) => q.level === level && q.skill === skill).length,
+        ).toBeGreaterThanOrEqual(8);
+    }
+  });
+
+  it('một phiên test với ngân hàng thật kết thúc trong giới hạn và không lặp câu', () => {
+    const engine = createPlacementEngine();
+    const session: PlacementSession = {
+      startedAt: 0,
+      timeLimitSec: DEFAULT_TIME_LIMIT_SEC,
+      answers: [],
+      asked: [],
+    };
+    let now = 0;
+    for (;;) {
+      const q = engine.nextQuestion(session, real, now);
+      if (!q) break;
+      expect(session.asked).not.toContain(q.id);
+      const correct = q.level !== 'a2';
+      now += 15_000;
+      session.answers.push({
+        questionId: q.id,
+        level: q.level,
+        skill: q.skill,
+        correct,
+        seconds: 15,
+      });
+      session.asked.push(q.id);
+    }
+    expect(session.answers.length).toBeLessThanOrEqual(MAX_QUESTIONS);
+    expect(engine.estimate(session, now).overall.level).toBe('a1');
   });
 });

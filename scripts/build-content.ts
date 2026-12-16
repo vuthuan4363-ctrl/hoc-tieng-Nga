@@ -19,11 +19,13 @@ import {
   type DictEntry,
   type Level,
   type MorphTable,
+  type PlacementItem,
   type ReviewItem,
 } from '../content/schema';
 import { stripVietnamese } from '../src/lib/normalize';
 import { lookupKey, tokenize } from '../src/lib/russian';
 import {
+  DEFAULT_VOICE,
   NON_TEXT_KEYS,
   ROOT,
   dictionaryItems,
@@ -72,6 +74,7 @@ const levelTokens = (L: Level) => {
 for (const u of c.units) tokensOf(u.data, levelTokens(u.data.level));
 for (const l of c.lexicons) tokensOf(l.data, levelTokens(l.data.level));
 for (const r of c.references) tokensOf(r.data, levelTokens(r.data.level));
+for (const pf of c.placements) tokensOf(pf.data, levelTokens(pf.data.level));
 if (c.demo) tokensOf(c.demo.data, levelTokens('a1'));
 
 // Mọi dạng đã gặp của từng mục từ điển (để tìm theo dạng biến đổi).
@@ -165,6 +168,21 @@ for (const info of c.levels) {
 
 if (c.demo) write('common/demo.json', c.demo.data);
 
+// Ngân hàng câu hỏi xếp lớp: một file chung, chỉ giữ trường cần cho người học.
+const placement: PlacementItem[] = c.placements.flatMap(({ data: pf }) =>
+  pf.questions.map((q) => ({
+    id: q.id,
+    level: pf.level,
+    skill: q.skill,
+    prompt: q.prompt,
+    ...(q.text ? { text: q.text } : {}),
+    ...(q.audio ? { audio: { ru: q.audio.ru, voice: q.audio.voice ?? DEFAULT_VOICE } } : {}),
+    options: q.options,
+    explain: q.explain,
+  })),
+);
+if (placement.length) write('common/placement.json', placement);
+
 // Danh sách duyệt nội dung.
 const review: ReviewItem[] = [];
 const R = (
@@ -205,6 +223,10 @@ for (const { file, data: l } of c.lexicons)
 for (const { file, data: r } of c.references)
   r.sections.forEach((s, i) =>
     R({ id: `ref.${s.id}`, file, path: `sections[${i}]`, kind: 'Bảng tra', title: s.title }, s),
+  );
+for (const { file, data: pf } of c.placements)
+  pf.questions.forEach((q, i) =>
+    R({ id: q.id, file, path: `questions[${i}]`, kind: 'Test xếp lớp', title: q.prompt }, q),
   );
 if (c.demo)
   c.demo.data.exercises.forEach((ex, i) =>

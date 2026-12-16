@@ -582,6 +582,55 @@ export const levelHoursSchema = z
 export type LevelHours = z.infer<typeof levelHoursSchema>;
 
 /* ------------------------------------------------------------------ */
+/* content/placement/<level>.json — ngân hàng câu hỏi test xếp lớp      */
+/* ------------------------------------------------------------------ */
+
+export const PLACEMENT_SKILLS = ['vocab', 'grammar', 'reading', 'listening'] as const;
+/** Số câu tối thiểu mỗi cấp và mỗi kỹ năng trong một cấp (CLAUDE.md mục 15.1). */
+export const PLACEMENT_MIN_PER_LEVEL = 40;
+export const PLACEMENT_MIN_PER_SKILL = 8;
+
+export const placementQuestionSchema = z
+  .object({
+    id,
+    skill: z.enum(PLACEMENT_SKILLS),
+    /** Câu hỏi hoặc yêu cầu (tiếng Việt, có thể kèm từ Nga). Dùng ___ cho chỗ trống. */
+    prompt: z.string().min(1),
+    /** Đoạn văn tiếng Nga cho câu đọc hiểu. */
+    text: ru.optional(),
+    /** Câu nghe: văn bản được đọc (có audio sinh sẵn). Văn bản KHÔNG hiện cho người học. */
+    audio: z.object({ ru, voice: voiceSchema.optional() }).strict().optional(),
+    options: z
+      .array(z.object({ text: z.string().min(1), correct: z.boolean() }).strict())
+      .min(3)
+      .max(4),
+    /** Giải thích đáp án — hiện khi xem lại bài sau khi xong test. */
+    explain: vi,
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type PlacementQuestion = z.infer<typeof placementQuestionSchema>;
+
+export const placementFileSchema = z
+  .object({
+    $schema: z.string().optional(),
+    level: levelSchema,
+    description: z.string(),
+    questions: z.array(placementQuestionSchema).min(1),
+  })
+  .strict();
+export type PlacementFile = z.infer<typeof placementFileSchema>;
+
+/** Câu hỏi đã biên dịch (public/data/common/placement.json). */
+export type PlacementItem = Omit<
+  PlacementQuestion,
+  'reviewed' | 'reviewer' | 'reviewNote' | 'audio'
+> & {
+  level: Level;
+  audio?: { ru: string; voice: Voice };
+};
+
+/* ------------------------------------------------------------------ */
 /* Dữ liệu đã biên dịch (public/data) — dùng ở runtime                 */
 /* ------------------------------------------------------------------ */
 
