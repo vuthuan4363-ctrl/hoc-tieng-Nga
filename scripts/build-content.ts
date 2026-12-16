@@ -89,6 +89,7 @@ const catalog: Catalog = {
   version: '',
   builtAt: new Date().toISOString(),
   levels: [],
+  levelHours: c.levelHours!,
   files,
 };
 
@@ -147,6 +148,7 @@ for (const info of c.levels) {
     exam: info.exam,
     canDo: info.canDo,
     vocabTarget: info.vocabTarget,
+    unitsPlanned: info.unitsPlanned,
     units: units.map((u) => ({
       id: u.data.id,
       level: L,

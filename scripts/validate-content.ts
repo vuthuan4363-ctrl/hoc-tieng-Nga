@@ -156,8 +156,17 @@ for (const u of c.units) checkRussian(u.data, u.file, u.data.level);
 for (const l of c.lexicons) checkRussian(l.data, l.file, l.data.level);
 for (const r of c.references) checkRussian(r.data, r.file, r.data.level);
 if (c.demo) checkRussian(c.demo.data, c.demo.file, null);
-for (const L of c.levels)
+for (const L of c.levels) {
   checkRussian({ exam: L.exam, canDo: L.canDo }, 'content/config/levels.json', null, L.id);
+  const have = c.units.filter((u) => u.data.level === L.id).length;
+  if (have > L.unitsPlanned)
+    err(
+      'content/config/levels.json',
+      L.id,
+      `cấp có ${have} Unit nhưng unitsPlanned = ${L.unitsPlanned}; cập nhật số Unit dự kiến`,
+    );
+}
+if (!c.levelHours) err('content/config/level-hours.json', '', 'thiếu hoặc sai cấu hình số giờ học');
 
 /* ---------- 5. bài tập ---------- */
 function gapMarkers(text: string): number[] {

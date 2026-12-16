@@ -7,6 +7,7 @@ import { join, relative } from 'node:path';
 import type { z } from 'zod';
 import {
   demoFileSchema,
+  levelHoursSchema,
   lexiconFileSchema,
   referenceFileSchema,
   unitSchema,
@@ -14,6 +15,7 @@ import {
   type DemoFile,
   type Entry,
   type Exercise,
+  type LevelHours,
   type LexiconFile,
   type Level,
   type ReferenceFile,
@@ -44,6 +46,7 @@ export interface LevelInfo {
   canDo: string;
   vocabTarget: number;
   phase: number;
+  unitsPlanned: number;
 }
 
 export interface ContentSet {
@@ -52,6 +55,7 @@ export interface ContentSet {
   references: Loaded<ReferenceFile & { level: Level }>[];
   demo: Loaded<DemoFile> | null;
   levels: LevelInfo[];
+  levelHours: LevelHours | null;
   issues: Issue[];
 }
 
@@ -138,6 +142,11 @@ export function loadContent(): ContentSet {
       levels: LevelInfo[];
     }
   ).levels;
+  const levelHours = parseFile(
+    levelHoursSchema,
+    join(CONTENT, 'config', 'level-hours.json'),
+    issues,
+  );
   units.sort((a, b) =>
     a.data.level === b.data.level
       ? a.data.order - b.data.order
@@ -149,6 +158,7 @@ export function loadContent(): ContentSet {
     references,
     demo: demoData ? { file: rel(demoPath), data: demoData } : null,
     levels,
+    levelHours,
     issues,
   };
 }

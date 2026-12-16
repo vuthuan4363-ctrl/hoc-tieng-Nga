@@ -19,17 +19,34 @@ const catalog: Catalog = {
   version: 't',
   builtAt: '',
   files: {},
+  levelHours: {
+    version: 1,
+    estimate: true,
+    multiplier: 1,
+    sources: ['nguồn thử nghiệm cho unit test'],
+    method: 'giá trị giả lập cho unit test',
+    hours: { a0: 1, a1: 1, a2: 1, b1: 1, b2: 1, c1: 1, c2: 1 },
+  },
   levels: [
-    { id: 'a0', title: 'A0', exam: '', canDo: '', vocabTarget: 150, units: [] },
+    { id: 'a0', title: 'A0', exam: '', canDo: '', vocabTarget: 150, unitsPlanned: 0, units: [] },
     {
       id: 'a1',
       title: 'A1',
       exam: '',
       canDo: '',
       vocabTarget: 780,
+      unitsPlanned: 2,
       units: [unit('a1-02', 2), unit('a1-01', 1)],
     },
-    { id: 'a2', title: 'A2', exam: '', canDo: '', vocabTarget: 1300, units: [unit('a2-01', 1)] },
+    {
+      id: 'a2',
+      title: 'A2',
+      exam: '',
+      canDo: '',
+      vocabTarget: 1300,
+      unitsPlanned: 1,
+      units: [unit('a2-01', 1)],
+    },
   ],
 };
 const prog = (unitId: string, passed: boolean, done: UnitProgress['done'] = []): UnitProgress => ({

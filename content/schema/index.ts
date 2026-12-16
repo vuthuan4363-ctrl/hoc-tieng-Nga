@@ -558,6 +558,30 @@ export const referenceFileSchema = z
 export type ReferenceFile = z.infer<typeof referenceFileSchema>;
 
 /* ------------------------------------------------------------------ */
+/* content/config/level-hours.json — số giờ học ước tính cho mỗi cấp    */
+/* ------------------------------------------------------------------ */
+
+export const levelHoursSchema = z
+  .object({
+    version: z.number().int().positive(),
+    /** Luôn true: đây là ước tính, giao diện phải nói rõ. */
+    estimate: z.literal(true),
+    multiplier: z.number().positive(),
+    /** Nguồn công khai (chi tiết ở docs/CURRICULUM.md). */
+    sources: z.array(z.string().min(20)).min(1),
+    method: z.string().min(20),
+    /** Số giờ để đi từ cấp liền trước đến hết cấp này. */
+    hours: z.object(
+      Object.fromEntries(LEVELS.map((l) => [l, z.number().positive()])) as Record<
+        Level,
+        z.ZodNumber
+      >,
+    ),
+  })
+  .strict();
+export type LevelHours = z.infer<typeof levelHoursSchema>;
+
+/* ------------------------------------------------------------------ */
 /* Dữ liệu đã biên dịch (public/data) — dùng ở runtime                 */
 /* ------------------------------------------------------------------ */
 
@@ -579,6 +603,8 @@ export interface CatalogLevel {
   exam: string;
   canDo: string;
   vocabTarget: number;
+  /** Số Unit dự kiến của cấp (0 = chưa lên danh sách). Ít Unit hơn số này = nội dung đang bổ sung. */
+  unitsPlanned: number;
   units: CatalogUnit[];
 }
 
@@ -586,6 +612,8 @@ export interface Catalog {
   version: string;
   builtAt: string;
   levels: CatalogLevel[];
+  /** Số giờ học ước tính cho mỗi cấp (content/config/level-hours.json). */
+  levelHours: LevelHours;
   /** Danh sách file của từng cấp — dùng để tải trước cho học offline. */
   files: Partial<Record<Level, string[]>>;
 }

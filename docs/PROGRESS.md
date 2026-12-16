@@ -32,7 +32,11 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
       các phần, số thứ tự phần. Danh sách Unit có biểu tượng trạng thái (xong/đang học/khoá). Cài đặt thêm «Tên
       hiển thị» (chỉ lưu trên máy). Kiểu chung của mọi trang (tiêu đề, thẻ thống kê, danh sách, ô chọn, ô nhập) dùng
       token mới. Catalog có thêm `topics` để chọn minh hoạ. Test tương phản: 65 cặp.
-- [ ] D. Planner + PlacementEngine thuần, unit test.
+- [x] **D. Planner + test xếp lớp (thuần)** — `content/config/level-hours.json` (ước tính từ Cambridge GLH, ТРКИ
+      Элементарный, FSI × hệ số 1,5; schema + validate; nhúng vào catalog), `unitsPlanned` trong `levels.json`;
+      `src/lib/planner/engine.ts` (khả thi + 3 phương án đã kiểm chứng, sinh lộ trình rải đều tới hạn, buổi học hằng
+      ngày, đánh giá tuần dồn ≤ 25%, tạm nghỉ, sinh lại); `placement.ts` (Bayes thích ứng, theo kỹ năng, độ tin cậy,
+      lời giải thích). 38 unit test mới. Thiết kế: `docs/PLANNER.md`.
 - [ ] E. Onboarding, test xếp lớp, đặt mục tiêu, trang Lộ trình, «Hôm nay học gì».
 - [ ] G. Ngân hàng câu hỏi xếp lớp A0–A2.
 - [ ] I. 3 trò chơi.
