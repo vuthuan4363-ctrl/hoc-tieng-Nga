@@ -46,3 +46,7 @@ Mỗi mục: quyết định — lý do — hệ quả.
 18. **Kiểm thử**: Vitest cho logic; Playwright trên bản build thật ở 375px và 1280px, mọi test đều chặn request ra
     ngoài origin và bắt lỗi JS; axe-core (fail với serious/critical); test offline với service worker thật;
     Lighthouse (`npm run lighthouse`) ≥ 90 cả bốn mục trên khổ điện thoại.
+19. **Trò chơi (Giai đoạn 2a)**: «Ghép cặp có tính giờ» dùng **đồng hồ bấm giờ đếm lên** và kỷ lục cá nhân thay
+    vì đếm ngược, để vừa có yếu tố tốc độ vừa giữ quy tắc «không đếm ngược gây áp lực» (mục 7). Từ chỉ lấy từ các
+    Unit đã xong phần Từ mới hoặc đã qua; từ sai được lưu (`game-weak:<trò>`) và xuất hiện trước ở lượt sau.
+    Săn trọng âm bỏ các từ có ё (ё luôn mang trọng âm nên không cần đoán). Mỗi câu đúng 2 XP, xong lượt +5 XP.

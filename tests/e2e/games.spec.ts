@@ -1,0 +1,85 @@
+import { expect, expectNoSeriousA11y, gotoApp, markUnitsPassed, test } from './fixtures';
+
+test('chưa học bài nào: trò chơi hướng dẫn đi học trước', async ({ page }) => {
+  await gotoApp(page, '/games');
+  await expect(page.getByText('Chưa có từ để chơi')).toBeVisible();
+});
+
+test.describe('ba trò chơi với từ đã học', () => {
+  test.beforeEach(async ({ page }) => {
+    await gotoApp(page, '/');
+    await markUnitsPassed(page, [
+      { id: 'a0-01', level: 'a0' },
+      { id: 'a0-02', level: 'a0' },
+      { id: 'a0-03', level: 'a0' },
+    ]);
+    await gotoApp(page, '/games');
+    await expect(page.getByText(/Đang dùng \d+ từ/)).toBeVisible();
+  });
+
+  test('trang trò chơi không lỗi a11y', async ({ page }) => {
+    await expectNoSeriousA11y(page, 'games');
+  });
+
+  test('Ghép cặp: ghép hết các vòng, có kỷ lục', async ({ page }) => {
+    await page.getByRole('link', { name: 'Chơi Ghép cặp' }).click();
+    const dlg = page.getByRole('dialog');
+    await expect(dlg.getByText(/vòng 1\//)).toBeVisible();
+    await expectNoSeriousA11y(page, 'match');
+    for (let guard = 0; guard < 40; guard++) {
+      if (await dlg.getByRole('heading', { name: /Kỷ lục mới|Rất tốt|Xong một lượt/ }).isVisible())
+        break;
+      const ru = dlg
+        .getByRole('list', { name: 'Từ tiếng Nga' })
+        .getByRole('button', { disabled: false });
+      const vi = dlg
+        .getByRole('list', { name: 'Nghĩa tiếng Việt' })
+        .getByRole('button', { disabled: false });
+      // Hết từ để ghép: lượt đã xong, chờ màn kết quả.
+      if ((await ru.count()) === 0) break;
+      const n = await vi.count();
+      await ru.first().click();
+      // Thử lần lượt các nghĩa cho tới khi ghép đúng (lần đầu có thể sai — kiểm tra luôn đường sai).
+      const before = await ru.count();
+      for (let j = 0; j < n; j++) {
+        await vi.nth(j).click();
+        if ((await ru.count()) < before) break;
+        await ru.first().click();
+      }
+    }
+    await expect(dlg.getByRole('heading', { name: 'Kỷ lục mới!' })).toBeVisible();
+    await expect(dlg.getByText(/thời gian \d+:\d\d/)).toBeVisible();
+    await expectNoSeriousA11y(page, 'match-result');
+    await dlg.getByRole('button', { name: 'Xong' }).click();
+    await expect(page.getByText(/Kỷ lục: \d+% · \d+:\d\d/)).toBeVisible();
+  });
+
+  test('Nghe và gõ: gõ đáp án, có phản hồi', async ({ page }) => {
+    await page.getByRole('link', { name: 'Chơi Nghe và gõ' }).click();
+    const dlg = page.getByRole('dialog');
+    await expect(dlg.getByText(/Bắt đầu bằng/)).toBeVisible();
+    await expectNoSeriousA11y(page, 'listen');
+    for (let i = 0; i < 6; i++) {
+      await dlg.getByLabel('Bạn nghe thấy gì?').fill('кот');
+      await dlg.getByRole('button', { name: 'Kiểm tra' }).click();
+      await dlg.getByRole('button', { name: /Tiếp tục|Xem kết quả/ }).click();
+    }
+    await expect(dlg.getByText(/Đúng \d+\/6/)).toBeVisible();
+    await dlg.getByRole('button', { name: 'Thêm các từ này vào ôn tập' }).click();
+    await expect(dlg.getByRole('button', { name: 'Đã thêm vào ôn tập' })).toBeDisabled();
+  });
+
+  test('Săn trọng âm: bấm nguyên âm, mức khó', async ({ page }) => {
+    await page.getByRole('radio', { name: 'Vừa' }).click();
+    await page.getByRole('link', { name: 'Chơi Săn trọng âm' }).click();
+    await expect(page).toHaveURL(/g=stress&d=medium/);
+    const dlg = page.getByRole('dialog');
+    for (let i = 0; i < 10; i++) {
+      await dlg.getByRole('button', { name: /nguyên âm .*, thứ 1$/ }).click();
+      await expect(dlg.getByRole('status').first()).toBeVisible();
+      if (i === 0) await expectNoSeriousA11y(page, 'stress');
+      await dlg.getByRole('button', { name: /Tiếp tục|Xem kết quả/ }).click();
+    }
+    await expect(dlg.getByText(/Đúng \d+\/10/)).toBeVisible();
+  });
+});

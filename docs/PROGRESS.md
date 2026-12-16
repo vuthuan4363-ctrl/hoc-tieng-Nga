@@ -53,7 +53,11 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
       câu nghe có audio, câu đọc có đoạn văn, id, trùng lặp, trọng âm, từ điển, cấp độ), build ra
       `public/data/common/placement.json`, audio câu nghe ở `public/audio/common`. Thêm 43 từ A1 và 32 từ A2 vào
       `content/lexicon` (sẽ chuyển vào Unit khi soạn A1/A2). Unit test chạy engine với ngân hàng thật.
-- [ ] I. 3 trò chơi.
+- [x] **I. 3 trò chơi** — `#/games`: Ghép cặp (đồng hồ đếm lên, kỷ lục điểm + thời gian, nhiều vòng, không
+      để hai nghĩa giống nhau trong một vòng), Nghe và gõ (tự phát audio, nghe chậm, gợi ý chữ đầu ở mức dễ, chấm bằng
+      bộ chấm chung, bàn phím ảo/chuyển tự), Săn trọng âm (bấm nguyên âm được nhấn, phát âm sau khi chọn). Ba mức độ
+      khó; chỉ dùng từ của Unit đã học; từ sai được ưu tiên lượt sau và có nút thêm vào ôn tập; XP + thời gian học
+      cộng vào hôm nay. Logic thuần `src/lib/games.ts` (11 unit test), e2e chơi hết cả ba trò ở 375/1280 px, kiểm axe.
 - [x] **6 Unit A0 + audio** — `content/a0/01…06`: Алфави́т; Сыр, мир, мёд (nguyên âm cứng/mềm, ы/и);
       Хлеб и друг (hữu thanh/vô thanh, vô thanh hoá, đồng hoá); Щи и борщ (ш ж щ ч ц, р rung, л/ль, ъ/ь);
       Молоко́ и вода́ (trọng âm, а́канье, и́канье); Кто э́то? Что э́то? (ИК-1…ИК-4, chữ viết tay). Mỗi Unit đủ 11 phần,

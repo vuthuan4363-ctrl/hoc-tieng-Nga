@@ -179,3 +179,9 @@ export async function addStudySeconds(seconds: number): Promise<void> {
   await bumpToday({ seconds });
   notifyProgress();
 }
+
+/** Ghi một lượt chơi: cộng XP và thời gian học vào hôm nay. */
+export async function recordGame(xp: number, seconds: number): Promise<void> {
+  await bumpToday({ xp, seconds });
+  notifyProgress();
+}
