@@ -80,6 +80,14 @@ for (const f of FACES)
 }
 `;
   }
-copyFileSync(join(root, 'node_modules', '@fontsource', 'manrope', 'LICENSE'), join(OUT, 'OFL.txt'));
+// OFL yêu cầu giữ thông báo bản quyền của từng font: ghép dòng bản quyền của cả ba font rồi đến nội dung giấy phép.
+const licenses = [...new Set(FACES.map((f) => f.pkg))].map((pkg) =>
+  readFileSync(join(root, 'node_modules', pkg, 'LICENSE'), 'utf8'),
+);
+const copyrights = [
+  ...new Set(licenses.map((l) => l.split('\n')[0]!.split(' NotoSans')[0]!.trim())),
+];
+const body = licenses[0]!.slice(licenses[0]!.indexOf('This Font Software'));
+writeFileSync(join(OUT, 'OFL.txt'), `${copyrights.join('\n')}\n\n${body}`);
 writeFileSync(join(root, 'src', 'styles', 'fonts.css'), css);
 console.log(`public/fonts: ${readdirSync(OUT).length} file`);

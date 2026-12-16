@@ -48,9 +48,11 @@ Ghi chú:
 
 ## 4. Phông chữ
 
-| Thành phần                                                                                                               | Dùng cho                                      | Giấy phép                                          |
-| ------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------- | -------------------------------------------------- |
-| Noto Sans (các tập con latin, latin-ext, cyrillic, vietnamese; đậm 400/600/700), tệp woff2 tự host trong `public/fonts/` | Toàn bộ giao diện, đủ chữ Kirin và tiếng Việt | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
+| Thành phần                                                                                                 | Dùng cho                                                     | Giấy phép                                          |
+| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------- |
+| Unbounded 5.3.1 (gói `@fontsource/unbounded`; tập con latin, latin-ext, cyrillic, vietnamese; đậm 600/700) | Tiêu đề, số lớn                                              | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
+| Manrope bản biến thiên 5.3.2 (gói `@fontsource-variable/manrope`; trục độ đậm 200–800)                     | Chữ thân, nút, giao diện                                     | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
+| Noto Sans 5.3.1 (gói `@fontsource/noto-sans`; latin-ext, cyrillic; 400/700)                                | Dự phòng cho ký hiệu IPA và ký tự Manrope/Unbounded không có | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
 
 ## 5. Thư viện chạy trong ứng dụng (đóng gói vào bản build)
 

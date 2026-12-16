@@ -24,3 +24,9 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
    service account và thêm secrets `YC_ACCESS_KEY_ID`, `YC_SECRET_ACCESS_KEY`, biến `YC_BUCKET` vào environment
    `yandex` (hướng dẫn: `docs/DEPLOY.md`). Agent không có quyền làm các bước này.
 8. **Tên miền.** Có dùng tên miền riêng (ví dụ một tên miền .ru cho bản Yandex) không?
+9. **Font chữ viết tay Kirin.** Chưa tìm được font chữ viết tay tiếng Nga (kiểu chữ viết thường dạy ở trường) có
+   giấy phép OFL/CC rõ ràng. Nếu chủ dự án biết font phù hợp (hoặc muốn tự vẽ bộ chữ mẫu SVG), phần chữ viết tay ở
+   A0-06 sẽ được bổ sung hình minh hoạ; hiện mô tả bằng lời.
+10. **Từ trong test xếp lớp.** 43 từ A1 và 34 từ A2 dùng trong ngân hàng câu hỏi xếp lớp đang nằm ở
+    `content/lexicon/`; chúng sẽ được chuyển vào các Unit A1 (PR 2b) và A2 (Giai đoạn 3). Chủ dự án có muốn người
+    duyệt kiểm ngân hàng câu hỏi xếp lớp trước khi phát hành không?

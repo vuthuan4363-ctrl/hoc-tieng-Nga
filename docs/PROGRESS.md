@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: Giai đoạn 2a đang làm (giao diện mới + lộ trình cá nhân hoá + A0)
+## Trạng thái: PR 2a xong, chờ chủ dự án kiểm tra giao diện (giao diện mới + lộ trình cá nhân hoá + A0)
 
 Cập nhật: 2026-12-16. Chủ dự án đã duyệt kế hoạch Giai đoạn 2, chia làm hai PR:
 
@@ -65,6 +65,25 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
       и, а́канье chuyển từ A1 xuống A0 (A1-01 còn 21 từ mới). Audio MP3 32 kbps mono: A0 3,5 MB, A1 1,4 MB,
       chung 28 KB. Từ điển offline dùng được khi mới tải một phần các cấp. E2E: mọi Unit mở được, không lỗi a11y.
       Chưa có font chữ viết tay (chưa tìm được font Kirin viết tay giấy phép OFL phù hợp) — phần chữ viết tay mô tả bằng lời.
+
+### Kiểm tra cuối PR 2a (2026-12-16)
+
+- `npm run check` sạch (ESLint, Prettier, `tsc` hai cấu hình, `validate:content --strict`, 176 unit test).
+- `npm run build` không lỗi; `npm run size`: JS lần tải đầu **80,7 KB gzip** / 200 KB.
+- E2E Playwright (375px và 1280px): 76 test qua, gồm chặn mọi request ra ngoài origin, axe-core không lỗi
+  serious/critical trên mọi màn hình mới, offline sau lần tải đầu (tải cấp A0, kiểm cache `level-a0` và audio).
+- Lighthouse điện thoại (`npm run lighthouse`, 10 trang gồm `#/start`, `#/placement`, `#/goal`, `#/path`,
+  `#/games`): hiệu năng 93–98, khả năng tiếp cận / thực hành tốt / SEO đều 100.
+- Audio MP3 32 kbps mono (Piper, giọng denis/dmitri): **A0 2,8 MB** (387 file), **A1 1,2 MB** (192 file),
+  **A2 0,16 MB** (34 file — từ của test xếp lớp), **chung 0,26 MB** (31 file — câu nghe của test xếp lớp);
+  tổng 4,4 MB. Thư mục `.git` khoảng 11 MB — rất xa ngưỡng 500 MB.
+- 727 đơn vị nội dung đang `reviewed: false` chờ duyệt.
+
+### Còn lại cho PR 2b
+
+13 Unit A1 (02–14) kèm audio; chuyển từ trong `content/lexicon/a1.json` vào các Unit; thi thử Элементарный (H);
+phần còn lại của J (tài liệu CURRICULUM chi tiết cho A1, rà soát cuối). Chưa làm: deploy thật (cần chủ dự án bật
+Pages/Yandex, xem QUESTIONS.md), font chữ viết tay (QUESTIONS.md mục 9), giọng nữ (mục 1).
 
 ---
 
