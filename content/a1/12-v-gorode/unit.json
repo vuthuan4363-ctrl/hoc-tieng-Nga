@@ -1,0 +1,1772 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-12",
+  "level": "a1",
+  "order": 12,
+  "titleRu": "В го́роде",
+  "titleVi": "Trong thành phố · куда́, идти́ / ходи́ть, е́хать / е́здить",
+  "minutes": 60,
+  "topics": ["thành phố", "phương tiện", "hỏi đường", "động từ chuyển động"],
+  "goals": [
+    "Phân biệt Где? (в шко́ле) và Куда́? (в шко́лу).",
+    "Chọn đúng идти́/ходи́ть (đi bộ) và е́хать/е́здить (đi xe).",
+    "Nói đi bằng gì: на авто́бусе, на метро́, пешко́м.",
+    "Hỏi và chỉ đường đơn giản: пря́мо, сле́ва, спра́ва, бли́зко.",
+    "Đọc в thành [f] trước phụ âm vô thanh."
+  ],
+  "vocab": [
+    {
+      "id": "idti",
+      "ru": "идти́",
+      "ipa": "ɪˈtʲːi",
+      "vi": ["đi (bộ, một chiều, đang đi)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "иду́",
+        "pres2sg": "идёшь",
+        "pres3pl": "иду́т",
+        "pastM": "шёл",
+        "pastF": "шла",
+        "pastPl": "шли"
+      },
+      "examples": [
+        {
+          "ru": "Я иду́ в апте́ку.",
+          "vi": "Tôi đang đi (bộ) đến hiệu thuốc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Đi bộ, một hướng, đang trên đường: иду́, идёшь, иду́т. Quá khứ: шёл, шла, шли."
+    },
+    {
+      "id": "khodit",
+      "ru": "ходи́ть",
+      "ipa": "xɐˈdʲitʲ",
+      "vi": ["đi (bộ, nhiều chiều, đi lại thường xuyên)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "хожу́",
+        "pres2sg": "хо́дишь",
+        "pres3pl": "хо́дят",
+        "pastM": "ходи́л",
+        "pastF": "ходи́ла",
+        "pastPl": "ходи́ли"
+      },
+      "examples": [
+        {
+          "ru": "Я ча́сто хожу́ в парк.",
+          "vi": "Tôi hay đi dạo công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Đi bộ nhiều lần, thường xuyên, hoặc đi rồi về: хожу́, хо́дишь, хо́дят."
+    },
+    {
+      "id": "ekhat",
+      "ru": "е́хать",
+      "ipa": "ˈjexətʲ",
+      "vi": ["đi (bằng xe, một chiều)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "е́ду",
+        "pres2sg": "е́дешь",
+        "pres3pl": "е́дут",
+        "pastM": "е́хал",
+        "pastF": "е́хала",
+        "pastPl": "е́хали"
+      },
+      "examples": [
+        {
+          "ru": "Сейча́с я е́ду домо́й.",
+          "vi": "Bây giờ tôi đang đi xe về nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Đi bằng xe, một hướng, đang trên đường: е́ду, е́дешь, е́дут."
+    },
+    {
+      "id": "ezdit",
+      "ru": "е́здить",
+      "ipa": "ˈjezʲdʲɪtʲ",
+      "vi": ["đi (bằng xe, nhiều chiều, thường xuyên)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "е́зжу",
+        "pres2sg": "е́здишь",
+        "pres3pl": "е́здят",
+        "pastM": "е́здил",
+        "pastF": "е́здила",
+        "pastPl": "е́здили"
+      },
+      "examples": [
+        {
+          "ru": "Ка́ждый день она́ е́здит на рабо́ту.",
+          "vi": "Ngày nào cô ấy cũng đi xe đi làm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Đi bằng xe nhiều lần, thường xuyên: е́зжу, е́здишь, е́здят. Chú ý е́зжу đọc [ˈjeʑːʊ]."
+    },
+    {
+      "id": "kuda",
+      "ru": "куда́",
+      "ipa": "kʊˈda",
+      "vi": ["đi đâu, về đâu (hướng tới)"],
+      "pos": "adv",
+      "note": "Где? = ở đâu (vị trí). Куда́? = đi đâu (hướng).",
+      "examples": [
+        {
+          "ru": "Куда́ ты идёшь?",
+          "vi": "Cậu đi đâu đấy?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tuda",
+      "ru": "туда́",
+      "ipa": "tʊˈda",
+      "vi": ["đến đó, tới đó"],
+      "pos": "adv",
+      "note": "там = ở đó; туда́ = tới đó.",
+      "examples": [
+        {
+          "ru": "Я хожу́ туда́ ка́ждый день.",
+          "vi": "Ngày nào tôi cũng tới đó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "domoj",
+      "ru": "домо́й",
+      "ipa": "dɐˈmoj",
+      "vi": ["về nhà"],
+      "pos": "adv",
+      "note": "до́ма = ở nhà; домо́й = về nhà. Không dùng giới từ.",
+      "examples": [
+        {
+          "ru": "Ве́чером я иду́ домо́й.",
+          "vi": "Buổi tối tôi đi về nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "avtobus",
+      "ru": "авто́бус",
+      "ipa": "ɐfˈtobʊs",
+      "vi": ["xe buýt"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "авто́буса",
+        "nomPl": "авто́бусы"
+      },
+      "note": "в trước т đọc [f]: [ɐfˈtobʊs].",
+      "examples": [
+        {
+          "ru": "Я е́ду на авто́бусе.",
+          "vi": "Tôi đi bằng xe buýt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tramvaj",
+      "ru": "трамва́й",
+      "ipa": "trɐmˈvaj",
+      "vi": ["tàu điện (chạy trên đường phố)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "трамва́я",
+        "nomPl": "трамва́и"
+      },
+      "examples": [
+        {
+          "ru": "Она́ е́здит на трамва́е.",
+          "vi": "Cô ấy đi tàu điện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ostanovka",
+      "ru": "остано́вка",
+      "ipa": "əstɐˈnofkə",
+      "vi": ["bến xe, điểm dừng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "остано́вки",
+        "nomPl": "остано́вки"
+      },
+      "note": "на остано́вке — ở bến; на остано́вку — tới bến. в trước к đọc [f].",
+      "examples": [
+        {
+          "ru": "Где остано́вка авто́буса?",
+          "vi": "Bến xe buýt ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peshkom",
+      "ru": "пешко́м",
+      "ipa": "pʲɪʂˈkom",
+      "vi": ["đi bộ (bằng chân)"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я хожу́ на рабо́ту пешко́м.",
+          "vi": "Tôi đi bộ đi làm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "apteka",
+      "ru": "апте́ка",
+      "ipa": "ɐpˈtʲekə",
+      "vi": ["hiệu thuốc"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "апте́ки",
+        "nomPl": "апте́ки"
+      },
+      "examples": [
+        {
+          "ru": "Апте́ка ря́дом.",
+          "vi": "Hiệu thuốc ở ngay gần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "restoran",
+      "ru": "рестора́н",
+      "ipa": "rʲɪstɐˈran",
+      "vi": ["nhà hàng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "рестора́на",
+        "nomPl": "рестора́ны"
+      },
+      "examples": [
+        {
+          "ru": "Ве́чером мы идём в рестора́н.",
+          "vi": "Tối nay chúng tôi đi nhà hàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "teatr",
+      "ru": "теа́тр",
+      "ipa": "tʲɪˈatr",
+      "vi": ["nhà hát"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "теа́тра",
+        "nomPl": "теа́тры"
+      },
+      "examples": [
+        {
+          "ru": "Ма́ша ча́сто хо́дит в теа́тр.",
+          "vi": "Masha hay đi xem kịch."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sleva",
+      "ru": "сле́ва",
+      "ipa": "ˈslʲevə",
+      "vi": ["ở bên trái"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Апте́ка сле́ва.",
+          "vi": "Hiệu thuốc ở bên trái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sprava",
+      "ru": "спра́ва",
+      "ipa": "ˈspravə",
+      "vi": ["ở bên phải"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Банк спра́ва.",
+          "vi": "Ngân hàng ở bên phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pryamo",
+      "ru": "пря́мо",
+      "ipa": "ˈprʲamə",
+      "vi": ["thẳng (về phía trước)"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Метро́ пря́мо, пото́м сле́ва.",
+          "vi": "Ga tàu điện ngầm ở phía trước, rồi bên trái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "blizko",
+      "ru": "бли́зко",
+      "ipa": "ˈblʲiskə",
+      "vi": ["gần"],
+      "pos": "adv",
+      "note": "Trái nghĩa: далеко́ (xa). з trước к đọc [s].",
+      "examples": [
+        {
+          "ru": "Парк бли́зко.",
+          "vi": "Công viên ở gần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sejchas",
+      "ru": "сейча́с",
+      "ipa": "sʲɪˈtɕas",
+      "vi": ["bây giờ"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Где ты сейча́с?",
+          "vi": "Bây giờ cậu đang ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kazhdyj",
+      "ru": "ка́ждый",
+      "ipa": "ˈkaʐdɨj",
+      "vi": ["mỗi, mọi"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ка́ждая",
+        "neut": "ка́ждое",
+        "plural": "ка́ждые"
+      },
+      "examples": [
+        {
+          "ru": "Ка́ждый день я хожу́ в университе́т.",
+          "vi": "Ngày nào tôi cũng đi học ở trường đại học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Trên phố",
+    "situation": "Minh và Masha gặp nhau ở bến xe gần ký túc xá. Mỗi người đang đi một nơi.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, приве́т! Куда́ ты идёшь?",
+        "vi": "Minh, chào cậu! Cậu đi đâu đấy?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Приве́т, Ма́ша! Я иду́ в апте́ку. А ты?",
+        "vi": "Chào Masha! Mình đi hiệu thuốc. Còn cậu?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "А я е́ду в центр, в теа́тр. Вот моя́ остано́вка.",
+        "vi": "Mình đi lên trung tâm, đến nhà hát. Bến của mình đây rồi."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Ты ча́сто хо́дишь в теа́тр?",
+        "vi": "Cậu có hay đi xem kịch không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Да, ка́ждую суббо́ту.",
+        "vi": "Có, thứ bảy tuần nào cũng đi."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Ма́ша, а где здесь апте́ка? Я не зна́ю.",
+        "vi": "Masha ơi, thế hiệu thuốc ở đâu nhỉ? Mình không biết."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Пря́мо, пото́м спра́ва. Э́то бли́зко.",
+        "vi": "Cứ đi thẳng, rồi nó ở bên phải. Gần thôi."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Спаси́бо! А ты е́дешь на авто́бусе?",
+        "vi": "Cảm ơn cậu! Cậu đi xe buýt à?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Нет, на трамва́е. О, вот он! Пока́!",
+        "vi": "Không, mình đi tàu điện. Ồ, nó đến rồi kìa! Tạm biệt nhé!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Пока́!",
+        "vi": "Tạm biệt!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Где? và Куда́?: ở đâu và đi đâu",
+      "id": "a1-12.g.kuda",
+      "summary": "Где? hỏi vị trí: в/на + cách 6 (в шко́ле). Куда́? hỏi hướng đi: в/на + cách 4 (в шко́лу). Giới từ giữ nguyên, chỉ đuôi danh từ thay đổi.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cùng một nơi, hai câu hỏi",
+          "head": ["", "Где? (ở đâu)", "Куда́? (đi đâu)"],
+          "rows": [
+            ["trường học", "в шко́ле", "в шко́лу"],
+            ["bưu điện", "на по́чте", "на по́чту"],
+            ["nhà hát", "в теа́тре", "в теа́тр"],
+            ["công viên", "в па́рке", "в парк"],
+            ["rạp chiếu phim", "в кино́", "в кино́"],
+            ["nhà", "до́ма", "домо́й"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Cách 4 sau в/на (chỉ hướng)",
+          "head": ["Loại", "Cách 1", "Cách 4"],
+          "rows": [
+            ["giống đực (vật)", "парк, теа́тр", "парк, теа́тр"],
+            ["giống trung", "кино́, мо́ре", "кино́, мо́ре"],
+            ["giống cái -а", "шко́ла, по́чта", "шко́лу, по́чту"],
+            ["giống cái -я", "Росси́я", "Росси́ю"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "в hay на?",
+          "text": "Nơi nào dùng в ở câu hỏi Где? thì cũng dùng в ở câu hỏi Куда́?: в университе́те → в университе́т; на по́чте → на по́чту; на рабо́те → на рабо́ту."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Где ты? — Я в апте́ке.",
+              "vi": "Cậu ở đâu? — Mình ở hiệu thuốc."
+            },
+            {
+              "ru": "Куда́ ты идёшь? — В апте́ку.",
+              "vi": "Cậu đi đâu? — Đi hiệu thuốc."
+            },
+            {
+              "ru": "Мы е́дем в Москву́.",
+              "vi": "Chúng tôi đang đi Moskva."
+            },
+            {
+              "ru": "Она́ идёт домо́й.",
+              "vi": "Cô ấy đang đi về nhà."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «ở trường» và «đến trường» khác nhau ở từ «ở/đến». Tiếng Nga dùng cùng giới từ в, khác nhau ở đuôi: в шко́ле / в шко́лу.",
+        "Người Việt hay nói «Я иду́ в шко́ле» vì quen dùng một dạng. Hãy tự hỏi: có chuyển động tới đó không? Có → cách 4."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Идти́ hay ходи́ть? Е́хать hay е́здить?",
+      "id": "a1-12.g.motion",
+      "summary": "Tiếng Nga phân biệt đi bộ (идти́/ходи́ть) và đi bằng xe (е́хать/е́здить). Mỗi cặp lại chia hai: một hướng, đang đi (идти́, е́хать) và nhiều lần, thường xuyên (ходи́ть, е́здить).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bốn động từ",
+          "head": ["", "Một hướng, đang đi", "Nhiều lần, thường xuyên"],
+          "rows": [
+            ["đi bộ", "идти́: иду́, идёшь, иду́т", "ходи́ть: хожу́, хо́дишь, хо́дят"],
+            ["đi xe", "е́хать: е́ду, е́дешь, е́дут", "е́здить: е́зжу, е́здишь, е́здят"]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Chọn động từ",
+          "steps": [
+            "Đi bộ hay đi xe?",
+            "Đang trên đường / lúc này → идти́, е́хать",
+            "Thường xuyên (ка́ждый день, ча́сто, иногда́) → ходи́ть, е́здить"
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Phương tiện: на + cách 6",
+          "head": ["Phương tiện", "Đi bằng …"],
+          "rows": [
+            ["авто́бус", "на авто́бусе"],
+            ["трамва́й", "на трамва́е"],
+            ["маши́на", "на маши́не"],
+            ["метро́, такси́", "на метро́, на такси́"],
+            ["đi bộ", "пешко́м"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Quá khứ «đã đi rồi về»",
+          "text": "Вчера́ я ходи́ла в теа́тр = Вчера́ я была́ в теа́тре (hôm qua tôi đã đi xem kịch). Người nói nam: я ходи́л, я е́здил."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Сейча́с я е́ду в центр.",
+              "vi": "Bây giờ tôi đang đi xe lên trung tâm."
+            },
+            {
+              "ru": "Я ча́сто е́зжу в центр на метро́.",
+              "vi": "Tôi hay đi tàu điện ngầm lên trung tâm."
+            },
+            {
+              "ru": "Куда́ ты идёшь?",
+              "vi": "Cậu đang đi đâu đấy?"
+            },
+            {
+              "ru": "Ка́ждый день она́ хо́дит в университе́т пешко́м.",
+              "vi": "Ngày nào cô ấy cũng đi bộ đến trường."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ có một từ «đi» và thêm «bộ», «xe», «hay», «đang» khi cần. Tiếng Nga gói các nghĩa đó vào chính động từ, nên phải chọn ngay từ đầu.",
+        "Đi máy bay dùng một động từ khác, sẽ học ở A2. Ở A1 chỉ cần nhớ: đi bộ ≠ đi xe."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "в đọc thành [f] trước phụ âm vô thanh",
+    "id": "a1-12.pr.v-as-f",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Giới từ в đọc liền với từ sau. Trước п, т, к, ш, с, ф, х, ц, ч, щ nó bị vô thanh hoá thành [f]; trước nguyên âm và phụ âm hữu thanh vẫn là [v]."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết và đọc",
+        "head": ["Viết", "Đọc"],
+        "rows": [
+          ["в парк", "[fpark]"],
+          ["в теа́тр", "[ftʲɪˈatr]"],
+          ["в шко́лу", "[fʂkolʊ]"],
+          ["в апте́ку", "[vɐpˈtʲekʊ]"],
+          ["в Москву́", "[vmɐskˈvu]"],
+          ["авто́бус", "[ɐfˈtobʊs]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng chèn nguyên âm",
+        "text": "Người Việt hay đọc «vơ park». в không có nguyên âm riêng: đọc dính vào từ sau thành một khối [fpark]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "в парк — в теа́тр — в шко́лу",
+        "vi": "đến công viên — đến nhà hát — đến trường"
+      },
+      {
+        "ru": "в апте́ку — в Москву́",
+        "vi": "đến hiệu thuốc — đến Moskva"
+      },
+      {
+        "ru": "Я е́ду на авто́бусе.",
+        "vi": "Tôi đi xe buýt."
+      },
+      {
+        "ru": "Куда́ ты идёшь?",
+        "vi": "Cậu đi đâu đấy?"
+      }
+    ],
+    "exercises": ["a1-12.p10", "a1-12.p11", "a1-12.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-12.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "остано́вка",
+          "right": "bến xe"
+        },
+        {
+          "left": "апте́ка",
+          "right": "hiệu thuốc"
+        },
+        {
+          "left": "пешко́м",
+          "right": "đi bộ"
+        },
+        {
+          "left": "сле́ва",
+          "right": "ở bên trái"
+        },
+        {
+          "left": "спра́ва",
+          "right": "ở bên phải"
+        },
+        {
+          "left": "бли́зко",
+          "right": "gần"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p02",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.kuda",
+      "difficulty": 1,
+      "prompt": "Куда́ ты идёшь?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В апте́ку.",
+          "correct": true,
+          "explain": "Куда́? → в + cách 4."
+        },
+        {
+          "text": "В апте́ке.",
+          "correct": false,
+          "explain": "в апте́ке trả lời câu Где?"
+        },
+        {
+          "text": "Апте́ка.",
+          "correct": false,
+          "explain": "Thiếu giới từ và sai cách."
+        },
+        {
+          "text": "До́ма.",
+          "correct": false,
+          "explain": "до́ма = ở nhà (Где?). Đi về nhà là домо́й."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p03",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.kuda",
+      "difficulty": 1,
+      "prompt": "Где ты сейча́с?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "На по́чте.",
+          "correct": true,
+          "explain": "Где? → на + cách 6."
+        },
+        {
+          "text": "На по́чту.",
+          "correct": false,
+          "explain": "на по́чту trả lời câu Куда́?"
+        },
+        {
+          "text": "Домо́й.",
+          "correct": false,
+          "explain": "домо́й = về nhà (Куда́?)."
+        },
+        {
+          "text": "В по́чте.",
+          "correct": false,
+          "explain": "по́чта đi với на."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.kuda",
+      "difficulty": 2,
+      "text": "Ве́чером я иду́ [[0]], а Ма́ша [[1]].",
+      "translation": "Buổi tối tôi về nhà, còn Masha thì ở nhà.",
+      "gaps": [
+        {
+          "answers": ["домо́й"],
+          "options": ["домо́й", "до́ма"],
+          "traps": [
+            {
+              "answer": "до́ма",
+              "explain": "Có chuyển động (иду́) → домо́й."
+            }
+          ]
+        },
+        {
+          "answers": ["до́ма"],
+          "options": ["до́ма", "домо́й"],
+          "traps": [
+            {
+              "answer": "домо́й",
+              "explain": "Không có động từ chuyển động → до́ма."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p05",
+      "type": "inflect",
+      "instruction": "Viết dạng đúng sau в.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.kuda",
+      "difficulty": 2,
+      "text": "Ле́том мы е́дем в [[0]] и в [[1]].",
+      "translation": "Mùa hè chúng tôi đi Moskva, đi khắp nước Nga.",
+      "gaps": [
+        {
+          "base": "Москва́",
+          "form": "cách 4",
+          "answers": ["Москву́"],
+          "traps": [
+            {
+              "answer": "Москве́",
+              "explain": "Москве́ là cách 6 (Где?)."
+            },
+            {
+              "answer": "Москва́",
+              "explain": "Có chuyển động → cách 4."
+            }
+          ]
+        },
+        {
+          "base": "Росси́я",
+          "form": "cách 4",
+          "answers": ["Росси́ю"],
+          "traps": [
+            {
+              "answer": "Росси́и",
+              "explain": "Росси́и là cách 6."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p06",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.motion",
+      "difficulty": 1,
+      "prompt": "Ка́ждый день я … в университе́т пешко́м.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "хожу́",
+          "correct": true,
+          "explain": "Thường xuyên + đi bộ → ходи́ть."
+        },
+        {
+          "text": "иду́",
+          "correct": false,
+          "explain": "ка́ждый день là thói quen → хожу́."
+        },
+        {
+          "text": "е́зжу",
+          "correct": false,
+          "explain": "пешко́м = đi bộ, không phải đi xe."
+        },
+        {
+          "text": "е́ду",
+          "correct": false,
+          "explain": "Đi bộ và thường xuyên → хожу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p07",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.motion",
+      "difficulty": 1,
+      "prompt": "Сейча́с я … в центр на авто́бусе.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "е́ду",
+          "correct": true,
+          "explain": "Lúc này, đi xe → е́хать."
+        },
+        {
+          "text": "е́зжу",
+          "correct": false,
+          "explain": "сейча́с = đang đi lúc này → е́ду."
+        },
+        {
+          "text": "иду́",
+          "correct": false,
+          "explain": "на авто́бусе = đi xe."
+        },
+        {
+          "text": "хожу́",
+          "correct": false,
+          "explain": "Đây là đi xe và đang đi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.motion",
+      "difficulty": 1,
+      "text": "— Ты [[0]] домо́й? — Да, я [[1]] домо́й.",
+      "translation": "— Cậu về nhà à? — Ừ, mình về nhà.",
+      "gaps": [
+        {
+          "answers": ["идёшь"],
+          "options": ["идёшь", "иду́", "иду́т"],
+          "traps": [
+            {
+              "answer": "иду́",
+              "explain": "иду́ là ngôi я."
+            },
+            {
+              "answer": "иду́т",
+              "explain": "иду́т là ngôi они́."
+            }
+          ]
+        },
+        {
+          "answers": ["иду́"],
+          "options": ["иду́", "идёшь", "идёт"],
+          "traps": [
+            {
+              "answer": "идёшь",
+              "explain": "Ngôi я → иду́."
+            },
+            {
+              "answer": "идёт",
+              "explain": "идёт là ngôi он/она́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p09",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì hiện tại.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.motion",
+      "difficulty": 3,
+      "text": "Они́ ча́сто [[0]] в теа́тр, а мы [[1]] в центр на метро́.",
+      "translation": "Họ hay đi xem kịch, còn chúng tôi hay đi tàu điện ngầm lên trung tâm.",
+      "gaps": [
+        {
+          "base": "ходи́ть",
+          "form": "они́",
+          "answers": ["хо́дят"],
+          "traps": [
+            {
+              "answer": "хо́дит",
+              "explain": "хо́дит là ngôi он/она́."
+            }
+          ]
+        },
+        {
+          "base": "е́здить",
+          "form": "мы",
+          "answers": ["е́здим"],
+          "traps": [
+            {
+              "answer": "е́здем",
+              "explain": "Động từ nhóm 2: -им."
+            },
+            {
+              "answer": "е́здят",
+              "explain": "е́здят là ngôi они́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "в парк"
+      },
+      "prompt": "Giới từ в trong cụm bạn nghe đọc thế nào?",
+      "options": [
+        {
+          "text": "[f], dính vào từ sau",
+          "correct": true,
+          "explain": "Trước п vô thanh, в → [f]: [fpark]."
+        },
+        {
+          "text": "[v]",
+          "correct": false,
+          "explain": "Trước phụ âm vô thanh в bị vô thanh hoá."
+        },
+        {
+          "text": "[və], có nguyên âm",
+          "correct": false,
+          "explain": "в không có nguyên âm riêng."
+        },
+        {
+          "text": "Không đọc",
+          "correct": false,
+          "explain": "в vẫn được đọc, nhưng thành [f]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["идёт", "е́дет"],
+      "play": 1,
+      "explainPair": "идёт [ɪˈdʲot] nhấn âm sau (đi bộ); е́дет [ˈjedʲɪt] nhấn âm đầu (đi xe).",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "пешко́м nhấn âm cuối.",
+      "words": ["остано́вка", "авто́бус", "апте́ка", "рестора́н", "пешко́м", "бли́зко"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi đang đi bộ đến hiệu thuốc.",
+      "answers": ["Я иду́ в апте́ку."],
+      "traps": [
+        {
+          "answer": "Я иду́ в апте́ке.",
+          "explain": "Có chuyển động → cách 4: в апте́ку."
+        },
+        {
+          "answer": "Я хожу́ в апте́ку.",
+          "explain": "«Đang đi» → иду́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Ngày nào cô ấy cũng đi làm bằng xe buýt.",
+      "answers": [
+        "Ка́ждый день она́ е́здит на рабо́ту на авто́бусе.",
+        "Она́ ка́ждый день е́здит на рабо́ту на авто́бусе."
+      ],
+      "traps": [
+        {
+          "answer": "Ка́ждый день она́ е́дет на рабо́ту на авто́бусе.",
+          "explain": "Thói quen → е́здит."
+        },
+        {
+          "answer": "Ка́ждый день она́ е́здит на рабо́ту на авто́бус.",
+          "explain": "Phương tiện: на + cách 6 → на авто́бусе."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Hôm qua tôi (nữ) đã đi xem kịch.",
+      "answers": ["Вчера́ я ходи́ла в теа́тр.", "Вчера́ я была́ в теа́тре."],
+      "traps": [
+        {
+          "answer": "Вчера́ я ходи́л в теа́тр.",
+          "explain": "Người nói nữ → ходи́ла."
+        },
+        {
+          "answer": "Вчера́ я ходи́ла в теа́тре.",
+          "explain": "ходи́ть + в + cách 4: в теа́тр."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Có chuyển động → cách 4: в шко́лу.",
+      "sentence": "Я иду́ в шко́ле.",
+      "errorIndex": 3,
+      "corrections": ["шко́лу"],
+      "translation": "Tôi đang đi đến trường.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Thói quen → хо́дит.",
+      "sentence": "Ка́ждый день она́ идёт в парк.",
+      "errorIndex": 3,
+      "corrections": ["хо́дит"],
+      "translation": "Ngày nào cô ấy cũng đi dạo công viên.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Phương tiện: на + cách 6.",
+      "sentence": "Мы е́дем на авто́бус.",
+      "errorIndex": 3,
+      "corrections": ["авто́бусе"],
+      "translation": "Chúng tôi đi xe buýt.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Куда́ ты идёшь?",
+      "alternatives": ["Ты куда́ идёшь?"],
+      "translation": "Cậu đi đâu đấy?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я е́ду в центр на метро́.",
+      "alternatives": ["Я е́ду на метро́ в центр.", "На метро́ я е́ду в центр."],
+      "translation": "Tôi đi tàu điện ngầm lên trung tâm.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ка́ждый день А́нна е́здит на рабо́ту на трамва́е: рабо́та далеко́. А в суббо́ту она́ хо́дит в парк пешко́м: парк бли́зко. Сего́дня суббо́та, но А́нна е́дет в центр на метро́. Там её подру́га.",
+      "translation": "Ngày nào Anna cũng đi tàu điện đi làm: chỗ làm ở xa. Còn thứ bảy chị đi bộ ra công viên: công viên ở gần. Hôm nay là thứ bảy, nhưng Anna đi tàu điện ngầm lên trung tâm. Bạn chị đang ở đó.",
+      "statements": [
+        {
+          "text": "Anna đi làm bằng tàu điện.",
+          "answer": "true",
+          "explain": "е́здит на рабо́ту на трамва́е."
+        },
+        {
+          "text": "Công viên ở xa.",
+          "answer": "false",
+          "explain": "парк бли́зко — công viên ở gần."
+        },
+        {
+          "text": "Bạn của Anna sống ở trung tâm.",
+          "answer": "ni",
+          "explain": "Văn bản chỉ nói bạn chị đang ở đó, không nói sống ở đâu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Куда́ ты идёшь?", "В апте́ку. А где она́?", "Пря́мо, пото́м сле́ва.", "Спаси́бо!"],
+      "translation": [
+        "Cậu đi đâu đấy?",
+        "Đi hiệu thuốc. Mà nó ở đâu nhỉ?",
+        "Đi thẳng, rồi ở bên trái.",
+        "Cảm ơn nhé!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p23",
+      "type": "mcq",
+      "instruction": "Chọn từ để hỏi đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.kuda",
+      "difficulty": 1,
+      "prompt": "… вы живёте? — В Москве́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Где",
+          "correct": true,
+          "explain": "Câu trả lời là vị trí (cách 6) → Где?"
+        },
+        {
+          "text": "Куда́",
+          "correct": false,
+          "explain": "Куда́ hỏi hướng đi; câu trả lời sẽ là в Москву́."
+        },
+        {
+          "text": "Как",
+          "correct": false,
+          "explain": "Как hỏi cách thức."
+        },
+        {
+          "text": "Что",
+          "correct": false,
+          "explain": "Что hỏi vật."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p24",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.motion",
+      "difficulty": 3,
+      "prompt": "Ле́том я ча́сто … на мо́ре.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "е́зжу",
+          "correct": true,
+          "explain": "Thường xuyên, đi xa bằng xe → е́здить: е́зжу."
+        },
+        {
+          "text": "е́ду",
+          "correct": false,
+          "explain": "ча́сто là thói quen → е́зжу."
+        },
+        {
+          "text": "е́здит",
+          "correct": false,
+          "explain": "е́здит là ngôi он/она́; ngôi я là е́зжу."
+        },
+        {
+          "text": "хожу́",
+          "correct": false,
+          "explain": "Ra biển xa thì đi xe, không đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Ira đi đâu?",
+    "intro": "Ira kể về những nơi cô hay đi.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. Я живу́ в общежи́тии. Ка́ждый день я хожу́ в университе́т пешко́м: э́то бли́зко. А в суббо́ту я е́зжу в центр на метро́. Сего́дня я иду́ в апте́ку, а пото́м в магази́н.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Mình sống ở ký túc xá. Ngày nào mình cũng đi bộ đến trường: gần lắm. Còn thứ bảy mình đi tàu điện ngầm lên trung tâm. Hôm nay mình đi hiệu thuốc, rồi đi cửa hàng.",
+    "exercises": [
+      {
+        "id": "a1-12.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Я живу́ в общежи́тии. Ка́ждый день я хожу́ в университе́т пешко́м: э́то бли́зко. А в суббо́ту я е́зжу в центр на метро́. Сего́дня я иду́ в апте́ку, а пото́м в магази́н."
+        },
+        "prompt": "Ira đến trường bằng cách nào?",
+        "options": [
+          {
+            "text": "Đi bộ",
+            "correct": true,
+            "explain": "хожу́ … пешко́м."
+          },
+          {
+            "text": "Xe buýt",
+            "correct": false,
+            "explain": "Bài nghe không nói xe buýt."
+          },
+          {
+            "text": "Tàu điện ngầm",
+            "correct": false,
+            "explain": "Tàu điện ngầm là để lên trung tâm vào thứ bảy."
+          },
+          {
+            "text": "Tàu điện",
+            "correct": false,
+            "explain": "Không nhắc tàu điện."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Я живу́ в общежи́тии. Ка́ждый день я хожу́ в университе́т пешко́м: э́то бли́зко. А в суббо́ту я е́зжу в центр на метро́. Сего́дня я иду́ в апте́ку, а пото́м в магази́н."
+        },
+        "prompt": "Hôm nay Ira đi đâu trước?",
+        "options": [
+          {
+            "text": "Hiệu thuốc",
+            "correct": true,
+            "explain": "Сего́дня я иду́ в апте́ку."
+          },
+          {
+            "text": "Cửa hàng",
+            "correct": false,
+            "explain": "Cửa hàng là đi sau (пото́м)."
+          },
+          {
+            "text": "Trung tâm",
+            "correct": false,
+            "explain": "Ira lên trung tâm vào thứ bảy."
+          },
+          {
+            "text": "Trường đại học",
+            "correct": false,
+            "explain": "Đó là việc hằng ngày."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "домо́й = về nhà, không có giới từ.",
+        "audio": {
+          "ru": "Я е́ду домо́й."
+        },
+        "answers": ["Я е́ду домо́й."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: tôi đi đâu, đi bằng gì",
+    "intro": "Nghe mẫu rồi đọc theo, đọc в dính vào từ sau. Mẫu dùng dạng nữ; bạn nam đổi ходи́ла thành ходи́л.",
+    "lines": [
+      {
+        "ru": "Куда́ ты идёшь?",
+        "vi": "Cậu đi đâu đấy?"
+      },
+      {
+        "ru": "Я иду́ в апте́ку, а пото́м в парк.",
+        "vi": "Mình đi hiệu thuốc, rồi đi công viên."
+      },
+      {
+        "ru": "Ка́ждый день я е́зжу на рабо́ту на авто́бусе.",
+        "vi": "Ngày nào tôi cũng đi xe buýt đi làm."
+      },
+      {
+        "ru": "Вчера́ я ходи́ла в теа́тр.",
+        "vi": "Hôm qua tôi (nữ) đã đi xem kịch."
+      },
+      {
+        "ru": "Апте́ка пря́мо, пото́м спра́ва.",
+        "vi": "Hiệu thuốc ở phía trước, rồi bên phải."
+      }
+    ],
+    "tasks": [
+      "Kể 4–5 câu: hằng ngày bạn đi đâu, đi bằng gì (ходи́ть/е́здить, на авто́бусе, пешко́м).",
+      "Đóng vai: hỏi đường đến hiệu thuốc và trả lời bằng пря́мо, сле́ва, спра́ва, бли́зко.",
+      "Ghi âm «в парк — в теа́тр — в шко́лу», nghe lại: в có thành [f] và dính vào từ sau không?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: một ngày đi lại của tôi",
+    "exercises": [
+      {
+        "id": "a1-12.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu: hằng ngày bạn đi đâu và đi bằng gì; cuối tuần bạn hay đi đâu; hôm nay bạn đang đi đâu.",
+        "sample": "Я живу́ в общежи́тии. Ка́ждый день я хожу́ в университе́т пешко́м. Ве́чером я ча́сто хожу́ в магази́н. В суббо́ту я е́зжу в центр на метро́. Сего́дня я иду́ в апте́ку.",
+        "sampleTranslation": "Tôi sống ở ký túc xá. Ngày nào tôi cũng đi bộ đến trường. Buổi tối tôi hay đi cửa hàng. Thứ bảy tôi đi tàu điện ngầm lên trung tâm. Hôm nay tôi đi hiệu thuốc.",
+        "criteria": [
+          "Куда́? → в/на + cách 4 (в шко́лу, на рабо́ту).",
+          "Thói quen → ходи́ть/е́здить; lúc này → идти́/е́хать.",
+          "Phương tiện: на + cách 6 (на авто́бусе) hoặc пешко́м.",
+          "домо́й (về nhà) không có giới từ."
+        ],
+        "minWords": 22,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bây giờ tôi đang đi xe về nhà.",
+        "answers": ["Сейча́с я е́ду домо́й.", "Я сейча́с е́ду домо́й."],
+        "traps": [
+          {
+            "answer": "Сейча́с я е́ду до́ма.",
+            "explain": "Về nhà → домо́й."
+          },
+          {
+            "answer": "Сейча́с я е́зжу домо́й.",
+            "explain": "Đang đi lúc này → е́ду."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi lại trong thành phố Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở các thành phố lớn của Nga, người ta đi lại chủ yếu bằng phương tiện công cộng: tàu điện ngầm, xe buýt, tàu điện chạy trên phố và xe điện bánh hơi. Xe máy rất hiếm, nhất là vì mùa đông dài và lạnh."
+      },
+      {
+        "kind": "p",
+        "text": "Tàu điện ngầm Moskva mở tuyến đầu tiên năm 1935. Nhiều ga cũ được trang trí như cung điện, với đèn chùm, tranh khảm và tượng — rất đáng xem dù bạn không vội đi đâu."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Mẹo hỏi đường",
+        "text": "Người Nga sẵn lòng chỉ đường. Bắt đầu bằng «Извини́те, где …?» (Xin lỗi, … ở đâu ạ?) và nghe kỹ các từ пря́мо, сле́ва, спра́ва, бли́зко, далеко́."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Đi bộ", "Đi xe"],
+      "rows": [
+        ["Đang đi, một hướng", "Я иду́ в парк.", "Я е́ду в центр."],
+        ["Thường xuyên", "Я хожу́ в парк.", "Я е́зжу в центр."],
+        ["Где? / Куда́?", "в шко́ле / в шко́лу", "на рабо́те / на рабо́ту"],
+        ["Phương tiện", "пешко́м", "на авто́бусе, на метро́"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-12.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы идём в …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "шко́лу",
+            "correct": true,
+            "explain": "Куда́? → cách 4."
+          },
+          {
+            "text": "шко́ле",
+            "correct": false,
+            "explain": "Cách 6 dùng cho Где?"
+          },
+          {
+            "text": "шко́ла",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "шко́лы",
+            "correct": false,
+            "explain": "Cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t02",
+        "type": "mcq",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Ка́ждый день он … на рабо́ту на маши́не.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "е́здит",
+            "correct": true,
+            "explain": "Thường xuyên + đi xe → е́здит."
+          },
+          {
+            "text": "е́дет",
+            "correct": false,
+            "explain": "Thói quen → е́здит."
+          },
+          {
+            "text": "хо́дит",
+            "correct": false,
+            "explain": "на маши́не = đi xe."
+          },
+          {
+            "text": "идёт",
+            "correct": false,
+            "explain": "Đi xe, thói quen → е́здит."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t03",
+        "type": "inflect",
+        "instruction": "Viết dạng đúng sau в.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "За́втра мы е́дем в [[0]].",
+        "translation": "Ngày mai chúng tôi đi Moskva.",
+        "gaps": [
+          {
+            "base": "Москва́",
+            "form": "cách 4",
+            "answers": ["Москву́"],
+            "traps": [
+              {
+                "answer": "Москве́",
+                "explain": "Có chuyển động → cách 4."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Ве́чером я иду́ [[0]].",
+        "translation": "Buổi tối tôi đi về nhà.",
+        "gaps": [
+          {
+            "answers": ["домо́й"],
+            "options": ["домо́й", "до́ма", "в дом"],
+            "traps": [
+              {
+                "answer": "до́ма",
+                "explain": "Có chuyển động → домо́й."
+              },
+              {
+                "answer": "в дом",
+                "explain": "«Về nhà mình» nói là домо́й."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t05",
+        "type": "inflect",
+        "instruction": "Chia động từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Сейча́с они́ [[0]] в парк.",
+        "translation": "Bây giờ họ đang đi bộ ra công viên.",
+        "gaps": [
+          {
+            "base": "идти́",
+            "form": "они́",
+            "answers": ["иду́т"],
+            "traps": [
+              {
+                "answer": "идёт",
+                "explain": "идёт là ngôi он/она́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "куда́",
+            "right": "đi đâu"
+          },
+          {
+            "left": "домо́й",
+            "right": "về nhà"
+          },
+          {
+            "left": "пря́мо",
+            "right": "thẳng"
+          },
+          {
+            "left": "трамва́й",
+            "right": "tàu điện"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Я е́ду на авто́бусе."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Tôi đi xe buýt.",
+            "correct": true,
+            "explain": "е́ду на авто́бусе = đang đi bằng xe buýt."
+          },
+          {
+            "text": "Tôi đang ở bến xe buýt.",
+            "correct": false,
+            "explain": "Bến xe là остано́вка."
+          },
+          {
+            "text": "Tôi đi bộ.",
+            "correct": false,
+            "explain": "Đi bộ là иду́ / пешко́м."
+          },
+          {
+            "text": "Tôi hay đi xe buýt.",
+            "correct": false,
+            "explain": "«Hay đi» là е́зжу."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cậu đi đâu đấy? (đi bộ)",
+        "answers": ["Куда́ ты идёшь?", "Ты куда́ идёшь?"],
+        "traps": [
+          {
+            "answer": "Где ты идёшь?",
+            "explain": "Hướng đi → Куда́?"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["куда́", "пешко́м", "остано́вка"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-12.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Có chuyển động → на + cách 4.",
+        "sentence": "Я хожу́ на рабо́те пешко́м.",
+        "errorIndex": 3,
+        "corrections": ["рабо́ту"],
+        "translation": "Tôi đi bộ đi làm.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

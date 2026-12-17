@@ -45,6 +45,36 @@
    },
    "known": true
   },
+  "apteka": {
+   "forms": {
+    "genSg": {
+     "given": "апте́ки",
+     "ok": true,
+     "pymorphy": "аптеки"
+    },
+    "nomPl": {
+     "given": "апте́ки",
+     "ok": true,
+     "pymorphy": "аптеки"
+    }
+   },
+   "known": true
+  },
+  "avtobus": {
+   "forms": {
+    "genSg": {
+     "given": "авто́буса",
+     "ok": true,
+     "pymorphy": "автобуса"
+    },
+    "nomPl": {
+     "given": "авто́бусы",
+     "ok": true,
+     "pymorphy": "автобусы"
+    }
+   },
+   "known": true
+  },
   "babushka": {
    "forms": {
     "genSg": {
@@ -2490,6 +2520,21 @@
    },
    "known": true
   },
+  "ostanovka": {
+   "forms": {
+    "genSg": {
+     "given": "остано́вки",
+     "ok": true,
+     "pymorphy": "остановки"
+    },
+    "nomPl": {
+     "given": "остано́вки",
+     "ok": true,
+     "pymorphy": "остановки"
+    }
+   },
+   "known": true
+  },
   "ostatsja": {
    "forms": {
     "pres1sg": {
@@ -3171,6 +3216,21 @@
      "given": "ре́ки",
      "ok": true,
      "pymorphy": "реки"
+    }
+   },
+   "known": true
+  },
+  "restoran": {
+   "forms": {
+    "genSg": {
+     "given": "рестора́на",
+     "ok": true,
+     "pymorphy": "ресторана"
+    },
+    "nomPl": {
+     "given": "рестора́ны",
+     "ok": true,
+     "pymorphy": "рестораны"
     }
    },
    "known": true
@@ -3986,6 +4046,21 @@
      "given": "то́рты",
      "ok": true,
      "pymorphy": "торты"
+    }
+   },
+   "known": true
+  },
+  "tramvaj": {
+   "forms": {
+    "genSg": {
+     "given": "трамва́я",
+     "ok": true,
+     "pymorphy": "трамвая"
+    },
+    "nomPl": {
+     "given": "трамва́и",
+     "ok": true,
+     "pymorphy": "трамваи"
     }
    },
    "known": true
@@ -5029,6 +5104,86 @@
     ]
    }
   ],
+  "автобус": [
+   {
+    "lemma": "автобус",
+    "lemmaYo": "автобус",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "автобус",
+    "lemmaYo": "автобус",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "автобуса": [
+   {
+    "lemma": "автобус",
+    "lemmaYo": "автобус",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "автобусе": [
+   {
+    "lemma": "автобус",
+    "lemmaYo": "автобус",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "автобусы": [
+   {
+    "lemma": "автобус",
+    "lemmaYo": "автобус",
+    "score": 0.6,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "автобус",
+    "lemmaYo": "автобус",
+    "score": 0.4,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   }
+  ],
   "аканье": [
    {
     "lemma": "аканье",
@@ -5269,6 +5424,98 @@
      "gent",
      "inan",
      "masc",
+     "sing"
+    ]
+   }
+  ],
+  "аптека": [
+   {
+    "lemma": "аптека",
+    "lemmaYo": "аптека",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "аптеке": [
+   {
+    "lemma": "аптека",
+    "lemmaYo": "аптека",
+    "score": 0.8,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "аптека",
+    "lemmaYo": "аптека",
+    "score": 0.2,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "аптеки": [
+   {
+    "lemma": "аптека",
+    "lemmaYo": "аптека",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "аптека",
+    "lemmaYo": "аптека",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "аптека",
+    "lemmaYo": "аптека",
+    "score": 0.1667,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
+  "аптеку": [
+   {
+    "lemma": "аптека",
+    "lemmaYo": "аптека",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
      "sing"
     ]
    }
@@ -5977,6 +6224,28 @@
      "INFN",
      "impf",
      "tran"
+    ]
+   }
+  ],
+  "близко": [
+   {
+    "lemma": "близко",
+    "lemmaYo": "близко",
+    "score": 0.75,
+    "tags": [
+     "ADVB",
+     "Prdx"
+    ]
+   },
+   {
+    "lemma": "близкий",
+    "lemmaYo": "близкий",
+    "score": 0.25,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
     ]
    }
   ],
@@ -11646,6 +11915,29 @@
     ]
    }
   ],
+  "домой": [
+   {
+    "lemma": "домой",
+    "lemmaYo": "домой",
+    "score": 0.9872,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "домыть",
+    "lemmaYo": "домыть",
+    "score": 0.0128,
+    "tags": [
+     "VERB",
+     "excl",
+     "impr",
+     "perf",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
   "дорогая": [
    {
     "lemma": "дорогой",
@@ -13070,6 +13362,51 @@
     ]
    }
   ],
+  "едем": [
+   {
+    "lemma": "ехать",
+    "lemmaYo": "ехать",
+    "score": 0.5,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   },
+   {
+    "lemma": "ехать",
+    "lemmaYo": "ехать",
+    "score": 0.5,
+    "tags": [
+     "VERB",
+     "impf",
+     "impr",
+     "incl",
+     "intr",
+     "sing"
+    ]
+   }
+  ],
+  "едет": [
+   {
+    "lemma": "ехать",
+    "lemmaYo": "ехать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
+    ]
+   }
+  ],
   "едешь": [
    {
     "lemma": "ехать",
@@ -13581,6 +13918,38 @@
      "intr",
      "past",
      "plur"
+    ]
+   }
+  ],
+  "ездим": [
+   {
+    "lemma": "ездить",
+    "lemmaYo": "ездить",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   }
+  ],
+  "ездит": [
+   {
+    "lemma": "ездить",
+    "lemmaYo": "ездить",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
     ]
    }
   ],
@@ -17713,6 +18082,21 @@
     ]
    }
   ],
+  "каждую": [
+   {
+    "lemma": "каждый",
+    "lemmaYo": "каждый",
+    "score": 1.0,
+    "tags": [
+     "ADJF",
+     "Apro",
+     "Subx",
+     "accs",
+     "femn",
+     "sing"
+    ]
+   }
+  ],
   "каждые": [
    {
     "lemma": "каждый",
@@ -20154,6 +20538,47 @@
      "masc",
      "nomn",
      "sing"
+    ]
+   }
+  ],
+  "куда": [
+   {
+    "lemma": "куда",
+    "lemmaYo": "куда",
+    "score": 0.25,
+    "tags": [
+     "CONJ"
+    ]
+   },
+   {
+    "lemma": "куда",
+    "lemmaYo": "куда",
+    "score": 0.25,
+    "tags": [
+     "PRCL"
+    ]
+   },
+   {
+    "lemma": "куда",
+    "lemmaYo": "куда",
+    "score": 0.25,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "куда",
+    "lemmaYo": "куда",
+    "score": 0.25,
+    "tags": [
+     "ADVB",
+     "Ques"
     ]
    }
   ],
@@ -22709,6 +23134,46 @@
      "anim",
      "femn",
      "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "машине": [
+   {
+    "lemma": "машина",
+    "lemmaYo": "машина",
+    "score": 0.7308,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "машина",
+    "lemmaYo": "машина",
+    "score": 0.25,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "машин",
+    "lemmaYo": "машин",
+    "score": 0.0192,
+    "tags": [
+     "NOUN",
+     "Sgtm",
+     "Surn",
+     "anim",
+     "loct",
+     "masc",
      "sing"
     ]
    }
@@ -28413,6 +28878,98 @@
     ]
    }
   ],
+  "остановка": [
+   {
+    "lemma": "остановка",
+    "lemmaYo": "остановка",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "остановке": [
+   {
+    "lemma": "остановка",
+    "lemmaYo": "остановка",
+    "score": 0.5556,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "остановка",
+    "lemmaYo": "остановка",
+    "score": 0.4444,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "остановки": [
+   {
+    "lemma": "остановка",
+    "lemmaYo": "остановка",
+    "score": 0.75,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "остановка",
+    "lemmaYo": "остановка",
+    "score": 0.15,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "остановка",
+    "lemmaYo": "остановка",
+    "score": 0.1,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
+  "остановку": [
+   {
+    "lemma": "остановка",
+    "lemmaYo": "остановка",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
   "останусь": [
    {
     "lemma": "остаться",
@@ -30142,6 +30699,16 @@
     ]
    }
   ],
+  "пешком": [
+   {
+    "lemma": "пешком",
+    "lemmaYo": "пешком",
+    "score": 1.0,
+    "tags": [
+     "ADVB"
+    ]
+   }
+  ],
   "писал": [
    {
     "lemma": "писать",
@@ -31831,6 +32398,48 @@
     ]
    }
   ],
+  "почту": [
+   {
+    "lemma": "почта",
+    "lemmaYo": "почта",
+    "score": 0.8182,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "почесть",
+    "lemmaYo": "почесть",
+    "score": 0.0909,
+    "tags": [
+     "1per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "sing",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "почтить",
+    "lemmaYo": "почтить",
+    "score": 0.0909,
+    "tags": [
+     "1per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
   "почты": [
    {
     "lemma": "почта",
@@ -32543,6 +33152,35 @@
      "perf",
      "plur",
      "tran"
+    ]
+   }
+  ],
+  "прямо": [
+   {
+    "lemma": "прямо",
+    "lemmaYo": "прямо",
+    "score": 0.3333,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "прямо",
+    "lemmaYo": "прямо",
+    "score": 0.3333,
+    "tags": [
+     "PRCL"
+    ]
+   },
+   {
+    "lemma": "прямой",
+    "lemmaYo": "прямой",
+    "score": 0.3333,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
     ]
    }
   ],
@@ -33316,6 +33954,20 @@
     ]
    }
   ],
+  "работу": [
+   {
+    "lemma": "работа",
+    "lemmaYo": "работа",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
   "работы": [
    {
     "lemma": "работа",
@@ -33616,6 +34268,72 @@
     ]
    }
   ],
+  "ресторан": [
+   {
+    "lemma": "ресторан",
+    "lemmaYo": "ресторан",
+    "score": 0.5455,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "ресторан",
+    "lemmaYo": "ресторан",
+    "score": 0.4545,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "ресторана": [
+   {
+    "lemma": "ресторан",
+    "lemmaYo": "ресторан",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "рестораны": [
+   {
+    "lemma": "ресторан",
+    "lemmaYo": "ресторан",
+    "score": 0.75,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "ресторан",
+    "lemmaYo": "ресторан",
+    "score": 0.25,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   }
+  ],
   "родители": [
    {
     "lemma": "родитель",
@@ -33668,6 +34386,22 @@
      "NOUN",
      "Sgtm",
      "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "россию": [
+   {
+    "lemma": "россия",
+    "lemmaYo": "россия",
+    "score": 1.0,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "accs",
      "femn",
      "inan",
      "sing"
@@ -35156,6 +35890,16 @@
     ]
    }
   ],
+  "слева": [
+   {
+    "lemma": "слева",
+    "lemmaYo": "слева",
+    "score": 1.0,
+    "tags": [
+     "ADVB"
+    ]
+   }
+  ],
   "слова": [
    {
     "lemma": "слово",
@@ -36496,6 +37240,28 @@
      "gent",
      "inan",
      "masc",
+     "sing"
+    ]
+   }
+  ],
+  "справа": [
+   {
+    "lemma": "справа",
+    "lemmaYo": "справа",
+    "score": 0.9677,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "справа",
+    "lemmaYo": "справа",
+    "score": 0.0323,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
      "sing"
     ]
    }
@@ -39728,6 +40494,86 @@
     ]
    }
   ],
+  "трамвае": [
+   {
+    "lemma": "трамвай",
+    "lemmaYo": "трамвай",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "трамваи": [
+   {
+    "lemma": "трамвай",
+    "lemmaYo": "трамвай",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "трамвай",
+    "lemmaYo": "трамвай",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   }
+  ],
+  "трамвай": [
+   {
+    "lemma": "трамвай",
+    "lemmaYo": "трамвай",
+    "score": 0.8571,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "трамвай",
+    "lemmaYo": "трамвай",
+    "score": 0.1429,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "трамвая": [
+   {
+    "lemma": "трамвай",
+    "lemmaYo": "трамвай",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "три": [
    {
     "lemma": "три",
@@ -39867,6 +40713,17 @@
      "ADJS",
      "Qual",
      "plur"
+    ]
+   }
+  ],
+  "туда": [
+   {
+    "lemma": "туда",
+    "lemmaYo": "туда",
+    "score": 1.0,
+    "tags": [
+     "ADVB",
+     "Dmns"
     ]
    }
   ],
@@ -42125,6 +42982,22 @@
      "intr",
      "plur",
      "pres"
+    ]
+   }
+  ],
+  "ходит": [
+   {
+    "lemma": "ходить",
+    "lemmaYo": "ходить",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
     ]
    }
   ],
@@ -44713,6 +45586,20 @@
     "tags": [
      "NOUN",
      "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "школу": [
+   {
+    "lemma": "школа",
+    "lemmaYo": "школа",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
      "femn",
      "inan",
      "sing"
