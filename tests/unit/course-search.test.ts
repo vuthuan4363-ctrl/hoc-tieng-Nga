@@ -19,6 +19,7 @@ const catalog: Catalog = {
   version: 't',
   builtAt: '',
   files: {},
+  humanAudio: [],
   levelHours: {
     version: 1,
     estimate: true,

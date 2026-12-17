@@ -148,14 +148,17 @@ function Dialogue({ unit, onDone }: PartProps) {
           {showVi ? 'Ẩn bản dịch' : 'Hiện bản dịch'}
         </Button>
       </div>
-      <ol class={p.dialogue}>
+      <ol class={p.dialogue} aria-label="Lời thoại">
         {d.lines.map((l, i) => {
           const sp = speakers.get(l.speaker);
           return (
             <li key={i} class={i === active ? p.activeLine : undefined}>
               {l.sceneNote && <p class={p.scene}>{l.sceneNote}</p>}
               <div class={p.line}>
-                <AudioButton text={l.ru} voice={sp?.voice} bucket={unit.level} />
+                <div class={p.lineAudio}>
+                  <AudioButton text={l.ru} voice={sp?.voice} bucket={unit.level} />
+                  <AudioButton text={l.ru} voice={sp?.voice} bucket={unit.level} slow />
+                </div>
                 <div class={p.lineBody}>
                   <div class={p.speaker} lang="ru">
                     {sp?.name}

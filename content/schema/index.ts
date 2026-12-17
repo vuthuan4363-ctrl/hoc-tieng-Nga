@@ -665,6 +665,29 @@ export interface Catalog {
   levelHours: LevelHours;
   /** Danh sách file của từng cấp — dùng để tải trước cho học offline. */
   files: Partial<Record<Level, string[]>>;
+  /**
+   * Khoá audio (tên file không đuôi) có bản thu người thật trong public/audio/human/.
+   * Trình phát ưu tiên các file này thay cho giọng máy.
+   */
+  humanAudio: string[];
+}
+
+/** Một đoạn audio trong danh sách nghe duyệt (#/admin/audio). */
+export interface AudioIndexItem {
+  key: string;
+  bucket: string;
+  voice: string;
+  text: string;
+  /** Nơi dùng đoạn này, ví dụ "vocab.moj", "dialogue", "a1-02.p11". */
+  where: string;
+  human: boolean;
+}
+
+/** Nhóm audio theo Unit (hoặc từ điển cấp, test xếp lớp, thư viện bài tập). */
+export interface AudioIndexGroup {
+  id: string;
+  title: string;
+  items: AudioIndexItem[];
 }
 
 /** Một cách phân tích hình thái của một dạng từ (sinh bằng pymorphy3). */

@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { WordPopup } from '../components/WordPopup';
+import { loadHumanAudio } from '../lib/audio';
 import { ErrorState, Loading } from '../components/ui';
 import { t } from '../lib/i18n';
 import { addStudySeconds } from '../lib/progress';
@@ -54,6 +55,8 @@ export function App() {
         setStore(s);
       })
       .catch(() => setFailed(true));
+    // Danh sách bản thu người thật (ưu tiên hơn giọng máy) — đọc sớm để nút nghe phát ngay.
+    void loadHumanAudio();
   }, []);
 
   useStudyTimer(!!store);

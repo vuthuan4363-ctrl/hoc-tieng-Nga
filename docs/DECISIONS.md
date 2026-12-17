@@ -81,3 +81,9 @@ Mỗi mục: quyết định — lý do — hệ quả.
     dấu trọng âm trong chữ thân bị lệch trên toàn app. Vì vậy subset Kirin của Manrope bị bỏ: chữ Kirin trong nội dung
     dùng Montserrat 400–600, còn chữ Latin/Việt vẫn là Manrope. `tests/e2e/fonts.spec.ts` kiểm tra vị trí dấu bằng phân
     tích điểm ảnh (đã xác nhận test bắt được lỗi với bộ font cũ) và so ảnh mẫu.
+31. **Chất lượng phát âm**: văn bản đưa vào TTS thiếu trọng âm hoặc thiếu ё là **lỗi** (`validate:content` và
+    `build:audio` đều chặn, `scripts/lib/tts-check.ts`). Bản thu người thật cùng tên trong `public/audio/human/`
+    được ưu tiên hơn giọng máy: danh sách khoá nằm trong `catalog.humanAudio` (sinh lúc build) nên trình phát không
+    phải thử tải rồi nhận 404; lỗi tải thì lùi về giọng máy rồi Web Speech. Bản thu người thật bắt buộc có người
+    thu và ngày ký giấy đồng ý trong `content/audio/human.json`. Trang ẩn `#/admin/audio` để nghe duyệt và xuất lỗi.
+    Nút «Nghe chậm» (0,75×, giữ cao độ) cho từng câu hội thoại.

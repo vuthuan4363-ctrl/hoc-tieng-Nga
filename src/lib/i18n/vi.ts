@@ -32,6 +32,7 @@ export const vi = {
     showTranslation: 'Hiện bản dịch',
     hideTranslation: 'Ẩn bản dịch',
     listen: 'Nghe',
+    listenSlow: 'Nghe chậm',
     playing: 'Đang phát',
     minutes: '{n} phút',
     notFound: 'Không tìm thấy trang này.',

@@ -9,7 +9,7 @@
 - [x] Phát hiện Manrope không có U+0301 → chữ Kirin trong nội dung dùng Montserrat 400–600 (DECISIONS mục 30).
 - [x] `tests/e2e/fonts.spec.ts`: phân tích điểm ảnh vị trí dấu trọng âm trên từng nguyên âm + ảnh mẫu «Моя́ семья́».
 - [x] DESIGN.md mục 2.2, trang Giới thiệu, `build:fonts` chạy prettier.
-- Bước tiếp: sau khi gộp, gộp main vào nhánh 2b (bỏ cách dùng Noto Sans cho Kirin ở đó) rồi làm tiếp A1-04.
+- [x] Đã gộp (#4).
 
 ### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
 
