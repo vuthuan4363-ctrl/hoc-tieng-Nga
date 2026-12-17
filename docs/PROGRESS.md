@@ -73,7 +73,10 @@
       «я ещё не чита́ла»). Văn hoá: Pushkin và Ngày tiếng Nga. 15 từ, 23 bài luyện, 59 đoạn audio mới.
 - [x] Giao diện: dấu câu dính liền (. , ) » « () được gói cùng từ tiếng Nga trong khối không ngắt dòng (`src/lib/glue.ts`,
       có unit test), để dấu chấm hay ngoặc không rơi một mình xuống dòng dưới trên điện thoại.
-- [ ] A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-14 «Что ты лю́бишь де́лать?»** — люби́ть + nguyên thể / + cách 4, chèn л (люблю́, гото́влю), -ова-/-ева- → -у-
+      (рису́ю, танцу́ю), петь bất quy tắc; игра́ть в + cách 4 (thể thao) và на + cách 6 (nhạc cụ); phát âm л cứng / л mềm
+      (у́гол — у́голь). Hội thoại: Ма́ша (xenia) và Минь (kseniya, «я ча́сто игра́ла»). 14 từ, 23 bài luyện, 64 đoạn audio mới.
+- [ ] Thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 

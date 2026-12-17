@@ -1,0 +1,1588 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-14",
+  "level": "a1",
+  "order": 14,
+  "titleRu": "Что ты лю́бишь де́лать?",
+  "titleVi": "Cậu thích làm gì? · люби́ть, игра́ть в / на",
+  "minutes": 55,
+  "topics": ["sở thích", "thể thao", "âm nhạc", "thời gian rảnh"],
+  "goals": [
+    "Nói mình thích làm gì: люби́ть + nguyên thể hoặc + cách 4.",
+    "Phân biệt игра́ть в (thể thao) và игра́ть на (nhạc cụ).",
+    "Chia động từ có -ова-/-ева- (рису́ю, танцу́ю) và chèn л (люблю́, гото́влю).",
+    "Rủ bạn làm gì đó cùng nhau.",
+    "Phân biệt л cứng và л mềm."
+  ],
+  "vocab": [
+    {
+      "id": "igrat",
+      "ru": "игра́ть",
+      "ipa": "ɪˈɡratʲ",
+      "vi": ["chơi", "chơi (nhạc cụ), đóng (vai)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "игра́ю",
+        "pres2sg": "игра́ешь",
+        "pres3pl": "игра́ют"
+      },
+      "examples": [
+        {
+          "ru": "Я игра́ю в те́ннис.",
+          "vi": "Tôi chơi quần vợt."
+        },
+        {
+          "ru": "Она́ игра́ет на гита́ре.",
+          "vi": "Cô ấy chơi đàn ghi-ta."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "игра́ть в + cách 4 (môn thể thao, trò chơi); игра́ть на + cách 6 (nhạc cụ)."
+    },
+    {
+      "id": "tennis",
+      "ru": "те́ннис",
+      "ipa": "ˈtɛnʲɪs",
+      "vi": ["quần vợt"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "те́нниса"
+      },
+      "note": "Đọc [tɛ] cứng dù viết е.",
+      "examples": [
+        {
+          "ru": "Ле́том я игра́ю в те́ннис.",
+          "vi": "Mùa hè tôi chơi quần vợt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "volejbol",
+      "ru": "волейбо́л",
+      "ipa": "vəlʲɪjˈbol",
+      "vi": ["bóng chuyền"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "волейбо́ла"
+      },
+      "examples": [
+        {
+          "ru": "Во Вьетна́ме мно́го игра́ют в волейбо́л.",
+          "vi": "Ở Việt Nam người ta chơi bóng chuyền nhiều."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gitara",
+      "ru": "гита́ра",
+      "ipa": "ɡʲɪˈtarə",
+      "vi": ["đàn ghi-ta"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "гита́ры",
+        "nomPl": "гита́ры"
+      },
+      "examples": [
+        {
+          "ru": "Мой брат игра́ет на гита́ре.",
+          "vi": "Anh trai tôi chơi ghi-ta."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pianino",
+      "ru": "пиани́но",
+      "ipa": "pʲɪɐˈnʲinə",
+      "vi": ["đàn piano (đàn dương cầm đứng)"],
+      "pos": "noun",
+      "gender": "n",
+      "note": "Danh từ không biến đổi: на пиани́но.",
+      "examples": [
+        {
+          "ru": "Она́ игра́ет на пиани́но.",
+          "vi": "Cô ấy chơi piano."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "risovat",
+      "ru": "рисова́ть",
+      "ipa": "rʲɪsɐˈvatʲ",
+      "vi": ["vẽ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "рису́ю",
+        "pres2sg": "рису́ешь",
+        "pres3pl": "рису́ют"
+      },
+      "note": "-ова- → -у-: рису́ю, рису́ешь.",
+      "examples": [
+        {
+          "ru": "Я люблю́ рисова́ть.",
+          "vi": "Tôi thích vẽ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pet",
+      "ru": "петь",
+      "ipa": "pʲetʲ",
+      "vi": ["hát"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "пою́",
+        "pres2sg": "поёшь",
+        "pres3pl": "пою́т"
+      },
+      "note": "Bất quy tắc: пою́, поёшь, пою́т.",
+      "examples": [
+        {
+          "ru": "Ма́ма хорошо́ поёт.",
+          "vi": "Mẹ hát hay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tantsevat",
+      "ru": "танцева́ть",
+      "ipa": "tənt͡sɨˈvatʲ",
+      "vi": ["nhảy, khiêu vũ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "танцу́ю",
+        "pres2sg": "танцу́ешь",
+        "pres3pl": "танцу́ют"
+      },
+      "note": "-ева- → -у-: танцу́ю.",
+      "examples": [
+        {
+          "ru": "Ты лю́бишь танцева́ть?",
+          "vi": "Cậu có thích nhảy không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plavat",
+      "ru": "пла́вать",
+      "ipa": "ˈplavətʲ",
+      "vi": ["bơi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "пла́ваю",
+        "pres2sg": "пла́ваешь",
+        "pres3pl": "пла́вают"
+      },
+      "examples": [
+        {
+          "ru": "Ле́том мы пла́ваем в мо́ре.",
+          "vi": "Mùa hè chúng tôi bơi ở biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gotovit",
+      "ru": "гото́вить",
+      "ipa": "ɡɐˈtovʲɪtʲ",
+      "vi": ["nấu ăn; chuẩn bị"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "гото́влю",
+        "pres2sg": "гото́вишь",
+        "pres3pl": "гото́вят"
+      },
+      "note": "Nhóm 2, chèn л ở ngôi я: гото́влю.",
+      "examples": [
+        {
+          "ru": "Ба́бушка гото́вит борщ.",
+          "vi": "Bà nấu súp borsch."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pesnya",
+      "ru": "пе́сня",
+      "ipa": "ˈpʲesʲnʲə",
+      "vi": ["bài hát"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пе́сни",
+        "nomPl": "пе́сни"
+      },
+      "note": "с trước н mềm cũng mềm: [ˈpʲesʲnʲə].",
+      "examples": [
+        {
+          "ru": "Э́то моя́ люби́мая пе́сня.",
+          "vi": "Đây là bài hát tôi thích nhất."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khobbi",
+      "ru": "хо́бби",
+      "ipa": "ˈxobʲɪ",
+      "vi": ["sở thích"],
+      "pos": "noun",
+      "gender": "n",
+      "note": "Danh từ không biến đổi.",
+      "examples": [
+        {
+          "ru": "Како́е у тебя́ хо́бби?",
+          "vi": "Sở thích của cậu là gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vmeste",
+      "ru": "вме́сте",
+      "ipa": "ˈvmʲesʲtʲɪ",
+      "vi": ["cùng nhau"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Мы вме́сте игра́ем в волейбо́л.",
+          "vi": "Chúng tôi cùng chơi bóng chuyền."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otlichno",
+      "ru": "отли́чно",
+      "ipa": "ɐˈtlʲit͡ɕnə",
+      "vi": ["rất tốt, tuyệt"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Ты отли́чно танцу́ешь!",
+          "vi": "Cậu nhảy tuyệt quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Sở thích",
+    "situation": "Buổi tối ở ký túc xá, Masha và Minh nói chuyện về những việc thích làm lúc rảnh.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, что ты лю́бишь де́лать в свобо́дное вре́мя?",
+        "vi": "Minh, lúc rảnh cậu thích làm gì?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Я люблю́ рисова́ть и гото́вить. А ты?",
+        "vi": "Mình thích vẽ và nấu ăn. Còn cậu?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "А я люблю́ спорт. Я игра́ю в те́ннис и в волейбо́л.",
+        "vi": "Còn mình thích thể thao. Mình chơi quần vợt và bóng chuyền."
+      },
+      {
+        "speaker": "minh",
+        "ru": "В волейбо́л? Я то́же! Во Вьетна́ме я ча́сто игра́ла в волейбо́л.",
+        "vi": "Bóng chuyền á? Mình cũng thế! Hồi ở Việt Nam mình hay chơi bóng chuyền."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Отли́чно! А ты игра́ешь на гита́ре?",
+        "vi": "Tuyệt! Thế cậu có chơi ghi-ta không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Нет, но я игра́ю на пиани́но. И я о́чень люблю́ петь.",
+        "vi": "Không, nhưng mình chơi piano. Và mình rất thích hát."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А я пою́ пло́хо, но люблю́ танцева́ть.",
+        "vi": "Còn mình hát dở, nhưng thích nhảy."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Как хорошо́! У нас мно́го хо́бби.",
+        "vi": "Hay quá! Bọn mình có nhiều sở thích ghê."
+      },
+      {
+        "speaker": "masha",
+        "ru": "В суббо́ту мы игра́ем в волейбо́л в па́рке. Хо́чешь игра́ть вме́сте?",
+        "vi": "Thứ bảy bọn mình chơi bóng chuyền ở công viên. Cậu muốn chơi cùng không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Коне́чно, хочу́!",
+        "vi": "Tất nhiên là muốn rồi!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "люби́ть + động từ hoặc + cách 4",
+      "id": "a1-14.g.lyubit",
+      "summary": "люби́ть = thích, yêu. Sau люби́ть có thể là động từ nguyên thể (люблю́ рисова́ть) hoặc danh từ ở cách 4 (люблю́ му́зыку, люблю́ спорт).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chia люби́ть và гото́вить",
+          "head": ["", "люби́ть", "гото́вить"],
+          "rows": [
+            ["я", "люблю́", "гото́влю"],
+            ["ты", "лю́бишь", "гото́вишь"],
+            ["он, она́", "лю́бит", "гото́вит"],
+            ["мы", "лю́бим", "гото́вим"],
+            ["вы", "лю́бите", "гото́вите"],
+            ["они́", "лю́бят", "гото́вят"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Chèn л ở ngôi я",
+          "text": "Động từ nhóm 2 có gốc tận cùng б, п, в, ф, м chèn thêm л ở ngôi я: люблю́, гото́влю. Các ngôi khác không có л."
+        },
+        {
+          "kind": "table",
+          "caption": "-ова- / -ева- → -у-",
+          "head": ["Nguyên thể", "я", "ты", "они́"],
+          "rows": [
+            ["рисова́ть", "рису́ю", "рису́ешь", "рису́ют"],
+            ["танцева́ть", "танцу́ю", "танцу́ешь", "танцу́ют"]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я люблю́ гото́вить.",
+              "vi": "Tôi thích nấu ăn."
+            },
+            {
+              "ru": "Ма́ша лю́бит спорт.",
+              "vi": "Masha thích thể thao."
+            },
+            {
+              "ru": "Мы лю́бим му́зыку.",
+              "vi": "Chúng tôi thích âm nhạc."
+            },
+            {
+              "ru": "Что ты лю́бишь де́лать?",
+              "vi": "Cậu thích làm gì?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «thích» và «yêu» là hai từ. Tiếng Nga люби́ть dùng cho cả hai: люблю́ чай (tôi thích trà), люблю́ ма́му (tôi yêu mẹ).",
+        "Sau люби́ть, danh từ đổi sang cách 4: му́зыка → люблю́ му́зыку."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "игра́ть в … hay игра́ть на …?",
+      "id": "a1-14.g.igrat",
+      "summary": "Chơi thể thao, trò chơi: игра́ть в + cách 4 (в те́ннис). Chơi nhạc cụ: игра́ть на + cách 6 (на гита́ре).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai cấu trúc",
+          "head": ["", "Cấu trúc", "Ví dụ"],
+          "rows": [
+            ["thể thao, trò chơi", "в + cách 4", "в футбо́л, в те́ннис, в волейбо́л"],
+            ["nhạc cụ", "на + cách 6", "на гита́ре, на пиани́но"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Mẹo nhớ",
+          "text": "Thể thao: ta «vào» trận đấu → в. Nhạc cụ: tay đặt «trên» đàn → на."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я игра́ю в футбо́л.",
+              "vi": "Tôi chơi bóng đá."
+            },
+            {
+              "ru": "Ты игра́ешь на гита́ре?",
+              "vi": "Cậu có chơi ghi-ta không?"
+            },
+            {
+              "ru": "Мы игра́ем в волейбо́л в па́рке.",
+              "vi": "Chúng tôi chơi bóng chuyền ở công viên."
+            },
+            {
+              "ru": "Она́ хорошо́ игра́ет на пиани́но.",
+              "vi": "Cô ấy chơi piano giỏi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng chung «chơi»: chơi bóng, chơi đàn. Tiếng Nga cũng dùng chung игра́ть, nhưng giới từ khác nhau: в cho thể thao, на cho nhạc cụ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "л cứng và л mềm",
+    "id": "a1-14.pr.l-soft",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "л cứng: lưỡi chạm răng trên, gốc lưỡi nâng lên, nghe trầm: футбо́л, волейбо́л, пла́вать."
+      },
+      {
+        "kind": "p",
+        "text": "л mềm: mặt lưỡi áp lên vòm miệng như khi nói «i», nghe sáng: люблю́, у́голь, гуля́ть."
+      },
+      {
+        "kind": "table",
+        "caption": "Cứng và mềm",
+        "head": ["Cứng", "Mềm"],
+        "rows": [
+          ["у́гол", "у́голь"],
+          ["футбо́л", "люблю́"],
+          ["пла́вать", "гуля́ть"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc như «l» tiếng Việt",
+        "text": "«l» tiếng Việt nằm giữa hai âm này. Với л cứng, hãy nâng gốc lưỡi lên; với л mềm, hãy đọc như có «i» rất ngắn đi kèm."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "у́гол — у́голь",
+        "vi": "góc — than"
+      },
+      {
+        "ru": "Я люблю́ футбо́л.",
+        "vi": "Tôi thích bóng đá."
+      },
+      {
+        "ru": "Я игра́ю в волейбо́л.",
+        "vi": "Tôi chơi bóng chuyền."
+      },
+      {
+        "ru": "Мы лю́бим пла́вать.",
+        "vi": "Chúng tôi thích bơi."
+      }
+    ],
+    "exercises": ["a1-14.p10", "a1-14.p11", "a1-14.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-14.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "рисова́ть",
+          "right": "vẽ"
+        },
+        {
+          "left": "петь",
+          "right": "hát"
+        },
+        {
+          "left": "танцева́ть",
+          "right": "nhảy"
+        },
+        {
+          "left": "пла́вать",
+          "right": "bơi"
+        },
+        {
+          "left": "гото́вить",
+          "right": "nấu ăn"
+        },
+        {
+          "left": "вме́сте",
+          "right": "cùng nhau"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p02",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-14.g.lyubit",
+      "difficulty": 1,
+      "prompt": "Я … рисова́ть.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "люблю́",
+          "correct": true,
+          "explain": "Ngôi я: chèn л → люблю́."
+        },
+        {
+          "text": "лю́бит",
+          "correct": false,
+          "explain": "лю́бит là ngôi он/она́."
+        },
+        {
+          "text": "лю́бишь",
+          "correct": false,
+          "explain": "лю́бишь là ngôi ты."
+        },
+        {
+          "text": "лю́бят",
+          "correct": false,
+          "explain": "лю́бят là ngôi они́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-14.g.lyubit",
+      "difficulty": 1,
+      "prompt": "Ма́ша лю́бит …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "му́зыку",
+          "correct": true,
+          "explain": "люби́ть + cách 4: му́зыка → му́зыку."
+        },
+        {
+          "text": "му́зыка",
+          "correct": false,
+          "explain": "Sau люби́ть dùng cách 4."
+        },
+        {
+          "text": "му́зыке",
+          "correct": false,
+          "explain": "му́зыке là cách 3 hoặc 6."
+        },
+        {
+          "text": "му́зыки",
+          "correct": false,
+          "explain": "му́зыки là cách 2."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p04",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì hiện tại.",
+      "skill": "grammar",
+      "grammarPoint": "a1-14.g.lyubit",
+      "difficulty": 2,
+      "text": "Я [[0]] обе́д, а ты [[1]] у́жин.",
+      "translation": "Tôi nấu bữa trưa, còn cậu nấu bữa tối.",
+      "gaps": [
+        {
+          "base": "гото́вить",
+          "form": "я",
+          "answers": ["гото́влю"],
+          "traps": [
+            {
+              "answer": "гото́вю",
+              "explain": "Ngôi я chèn л: гото́влю."
+            }
+          ]
+        },
+        {
+          "base": "гото́вить",
+          "form": "ты",
+          "answers": ["гото́вишь"],
+          "traps": [
+            {
+              "answer": "гото́влишь",
+              "explain": "Chỉ ngôi я có л."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p05",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì hiện tại.",
+      "skill": "grammar",
+      "grammarPoint": "a1-14.g.lyubit",
+      "difficulty": 3,
+      "text": "Мы [[0]], а они́ [[1]].",
+      "translation": "Chúng tôi vẽ, còn họ nhảy.",
+      "gaps": [
+        {
+          "base": "рисова́ть",
+          "form": "мы",
+          "answers": ["рису́ем"],
+          "traps": [
+            {
+              "answer": "рисова́ем",
+              "explain": "-ова- → -у-: рису́ем."
+            }
+          ]
+        },
+        {
+          "base": "танцева́ть",
+          "form": "они́",
+          "answers": ["танцу́ют"],
+          "traps": [
+            {
+              "answer": "танцева́ют",
+              "explain": "-ева- → -у-: танцу́ют."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p06",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-14.g.igrat",
+      "difficulty": 1,
+      "prompt": "Ты игра́ешь … ?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "на гита́ре",
+          "correct": true,
+          "explain": "Nhạc cụ → на + cách 6."
+        },
+        {
+          "text": "в гита́ру",
+          "correct": false,
+          "explain": "в + cách 4 dùng cho thể thao."
+        },
+        {
+          "text": "на гита́ру",
+          "correct": false,
+          "explain": "Sau на ở đây dùng cách 6: на гита́ре."
+        },
+        {
+          "text": "гита́ра",
+          "correct": false,
+          "explain": "Cần giới từ на."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p07",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-14.g.igrat",
+      "difficulty": 1,
+      "prompt": "Мы игра́ем … .",
+      "multiple": false,
+      "options": [
+        {
+          "text": "в футбо́л",
+          "correct": true,
+          "explain": "Thể thao → в + cách 4."
+        },
+        {
+          "text": "на футбо́ле",
+          "correct": false,
+          "explain": "на + cách 6 dùng cho nhạc cụ."
+        },
+        {
+          "text": "в футбо́ле",
+          "correct": false,
+          "explain": "Sau игра́ть в dùng cách 4: в футбо́л."
+        },
+        {
+          "text": "футбо́л",
+          "correct": false,
+          "explain": "Cần giới từ в."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p08",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-14.g.igrat",
+      "difficulty": 1,
+      "text": "Ве́чером я игра́ю [[0]] пиани́но, а брат игра́ет [[1]] те́ннис.",
+      "translation": "Buổi tối tôi chơi piano, còn anh trai chơi quần vợt.",
+      "gaps": [
+        {
+          "answers": ["на"],
+          "options": ["на", "в"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Nhạc cụ → на."
+            }
+          ]
+        },
+        {
+          "answers": ["в"],
+          "options": ["в", "на"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "Thể thao → в."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p09",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì hiện tại.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "text": "Ма́ма хорошо́ [[0]], а я [[1]] пло́хо.",
+      "translation": "Mẹ hát hay, còn tôi hát dở.",
+      "gaps": [
+        {
+          "base": "петь",
+          "form": "она́",
+          "answers": ["поёт"],
+          "traps": [
+            {
+              "answer": "пет",
+              "explain": "петь bất quy tắc: поёт."
+            }
+          ]
+        },
+        {
+          "base": "петь",
+          "form": "я",
+          "answers": ["пою́"],
+          "traps": [
+            {
+              "answer": "пе́ю",
+              "explain": "Ngôi я: пою́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "футбо́л"
+      },
+      "prompt": "Âm л ở cuối từ bạn nghe là cứng hay mềm?",
+      "options": [
+        {
+          "text": "Cứng",
+          "correct": true,
+          "explain": "футбо́л kết thúc bằng л cứng, không có ь."
+        },
+        {
+          "text": "Mềm",
+          "correct": false,
+          "explain": "Không có ь nên л cứng."
+        },
+        {
+          "text": "Không đọc",
+          "correct": false,
+          "explain": "л cuối vẫn được đọc rõ."
+        },
+        {
+          "text": "Đọc thành [n]",
+          "correct": false,
+          "explain": "Đừng đọc л cuối như «n»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["у́гол", "у́голь"],
+      "play": 1,
+      "explainPair": "у́гол (góc) kết thúc bằng л cứng; у́голь (than) kết thúc bằng л mềm.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "гото́вить nhấn ở -то́-.",
+      "words": ["рисова́ть", "танцева́ть", "гото́вить", "пла́вать", "гита́ра", "волейбо́л"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi thích nấu ăn.",
+      "answers": ["Я люблю́ гото́вить."],
+      "traps": [
+        {
+          "answer": "Я люблю́ гото́влю.",
+          "explain": "Sau люби́ть dùng động từ nguyên thể: гото́вить."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cậu có chơi ghi-ta không?",
+      "answers": ["Ты игра́ешь на гита́ре?", "Вы игра́ете на гита́ре?"],
+      "traps": [
+        {
+          "answer": "Ты игра́ешь в гита́ру?",
+          "explain": "Nhạc cụ → на гита́ре."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Hồi ở Việt Nam tôi (nữ) hay chơi bóng chuyền.",
+      "answers": [
+        "Во Вьетна́ме я ча́сто игра́ла в волейбо́л.",
+        "Я ча́сто игра́ла в волейбо́л во Вьетна́ме."
+      ],
+      "traps": [
+        {
+          "answer": "Во Вьетна́ме я ча́сто игра́л в волейбо́л.",
+          "explain": "Người nói nữ → игра́ла."
+        },
+        {
+          "answer": "Во Вьетна́ме я ча́сто игра́ла на волейбо́ле.",
+          "explain": "Thể thao → в + cách 4."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Nhạc cụ → на.",
+      "sentence": "Она́ игра́ет в пиани́но.",
+      "errorIndex": 2,
+      "corrections": ["на"],
+      "translation": "Cô ấy chơi piano.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Ngôi я: люблю́.",
+      "sentence": "Я люби́ть танцева́ть.",
+      "errorIndex": 1,
+      "corrections": ["люблю́"],
+      "translation": "Tôi thích nhảy.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "люби́ть + cách 4.",
+      "sentence": "Мы лю́бим му́зыка.",
+      "errorIndex": 2,
+      "corrections": ["му́зыку"],
+      "translation": "Chúng tôi thích âm nhạc.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Что ты лю́бишь де́лать?",
+      "alternatives": [],
+      "translation": "Cậu thích làm gì?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Мы вме́сте игра́ем в те́ннис.",
+      "alternatives": ["Мы игра́ем в те́ннис вме́сте.", "Вме́сте мы игра́ем в те́ннис."],
+      "translation": "Chúng tôi cùng chơi quần vợt.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Мою́ подру́гу зову́т Светла́на. Она́ лю́бит спорт: зимо́й она́ игра́ет в волейбо́л, а ле́том пла́вает в мо́ре. Ещё Светла́на игра́ет на гита́ре. Она́ не лю́бит гото́вить.",
+      "translation": "Bạn tôi tên là Svetlana. Cô ấy thích thể thao: mùa đông chơi bóng chuyền, còn mùa hè bơi ở biển. Svetlana còn chơi ghi-ta nữa. Cô ấy không thích nấu ăn.",
+      "statements": [
+        {
+          "text": "Mùa hè Svetlana bơi ở biển.",
+          "answer": "true",
+          "explain": "ле́том пла́вает в мо́ре."
+        },
+        {
+          "text": "Svetlana thích nấu ăn.",
+          "answer": "false",
+          "explain": "Она́ не лю́бит гото́вить."
+        },
+        {
+          "text": "Svetlana hát hay.",
+          "answer": "ni",
+          "explain": "Văn bản không nói Svetlana có hát hay không."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Что ты лю́бишь де́лать?",
+        "Я люблю́ петь. А ты?",
+        "А я игра́ю на гита́ре.",
+        "Отли́чно! Мы мо́жем игра́ть вме́сте."
+      ],
+      "translation": [
+        "Cậu thích làm gì?",
+        "Mình thích hát. Còn cậu?",
+        "Mình chơi ghi-ta.",
+        "Tuyệt! Bọn mình có thể chơi cùng nhau."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Anh ấy thích bóng đá và chơi piano.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Он лю́бит футбо́л и игра́ет на пиани́но.",
+          "correct": true,
+          "explain": "люби́ть + cách 4; nhạc cụ → на."
+        },
+        {
+          "text": "Он лю́бит футбо́л и игра́ет в пиани́но.",
+          "correct": false,
+          "explain": "Nhạc cụ đi với на."
+        },
+        {
+          "text": "Он люблю́ футбо́л и игра́ет на пиани́но.",
+          "correct": false,
+          "explain": "Ngôi он: лю́бит."
+        },
+        {
+          "text": "Он лю́бит в футбо́л и игра́ет на пиани́но.",
+          "correct": false,
+          "explain": "люби́ть không cần в: лю́бит футбо́л."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: sở thích của Ira",
+    "intro": "Ira kể về những việc cô thích làm.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. У меня́ мно́го хо́бби. Я люблю́ пла́вать и игра́ть в те́ннис. Ве́чером я ча́сто рису́ю. А в суббо́ту мы с Минь гото́вим вьетна́мский суп.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Mình có nhiều sở thích. Mình thích bơi và chơi quần vợt. Buổi tối mình hay vẽ. Còn thứ bảy mình với Minh nấu món súp Việt Nam.",
+    "exercises": [
+      {
+        "id": "a1-14.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. У меня́ мно́го хо́бби. Я люблю́ пла́вать и игра́ть в те́ннис. Ве́чером я ча́сто рису́ю. А в суббо́ту мы с Минь гото́вим вьетна́мский суп."
+        },
+        "prompt": "Buổi tối Ira hay làm gì?",
+        "options": [
+          {
+            "text": "Vẽ",
+            "correct": true,
+            "explain": "Ве́чером я ча́сто рису́ю."
+          },
+          {
+            "text": "Bơi",
+            "correct": false,
+            "explain": "Bơi là sở thích, nhưng không nói vào buổi tối."
+          },
+          {
+            "text": "Chơi quần vợt",
+            "correct": false,
+            "explain": "Không nói vào buổi tối."
+          },
+          {
+            "text": "Nấu ăn",
+            "correct": false,
+            "explain": "Nấu ăn là vào thứ bảy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. У меня́ мно́го хо́бби. Я люблю́ пла́вать и игра́ть в те́ннис. Ве́чером я ча́сто рису́ю. А в суббо́ту мы с Минь гото́вим вьетна́мский суп."
+        },
+        "prompt": "Thứ bảy Ira và Minh làm gì?",
+        "options": [
+          {
+            "text": "Nấu súp Việt Nam",
+            "correct": true,
+            "explain": "гото́вим вьетна́мский суп."
+          },
+          {
+            "text": "Chơi quần vợt",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          },
+          {
+            "text": "Đi bơi",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          },
+          {
+            "text": "Vẽ tranh",
+            "correct": false,
+            "explain": "Ira vẽ vào buổi tối."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "люблю́ có л mềm ở cả hai âm tiết.",
+        "audio": {
+          "ru": "Я люблю́ петь."
+        },
+        "answers": ["Я люблю́ петь."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: sở thích của tôi",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý л cứng và л mềm. Mẫu dùng dạng nữ; bạn nam đổi игра́ла thành игра́л.",
+    "lines": [
+      {
+        "ru": "Что ты лю́бишь де́лать?",
+        "vi": "Cậu thích làm gì?"
+      },
+      {
+        "ru": "Я люблю́ рисова́ть и гото́вить.",
+        "vi": "Tôi thích vẽ và nấu ăn."
+      },
+      {
+        "ru": "Я игра́ю в волейбо́л и на пиани́но.",
+        "vi": "Tôi chơi bóng chuyền và chơi piano."
+      },
+      {
+        "ru": "Во Вьетна́ме я ча́сто игра́ла в те́ннис.",
+        "vi": "Hồi ở Việt Nam tôi (nữ) hay chơi quần vợt."
+      },
+      {
+        "ru": "Хо́чешь игра́ть вме́сте?",
+        "vi": "Cậu muốn chơi cùng không?"
+      }
+    ],
+    "tasks": [
+      "Kể 4–5 câu về sở thích của bạn: thích làm gì, chơi môn gì, chơi nhạc cụ gì.",
+      "Hỏi bạn học: «Что ты лю́бишь де́лать?», «Ты игра́ешь на гита́ре?» và mời bạn làm cùng: «Хо́чешь … вме́сте?».",
+      "Ghi âm «у́гол — у́голь», «футбо́л — люблю́»; nghe lại: л cứng và л mềm có khác nhau rõ không?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: sở thích của tôi",
+    "exercises": [
+      {
+        "id": "a1-14.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu về sở thích: bạn thích làm gì lúc rảnh, chơi môn thể thao nào, chơi nhạc cụ gì, thích làm gì cùng bạn bè.",
+        "sample": "В свобо́дное вре́мя я люблю́ чита́ть и рисова́ть. Я игра́ю в волейбо́л. Ещё я игра́ю на гита́ре. Я пою́ пло́хо, но люблю́ му́зыку. В суббо́ту мы с подру́гой вме́сте гото́вим.",
+        "sampleTranslation": "Lúc rảnh tôi thích đọc sách và vẽ. Tôi chơi bóng chuyền. Tôi còn chơi ghi-ta. Tôi hát dở nhưng thích âm nhạc. Thứ bảy tôi và bạn gái cùng nấu ăn.",
+        "criteria": [
+          "люби́ть + động từ nguyên thể hoặc + cách 4.",
+          "игра́ть в + cách 4 (thể thao), на + cách 6 (nhạc cụ).",
+          "Chia đúng люблю́, гото́влю, рису́ю, пою́.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 22,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chúng tôi thích nhảy.",
+        "answers": ["Мы лю́бим танцева́ть."],
+        "traps": [
+          {
+            "answer": "Мы лю́бим танцу́ем.",
+            "explain": "Sau люби́ть dùng nguyên thể."
+          },
+          {
+            "answer": "Мы лю́бят танцева́ть.",
+            "explain": "Ngôi мы: лю́бим."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: người Nga làm gì lúc rảnh?",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Thể thao mùa đông rất phổ biến ở Nga: trượt tuyết, trượt băng, khúc côn cầu trên băng. Mùa hè nhiều gia đình về nhà vườn ở ngoại ô để trồng rau, hái nấm, bơi sông."
+      },
+      {
+        "kind": "p",
+        "text": "Cờ vua là một niềm tự hào của Nga: rất nhiều trẻ em học cờ vua ở các câu lạc bộ sau giờ học, cùng với âm nhạc, múa ba lê và hội hoạ."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Mở đầu câu chuyện",
+        "text": "Hỏi «Что ты лю́бишь де́лать?» hoặc «Како́е у тебя́ хо́бби?» là cách tự nhiên để làm quen. Người Nga thường trả lời khá chi tiết."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["thích làm gì", "люби́ть + nguyên thể", "Я люблю́ рисова́ть."],
+        ["thích cái gì", "люби́ть + cách 4", "Я люблю́ му́зыку."],
+        ["chơi thể thao", "игра́ть в + cách 4", "игра́ть в те́ннис"],
+        ["chơi nhạc cụ", "игра́ть на + cách 6", "игра́ть на гита́ре"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-14.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Они́ … танцева́ть.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "лю́бят",
+            "correct": true,
+            "explain": "Ngôi они́."
+          },
+          {
+            "text": "лю́бите",
+            "correct": false,
+            "explain": "лю́бите là ngôi вы."
+          },
+          {
+            "text": "лю́бит",
+            "correct": false,
+            "explain": "Ngôi он/она́."
+          },
+          {
+            "text": "лю́бим",
+            "correct": false,
+            "explain": "Ngôi мы."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Брат игра́ет …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "в волейбо́л",
+            "correct": true,
+            "explain": "Thể thao → в + cách 4."
+          },
+          {
+            "text": "на волейбо́ле",
+            "correct": false,
+            "explain": "на dùng cho nhạc cụ."
+          },
+          {
+            "text": "волейбо́л",
+            "correct": false,
+            "explain": "Cần в."
+          },
+          {
+            "text": "в волейбо́ле",
+            "correct": false,
+            "explain": "Cần cách 4."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t03",
+        "type": "inflect",
+        "instruction": "Chia động từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я ча́сто [[0]].",
+        "translation": "Tôi hay vẽ.",
+        "gaps": [
+          {
+            "base": "рисова́ть",
+            "form": "я",
+            "answers": ["рису́ю"],
+            "traps": [
+              {
+                "answer": "рисова́ю",
+                "explain": "-ова- → -у-."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Ты игра́ешь на [[0]]?",
+        "translation": "Cậu có chơi ghi-ta không?",
+        "gaps": [
+          {
+            "answers": ["гита́ре"],
+            "options": ["гита́ре", "гита́ру", "гита́ра"],
+            "traps": [
+              {
+                "answer": "гита́ру",
+                "explain": "на + cách 6."
+              },
+              {
+                "answer": "гита́ра",
+                "explain": "Cần cách 6."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t05",
+        "type": "inflect",
+        "instruction": "Chia động từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Ба́бушка [[0]] борщ.",
+        "translation": "Bà nấu súp borsch.",
+        "gaps": [
+          {
+            "base": "гото́вить",
+            "form": "она́",
+            "answers": ["гото́вит"],
+            "traps": [
+              {
+                "answer": "гото́влит",
+                "explain": "Chỉ ngôi я có л."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "пе́сня",
+            "right": "bài hát"
+          },
+          {
+            "left": "хо́бби",
+            "right": "sở thích"
+          },
+          {
+            "left": "отли́чно",
+            "right": "tuyệt"
+          },
+          {
+            "left": "те́ннис",
+            "right": "quần vợt"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Я люблю́ пла́вать."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Tôi thích bơi.",
+            "correct": true,
+            "explain": "люблю́ пла́вать = thích bơi."
+          },
+          {
+            "text": "Tôi thích nhảy.",
+            "correct": false,
+            "explain": "«Nhảy» là танцева́ть."
+          },
+          {
+            "text": "Tôi đang bơi.",
+            "correct": false,
+            "explain": "Câu nói về sở thích, không phải việc đang làm."
+          },
+          {
+            "text": "Tôi thích hát.",
+            "correct": false,
+            "explain": "«Hát» là петь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi thích âm nhạc.",
+        "answers": ["Я люблю́ му́зыку."],
+        "traps": [
+          {
+            "answer": "Я люблю́ му́зыка.",
+            "explain": "люби́ть + cách 4: му́зыку."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["танцева́ть", "пиани́но", "вме́сте"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-14.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Thể thao → в.",
+        "sentence": "Ма́ша игра́ет на те́ннис.",
+        "errorIndex": 2,
+        "corrections": ["в"],
+        "translation": "Masha chơi quần vợt.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
