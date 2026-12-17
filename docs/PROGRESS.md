@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2, #3, #4, #5 đã gộp; đang làm PR 2b
+## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b đã mở, chờ duyệt
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
 
@@ -81,7 +81,33 @@
       được cache theo cấp. Đề tự soạn: 30 câu từ vựng – ngữ pháp, 4 bài đọc (10 câu), 13 câu nghe (giọng kseniya, xenia, baya),
       2 bài viết tự chấm, 4 nhiệm vụ nói có ghi âm và tiêu chí tự chấm. Ngưỡng đạt 66% mỗi phần (xem QUESTIONS mục 12),
       giữ điểm cao nhất trong meta `exam:a1`. Logic `src/lib/exam.ts` có unit test; e2e `tests/e2e/exam.spec.ts`.
-- [ ] Rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] Kiểm tra lại người nói: mọi hội thoại A1 (01–14) và bài nghe đều do nhân vật nữ nói, giọng kseniya / xenia /
+      baya, dùng dạng giống cái đúng (была́, ра́да, чита́ла, игра́ла); nhân vật nam chỉ được nhắc tới. Sửa: người kể bài nghe
+      A1-04 nói «Я учи́тельница» (trước là учи́тель); thêm từ учи́тельница vào A1-02.
+- [x] Rà soát toàn bộ nội dung A1 (trọng âm, chính tả, ngữ pháp, bản dịch). Sửa: A1-03 bài nghe «Моя́ семья́ не больша́я»
+      → «ма́ленькая» (viết rời không chuẩn; câu hỏi và giải thích sửa theo); A1-05 «Мы гуля́ем в па́рке?» → «Гуля́ем в
+      па́рке?» (lời rủ tự nhiên hơn); A1-08 «Хо́чешь смотре́ть?» → «Хо́чешь?»; A1-09 dịch «Còn hai chị uống gì ạ?» (người
+      phục vụ hỏi cả hai); A1-10 dịch «подру́га» thành «bạn (nữ)», tránh hiểu thành «bạn gái». Audio các câu sửa đã sinh lại.
+- [x] Tài liệu: bảng Unit A0–A1 và thi thử trong `docs/CURRICULUM.md`, phần còn thiếu so với khung A1.
+
+### Kiểm tra cuối PR 2b (2026-12-17)
+
+- `npm run check` sạch (ESLint, Prettier, `tsc`, `validate:content --strict` 0 lỗi 0 cảnh báo, 196 unit test).
+- `npm run build` không lỗi; JS lần tải đầu **82,2 KB gzip** / 200 KB.
+- E2E Playwright toàn bộ (375px và 1280px): **124/124 qua**, gồm chặn request ra ngoài origin, axe-core, offline,
+  smoke cho 20 Unit, thi thử.
+- Lighthouse điện thoại (11 trang, gồm `#/exam/a1`): hiệu năng 91–98, ba mục còn lại đều 100.
+- Audio MP3 32 kbps mono (Silero, giọng nữ): **A0 2,3 MB** (387 file), **A1 10,9 MB** (1 285 file), **A2 0,07 MB**
+  (21 file), **chung 0,23 MB** (31 file); tổng 13,5 MB. File theo dõi trong git khoảng 20 MB, `.git` khoảng 34 MB — rất xa
+  ngưỡng 500 MB.
+- Từ điển: 131 mục A0, 354 mục A1. 1 638 đơn vị nội dung đang `reviewed: false` chờ duyệt.
+
+### Bước tiếp theo
+
+1. Chủ dự án duyệt PR 2b; bật GitHub Pages và Yandex (xem `docs/DEPLOY.md`), trả lời `docs/QUESTIONS.md` (mục 1 giấy
+   phép Silero, mục 12 ngưỡng đạt).
+2. Bổ sung A1 cho đủ khung (sức khoẻ, thời tiết, du lịch, cách 3 cơ bản; tăng từ vựng về gần ~780).
+3. Giai đoạn 3: A2 và B1.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 

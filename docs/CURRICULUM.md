@@ -100,11 +100,36 @@ và tiếng lóng phổ thông (không thô tục); chuẩn chính âm (орфо
 
 ## Kế hoạch Unit
 
-**Đã có (Giai đoạn 1):** A1-01 «Знако́мство — Làm quen» — đủ 11 phần, 25 từ, 27 bài luyện tập, 4 bài nghe,
-2 bài viết, 10 câu kiểm tra.
+**Đã có (Giai đoạn 1 và 2):** 6 Unit A0, 14 Unit A1 và bài thi thử Элементарный. Mọi Unit đủ 11 phần
+(mục 4.4), mọi nội dung đang ở trạng thái `reviewed: false`.
 
-**Giai đoạn 2 (dự kiến, chủ điểm tự chọn theo khung A1):**
-A0: chữ cái và âm (3–4 Unit), trọng âm và giảm nguyên âm, phụ âm cứng/mềm và vô thanh hoá, ngữ điệu ИК-1…4.
-A1: gia đình; nghề nghiệp và học tập; nhà ở và thành phố (cách 6); mua sắm, giá cả (số đếm, cách 2); đồ ăn, quán
-cà phê; thời gian và lịch (giờ, ngày trong tuần); một ngày của tôi (động từ nhóm 1/2); hỏi đường (куда / где);
-sở thích (quá khứ); sức khoẻ; thời tiết; du lịch, ga tàu; ôn tập + thi thử Элементарный.
+| Unit  | Chủ điểm                           | Ngữ pháp, phát âm trọng tâm                        | Từ  | Bài luyện |
+| ----- | ---------------------------------- | -------------------------------------------------- | --- | --------- |
+| A0-01 | Алфави́т — chữ quen và chữ lạ       | bảng chữ cái, chữ in                               | 24  | 17        |
+| A0-02 | Сыр, мир, мёд                      | nguyên âm cứng/mềm, ы/и                            | 20  | 18        |
+| A0-03 | Хлеб и друг                        | hữu thanh/vô thanh, vô thanh hoá cuối từ, đồng hoá | 20  | 18        |
+| A0-04 | Щи и борщ                          | ш ж щ ч ц, р rung, л cứng/mềm, ъ và ь              | 24  | 17        |
+| A0-05 | Молоко́ и вода́                      | trọng âm, а́канье, и́канье                           | 20  | 18        |
+| A0-06 | Кто э́то? Что э́то?                  | ngữ điệu ИК-1…ИК-4, chữ viết tay                   | 18  | 18        |
+| A1-01 | Знако́мство — làm quen              | ты/вы, имя-отчество, из + cách 2                   | 21  | 27        |
+| A1-02 | Кто э́то? Что э́то? — của ai         | giống, số nhiều, мой/твой/чей                      | 23  | 21        |
+| A1-03 | Моя́ семья́ — gia đình               | tính từ, hoà hợp giống                             | 23  | 20        |
+| A1-04 | Где вы живёте? — nơi ở, nơi làm    | cách 6 với в/на                                    | 18  | 26        |
+| A1-05 | Что ты де́лаешь? — một ngày của tôi | động từ nhóm 1                                     | 21  | 24        |
+| A1-06 | Вы говори́те по-ру́сски? — ngôn ngữ  | động từ nhóm 2, по-ру́сски                          | 18  | 23        |
+| A1-07 | В магази́не — mua sắm               | cách 4, хоте́ть, giá cả                             | 19  | 24        |
+| A1-08 | Кото́рый час? — thời gian, lịch     | giờ, ngày trong tuần, số đếm                       | 22  | 24        |
+| A1-09 | В кафе́ — quán cà phê               | есть, пить, bữa ăn                                 | 21  | 23        |
+| A1-10 | Где вы бы́ли? — cuối tuần vừa qua   | thì quá khứ, быть                                  | 19  | 24        |
+| A1-11 | У меня́ есть… — ký túc xá           | у меня́ есть, нет + cách 2                          | 17  | 23        |
+| A1-12 | В го́роде — đi lại, hỏi đường       | где/куда́, идти́/ходи́ть, е́хать/е́здить, на + xe       | 20  | 24        |
+| A1-13 | О чём э́та кни́га? — sách, Пу́шкин    | о/об + cách 6, đại từ cách 6                       | 15  | 23        |
+| A1-14 | Что ты лю́бишь де́лать? — sở thích   | люби́ть, игра́ть в/на, -ова-/-ева-                   | 14  | 23        |
+
+**Thi thử Элементарный** (`content/exam/a1.json`, `#/exam/a1`): 5 phần theo định dạng ТРКИ (từ vựng–ngữ pháp 30
+câu, đọc 4 văn bản/10 câu, nghe 13 câu, viết 2 bài, nói 4 nhiệm vụ). Chỉ mô phỏng **định dạng**, không chép đề thi
+thật. Ngưỡng đạt 66% mỗi phần là ước tính (xem `docs/QUESTIONS.md`).
+
+**Còn thiếu so với khung A1** (đưa vào bổ sung A1 hoặc đầu A2): sức khoẻ, thời tiết, du lịch/ga tàu, cách 3 cơ bản
+(мне нра́вится, мне ну́жно). Từ điển hiện có 354 mục cấp A1 (cộng 131 mục A0 là 485), dưới mức ~780 của tối thiểu từ vựng ТРКИ
+Элементарный; phần thiếu sẽ bù dần ở các Unit bổ sung.
