@@ -187,6 +187,17 @@ button {
 .data-table caption + thead tr:first-child th {
   border-top: 1px solid var(--line);
 }
+/* Màn hình hẹp: thu đệm ngang để bảng 4–5 cột vừa khổ 360–375px, đỡ phải cuộn ngang. */
+@media (max-width: 480px) {
+  .data-table th,
+  .data-table td {
+    padding-inline: var(--sp-2);
+  }
+  .data-table th:first-child,
+  .data-table td:first-child {
+    padding-inline-start: var(--sp-3);
+  }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *,

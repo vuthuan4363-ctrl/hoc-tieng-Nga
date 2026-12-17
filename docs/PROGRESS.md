@@ -1,6 +1,20 @@
 # Tiến độ dự án
 
-## Trạng thái: PR 2a đã gộp (#2); PR sửa giao diện nhỏ (#3) chờ gộp; tiếp theo là PR 2b
+## Trạng thái: PR 2a (#2) và PR sửa giao diện (#3) đã gộp; đang làm PR 2b
+
+### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
+
+- [x] **A1-02 «Кто э́то? Что э́то?»** — giống của danh từ (он/она́/оно́), số nhiều cách 1 (-ы/-и, -а/-я, quy tắc
+      7 chữ), đại từ sở hữu мой/твой/наш/ваш/его́/её/их và чей; trọng âm di động ở số nhiều (пи́сьма, словари́,
+      учителя́). 22 từ (мой, оно́, они́, письмо́ chuyển từ `content/lexicon/a1.json`), 21 bài luyện tập, 3 bài nghe,
+      10 câu kiểm tra; 91 đoạn audio mới.
+- [x] **Sửa lỗi hiển thị dấu trọng âm (ảnh hưởng mọi trang, cả A0)**: Manrope không có dấu tổ hợp U+0301 và không
+      có điểm neo dấu trên nguyên âm Kirin (kiểm tra bằng fontTools, kể cả bản đầy đủ trên google/fonts), nên «моя́»
+      bị vẽ dấu lệch. Bỏ subset cyrillic của Manrope; chữ Kirin trong thân bài dùng Noto Sans bản biến thiên
+      (100–900, có U+0301 và neo dấu cho mọi nguyên âm). Xem DECISIONS mục 30.
+- [x] Bảng 4–5 cột vừa khổ 375px (thu đệm ngang của ô bảng ở màn hình ≤ 480px).
+- [x] `build_lemmas.py`: chấp nhận biến thể chuẩn khác có trong bảng dạng của pymorphy3 (учителя́ / учители).
+- [ ] A1-03 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
 

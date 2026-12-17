@@ -48,11 +48,11 @@ Ghi chú:
 
 ## 4. Phông chữ
 
-| Thành phần                                                                                                 | Dùng cho                                                     | Giấy phép                                          |
-| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------- |
-| Unbounded 5.3.1 (gói `@fontsource/unbounded`; tập con latin, latin-ext, cyrillic, vietnamese; đậm 600/700) | Tiêu đề, số lớn                                              | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
-| Manrope bản biến thiên 5.3.2 (gói `@fontsource-variable/manrope`; trục độ đậm 200–800)                     | Chữ thân, nút, giao diện                                     | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
-| Noto Sans 5.3.1 (gói `@fontsource/noto-sans`; latin-ext, cyrillic; 400/700)                                | Dự phòng cho ký hiệu IPA và ký tự Manrope/Unbounded không có | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
+| Thành phần                                                                                                 | Dùng cho                                                | Giấy phép                                          |
+| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | -------------------------------------------------- |
+| Unbounded 5.3.1 (gói `@fontsource/unbounded`; tập con latin, latin-ext, cyrillic, vietnamese; đậm 600/700) | Tiêu đề, số lớn                                         | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
+| Manrope bản biến thiên 5.3.2 (gói `@fontsource-variable/manrope`; latin, latin-ext, vietnamese; 200–800)   | Chữ thân tiếng Việt, nút, giao diện                     | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
+| Noto Sans bản biến thiên 5.3.1 (gói `@fontsource-variable/noto-sans`; latin-ext, cyrillic; 100–900)        | Chữ Kirin trong thân bài (có dấu trọng âm), ký hiệu IPA | SIL Open Font License 1.1 (`public/fonts/OFL.txt`) |
 
 ## 5. Thư viện chạy trong ứng dụng (đóng gói vào bản build)
 

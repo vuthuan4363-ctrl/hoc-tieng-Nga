@@ -53,8 +53,8 @@ Mỗi mục: quyết định — lý do — hệ quả.
 20. **Màu chỉnh cho đạt WCAG AA** (Giai đoạn 2a, đã duyệt): so với DESIGN.md, `--ok` ở chế độ sáng tối hơn
     (`#0B7A4F`), `--pri-soft` ở chế độ tối là `#1B2349`, chữ trên nút chính/xanh lá ở chế độ tối dùng màu tối
     (`--on-pri`, `--on-ok`). Test `tests/unit/contrast.test.ts` kiểm mọi cặp chữ/nền.
-21. **Phông chữ**: Unbounded (tiêu đề) + Manrope bản biến thiên (thân chữ) theo DESIGN.md, Noto Sans làm dự phòng
-    cho ký hiệu IPA. Tất cả OFL 1.1, tự host, sinh lại bằng `npm run build:fonts`.
+21. **Phông chữ**: Unbounded (tiêu đề) + Manrope bản biến thiên (thân chữ) theo DESIGN.md, Noto Sans cho ký hiệu
+    IPA và chữ Kirin (xem mục 30). Tất cả OFL 1.1, tự host, sinh lại bằng `npm run build:fonts`.
 22. **Không có «tim»/mạng**: màn hình bài tập chỉ hiện «Câu 4/12»; sai không bị khoá bài (mục 7: không dùng cơ chế
     gây áp lực).
 23. **Điều hướng**: 5 mục chính (Hôm nay, Lộ trình, Ôn tập, Trò chơi, Từ điển); danh sách cấp/Unit nằm trong trang
@@ -74,3 +74,7 @@ Mỗi mục: quyết định — lý do — hệ quả.
     bật khi khả thi (mục 15.3).
 29. **Danh sách tuần trong Lộ trình được thu gọn** (tuần trước, tuần này và 6 tuần tới) với nút «Hiện tất cả N tuần»;
     chế độ «Theo tháng» cho cái nhìn tổng thể.
+30. **Chữ Kirin trong thân bài dùng Noto Sans, không dùng Manrope**: Manrope (cả bản đầy đủ) không có dấu trọng âm
+    tổ hợp U+0301 và không neo dấu trên nguyên âm Kirin, nên dấu trọng âm bị lệch (rõ nhất ở я́, ю́). `--font-sans` là
+    `'Manrope', 'Noto Sans', …` và Manrope không khai báo subset cyrillic, nên chữ Việt/Latin vẫn là Manrope còn chữ
+    Kirin rơi xuống Noto Sans bản biến thiên (đủ mọi độ đậm). Tiêu đề Unbounded có sẵn U+0301 nên giữ nguyên.

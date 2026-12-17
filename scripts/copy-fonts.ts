@@ -5,11 +5,13 @@
  *
  * - Unbounded 600/700 (tiêu đề) — bản tĩnh.
  * - Manrope 200–800 (nội dung) — bản biến thiên (variable): một file mỗi subset thay cho năm file tĩnh.
- * - Noto Sans 400/700 — font dự phòng cho ký hiệu IPA và cho từ tiếng Nga có dấu trọng âm nếu cần.
+ * - Noto Sans 100–900 (bản biến thiên) — chữ Kirin trong nội dung và ký hiệu IPA.
  *
- * Thứ tự khai báo có chủ đích: với các unicode-range chồng nhau, trình duyệt xét quy tắc khai báo SAU
- * trước tiên. Vì vậy subset cyrillic (chứa U+0301 — dấu trọng âm) được khai báo cuối cùng để dấu
- * trọng âm luôn lấy từ cùng file với chữ Kirin đứng trước nó và được định vị đúng.
+ * Vì sao chữ Kirin không dùng Manrope: Manrope (kể cả bản đầy đủ trên google/fonts) KHÔNG có dấu
+ * trọng âm tổ hợp U+0301 và không có điểm neo dấu trên nguyên âm Kirin, nên «моя́» bị vẽ dấu lệch
+ * sang bên. Bỏ subset cyrillic của Manrope để chữ Kirin rơi xuống Noto Sans — font có U+0301 và
+ * neo dấu cho mọi nguyên âm Kirin, nên nguyên âm và dấu trọng âm luôn nằm trong cùng một file.
+ * Unbounded (tiêu đề) có sẵn U+0301 và neo dấu nên giữ subset cyrillic.
  * Kết quả được commit; không cần chạy lúc build thường.
  */
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
@@ -40,12 +42,12 @@ const FACES: Face[] = [
     file: (s: string) => `manrope-${s}-wght-normal.woff2`,
     weight: '200 800',
   },
-  ...['400', '700'].map((w) => ({
+  {
     family: 'Noto Sans',
-    pkg: '@fontsource/noto-sans',
-    file: (s: string) => `noto-sans-${s}-${w}-normal.woff2`,
-    weight: w,
-  })),
+    pkg: '@fontsource-variable/noto-sans',
+    file: (s: string) => `noto-sans-${s}-wght-normal.woff2`,
+    weight: '100 900',
+  },
 ];
 
 /** Lấy unicode-range của một subset từ CSS của gói. */
@@ -66,8 +68,9 @@ mkdirSync(OUT, { recursive: true });
 let css = `/* Sinh tự động bởi scripts/copy-fonts.ts — đừng sửa tay. Font: SIL OFL 1.1 (xem CREDITS.md). */\n`;
 for (const f of FACES)
   for (const s of SUBSETS) {
-    // Noto Sans chỉ làm dự phòng cho IPA (latin-ext) và chữ Kirin.
+    // Noto Sans chỉ dùng cho IPA (latin-ext) và chữ Kirin; Manrope bỏ subset cyrillic (xem đầu file).
     if (f.family === 'Noto Sans' && (s === 'vietnamese' || s === 'latin')) continue;
+    if (f.family === 'Manrope' && s === 'cyrillic') continue;
     const name = f.file(s);
     copyFileSync(join(root, 'node_modules', f.pkg, 'files', name), join(OUT, name));
     css += `@font-face {

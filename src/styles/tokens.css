@@ -53,8 +53,9 @@
 
   /* ---------- Chữ ---------- */
   --font-head: 'Unbounded', 'Manrope', system-ui, sans-serif;
+  /* Chữ Kirin rơi xuống Noto Sans: Manrope không có dấu trọng âm U+0301 (xem scripts/copy-fonts.ts). */
   --font-sans:
-    'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif;
+    'Manrope', 'Noto Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
   /* Ký hiệu IPA: Manrope thiếu nhiều ký tự IPA nên dùng Noto Sans. */
   --font-ipa: 'Noto Sans', 'Manrope', system-ui, sans-serif;
   --font-scale: 1;

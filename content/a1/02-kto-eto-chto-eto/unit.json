@@ -1,0 +1,1773 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-02",
+  "level": "a1",
+  "order": 2,
+  "titleRu": "Кто э́то? Что э́то?",
+  "titleVi": "Của ai? Giống và số nhiều của danh từ",
+  "minutes": 50,
+  "topics": ["nghề nghiệp", "đồ dùng", "của ai"],
+  "goals": [
+    "Hỏi và trả lời «Кто э́то? Что э́то? Чей э́то …?».",
+    "Xác định giống của danh từ và thay bằng он, она́, оно́.",
+    "Lập số nhiều của danh từ (cách 1) và đọc đúng trọng âm số nhiều.",
+    "Dùng мой, твой, наш, ваш, его́, её, их đúng với danh từ.",
+    "Nói nghề nghiệp của người trong gia đình."
+  ],
+  "vocab": [
+    {
+      "id": "moj",
+      "ru": "мой",
+      "ipa": "moj",
+      "vi": ["của tôi"],
+      "pos": "pron",
+      "note": "Hoà hợp với danh từ: мой брат, моя́ ма́ма, моё окно́, мои́ кни́ги.",
+      "examples": [
+        {
+          "ru": "Э́то мой брат, а э́то моя́ ма́ма.",
+          "vi": "Đây là anh trai tôi, còn đây là mẹ tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "forms": {
+        "fem": "моя́",
+        "neut": "моё",
+        "plural": "мои́"
+      }
+    },
+    {
+      "id": "tvoj",
+      "ru": "твой",
+      "ipa": "tvoj",
+      "vi": ["của bạn (ngôi ты)"],
+      "pos": "pron",
+      "forms": {
+        "fem": "твоя́",
+        "neut": "твоё",
+        "plural": "твои́"
+      },
+      "note": "Dùng với người mình gọi là ты.",
+      "examples": [
+        {
+          "ru": "Э́то твоя́ су́мка?",
+          "vi": "Đây là túi của bạn à?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nash",
+      "ru": "наш",
+      "ipa": "naʂ",
+      "vi": ["của chúng tôi, của chúng ta"],
+      "pos": "pron",
+      "forms": {
+        "fem": "на́ша",
+        "neut": "на́ше",
+        "plural": "на́ши"
+      },
+      "examples": [
+        {
+          "ru": "Э́то наш учи́тель.",
+          "vi": "Đây là thầy giáo của chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vash",
+      "ru": "ваш",
+      "ipa": "vaʂ",
+      "vi": ["của anh/chị/các bạn (ngôi вы)"],
+      "pos": "pron",
+      "forms": {
+        "fem": "ва́ша",
+        "neut": "ва́ше",
+        "plural": "ва́ши"
+      },
+      "viNote": "Lịch sự với một người cũng dùng ваш: «Э́то ва́ша су́мка?» (Đây là túi của chị ạ?).",
+      "examples": [
+        {
+          "ru": "Э́то ваш ключ?",
+          "vi": "Đây là chìa khoá của anh à?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ego-poss",
+      "ru": "его́",
+      "ipa": "jɪˈvo",
+      "vi": ["của anh ấy, của nó"],
+      "pos": "pron",
+      "note": "Không đổi theo danh từ: его́ брат, его́ ма́ма, его́ пи́сьма. Chữ г đọc là [в].",
+      "viNote": "Viết г nhưng đọc [jɪˈvo] — đừng đọc «e-gô».",
+      "examples": [
+        {
+          "ru": "Э́то его́ компью́тер.",
+          "vi": "Đây là máy tính của anh ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "eyo-poss",
+      "ru": "её",
+      "ipa": "jɪˈjo",
+      "vi": ["của cô ấy, của bà ấy"],
+      "pos": "pron",
+      "note": "Không đổi theo danh từ: её брат, её ма́ма.",
+      "examples": [
+        {
+          "ru": "А э́то её фотогра́фия.",
+          "vi": "Còn đây là ảnh của cô ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ikh-poss",
+      "ru": "их",
+      "ipa": "ix",
+      "vi": ["của họ"],
+      "pos": "pron",
+      "note": "Không đổi theo danh từ: их дом, их кварти́ра.",
+      "examples": [
+        {
+          "ru": "Э́то их дом.",
+          "vi": "Đây là nhà của họ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chej",
+      "ru": "чей",
+      "ipa": "tɕej",
+      "vi": ["của ai"],
+      "pos": "pron",
+      "forms": {
+        "fem": "чья",
+        "neut": "чьё",
+        "plural": "чьи"
+      },
+      "note": "Hoà hợp với danh từ được hỏi: чей ключ? чья су́мка? чьё письмо́? чьи кни́ги?",
+      "examples": [
+        {
+          "ru": "Чей э́то слова́рь? — Мой.",
+          "vi": "Từ điển này của ai? — Của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ono",
+      "ru": "оно́",
+      "ipa": "ɐˈno",
+      "vi": ["nó (giống trung: đồ vật, sự việc)"],
+      "pos": "pron",
+      "examples": [
+        {
+          "ru": "Где окно́? — Вот оно́.",
+          "vi": "Cửa sổ đâu? — Nó đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oni",
+      "ru": "они́",
+      "ipa": "ɐˈnʲi",
+      "vi": ["họ, chúng nó"],
+      "pos": "pron",
+      "examples": [
+        {
+          "ru": "Где кни́ги? — Вот они́.",
+          "vi": "Mấy quyển sách đâu? — Chúng đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vrach",
+      "ru": "врач",
+      "ipa": "vratɕ",
+      "vi": ["bác sĩ"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "врача́",
+        "nomPl": "врачи́"
+      },
+      "note": "Dùng cho cả nam và nữ: Она́ врач.",
+      "examples": [
+        {
+          "ru": "Моя́ ма́ма — врач.",
+          "vi": "Mẹ tôi là bác sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "inzhener",
+      "ru": "инжене́р",
+      "ipa": "ɪnʐɨˈnʲer",
+      "vi": ["kỹ sư"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "инжене́ра",
+        "nomPl": "инжене́ры"
+      },
+      "examples": [
+        {
+          "ru": "Его́ па́па — инжене́р.",
+          "vi": "Bố anh ấy là kỹ sư."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchitel",
+      "ru": "учи́тель",
+      "ipa": "ʊˈtɕitʲɪlʲ",
+      "vi": ["thầy giáo, giáo viên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "учи́теля",
+        "nomPl": "учителя́"
+      },
+      "note": "Số nhiều đặc biệt: учителя́ (trọng âm chuyển ra cuối).",
+      "viNote": "Tận cùng bằng -ь nhưng là giống đực — phải học thuộc.",
+      "examples": [
+        {
+          "ru": "Наш учи́тель — Серге́й Ива́нович.",
+          "vi": "Thầy giáo của chúng tôi là thầy Sergey Ivanovich."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhurnalist",
+      "ru": "журнали́ст",
+      "ipa": "ʐʊrnɐˈlʲist",
+      "vi": ["nhà báo"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "журнали́ста",
+        "nomPl": "журнали́сты"
+      },
+      "examples": [
+        {
+          "ru": "Она́ журнали́ст.",
+          "vi": "Cô ấy là nhà báo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "fotografiya",
+      "ru": "фотогра́фия",
+      "ipa": "fətɐˈɡrafʲɪjə",
+      "vi": ["tấm ảnh, bức ảnh"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "фотогра́фии",
+        "nomPl": "фотогра́фии"
+      },
+      "examples": [
+        {
+          "ru": "Чья э́то фотогра́фия?",
+          "vi": "Bức ảnh này của ai?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "slovar",
+      "ru": "слова́рь",
+      "ipa": "slɐˈvarʲ",
+      "vi": ["từ điển"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "словаря́",
+        "nomPl": "словари́"
+      },
+      "viNote": "Tận cùng bằng -ь và là giống đực: мой слова́рь (không phải «моя́ слова́рь»).",
+      "examples": [
+        {
+          "ru": "Вот мой слова́рь.",
+          "vi": "Từ điển của tôi đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "klyuch",
+      "ru": "ключ",
+      "ipa": "klʲutɕ",
+      "vi": ["chìa khoá"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ключа́",
+        "nomPl": "ключи́"
+      },
+      "examples": [
+        {
+          "ru": "Где мой ключ?",
+          "vi": "Chìa khoá của tôi đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sumka",
+      "ru": "су́мка",
+      "ipa": "ˈsumkə",
+      "vi": ["cái túi (xách)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "су́мки",
+        "nomPl": "су́мки"
+      },
+      "examples": [
+        {
+          "ru": "Э́то твоя́ су́мка?",
+          "vi": "Đây là túi của bạn à?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kompyuter",
+      "ru": "компью́тер",
+      "ipa": "kɐmˈpʲjutɨr",
+      "vi": ["máy tính"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "компью́тера",
+        "nomPl": "компью́теры"
+      },
+      "examples": [
+        {
+          "ru": "Вот наш компью́тер.",
+          "vi": "Máy tính của chúng tôi đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obshchezhitie",
+      "ru": "общежи́тие",
+      "ipa": "ɐpɕːɪˈʐɨtʲɪjə",
+      "vi": ["ký túc xá"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "общежи́тия",
+        "nomPl": "общежи́тия"
+      },
+      "examples": [
+        {
+          "ru": "Э́то на́ше общежи́тие.",
+          "vi": "Đây là ký túc xá của chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mozhno",
+      "ru": "мо́жно",
+      "ipa": "ˈmoʐnə",
+      "vi": ["được phép, có thể"],
+      "pos": "adv",
+      "note": "Dùng để xin phép: «Мо́жно?» — Được không ạ?",
+      "examples": [
+        {
+          "ru": "Э́то твоя́ ру́чка? Мо́жно?",
+          "vi": "Đây là bút của cậu à? Mình dùng được không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pismo",
+      "ru": "письмо́",
+      "ipa": "pʲɪsʲˈmo",
+      "vi": ["bức thư"],
+      "pos": "noun",
+      "gender": "n",
+      "animate": false,
+      "forms": {
+        "genSg": "письма́",
+        "nomPl": "пи́сьма"
+      },
+      "examples": [
+        {
+          "ru": "Чьё э́то письмо́? — Её.",
+          "vi": "Lá thư này của ai? — Của cô ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Bức ảnh trên bàn",
+    "situation": "Minh và Maxim ở chung phòng ký túc xá. Maxim nhìn thấy một bức ảnh trên bàn của Minh.",
+    "speakers": [
+      {
+        "id": "maxim",
+        "name": "Макси́м",
+        "role": "sinh viên Nga",
+        "voice": "denis"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "sinh viên Việt Nam",
+        "voice": "dmitri"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "maxim",
+        "ru": "Минь, чья э́то фотогра́фия?",
+        "vi": "Minh ơi, ảnh này của ai thế?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Моя́. Э́то моя́ семья́.",
+        "vi": "Của mình. Đây là gia đình mình."
+      },
+      {
+        "speaker": "maxim",
+        "ru": "А кто э́то?",
+        "vi": "Thế đây là ai?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Э́то мой па́па. Он инжене́р.",
+        "vi": "Đây là bố mình. Bố là kỹ sư."
+      },
+      {
+        "speaker": "maxim",
+        "ru": "А э́то твоя́ ма́ма?",
+        "vi": "Còn đây là mẹ cậu à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да. Она́ врач. А э́то мой брат и его́ соба́ка.",
+        "vi": "Ừ. Mẹ là bác sĩ. Còn đây là anh trai mình và con chó của anh ấy."
+      },
+      {
+        "speaker": "maxim",
+        "ru": "Хоро́шая фотогра́фия! А что э́то? Э́то твои́ пи́сьма?",
+        "vi": "Ảnh đẹp đấy! Còn đây là gì? Thư của cậu à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Нет, э́то не мои́ пи́сьма. Э́то пи́сьма Ива́на.",
+        "vi": "Không, đây không phải thư của mình. Đây là thư của Ivan."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Giống của danh từ: он, она́, оно́",
+      "id": "a1-02.g.gender",
+      "summary": "Mỗi danh từ tiếng Nga có một giống: đực, cái hoặc trung. Thường đoán được giống qua chữ cái cuối của từ. Giống quyết định đại từ thay thế (он/она́/оно́) và dạng của мой, твой…",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đoán giống qua đuôi",
+          "head": ["Giống", "Đuôi", "Ví dụ", "Thay bằng"],
+          "rows": [
+            ["đực", "phụ âm, -й", "стол, ключ, врач", "он"],
+            ["cái", "-а, -я", "су́мка, фотогра́фия", "она́"],
+            ["trung", "-о, -е", "письмо́, окно́, мо́ре", "оно́"],
+            ["đực hoặc cái", "-ь", "слова́рь, учи́тель (đực); тетра́дь, ночь (cái)", "học thuộc"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Ngoại lệ hay gặp",
+          "text": "Từ chỉ nam giới tận cùng -а/-я vẫn là giống đực: па́па, дя́дя. Nghề nghiệp như врач, инжене́р, журнали́ст là giống đực nhưng dùng cho cả nữ: «Она́ врач»."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Где слова́рь? — Вот он.",
+              "vi": "Từ điển đâu? — Nó đây."
+            },
+            {
+              "ru": "Где су́мка? — Вот она́.",
+              "vi": "Cái túi đâu? — Nó đây."
+            },
+            {
+              "ru": "Где письмо́? — Вот оно́.",
+              "vi": "Lá thư đâu? — Nó đây."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt không có giống ngữ pháp: «nó» dùng cho mọi đồ vật. Tiếng Nga phải chọn он, она́ hay оно́ theo giống của danh từ, kể cả với đồ vật: слова́рь → он, су́мка → она́.",
+        "Đừng đoán giống theo nghĩa: «cái túi» không có gì «nữ tính», nhưng су́мка là giống cái vì tận cùng bằng -а."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Số nhiều của danh từ (cách 1)",
+      "id": "a1-02.g.plural",
+      "summary": "Danh từ giống đực và cái thường thêm -ы hoặc -и ở số nhiều; danh từ giống trung đổi -о thành -а, -е thành -я.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đuôi số nhiều",
+          "head": ["Số ít", "Số nhiều", "Ví dụ"],
+          "rows": [
+            ["phụ âm", "+ ы", "журнали́ст → журнали́сты"],
+            ["-а", "-ы", "су́мка → су́мки*"],
+            ["-ь, -я, -й", "-и", "слова́рь → словари́, фотогра́фия → фотогра́фии"],
+            ["-о", "-а", "письмо́ → пи́сьма, окно́ → о́кна"],
+            ["-е", "-я", "мо́ре → моря́"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Quy tắc 7 chữ",
+          "text": "Sau г, к, х, ж, ш, щ, ч không bao giờ viết ы mà viết и: су́мка → су́мки, кни́га → кни́ги, врач → врачи́, ключ → ключи́, каранда́ш → карандаши́."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Trọng âm có thể đổi chỗ",
+          "text": "Ở số nhiều trọng âm hay di chuyển: стол → столы́, письмо́ → пи́сьма, окно́ → о́кна, слова́рь → словари́, учи́тель → учителя́. Hãy học số nhiều cùng với từ."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt thêm «các», «những» trước danh từ và không đổi từ. Tiếng Nga đổi đuôi của chính danh từ: «các bức thư» = пи́сьма.",
+        "Người Việt hay quên đổi đuôi khi đã có số đếm hay từ «nhiều» trong câu. Ở tiếng Nga, số nhiều luôn phải thể hiện ở đuôi."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Của ai? мой, твой, наш, ваш, его́, её, их",
+      "id": "a1-02.g.possessive",
+      "summary": "Đại từ sở hữu мой, твой, наш, ваш và từ hỏi чей đổi dạng theo giống và số của danh từ đi sau. Còn его́, её, их không bao giờ đổi.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hoà hợp với danh từ (đực · cái · trung · số nhiều)",
+          "head": ["", "đực", "cái", "trung", "nhiều"],
+          "rows": [
+            ["của tôi", "мой", "моя́", "моё", "мои́"],
+            ["của bạn", "твой", "твоя́", "твоё", "твои́"],
+            ["của chúng tôi", "наш", "на́ша", "на́ше", "на́ши"],
+            ["của anh/chị", "ваш", "ва́ша", "ва́ше", "ва́ши"],
+            ["của ai?", "чей", "чья", "чьё", "чьи"],
+            ["của anh ấy, cô ấy, họ", "его́, её, их", "(không đổi)", "(không đổi)", "(không đổi)"]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Чей э́то ключ? — Мой.",
+              "vi": "Chìa khoá này của ai? — Của tôi."
+            },
+            {
+              "ru": "Чья э́то су́мка? — Твоя́.",
+              "vi": "Cái túi này của ai? — Của bạn."
+            },
+            {
+              "ru": "Чьи э́то кни́ги? — На́ши.",
+              "vi": "Mấy quyển sách này của ai? — Của chúng tôi."
+            },
+            {
+              "ru": "Э́то её слова́рь и её су́мка.",
+              "vi": "Đây là từ điển và túi của cô ấy."
+            }
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Chọn dạng đúng",
+          "steps": [
+            "Xác định giống/số của danh từ: су́мка → giống cái",
+            "Chọn dạng cùng giống: моя́, твоя́, на́ша, ва́ша, чья",
+            "его́/её/их: giữ nguyên"
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt đặt «của tôi» sau danh từ và không đổi: «túi của tôi», «sách của tôi». Tiếng Nga đặt мой trước danh từ và đổi theo danh từ: моя́ су́мка, мои́ кни́ги.",
+        "его́ không phải «anh ấy» ở đây mà là «của anh ấy»: его́ брат = anh trai của anh ấy."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm di động ở số nhiều",
+    "id": "a1-02.pr.plural-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nhiều danh từ đổi chỗ trọng âm khi chuyển sang số nhiều. Nguyên âm mất trọng âm sẽ bị giảm (а́канье), nên từ nghe khác hẳn. Nghe và đọc theo từng cặp."
+      },
+      {
+        "kind": "table",
+        "caption": "Cặp luyện tập",
+        "head": ["Số ít", "Số nhiều"],
+        "rows": [
+          ["стол", "столы́"],
+          ["письмо́", "пи́сьма"],
+          ["окно́", "о́кна"],
+          ["слова́рь", "словари́"],
+          ["учи́тель", "учителя́"],
+          ["врач", "врачи́"]
+        ]
+      }
+    ],
+    "drill": [
+      {
+        "ru": "письмо́ — пи́сьма",
+        "vi": "lá thư — những lá thư"
+      },
+      {
+        "ru": "окно́ — о́кна",
+        "vi": "cửa sổ — những cửa sổ"
+      },
+      {
+        "ru": "слова́рь — словари́",
+        "vi": "từ điển — những cuốn từ điển"
+      },
+      {
+        "ru": "учи́тель — учителя́",
+        "vi": "thầy giáo — các thầy giáo"
+      },
+      {
+        "ru": "Чьи э́то пи́сьма?",
+        "vi": "Những lá thư này của ai?"
+      }
+    ],
+    "exercises": ["a1-02.p10", "a1-02.p11", "a1-02.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-02.p01",
+      "type": "match",
+      "instruction": "Nối nghề nghiệp với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "врач",
+          "right": "bác sĩ"
+        },
+        {
+          "left": "инжене́р",
+          "right": "kỹ sư"
+        },
+        {
+          "left": "учи́тель",
+          "right": "giáo viên"
+        },
+        {
+          "left": "журнали́ст",
+          "right": "nhà báo"
+        },
+        {
+          "left": "студе́нт",
+          "right": "sinh viên"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p02",
+      "type": "match",
+      "instruction": "Nối đồ vật với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ключ",
+          "right": "chìa khoá"
+        },
+        {
+          "left": "су́мка",
+          "right": "cái túi"
+        },
+        {
+          "left": "слова́рь",
+          "right": "từ điển"
+        },
+        {
+          "left": "компью́тер",
+          "right": "máy tính"
+        },
+        {
+          "left": "фотогра́фия",
+          "right": "bức ảnh"
+        },
+        {
+          "left": "письмо́",
+          "right": "lá thư"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p03",
+      "type": "mcq",
+      "instruction": "Chọn đại từ thay thế đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.gender",
+      "difficulty": 1,
+      "prompt": "Где фотогра́фия? — Вот …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "она́",
+          "correct": true,
+          "explain": "фотогра́фия tận cùng -я → giống cái → она́."
+        },
+        {
+          "text": "он",
+          "correct": false,
+          "explain": "он dùng cho danh từ giống đực (стол, ключ…)."
+        },
+        {
+          "text": "оно́",
+          "correct": false,
+          "explain": "оно́ dùng cho giống trung (-о, -е)."
+        },
+        {
+          "text": "они́",
+          "correct": false,
+          "explain": "они́ dùng cho số nhiều; ở đây chỉ có một bức ảnh."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p04",
+      "type": "mcq",
+      "instruction": "Chọn đại từ thay thế đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.gender",
+      "difficulty": 2,
+      "prompt": "Где слова́рь? — Вот …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "он",
+          "correct": true,
+          "explain": "слова́рь là giống đực (cần học thuộc vì tận cùng -ь)."
+        },
+        {
+          "text": "она́",
+          "correct": false,
+          "explain": "Nhiều từ tận cùng -ь là giống cái (тетра́дь), nhưng слова́рь là giống đực."
+        },
+        {
+          "text": "оно́",
+          "correct": false,
+          "explain": "оно́ dùng cho từ tận cùng -о, -е."
+        },
+        {
+          "text": "они́",
+          "correct": false,
+          "explain": "Chỉ có một cuốn từ điển."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p05",
+      "type": "mcq",
+      "instruction": "Chọn đại từ thay thế đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.gender",
+      "difficulty": 1,
+      "prompt": "Где письмо́? — Вот …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "оно́",
+          "correct": true,
+          "explain": "письмо́ tận cùng -о → giống trung → оно́."
+        },
+        {
+          "text": "он",
+          "correct": false,
+          "explain": "он cho giống đực."
+        },
+        {
+          "text": "она́",
+          "correct": false,
+          "explain": "она́ cho giống cái."
+        },
+        {
+          "text": "они́",
+          "correct": false,
+          "explain": "они́ cho số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của đại từ sở hữu.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.possessive",
+      "difficulty": 1,
+      "text": "Э́то [[0]] су́мка, а э́то [[1]] ключ.",
+      "translation": "Đây là túi của tôi, còn đây là chìa khoá của tôi.",
+      "gaps": [
+        {
+          "answers": ["моя́"],
+          "options": ["мой", "моя́", "моё", "мои́"],
+          "traps": [
+            {
+              "answer": "мой",
+              "explain": "су́мка là giống cái → моя́."
+            },
+            {
+              "answer": "моё",
+              "explain": "моё dùng cho giống trung."
+            },
+            {
+              "answer": "мои́",
+              "explain": "мои́ dùng cho số nhiều."
+            }
+          ]
+        },
+        {
+          "answers": ["мой"],
+          "options": ["мой", "моя́", "моё", "мои́"],
+          "traps": [
+            {
+              "answer": "моя́",
+              "explain": "ключ là giống đực → мой."
+            },
+            {
+              "answer": "моё",
+              "explain": "моё dùng cho giống trung."
+            },
+            {
+              "answer": "мои́",
+              "explain": "мои́ dùng cho số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p07",
+      "type": "gap",
+      "instruction": "Chọn từ hỏi đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.possessive",
+      "difficulty": 1,
+      "text": "[[0]] э́то письмо́? — Моё.",
+      "translation": "Lá thư này của ai? — Của tôi.",
+      "gaps": [
+        {
+          "answers": ["Чьё"],
+          "options": ["Чей", "Чья", "Чьё", "Чьи"],
+          "traps": [
+            {
+              "answer": "Чей",
+              "explain": "чей cho giống đực; письмо́ giống trung."
+            },
+            {
+              "answer": "Чья",
+              "explain": "чья cho giống cái."
+            },
+            {
+              "answer": "Чьи",
+              "explain": "чьи cho số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p08",
+      "type": "inflect",
+      "instruction": "Viết dạng số nhiều của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.plural",
+      "difficulty": 2,
+      "text": "Вот мои́ [[0]] и мои́ [[1]].",
+      "translation": "Đây là những quyển sách và những cây bút của tôi.",
+      "gaps": [
+        {
+          "base": "кни́га",
+          "form": "số nhiều",
+          "answers": ["кни́ги"],
+          "traps": [
+            {
+              "answer": "кни́гы",
+              "explain": "Sau к không viết ы (quy tắc 7 chữ) → кни́ги."
+            },
+            {
+              "answer": "кни́га",
+              "explain": "мои́ là số nhiều, danh từ cũng phải ở số nhiều."
+            }
+          ]
+        },
+        {
+          "base": "ру́чка",
+          "form": "số nhiều",
+          "answers": ["ру́чки"],
+          "traps": [
+            {
+              "answer": "ру́чкы",
+              "explain": "Sau к viết и, không viết ы."
+            },
+            {
+              "answer": "ру́чка",
+              "explain": "Cần dạng số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p09",
+      "type": "inflect",
+      "instruction": "Viết dạng số nhiều của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.plural",
+      "difficulty": 2,
+      "text": "Где на́ши [[0]]? — Вот они́.",
+      "translation": "Những lá thư của chúng ta đâu? — Đây này.",
+      "gaps": [
+        {
+          "base": "письмо́",
+          "form": "số nhiều",
+          "answers": ["пи́сьма"],
+          "traps": [
+            {
+              "answer": "письмы́",
+              "explain": "Danh từ giống trung -о đổi thành -а, không thêm -ы."
+            },
+            {
+              "answer": "письмо́",
+              "explain": "на́ши và они́ cho thấy số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p10",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Ở số nhiều trọng âm của các từ này đã đổi chỗ so với số ít.",
+      "words": ["столы́", "пи́сьма", "о́кна", "словари́", "учителя́", "врачи́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "пи́сьма"
+      },
+      "prompt": "Bạn nghe số ít hay số nhiều?",
+      "options": [
+        {
+          "text": "Số nhiều: «những lá thư»",
+          "correct": true,
+          "explain": "Trọng âm ở âm tiết đầu: пи́сьма, đuôi -а → số nhiều."
+        },
+        {
+          "text": "Số ít: «lá thư»",
+          "correct": false,
+          "explain": "Số ít là письмо́, trọng âm ở cuối."
+        },
+        {
+          "text": "Số ít: «quyển sách»",
+          "correct": false,
+          "explain": "Quyển sách là кни́га."
+        },
+        {
+          "text": "Số nhiều: «những từ»",
+          "correct": false,
+          "explain": "Những từ là слова́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p12",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Вот словари́."
+      },
+      "prompt": "Câu bạn nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Đây là những cuốn từ điển.",
+          "correct": true,
+          "explain": "словари́ là số nhiều của слова́рь."
+        },
+        {
+          "text": "Đây là cuốn từ điển.",
+          "correct": false,
+          "explain": "Số ít sẽ là «Вот слова́рь», trọng âm ở -ва́-."
+        },
+        {
+          "text": "Đây là những từ.",
+          "correct": false,
+          "explain": "«Những từ» là слова́."
+        },
+        {
+          "text": "Đây là các thầy giáo.",
+          "correct": false,
+          "explain": "«Các thầy giáo» là учителя́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p13",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.possessive",
+      "difficulty": 1,
+      "text": "Э́то А́нна. Э́то [[0]] су́мка.",
+      "translation": "Đây là Anna. Đây là túi của cô ấy.",
+      "gaps": [
+        {
+          "answers": ["её"],
+          "options": ["её", "его́", "их", "моя́"],
+          "traps": [
+            {
+              "answer": "его́",
+              "explain": "его́ là «của anh ấy»; А́нна là nữ → её."
+            },
+            {
+              "answer": "их",
+              "explain": "их là «của họ»."
+            },
+            {
+              "answer": "моя́",
+              "explain": "моя́ là «của tôi»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Đây là máy tính của chúng tôi.",
+      "answers": ["Э́то наш компью́тер."],
+      "traps": [
+        {
+          "answer": "Э́то на́ша компью́тер.",
+          "explain": "компью́тер là giống đực → наш."
+        },
+        {
+          "answer": "Э́то компью́тер наш.",
+          "explain": "Đại từ sở hữu thường đứng trước danh từ: наш компью́тер."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bức ảnh này của ai?",
+      "answers": ["Чья э́то фотогра́фия?"],
+      "traps": [
+        {
+          "answer": "Чей э́то фотогра́фия?",
+          "explain": "фотогра́фия là giống cái → чья."
+        },
+        {
+          "answer": "Кто э́то фотогра́фия?",
+          "explain": "«Của ai» là чей/чья, không phải кто."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p16",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Э́то не мои́ пи́сьма.",
+      "alternatives": [],
+      "translation": "Đây không phải là những lá thư của tôi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "слова́рь là giống đực (dù tận cùng -ь) → мой.",
+      "sentence": "Э́то моя́ слова́рь.",
+      "errorIndex": 1,
+      "corrections": ["мой"],
+      "translation": "Đây là từ điển của tôi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 3,
+      "explain": "Đại từ sở hữu hoà hợp với danh từ учи́тель (giống đực), không theo người được nói tới → наш.",
+      "sentence": "Она́ на́ша учи́тель.",
+      "errorIndex": 1,
+      "corrections": ["наш"],
+      "translation": "Cô ấy là giáo viên của chúng tôi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p19",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то на́ша ко́мната. Тут мой стол и мой компью́тер. А там стол Макси́ма. Его́ кни́ги тут, а его́ су́мка там. Чей э́то ключ? Не зна́ю.",
+      "translation": "Đây là phòng của chúng tôi. Ở đây là bàn và máy tính của tôi. Còn đằng kia là bàn của Maxim. Sách của cậu ấy ở đây, còn túi của cậu ấy ở đằng kia. Chìa khoá này của ai? Tôi không biết.",
+      "statements": [
+        {
+          "text": "Máy tính ở trên bàn của người kể.",
+          "answer": "true",
+          "explain": "Тут мой стол и мой компью́тер."
+        },
+        {
+          "text": "Túi của Maxim ở đây.",
+          "answer": "false",
+          "explain": "Его́ су́мка там — túi ở đằng kia."
+        },
+        {
+          "text": "Chìa khoá là của Maxim.",
+          "answer": "ni",
+          "explain": "Người kể không biết chìa khoá của ai."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p20",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Чья э́то су́мка?", "Моя́.", "А ключ?", "Ключ то́же мой."],
+      "translation": [
+        "Cái túi này của ai?",
+        "Của tôi.",
+        "Còn chìa khoá?",
+        "Chìa khoá cũng của tôi."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p21",
+      "type": "transform",
+      "instruction": "Biến đổi câu theo yêu cầu.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.plural",
+      "difficulty": 2,
+      "source": "Э́то мой слова́рь.",
+      "task": "Chuyển sang số nhiều.",
+      "answers": ["Э́то мои́ словари́."],
+      "traps": [
+        {
+          "answer": "Э́то мой словари́.",
+          "explain": "мой cũng phải chuyển sang số nhiều: мои́."
+        },
+        {
+          "answer": "Э́то мои́ словаря́.",
+          "explain": "Số nhiều của слова́рь có đuôi -и: словари́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: phòng của chúng tôi",
+    "intro": "Một sinh viên giới thiệu đồ đạc trong phòng ký túc xá.",
+    "audio": [
+      {
+        "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ива́на. Э́то его́ компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ его́.",
+        "voice": "denis"
+      }
+    ],
+    "translation": "Đây là phòng của chúng tôi. Đây là bàn của tôi, còn đằng kia là bàn của Ivan. Đây là máy tính của cậu ấy. Những quyển sách này của ai? Đây là sách của tôi. Còn cái túi không phải của tôi, nó là của cậu ấy.",
+    "exercises": [
+      {
+        "id": "a1-02.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ива́на. Э́то его́ компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ его́."
+        },
+        "prompt": "Máy tính là của ai?",
+        "options": [
+          {
+            "text": "Của Ivan",
+            "correct": true,
+            "explain": "Э́то его́ компью́тер — его́ chỉ Ivan."
+          },
+          {
+            "text": "Của người kể",
+            "correct": false,
+            "explain": "Người kể nói về sách của mình, không phải máy tính."
+          },
+          {
+            "text": "Của cả hai",
+            "correct": false,
+            "explain": "Bài nghe nói его́ компью́тер."
+          },
+          {
+            "text": "Không rõ",
+            "correct": false,
+            "explain": "Bài nghe nói rõ: его́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ива́на. Э́то его́ компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ его́."
+        },
+        "prompt": "Cái túi là của ai?",
+        "options": [
+          {
+            "text": "Của Ivan",
+            "correct": true,
+            "explain": "Су́мка не моя́, она́ его́."
+          },
+          {
+            "text": "Của người kể",
+            "correct": false,
+            "explain": "Người kể nói «не моя́»."
+          },
+          {
+            "text": "Của cả hai",
+            "correct": false,
+            "explain": "Túi của Ivan."
+          },
+          {
+            "text": "Của thầy giáo",
+            "correct": false,
+            "explain": "Bài nghe không nói về thầy giáo."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "чьи (số nhiều) vì кни́ги là số nhiều.",
+        "audio": {
+          "ru": "Чьи э́то кни́ги?"
+        },
+        "answers": ["Чьи э́то кни́ги?"],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: đồ của ai?",
+    "intro": "Nghe mẫu rồi đọc theo. Ghi âm và nghe lại, chú ý trọng âm ở số nhiều.",
+    "lines": [
+      {
+        "ru": "Чей э́то ключ? — Мой.",
+        "vi": "Chìa khoá này của ai? — Của tôi."
+      },
+      {
+        "ru": "Чья э́то су́мка? — Её.",
+        "vi": "Cái túi này của ai? — Của cô ấy."
+      },
+      {
+        "ru": "Чьё э́то письмо́? — Твоё.",
+        "vi": "Lá thư này của ai? — Của bạn."
+      },
+      {
+        "ru": "Чьи э́то пи́сьма? — На́ши.",
+        "vi": "Những lá thư này của ai? — Của chúng tôi."
+      },
+      {
+        "ru": "Мой па́па — инжене́р, а моя́ ма́ма — врач.",
+        "vi": "Bố tôi là kỹ sư, còn mẹ tôi là bác sĩ."
+      }
+    ],
+    "tasks": [
+      "Cầm từng đồ vật quanh bạn, tự hỏi «Чей/Чья/Чьё э́то …?» và trả lời.",
+      "Giới thiệu nghề nghiệp của 3 người trong gia đình bạn: «Мой брат — …».",
+      "Ghi âm cặp письмо́ — пи́сьма và so sánh với mẫu: trọng âm có đổi chỗ không?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: giới thiệu đồ vật và nghề nghiệp",
+    "exercises": [
+      {
+        "id": "a1-02.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bạn có một bức ảnh gia đình. Viết 4–5 câu giới thiệu: đây là ai, họ làm nghề gì, đồ vật trong ảnh là của ai.",
+        "sample": "Э́то моя́ фотогра́фия. Э́то мой па́па. Он инжене́р. А э́то моя́ ма́ма. Она́ врач. Вот её су́мка.",
+        "sampleTranslation": "Đây là ảnh của tôi. Đây là bố tôi. Bố là kỹ sư. Còn đây là mẹ tôi. Mẹ là bác sĩ. Đây là túi của mẹ.",
+        "criteria": [
+          "Dùng đúng мой/моя́/моё/мои́ theo giống của danh từ.",
+          "Dùng его́/её khi nói đồ của người khác.",
+          "Không dùng «là» (есть) trong câu «Он инжене́р».",
+          "Mỗi câu kết thúc bằng dấu chấm."
+        ],
+        "minWords": 15,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Đây là những cuốn từ điển của các bạn à?",
+        "answers": ["Э́то ва́ши словари́?"],
+        "traps": [
+          {
+            "answer": "Э́то ваш словари́?",
+            "explain": "словари́ là số nhiều → ва́ши."
+          },
+          {
+            "answer": "Э́то ва́ши словары́?",
+            "explain": "Sau phụ âm mềm (-рь) số nhiều dùng -и, không dùng -ы: словари́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: ký túc xá sinh viên",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Sinh viên nước ngoài ở Nga thường sống trong ký túc xá của trường (общежи́тие). Một phòng thường có 2–3 người; bếp và nhà tắm có thể dùng chung cho cả tầng."
+      },
+      {
+        "kind": "p",
+        "text": "Người Nga coi trọng đồ dùng cá nhân: trước khi dùng đồ của bạn cùng phòng, hãy hỏi «Э́то твоё? Мо́жно?» (Cái này của cậu à? Mình dùng được không?). Hỏi trước là phép lịch sự cơ bản."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Ở chung với người Nga",
+        "text": "Nhiều sinh viên Việt Nam kể rằng ở chung phòng với sinh viên Nga giúp tiến bộ tiếng Nga nhanh nhất: mỗi ngày đều phải hỏi «чей э́то?», «где мой ключ?»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "đực", "cái", "trung", "số nhiều"],
+      "rows": [
+        ["đuôi", "phụ âm, -й, -ь*", "-а, -я, -ь*", "-о, -е", "-ы/-и, -а/-я"],
+        ["thay bằng", "он", "она́", "оно́", "они́"],
+        ["của tôi", "мой", "моя́", "моё", "мои́"],
+        ["của ai?", "чей", "чья", "чьё", "чьи"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-02.t01",
+        "type": "mcq",
+        "instruction": "Chọn đại từ thay thế đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Где су́мка? — Вот …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "она́",
+            "correct": true,
+            "explain": "су́мка giống cái."
+          },
+          {
+            "text": "он",
+            "correct": false,
+            "explain": "он cho giống đực."
+          },
+          {
+            "text": "оно́",
+            "correct": false,
+            "explain": "оно́ cho giống trung."
+          },
+          {
+            "text": "они́",
+            "correct": false,
+            "explain": "Chỉ có một cái túi."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Э́то [[0]] письмо́.",
+        "translation": "Đây là lá thư của bạn.",
+        "gaps": [
+          {
+            "answers": ["твоё"],
+            "options": ["твой", "твоя́", "твоё", "твои́"],
+            "traps": [
+              {
+                "answer": "твой",
+                "explain": "письмо́ là giống trung → твоё."
+              },
+              {
+                "answer": "твоя́",
+                "explain": "твоя́ cho giống cái."
+              },
+              {
+                "answer": "твои́",
+                "explain": "твои́ cho số nhiều."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t03",
+        "type": "gap",
+        "instruction": "Chọn từ hỏi đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "[[0]] э́то кни́ги?",
+        "translation": "Những quyển sách này của ai?",
+        "gaps": [
+          {
+            "answers": ["Чьи"],
+            "options": ["Чей", "Чья", "Чьё", "Чьи"],
+            "traps": [
+              {
+                "answer": "Чей",
+                "explain": "кни́ги là số nhiều → чьи."
+              },
+              {
+                "answer": "Чья",
+                "explain": "кни́ги là số nhiều → чьи."
+              },
+              {
+                "answer": "Чьё",
+                "explain": "кни́ги là số nhiều → чьи."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t04",
+        "type": "inflect",
+        "instruction": "Viết dạng số nhiều.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Вот на́ши [[0]].",
+        "translation": "Đây là những chìa khoá của chúng tôi.",
+        "gaps": [
+          {
+            "base": "ключ",
+            "form": "số nhiều",
+            "answers": ["ключи́"],
+            "traps": [
+              {
+                "answer": "ключы",
+                "explain": "Sau ч không viết ы → ключи́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t05",
+        "type": "inflect",
+        "instruction": "Viết dạng số nhiều.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Где мои́ [[0]]?",
+        "translation": "Những tấm ảnh của tôi đâu?",
+        "gaps": [
+          {
+            "base": "фотогра́фия",
+            "form": "số nhiều",
+            "answers": ["фотогра́фии"],
+            "traps": [
+              {
+                "answer": "фотогра́фиы",
+                "explain": "Từ tận cùng -я có số nhiều -и."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "врач",
+            "right": "bác sĩ"
+          },
+          {
+            "left": "слова́рь",
+            "right": "từ điển"
+          },
+          {
+            "left": "ключ",
+            "right": "chìa khoá"
+          },
+          {
+            "left": "учи́тель",
+            "right": "giáo viên"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Э́то его́ су́мка."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Đây là túi của anh ấy.",
+            "correct": true,
+            "explain": "его́ = của anh ấy."
+          },
+          {
+            "text": "Đây là túi của cô ấy.",
+            "correct": false,
+            "explain": "Của cô ấy là её."
+          },
+          {
+            "text": "Đây là túi của tôi.",
+            "correct": false,
+            "explain": "Của tôi là моя́."
+          },
+          {
+            "text": "Đây là túi của họ.",
+            "correct": false,
+            "explain": "Của họ là их."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Đây là thầy giáo của chúng tôi.",
+        "answers": ["Э́то наш учи́тель."],
+        "traps": [
+          {
+            "answer": "Э́то на́ша учи́тель.",
+            "explain": "учи́тель là giống đực → наш."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["пи́сьма", "словари́", "учителя́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-02.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "фотогра́фия là giống cái → чья.",
+        "sentence": "Чей э́то фотогра́фия?",
+        "errorIndex": 0,
+        "corrections": ["Чья"],
+        "translation": "Bức ảnh này của ai?",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
