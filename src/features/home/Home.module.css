@@ -57,10 +57,6 @@
     grid-template-columns: minmax(0, 1fr);
     min-height: 0;
   }
-  .art {
-    height: 170px;
-    order: -1;
-  }
 }
 .heroText {
   padding: 28px;
@@ -130,6 +126,14 @@
   height: 100%;
   display: block;
   min-height: 0;
+}
+/* Điện thoại: minh hoạ thấp (~150px) để tên bài và nút Bắt đầu nằm trong màn hình đầu tiên.
+   Đặt sau quy tắc .art chung để không bị height: 100% ghi đè. */
+@media (max-width: 620px) {
+  .art {
+    height: 150px;
+    order: -1;
+  }
 }
 
 /* ---------- Mục tiêu ngày ---------- */

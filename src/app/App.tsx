@@ -6,7 +6,6 @@ import { addStudySeconds } from '../lib/progress';
 import type { ProgressStore } from '../lib/storage/types';
 import { StoreContext, initStore, loadSettings, storageIsPersistent } from '../lib/store';
 import { Layout } from './Layout';
-import { PwaPrompt } from './PwaPrompt';
 import { ROUTE_TITLES, renderRoute } from './routes';
 import { useRoute } from './router';
 
@@ -95,7 +94,6 @@ export function App() {
     <StoreContext.Provider value={store}>
       <Layout route={route} mainRef={mainRef} ready={!!store}>
         {body}
-        <PwaPrompt />
       </Layout>
     </StoreContext.Provider>
   );

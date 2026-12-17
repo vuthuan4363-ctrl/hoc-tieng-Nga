@@ -1,6 +1,16 @@
 # Tiến độ dự án
 
-## Trạng thái: PR 2a xong, chờ chủ dự án kiểm tra giao diện (giao diện mới + lộ trình cá nhân hoá + A0)
+## Trạng thái: PR 2a đã gộp (#2); PR sửa giao diện nhỏ (#3) chờ gộp; tiếp theo là PR 2b
+
+### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
+
+- [x] Thanh «Đã có phiên bản mới — Tải lại» (kèm nút «Để sau») nằm ngay dưới thanh trên, dính khi cuộn
+      (`src/app/PwaPrompt.tsx`: `UpdateBar`). E2E mô phỏng một lần deploy mới bằng service worker thật.
+- [x] Điện thoại: minh hoạ trong thẻ bài tiếp theo cao 150px (trước đó quy tắc `height: 100%` ghi đè nên cao
+      ~320px), cắt giữa; khi chưa có lộ trình, thẻ bài tiếp theo đứng trước lời mời lập lộ trình → tên bài và nút
+      Bắt đầu nằm trong màn hình đầu tiên ở 360×740 và 375×812.
+- [x] Toast «sẵn sàng offline» đặt theo chiều cao THẬT của thanh điều hướng đáy (đo bằng ResizeObserver →
+      `--bottom-nav-real`), không che thanh đáy kể cả khi phóng chữ 200% (có e2e kiểm tra).
 
 Cập nhật: 2026-12-16. Chủ dự án đã duyệt kế hoạch Giai đoạn 2, chia làm hai PR:
 

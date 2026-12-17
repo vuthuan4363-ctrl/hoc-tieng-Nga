@@ -143,7 +143,9 @@ export default function HomePage() {
       </div>
       <div class={s.grid}>
         <div class={s.col}>
-          <TodayCard data={plan} session={session} />
+          {/* Đã có lộ trình: «Hôm nay học gì» là việc chính. Chưa có: bài tiếp theo lên trước để tên bài và
+              nút Bắt đầu nằm trong màn hình đầu tiên, lời mời lập lộ trình đứng ngay sau. */}
+          {plan.state.goal && <TodayCard data={plan} session={session} />}
           {next ? (
             <HeroCard
               unit={next}
@@ -159,6 +161,7 @@ export default function HomePage() {
               </p>
             </Card>
           )}
+          {!plan.state.goal && <TodayCard data={plan} session={session} />}
           <div class={s.duo}>
             <GoalCard minutes={minutes} goal={dayGoal} activity={activity} />
             <ReviewCard words={words} grammar={grammar} mistakes={wrong} />
