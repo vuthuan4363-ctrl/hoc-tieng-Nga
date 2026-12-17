@@ -133,18 +133,7 @@ test('ảnh chụp mẫu chữ có dấu trọng âm (tiêu đề và nội dung
     await Promise.all(loads);
     await document.fonts.ready;
   });
-  try {
-    await expect(page.locator('#specimen')).toHaveScreenshot('stress-specimen.png', {
-      maxDiffPixelRatio: 0.02,
-    });
-  } catch (e) {
-    // TẠM: in ảnh thực tế trên CI ra log để so sánh (artifact không tải được từ môi trường phát triển).
-    if (process.env.CI) {
-      const buf = await page.locator('#specimen').screenshot();
-      console.log(
-        `SPECIMEN-${test.info().project.name}-BEGIN${buf.toString('base64')}SPECIMEN-END`,
-      );
-    }
-    throw e;
-  }
+  await expect(page.locator('#specimen')).toHaveScreenshot('stress-specimen.png', {
+    maxDiffPixelRatio: 0.02,
+  });
 });
