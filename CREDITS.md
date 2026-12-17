@@ -46,6 +46,11 @@ Ghi chú:
   cần được chủ dự án xác minh thêm trước khi phát hành chính thức (`docs/QUESTIONS.md`). Nếu không đạt, chỉ cần chạy
   lại `npm run build:audio` với một giọng.
 
+### Giọng người thật
+
+Bản thu người thật (`public/audio/human/`) được dùng thay cho giọng máy khi có. Mỗi người thu phải ký giấy đồng ý và
+được ghi trong `content/audio/human.json` (xem `docs/RECORDING-GUIDE.md`). **Hiện chưa có bản thu người thật nào.**
+
 ## 4. Phông chữ
 
 | Thành phần                                                                                                 | Dùng cho                                                | Giấy phép                                          |

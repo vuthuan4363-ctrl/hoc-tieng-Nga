@@ -19,6 +19,7 @@ const Demo = lazyPage<PageProps>(() => import('../features/demo/DemoPage'));
 const About = lazyPage<PageProps>(() => import('../features/about/AboutPage'));
 const More = lazyPage<PageProps>(() => import('../features/about/MorePage'));
 const AdminReview = lazyPage<PageProps>(() => import('../features/admin/ReviewAdminPage'));
+const AdminAudio = lazyPage<PageProps>(() => import('../features/admin/AudioAdminPage'));
 const Games = lazyPage<PageProps>(() => import('../features/games/GamesPage'));
 const Onboarding = lazyPage<PageProps>(() => import('../features/plan/OnboardingPage'));
 const Placement = lazyPage<PageProps>(() => import('../features/plan/PlacementPage'));
@@ -47,7 +48,14 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
   demo: (p) => <Demo {...p} />,
   about: (p) => <About {...p} />,
   more: (p) => <More {...p} />,
-  admin: (p) => (p.route.segments[1] === 'review' ? <AdminReview {...p} /> : <NotFound {...p} />),
+  admin: (p) =>
+    p.route.segments[1] === 'review' ? (
+      <AdminReview {...p} />
+    ) : p.route.segments[1] === 'audio' ? (
+      <AdminAudio {...p} />
+    ) : (
+      <NotFound {...p} />
+    ),
 };
 
 export function renderRoute(route: Route) {

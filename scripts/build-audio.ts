@@ -10,6 +10,8 @@ import { tmpdir } from 'node:os';
 import { join, relative } from 'node:path';
 import { audioKey } from '../src/lib/hash';
 import { CONTENT, ROOT, collectAudio, loadContent } from './lib/content';
+import { loadMorph } from './lib/dict';
+import { ttsIssues } from './lib/tts-check';
 
 interface Override {
   match: string;
@@ -38,6 +40,17 @@ if (c.issues.length) {
   process.exit(1);
 }
 const items = collectAudio(c);
+// Không sinh audio từ văn bản thiếu trọng âm hoặc ё: giọng máy sẽ đọc sai.
+const yo = loadMorph()?.yo ?? {};
+const bad = [...new Set(items.map((it) => it.text))].flatMap((t) =>
+  ttsIssues(t, yo).map((i) => `${i.message} trong «${t}»`),
+);
+for (const o of overrides) bad.push(...ttsIssues(o.say, yo).map((i) => `overrides: ${i.message}`));
+if (bad.length) {
+  console.error(bad.slice(0, 20).join('\n'));
+  console.error(`${bad.length} lỗi văn bản TTS — sửa nội dung rồi chạy lại.`);
+  process.exit(1);
+}
 const AUDIO = join(ROOT, 'public', 'audio');
 const wanted = new Set<string>();
 const jobs: { voice: string; text: string; say: string; out: string }[] = [];
@@ -60,7 +73,9 @@ if (jobs.length) {
 }
 if (process.argv.includes('--prune') && existsSync(AUDIO)) {
   let n = 0;
-  for (const bucket of readdirSync(AUDIO))
+  for (const bucket of readdirSync(AUDIO)) {
+    // Bản thu người thật không bao giờ bị xoá tự động (validate:content cảnh báo file lệch tên).
+    if (bucket === 'human') continue;
     for (const f of readdirSync(join(AUDIO, bucket))) {
       const p = join(AUDIO, bucket, f);
       if (f.endsWith('.mp3') && !wanted.has(p)) {
@@ -68,5 +83,6 @@ if (process.argv.includes('--prune') && existsSync(AUDIO)) {
         n++;
       }
     }
+  }
   console.log(`Đã xoá ${n} file audio không dùng.`);
 }

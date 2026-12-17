@@ -8,7 +8,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { RuInput } from '../../components/RuInput';
 import { Button, cls } from '../../components/ui';
 import { Snail, Volume2 } from 'lucide-preact';
-import { play } from '../../lib/audio';
+import { SLOW_RATE, play } from '../../lib/audio';
 import {
   SETTINGS,
   clock,
@@ -228,7 +228,7 @@ export function ListenGame({
           >
             <Volume2 size={24} aria-hidden="true" />
           </Button>
-          <Button variant="ghost" onClick={() => void play({ ...req, rate: 0.7 })}>
+          <Button variant="ghost" onClick={() => void play({ ...req, rate: SLOW_RATE })}>
             <Snail size={18} aria-hidden="true" />
             Nghe chậm
           </Button>

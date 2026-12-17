@@ -30,3 +30,9 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
 10. **Từ trong test xếp lớp.** 43 từ A1 và 34 từ A2 dùng trong ngân hàng câu hỏi xếp lớp đang nằm ở
     `content/lexicon/`; chúng sẽ được chuyển vào các Unit A1 (PR 2b) và A2 (Giai đoạn 3). Chủ dự án có muốn người
     duyệt kiểm ngân hàng câu hỏi xếp lớp trước khi phát hành không?
+11. **Cần người bản ngữ nghe duyệt audio A0–A1 trước khi giới thiệu rộng rãi.** Toàn bộ audio hiện do máy đọc
+    (Piper, hai giọng nam). Văn bản đã có đủ trọng âm và ё (được kiểm tra tự động), nhưng giọng máy vẫn có thể đọc
+    sai âm hoặc ngữ điệu, nhất là ở từ đơn và câu hỏi. Đề nghị: một người bản ngữ (lý tưởng là giáo viên tiếng Nga)
+    nghe toàn bộ audio A0–A1 ở trang `#/admin/audio`, đánh dấu lỗi và xuất file; các đoạn sai được sửa hoặc thay
+    bằng bản thu người thật theo `docs/RECORDING-GUIDE.md` (cần giấy đồng ý của người thu). Chủ dự án có tìm được
+    người nghe duyệt / người thu âm (nên có một giọng nữ) không?

@@ -78,3 +78,9 @@ Mỗi mục: quyết định — lý do — hệ quả.
     tổ hợp U+0301 và không neo dấu trên nguyên âm Kirin, nên dấu trọng âm bị lệch (rõ nhất ở я́, ю́). `--font-sans` là
     `'Manrope', 'Noto Sans', …` và Manrope không khai báo subset cyrillic, nên chữ Việt/Latin vẫn là Manrope còn chữ
     Kirin rơi xuống Noto Sans bản biến thiên (đủ mọi độ đậm). Tiêu đề Unbounded có sẵn U+0301 nên giữ nguyên.
+31. **Chất lượng phát âm**: văn bản đưa vào TTS thiếu trọng âm hoặc thiếu ё là **lỗi** (`validate:content` và
+    `build:audio` đều chặn, `scripts/lib/tts-check.ts`). Bản thu người thật cùng tên trong `public/audio/human/`
+    được ưu tiên hơn giọng máy: danh sách khoá nằm trong `catalog.humanAudio` (sinh lúc build) nên trình phát không
+    phải thử tải rồi nhận 404; lỗi tải thì lùi về giọng máy rồi Web Speech. Bản thu người thật bắt buộc có người
+    thu và ngày ký giấy đồng ý trong `content/audio/human.json`. Trang ẩn `#/admin/audio` để nghe duyệt và xuất lỗi.
+    Nút «Nghe chậm» (0,75×, giữ cao độ) cho từng câu hội thoại.

@@ -1,6 +1,13 @@
-import { Square, Volume2 } from 'lucide-preact';
+import { Snail, Square, Volume2 } from 'lucide-preact';
 import { useEffect, useState } from 'preact/hooks';
-import { onAudioState, play, requestId, stopAudio, type PlayRequest } from '../lib/audio';
+import {
+  SLOW_RATE,
+  onAudioState,
+  play,
+  requestId,
+  stopAudio,
+  type PlayRequest,
+} from '../lib/audio';
 import { t } from '../lib/i18n';
 import { Button } from './ui';
 
@@ -11,13 +18,16 @@ interface Props extends PlayRequest {
   small?: boolean;
   /** Nút tròn lớn, nền nhạt màu chính (Từ của ngày, thẻ tra từ). */
   round?: boolean;
+  /** Nghe chậm (SLOW_RATE, giữ cao độ), biểu tượng con ốc sên. */
+  slow?: boolean;
 }
 
-export function AudioButton({ label, withText, small, round, ...req }: Props) {
+export function AudioButton({ label, withText, small, round, slow, ...rest }: Props) {
+  const req: PlayRequest = slow ? { ...rest, rate: SLOW_RATE } : rest;
   const id = requestId(req);
   const [playing, setPlaying] = useState(false);
   useEffect(() => onAudioState((s) => setPlaying(s.playing === id)), [id]);
-  const name = label ?? `${t('common.listen')}: ${req.text}`;
+  const name = label ?? `${t(slow ? 'common.listenSlow' : 'common.listen')}: ${req.text}`;
   return (
     <Button
       variant={round ? 'soft' : 'ghost'}
@@ -30,10 +40,16 @@ export function AudioButton({ label, withText, small, round, ...req }: Props) {
     >
       {playing ? (
         <Square size={18} aria-hidden="true" />
+      ) : slow ? (
+        <Snail size={20} aria-hidden="true" />
       ) : (
         <Volume2 size={round ? 22 : 20} aria-hidden="true" />
       )}
-      {withText && <span>{playing ? t('common.playing') : t('common.listen')}</span>}
+      {withText && (
+        <span>
+          {playing ? t('common.playing') : t(slow ? 'common.listenSlow' : 'common.listen')}
+        </span>
+      )}
     </Button>
   );
 }

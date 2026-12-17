@@ -8,12 +8,13 @@
  *  4. mọi từ đều có trong từ điển; từ ngoài cấp độ bị cảnh báo;
  *  5. bài tập có đáp án hợp lệ (đúng số đáp án đúng, chỗ trống khớp, bẫy khác đáp án…);
  *  6. bảng dạng từ trong từ điển khớp với pymorphy3;
- *  7. mọi văn bản cần audio đều đã có file audio;
+ *  7. mọi văn bản cần audio đều đã có file audio; văn bản TTS có đủ trọng âm và ё;
+ *     bản thu người thật (public/audio/human) khớp tên với một đoạn đang dùng;
  *  8. trạng thái duyệt (reviewed/reviewer) nhất quán.
  *
  * Thoát với mã 1 nếu có lỗi. `--strict` coi cảnh báo là lỗi.
  */
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   LEVELS,
@@ -42,6 +43,7 @@ import {
   walkStrings,
   type Issue,
 } from './lib/content';
+import { ttsIssues } from './lib/tts-check';
 import { DictIndex, loadMorph } from './lib/dict';
 
 const strict = process.argv.includes('--strict');
@@ -363,6 +365,64 @@ for (const a of audioItems) {
 }
 if (audioMissing > 10)
   err('public/audio', '', `… và ${audioMissing - 10} đoạn audio khác còn thiếu`);
+
+// Văn bản đưa vào TTS: thiếu trọng âm hoặc ё là LỖI (giọng máy sẽ đọc sai).
+const ttsSeen = new Set<string>();
+for (const a of audioItems) {
+  if (ttsSeen.has(a.text)) continue;
+  ttsSeen.add(a.text);
+  for (const i of ttsIssues(a.text, morph?.yo)) err(a.source, '', i.message);
+}
+const overridesFile = join(ROOT, 'content', 'audio', 'overrides.json');
+const overrides = (
+  JSON.parse(readFileSync(overridesFile, 'utf8')) as { replacements: { say: string }[] }
+).replacements;
+overrides.forEach((o, i) => {
+  for (const x of ttsIssues(o.say, morph?.yo))
+    err('content/audio/overrides.json', `replacements[${i}].say`, x.message);
+});
+
+// Bản thu người thật: tên file phải trùng với khoá audio của một đoạn đang dùng, và phải có
+// người thu đã ký giấy đồng ý (content/audio/human.json).
+interface HumanSpeaker {
+  id: string;
+  name: string;
+  consentSigned: string;
+  license: string;
+}
+const humanMeta = JSON.parse(
+  readFileSync(join(ROOT, 'content', 'audio', 'human.json'), 'utf8'),
+) as { speakers: HumanSpeaker[]; files: Record<string, string> };
+const humanSpeakers = new Map(humanMeta.speakers.map((sp) => [sp.id, sp]));
+humanMeta.speakers.forEach((sp, i) => {
+  if (!sp.name || !/^\d{4}-\d{2}-\d{2}$/.test(sp.consentSigned ?? '') || !sp.license)
+    err(
+      'content/audio/human.json',
+      `speakers[${i}]`,
+      'người thu cần name, consentSigned (ngày ký giấy đồng ý, YYYY-MM-DD) và license',
+    );
+});
+const HUMAN = join(ROOT, 'public', 'audio', 'human');
+if (existsSync(HUMAN)) {
+  const keys = new Set(audioItems.map((a) => audioKey(a.voice, a.text)));
+  for (const f of readdirSync(HUMAN)) {
+    if (f.startsWith('.') || f === 'README.md') continue;
+    const sp = humanMeta.files[f.slice(0, -4)];
+    if (f.endsWith('.mp3') && (!sp || !humanSpeakers.has(sp)))
+      err(
+        `public/audio/human/${f}`,
+        '',
+        'bản thu chưa ghi người thu (hoặc người thu chưa có giấy đồng ý) trong content/audio/human.json',
+      );
+    if (!f.endsWith('.mp3')) warn(`public/audio/human/${f}`, '', 'chỉ nhận file .mp3');
+    else if (!keys.has(f.slice(0, -4)))
+      warn(
+        `public/audio/human/${f}`,
+        '',
+        'không khớp đoạn audio nào đang dùng (văn bản đã đổi?) — xem tên file đúng ở #/admin/audio',
+      );
+  }
+}
 
 /* ---------- 8. trạng thái duyệt ---------- */
 let unreviewed = 0;

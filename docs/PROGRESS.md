@@ -18,6 +18,15 @@
       э́тот/э́та/э́то/э́ти, «Э́то но́вая кни́га» ↔ «Э́та кни́га но́вая»; phát âm: đuôi tính từ không nhấn bị giảm.
       24 từ (9 từ chuyển từ lexicon), 20 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 85 đoạn audio mới.
 - [x] Bảng 5 cột trên điện thoại: chữ nhỏ một bậc, đệm hẹp; bóng mờ ở mép khi bảng vẫn phải cuộn ngang.
+- [x] **Chất lượng phát âm** (yêu cầu bổ sung, áp dụng cho mọi giai đoạn sau):
+  - văn bản TTS thiếu trọng âm hoặc ё là lỗi trong `validate:content` và bị `build:audio` từ chối;
+  - trang ẩn `#/admin/audio`: nghe theo Unit (thường và chậm), đánh dấu lỗi (sai trọng âm / sai âm / ngữ điệu
+    lạ / khác) kèm ghi chú, xuất JSON để commit vào `content/audio/issues/`;
+  - bản thu người thật `public/audio/human/<tên file>.mp3` được ưu tiên hơn giọng máy, có trong gói offline của
+    cấp; bắt buộc ghi người thu và giấy đồng ý trong `content/audio/human.json`; `npm run audio:list -- a1-02`
+    xuất danh sách cần thu; `docs/RECORDING-GUIDE.md`;
+  - nút «Nghe chậm» 0,75× cho mỗi câu hội thoại (giữ cao độ); trò Nghe và gõ dùng chung tốc độ này;
+  - QUESTIONS mục 11: cần người bản ngữ nghe duyệt audio A0–A1.
 - [ ] A1-04 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
