@@ -92,8 +92,8 @@ export function ExerciseView({ ex, bucket, onDone, headingLevel = 3 }: Props) {
   }
   return (
     <article class={s.ex} data-exercise-id={ex.id} data-exercise-type={ex.type}>
-      <div class="row">
-        <Badge>{TYPE_LABELS[ex.type]}</Badge>
+      <div class={s.typeRow}>
+        <span class={s.typeLabel}>{TYPE_LABELS[ex.type]}</span>
         {!ex.reviewed && <Badge tone="warn">chờ duyệt</Badge>}
       </div>
       <H class={s.instruction}>

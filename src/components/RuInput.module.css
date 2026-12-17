@@ -13,15 +13,15 @@
   min-width: 0;
   min-height: var(--tap);
   padding: var(--sp-2) var(--sp-3);
-  border: 2px solid var(--c-border);
+  border: 2px solid var(--line);
   border-radius: var(--r-md);
-  background: var(--c-surface);
+  background: var(--card);
   font-size: var(--fs-ru);
 }
 .input:focus {
-  border-color: var(--c-primary);
+  border-color: var(--pri);
   outline: none;
-  box-shadow: 0 0 0 3px var(--c-primary-soft);
+  box-shadow: 0 0 0 3px var(--pri-soft);
 }
 textarea.input {
   min-height: 7rem;
@@ -59,7 +59,7 @@ textarea.input {
   flex-direction: column;
   gap: 4px;
   padding: var(--sp-2);
-  background: var(--c-surface-2);
+  background: var(--bg);
   border-radius: var(--r-md);
   user-select: none;
 }
@@ -73,15 +73,15 @@ textarea.input {
   min-width: 0;
   max-width: 48px;
   height: 44px;
-  border: 1px solid var(--c-border);
+  border: 1px solid var(--line);
   border-radius: var(--r-sm);
-  background: var(--c-surface);
+  background: var(--card);
   font-size: var(--fs-md);
   cursor: pointer;
   padding: 0;
 }
 .key:active {
-  background: var(--c-primary-soft);
+  background: var(--pri-soft);
 }
 .wide {
   max-width: 96px;

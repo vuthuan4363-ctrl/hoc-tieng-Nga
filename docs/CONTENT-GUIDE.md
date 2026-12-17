@@ -50,6 +50,16 @@ content/
 - `id` bài tập: `<id Unit>.<mã>` (ví dụ `a1-01.p05`), không trùng trong toàn bộ nội dung.
 - `grammarPoint`: id điểm ngữ pháp để câu sai được đưa vào lịch ôn FSRS.
 
+## Ngân hàng câu hỏi xếp lớp (`content/placement/<cấp>.json`)
+
+- Mỗi cấp ≥ 40 câu, mỗi kỹ năng (vocab, grammar, reading, listening) ≥ 8 câu; phải có từ A0 tới cấp ngay trên cấp
+  cao nhất đã có Unit (hiện tại A0–A2).
+- id dạng `pl.<cấp>.<chữ đầu kỹ năng><số>`, ví dụ `pl.a1.g03`. Đúng 1 đáp án đúng, 3–4 lựa chọn, không trùng nhau.
+- Câu đọc hiểu có `text` (tiếng Nga); câu nghe có `audio.ru` (văn bản không hiện cho người học). Chỉ câu nghe có audio.
+- Mọi chữ Nga theo quy tắc chung (trọng âm, ё, có trong từ điển, không vượt cấp). Từ cấp A1–A2 chưa có Unit được thêm vào
+  `content/lexicon/<cấp>.json`; khi soạn Unit tương ứng thì chuyển mục từ đó vào `unit.json`.
+- Audio câu nghe nằm ở `public/audio/common/` (test xếp lớp chạy trước khi biết cấp).
+
 ## Âm thanh
 
 Mọi văn bản cần đọc (từ, câu ví dụ, hội thoại, bài nghe, shadowing, bài tập nghe) được thu thập tự động. Sau khi sửa

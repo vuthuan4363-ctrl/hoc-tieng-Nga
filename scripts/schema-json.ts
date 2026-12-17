@@ -5,6 +5,7 @@ import { z } from 'zod';
 import {
   demoFileSchema,
   lexiconFileSchema,
+  placementFileSchema,
   referenceFileSchema,
   unitSchema,
 } from '../content/schema';
@@ -17,6 +18,7 @@ const all = {
   lexicon: lexiconFileSchema,
   reference: referenceFileSchema,
   demo: demoFileSchema,
+  placement: placementFileSchema,
 };
 for (const [name, schema] of Object.entries(all)) {
   const json = z.toJSONSchema(schema, { io: 'input', unrepresentable: 'any', reused: 'ref' });

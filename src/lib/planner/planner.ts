@@ -3,9 +3,7 @@
  * (CLAUDE.md mục 15.6). Mọi hàm nhận dữ liệu vào và trả dữ liệu ra; việc lưu do
  * ProgressStore.savePlannerState đảm nhiệm.
  *
- * Giai đoạn 1: chỉ có interface (mục 15.7). Bản cài đặt và unit test cho tính khả thi,
- * phân bổ tuần, ghép buổi học, điều chỉnh khi chậm/nhanh và tạm nghỉ làm ở Giai đoạn 2.
- * Thiết kế chi tiết: docs/PLANNER.md.
+ * Bản cài đặt: engine.ts (Planner) và placement.ts (PlacementEngine). Thiết kế: docs/PLANNER.md.
  */
 import type { CatalogLevel, Level } from '../../../content/schema';
 import type {
@@ -35,6 +33,10 @@ export interface PlannerContext {
   /** Unit đã hoàn thành (đạt bài kiểm tra cuối Unit). */
   completedUnits: string[];
   estimates: TimeEstimates;
+  /** Các đợt tạm nghỉ đã đặt (không tính vào quỹ thời gian). */
+  pauses?: Pause[];
+  /** Unit đang học dở: tỉ lệ đã xong 0–1 (ví dụ số phần đã xong / 11). */
+  partialUnits?: Record<string, number>;
 }
 
 /** Dữ liệu để ghép buổi học của một ngày. */
@@ -55,6 +57,10 @@ export interface WeekReviewOutcome {
   plan: Plan;
   /** Gợi ý cho người học: gia hạn / tăng phút / hạ mục tiêu, hoặc rút ngắn / nâng mục tiêu. */
   suggestions: PlanSuggestion[];
+  /** Số phút đã dồn sang các tuần sau. */
+  carriedMinutes: number;
+  /** Số phút không dồn được (đã chạm giới hạn 25% mỗi tuần) — khi > 0 sẽ có phương án điều chỉnh. */
+  uncarriedMinutes: number;
 }
 
 export interface Planner {

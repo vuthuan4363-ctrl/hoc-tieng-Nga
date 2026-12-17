@@ -68,7 +68,7 @@ function Wave({ data, label }: { data: number[] | null; label: string }) {
       <canvas
         ref={ref}
         class={p.wave}
-        style={{ color: 'var(--c-primary)' }}
+        style={{ color: 'var(--pri)' }}
         role="img"
         aria-label={label}
       />

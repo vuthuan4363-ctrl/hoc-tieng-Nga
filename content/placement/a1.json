@@ -1,0 +1,1091 @@
+{
+  "$schema": "../schema/json/placement.schema.json",
+  "level": "a1",
+  "description": "Câu hỏi xếp lớp cấp A1 (ТРКИ Элемента́рный): giao tiếp cơ bản, hiện tại, quá khứ, cách 4 và 6 đơn giản.",
+  "questions": [
+    {
+      "id": "pl.a1.v01",
+      "skill": "vocab",
+      "prompt": "Từ «спаси́бо» nghĩa là gì?",
+      "options": [
+        {
+          "text": "cảm ơn",
+          "correct": true
+        },
+        {
+          "text": "xin lỗi",
+          "correct": false
+        },
+        {
+          "text": "xin chào",
+          "correct": false
+        },
+        {
+          "text": "tạm biệt",
+          "correct": false
+        }
+      ],
+      "explain": "спаси́бо — cảm ơn; извини́те — xin lỗi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v02",
+      "skill": "vocab",
+      "prompt": "Từ «студе́нтка» nghĩa là gì?",
+      "options": [
+        {
+          "text": "nữ sinh viên",
+          "correct": true
+        },
+        {
+          "text": "nam sinh viên",
+          "correct": false
+        },
+        {
+          "text": "giáo viên",
+          "correct": false
+        },
+        {
+          "text": "bác sĩ",
+          "correct": false
+        }
+      ],
+      "explain": "Đuôi -ка chỉ người nữ: студе́нт → студе́нтка.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v03",
+      "skill": "vocab",
+      "prompt": "Từ «рабо́тать» nghĩa là gì?",
+      "options": [
+        {
+          "text": "làm việc",
+          "correct": true
+        },
+        {
+          "text": "đọc",
+          "correct": false
+        },
+        {
+          "text": "sống",
+          "correct": false
+        },
+        {
+          "text": "hiểu",
+          "correct": false
+        }
+      ],
+      "explain": "рабо́тать — làm việc.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v04",
+      "skill": "vocab",
+      "prompt": "Từ «магази́н» nghĩa là gì?",
+      "options": [
+        {
+          "text": "cửa hàng",
+          "correct": true
+        },
+        {
+          "text": "quán cà phê",
+          "correct": false
+        },
+        {
+          "text": "nhà ga",
+          "correct": false
+        },
+        {
+          "text": "trường học",
+          "correct": false
+        }
+      ],
+      "explain": "магази́н — cửa hàng (không phải «tạp chí»).",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v05",
+      "skill": "vocab",
+      "prompt": "Từ «сего́дня» nghĩa là gì?",
+      "options": [
+        {
+          "text": "hôm nay",
+          "correct": true
+        },
+        {
+          "text": "ngày mai",
+          "correct": false
+        },
+        {
+          "text": "hôm qua",
+          "correct": false
+        },
+        {
+          "text": "bây giờ",
+          "correct": false
+        }
+      ],
+      "explain": "сего́дня — hôm nay; за́втра — ngày mai; вчера́ — hôm qua.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v06",
+      "skill": "vocab",
+      "prompt": "Từ «брат» nghĩa là gì?",
+      "options": [
+        {
+          "text": "anh trai hoặc em trai",
+          "correct": true
+        },
+        {
+          "text": "chị gái hoặc em gái",
+          "correct": false
+        },
+        {
+          "text": "bố",
+          "correct": false
+        },
+        {
+          "text": "con trai",
+          "correct": false
+        }
+      ],
+      "explain": "брат — anh/em trai; сестра́ — chị/em gái.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v07",
+      "skill": "vocab",
+      "prompt": "Từ nào trái nghĩa với «большо́й»?",
+      "options": [
+        {
+          "text": "ма́ленький",
+          "correct": true
+        },
+        {
+          "text": "но́вый",
+          "correct": false
+        },
+        {
+          "text": "хоро́ший",
+          "correct": false
+        },
+        {
+          "text": "ста́рый",
+          "correct": false
+        }
+      ],
+      "explain": "большо́й — to; ма́ленький — nhỏ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v08",
+      "skill": "vocab",
+      "prompt": "«До свида́ния» dùng khi nào?",
+      "options": [
+        {
+          "text": "khi chia tay",
+          "correct": true
+        },
+        {
+          "text": "khi gặp nhau",
+          "correct": false
+        },
+        {
+          "text": "khi cảm ơn",
+          "correct": false
+        },
+        {
+          "text": "khi xin lỗi",
+          "correct": false
+        }
+      ],
+      "explain": "до свида́ния — tạm biệt (lịch sự).",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v09",
+      "skill": "vocab",
+      "prompt": "Từ «кварти́ра» nghĩa là gì?",
+      "options": [
+        {
+          "text": "căn hộ",
+          "correct": true
+        },
+        {
+          "text": "căn phòng",
+          "correct": false
+        },
+        {
+          "text": "toà nhà",
+          "correct": false
+        },
+        {
+          "text": "thành phố",
+          "correct": false
+        }
+      ],
+      "explain": "кварти́ра — căn hộ; ко́мната — căn phòng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.v10",
+      "skill": "vocab",
+      "prompt": "Từ «понима́ть» nghĩa là gì?",
+      "options": [
+        {
+          "text": "hiểu",
+          "correct": true
+        },
+        {
+          "text": "nói",
+          "correct": false
+        },
+        {
+          "text": "biết",
+          "correct": false
+        },
+        {
+          "text": "viết",
+          "correct": false
+        }
+      ],
+      "explain": "понима́ть — hiểu; знать — biết.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g01",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «Э́то ___ брат.»",
+      "options": [
+        {
+          "text": "мой",
+          "correct": true
+        },
+        {
+          "text": "моя́",
+          "correct": false
+        },
+        {
+          "text": "моё",
+          "correct": false
+        },
+        {
+          "text": "мои́",
+          "correct": false
+        }
+      ],
+      "explain": "брат là danh từ giống đực số ít → мой.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g02",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «Я ___ по-ру́сски.»",
+      "options": [
+        {
+          "text": "говорю́",
+          "correct": true
+        },
+        {
+          "text": "говори́т",
+          "correct": false
+        },
+        {
+          "text": "говори́шь",
+          "correct": false
+        },
+        {
+          "text": "говоря́т",
+          "correct": false
+        }
+      ],
+      "explain": "Ngôi я → говорю́.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g03",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «Они́ ___ в Москве́.»",
+      "options": [
+        {
+          "text": "живу́т",
+          "correct": true
+        },
+        {
+          "text": "живёт",
+          "correct": false
+        },
+        {
+          "text": "живу́",
+          "correct": false
+        },
+        {
+          "text": "жить",
+          "correct": false
+        }
+      ],
+      "explain": "Ngôi они́ → живу́т.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g04",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «Я живу́ в ___.»",
+      "options": [
+        {
+          "text": "Москве́",
+          "correct": true
+        },
+        {
+          "text": "Москва́",
+          "correct": false
+        },
+        {
+          "text": "Москву́",
+          "correct": false
+        },
+        {
+          "text": "Москвы́",
+          "correct": false
+        }
+      ],
+      "explain": "в + cách 6 khi chỉ nơi chốn: в Москве́.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g05",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «Вчера́ А́нна ___ письмо́.»",
+      "options": [
+        {
+          "text": "написа́ла",
+          "correct": true
+        },
+        {
+          "text": "написа́л",
+          "correct": false
+        },
+        {
+          "text": "напи́шет",
+          "correct": false
+        },
+        {
+          "text": "писа́ть",
+          "correct": false
+        }
+      ],
+      "explain": "Quá khứ, chủ ngữ giống cái (А́нна) → đuôi -ла.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g06",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «У меня́ нет ___.»",
+      "options": [
+        {
+          "text": "бра́та",
+          "correct": true
+        },
+        {
+          "text": "брат",
+          "correct": false
+        },
+        {
+          "text": "бра́том",
+          "correct": false
+        },
+        {
+          "text": "бра́ту",
+          "correct": false
+        }
+      ],
+      "explain": "Sau нет dùng cách 2: бра́та.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g07",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «Э́то кни́га. ___ но́вая.»",
+      "options": [
+        {
+          "text": "Она́",
+          "correct": true
+        },
+        {
+          "text": "Он",
+          "correct": false
+        },
+        {
+          "text": "Оно́",
+          "correct": false
+        },
+        {
+          "text": "Они́",
+          "correct": false
+        }
+      ],
+      "explain": "кни́га giống cái → thay bằng она́.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g08",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «— ___ вас зову́т? — Ива́н.»",
+      "options": [
+        {
+          "text": "Как",
+          "correct": true
+        },
+        {
+          "text": "Что",
+          "correct": false
+        },
+        {
+          "text": "Кто",
+          "correct": false
+        },
+        {
+          "text": "Где",
+          "correct": false
+        }
+      ],
+      "explain": "Hỏi tên: Как вас зову́т?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g09",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «Мы ___ в парк.»",
+      "options": [
+        {
+          "text": "идём",
+          "correct": true
+        },
+        {
+          "text": "иду́",
+          "correct": false
+        },
+        {
+          "text": "идёт",
+          "correct": false
+        },
+        {
+          "text": "иду́т",
+          "correct": false
+        }
+      ],
+      "explain": "Ngôi мы → идём.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.g10",
+      "skill": "grammar",
+      "prompt": "Chọn từ đúng: «Я ду́маю о ___.»",
+      "options": [
+        {
+          "text": "ма́ме",
+          "correct": true
+        },
+        {
+          "text": "ма́ма",
+          "correct": false
+        },
+        {
+          "text": "ма́му",
+          "correct": false
+        },
+        {
+          "text": "ма́мы",
+          "correct": false
+        }
+      ],
+      "explain": "о + cách 6: о ма́ме.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r01",
+      "skill": "reading",
+      "prompt": "Lan là ai?",
+      "text": "Меня́ зову́т Лан. Я студе́нтка. Я живу́ в Москве́.",
+      "options": [
+        {
+          "text": "sinh viên",
+          "correct": true
+        },
+        {
+          "text": "giáo viên",
+          "correct": false
+        },
+        {
+          "text": "bác sĩ",
+          "correct": false
+        },
+        {
+          "text": "học sinh phổ thông",
+          "correct": false
+        }
+      ],
+      "explain": "Я студе́нтка — tôi là sinh viên.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r02",
+      "skill": "reading",
+      "prompt": "Lan sống ở đâu?",
+      "text": "Меня́ зову́т Лан. Я студе́нтка. Я живу́ в Москве́.",
+      "options": [
+        {
+          "text": "ở Moskva",
+          "correct": true
+        },
+        {
+          "text": "ở Hà Nội",
+          "correct": false
+        },
+        {
+          "text": "ở Bắc Kinh",
+          "correct": false
+        },
+        {
+          "text": "không rõ",
+          "correct": false
+        }
+      ],
+      "explain": "Я живу́ в Москве́.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r03",
+      "skill": "reading",
+      "prompt": "Mẹ làm việc ở đâu?",
+      "text": "Э́то моя́ семья́. Вот мой па́па. Он преподава́тель. А э́то моя́ ма́ма. Она́ рабо́тает в магази́не.",
+      "options": [
+        {
+          "text": "ở cửa hàng",
+          "correct": true
+        },
+        {
+          "text": "ở trường đại học",
+          "correct": false
+        },
+        {
+          "text": "ở nhà",
+          "correct": false
+        },
+        {
+          "text": "ở ngân hàng",
+          "correct": false
+        }
+      ],
+      "explain": "Она́ рабо́тает в магази́не.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r04",
+      "skill": "reading",
+      "prompt": "Bố làm nghề gì?",
+      "text": "Э́то моя́ семья́. Вот мой па́па. Он преподава́тель. А э́то моя́ ма́ма. Она́ рабо́тает в магази́не.",
+      "options": [
+        {
+          "text": "giáo viên, giảng viên",
+          "correct": true
+        },
+        {
+          "text": "sinh viên",
+          "correct": false
+        },
+        {
+          "text": "nhân viên bán hàng",
+          "correct": false
+        },
+        {
+          "text": "không rõ",
+          "correct": false
+        }
+      ],
+      "explain": "Он преподава́тель.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r05",
+      "skill": "reading",
+      "prompt": "Hôm nay người viết làm gì?",
+      "text": "Сего́дня я до́ма. Я чита́ю кни́гу. За́втра я иду́ в университе́т.",
+      "options": [
+        {
+          "text": "ở nhà đọc sách",
+          "correct": true
+        },
+        {
+          "text": "đi học đại học",
+          "correct": false
+        },
+        {
+          "text": "đi làm",
+          "correct": false
+        },
+        {
+          "text": "đi dạo",
+          "correct": false
+        }
+      ],
+      "explain": "Сего́дня я до́ма. Я чита́ю кни́гу.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r06",
+      "skill": "reading",
+      "prompt": "Ngày mai người viết đi đâu?",
+      "text": "Сего́дня я до́ма. Я чита́ю кни́гу. За́втра я иду́ в университе́т.",
+      "options": [
+        {
+          "text": "tới trường đại học",
+          "correct": true
+        },
+        {
+          "text": "tới cửa hàng",
+          "correct": false
+        },
+        {
+          "text": "về nhà",
+          "correct": false
+        },
+        {
+          "text": "tới công viên",
+          "correct": false
+        }
+      ],
+      "explain": "За́втра я иду́ в университе́т.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r07",
+      "skill": "reading",
+      "prompt": "Maxim trả lời thế nào?",
+      "text": "— Приве́т, Макси́м! Как дела́?\n— Хорошо́, спаси́бо. А ты?",
+      "options": [
+        {
+          "text": "Anh ấy khoẻ, cảm ơn.",
+          "correct": true
+        },
+        {
+          "text": "Anh ấy không khoẻ.",
+          "correct": false
+        },
+        {
+          "text": "Anh ấy không trả lời.",
+          "correct": false
+        },
+        {
+          "text": "Anh ấy nói tạm biệt.",
+          "correct": false
+        }
+      ],
+      "explain": "Хорошо́, спаси́бо — tốt, cảm ơn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r08",
+      "skill": "reading",
+      "prompt": "Ivan Ivanovich nói những tiếng gì?",
+      "text": "Ива́н Ива́нович — преподава́тель. Он говори́т по-ру́сски и по-вьетна́мски.",
+      "options": [
+        {
+          "text": "tiếng Nga và tiếng Việt",
+          "correct": true
+        },
+        {
+          "text": "chỉ tiếng Nga",
+          "correct": false
+        },
+        {
+          "text": "chỉ tiếng Việt",
+          "correct": false
+        },
+        {
+          "text": "tiếng Nga và tiếng Trung",
+          "correct": false
+        }
+      ],
+      "explain": "Он говори́т по-ру́сски и по-вьетна́мски.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r09",
+      "skill": "reading",
+      "prompt": "Hôm qua Olga ở đâu?",
+      "text": "Вчера́ О́льга была́ в па́рке. Там бы́ло о́чень хорошо́.",
+      "options": [
+        {
+          "text": "ở công viên",
+          "correct": true
+        },
+        {
+          "text": "ở nhà",
+          "correct": false
+        },
+        {
+          "text": "ở cửa hàng",
+          "correct": false
+        },
+        {
+          "text": "ở trường",
+          "correct": false
+        }
+      ],
+      "explain": "Вчера́ О́льга была́ в па́рке.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.r10",
+      "skill": "reading",
+      "prompt": "Căn hộ thế nào?",
+      "text": "Э́то моя́ кварти́ра. Она́ ма́ленькая, но о́чень хоро́шая.",
+      "options": [
+        {
+          "text": "nhỏ nhưng rất tốt",
+          "correct": true
+        },
+        {
+          "text": "to và mới",
+          "correct": false
+        },
+        {
+          "text": "cũ và xấu",
+          "correct": false
+        },
+        {
+          "text": "to nhưng cũ",
+          "correct": false
+        }
+      ],
+      "explain": "Она́ ма́ленькая, но о́чень хоро́шая.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l01",
+      "skill": "listening",
+      "prompt": "Người nói tên là gì?",
+      "audio": {
+        "ru": "Здра́вствуйте! Меня́ зову́т Серге́й.",
+        "voice": "dmitri"
+      },
+      "options": [
+        {
+          "text": "Sergei",
+          "correct": true
+        },
+        {
+          "text": "Ivan",
+          "correct": false
+        },
+        {
+          "text": "Maxim",
+          "correct": false
+        },
+        {
+          "text": "Minh",
+          "correct": false
+        }
+      ],
+      "explain": "Меня́ зову́т Серге́й.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l02",
+      "skill": "listening",
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "audio": {
+        "ru": "Я не понима́ю."
+      },
+      "options": [
+        {
+          "text": "Tôi không hiểu.",
+          "correct": true
+        },
+        {
+          "text": "Tôi không biết.",
+          "correct": false
+        },
+        {
+          "text": "Tôi hiểu rồi.",
+          "correct": false
+        },
+        {
+          "text": "Tôi không nói.",
+          "correct": false
+        }
+      ],
+      "explain": "Я не понима́ю — tôi không hiểu.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l03",
+      "skill": "listening",
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "audio": {
+        "ru": "Где магази́н?"
+      },
+      "options": [
+        {
+          "text": "Cửa hàng ở đâu?",
+          "correct": true
+        },
+        {
+          "text": "Đây là cửa hàng.",
+          "correct": false
+        },
+        {
+          "text": "Cửa hàng ở đằng kia.",
+          "correct": false
+        },
+        {
+          "text": "Cửa hàng có lớn không?",
+          "correct": false
+        }
+      ],
+      "explain": "Где магази́н?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l04",
+      "skill": "listening",
+      "prompt": "Người nói làm việc ở đâu?",
+      "audio": {
+        "ru": "Я рабо́таю в ба́нке.",
+        "voice": "dmitri"
+      },
+      "options": [
+        {
+          "text": "ở ngân hàng",
+          "correct": true
+        },
+        {
+          "text": "ở cửa hàng",
+          "correct": false
+        },
+        {
+          "text": "ở trường đại học",
+          "correct": false
+        },
+        {
+          "text": "ở quán cà phê",
+          "correct": false
+        }
+      ],
+      "explain": "Я рабо́таю в ба́нке.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l05",
+      "skill": "listening",
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "audio": {
+        "ru": "До свида́ния! До за́втра!"
+      },
+      "options": [
+        {
+          "text": "Tạm biệt! Hẹn gặp ngày mai!",
+          "correct": true
+        },
+        {
+          "text": "Xin chào! Rất vui được gặp!",
+          "correct": false
+        },
+        {
+          "text": "Cảm ơn! Không có gì!",
+          "correct": false
+        },
+        {
+          "text": "Chào buổi sáng!",
+          "correct": false
+        }
+      ],
+      "explain": "До свида́ния! До за́втра!",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l06",
+      "skill": "listening",
+      "prompt": "Họ sống ở đâu?",
+      "audio": {
+        "ru": "Мы живём в Москве́."
+      },
+      "options": [
+        {
+          "text": "ở Moskva",
+          "correct": true
+        },
+        {
+          "text": "ở Việt Nam",
+          "correct": false
+        },
+        {
+          "text": "ở Trung Quốc",
+          "correct": false
+        },
+        {
+          "text": "không rõ",
+          "correct": false
+        }
+      ],
+      "explain": "Мы живём в Москве́.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l07",
+      "skill": "listening",
+      "prompt": "Anh trai của người nói tên là gì?",
+      "audio": {
+        "ru": "Э́то мой брат. Его́ зову́т Ива́н.",
+        "voice": "dmitri"
+      },
+      "options": [
+        {
+          "text": "Ivan",
+          "correct": true
+        },
+        {
+          "text": "Sergei",
+          "correct": false
+        },
+        {
+          "text": "Maxim",
+          "correct": false
+        },
+        {
+          "text": "Minh",
+          "correct": false
+        }
+      ],
+      "explain": "Его́ зову́т Ива́н.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l08",
+      "skill": "listening",
+      "prompt": "Người nói đếm tới số mấy?",
+      "audio": {
+        "ru": "Оди́н, два, три, четы́ре, пять."
+      },
+      "options": [
+        {
+          "text": "năm",
+          "correct": true
+        },
+        {
+          "text": "ba",
+          "correct": false
+        },
+        {
+          "text": "bốn",
+          "correct": false
+        },
+        {
+          "text": "sáu",
+          "correct": false
+        }
+      ],
+      "explain": "оди́н, два, три, четы́ре, пять — tới 5.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l09",
+      "skill": "listening",
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "audio": {
+        "ru": "Вчера́ я был до́ма."
+      },
+      "options": [
+        {
+          "text": "Hôm qua tôi ở nhà.",
+          "correct": true
+        },
+        {
+          "text": "Hôm nay tôi ở nhà.",
+          "correct": false
+        },
+        {
+          "text": "Ngày mai tôi ở nhà.",
+          "correct": false
+        },
+        {
+          "text": "Hôm qua tôi đi làm.",
+          "correct": false
+        }
+      ],
+      "explain": "Вчера́ я был до́ма.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pl.a1.l10",
+      "skill": "listening",
+      "prompt": "Người nói hỏi gì?",
+      "audio": {
+        "ru": "Извини́те, вы говори́те по-ру́сски?",
+        "voice": "dmitri"
+      },
+      "options": [
+        {
+          "text": "Bạn có nói tiếng Nga không?",
+          "correct": true
+        },
+        {
+          "text": "Bạn tên là gì?",
+          "correct": false
+        },
+        {
+          "text": "Bạn sống ở đâu?",
+          "correct": false
+        },
+        {
+          "text": "Bạn có hiểu không?",
+          "correct": false
+        }
+      ],
+      "explain": "Вы говори́те по-ру́сски?",
+      "reviewed": false,
+      "reviewer": null
+    }
+  ]
+}

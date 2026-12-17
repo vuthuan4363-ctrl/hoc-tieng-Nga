@@ -41,7 +41,7 @@ def main(jobs_path: str) -> int:
                     "ffmpeg", "-loglevel", "error", "-y", "-i", str(wav_path),
                     # 80 ms im lặng ở đầu để trình duyệt không cắt mất âm đầu.
                     "-af", "adelay=80,loudnorm=I=-18:TP=-2",
-                    "-ac", "1", "-ar", "22050", "-c:a", "libmp3lame", "-b:a", "40k",
+                    "-ac", "1", "-ar", "22050", "-c:a", "libmp3lame", "-b:a", "32k",
                     "-map_metadata", "-1", str(out),
                 ],
                 check=True,

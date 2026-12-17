@@ -1,8 +1,93 @@
 # Tiến độ dự án
 
-## Trạng thái: Giai đoạn 1 (Nền móng) — xong phần mã nguồn, chờ duyệt và chờ chủ dự án bật triển khai
+## Trạng thái: PR 2a xong, chờ chủ dự án kiểm tra giao diện (giao diện mới + lộ trình cá nhân hoá + A0)
 
-Cập nhật: 2026-12-16.
+Cập nhật: 2026-12-16. Chủ dự án đã duyệt kế hoạch Giai đoạn 2, chia làm hai PR:
+
+- **PR 2a**: A (design tokens), B (bố cục), C (thành phần và màn hình), D (planner), E (onboarding, xếp lớp,
+  mục tiêu, lộ trình), G (ngân hàng câu hỏi xếp lớp), I (3 trò chơi), 6 Unit A0 kèm audio.
+- **PR 2b**: 13 Unit A1 còn lại, thi thử Элементарный, phần còn lại của kiểm thử/tài liệu.
+
+Quyết định đã duyệt: chỉnh màu cho đạt AA; số giờ học lấy từ nguồn công khai và ghi rõ là ước tính; bỏ «tim»;
+danh sách cấp/Unit gộp vào trang Lộ trình, trang phụ nằm trong menu thanh trên; tên hiển thị tuỳ chọn trong
+Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo vượt 500 MB.
+
+### Giai đoạn 2a — từng bước
+
+- [x] **A. Design tokens** — `src/styles/tokens.css` theo DESIGN.md (đã chỉnh AA: `--ok` sáng `#0B7A4F`,
+      `--pri-soft` tối `#1B2349`, chữ tối trên nút chính/xanh lá ở chế độ tối); font Unbounded 600/700 + Manrope
+      biến thiên + Noto Sans dự phòng (IPA) tự host qua `npm run build:fonts`; logo chữ Я + chấm đỏ, favicon SVG và
+      icon PWA mới (`npm run build:icons`); test tương phản `tests/unit/contrast.test.ts` (53 cặp).
+- [x] **B. Bố cục** — thanh trên (logo, chip chuỗi ngày/XP, nút menu trang phụ: Tiến độ, Sổ lỗi sai, Bảng tra,
+      Cài đặt, Dạng bài tập, Giới thiệu); điều hướng 5 mục (Hôm nay, Lộ trình, Ôn tập, Trò chơi, Từ điển) ở đáy trên
+      điện thoại, dạng nút bo tròn giữa thanh trên ở máy tính; màn hình bài tập toàn màn hình (`Immersive`): nút thoát,
+      thanh tiến độ, «Câu 4/12», nút Kiểm tra cố định ở đáy, thẻ phản hồi trượt lên kèm «Tiếp tục»; ô đáp án có số
+      phím tắt 1–9 và Enter. Bộ thành phần mới trong `src/components/ui.tsx` (nút nổi, Segmented, Ring, Chip…).
+      Trang Trò chơi tạm là khung trống tới bước I; `#/learn` và `#/path` đều mở danh sách cấp/Unit tới bước E.
+- [x] **C. Thành phần và màn hình** — trang Hôm nay theo mockup: lời chào theo giờ (kèm tên hiển thị nếu có),
+      thẻ bài tiếp theo nền `--pri` với thanh 11 phần và minh hoạ SVG theo chủ đề (`Illustration.tsx`, 9 hình tự vẽ),
+      vòng mục tiêu ngày + 7 ô ngày trong tuần, thẻ ôn tập (số thẻ đến hạn, ước tính phút, chip phân loại), lộ trình
+      theo cấp nối bằng đường dọc, từ của ngày; bố cục 2 cột ≥ 960px. Thẻ tra từ nền tối ngược màu (token `--pop-*`,
+      có test tương phản riêng), nút nghe tròn. Trang Unit: cột hẹp 760px, breadcrumb về Lộ trình, thanh tiến độ
+      các phần, số thứ tự phần. Danh sách Unit có biểu tượng trạng thái (xong/đang học/khoá). Cài đặt thêm «Tên
+      hiển thị» (chỉ lưu trên máy). Kiểu chung của mọi trang (tiêu đề, thẻ thống kê, danh sách, ô chọn, ô nhập) dùng
+      token mới. Catalog có thêm `topics` để chọn minh hoạ. Test tương phản: 65 cặp.
+- [x] **D. Planner + test xếp lớp (thuần)** — `content/config/level-hours.json` (ước tính từ Cambridge GLH, ТРКИ
+      Элементарный, FSI × hệ số 1,5; schema + validate; nhúng vào catalog), `unitsPlanned` trong `levels.json`;
+      `src/lib/planner/engine.ts` (khả thi + 3 phương án đã kiểm chứng, sinh lộ trình rải đều tới hạn, buổi học hằng
+      ngày, đánh giá tuần dồn ≤ 25%, tạm nghỉ, sinh lại); `placement.ts` (Bayes thích ứng, theo kỹ năng, độ tin cậy,
+      lời giải thích). 38 unit test mới. Thiết kế: `docs/PLANNER.md`.
+- [x] **E. Onboarding, test xếp lớp, mục tiêu, Lộ trình, «Hôm nay học gì»** — `#/start` (3 bước: mục đích,
+      tự đánh giá — «chưa biết chữ Kirin» xếp thẳng A0 —, làm test hoặc tự chọn cấp); `#/placement` (test thích ứng
+      ~10 phút, đáp án xáo trộn cố định, câu nghe có audio, câu đọc có đoạn văn, dừng sớm được; kết quả: cấp chung,
+      độ tin cậy, cấp từng kỹ năng, lời giải thích, xem lại câu sai); `#/goal` (từ cấp → đến cấp hoặc kỳ thi ТРКИ,
+      thời hạn 1–6/12 tháng hoặc ngày cụ thể, ngày/tuần, phút/ngày, ưu tiên kỹ năng; kiểm tra khả thi trực tiếp, chỉ
+      cho tạo lộ trình khi khả thi, 3 phương án bấm là áp dụng; mặc định luôn khả thi); trang Lộ trình có khung mục
+      tiêu, gợi ý điều chỉnh, mốc dự kiến từng cấp, xem theo tuần/tháng, Tạm nghỉ (dời lộ trình), tự đánh giá các tuần
+      đã qua; `#/checkpoint?week=N` (8 câu từ bài kiểm tra các Unit của tuần, điểm theo kỹ năng đưa vào điều chỉnh tuần
+      sau); trang chủ có thẻ «Hôm nay học gì» (ôn tập → bài mới → kỹ năng ưu tiên → trò chơi, vừa khít số phút) và một
+      nút Bắt đầu. Logic trạng thái ở `src/lib/plan-state.ts`. E2E hai luồng (test xếp lớp → mục tiêu chưa khả thi →
+      áp phương án → lộ trình → trang chủ; chưa biết chữ → A0 → tạm nghỉ) ở 375/1280 px, kiểm axe từng màn hình.
+- [x] **G. Ngân hàng câu hỏi xếp lớp** — `content/placement/{a0,a1,a2}.json`: 120 câu tự soạn (mỗi cấp 40 câu,
+      10 câu mỗi kỹ năng từ vựng/ngữ pháp/đọc/nghe), schema `placementFileSchema`, validate (số câu, đúng 1 đáp án,
+      câu nghe có audio, câu đọc có đoạn văn, id, trùng lặp, trọng âm, từ điển, cấp độ), build ra
+      `public/data/common/placement.json`, audio câu nghe ở `public/audio/common`. Thêm 43 từ A1 và 32 từ A2 vào
+      `content/lexicon` (sẽ chuyển vào Unit khi soạn A1/A2). Unit test chạy engine với ngân hàng thật.
+- [x] **I. 3 trò chơi** — `#/games`: Ghép cặp (đồng hồ đếm lên, kỷ lục điểm + thời gian, nhiều vòng, không
+      để hai nghĩa giống nhau trong một vòng), Nghe và gõ (tự phát audio, nghe chậm, gợi ý chữ đầu ở mức dễ, chấm bằng
+      bộ chấm chung, bàn phím ảo/chuyển tự), Săn trọng âm (bấm nguyên âm được nhấn, phát âm sau khi chọn). Ba mức độ
+      khó; chỉ dùng từ của Unit đã học; từ sai được ưu tiên lượt sau và có nút thêm vào ôn tập; XP + thời gian học
+      cộng vào hôm nay. Logic thuần `src/lib/games.ts` (11 unit test), e2e chơi hết cả ba trò ở 375/1280 px, kiểm axe.
+- [x] **6 Unit A0 + audio** — `content/a0/01…06`: Алфави́т; Сыр, мир, мёд (nguyên âm cứng/mềm, ы/и);
+      Хлеб и друг (hữu thanh/vô thanh, vô thanh hoá, đồng hoá); Щи и борщ (ш ж щ ч ц, р rung, л/ль, ъ/ь);
+      Молоко́ и вода́ (trọng âm, а́канье, и́канье); Кто э́то? Что э́то? (ИК-1…ИК-4, chữ viết tay). Mỗi Unit đủ 11 phần,
+      18–24 từ, 17–18 bài luyện, bài kiểm tra 10 câu. Các từ chức năng э́то, да, нет, вот, кто, что, а, мы, семья́, как,
+      и, а́канье chuyển từ A1 xuống A0 (A1-01 còn 21 từ mới). Audio MP3 32 kbps mono: A0 3,5 MB, A1 1,4 MB,
+      chung 28 KB. Từ điển offline dùng được khi mới tải một phần các cấp. E2E: mọi Unit mở được, không lỗi a11y.
+      Chưa có font chữ viết tay (chưa tìm được font Kirin viết tay giấy phép OFL phù hợp) — phần chữ viết tay mô tả bằng lời.
+
+### Kiểm tra cuối PR 2a (2026-12-16)
+
+- `npm run check` sạch (ESLint, Prettier, `tsc` hai cấu hình, `validate:content --strict`, 176 unit test).
+- `npm run build` không lỗi; `npm run size`: JS lần tải đầu **80,7 KB gzip** / 200 KB.
+- E2E Playwright (375px và 1280px): 76 test qua, gồm chặn mọi request ra ngoài origin, axe-core không lỗi
+  serious/critical trên mọi màn hình mới, offline sau lần tải đầu (tải cấp A0, kiểm cache `level-a0` và audio).
+- Lighthouse điện thoại (`npm run lighthouse`, 10 trang gồm `#/start`, `#/placement`, `#/goal`, `#/path`,
+  `#/games`): hiệu năng 93–98, khả năng tiếp cận / thực hành tốt / SEO đều 100.
+- Audio MP3 32 kbps mono (Piper, giọng denis/dmitri): **A0 2,8 MB** (387 file), **A1 1,2 MB** (192 file),
+  **A2 0,16 MB** (34 file — từ của test xếp lớp), **chung 0,26 MB** (31 file — câu nghe của test xếp lớp);
+  tổng 4,4 MB. Thư mục `.git` khoảng 11 MB — rất xa ngưỡng 500 MB.
+- 727 đơn vị nội dung đang `reviewed: false` chờ duyệt.
+
+### Còn lại cho PR 2b
+
+13 Unit A1 (02–14) kèm audio; chuyển từ trong `content/lexicon/a1.json` vào các Unit; thi thử Элементарный (H);
+phần còn lại của J (tài liệu CURRICULUM chi tiết cho A1, rà soát cuối). Chưa làm: deploy thật (cần chủ dự án bật
+Pages/Yandex, xem QUESTIONS.md), font chữ viết tay (QUESTIONS.md mục 9), giọng nữ (mục 1).
+
+---
+
+# Giai đoạn 1 (đã gộp qua PR #1)
 
 ## Đã xong
 

@@ -1,9 +1,9 @@
 import { expect, gotoApp, test } from './fixtures';
 
 test('học Unit: từ mới → thẻ ôn tập xuất hiện ở Ôn hôm nay', async ({ page }) => {
-  await gotoApp(page, '/unit/a1-01/vocab');
+  await gotoApp(page, '/unit/a0-01/vocab');
   await page.getByRole('button', { name: /thêm các từ vào ôn tập/i }).click();
-  await expect(page).toHaveURL(/unit\/a1-01\/dialogue/);
+  await expect(page).toHaveURL(/unit\/a0-01\/dialogue/);
   await gotoApp(page, '/review');
   await expect(page.getByText(/Nga → Việt|Việt → Nga/).first()).toBeVisible();
   await page.getByRole('button', { name: 'Hiện đáp án' }).click();
@@ -18,7 +18,7 @@ test('bài tập: trả lời sai → phản hồi cụ thể và vào Sổ lỗ
   expect(n).toBeGreaterThan(1);
   let wrongPicked = false;
   for (let i = 0; i < n && !wrongPicked; i++) {
-    await ex().getByRole('radio').nth(i).check();
+    await ex().locator('label').nth(i).click();
     await ex().getByRole('button', { name: 'Kiểm tra' }).click();
     wrongPicked = await ex().getByText('Chưa đúng.').isVisible();
     if (!wrongPicked) await page.getByRole('button', { name: 'Làm lại tất cả' }).click();
@@ -35,7 +35,7 @@ test('bài tập: trả lời sai → phản hồi cụ thể và vào Sổ lỗ
 });
 
 test('tra từ: bấm vào từ tiếng Nga trong hội thoại mở thẻ tra nhanh', async ({ page }) => {
-  await gotoApp(page, '/unit/a1-01/dialogue');
+  await gotoApp(page, '/unit/a0-01/dialogue');
   await page.locator('main ol button[lang="ru"]').first().click();
   const dialog = page.getByRole('dialog');
   await expect(dialog).toBeVisible();
@@ -68,9 +68,9 @@ test('cài đặt: đổi chế độ tối được lưu sau khi tải lại', 
 });
 
 test('sao lưu: xuất file rồi nhập lại; mã chuyển máy tạo được QR', async ({ page }) => {
-  await gotoApp(page, '/unit/a1-01/goals');
+  await gotoApp(page, '/unit/a0-01/goals');
   await page.getByRole('button', { name: 'Bắt đầu học' }).click();
-  await expect(page).toHaveURL(/unit\/a1-01\/vocab/);
+  await expect(page).toHaveURL(/unit\/a0-01\/vocab/);
   await gotoApp(page, '/settings');
   const [download] = await Promise.all([
     page.waitForEvent('download'),

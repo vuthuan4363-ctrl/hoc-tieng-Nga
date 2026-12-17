@@ -23,24 +23,24 @@ test('chạy offline sau lần tải đầu (vỏ app + Unit đã mở)', async 
         navigator.serviceWorker.addEventListener('controllerchange', r, { once: true }),
       );
   });
-  await page.evaluate(() => (location.hash = '/unit/a1-01/dialogue'));
+  await page.evaluate(() => (location.hash = '/unit/a0-01/dialogue'));
   await expect(page.getByText('Nghe cả hội thoại')).toBeVisible();
   await page.evaluate(() => (location.hash = '/learn'));
-  await page.getByRole('button', { name: /Tải cấp A1 để học offline/ }).click();
+  await page.getByRole('button', { name: /Tải cấp A0 để học offline/ }).click();
   await expect(page.getByText('Đã tải để học offline')).toBeVisible({ timeout: 30_000 });
 
   await context.setOffline(true);
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Lộ trình học' })).toBeVisible();
-  await page.evaluate(() => (location.hash = '/unit/a1-01/grammar'));
+  await page.evaluate(() => (location.hash = '/unit/a0-01/grammar'));
   await expect(page.locator('main h2').first()).toBeVisible();
-  await page.evaluate(() => (location.hash = '/dictionary?q=privet'));
+  await page.evaluate(() => (location.hash = '/dictionary?q=moloko'));
   await expect(page.locator('main strong[lang="ru"]').first()).toBeVisible();
   const audioOk = await page.evaluate(async () => {
-    const urls = (await caches.keys()).filter((k) => k === 'level-a1');
+    const urls = (await caches.keys()).filter((k) => k === 'level-a0');
     if (!urls.length) return false;
-    const c = await caches.open('level-a1');
-    return (await c.keys()).some((r) => r.url.includes('/audio/a1/'));
+    const c = await caches.open('level-a0');
+    return (await c.keys()).some((r) => r.url.includes('/audio/a0/'));
   });
   expect(audioOk).toBe(true);
   expect(external).toEqual([]);

@@ -22,15 +22,14 @@ function Retry({ mistakes, onClose }: { mistakes: Mistake[]; onClose: () => void
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
   const unitId = mistakes[0]?.unitId ?? null;
   return (
-    <div class="stack">
-      <ExerciseRunner
-        exercises={st.data}
-        bucket={unitId ? unitId.split('-')[0]! : 'common'}
-        unitId={unitId}
-        label="Luyện lại"
-      />
-      <Button onClick={onClose}>Về Sổ lỗi sai</Button>
-    </div>
+    <ExerciseRunner
+      exercises={st.data}
+      bucket={unitId ? unitId.split('-')[0]! : 'common'}
+      unitId={unitId}
+      label="Luyện lại"
+      autoStart
+      onClose={onClose}
+    />
   );
 }
 

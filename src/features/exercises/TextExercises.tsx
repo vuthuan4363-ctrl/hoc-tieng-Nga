@@ -4,10 +4,11 @@ import type { Exercise, Gap } from '../../../content/schema';
 import { AudioButton } from '../../components/AudioButton';
 import { RuInput } from '../../components/RuInput';
 import { RuText } from '../../components/RuText';
-import { Button, cls } from '../../components/ui';
+import { cls } from '../../components/ui';
 import { gradeText, type TextGrade } from '../../lib/grading';
 import { t } from '../../lib/i18n';
 import { normalizeAnswer } from '../../lib/normalize';
+import { CheckButton } from './chrome';
 import { Feedback } from './Feedback';
 import { verdictOf, type ExProps } from './shared';
 import s from './Exercise.module.css';
@@ -95,6 +96,7 @@ export function GapExercise({ ex, bucket, onDone }: ExProps<GapEx>) {
             )}
             {grades && grades.length > 1 && (
               <Feedback
+                inline
                 verdict={grades[i]!.verdict}
                 messages={grades[i]!.feedback.map((f) => f.message)}
                 expected={gap.answers[0]}
@@ -104,9 +106,7 @@ export function GapExercise({ ex, bucket, onDone }: ExProps<GapEx>) {
         );
       })}
       {!grades ? (
-        <Button variant="primary" disabled={vals.some((v) => !v.trim())} onClick={check}>
-          {t('common.check')}
-        </Button>
+        <CheckButton disabled={vals.some((v) => !v.trim())} onClick={check} />
       ) : (
         <>
           {grades.length === 1 ? (
@@ -190,9 +190,7 @@ export function FreeTextExercise({ ex, bucket, onDone }: ExProps<FreeText>) {
         invalid={grade ? !grade.correct : false}
       />
       {!grade ? (
-        <Button variant="primary" disabled={!val.trim()} onClick={check}>
-          {t('common.check')}
-        </Button>
+        <CheckButton disabled={!val.trim()} onClick={check} />
       ) : (
         <Feedback
           verdict={grade.verdict}
@@ -271,9 +269,7 @@ export function FixErrorExercise({ ex, onDone }: ExProps<FixError>) {
         />
       )}
       {!result ? (
-        <Button variant="primary" disabled={picked === null || !val.trim()} onClick={check}>
-          {t('common.check')}
-        </Button>
+        <CheckButton disabled={picked === null || !val.trim()} onClick={check} />
       ) : (
         <Feedback
           verdict={verdictOf(score)}
@@ -312,9 +308,11 @@ export function WritingExercise({ ex, onDone }: ExProps<Writing>) {
         {ex.minWords ? ` / tối thiểu ${ex.minWords}` : ''}
       </p>
       {phase === 'write' && (
-        <Button variant="primary" disabled={!enough} onClick={() => setPhase('assess')}>
-          {t('ex.selfCheck')}
-        </Button>
+        <CheckButton
+          disabled={!enough}
+          onClick={() => setPhase('assess')}
+          label={t('ex.selfCheck')}
+        />
       )}
       {phase !== 'write' && (
         <>
@@ -342,8 +340,8 @@ export function WritingExercise({ ex, onDone }: ExProps<Writing>) {
             </ul>
           </fieldset>
           {phase === 'assess' && (
-            <Button
-              variant="primary"
+            <CheckButton
+              label="Lưu kết quả tự chấm"
               onClick={() => {
                 setPhase('done');
                 const score = checks.filter(Boolean).length / ex.criteria.length;
@@ -355,9 +353,7 @@ export function WritingExercise({ ex, onDone }: ExProps<Writing>) {
                   explanation: 'Bài viết tự chấm theo tiêu chí.',
                 });
               }}
-            >
-              Lưu kết quả tự chấm
-            </Button>
+            />
           )}
           {phase === 'done' && (
             <Feedback

@@ -39,7 +39,7 @@ export function EntryDetails({ entry, headingId }: { entry: DictEntry; headingId
           </p>
           <span class={s.ipa}>[{entry.ipa}]</span>
         </div>
-        <AudioButton text={entry.ru} bucket={entry.level} voice={entry.voice} />
+        <AudioButton text={entry.ru} bucket={entry.level} voice={entry.voice} round />
       </div>
       <div class={s.meta}>
         <Badge>{POS_VI[entry.pos] ?? entry.pos}</Badge>

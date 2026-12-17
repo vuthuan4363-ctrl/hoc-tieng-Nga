@@ -7,14 +7,18 @@ import { join, relative } from 'node:path';
 import type { z } from 'zod';
 import {
   demoFileSchema,
+  levelHoursSchema,
   lexiconFileSchema,
+  placementFileSchema,
   referenceFileSchema,
   unitSchema,
   LEVELS,
   type DemoFile,
   type Entry,
   type Exercise,
+  type LevelHours,
   type LexiconFile,
+  type PlacementFile,
   type Level,
   type ReferenceFile,
   type Unit,
@@ -44,14 +48,17 @@ export interface LevelInfo {
   canDo: string;
   vocabTarget: number;
   phase: number;
+  unitsPlanned: number;
 }
 
 export interface ContentSet {
   units: Loaded<Unit>[];
   lexicons: Loaded<LexiconFile>[];
   references: Loaded<ReferenceFile & { level: Level }>[];
+  placements: Loaded<PlacementFile>[];
   demo: Loaded<DemoFile> | null;
   levels: LevelInfo[];
+  levelHours: LevelHours | null;
   issues: Issue[];
 }
 
@@ -131,6 +138,19 @@ export function loadContent(): ContentSet {
       });
     else if (r) references.push({ file: rel(f), data: { ...r, level } });
   }
+  const placements: Loaded<PlacementFile>[] = [];
+  for (const f of walk(join(CONTENT, 'placement')).filter((f) => f.endsWith('.json'))) {
+    const pf = parseFile(placementFileSchema, f, issues);
+    if (pf && f.split('/').pop() !== `${pf.level}.json`)
+      issues.push({
+        level: 'error',
+        file: rel(f),
+        path: 'level',
+        message: `Tên file phải là ${pf.level}.json`,
+      });
+    if (pf) placements.push({ file: rel(f), data: pf });
+  }
+  placements.sort((a, b) => LEVELS.indexOf(a.data.level) - LEVELS.indexOf(b.data.level));
   const demoPath = join(CONTENT, 'demo', 'exercises.json');
   const demoData = existsSync(demoPath) ? parseFile(demoFileSchema, demoPath, issues) : null;
   const levels = (
@@ -138,6 +158,11 @@ export function loadContent(): ContentSet {
       levels: LevelInfo[];
     }
   ).levels;
+  const levelHours = parseFile(
+    levelHoursSchema,
+    join(CONTENT, 'config', 'level-hours.json'),
+    issues,
+  );
   units.sort((a, b) =>
     a.data.level === b.data.level
       ? a.data.order - b.data.order
@@ -147,8 +172,10 @@ export function loadContent(): ContentSet {
     units,
     lexicons,
     references,
+    placements,
     demo: demoData ? { file: rel(demoPath), data: demoData } : null,
     levels,
+    levelHours,
     issues,
   };
 }
@@ -346,6 +373,10 @@ export function collectAudio(c: ContentSet): AudioItem[] {
   }
   for (const { data: l, file } of c.lexicons)
     for (const e of l.entries) add(l.level, `${file}#${e.id}`, entryAudio(e));
+  // Câu nghe của test xếp lớp: dùng trước khi biết cấp, nên đặt ở thư mục chung.
+  for (const { data: pf, file } of c.placements)
+    for (const q of pf.questions)
+      if (q.audio) add('common', `${file}#${q.id}`, [{ text: q.audio.ru, voice: q.audio.voice }]);
   if (c.demo)
     for (const ex of c.demo.data.exercises)
       add('common', `${c.demo.file}#${ex.id}`, exerciseAudio(ex));

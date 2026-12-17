@@ -12,6 +12,8 @@ export type ThemeChoice = 'system' | 'light' | 'dark';
 
 export interface Settings {
   theme: ThemeChoice;
+  /** Tên hiển thị trong lời chào (tuỳ chọn, chỉ lưu trên máy). */
+  displayName: string;
   /** Chế độ font dễ đọc: chữ lớn hơn, giãn dòng và giãn chữ. */
   readableFont: boolean;
   /** Hệ số cỡ chữ: 1, 1.15, 1.3. */
@@ -30,6 +32,7 @@ export interface Settings {
 
 export const DEFAULT_SETTINGS: Settings = {
   theme: 'system',
+  displayName: '',
   readableFont: false,
   fontScale: 1,
   dailyGoalMin: 20,

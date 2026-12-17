@@ -13,7 +13,18 @@ import { chromium } from 'playwright';
 
 const MIN = 90;
 const PORT = 4174;
-const PAGES = ['#/', '#/learn', '#/unit/a1-01/dialogue', '#/unit/a1-01/practice', '#/dictionary'];
+const PAGES = [
+  '#/',
+  '#/path',
+  '#/start',
+  '#/placement',
+  '#/goal',
+  '#/games',
+  '#/unit/a0-01/vocab',
+  '#/unit/a1-01/dialogue',
+  '#/unit/a1-01/practice',
+  '#/dictionary',
+];
 
 const root = resolve(import.meta.dirname, '..');
 const chromePath = process.env.CHROME_PATH ?? chromium.executablePath();

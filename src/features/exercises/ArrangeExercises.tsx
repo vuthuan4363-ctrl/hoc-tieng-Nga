@@ -8,6 +8,7 @@ import { Button, cls } from '../../components/ui';
 import { gradeOrder, gradeText, type TextGrade } from '../../lib/grading';
 import { t } from '../../lib/i18n';
 import { isRuVowel, stressedVowelIndex, stripStress } from '../../lib/russian';
+import { CheckButton } from './chrome';
 import { Feedback } from './Feedback';
 import { seededShuffle, verdictOf, type ExProps } from './shared';
 import s from './Exercise.module.css';
@@ -172,9 +173,7 @@ export function OrderWordsExercise({ ex, bucket, onDone }: ExProps<OrderWords>) 
       </ul>
       {!grade ? (
         <div class="row">
-          <Button variant="primary" disabled={line.length !== words.length} onClick={check}>
-            {t('common.check')}
-          </Button>
+          <CheckButton disabled={line.length !== words.length} onClick={check} />
           <Button variant="ghost" disabled={!line.length} onClick={() => setLine([])}>
             {t('ex.reset')}
           </Button>
@@ -263,8 +262,7 @@ export function OrderParagraphExercise({ ex, bucket, onDone }: ExProps<OrderPara
         {announce}
       </p>
       {!checked ? (
-        <Button
-          variant="primary"
+        <CheckButton
           onClick={() => {
             setChecked(true);
             onDone({
@@ -275,9 +273,7 @@ export function OrderParagraphExercise({ ex, bucket, onDone }: ExProps<OrderPara
               explanation: '',
             });
           }}
-        >
-          {t('common.check')}
-        </Button>
+        />
       ) : (
         <>
           <Feedback

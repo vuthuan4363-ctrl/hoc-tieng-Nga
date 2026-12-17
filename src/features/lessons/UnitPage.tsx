@@ -8,7 +8,16 @@ import { AudioButton } from '../../components/AudioButton';
 import { Blocks } from '../../components/Blocks';
 import { RuText } from '../../components/RuText';
 import { EntryDetails } from '../../components/WordPopup';
-import { Badge, Button, Card, ErrorState, LinkButton, Loading, Note } from '../../components/ui';
+import {
+  Badge,
+  Button,
+  Card,
+  ErrorState,
+  LinkButton,
+  Loading,
+  Note,
+  ProgressBar,
+} from '../../components/ui';
 import { playSequence, stopAudio } from '../../lib/audio';
 import { unitStatuses } from '../../lib/course';
 import { levelOfUnit, loadCatalog, loadUnit } from '../../lib/data';
@@ -222,30 +231,27 @@ function Pronunciation({ unit, onDone }: PartProps) {
           ))}
         </ul>
       </Card>
-      <h4>Bài nghe phân biệt</h4>
       <ExerciseRunner
         exercises={pickExercises(unit, pr.exercises)}
         bucket={unit.level}
         unitId={unit.id}
-        label="Phát âm"
+        label="Bài nghe phân biệt"
         onComplete={onDone}
       />
     </div>
   );
 }
 
-function Practice({ unit, onDone }: PartProps) {
+function Practice({ unit, onDone, progress }: PartProps) {
   return (
     <div class="stack">
-      <p>
-        {unit.practice.length} bài tập từ dễ đến khó. Mỗi câu đều có giải thích, kể cả khi bạn chọn
-        sai. Câu sai được đưa vào Sổ lỗi sai để luyện lại.
-      </p>
       <ExerciseRunner
         exercises={unit.practice}
         bucket={unit.level}
         unitId={unit.id}
         label="Luyện tập"
+        intro="Từ dễ đến khó. Mỗi câu đều có giải thích, kể cả khi bạn chọn sai. Câu sai được đưa vào Sổ lỗi sai để luyện lại."
+        best={progress?.practiceBest}
         onComplete={(percent) => {
           void recordScore(unit, 'practice', percent).then(onDone);
         }}
@@ -301,7 +307,7 @@ function Listening({ unit, onDone }: PartProps) {
         exercises={l.exercises}
         bucket={unit.level}
         unitId={unit.id}
-        label="Nghe"
+        label="Câu hỏi bài nghe"
         onComplete={onDone}
       />
     </div>
@@ -343,12 +349,11 @@ function Speaking({ unit, onDone }: PartProps) {
 function Writing({ unit, onDone }: PartProps) {
   return (
     <div class="stack">
-      <h3>{unit.writing.title}</h3>
       <ExerciseRunner
         exercises={unit.writing.exercises}
         bucket={unit.level}
         unitId={unit.id}
-        label="Viết"
+        label={unit.writing.title}
         onComplete={onDone}
       />
     </div>
@@ -405,16 +410,12 @@ function Summary({ unit, progress, locked }: PartProps) {
           </div>
         </Card>
       )}
-      <h3>Bài kiểm tra cuối Unit</h3>
-      <p>
-        {sm.test.length} câu · cần đạt {sm.passPercent}%
-        {progress?.testBest != null && ` · điểm cao nhất của bạn: ${progress.testBest}%`}
-      </p>
       <ExerciseRunner
         exercises={sm.test}
         bucket={unit.level}
         unitId={unit.id}
-        label="Kiểm tra"
+        label="Bài kiểm tra cuối Unit"
+        best={progress?.testBest}
         passPercent={sm.passPercent}
         onComplete={(percent) => void recordScore(unit, 'test', percent, { skippedByTest: locked })}
       />
@@ -477,14 +478,22 @@ export default function UnitPage({ route }: PageProps) {
   };
 
   return (
-    <article class="stack">
+    <article class={`stack ${p.narrow}`}>
       <div class={p.pageHead}>
         <p class={p.sub}>
-          <a href={href('/learn')}>Học</a> › {unit.level.toUpperCase()} · Unit {unit.order}
+          <a href={href('/path')}>Lộ trình</a> › {unit.level.toUpperCase()} · Unit {unit.order}
         </p>
-        <h1>
-          <span lang="ru">{unit.titleRu}</span> — {unit.titleVi}
+        <h1 class={p.unitTitle}>
+          <span lang="ru">{unit.titleRu}</span>
+          <span class={p.unitTitleVi}>{unit.titleVi}</span>
         </h1>
+        {!locked && (
+          <ProgressBar
+            tone="ok"
+            value={(progress?.done.length ?? 0) / UNIT_PARTS.length}
+            label={`Đã xong ${progress?.done.length ?? 0}/${UNIT_PARTS.length} phần của bài`}
+          />
+        )}
         {!unit.reviewed && (
           <p>
             <Badge tone="warn">Nội dung đang chờ giáo viên duyệt</Badge>
@@ -523,7 +532,12 @@ export default function UnitPage({ route }: PageProps) {
             </nav>
           )}
           <section aria-label={PART_LABELS[part]} class="stack">
-            <h2>{PART_LABELS[part]}</h2>
+            <h2>
+              <span class={p.partNo}>
+                {idx + 1}/{UNIT_PARTS.length}
+              </span>{' '}
+              {PART_LABELS[part]}
+            </h2>
             <Part
               key={`${unit.id}-${part}`}
               unit={unit}

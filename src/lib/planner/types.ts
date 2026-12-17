@@ -7,7 +7,7 @@
  *
  * Quy ước: ngày lịch dạng "YYYY-MM-DD" (giờ địa phương), thời điểm dạng epoch ms.
  */
-import type { Level } from '../../../content/schema';
+import type { Level, LevelHours } from '../../../content/schema';
 import type { UnitPart } from '../storage/types';
 
 /** Ngày lịch "YYYY-MM-DD". */
@@ -116,15 +116,10 @@ export interface Goal {
 /* ------------------------------------------------------------------ */
 
 /**
- * Nội dung `content/config/level-hours.json` (giá trị và nguồn sẽ được điền ở Giai đoạn 2,
- * ghi nguồn trong docs/CURRICULUM.md). Số giờ để đi TỪ cấp liền trước ĐẾN cấp này.
+ * Nội dung `content/config/level-hours.json` (schema ở content/schema, nguồn ở docs/CURRICULUM.md).
+ * Số giờ để đi TỪ cấp liền trước ĐẾN hết cấp này — là ƯỚC TÍNH, giao diện phải nói rõ.
  */
-export interface LevelHoursConfig {
-  version: number;
-  /** Mô tả nguồn của các giá trị (ngắn gọn; chi tiết ở docs/CURRICULUM.md). */
-  sources: string[];
-  hours: Record<Level, number>;
-}
+export type LevelHoursConfig = LevelHours;
 
 export type FeasibilityOption =
   | { kind: 'extend-deadline'; deadline: DateKey; weeks: number }
@@ -173,8 +168,12 @@ export interface PlanWeek {
   index: number;
   start: DateKey;
   end: DateKey;
+  /** Cấp chính của tuần (cấp của phần việc chiếm nhiều phút nhất). */
+  level: Level;
   /** Unit cần học trong tuần. */
   units: string[];
+  /** Tuần có phần việc thuộc Unit chưa được soạn («Nội dung cấp này đang được bổ sung»). */
+  contentMissing: boolean;
   /** Số từ mới mục tiêu (cộng dồn trong tuần). */
   vocabTarget: number;
   plannedMinutes: number;

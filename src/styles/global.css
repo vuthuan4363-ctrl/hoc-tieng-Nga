@@ -14,13 +14,14 @@ html {
 
 body {
   margin: 0;
+  overflow-x: clip;
   font-family: var(--font-sans);
   font-size: var(--fs-md);
   line-height: var(--lh);
   letter-spacing: var(--letter);
   word-spacing: var(--word);
-  color: var(--c-text);
-  background: var(--c-bg);
+  color: var(--ink);
+  background: var(--bg);
   overflow-wrap: break-word;
 }
 
@@ -28,27 +29,47 @@ h1,
 h2,
 h3,
 h4 {
-  line-height: 1.25;
+  font-family: var(--font-head);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: normal;
   margin: 0 0 var(--sp-3);
 }
 h1 {
   font-size: var(--fs-2xl);
+  line-height: 1.12;
 }
 h2 {
   font-size: var(--fs-xl);
 }
 h3 {
-  font-size: var(--fs-lg);
+  font-size: var(--fs-card);
+}
+h4 {
+  font-size: var(--fs-md);
+}
+/* Tiêu đề có chữ Nga có dấu trọng âm: chừa chỗ cho dấu. */
+h1 [lang='ru'],
+h2 [lang='ru'] {
+  line-height: 1.35;
 }
 p {
   margin: 0 0 var(--sp-3);
 }
 a {
-  color: var(--c-primary);
+  color: var(--pri);
   text-underline-offset: 2px;
 }
 a:hover {
-  color: var(--c-primary-hover);
+  color: var(--pri-deep);
+}
+:root[data-theme='dark'] a:hover {
+  color: var(--ink);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) a:hover {
+    color: var(--ink);
+  }
 }
 img,
 svg,
@@ -67,16 +88,20 @@ table {
   border-collapse: collapse;
 }
 
+button {
+  cursor: pointer;
+}
+
 /* Focus nhìn thấy rõ cho bàn phím. */
 :focus-visible {
-  outline: 3px solid var(--c-focus);
-  outline-offset: 2px;
-  border-radius: 4px;
+  outline: 3px solid var(--pri);
+  outline-offset: 3px;
 }
 
 /* Chữ Kirin to hơn chữ Latin một chút cho dễ đọc; tương đối theo ngữ cảnh (tiêu đề vẫn là tiêu đề). */
 [lang='ru'] {
   font-size: 1.06em;
+  line-height: max(var(--lh), 1.55);
 }
 [lang='ru'] [lang='ru'] {
   font-size: 1em;
@@ -99,18 +124,19 @@ table {
   left: var(--sp-3);
   top: -100px;
   z-index: 100;
-  background: var(--c-primary);
-  color: var(--c-on-primary);
+  background: var(--pri);
+  color: var(--on-pri);
   padding: var(--sp-2) var(--sp-4);
-  border-radius: var(--r-md);
+  border-radius: var(--r-sm);
+  font-weight: 700;
 }
 .skip-link:focus {
   top: var(--sp-2);
-  color: var(--c-on-primary);
+  color: var(--on-pri);
 }
 
 .muted {
-  color: var(--c-text-muted);
+  color: var(--mute);
 }
 
 .stack {
@@ -129,8 +155,9 @@ table {
 .table-wrap {
   overflow-x: auto;
   margin: 0 0 var(--sp-4);
-  border: 1px solid var(--c-border);
+  border: 1px solid var(--line);
   border-radius: var(--r-md);
+  background: var(--card);
 }
 .data-table {
   width: 100%;
@@ -140,18 +167,25 @@ table {
   text-align: left;
   font-weight: 600;
   padding: var(--sp-2) var(--sp-3);
-  background: var(--c-surface-2);
+  background: var(--bg);
 }
 .data-table th,
 .data-table td {
   text-align: left;
   padding: var(--sp-2) var(--sp-3);
-  border-top: 1px solid var(--c-border);
+  border-top: 1px solid var(--line);
   vertical-align: top;
 }
 .data-table th {
-  background: var(--c-surface-2);
-  font-weight: 600;
+  background: var(--bg);
+  font-weight: 700;
+}
+.data-table tr:first-child th,
+.data-table tr:first-child td {
+  border-top: 0;
+}
+.data-table caption + thead tr:first-child th {
+  border-top: 1px solid var(--line);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -162,4 +196,19 @@ table {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Khi có màn hình toàn màn hình (bài tập), khoá cuộn trang phía sau. */
+html.immersive-open,
+html.immersive-open body {
+  overflow: hidden;
+}
+
+/* Nút nghe tròn (AudioButton round). */
+.audio-round {
+  width: 48px !important;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 50% !important;
+  flex: none;
 }

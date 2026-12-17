@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/json/lexicon.schema.json",
+  "level": "a0",
+  "description": "Từ bổ sung cấp A0: từ chức năng dùng trong câu ví dụ của phần nhập môn. Từ mới chính thức của từng Unit nằm trong file unit.json.",
+  "entries": [
+    {
+      "id": "i",
+      "ru": "и",
+      "ipa": "i",
+      "vi": ["và"],
+      "pos": "conj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kak",
+      "ru": "как",
+      "ipa": "kak",
+      "vi": ["như thế nào", "(trong câu hỏi) gì, sao", "(trong câu cảm thán) thật là, quá"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Как ми́ло!",
+          "vi": "Dễ thương quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "akane",
+      "ru": "а́канье",
+      "ipa": "ˈakənʲjə",
+      "vi": ["hiện tượng о, а không nhấn đọc gần như [а] (thuật ngữ ngữ âm)"],
+      "pos": "noun",
+      "gender": "n",
+      "animate": false,
+      "tags": ["thuật ngữ"],
+      "examples": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ikanje",
+      "ru": "и́канье",
+      "ipa": "ˈikənʲjə",
+      "vi": ["hiện tượng е, я không nhấn đọc gần [и]"],
+      "pos": "noun",
+      "gender": "n",
+      "animate": false,
+      "tags": [],
+      "examples": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "udarenie",
+      "ru": "ударе́ние",
+      "ipa": "ʊdɐˈrʲenʲɪjə",
+      "vi": ["trọng âm"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "ударе́ния",
+        "nomPl": "ударе́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ]
+}

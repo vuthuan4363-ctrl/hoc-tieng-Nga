@@ -1,0 +1,216 @@
+.steps {
+  display: flex;
+  gap: var(--sp-2);
+  align-items: center;
+  color: var(--ink-2);
+  font-weight: 600;
+}
+.dots {
+  display: flex;
+  gap: 6px;
+}
+.dot {
+  width: 28px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+}
+.dotOn {
+  background: var(--pri);
+}
+.options {
+  display: grid;
+  gap: var(--sp-2);
+}
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  min-height: var(--tap);
+  padding: var(--sp-3) var(--sp-4);
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card);
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.option:has(input:checked) {
+  border-color: var(--pri);
+  background: var(--pri-soft);
+}
+.option:has(input:focus-visible) {
+  outline: 3px solid var(--pri);
+  outline-offset: 2px;
+}
+.option input {
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  flex: none;
+  accent-color: var(--pri);
+}
+.optionSub {
+  display: block;
+  font-weight: 400;
+  color: var(--ink-2);
+  font-size: var(--fs-sm);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+}
+.qMeta {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  color: var(--ink-2);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+.passage {
+  padding: var(--sp-3) var(--sp-4);
+  border-left: 4px solid var(--pri);
+  border-radius: var(--r-sm);
+  background: var(--bg);
+  font-size: var(--fs-lg);
+  line-height: 1.6;
+  white-space: pre-line;
+}
+.bigLevel {
+  font-family: var(--font-head);
+  font-size: clamp(2.5rem, 10vw, 4rem);
+  line-height: 1;
+  color: var(--pri);
+}
+.skillGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--sp-2);
+}
+.skill {
+  padding: var(--sp-3);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card);
+}
+.skillLevel {
+  font-family: var(--font-head);
+  font-size: var(--fs-xl);
+  color: var(--ink);
+}
+.feas {
+  padding: var(--sp-4);
+  border-radius: var(--r-md);
+  border: 2px solid var(--gold);
+  background: var(--gold-soft);
+  color: var(--ink);
+}
+.feasOk {
+  border-color: var(--ok);
+  background: var(--ok-soft);
+}
+.hours {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  margin: var(--sp-2) 0;
+}
+.hours strong {
+  display: block;
+  font-family: var(--font-head);
+  font-size: var(--fs-xl);
+}
+.formGrid {
+  display: grid;
+  gap: var(--sp-4);
+}
+.fieldTitle {
+  font-weight: 700;
+  margin-bottom: var(--sp-2);
+}
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2);
+}
+.timeline li {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: center;
+}
+.mileDot {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  border-radius: 50%;
+  border: 3px solid var(--pri);
+  background: var(--card);
+}
+.mileDone {
+  background: var(--pri);
+}
+.weeks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2);
+}
+.week {
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card);
+}
+.weekNow {
+  border: 2px solid var(--pri);
+  background: var(--pri-soft);
+}
+.weekPast {
+  opacity: 0.75;
+}
+.weekHead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  font-weight: 700;
+}
+.blocks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2);
+}
+.block {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.blockIcon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--pri-soft);
+  color: var(--pri);
+}
+.blockMin {
+  margin-left: auto;
+  color: var(--ink-2);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.dateRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}

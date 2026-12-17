@@ -19,7 +19,7 @@ Mỗi mục: quyết định — lý do — hệ quả.
 7. **Service worker chỉ precache vỏ ứng dụng** (JS, CSS, font, icon). Dữ liệu và audio cache khi dùng
    (StaleWhileRevalidate cho dữ liệu, CacheFirst cho audio vì tên file là băm nội dung). Cập nhật theo kiểu
    _prompt_: người dùng bấm «Cập nhật», không tự tải lại giữa bài.
-8. **Audio sinh sẵn bằng Piper lúc build**, mp3 mono 40 kbps; tên file = `cyrb53("v1|giọng|văn bản NFC")` →
+8. **Audio sinh sẵn bằng Piper lúc build**, mp3 mono 32 kbps (Giai đoạn 1 dùng 40 kbps; hạ xuống 32 kbps ở Giai đoạn 2 theo duyệt của chủ dự án); tên file = `cyrb53("v1|giọng|văn bản NFC")` →
    văn bản đổi thì tên đổi, cache không bao giờ cũ. Văn bản đưa vào TTS giữ dấu trọng âm U+0301 (Piper đọc đúng
    trọng âm); ngoại lệ phát âm trong `content/audio/overrides.json`. Thiếu file → Web Speech API.
 9. **Chỉ hai giọng nam (denis, dmitri).** Không có giọng nữ tiếng Nga có giấy phép rõ ràng trong piper-voices
@@ -46,3 +46,31 @@ Mỗi mục: quyết định — lý do — hệ quả.
 18. **Kiểm thử**: Vitest cho logic; Playwright trên bản build thật ở 375px và 1280px, mọi test đều chặn request ra
     ngoài origin và bắt lỗi JS; axe-core (fail với serious/critical); test offline với service worker thật;
     Lighthouse (`npm run lighthouse`) ≥ 90 cả bốn mục trên khổ điện thoại.
+19. **Trò chơi (Giai đoạn 2a)**: «Ghép cặp có tính giờ» dùng **đồng hồ bấm giờ đếm lên** và kỷ lục cá nhân thay
+    vì đếm ngược, để vừa có yếu tố tốc độ vừa giữ quy tắc «không đếm ngược gây áp lực» (mục 7). Từ chỉ lấy từ các
+    Unit đã xong phần Từ mới hoặc đã qua; từ sai được lưu (`game-weak:<trò>`) và xuất hiện trước ở lượt sau.
+    Săn trọng âm bỏ các từ có ё (ё luôn mang trọng âm nên không cần đoán). Mỗi câu đúng 2 XP, xong lượt +5 XP.
+20. **Màu chỉnh cho đạt WCAG AA** (Giai đoạn 2a, đã duyệt): so với DESIGN.md, `--ok` ở chế độ sáng tối hơn
+    (`#0B7A4F`), `--pri-soft` ở chế độ tối là `#1B2349`, chữ trên nút chính/xanh lá ở chế độ tối dùng màu tối
+    (`--on-pri`, `--on-ok`). Test `tests/unit/contrast.test.ts` kiểm mọi cặp chữ/nền.
+21. **Phông chữ**: Unbounded (tiêu đề) + Manrope bản biến thiên (thân chữ) theo DESIGN.md, Noto Sans làm dự phòng
+    cho ký hiệu IPA. Tất cả OFL 1.1, tự host, sinh lại bằng `npm run build:fonts`.
+22. **Không có «tim»/mạng**: màn hình bài tập chỉ hiện «Câu 4/12»; sai không bị khoá bài (mục 7: không dùng cơ chế
+    gây áp lực).
+23. **Điều hướng**: 5 mục chính (Hôm nay, Lộ trình, Ôn tập, Trò chơi, Từ điển); danh sách cấp/Unit nằm trong trang
+    Lộ trình; Tiến độ, Sổ lỗi sai, Bảng tra, Cài đặt, Dạng bài tập, Giới thiệu nằm trong menu thanh trên. Các đường
+    dẫn cũ (`#/learn`…) vẫn mở được.
+24. **Từ chức năng chuyển từ A1 xuống A0** (э́то, да, нет, вот, кто, что, а, мы, семья́, как, и…): các Unit A0 cần
+    chúng để có câu ví dụ thật; validator kiểm «không dùng từ cấp cao hơn».
+25. **Từ dùng trong test xếp lớp nằm ở `content/lexicon/<cấp>.json`** cho tới khi Unit tương ứng được soạn (khi đó
+    chuyển vào Unit). Nhờ vậy validator vẫn kiểm trọng âm, từ điển và cấp độ cho mọi câu hỏi.
+26. **Chữ viết tay**: chưa tìm được font Kirin viết tay có giấy phép OFL rõ ràng phù hợp → phần chữ viết tay ở A0-06
+    mô tả bằng lời (nét, cách nối, chữ dễ nhầm), không dùng ảnh hay font chưa rõ giấy phép (xem QUESTIONS.md).
+27. **Test xếp lớp thích ứng kiểu Bayes** (`src/lib/planner/placement.ts`): giữ phân phối xác suất trên các cấp cho
+    từng kỹ năng, chọn câu ở cấp đang có xác suất cao nhất, dừng khi độ tin cậy đủ, hết câu hoặc hết 10 phút. Đáp án
+    xáo trộn theo hạt giống cố định từ id câu để xem lại được.
+28. **Mục tiêu mặc định luôn khả thi**: trang Đặt mục tiêu tự chọn thời hạn ngắn nhất (từ 3 tháng) đủ giờ với
+    30 phút/ngày; nếu một năm vẫn chưa đủ thì dùng phương án «kéo dài thời hạn» của planner. Nút «Tạo lộ trình» chỉ
+    bật khi khả thi (mục 15.3).
+29. **Danh sách tuần trong Lộ trình được thu gọn** (tuần trước, tuần này và 6 tuần tới) với nút «Hiện tất cả N tuần»;
+    chế độ «Theo tháng» cho cái nhìn tổng thể.

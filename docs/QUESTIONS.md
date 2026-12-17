@@ -12,9 +12,10 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
    bảng trong CLAUDE.md (mục 4.1, «xấp xỉ»). Agent chưa đối chiếu được với văn bản hiện hành của Минобрнауки /
    Институт Пушкина (môi trường phát triển không truy cập được các trang đó). Xin chủ dự án cung cấp hoặc xác nhận
    nguồn để ghi vào `docs/CURRICULUM.md`.
-4. **Số giờ học cho từng cấp (`content/config/level-hours.json`, mục 15.3).** Chưa tạo vì chưa có nguồn công khai
-   đã kiểm chứng — CLAUDE.md cấm bịa số liệu. Cần nguồn (CEFR guided learning hours, FSI, khuyến nghị ТРКИ…) trước
-   Giai đoạn 2. Interface planner đã có trường `sources` bắt buộc.
+4. **Số giờ học cho từng cấp (`content/config/level-hours.json`, mục 15.3).** Đã đưa vào dưới dạng **ước tính** theo
+   nguồn công khai (Cambridge guided learning hours, ТРКИ Элементарный 100–120 giờ, FSI tiếng Nga ~1 100 giờ) nhân
+   hệ số 1,5 do dự án chọn — chi tiết ở `docs/CURRICULUM.md`. Còn mở: (a) văn bản gốc của chuẩn ТРКИ về số giờ từng
+   cấp; (b) trang FSI trên state.gov (agent chỉ đọc qua nguồn thứ cấp); (c) chủ dự án có đồng ý hệ số 1,5 không.
 5. **Giấy phép nội dung tự soạn.** Đề xuất CC BY-SA 4.0 (tương thích với dữ liệu OpenCorpora CC BY-SA mà bảng dạng
    từ dẫn xuất). Chủ dự án chọn giấy phép nào? Mã nguồn đang là MIT (file LICENSE có sẵn).
 6. **Người duyệt nội dung.** Toàn bộ 157 đơn vị nội dung đang `reviewed: false`. Ai sẽ duyệt (giáo viên / người bản
@@ -23,3 +24,9 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
    service account và thêm secrets `YC_ACCESS_KEY_ID`, `YC_SECRET_ACCESS_KEY`, biến `YC_BUCKET` vào environment
    `yandex` (hướng dẫn: `docs/DEPLOY.md`). Agent không có quyền làm các bước này.
 8. **Tên miền.** Có dùng tên miền riêng (ví dụ một tên miền .ru cho bản Yandex) không?
+9. **Font chữ viết tay Kirin.** Chưa tìm được font chữ viết tay tiếng Nga (kiểu chữ viết thường dạy ở trường) có
+   giấy phép OFL/CC rõ ràng. Nếu chủ dự án biết font phù hợp (hoặc muốn tự vẽ bộ chữ mẫu SVG), phần chữ viết tay ở
+   A0-06 sẽ được bổ sung hình minh hoạ; hiện mô tả bằng lời.
+10. **Từ trong test xếp lớp.** 43 từ A1 và 34 từ A2 dùng trong ngân hàng câu hỏi xếp lớp đang nằm ở
+    `content/lexicon/`; chúng sẽ được chuyển vào các Unit A1 (PR 2b) và A2 (Giai đoạn 3). Chủ dự án có muốn người
+    duyệt kiểm ngân hàng câu hỏi xếp lớp trước khi phát hành không?

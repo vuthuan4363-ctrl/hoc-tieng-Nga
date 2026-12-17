@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "estimate": true,
+  "multiplier": 1.5,
+  "sources": [
+    "Cambridge English — Guided learning hours (support.cambridgeenglish.org, bài «Guided learning hours»): số giờ có hướng dẫn cộng dồn từ con số 0, xấp xỉ A2 180–200, B1 350–400, B2 500–600, C1 700–800, C2 1000–1200. Số liệu cho người học tiếng Anh.",
+    "Yêu cầu cấp Элементарный (ТЭУ/A1) trong các bản mô tả chuẩn ТРКИ được các trường đại học công bố lại: khoảng 100–120 giờ học trên lớp. Chưa đối chiếu được với văn bản gốc của Bộ Giáo dục Nga (docs/QUESTIONS.md mục 4).",
+    "Foreign Service Institute (Hoa Kỳ) xếp tiếng Nga vào nhóm III, khoảng 44 tuần / 1100 giờ học để người nói tiếng Anh đạt mức làm việc chuyên nghiệp (ILR 3, quanh B2–C1). Lấy qua nguồn thứ cấp, chưa đọc trực tiếp trên state.gov."
+  ],
+  "method": "Lấy mốc trên của Cambridge (A2 200, B1 400, B2 600, C1 800, C2 1200) và ТРКИ (A1 120) làm số giờ cộng dồn, nhân hệ số 1,5 vì tiếng Nga khó hơn tiếng Anh với người nói tiếng Việt (tỉ lệ 1100 giờ FSI so với 600–800 giờ Cambridge cho mức B2–C1 vào khoảng 1,4–1,8). Hệ số 1,5 là lựa chọn của dự án, không phải số liệu chính thức. A0 tách 30 giờ khỏi phần A1. Mỗi số dưới đây là số giờ để đi từ cấp liền trước đến hết cấp đó, đã gồm cả tự học, ôn tập và luyện kỹ năng.",
+  "hours": {
+    "a0": 30,
+    "a1": 150,
+    "a2": 120,
+    "b1": 300,
+    "b2": 300,
+    "c1": 300,
+    "c2": 600
+  }
+}

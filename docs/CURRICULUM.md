@@ -25,7 +25,35 @@ Dữ liệu máy đọc: `content/config/levels.json`.
 - **Chưa đối chiếu** được với văn bản chính thức hiện hành của Минобрнауки России / Государственный институт русского
   языка им. А. С. Пушкина (môi trường phát triển không truy cập được). Đây là việc mở — `docs/QUESTIONS.md` mục 3.
   Khi có nguồn, ghi tên văn bản, năm, nơi ban hành vào đây và sửa `levels.json` nếu cần.
-- Số giờ học cần cho mỗi cấp (mục 15.3) **chưa đưa vào** vì chưa có nguồn đã kiểm chứng (`docs/QUESTIONS.md` mục 4).
+- Số giờ học cho mỗi cấp (mục 15.3): xem mục «Số giờ học ước tính» ngay dưới.
+
+### Số giờ học ước tính (`content/config/level-hours.json`)
+
+Đây là **ước tính** để planner kiểm tra tính khả thi, không phải số liệu chính thức. Giao diện luôn ghi «ước tính».
+
+| Cấp | Giờ từ cấp trước | Cộng dồn |
+| --- | ---------------- | -------- |
+| A0  | 30               | 30       |
+| A1  | 150              | 180      |
+| A2  | 120              | 300      |
+| B1  | 300              | 600      |
+| B2  | 300              | 900      |
+| C1  | 300              | 1 200    |
+| C2  | 600              | 1 800    |
+
+Cách tính: lấy số giờ có hướng dẫn cộng dồn từ con số 0 (mốc trên) rồi nhân hệ số 1,5.
+
+- **Cambridge English — Guided learning hours** (trang hỗ trợ của Cambridge English, bài «Guided learning hours»):
+  A2 180–200, B1 350–400, B2 500–600, C1 700–800, C2 1 000–1 200 giờ. Số liệu cho người học **tiếng Anh**.
+- **ТРКИ, cấp Элементарный (A1)**: khoảng 100–120 giờ học trên lớp, theo các bản mô tả chuẩn ТРКИ do trường đại học
+  công bố lại. Chưa đọc được văn bản gốc (QUESTIONS.md mục 4).
+- **Foreign Service Institute (Hoa Kỳ)**: tiếng Nga nhóm III, khoảng 44 tuần / 1 100 giờ để người nói tiếng Anh đạt
+  mức làm việc chuyên nghiệp (ILR 3, quanh B2–C1). Lấy qua nguồn thứ cấp, chưa đọc trực tiếp trên state.gov.
+- **Hệ số 1,5 do dự án chọn**: tỉ lệ 1 100 giờ (FSI, tiếng Nga) so với 600–800 giờ (Cambridge, tiếng Anh, B2–C1) vào
+  khoảng 1,4–1,8; người Việt học tiếng Nga còn phải làm quen chữ Kirin, biến cách và trọng âm động. A0 tách 30 giờ
+  khỏi phần A1 (A0 + A1 = 120 × 1,5 = 180).
+- Số giờ đã gồm tự học, ôn tập, luyện kỹ năng và trò chơi — không chỉ thời gian đọc bài. Planner chia giờ của một cấp
+  đều cho số Unit dự kiến (`unitsPlanned` trong `levels.json`).
 
 ## Phạm vi ngữ pháp theo cấp
 

@@ -1,0 +1,74 @@
+.games {
+  display: grid;
+  gap: var(--sp-4);
+}
+@media (min-width: 960px) {
+  .games {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.game {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  height: 100%;
+}
+.game p {
+  margin: 0;
+}
+.gameIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--r-md);
+  display: grid;
+  place-items: center;
+  background: var(--pri-soft);
+  color: var(--pri);
+}
+.gameFoot {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+.best {
+  font-size: var(--fs-sm);
+  color: var(--mute);
+}
+.listenRow {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  justify-content: center;
+  padding: var(--sp-4) 0;
+}
+.meaning {
+  font-size: var(--fs-lg);
+  color: var(--mute);
+}
+.bigWord {
+  justify-content: center;
+  padding: var(--sp-4) 0;
+}
+.missed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  text-align: left;
+  width: 100%;
+}
+.missed li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card);
+}

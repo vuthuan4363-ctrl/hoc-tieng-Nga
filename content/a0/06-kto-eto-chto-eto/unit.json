@@ -1,0 +1,1526 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a0-06",
+  "level": "a0",
+  "order": 6,
+  "titleRu": "Кто э́то? Что э́то?",
+  "titleVi": "Ngữ điệu ИК-1…ИК-4 và chữ viết tay",
+  "minutes": 45,
+  "topics": ["school", "family"],
+  "goals": [
+    "Hỏi «Кто э́то?», «Что э́то?», «Где …?» và trả lời ngắn.",
+    "Đọc đúng bốn kiểu ngữ điệu ИК-1, ИК-2, ИК-3, ИК-4.",
+    "Phân biệt câu kể và câu hỏi có/không chỉ bằng ngữ điệu.",
+    "Đọc được chữ viết tay và biết những chữ viết tay dễ nhầm."
+  ],
+  "vocab": [
+    {
+      "id": "kto",
+      "ru": "кто",
+      "ipa": "kto",
+      "vi": ["ai"],
+      "pos": "pron",
+      "examples": [
+        {
+          "ru": "Кто э́то? — Э́то ма́ма.",
+          "vi": "Đây là ai? — Đây là mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "viNote": "Câu hỏi với кто đọc theo ngữ điệu ИК-2: nhấn mạnh vào кто."
+    },
+    {
+      "id": "chto",
+      "ru": "что",
+      "ipa": "ʂto",
+      "vi": ["cái gì, gì"],
+      "pos": "pron",
+      "note": "Chữ ч trong что đọc là [ш].",
+      "examples": [
+        {
+          "ru": "Что э́то? — Э́то кни́га.",
+          "vi": "Đây là cái gì? — Đây là quyển sách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a",
+      "ru": "а",
+      "ipa": "a",
+      "vi": ["còn, thế còn (đối chiếu)", "à (mở đầu câu hỏi)"],
+      "pos": "conj",
+      "examples": [
+        {
+          "ru": "Э́то стол, а э́то стул.",
+          "vi": "Đây là cái bàn, còn đây là cái ghế."
+        },
+        {
+          "ru": "А где па́па?",
+          "vi": "Thế bố đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "viNote": "Câu hỏi ngắn bắt đầu bằng а («А па́па?», «А ру́чка?») đọc theo ngữ điệu ИК-4."
+    },
+    {
+      "id": "gde",
+      "ru": "где",
+      "ipa": "ɡdʲe",
+      "vi": ["ở đâu"],
+      "pos": "adv",
+      "viNote": "Cụm гд- đọc liền, không chèn nguyên âm: không đọc «gờ-đê».",
+      "examples": [
+        {
+          "ru": "Где ру́чка? — Вот ру́чка.",
+          "vi": "Cái bút đâu? — Cái bút đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doma",
+      "ru": "до́ма",
+      "ipa": "ˈdomə",
+      "vi": ["ở nhà"],
+      "pos": "adv",
+      "note": "Khác với дом (ngôi nhà): до́ма nghĩa là «ở nhà».",
+      "examples": [
+        {
+          "ru": "Ма́ма до́ма?",
+          "vi": "Mẹ có nhà không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ruchka",
+      "ru": "ру́чка",
+      "ipa": "ˈrutɕkə",
+      "vi": ["cái bút (bút bi, bút mực)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ру́чки",
+        "nomPl": "ру́чки"
+      },
+      "examples": [
+        {
+          "ru": "Вот ру́чка.",
+          "vi": "Cái bút đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "karandash",
+      "ru": "каранда́ш",
+      "ipa": "kərɐnˈdaʂ",
+      "vi": ["bút chì"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "карандаша́",
+        "nomPl": "карандаши́"
+      },
+      "viNote": "Hai chữ а đầu không nhấn đều giảm: [кəранда́ш].",
+      "examples": [
+        {
+          "ru": "Где каранда́ш?",
+          "vi": "Bút chì đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tetrad",
+      "ru": "тетра́дь",
+      "ipa": "tʲɪˈtratʲ",
+      "vi": ["quyển vở"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "тетра́ди",
+        "nomPl": "тетра́ди"
+      },
+      "note": "Danh từ giống cái tận cùng bằng -ь.",
+      "examples": [
+        {
+          "ru": "Вот тетра́дь и ру́чка.",
+          "vi": "Quyển vở và cái bút đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kniga",
+      "ru": "кни́га",
+      "ipa": "ˈknʲiɡə",
+      "vi": ["quyển sách"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "кни́ги",
+        "nomPl": "кни́ги"
+      },
+      "viNote": "Cụm кн- đọc liền: không đọc «cờ-ni-ga».",
+      "examples": [
+        {
+          "ru": "Э́то кни́га?",
+          "vi": "Đây là quyển sách à?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "slovo",
+      "ru": "сло́во",
+      "ipa": "ˈslovə",
+      "vi": ["từ, lời"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "сло́ва",
+        "nomPl": "слова́"
+      },
+      "examples": [
+        {
+          "ru": "Э́то сло́во.",
+          "vi": "Đây là một từ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zvuk",
+      "ru": "звук",
+      "ipa": "zvuk",
+      "vi": ["âm, âm thanh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "зву́ка",
+        "nomPl": "зву́ки"
+      },
+      "examples": [
+        {
+          "ru": "Э́то звук, а э́то бу́ква.",
+          "vi": "Đây là âm, còn đây là chữ cái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tekst",
+      "ru": "текст",
+      "ipa": "tʲekst",
+      "vi": ["bài đọc, văn bản"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "те́кста",
+        "nomPl": "те́ксты"
+      },
+      "examples": [
+        {
+          "ru": "Вот текст.",
+          "vi": "Bài đọc đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stol",
+      "ru": "стол",
+      "ipa": "stol",
+      "vi": ["cái bàn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "стола́",
+        "nomPl": "столы́"
+      },
+      "examples": [
+        {
+          "ru": "Вот стол, а там доска́.",
+          "vi": "Cái bàn đây, còn ở kia là cái bảng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stul",
+      "ru": "стул",
+      "ipa": "stul",
+      "vi": ["cái ghế (tựa)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сту́ла"
+      },
+      "note": "Số nhiều bất quy tắc: сту́лья.",
+      "examples": [
+        {
+          "ru": "Вот стол и стул.",
+          "vi": "Cái bàn và cái ghế đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doska",
+      "ru": "доска́",
+      "ipa": "dɐˈska",
+      "vi": ["cái bảng (bảng đen, bảng trắng)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "доски́",
+        "nomPl": "до́ски"
+      },
+      "examples": [
+        {
+          "ru": "Там доска́.",
+          "vi": "Ở kia là cái bảng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "urok",
+      "ru": "уро́к",
+      "ipa": "ʊˈrok",
+      "vi": ["bài học, tiết học"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "уро́ка",
+        "nomPl": "уро́ки"
+      },
+      "examples": [
+        {
+          "ru": "Вот уро́к.",
+          "vi": "Bài học đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vopros",
+      "ru": "вопро́с",
+      "ipa": "vɐˈpros",
+      "vi": ["câu hỏi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вопро́са",
+        "nomPl": "вопро́сы"
+      },
+      "examples": [
+        {
+          "ru": "Э́то вопро́с.",
+          "vi": "Đây là câu hỏi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otvet",
+      "ru": "отве́т",
+      "ipa": "ɐtˈvʲet",
+      "vi": ["câu trả lời"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "отве́та",
+        "nomPl": "отве́ты"
+      },
+      "examples": [
+        {
+          "ru": "Вот вопро́с, а вот отве́т.",
+          "vi": "Đây là câu hỏi, còn đây là câu trả lời."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Trước giờ học",
+    "situation": "Buổi tối, cậu con trai chuẩn bị sách vở cho ngày mai. Bố giúp tìm đồ.",
+    "speakers": [
+      {
+        "id": "papa",
+        "name": "Па́па",
+        "role": "người bố",
+        "voice": "dmitri"
+      },
+      {
+        "id": "syn",
+        "name": "Сын",
+        "role": "cậu con trai",
+        "voice": "denis"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "syn",
+        "ru": "Па́па, где тетра́дь?",
+        "vi": "Bố ơi, quyển vở đâu ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Тетра́дь тут. Вот.",
+        "vi": "Vở ở đây. Đây này."
+      },
+      {
+        "speaker": "syn",
+        "ru": "А ру́чка?",
+        "vi": "Còn bút ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Ру́чка там. А что э́то? Э́то кни́га?",
+        "vi": "Bút ở đằng kia. Còn cái gì đây? Sách à?"
+      },
+      {
+        "speaker": "syn",
+        "ru": "Нет, э́то журна́л.",
+        "vi": "Không ạ, đây là tạp chí."
+      },
+      {
+        "speaker": "papa",
+        "ru": "А где каранда́ш?",
+        "vi": "Thế bút chì đâu?"
+      },
+      {
+        "speaker": "syn",
+        "ru": "Вот каранда́ш. А кто там? Ма́ма?",
+        "vi": "Bút chì đây ạ. Ai ở ngoài kia thế? Mẹ ạ?"
+      },
+      {
+        "speaker": "papa",
+        "ru": "Да, ма́ма до́ма!",
+        "vi": "Ừ, mẹ về nhà rồi!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Bốn kiểu ngữ điệu đầu tiên: ИК-1, ИК-2, ИК-3, ИК-4",
+      "id": "a0-06.g.intonation",
+      "summary": "Tiếng Nga phân biệt câu kể và câu hỏi chủ yếu bằng ngữ điệu (người Nga gọi là các kiểu ngữ điệu, viết tắt ИК). Cùng một câu «Э́то кни́га» có thể là câu kể hoặc câu hỏi.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bốn kiểu ngữ điệu",
+          "head": ["Kiểu", "Dùng khi", "Giọng", "Ví dụ"],
+          "rows": [
+            ["ИК-1", "câu kể", "đều, hạ xuống ở từ cuối", "Э́то кни́га."],
+            [
+              "ИК-2",
+              "câu hỏi có từ để hỏi (кто, что, где, как)",
+              "nhấn mạnh từ để hỏi, hơi hạ",
+              "Что э́то? Где ру́чка?"
+            ],
+            [
+              "ИК-3",
+              "câu hỏi có/không (không có từ để hỏi)",
+              "vọt lên cao ở từ được hỏi rồi hạ nhanh",
+              "Э́то кни́га? Ма́ма до́ма?"
+            ],
+            [
+              "ИК-4",
+              "câu hỏi ngắn đối chiếu, bắt đầu bằng а",
+              "hạ ở âm nhấn rồi lên dần tới cuối",
+              "А ру́чка? А па́па?"
+            ]
+          ]
+        },
+        {
+          "kind": "h",
+          "text": "ИК-3: chỗ lên giọng quyết định câu hỏi"
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ма́ма до́ма?",
+              "vi": "Mẹ có ở NHÀ không? (lên giọng ở до́ма)"
+            },
+            {
+              "ru": "Ма́ма до́ма?",
+              "vi": "MẸ có nhà không? (lên giọng ở ма́ма — hỏi có phải mẹ chứ không phải ai khác)"
+            }
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Câu kể và câu hỏi",
+          "steps": ["Э́то кни́га. → giọng hạ (ИК-1)", "Э́то кни́га? → giọng vọt lên ở кни́га (ИК-3)"]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Không có «không», «à», «hả»",
+          "text": "Tiếng Việt thêm từ để hỏi: «Đây là sách à?», «Mẹ có nhà không?». Tiếng Nga giữ nguyên các từ như câu kể, chỉ đổi giọng. Nếu bạn đọc đều đều, người nghe sẽ hiểu là câu kể."
+        }
+      ],
+      "compareVi": [
+        "Câu hỏi có/không trong tiếng Việt cần từ «không», «à», «chưa»…; tiếng Nga chỉ cần ngữ điệu ИК-3.",
+        "Người Việt hay lên giọng ở cuối mọi câu hỏi. Với câu có кто, что, где (ИК-2), giọng KHÔNG lên ở cuối mà nhấn vào từ để hỏi."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Chữ viết tay",
+      "id": "a0-06.g.handwriting",
+      "summary": "Người Nga viết tay bằng chữ thảo nối liền. Một số chữ viết tay trông khác hẳn chữ in — cần biết để đọc được chữ trên bảng, trong vở, trên thiệp.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Những chữ viết tay dễ nhầm",
+          "head": ["Chữ in", "Khi viết tay trông giống", "Mẹo"],
+          "rows": [
+            ["т", "chữ m Latin", "nhiều người kẻ thêm một gạch ngang phía trên để khỏi nhầm"],
+            ["и", "chữ u Latin", "chữ и viết tay không có nét chéo như chữ in"],
+            ["п", "chữ n Latin", "п in giống cái cổng, viết tay thì giống n"],
+            ["д", "chữ g Latin (hoặc ∂)", "đuôi kéo xuống dưới dòng hoặc cong lên"],
+            ["ш", "chữ w nhọn có ba nét", "nhiều người kẻ gạch dưới ш để phân biệt với т viết tay"],
+            ["л, м, я", "có móc nhỏ ở chân trái", "luôn bắt đầu bằng nét móc từ dưới dòng"]
+          ]
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Chữ viết tay nối liền các chữ trong một từ; sau б, о, в, ю, я nét nối có thể bắt đầu từ phía trên.",
+            "Chữ hoa viết tay ở đầu câu và tên riêng, giống chữ in hoa nhưng mềm mại hơn.",
+            "Trong vở, học sinh Nga tập viết trên giấy kẻ ô hoặc kẻ dòng nghiêng."
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Luyện viết",
+          "text": "Mẹo: chép tay các câu trong bài này mỗi ngày 5 phút. Viết từng chữ theo thứ tự nét, nói to âm của từng chữ khi viết."
+        }
+      ],
+      "compareVi": [
+        "Chữ viết tay tiếng Việt và tiếng Nga đều nối nét, nhưng nhiều chữ Nga viết tay trông như chữ Latin khác (т → m, и → u, п → n). Khi đọc chữ viết tay, đừng đọc theo thói quen chữ Latin."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu câu kể và câu hỏi",
+    "id": "a0-06.pr.intonation",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nghe từng cặp và đọc theo. Chú ý: câu kể giọng hạ; câu hỏi có/không giọng vọt lên ở từ được hỏi."
+      },
+      {
+        "kind": "table",
+        "caption": "Cặp luyện tập",
+        "head": ["Câu kể (ИК-1)", "Câu hỏi (ИК-3)"],
+        "rows": [
+          ["Э́то кни́га.", "Э́то кни́га?"],
+          ["Ма́ма до́ма.", "Ма́ма до́ма?"],
+          ["Тут доска́.", "Тут доска́?"]
+        ]
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Э́то кни́га.",
+        "vi": "Đây là quyển sách."
+      },
+      {
+        "ru": "Э́то кни́га?",
+        "vi": "Đây là quyển sách à?"
+      },
+      {
+        "ru": "Что э́то?",
+        "vi": "Đây là cái gì?"
+      },
+      {
+        "ru": "Где ру́чка?",
+        "vi": "Cái bút đâu?"
+      },
+      {
+        "ru": "А ру́чка?",
+        "vi": "Còn cái bút?"
+      },
+      {
+        "ru": "Ма́ма до́ма?",
+        "vi": "Mẹ có nhà không?"
+      }
+    ],
+    "exercises": ["a0-06.p04", "a0-06.p05", "a0-06.p06"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a0-06.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ру́чка",
+          "right": "cái bút"
+        },
+        {
+          "left": "каранда́ш",
+          "right": "bút chì"
+        },
+        {
+          "left": "тетра́дь",
+          "right": "quyển vở"
+        },
+        {
+          "left": "кни́га",
+          "right": "quyển sách"
+        },
+        {
+          "left": "стол",
+          "right": "cái bàn"
+        },
+        {
+          "left": "стул",
+          "right": "cái ghế"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p02",
+      "type": "match",
+      "instruction": "Nối từ để hỏi với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "кто",
+          "right": "ai"
+        },
+        {
+          "left": "что",
+          "right": "cái gì"
+        },
+        {
+          "left": "где",
+          "right": "ở đâu"
+        },
+        {
+          "left": "как",
+          "right": "như thế nào"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p03",
+      "type": "mcq",
+      "instruction": "Chọn kiểu ngữ điệu đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Câu «Где ру́чка?» đọc theo kiểu ngữ điệu nào?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ИК-2",
+          "correct": true,
+          "explain": "Đúng: câu hỏi có từ để hỏi где → ИК-2, nhấn mạnh где."
+        },
+        {
+          "text": "ИК-1",
+          "correct": false,
+          "explain": "ИК-1 dùng cho câu kể."
+        },
+        {
+          "text": "ИК-3",
+          "correct": false,
+          "explain": "ИК-3 dùng cho câu hỏi có/không, không có từ để hỏi."
+        },
+        {
+          "text": "ИК-4",
+          "correct": false,
+          "explain": "ИК-4 dùng cho câu hỏi ngắn bắt đầu bằng а."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p04",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Э́то кни́га?"
+      },
+      "prompt": "Câu bạn nghe là câu kể hay câu hỏi?",
+      "options": [
+        {
+          "text": "Câu hỏi: «Đây là quyển sách à?»",
+          "correct": true,
+          "explain": "Giọng vọt lên ở кни́га — ИК-3."
+        },
+        {
+          "text": "Câu kể: «Đây là quyển sách.»",
+          "correct": false,
+          "explain": "Câu kể giọng hạ ở cuối; ở đây giọng lên ở кни́га."
+        },
+        {
+          "text": "Câu hỏi: «Quyển sách ở đâu?»",
+          "correct": false,
+          "explain": "Câu đó là Где кни́га? — có từ где."
+        },
+        {
+          "text": "Câu hỏi: «Còn quyển sách?»",
+          "correct": false,
+          "explain": "Câu đó là А кни́га? — bắt đầu bằng а."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p05",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Э́то кни́га."
+      },
+      "prompt": "Câu bạn nghe là câu kể hay câu hỏi?",
+      "options": [
+        {
+          "text": "Câu kể: «Đây là quyển sách.»",
+          "correct": true,
+          "explain": "Giọng hạ ở cuối — ИК-1."
+        },
+        {
+          "text": "Câu hỏi: «Đây là quyển sách à?»",
+          "correct": false,
+          "explain": "Câu hỏi có/không sẽ có giọng vọt lên ở кни́га."
+        },
+        {
+          "text": "Câu hỏi: «Cái gì đây?»",
+          "correct": false,
+          "explain": "Câu đó là Что э́то?"
+        },
+        {
+          "text": "Câu cảm thán: «Sách hay quá!»",
+          "correct": false,
+          "explain": "Câu vừa nghe chỉ giới thiệu đồ vật."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p06",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "А ру́чка?"
+      },
+      "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Còn cái bút thì sao?",
+          "correct": true,
+          "explain": "А ру́чка? — câu hỏi đối chiếu, ngữ điệu ИК-4."
+        },
+        {
+          "text": "Cái bút đâu?",
+          "correct": false,
+          "explain": "«Cái bút đâu?» là Где ру́чка?"
+        },
+        {
+          "text": "Đây là cái bút.",
+          "correct": false,
+          "explain": "Đó là Э́то ру́чка."
+        },
+        {
+          "text": "Ai có bút?",
+          "correct": false,
+          "explain": "Câu này không có кто."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p07",
+      "type": "mcq",
+      "instruction": "Chọn câu hỏi phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "a0-06.g.intonation",
+      "difficulty": 1,
+      "prompt": "Trả lời: «Э́то па́па.» Câu hỏi là gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Кто э́то?",
+          "correct": true,
+          "explain": "Hỏi về người dùng кто."
+        },
+        {
+          "text": "Что э́то?",
+          "correct": false,
+          "explain": "что dùng để hỏi về đồ vật, con vật… Hỏi về người dùng кто."
+        },
+        {
+          "text": "Где э́то?",
+          "correct": false,
+          "explain": "где hỏi về nơi chốn."
+        },
+        {
+          "text": "Как э́то?",
+          "correct": false,
+          "explain": "как hỏi về cách thức."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p08",
+      "type": "mcq",
+      "instruction": "Chọn câu hỏi phù hợp.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "prompt": "Trả lời: «Э́то тетра́дь.» Câu hỏi là gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Что э́то?",
+          "correct": true,
+          "explain": "Hỏi về đồ vật dùng что."
+        },
+        {
+          "text": "Кто э́то?",
+          "correct": false,
+          "explain": "кто chỉ dùng để hỏi về người."
+        },
+        {
+          "text": "Где тетра́дь?",
+          "correct": false,
+          "explain": "Câu trả lời cho где phải nói về nơi chốn: тут, там."
+        },
+        {
+          "text": "А тетра́дь?",
+          "correct": false,
+          "explain": "Câu trả lời không phải là đối chiếu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p09",
+      "type": "gap",
+      "instruction": "Chọn từ để hỏi phù hợp.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "text": "[[0]] ру́чка? — Ру́чка там.",
+      "translation": "Cái bút đâu? — Cái bút ở kia.",
+      "gaps": [
+        {
+          "answers": ["Где"],
+          "options": ["Где", "Кто", "Что"],
+          "traps": [
+            {
+              "answer": "Кто",
+              "explain": "кто hỏi về người."
+            },
+            {
+              "answer": "Что",
+              "explain": "что hỏi «cái gì»; câu trả lời ở đây nói về nơi chốn."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p10",
+      "type": "gap",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Вот стол, а э́то [[0]].",
+      "translation": "Cái bàn đây, còn đây là cái ghế.",
+      "gaps": [
+        {
+          "answers": ["стул"],
+          "options": ["стул", "звук", "уро́к"],
+          "traps": [
+            {
+              "answer": "звук",
+              "explain": "звук là âm thanh."
+            },
+            {
+              "answer": "уро́к",
+              "explain": "уро́к là bài học."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p11",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "words": ["ру́чка", "каранда́ш", "тетра́дь", "доска́", "вопро́с", "отве́т"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p12",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 2,
+      "explain": "Câu hỏi có где kết thúc bằng dấu hỏi.",
+      "audio": {
+        "ru": "Где ру́чка?"
+      },
+      "answers": ["Где ру́чка?"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p13",
+      "type": "dictation",
+      "instruction": "Nghe và viết lại bằng chữ Kirin.",
+      "skill": "listening",
+      "difficulty": 2,
+      "explain": "что đọc [што] nhưng viết ч.",
+      "audio": {
+        "ru": "Что э́то?"
+      },
+      "answers": ["Что э́то?"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p14",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Кто э́то?",
+      "alternatives": [],
+      "translation": "Đây là ai?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mẹ có nhà không?",
+      "answers": ["Ма́ма до́ма?"],
+      "traps": [
+        {
+          "answer": "Ма́ма дом?",
+          "explain": "дом là «ngôi nhà». «Ở nhà» là до́ма."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p16",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Уро́к. Тут стол и стул. Там доска́. Вот кни́га, тетра́дь и ру́чка. А где каранда́ш? Каранда́ш до́ма.",
+      "translation": "Giờ học. Ở đây có bàn và ghế. Ở kia có cái bảng. Sách, vở và bút đây. Còn bút chì đâu? Bút chì để ở nhà.",
+      "statements": [
+        {
+          "text": "Cái bảng ở đằng kia.",
+          "answer": "true",
+          "explain": "Там доска́."
+        },
+        {
+          "text": "Bút chì ở trên bàn.",
+          "answer": "false",
+          "explain": "Каранда́ш до́ма — bút chì ở nhà."
+        },
+        {
+          "text": "Quyển sách màu xanh.",
+          "answer": "ni",
+          "explain": "Đoạn văn không nói màu sắc."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p17",
+      "type": "fix-error",
+      "instruction": "Người nói muốn hỏi «Đây là ai?». Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "что hỏi về đồ vật. Hỏi về người dùng кто.",
+      "sentence": "Что э́то?",
+      "errorIndex": 0,
+      "corrections": ["Кто"],
+      "translation": "Đây là ai?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a0-06.p18",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Что э́то?", "Э́то кни́га.", "А э́то?", "Э́то тетра́дь."],
+      "translation": ["Cái gì đây?", "Đây là quyển sách.", "Còn cái này?", "Đây là quyển vở."],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: trong lớp học",
+    "intro": "Một học sinh kể về lớp học của mình.",
+    "audio": [
+      {
+        "ru": "Вот уро́к. Тут доска́, а там стол и стул. Что э́то? Э́то кни́га. А где тетра́дь? Тетра́дь тут.",
+        "voice": "denis"
+      }
+    ],
+    "translation": "Giờ học đây. Ở đây có cái bảng, còn ở kia có bàn và ghế. Cái gì đây? Đây là quyển sách. Còn quyển vở đâu? Vở ở đây.",
+    "exercises": [
+      {
+        "id": "a0-06.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот уро́к. Тут доска́, а там стол и стул. Что э́то? Э́то кни́га. А где тетра́дь? Тетра́дь тут."
+        },
+        "prompt": "Bàn và ghế ở đâu?",
+        "options": [
+          {
+            "text": "Ở đằng kia",
+            "correct": true,
+            "explain": "Там стол и стул."
+          },
+          {
+            "text": "Ở ngay đây",
+            "correct": false,
+            "explain": "Ở đây (тут) là cái bảng."
+          },
+          {
+            "text": "Ở nhà",
+            "correct": false,
+            "explain": "Bài nghe không nói до́ма."
+          },
+          {
+            "text": "Không có bàn ghế",
+            "correct": false,
+            "explain": "Có: стол и стул."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вот уро́к. Тут доска́, а там стол и стул. Что э́то? Э́то кни́га. А где тетра́дь? Тетра́дь тут."
+        },
+        "prompt": "Quyển vở ở đâu?",
+        "options": [
+          {
+            "text": "Ở đây",
+            "correct": true,
+            "explain": "Тетра́дь тут."
+          },
+          {
+            "text": "Ở đằng kia",
+            "correct": false,
+            "explain": "Ở kia là bàn và ghế."
+          },
+          {
+            "text": "Ở nhà",
+            "correct": false,
+            "explain": "Không có до́ма trong bài."
+          },
+          {
+            "text": "Bị mất",
+            "correct": false,
+            "explain": "Vở ở đây."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Где тетра́дь?"
+        },
+        "answers": ["Где тетра́дь?"],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: hỏi và trả lời",
+    "intro": "Nghe mẫu rồi đọc theo. Ghi âm và so sánh ngữ điệu của bạn với mẫu.",
+    "lines": [
+      {
+        "ru": "Что э́то? — Э́то кни́га.",
+        "vi": "Cái gì đây? — Đây là quyển sách."
+      },
+      {
+        "ru": "Кто э́то? — Э́то па́па.",
+        "vi": "Đây là ai? — Đây là bố."
+      },
+      {
+        "ru": "Э́то ру́чка? — Да, э́то ру́чка.",
+        "vi": "Đây là cái bút à? — Vâng, đây là cái bút."
+      },
+      {
+        "ru": "Где каранда́ш? — Вот каранда́ш.",
+        "vi": "Bút chì đâu? — Bút chì đây."
+      },
+      {
+        "ru": "А тетра́дь? — Тетра́дь там.",
+        "vi": "Còn quyển vở? — Vở ở đằng kia."
+      }
+    ],
+    "tasks": [
+      "Đọc mỗi câu hỏi hai lần: lần đầu phóng đại ngữ điệu, lần sau đọc tự nhiên.",
+      "Ghi âm cặp «Э́то кни́га.» — «Э́то кни́га?» rồi nghe lại: có nghe ra đâu là câu hỏi không?",
+      "Chỉ vào đồ vật quanh bạn và tự hỏi — tự trả lời: Что э́то? — Э́то стол."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: chữ viết tay và câu hỏi",
+    "exercises": [
+      {
+        "id": "a0-06.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chép tay (bằng bút, trên giấy) 4 câu: «Что э́то? Э́то кни́га. Кто э́то? Э́то ма́ма.» Sau đó gõ lại 4 câu vào ô dưới đây.",
+        "sample": "Что э́то? Э́то кни́га. Кто э́то? Э́то ма́ма.",
+        "sampleTranslation": "Cái gì đây? Đây là quyển sách. Đây là ai? Đây là mẹ.",
+        "criteria": [
+          "Chữ т viết tay không bị nhầm với ш (có gạch trên hoặc dưới nếu cần).",
+          "Các chữ trong một từ được nối liền.",
+          "Câu hỏi có dấu hỏi, câu kể có dấu chấm.",
+          "Chữ cái đầu câu viết hoa."
+        ],
+        "minWords": 8,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cái gì đây? Đây là quyển vở.",
+        "answers": ["Что э́то? Э́то тетра́дь."],
+        "traps": [
+          {
+            "answer": "Кто э́то? Э́то тетра́дь.",
+            "explain": "Hỏi về đồ vật dùng что, không dùng кто."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: trường học Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, năm học bắt đầu ngày 1 tháng 9 — «Ngày tri thức». Học sinh lớp 1 mặc đồng phục, mang hoa tặng thầy cô; nhiều trường tổ chức buổi lễ có tiếng chuông đầu tiên do một học sinh lớp lớn bế em lớp 1 rung lên."
+      },
+      {
+        "kind": "p",
+        "text": "Điểm số ở trường phổ thông Nga thường theo thang 5: 5 là giỏi, 4 là khá, 3 là trung bình, 2 là không đạt. Vì vậy điểm 5 là niềm vui của mọi học sinh, và «được điểm 5» là cách khen phổ biến."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Câu hỏi trong lớp",
+        "text": "Giáo viên Nga hay hỏi «Что э́то?», «Кто э́то?» khi dạy người nước ngoài. Đọc đúng ngữ điệu ИК-2 giúp bạn nói tự nhiên ngay từ những câu đầu tiên."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Kiểu", "Dùng khi", "Ví dụ"],
+      "rows": [
+        ["ИК-1", "câu kể, giọng hạ", "Э́то кни́га."],
+        ["ИК-2", "câu hỏi có кто, что, где, как", "Что э́то?"],
+        ["ИК-3", "câu hỏi có/không, giọng vọt lên ở từ được hỏi", "Э́то кни́га?"],
+        ["ИК-4", "câu hỏi ngắn bắt đầu bằng а", "А ру́чка?"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a0-06.t01",
+        "type": "mcq",
+        "instruction": "Chọn kiểu ngữ điệu đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "prompt": "Câu «Ма́ма до́ма?» (hỏi mẹ có nhà không) đọc theo kiểu nào?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ИК-3",
+            "correct": true,
+            "explain": "Câu hỏi có/không không có từ để hỏi → ИК-3."
+          },
+          {
+            "text": "ИК-2",
+            "correct": false,
+            "explain": "ИК-2 cần từ để hỏi như где, что."
+          },
+          {
+            "text": "ИК-1",
+            "correct": false,
+            "explain": "ИК-1 là câu kể."
+          },
+          {
+            "text": "ИК-4",
+            "correct": false,
+            "explain": "ИК-4 là câu hỏi ngắn bắt đầu bằng а."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Э́то ру́чка?"
+        },
+        "prompt": "Câu bạn nghe là câu kể hay câu hỏi?",
+        "options": [
+          {
+            "text": "Câu hỏi",
+            "correct": true,
+            "explain": "Giọng vọt lên ở ру́чка — ИК-3."
+          },
+          {
+            "text": "Câu kể",
+            "correct": false,
+            "explain": "Câu kể giọng hạ ở cuối."
+          },
+          {
+            "text": "Câu cảm thán",
+            "correct": false,
+            "explain": "Đây là câu hỏi có/không."
+          },
+          {
+            "text": "Câu mệnh lệnh",
+            "correct": false,
+            "explain": "Đây là câu hỏi có/không."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t03",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "доска́",
+            "right": "cái bảng"
+          },
+          {
+            "left": "уро́к",
+            "right": "bài học"
+          },
+          {
+            "left": "вопро́с",
+            "right": "câu hỏi"
+          },
+          {
+            "left": "отве́т",
+            "right": "câu trả lời"
+          },
+          {
+            "left": "сло́во",
+            "right": "từ"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t04",
+        "type": "mcq",
+        "instruction": "Chọn câu hỏi phù hợp.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Trả lời: «Э́то сын.» Câu hỏi là gì?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Кто э́то?",
+            "correct": true,
+            "explain": "Hỏi về người dùng кто."
+          },
+          {
+            "text": "Что э́то?",
+            "correct": false,
+            "explain": "что hỏi về đồ vật."
+          },
+          {
+            "text": "Где сын?",
+            "correct": false,
+            "explain": "Câu trả lời cho где phải nói nơi chốn."
+          },
+          {
+            "text": "Как сын?",
+            "correct": false,
+            "explain": "как hỏi về cách thức, tình trạng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t05",
+        "type": "gap",
+        "instruction": "Chọn từ để hỏi phù hợp.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "[[0]] э́то? — Э́то стол.",
+        "translation": "Cái gì đây? — Đây là cái bàn.",
+        "gaps": [
+          {
+            "answers": ["Что"],
+            "options": ["Что", "Кто", "Где"],
+            "traps": [
+              {
+                "answer": "Кто",
+                "explain": "кто hỏi về người."
+              },
+              {
+                "answer": "Где",
+                "explain": "где hỏi nơi chốn."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t06",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Кто там?"
+        },
+        "answers": ["Кто там?"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bút chì đâu?",
+        "answers": ["Где каранда́ш?"],
+        "traps": [
+          {
+            "answer": "Что каранда́ш?",
+            "explain": "«Ở đâu» là где."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["тетра́дь", "каранда́ш", "отве́т"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t09",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "А па́па?"
+        },
+        "prompt": "Câu bạn vừa nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Còn bố thì sao?",
+            "correct": true,
+            "explain": "А па́па? — ИК-4."
+          },
+          {
+            "text": "Bố đâu?",
+            "correct": false,
+            "explain": "«Bố đâu?» là Где па́па?"
+          },
+          {
+            "text": "Đây là bố.",
+            "correct": false,
+            "explain": "Đó là Э́то па́па."
+          },
+          {
+            "text": "Bố có nhà không?",
+            "correct": false,
+            "explain": "Đó là Па́па до́ма?"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a0-06.t10",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Chữ in nào khi viết tay trông giống chữ m Latin?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "т",
+            "correct": true,
+            "explain": "т viết tay giống m; nhiều người kẻ gạch trên để phân biệt."
+          },
+          {
+            "text": "м",
+            "correct": false,
+            "explain": "м viết tay có móc ở chân trái, không giống m Latin."
+          },
+          {
+            "text": "п",
+            "correct": false,
+            "explain": "п viết tay giống n."
+          },
+          {
+            "text": "и",
+            "correct": false,
+            "explain": "и viết tay giống u."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
