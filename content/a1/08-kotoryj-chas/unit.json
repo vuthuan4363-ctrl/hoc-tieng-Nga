@@ -1,0 +1,1792 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-08",
+  "level": "a1",
+  "order": 8,
+  "titleRu": "Кото́рый час?",
+  "titleVi": "Mấy giờ rồi? · Giờ, ngày, số đếm",
+  "minutes": 55,
+  "topics": ["giờ giấc", "ngày trong tuần", "số đếm"],
+  "goals": [
+    "Hỏi và nói giờ: «Кото́рый час?» — «Два часа́».",
+    "Nói việc gì xảy ra lúc mấy giờ, vào ngày nào: в два часа́, в сре́ду.",
+    "Đếm và đọc số từ 11 đến 1000.",
+    "Chọn đúng час/часа́/часо́в, мину́та/мину́ты/мину́т.",
+    "Nghe phân biệt двена́дцать và два́дцать."
+  ],
+  "vocab": [
+    {
+      "id": "ponedelnik",
+      "ru": "понеде́льник",
+      "ipa": "pənʲɪˈdʲelʲnʲɪk",
+      "vi": ["thứ hai"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "понеде́льника",
+        "nomPl": "понеде́льники"
+      },
+      "note": "Các ngày trong tuần viết thường. «Vào thứ hai» = в понеде́льник.",
+      "examples": [
+        {
+          "ru": "В понеде́льник я в университе́те.",
+          "vi": "Thứ hai tôi ở trường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vtornik",
+      "ru": "вто́рник",
+      "ipa": "ˈftornʲɪk",
+      "vi": ["thứ ba"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вто́рника",
+        "nomPl": "вто́рники"
+      },
+      "note": "в đầu từ đọc [f]. «Vào thứ ba» = во вто́рник.",
+      "examples": [
+        {
+          "ru": "Во вто́рник я рабо́таю.",
+          "vi": "Thứ ba tôi đi làm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sreda",
+      "ru": "среда́",
+      "ipa": "srʲɪˈda",
+      "vi": ["thứ tư"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "среды́",
+        "nomPl": "сре́ды"
+      },
+      "note": "«Vào thứ tư» = в сре́ду (trọng âm chuyển).",
+      "examples": [
+        {
+          "ru": "В сре́ду у нас уро́к.",
+          "vi": "Thứ tư chúng tôi có buổi học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chetverg",
+      "ru": "четве́рг",
+      "ipa": "t͡ɕɪtˈvʲerk",
+      "vi": ["thứ năm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "четверга́",
+        "nomPl": "четверги́"
+      },
+      "note": "г cuối đọc [k].",
+      "examples": [
+        {
+          "ru": "В четве́рг я до́ма.",
+          "vi": "Thứ năm tôi ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pyatnitsa",
+      "ru": "пя́тница",
+      "ipa": "ˈpʲætnʲɪt͡sə",
+      "vi": ["thứ sáu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пя́тницы",
+        "nomPl": "пя́тницы"
+      },
+      "note": "«Vào thứ sáu» = в пя́тницу.",
+      "examples": [
+        {
+          "ru": "В пя́тницу ве́чером мы смо́трим фильм.",
+          "vi": "Tối thứ sáu chúng tôi xem phim."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "subbota",
+      "ru": "суббо́та",
+      "ipa": "sʊˈbotə",
+      "vi": ["thứ bảy"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "суббо́ты",
+        "nomPl": "суббо́ты"
+      },
+      "examples": [
+        {
+          "ru": "В суббо́ту я отдыха́ю.",
+          "vi": "Thứ bảy tôi nghỉ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "«Vào thứ bảy» = в суббо́ту."
+    },
+    {
+      "id": "voskresenye",
+      "ru": "воскресе́нье",
+      "ipa": "vəskrʲɪˈsʲenʲjə",
+      "vi": ["chủ nhật"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "воскресе́нья",
+        "nomPl": "воскресе́нья"
+      },
+      "note": "Giống trung. «Vào chủ nhật» = в воскресе́нье (không đổi).",
+      "examples": [
+        {
+          "ru": "В воскресе́нье мы гуля́ем.",
+          "vi": "Chủ nhật chúng tôi đi dạo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nedelja",
+      "ru": "неде́ля",
+      "ipa": "nʲɪˈdʲelʲə",
+      "vi": ["tuần"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "неде́ли",
+        "nomPl": "неде́ли"
+      },
+      "examples": [
+        {
+          "ru": "Я рабо́таю пять дней в неде́лю.",
+          "vi": "Tôi làm việc năm ngày một tuần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odinnadcat",
+      "ru": "оди́ннадцать",
+      "ipa": "ɐˈdʲinːət͡sːətʲ",
+      "vi": ["mười một"],
+      "pos": "num",
+      "note": "Viết hai chữ н. Đuôi -дцать đọc [t͡sːətʲ].",
+      "examples": [
+        {
+          "ru": "Сейча́с оди́ннадцать часо́в.",
+          "vi": "Bây giờ là mười một giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dvenadcat",
+      "ru": "двена́дцать",
+      "ipa": "dvʲɪˈnat͡sːətʲ",
+      "vi": ["mười hai"],
+      "pos": "num",
+      "note": "Đừng nhầm với два́дцать (hai mươi): двена́дцать nhấn ở -на́-.",
+      "examples": [
+        {
+          "ru": "Уро́к конча́ется в двена́дцать.",
+          "vi": "Buổi học kết thúc lúc mười hai giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pyatnadcat",
+      "ru": "пятна́дцать",
+      "ipa": "pʲɪtˈnat͡sːətʲ",
+      "vi": ["mười lăm"],
+      "pos": "num",
+      "note": "Các số 11–19 = số đơn vị + -на́дцать (bỏ ь): пять → пятна́дцать.",
+      "examples": [
+        {
+          "ru": "Сейча́с два часа́ пятна́дцать мину́т.",
+          "vi": "Bây giờ là hai giờ mười lăm phút."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tridcat",
+      "ru": "три́дцать",
+      "ipa": "ˈtrʲit͡sːətʲ",
+      "vi": ["ba mươi"],
+      "pos": "num",
+      "examples": [
+        {
+          "ru": "Сейча́с три часа́ три́дцать мину́т.",
+          "vi": "Bây giờ là ba giờ ba mươi phút."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sorok",
+      "ru": "со́рок",
+      "ipa": "ˈsorək",
+      "vi": ["bốn mươi"],
+      "pos": "num",
+      "note": "Số bất quy tắc, không theo mẫu -дцать.",
+      "examples": [
+        {
+          "ru": "Уро́к — со́рок мину́т.",
+          "vi": "Một buổi học dài bốn mươi phút."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pyatdesyat",
+      "ru": "пятьдеся́т",
+      "ipa": "pʲɪdʲːɪˈsʲat",
+      "vi": ["năm mươi"],
+      "pos": "num",
+      "note": "50–80 = số đơn vị + -десят: пятьдеся́т, шестьдеся́т…",
+      "examples": [
+        {
+          "ru": "Хлеб сто́ит пятьдеся́т рубле́й.",
+          "vi": "Bánh mì giá năm mươi rúp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vremja",
+      "ru": "вре́мя",
+      "ipa": "ˈvrʲemʲə",
+      "vi": ["thời gian"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "вре́мени",
+        "nomPl": "времена́"
+      },
+      "examples": [
+        {
+          "ru": "Ско́лько вре́мени?",
+          "vi": "Mấy giờ rồi?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "«Ско́лько вре́мени?» là cách hỏi giờ rất thông dụng trong khẩu ngữ."
+    },
+    {
+      "id": "kotoryj",
+      "ru": "кото́рый",
+      "ipa": "kɐˈtorɨj",
+      "vi": ["thứ mấy, cái nào"],
+      "pos": "pron",
+      "forms": {
+        "fem": "кото́рая",
+        "neut": "кото́рое",
+        "plural": "кото́рые"
+      },
+      "note": "Câu hỏi giờ: «Кото́рый час?» — Mấy giờ rồi?",
+      "examples": [
+        {
+          "ru": "Кото́рый час? — Два часа́.",
+          "vi": "Mấy giờ rồi? — Hai giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kogda",
+      "ru": "когда́",
+      "ipa": "kɐɡˈda",
+      "vi": ["khi nào"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Когда́ начина́ется фильм?",
+          "vi": "Khi nào phim bắt đầu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nachinatsya",
+      "ru": "начина́ться",
+      "ipa": "nət͡ɕɪˈnat͡sə",
+      "vi": ["bắt đầu (sự việc)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "начина́юсь",
+        "pres2sg": "начина́ешься",
+        "pres3pl": "начина́ются"
+      },
+      "note": "Thường dùng ở ngôi 3: начина́ется, начина́ются. Đuôi -тся đọc [t͡sə].",
+      "examples": [
+        {
+          "ru": "Уро́к начина́ется в де́вять.",
+          "vi": "Buổi học bắt đầu lúc chín giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "konchatsya",
+      "ru": "конча́ться",
+      "ipa": "kɐnˈt͡ɕat͡sə",
+      "vi": ["kết thúc (sự việc)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "конча́юсь",
+        "pres2sg": "конча́ешься",
+        "pres3pl": "конча́ются"
+      },
+      "examples": [
+        {
+          "ru": "Фильм конча́ется в де́сять.",
+          "vi": "Phim kết thúc lúc mười giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obychno",
+      "ru": "обы́чно",
+      "ipa": "ɐˈbɨt͡ɕnə",
+      "vi": ["thường thường, thông thường"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Обы́чно я отдыха́ю в воскресе́нье.",
+          "vi": "Thường thì tôi nghỉ vào chủ nhật."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rano",
+      "ru": "ра́но",
+      "ipa": "ˈranə",
+      "vi": ["sớm"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Сейча́с ещё ра́но.",
+          "vi": "Bây giờ vẫn còn sớm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozdno",
+      "ru": "по́здно",
+      "ipa": "ˈpoznə",
+      "vi": ["muộn"],
+      "pos": "adv",
+      "note": "Chữ д không đọc: [ˈpoznə].",
+      "examples": [
+        {
+          "ru": "Уже́ по́здно.",
+          "vi": "Muộn rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Mấy giờ rồi?",
+    "situation": "Buổi sáng ở ký túc xá, Masha hỏi giờ rồi rủ Minh đi xem phim.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, кото́рый час?",
+        "vi": "Minh ơi, mấy giờ rồi?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Сейча́с де́сять часо́в.",
+        "vi": "Bây giờ là mười giờ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Уже́ де́сять! В оди́ннадцать у меня́ уро́к.",
+        "vi": "Đã mười giờ rồi! Mười một giờ mình có buổi học."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А когда́ он конча́ется?",
+        "vi": "Thế mấy giờ thì xong?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "В час. А что ты де́лаешь в пя́тницу ве́чером?",
+        "vi": "Một giờ. À, tối thứ sáu cậu làm gì?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Обы́чно я до́ма. А что?",
+        "vi": "Thường thì mình ở nhà. Có chuyện gì thế?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "В кино́ но́вый фильм. Хо́чешь?",
+        "vi": "Rạp đang chiếu phim mới. Cậu muốn đi xem không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Хочу́! Когда́ он начина́ется?",
+        "vi": "Muốn chứ! Phim bắt đầu lúc mấy giờ?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "В во́семь часо́в.",
+        "vi": "Lúc tám giờ."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Э́то не по́здно. Хорошо́!",
+        "vi": "Thế thì không muộn. Được đấy!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Хорошо́. До пя́тницы!",
+        "vi": "Vậy nhé. Hẹn thứ sáu!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Hỏi và nói giờ",
+      "id": "a1-08.g.time",
+      "summary": "Hỏi giờ: «Кото́рый час?» hoặc «Ско́лько вре́мени?». Trả lời: час, два часа́, пять часо́в — cùng quy tắc chữ số cuối như рубль. «Lúc mấy giờ?» = в + số giờ: в два часа́.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "час và мину́та sau số",
+          "head": ["Số tận cùng", "час", "мину́та"],
+          "rows": [
+            ["1", "час (оди́н час)", "одна́ мину́та"],
+            ["2, 3, 4", "два часа́", "две мину́ты"],
+            ["5–20, 0", "пять часо́в", "пять мину́т"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Một giờ",
+          "text": "Nói «Сейча́с час» — không cần оди́н. мину́та là giống cái nên dùng одна́, две: одна́ мину́та, две мину́ты."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Кото́рый час? — Три часа́.",
+              "vi": "Mấy giờ rồi? — Ba giờ."
+            },
+            {
+              "ru": "Сейча́с де́вять часо́в пятна́дцать мину́т.",
+              "vi": "Bây giờ là chín giờ mười lăm."
+            },
+            {
+              "ru": "Уро́к начина́ется в два часа́.",
+              "vi": "Buổi học bắt đầu lúc hai giờ."
+            },
+            {
+              "ru": "Когда́ конча́ется фильм? — В де́сять.",
+              "vi": "Khi nào phim kết thúc? — Lúc mười giờ."
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Giờ trong khẩu ngữ",
+          "text": "Khi nói chuyện, người Nga hay bỏ час, мину́ты: «в де́вять», «в де́вять пятна́дцать». Trong lịch tàu, lịch chiếu phim dùng giờ 24: девятна́дцать часо́в = 19 giờ."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «hai giờ», «năm giờ» — từ «giờ» không đổi. Tiếng Nga: два часа́ nhưng пять часо́в.",
+        "Tiếng Việt «lúc hai giờ» — tiếng Nga «в два часа́»: giới từ в tương đương «lúc»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Các ngày trong tuần: в понеде́льник",
+      "id": "a1-08.g.days",
+      "summary": "«Vào ngày nào» = в + ngày ở cách 4: в понеде́льник, в сре́ду, в пя́тницу. Ngày giống cái đổi -а → -у; giống đực và giống trung giữ nguyên.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ngày trong tuần",
+          "head": ["Cách 1", "Vào ngày …", "Tiếng Việt"],
+          "rows": [
+            ["понеде́льник", "в понеде́льник", "thứ hai"],
+            ["вто́рник", "во вто́рник", "thứ ba"],
+            ["среда́", "в сре́ду", "thứ tư"],
+            ["четве́рг", "в четве́рг", "thứ năm"],
+            ["пя́тница", "в пя́тницу", "thứ sáu"],
+            ["суббо́та", "в суббо́ту", "thứ bảy"],
+            ["воскресе́нье", "в воскресе́нье", "chủ nhật"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "во вто́рник",
+          "text": "Trước вт- giới từ в đổi thành во cho dễ đọc."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Giờ và ngày dùng cách 4",
+          "text": "в + giờ (в два часа́) và в + ngày (в сре́ду) đều là cách 4. Còn в + nơi chốn (в шко́ле) là cách 6 — đừng nhầm."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt gọi các ngày theo số thứ tự (thứ hai, thứ ba…). Tiếng Nga có tên riêng cho từng ngày (пя́тница có gốc từ пять), và tuần bắt đầu từ понеде́льник."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Số đếm 11–1000",
+      "id": "a1-08.g.numbers",
+      "summary": "11–19: số đơn vị + -на́дцать. 20, 30: -дцать. 50–80: số đơn vị + -десят. 40, 90, 100 riêng. Hàng trăm: две́сти, три́ста, четы́реста, rồi пятьсо́т… девятьсо́т.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Mười một đến mười chín",
+          "head": ["11–15", "16–19"],
+          "rows": [
+            ["11 оди́ннадцать", "16 шестна́дцать"],
+            ["12 двена́дцать", "17 семна́дцать"],
+            ["13 трина́дцать", "18 восемна́дцать"],
+            ["14 четы́рнадцать", "19 девятна́дцать"],
+            ["15 пятна́дцать", ""]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Hàng chục và hàng trăm",
+          "head": ["Hàng chục", "Hàng trăm"],
+          "rows": [
+            ["20 два́дцать", "100 сто"],
+            ["30 три́дцать", "200 две́сти"],
+            ["40 со́рок", "300 три́ста"],
+            ["50 пятьдеся́т", "400 четы́реста"],
+            ["60 шестьдеся́т", "500 пятьсо́т"],
+            ["70 се́мьдесят", "600 шестьсо́т"],
+            ["80 во́семьдесят", "700 семьсо́т"],
+            ["90 девяно́сто", "800 восемьсо́т"],
+            ["", "900 девятьсо́т"],
+            ["", "1000 ты́сяча"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ghép số",
+          "text": "Ghép như tiếng Việt, không có «và»: 245 = две́сти со́рок пять; 1999 không cần ở bài này."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «mười một», «hai mươi lăm» ghép đều đặn. Tiếng Nga có mấy số riêng phải thuộc: со́рок, девяно́сто, сто. Trọng âm của 11–19 luôn ở -на́- (trừ оди́ннадцать, четы́рнадцать)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Đuôi -дцать và cặp двена́дцать / два́дцать",
+    "id": "a1-08.pr.numbers",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong -дцать, chữ д không đọc riêng: д và ц ghép lại đọc thành một [t͡s] dài. два́дцать [ˈdvat͡sːətʲ], пятна́дцать [pʲɪtˈnat͡sːətʲ]."
+      },
+      {
+        "kind": "p",
+        "text": "двена́дцать (12) và два́дцать (20) dễ nhầm: hãy nghe trọng âm. двена́дцать có ba âm tiết, nhấn ở -на́-; два́дцать có hai âm tiết, nhấn ở два́-."
+      },
+      {
+        "kind": "table",
+        "caption": "Nghe và so sánh",
+        "head": ["11–19", "hàng chục"],
+        "rows": [
+          ["двена́дцать (12)", "два́дцать (20)"],
+          ["трина́дцать (13)", "три́дцать (30)"],
+          ["пятна́дцать (15)", "пятьдеся́т (50)"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc «đ-xa-ch»",
+        "text": "Người Việt hay tách «dva-dờ-xát». Hãy đọc liền [ˈdvat͡sːətʲ], âm cuối -ть mềm và nhẹ."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "двена́дцать — два́дцать",
+        "vi": "mười hai — hai mươi"
+      },
+      {
+        "ru": "трина́дцать — три́дцать",
+        "vi": "mười ba — ba mươi"
+      },
+      {
+        "ru": "Кото́рый час?",
+        "vi": "Mấy giờ rồi?"
+      },
+      {
+        "ru": "Сейча́с пять часо́в.",
+        "vi": "Bây giờ là năm giờ."
+      }
+    ],
+    "exercises": ["a1-08.p10", "a1-08.p11", "a1-08.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-08.p01",
+      "type": "match",
+      "instruction": "Nối ngày với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "понеде́льник",
+          "right": "thứ hai"
+        },
+        {
+          "left": "вто́рник",
+          "right": "thứ ba"
+        },
+        {
+          "left": "среда́",
+          "right": "thứ tư"
+        },
+        {
+          "left": "четве́рг",
+          "right": "thứ năm"
+        },
+        {
+          "left": "пя́тница",
+          "right": "thứ sáu"
+        },
+        {
+          "left": "воскресе́нье",
+          "right": "chủ nhật"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p02",
+      "type": "match",
+      "instruction": "Nối số với chữ.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "11",
+          "right": "оди́ннадцать"
+        },
+        {
+          "left": "12",
+          "right": "двена́дцать"
+        },
+        {
+          "left": "15",
+          "right": "пятна́дцать"
+        },
+        {
+          "left": "30",
+          "right": "три́дцать"
+        },
+        {
+          "left": "40",
+          "right": "со́рок"
+        },
+        {
+          "left": "50",
+          "right": "пятьдеся́т"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-08.g.time",
+      "difficulty": 1,
+      "prompt": "Сейча́с три …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "часа́",
+          "correct": true,
+          "explain": "2, 3, 4 → часа́."
+        },
+        {
+          "text": "часо́в",
+          "correct": false,
+          "explain": "часо́в dùng sau 5–20."
+        },
+        {
+          "text": "час",
+          "correct": false,
+          "explain": "час dùng cho 1 giờ."
+        },
+        {
+          "text": "часы́",
+          "correct": false,
+          "explain": "часы́ là «đồng hồ»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-08.g.time",
+      "difficulty": 1,
+      "prompt": "Сейча́с во́семь …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "часо́в",
+          "correct": true,
+          "explain": "5–20 → часо́в."
+        },
+        {
+          "text": "часа́",
+          "correct": false,
+          "explain": "часа́ chỉ dùng sau 2, 3, 4."
+        },
+        {
+          "text": "час",
+          "correct": false,
+          "explain": "час dùng cho 1 giờ."
+        },
+        {
+          "text": "часе́",
+          "correct": false,
+          "explain": "Không dùng cách 6 ở đây."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-08.g.time",
+      "difficulty": 2,
+      "text": "Сейча́с два [[0]] пять [[1]].",
+      "translation": "Bây giờ là hai giờ năm phút.",
+      "gaps": [
+        {
+          "answers": ["часа́"],
+          "options": ["час", "часа́", "часо́в"],
+          "traps": [
+            {
+              "answer": "часо́в",
+              "explain": "Sau два → часа́."
+            },
+            {
+              "answer": "час",
+              "explain": "час chỉ dùng cho 1 giờ."
+            }
+          ]
+        },
+        {
+          "answers": ["мину́т"],
+          "options": ["мину́та", "мину́ты", "мину́т"],
+          "traps": [
+            {
+              "answer": "мину́ты",
+              "explain": "мину́ты dùng sau 2, 3, 4."
+            },
+            {
+              "answer": "мину́та",
+              "explain": "мину́та dùng sau 1."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p06",
+      "type": "inflect",
+      "instruction": "Viết dạng «vào ngày …».",
+      "skill": "grammar",
+      "grammarPoint": "a1-08.g.days",
+      "difficulty": 2,
+      "text": "Я рабо́таю в [[0]] и в [[1]].",
+      "translation": "Tôi làm việc vào thứ tư và thứ sáu.",
+      "gaps": [
+        {
+          "base": "среда́",
+          "form": "cách 4",
+          "answers": ["сре́ду"],
+          "traps": [
+            {
+              "answer": "среда́",
+              "explain": "Sau в (vào ngày) dùng cách 4: -а → -у."
+            },
+            {
+              "answer": "среде́",
+              "explain": "среде́ là cách 6."
+            }
+          ]
+        },
+        {
+          "base": "пя́тница",
+          "form": "cách 4",
+          "answers": ["пя́тницу"],
+          "traps": [
+            {
+              "answer": "пя́тнице",
+              "explain": "пя́тнице là cách 6; «vào ngày» dùng cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p07",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-08.g.days",
+      "difficulty": 2,
+      "text": "[[0]] вто́рник я до́ма, а [[1]] четве́рг — в университе́те.",
+      "translation": "Thứ ba tôi ở nhà, còn thứ năm thì ở trường.",
+      "gaps": [
+        {
+          "answers": ["Во"],
+          "options": ["В", "Во", "На"],
+          "traps": [
+            {
+              "answer": "В",
+              "explain": "Trước вт- dùng во: во вто́рник."
+            },
+            {
+              "answer": "На",
+              "explain": "«Vào ngày» dùng в/во."
+            }
+          ]
+        },
+        {
+          "answers": ["в"],
+          "options": ["в", "во", "на"],
+          "traps": [
+            {
+              "answer": "во",
+              "explain": "во chỉ dùng trước nhóm phụ âm khó đọc như вт-."
+            },
+            {
+              "answer": "на",
+              "explain": "«Vào ngày» dùng в."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p08",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-08.g.time",
+      "difficulty": 2,
+      "prompt": "Phim bắt đầu lúc bảy giờ.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Фильм начина́ется в семь часо́в.",
+          "correct": true,
+          "explain": "«Lúc» = в; 7 → часо́в."
+        },
+        {
+          "text": "Фильм начина́ется семь часо́в.",
+          "correct": false,
+          "explain": "Thiếu в («lúc»)."
+        },
+        {
+          "text": "Фильм начина́ется в семь часа́.",
+          "correct": false,
+          "explain": "Sau 7 dùng часо́в."
+        },
+        {
+          "text": "Фильм начина́ются в семь часо́в.",
+          "correct": false,
+          "explain": "Một bộ phim → начина́ется; начина́ются dùng cho số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p09",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mấy giờ rồi?",
+      "answers": [
+        "Кото́рый час?",
+        "Ско́лько вре́мени?",
+        "Ско́лько сейча́с вре́мени?",
+        "Кото́рый сейча́с час?"
+      ],
+      "traps": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p10",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["двена́дцать", "два́дцать"],
+      "play": 0,
+      "explainPair": "двена́дцать (12) có ba âm tiết, nhấn ở -на́-; два́дцать (20) có hai âm tiết, nhấn ở два́-.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "pair": ["трина́дцать", "три́дцать"],
+      "play": 1,
+      "explainPair": "трина́дцать (13) nhấn ở -на́-; три́дцать (30) nhấn ở три́-.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "11–19 nhấn ở -на́- trừ оди́ннадцать và четы́рнадцать.",
+      "words": ["оди́ннадцать", "пятна́дцать", "пятьдеся́т", "понеде́льник", "четве́рг", "воскресе́нье"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p13",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Сейча́с пять часо́в два́дцать мину́т."
+      },
+      "prompt": "Bây giờ là mấy giờ?",
+      "options": [
+        {
+          "text": "5:20",
+          "correct": true,
+          "explain": "пять часо́в два́дцать мину́т."
+        },
+        {
+          "text": "5:12",
+          "correct": false,
+          "explain": "12 là двена́дцать."
+        },
+        {
+          "text": "2:05",
+          "correct": false,
+          "explain": "Giờ đứng trước, phút đứng sau."
+        },
+        {
+          "text": "5:30",
+          "correct": false,
+          "explain": "30 là три́дцать."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p14",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Уро́к начина́ется в сре́ду в де́вять."
+      },
+      "prompt": "Buổi học bắt đầu khi nào?",
+      "options": [
+        {
+          "text": "Thứ tư, lúc 9 giờ",
+          "correct": true,
+          "explain": "в сре́ду в де́вять."
+        },
+        {
+          "text": "Thứ ba, lúc 9 giờ",
+          "correct": false,
+          "explain": "Thứ ba là вто́рник."
+        },
+        {
+          "text": "Thứ tư, lúc 10 giờ",
+          "correct": false,
+          "explain": "10 là де́сять."
+        },
+        {
+          "text": "Thứ sáu, lúc 9 giờ",
+          "correct": false,
+          "explain": "Thứ sáu là пя́тница."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Vào chủ nhật tôi nghỉ ngơi.",
+      "answers": ["В воскресе́нье я отдыха́ю.", "Я отдыха́ю в воскресе́нье."],
+      "traps": [
+        {
+          "answer": "В воскресе́нии я отдыха́ю.",
+          "explain": "«Vào ngày» dùng cách 4: в воскресе́нье."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Buổi học kết thúc lúc mười hai giờ.",
+      "answers": ["Уро́к конча́ется в двена́дцать часо́в.", "Уро́к конча́ется в двена́дцать."],
+      "traps": [
+        {
+          "answer": "Уро́к конча́ется в два́дцать часо́в.",
+          "explain": "два́дцать là 20; 12 là двена́дцать."
+        },
+        {
+          "answer": "Уро́к конча́ется в двена́дцать часа́.",
+          "explain": "Sau 12 dùng часо́в."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau 4 dùng часа́.",
+      "sentence": "Сейча́с четы́ре часо́в.",
+      "errorIndex": 2,
+      "corrections": ["часа́"],
+      "translation": "Bây giờ là bốn giờ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "«Vào ngày» dùng cách 4: суббо́ту.",
+      "sentence": "Я отдыха́ю в суббо́та.",
+      "errorIndex": 3,
+      "corrections": ["суббо́ту"],
+      "translation": "Tôi nghỉ vào thứ bảy.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Когда́ начина́ется фильм?",
+      "alternatives": [],
+      "translation": "Khi nào phim bắt đầu?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "В пя́тницу я обы́чно до́ма.",
+      "alternatives": [
+        "Я обы́чно до́ма в пя́тницу.",
+        "Обы́чно в пя́тницу я до́ма.",
+        "В пя́тницу обы́чно я до́ма."
+      ],
+      "translation": "Thứ sáu tôi thường ở nhà.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Светла́на Ива́новна рабо́тает в понеде́льник, в сре́ду и в пя́тницу. Уро́ки начина́ются в де́вять часо́в и конча́ются в два часа́. Во вто́рник и в четве́рг она́ рабо́тает до́ма.",
+      "translation": "Cô Svetlana Ivanovna làm việc vào thứ hai, thứ tư và thứ sáu. Các buổi học bắt đầu lúc chín giờ và kết thúc lúc hai giờ. Thứ ba và thứ năm cô làm việc ở nhà.",
+      "statements": [
+        {
+          "text": "Cô ấy dạy ở trường vào thứ ba.",
+          "answer": "false",
+          "explain": "Во вто́рник … она́ рабо́тает до́ма."
+        },
+        {
+          "text": "Buổi học bắt đầu lúc 9 giờ.",
+          "answer": "true",
+          "explain": "начина́ются в де́вять часо́в."
+        },
+        {
+          "text": "Vào thứ bảy cô ấy nghỉ.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về thứ bảy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Кото́рый час?",
+        "Сейча́с семь часо́в.",
+        "Уже́ семь! Фильм начина́ется в во́семь.",
+        "Э́то не по́здно."
+      ],
+      "translation": [
+        "Mấy giờ rồi?",
+        "Bây giờ là bảy giờ.",
+        "Đã bảy giờ rồi! Phim bắt đầu lúc tám giờ.",
+        "Thế thì không muộn."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p23",
+      "type": "mcq",
+      "instruction": "Chọn trạng từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Сейча́с пять часо́в утра́. Э́то о́чень …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ра́но",
+          "correct": true,
+          "explain": "Năm giờ (sáng) là rất sớm."
+        },
+        {
+          "text": "по́здно",
+          "correct": false,
+          "explain": "по́здно là «muộn»."
+        },
+        {
+          "text": "до́рого",
+          "correct": false,
+          "explain": "до́рого là «đắt»."
+        },
+        {
+          "text": "бы́стро",
+          "correct": false,
+          "explain": "бы́стро là «nhanh»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p24",
+      "type": "mcq",
+      "instruction": "Chọn số đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "Bốn mươi lăm",
+      "multiple": false,
+      "options": [
+        {
+          "text": "со́рок пять",
+          "correct": true,
+          "explain": "40 = со́рок, 5 = пять."
+        },
+        {
+          "text": "четы́рнадцать",
+          "correct": false,
+          "explain": "четы́рнадцать là 14."
+        },
+        {
+          "text": "пятьдеся́т четы́ре",
+          "correct": false,
+          "explain": "Đó là 54."
+        },
+        {
+          "text": "четы́реста пять",
+          "correct": false,
+          "explain": "четы́реста là 400."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: một tuần của Ira",
+    "intro": "Ira kể về lịch trong tuần.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. В понеде́льник и в сре́ду у меня́ уро́ки. Уро́к начина́ется в де́вять часо́в и конча́ется в оди́ннадцать. Во вто́рник и в четве́рг я рабо́таю. В пя́тницу ве́чером я смотрю́ фильм. А в суббо́ту и в воскресе́нье я отдыха́ю.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Thứ hai và thứ tư mình có giờ học. Buổi học bắt đầu lúc chín giờ và kết thúc lúc mười một giờ. Thứ ba và thứ năm mình đi làm. Tối thứ sáu mình xem phim. Còn thứ bảy và chủ nhật mình nghỉ.",
+    "exercises": [
+      {
+        "id": "a1-08.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. В понеде́льник и в сре́ду у меня́ уро́ки. Уро́к начина́ется в де́вять часо́в и конча́ется в оди́ннадцать. Во вто́рник и в четве́рг я рабо́таю. В пя́тницу ве́чером я смотрю́ фильм. А в суббо́ту и в воскресе́нье я отдыха́ю."
+        },
+        "prompt": "Ira đi làm vào những ngày nào?",
+        "options": [
+          {
+            "text": "Thứ ba và thứ năm",
+            "correct": true,
+            "explain": "Во вто́рник и в четве́рг я рабо́таю."
+          },
+          {
+            "text": "Thứ hai và thứ tư",
+            "correct": false,
+            "explain": "Thứ hai và thứ tư Ira đi học."
+          },
+          {
+            "text": "Thứ bảy và chủ nhật",
+            "correct": false,
+            "explain": "Cuối tuần Ira nghỉ."
+          },
+          {
+            "text": "Thứ sáu",
+            "correct": false,
+            "explain": "Tối thứ sáu Ira xem phim."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. В понеде́льник и в сре́ду у меня́ уро́ки. Уро́к начина́ется в де́вять часо́в и конча́ется в оди́ннадцать. Во вто́рник и в четве́рг я рабо́таю. В пя́тницу ве́чером я смотрю́ фильм. А в суббо́ту и в воскресе́нье я отдыха́ю."
+        },
+        "prompt": "Buổi học kết thúc lúc mấy giờ?",
+        "options": [
+          {
+            "text": "11 giờ",
+            "correct": true,
+            "explain": "конча́ется в оди́ннадцать."
+          },
+          {
+            "text": "9 giờ",
+            "correct": false,
+            "explain": "9 giờ là lúc bắt đầu."
+          },
+          {
+            "text": "12 giờ",
+            "correct": false,
+            "explain": "12 là двена́дцать."
+          },
+          {
+            "text": "1 giờ",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Sau 2 dùng часа́.",
+        "audio": {
+          "ru": "Сейча́с два часа́."
+        },
+        "answers": ["Сейча́с два часа́."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: giờ giấc và lịch tuần",
+    "intro": "Nghe mẫu rồi đọc theo, đọc liền -дцать.",
+    "lines": [
+      {
+        "ru": "Кото́рый час? — Сейча́с три часа́.",
+        "vi": "Mấy giờ rồi? — Bây giờ là ba giờ."
+      },
+      {
+        "ru": "Уро́к начина́ется в де́вять часо́в.",
+        "vi": "Buổi học bắt đầu lúc chín giờ."
+      },
+      {
+        "ru": "В понеде́льник и в сре́ду я в университе́те.",
+        "vi": "Thứ hai và thứ tư tôi ở trường."
+      },
+      {
+        "ru": "В воскресе́нье я обы́чно отдыха́ю.",
+        "vi": "Chủ nhật tôi thường nghỉ ngơi."
+      },
+      {
+        "ru": "Двена́дцать, два́дцать, пятна́дцать, пятьдеся́т.",
+        "vi": "Mười hai, hai mươi, mười lăm, năm mươi."
+      }
+    ],
+    "tasks": [
+      "Nhìn đồng hồ 5 lần trong ngày và nói to giờ bằng tiếng Nga.",
+      "Kể lịch tuần của bạn: mỗi ngày một câu (в понеде́льник…).",
+      "Ghi âm «двена́дцать — два́дцать — трина́дцать — три́дцать», nghe lại: trọng âm có đúng chỗ không?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: lịch tuần của tôi",
+    "exercises": [
+      {
+        "id": "a1-08.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu về tuần của bạn: ngày nào bạn học hoặc làm việc, mấy giờ bắt đầu và kết thúc, ngày nào nghỉ.",
+        "sample": "В понеде́льник, в сре́ду и в пя́тницу я в университе́те. Уро́ки начина́ются в де́вять часо́в. Они́ конча́ются в два часа́. Во вто́рник и в четве́рг я рабо́таю. В суббо́ту я гуля́ю, а в воскресе́нье отдыха́ю.",
+        "sampleTranslation": "Thứ hai, thứ tư và thứ sáu tôi ở trường. Các buổi học bắt đầu lúc chín giờ. Chúng kết thúc lúc hai giờ. Thứ ba và thứ năm tôi đi làm. Thứ bảy tôi đi dạo, còn chủ nhật thì nghỉ.",
+        "criteria": [
+          "«Vào ngày» = в + cách 4 (в сре́ду, во вто́рник).",
+          "«Lúc mấy giờ» = в + số + час/часа́/часо́в.",
+          "Sự việc bắt đầu/kết thúc → начина́ется, конча́ется.",
+          "Ngày trong tuần viết thường."
+        ],
+        "minWords": 22,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Thứ năm tôi thường ở nhà.",
+        "answers": [
+          "В четве́рг я обы́чно до́ма.",
+          "Обы́чно в четве́рг я до́ма.",
+          "Я обы́чно до́ма в четве́рг."
+        ],
+        "traps": [
+          {
+            "answer": "В четверге́ я обы́чно до́ма.",
+            "explain": "«Vào ngày» dùng cách 4: в четве́рг."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: giờ giấc ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tuần ở Nga bắt đầu từ thứ hai (понеде́льник). Lịch treo tường, lịch học và ứng dụng đều xếp thứ hai ở cột đầu tiên."
+      },
+      {
+        "kind": "p",
+        "text": "Lịch tàu, lịch chiếu phim, giờ mở cửa ghi theo giờ 24 (19:30). Khi nói chuyện, người ta thường dùng giờ 12 và thêm «buổi sáng», «buổi tối» nếu cần."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Chênh lệch múi giờ",
+        "text": "Moskva dùng giờ UTC+3, Hà Nội dùng UTC+7: khi ở Moskva là 10 giờ sáng thì ở Hà Nội đã là 2 giờ chiều. Nước Nga rất rộng nên có tới 11 múi giờ."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "1", "2–4", "5–20, 0"],
+      "rows": [
+        ["giờ", "час", "часа́", "часо́в"],
+        ["phút", "мину́та", "мину́ты", "мину́т"],
+        ["rúp", "рубль", "рубля́", "рубле́й"],
+        ["ngày", "в понеде́льник", "в сре́ду", "в воскресе́нье"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-08.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Сейча́с оди́ннадцать …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "часо́в",
+            "correct": true,
+            "explain": "11–14 → часо́в."
+          },
+          {
+            "text": "час",
+            "correct": false,
+            "explain": "11 không phải là 1."
+          },
+          {
+            "text": "часа́",
+            "correct": false,
+            "explain": "11 không phải 2–4."
+          },
+          {
+            "text": "часы́",
+            "correct": false,
+            "explain": "часы́ là «đồng hồ»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы отдыха́ем в …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "суббо́ту",
+            "correct": true,
+            "explain": "«Vào ngày» → cách 4."
+          },
+          {
+            "text": "суббо́те",
+            "correct": false,
+            "explain": "Cách 6."
+          },
+          {
+            "text": "суббо́та",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "суббо́ты",
+            "correct": false,
+            "explain": "Cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t03",
+        "type": "inflect",
+        "instruction": "Viết dạng «vào ngày …».",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Уро́к в [[0]].",
+        "translation": "Buổi học vào thứ tư.",
+        "gaps": [
+          {
+            "base": "среда́",
+            "form": "cách 4",
+            "answers": ["сре́ду"],
+            "traps": [
+              {
+                "answer": "среде́",
+                "explain": "Cách 6 không dùng ở đây."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t04",
+        "type": "gap",
+        "instruction": "Chọn số đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "Сейча́с [[0]] часо́в (12).",
+        "translation": "Bây giờ là mười hai giờ.",
+        "gaps": [
+          {
+            "answers": ["двена́дцать"],
+            "options": ["двена́дцать", "два́дцать", "два"],
+            "traps": [
+              {
+                "answer": "два́дцать",
+                "explain": "два́дцать là 20."
+              },
+              {
+                "answer": "два",
+                "explain": "Sau два sẽ là часа́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t05",
+        "type": "gap",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Фильм начина́ется [[0]] семь.",
+        "translation": "Phim bắt đầu lúc bảy giờ.",
+        "gaps": [
+          {
+            "answers": ["в"],
+            "options": ["в", "на", "во"],
+            "traps": [
+              {
+                "answer": "на",
+                "explain": "«Lúc» = в."
+              },
+              {
+                "answer": "во",
+                "explain": "во chỉ dùng trước nhóm phụ âm khó đọc."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "ра́но",
+            "right": "sớm"
+          },
+          {
+            "left": "по́здно",
+            "right": "muộn"
+          },
+          {
+            "left": "когда́",
+            "right": "khi nào"
+          },
+          {
+            "left": "обы́чно",
+            "right": "thường thường"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t07",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["пятна́дцать", "пятьдеся́т"],
+        "play": 1,
+        "explainPair": "пятна́дцать (15) nhấn ở -на́-; пятьдеся́т (50) nhấn ở âm cuối -ся́т.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bây giờ là năm giờ.",
+        "answers": ["Сейча́с пять часо́в.", "Сейча́с пять."],
+        "traps": [
+          {
+            "answer": "Сейча́с пять часа́.",
+            "explain": "Sau 5 dùng часо́в."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["двена́дцать", "два́дцать", "пя́тница"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-08.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Sau 2 dùng часа́.",
+        "sentence": "Уро́к начина́ется в два часо́в.",
+        "errorIndex": 4,
+        "corrections": ["часа́"],
+        "translation": "Buổi học bắt đầu lúc hai giờ.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

@@ -186,6 +186,36 @@ button {
 .data-table caption + thead tr:first-child th {
   border-top: 1px solid var(--line);
 }
+/* Màn hình hẹp: thu đệm ngang để bảng 4–5 cột vừa khổ 360–375px, đỡ phải cuộn ngang. */
+@media (max-width: 480px) {
+  .data-table th,
+  .data-table td {
+    padding-inline: var(--sp-2);
+  }
+  .data-table th:first-child,
+  .data-table td:first-child {
+    padding-inline-start: var(--sp-3);
+  }
+  /* Bảng từ 5 cột trở lên: chữ nhỏ hơn một bậc. */
+  .data-table:has(tr > :nth-child(5)) {
+    font-size: var(--fs-xs);
+  }
+  .data-table:has(tr > :nth-child(5)) :is(th, td) {
+    padding-inline: var(--sp-1) var(--sp-2);
+  }
+}
+/* Nếu bảng vẫn rộng hơn khung: bóng mờ ở mép báo rằng còn nội dung, vuốt ngang để xem
+   (bóng "local" che bóng "scroll" khi đã cuộn tới mép). */
+.table-wrap {
+  background:
+    linear-gradient(to right, var(--card) 30%, transparent) left / 32px 100% no-repeat local,
+    linear-gradient(to left, var(--card) 30%, transparent) right / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.2), transparent) left / 12px 100%
+      no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.2), transparent) right / 12px 100%
+      no-repeat scroll,
+    var(--card);
+}
 
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -210,4 +240,9 @@ html.immersive-open body {
   min-width: 48px;
   border-radius: 50% !important;
   flex: none;
+}
+
+/* Không ngắt dòng giữa từ có gạch nối (по-ру́сски): tránh «по-» ở cuối dòng. */
+.nobr {
+  white-space: nowrap;
 }

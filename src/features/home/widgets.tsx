@@ -11,6 +11,7 @@ import { UNIT_PARTS, type DayActivity, type UnitProgress } from '../../lib/stora
 import { PART_LABELS } from '../lessons/parts';
 import { nextPart } from '../../lib/course';
 import s from './Home.module.css';
+import { noBreakHyphens } from '../../lib/nobr';
 
 /** Thẻ bài tiếp theo: nền màu chính, chữ trắng, minh hoạ bên phải. */
 export function HeroCard({
@@ -37,7 +38,7 @@ export function HeroCard({
           {unit.level.toUpperCase()} · Unit {unit.order} · {label}
         </span>
         <h2 id="hero-title" class={s.heroRu} lang="ru">
-          {unit.titleRu}
+          {noBreakHyphens(unit.titleRu)}
         </h2>
         <p class={s.heroVi}>{unit.titleVi}</p>
         <div

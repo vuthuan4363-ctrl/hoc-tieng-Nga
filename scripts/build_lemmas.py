@@ -96,6 +96,11 @@ def main() -> int:
                     f = p.inflect(PERSON_FORMS[field] | {tense})
                     got = f.word if f else None
             ok = None if got is None else key(got) == key(value)
+            if ok is False and field in FORM_GRAMMEMES:
+                # Chấp nhận biến thể chuẩn khác mà pymorphy3 cũng có trong bảng dạng (учители / учителя́).
+                gr, _ = FORM_GRAMMEMES[field]
+                variants = {key(f.word) for f in p.lexeme if gr <= set(f.tag.grammemes)}
+                ok = key(value) in variants
             res[field] = {"given": value, "pymorphy": got, "ok": ok}
         checks[e["id"]] = {"known": p is not None, "forms": res}
 

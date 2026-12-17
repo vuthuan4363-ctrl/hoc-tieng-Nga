@@ -1,10 +1,15 @@
 {
-  "description": "Ngoại lệ phát âm cho TTS: chuỗi `match` (có trọng âm) được thay bằng `say` trước khi đưa vào Piper. Chỉ ảnh hưởng âm thanh, không đổi chữ hiển thị.",
+  "description": "Ngoại lệ phát âm cho TTS: chuỗi `match` (có trọng âm) được thay bằng `say` trước khi đưa vào TTS (Silero). Chỉ ảnh hưởng âm thanh, không đổi chữ hiển thị.",
   "replacements": [
     {
       "match": "здра́вствуй",
       "say": "здра́ствуй",
       "note": "Chữ в thứ nhất trong здравствуйте không đọc; espeak-ng đọc thành [f]."
+    },
+    {
+      "match": "коне́чно",
+      "say": "коне́шно",
+      "note": "Theo chuẩn chính âm, чн trong коне́чно đọc là [ʂn]; viết lại để TTS không đọc theo chữ."
     }
   ]
 }

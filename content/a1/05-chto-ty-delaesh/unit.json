@@ -1,0 +1,1764 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-05",
+  "level": "a1",
+  "order": 5,
+  "titleRu": "Что ты де́лаешь?",
+  "titleVi": "Bạn đang làm gì? · Động từ nhóm 1",
+  "minutes": 55,
+  "topics": ["hoạt động hằng ngày", "thì hiện tại", "động từ nhóm 1"],
+  "goals": [
+    "Chia động từ nhóm 1 ở thì hiện tại: чита́ю, чита́ешь… чита́ют.",
+    "Nhận ra động từ đổi gốc như писа́ть (пишу́, пи́шешь).",
+    "Nói mình làm gì vào buổi sáng, trưa, tối với у́тром, днём, ве́чером.",
+    "Nói mức độ thường xuyên với всегда́, ча́сто, иногда́.",
+    "Nghe phân biệt чита́ет và чита́ют."
+  ],
+  "vocab": [
+    {
+      "id": "delat",
+      "ru": "де́лать",
+      "ipa": "ˈdʲelətʲ",
+      "vi": ["làm"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "де́лаю",
+        "pres2sg": "де́лаешь",
+        "pres3pl": "де́лают"
+      },
+      "note": "Câu hỏi rất hay dùng: «Что ты де́лаешь?» — Bạn đang làm gì?",
+      "examples": [
+        {
+          "ru": "Что ты де́лаешь? — Я чита́ю.",
+          "vi": "Cậu đang làm gì đấy? — Mình đang đọc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chitat",
+      "ru": "чита́ть",
+      "ipa": "tɕɪˈtatʲ",
+      "vi": ["đọc"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "чита́ю",
+        "pres2sg": "чита́ешь",
+        "pres3pl": "чита́ют"
+      },
+      "examples": [
+        {
+          "ru": "Ве́чером я чита́ю журна́л.",
+          "vi": "Buổi tối tôi đọc tạp chí."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pisat",
+      "ru": "писа́ть",
+      "ipa": "pʲɪˈsatʲ",
+      "vi": ["viết"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "napisat",
+      "forms": {
+        "pres1sg": "пишу́",
+        "pres2sg": "пи́шешь",
+        "pres3pl": "пи́шут",
+        "pastM": "писа́л",
+        "pastF": "писа́ла",
+        "pastPl": "писа́ли"
+      },
+      "examples": [
+        {
+          "ru": "Я пишу́ письмо́.",
+          "vi": "Tôi đang viết thư."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "slushat",
+      "ru": "слу́шать",
+      "ipa": "ˈsluʂətʲ",
+      "vi": ["nghe"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "слу́шаю",
+        "pres2sg": "слу́шаешь",
+        "pres3pl": "слу́шают"
+      },
+      "note": "«Nghe nhạc» là слу́шать му́зыку: му́зыка đổi đuôi thành -у (cách 4, học ở bài 7).",
+      "examples": [
+        {
+          "ru": "Я слу́шаю му́зыку.",
+          "vi": "Tôi đang nghe nhạc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ponimat",
+      "ru": "понима́ть",
+      "ipa": "pənʲɪˈmatʲ",
+      "vi": ["hiểu"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "понима́ю",
+        "pres2sg": "понима́ешь",
+        "pres3pl": "понима́ют"
+      },
+      "examples": [
+        {
+          "ru": "Вы понима́ете по-ру́сски?",
+          "vi": "Bạn có hiểu tiếng Nga không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "znat",
+      "ru": "знать",
+      "ipa": "znatʲ",
+      "vi": ["biết"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "зна́ю",
+        "pres2sg": "зна́ешь",
+        "pres3pl": "зна́ют",
+        "pastM": "знал",
+        "pastF": "зна́ла",
+        "pastPl": "зна́ли"
+      },
+      "examples": [
+        {
+          "ru": "Я не зна́ю, где библиоте́ка.",
+          "vi": "Tôi không biết thư viện ở đâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dumat",
+      "ru": "ду́мать",
+      "ipa": "ˈdumətʲ",
+      "vi": ["nghĩ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ду́маю",
+        "pres2sg": "ду́маешь",
+        "pres3pl": "ду́мают"
+      },
+      "examples": [
+        {
+          "ru": "Что ты ду́маешь?",
+          "vi": "Cậu nghĩ sao?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "guljat",
+      "ru": "гуля́ть",
+      "ipa": "ɡʊˈlʲatʲ",
+      "vi": ["đi dạo"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "гуля́ю",
+        "pres2sg": "гуля́ешь",
+        "pres3pl": "гуля́ют"
+      },
+      "examples": [
+        {
+          "ru": "Мы ча́сто гуля́ем в па́рке.",
+          "vi": "Chúng tôi hay đi dạo trong công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otdyhat",
+      "ru": "отдыха́ть",
+      "ipa": "ɐdːɨˈxatʲ",
+      "vi": ["nghỉ ngơi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отдыха́ю",
+        "pres2sg": "отдыха́ешь",
+        "pres3pl": "отдыха́ют"
+      },
+      "examples": [
+        {
+          "ru": "Ве́чером я отдыха́ю.",
+          "vi": "Buổi tối tôi nghỉ ngơi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sprashivat",
+      "ru": "спра́шивать",
+      "ipa": "ˈspraʂɨvətʲ",
+      "vi": ["hỏi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "спра́шиваю",
+        "pres2sg": "спра́шиваешь",
+        "pres3pl": "спра́шивают"
+      },
+      "examples": [
+        {
+          "ru": "Преподава́тель спра́шивает, а студе́нты отвеча́ют.",
+          "vi": "Giảng viên hỏi, còn sinh viên trả lời."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otvechat",
+      "ru": "отвеча́ть",
+      "ipa": "ɐtvʲɪˈt͡ɕætʲ",
+      "vi": ["trả lời"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отвеча́ю",
+        "pres2sg": "отвеча́ешь",
+        "pres3pl": "отвеча́ют"
+      },
+      "examples": [
+        {
+          "ru": "Я отвеча́ю по-ру́сски.",
+          "vi": "Tôi trả lời bằng tiếng Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "muzyka",
+      "ru": "му́зыка",
+      "ipa": "ˈmuzɨkə",
+      "vi": ["âm nhạc"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "му́зыки"
+      },
+      "examples": [
+        {
+          "ru": "Э́то ру́сская му́зыка.",
+          "vi": "Đây là nhạc Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uprazhnenie",
+      "ru": "упражне́ние",
+      "ipa": "ʊprɐʐˈnʲenʲɪjə",
+      "vi": ["bài tập"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "упражне́ния",
+        "nomPl": "упражне́ния"
+      },
+      "note": "Giống trung, tận cùng -ие: cách 6 là в упражне́нии.",
+      "examples": [
+        {
+          "ru": "Я де́лаю упражне́ние.",
+          "vi": "Tôi đang làm bài tập."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "utrom",
+      "ru": "у́тром",
+      "ipa": "ˈutrəm",
+      "vi": ["vào buổi sáng"],
+      "pos": "adv",
+      "note": "Từ у́тро (buổi sáng).",
+      "examples": [
+        {
+          "ru": "У́тром я в университе́те.",
+          "vi": "Buổi sáng tôi ở trường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dnyom",
+      "ru": "днём",
+      "ipa": "dnʲom",
+      "vi": ["vào buổi trưa, ban ngày"],
+      "pos": "adv",
+      "note": "Từ день (ngày). Luôn có ё.",
+      "examples": [
+        {
+          "ru": "Днём я рабо́таю.",
+          "vi": "Ban ngày tôi làm việc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vecherom",
+      "ru": "ве́чером",
+      "ipa": "ˈvʲet͡ɕɪrəm",
+      "vi": ["vào buổi tối"],
+      "pos": "adv",
+      "note": "Từ ве́чер (buổi tối).",
+      "examples": [
+        {
+          "ru": "Ве́чером мы до́ма.",
+          "vi": "Buổi tối chúng tôi ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vsegda",
+      "ru": "всегда́",
+      "ipa": "fsʲɪɡˈda",
+      "vi": ["luôn luôn"],
+      "pos": "adv",
+      "note": "в đầu từ đọc [f] vì đứng trước с vô thanh.",
+      "examples": [
+        {
+          "ru": "Ма́ма всегда́ отдыха́ет ве́чером.",
+          "vi": "Mẹ lúc nào cũng nghỉ ngơi vào buổi tối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chasto",
+      "ru": "ча́сто",
+      "ipa": "ˈtɕastə",
+      "vi": ["thường, hay"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я ча́сто слу́шаю му́зыку.",
+          "vi": "Tôi hay nghe nhạc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "inogda",
+      "ru": "иногда́",
+      "ipa": "ɪnɐɡˈda",
+      "vi": ["thỉnh thoảng"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Иногда́ мы гуля́ем ве́чером.",
+          "vi": "Thỉnh thoảng chúng tôi đi dạo buổi tối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "potom",
+      "ru": "пото́м",
+      "ipa": "pɐˈtom",
+      "vi": ["sau đó"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я чита́ю, а пото́м пишу́.",
+          "vi": "Tôi đọc, sau đó viết."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "konechno",
+      "ru": "коне́чно",
+      "ipa": "kɐˈnʲeʂnə",
+      "vi": ["tất nhiên, dĩ nhiên"],
+      "pos": "adv",
+      "note": "Ở từ này, ч đứng trước н đọc là [ʂ] (như ш): [kɐˈnʲeʂnə].",
+      "viNote": "Đừng đọc theo chữ «ko-nhe-chư-nô». Nghe kỹ audio: [kɐˈnʲeʂnə].",
+      "examples": [
+        {
+          "ru": "Ты понима́ешь? — Коне́чно!",
+          "vi": "Cậu hiểu không? — Tất nhiên rồi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Cậu đang làm gì đấy?",
+    "situation": "Buổi tối, Masha gọi điện cho Minh.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Приве́т, Минь! Что ты де́лаешь?",
+        "vi": "Chào Minh! Cậu đang làm gì đấy?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Приве́т! Я до́ма, де́лаю упражне́ние.",
+        "vi": "Chào cậu! Mình ở nhà, đang làm bài tập."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Како́е упражне́ние?",
+        "vi": "Bài tập gì thế?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Ру́сское. Я пишу́ текст, а пото́м чита́ю его́.",
+        "vi": "Bài tiếng Nga. Mình viết một đoạn văn, rồi đọc lại."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ты всегда́ де́лаешь упражне́ния ве́чером?",
+        "vi": "Tối nào cậu cũng làm bài tập à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да. У́тром я в университе́те, днём чита́ю в библиоте́ке, а ве́чером я до́ма.",
+        "vi": "Ừ. Buổi sáng mình ở trường, trưa thì đọc sách ở thư viện, còn tối thì ở nhà."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А ты ча́сто гуля́ешь?",
+        "vi": "Thế cậu có hay đi dạo không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Иногда́. А что ты де́лаешь?",
+        "vi": "Thỉnh thoảng thôi. Còn cậu đang làm gì?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Я отдыха́ю, слу́шаю му́зыку.",
+        "vi": "Mình đang nghỉ, nghe nhạc."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А за́втра ты рабо́таешь?",
+        "vi": "Thế mai cậu có đi làm không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Нет, за́втра я отдыха́ю. Гуля́ем в па́рке?",
+        "vi": "Không, mai mình nghỉ. Mình đi dạo công viên nhé?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Коне́чно! Но у́тром я в университе́те.",
+        "vi": "Tất nhiên rồi! Nhưng buổi sáng mình ở trường."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Хорошо́, гуля́ем днём!",
+        "vi": "Được, vậy mình đi dạo buổi trưa!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Chia động từ nhóm 1 ở thì hiện tại",
+      "id": "a1-05.g.conj1",
+      "summary": "Động từ tận cùng -ать, -ять (чита́ть, гуля́ть) thường thuộc nhóm 1: bỏ -ть, thêm đuôi -ю, -ешь, -ет, -ем, -ете, -ют.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "чита́ть → чита́-",
+          "head": ["Ngôi", "Đuôi", "чита́ть", "гуля́ть"],
+          "rows": [
+            ["я", "-ю", "чита́ю", "гуля́ю"],
+            ["ты", "-ешь", "чита́ешь", "гуля́ешь"],
+            ["он, она́", "-ет", "чита́ет", "гуля́ет"],
+            ["мы", "-ем", "чита́ем", "гуля́ем"],
+            ["вы", "-ете", "чита́ете", "гуля́ете"],
+            ["они́", "-ют", "чита́ют", "гуля́ют"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Khi đuôi được nhấn: -ёшь, -ёт…",
+          "text": "Nếu trọng âm rơi vào đuôi, е thành ё: жить → живу́, живёшь, живёт, живём, живёте, живу́т. Sau phụ âm (không phải nguyên âm) đuôi я/они́ là -у, -ут."
+        },
+        {
+          "kind": "table",
+          "caption": "писа́ть: gốc đổi с → ш, trọng âm chuyển",
+          "head": ["я", "ты", "он, она́", "мы", "вы", "они́"],
+          "rows": [["пишу́", "пи́шешь", "пи́шет", "пи́шем", "пи́шете", "пи́шут"]]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Học thuộc hai dạng",
+          "text": "Với động từ «lạ» như писа́ть, hãy thuộc dạng я và ты: từ ты suy ra các ngôi còn lại (пи́шешь → пи́шет, пи́шем, пи́шете), còn они́ đi theo я (пишу́ → пи́шут). Từ điển trong app luôn ghi ba dạng я, ты, они́."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Nam và nữ nói giống nhau",
+          "text": "Thì hiện tại không đổi theo giống: bạn nam hay bạn nữ đều nói «Я чита́ю», «Я пишу́»."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Что вы де́лаете? — Мы чита́ем.",
+              "vi": "Các bạn đang làm gì? — Chúng tôi đang đọc."
+            },
+            {
+              "ru": "Они́ не понима́ют по-ру́сски.",
+              "vi": "Họ không hiểu tiếng Nga."
+            },
+            {
+              "ru": "Ты зна́ешь, где по́чта?",
+              "vi": "Cậu có biết bưu điện ở đâu không?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «tôi đọc, bạn đọc, họ đọc» — động từ không đổi. Tiếng Nga đổi đuôi cho từng ngôi, nên nhiều khi có thể bỏ đại từ: «Чита́ю» = «(Tôi) đang đọc».",
+        "Tiếng Nga không có thì tiếp diễn riêng: «Я чита́ю» vừa là «tôi đọc» (thói quen), vừa là «tôi đang đọc». Không thêm từ nào cho «đang»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Khi nào? Bao lâu một lần?",
+      "id": "a1-05.g.time-adverbs",
+      "summary": "у́тром, днём, ве́чером trả lời câu hỏi «khi nào». всегда́, ча́сто, иногда́ cho biết mức độ thường xuyên và thường đứng trước động từ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Trạng từ chỉ thời gian",
+          "head": ["Danh từ", "Trạng từ", "Nghĩa"],
+          "rows": [
+            ["у́тро", "у́тром", "vào buổi sáng"],
+            ["день", "днём", "ban ngày, buổi trưa"],
+            ["ве́чер", "ве́чером", "vào buổi tối"]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Mức độ thường xuyên",
+          "steps": ["всегда́ — luôn luôn", "ча́сто — thường", "иногда́ — thỉnh thoảng"]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я всегда́ отдыха́ю ве́чером.",
+              "vi": "Buổi tối tôi luôn nghỉ ngơi."
+            },
+            {
+              "ru": "Мы ча́сто гуля́ем днём.",
+              "vi": "Chúng tôi hay đi dạo vào buổi trưa."
+            },
+            {
+              "ru": "Иногда́ я слу́шаю ру́сскую му́зыку.",
+              "vi": "Thỉnh thoảng tôi nghe nhạc Nga."
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Trạng từ không có giới từ",
+          "text": "Không nói «в у́тро» hay «в ве́чер» theo kiểu «vào buổi sáng». Chỉ một từ: у́тром, ве́чером."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «buổi sáng», «buổi tối» là danh từ ghép; tiếng Nga dùng một dạng riêng (у́тром) và không cần giới từ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Đuôi động từ không nhấn",
+    "id": "a1-05.pr.verb-endings",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi trọng âm ở gốc (чита́ть), các đuôi -ешь, -ет, -ем, -ете bị giảm: е đọc gần [ɪ]. чита́ет [t͡ɕɪˈtajɪt], чита́ешь [t͡ɕɪˈtajɪʂ]. Chữ ш cuối luôn cứng, ь sau ш chỉ là quy tắc chính tả."
+      },
+      {
+        "kind": "p",
+        "text": "Phân biệt он чита́ет [-jɪt] và они́ чита́ют [-jʊt]: nghe nguyên âm cuối, [ɪ] hay [ʊ]."
+      },
+      {
+        "kind": "table",
+        "caption": "Nghe và so sánh",
+        "head": ["он, она́", "они́"],
+        "rows": [
+          ["чита́ет", "чита́ют"],
+          ["де́лает", "де́лают"],
+          ["слу́шает", "слу́шают"],
+          ["пи́шет", "пи́шут"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng bỏ phụ âm cuối",
+        "text": "Người Việt hay nuốt [t] cuối hoặc đọc «chi-tai-e». Hãy đọc trọn [t] cuối và giảm nhẹ nguyên âm trước nó."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "он чита́ет — они́ чита́ют",
+        "vi": "anh ấy đọc — họ đọc"
+      },
+      {
+        "ru": "она́ пи́шет — они́ пи́шут",
+        "vi": "cô ấy viết — họ viết"
+      },
+      {
+        "ru": "Что ты де́лаешь?",
+        "vi": "Bạn đang làm gì?"
+      },
+      {
+        "ru": "Коне́чно!",
+        "vi": "Tất nhiên rồi!"
+      }
+    ],
+    "exercises": ["a1-05.p10", "a1-05.p11", "a1-05.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-05.p01",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "де́лать",
+          "right": "làm"
+        },
+        {
+          "left": "слу́шать",
+          "right": "nghe"
+        },
+        {
+          "left": "спра́шивать",
+          "right": "hỏi"
+        },
+        {
+          "left": "отвеча́ть",
+          "right": "trả lời"
+        },
+        {
+          "left": "отдыха́ть",
+          "right": "nghỉ ngơi"
+        },
+        {
+          "left": "понима́ть",
+          "right": "hiểu"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p02",
+      "type": "match",
+      "instruction": "Nối đại từ với dạng động từ.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "я",
+          "right": "чита́ю"
+        },
+        {
+          "left": "ты",
+          "right": "чита́ешь"
+        },
+        {
+          "left": "она́",
+          "right": "чита́ет"
+        },
+        {
+          "left": "мы",
+          "right": "чита́ем"
+        },
+        {
+          "left": "вы",
+          "right": "чита́ете"
+        },
+        {
+          "left": "они́",
+          "right": "чита́ют"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.conj1",
+      "difficulty": 1,
+      "prompt": "Мы ве́чером …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "отдыха́ем",
+          "correct": true,
+          "explain": "мы → đuôi -ем."
+        },
+        {
+          "text": "отдыха́ете",
+          "correct": false,
+          "explain": "-ете dùng cho вы."
+        },
+        {
+          "text": "отдыха́ют",
+          "correct": false,
+          "explain": "-ют dùng cho они́."
+        },
+        {
+          "text": "отдыха́ть",
+          "correct": false,
+          "explain": "Đây là nguyên mẫu, chưa chia."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.conj1",
+      "difficulty": 1,
+      "prompt": "Ты … по-ру́сски?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "понима́ешь",
+          "correct": true,
+          "explain": "ты → đuôi -ешь."
+        },
+        {
+          "text": "понима́ет",
+          "correct": false,
+          "explain": "Đuôi -ет dùng cho он, она́."
+        },
+        {
+          "text": "понима́ю",
+          "correct": false,
+          "explain": "Đuôi -ю dùng cho я."
+        },
+        {
+          "text": "понима́ете",
+          "correct": false,
+          "explain": "Đuôi -ете dùng cho вы."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.conj1",
+      "difficulty": 1,
+      "text": "Преподава́тель [[0]], а студе́нты [[1]].",
+      "translation": "Giảng viên hỏi, còn sinh viên trả lời.",
+      "gaps": [
+        {
+          "answers": ["спра́шивает"],
+          "options": ["спра́шивает", "спра́шивают", "спра́шиваю"],
+          "traps": [
+            {
+              "answer": "спра́шивают",
+              "explain": "Một giảng viên (он) → -ет."
+            },
+            {
+              "answer": "спра́шиваю",
+              "explain": "-ю dùng cho я."
+            }
+          ]
+        },
+        {
+          "answers": ["отвеча́ют"],
+          "options": ["отвеча́ет", "отвеча́ют", "отвеча́ем"],
+          "traps": [
+            {
+              "answer": "отвеча́ет",
+              "explain": "студе́нты là số nhiều (они́) → -ют."
+            },
+            {
+              "answer": "отвеча́ем",
+              "explain": "-ем dùng cho мы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p06",
+      "type": "inflect",
+      "instruction": "Chia động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.conj1",
+      "difficulty": 2,
+      "text": "Что вы [[0]]? — Мы [[1]] текст.",
+      "translation": "Các bạn đang làm gì? — Chúng tôi đang đọc một đoạn văn.",
+      "gaps": [
+        {
+          "base": "де́лать",
+          "form": "вы",
+          "answers": ["де́лаете"],
+          "traps": [
+            {
+              "answer": "де́лаешь",
+              "explain": "де́лаешь dùng cho ты."
+            },
+            {
+              "answer": "де́лаем",
+              "explain": "Câu hỏi với вы → де́лаете."
+            }
+          ]
+        },
+        {
+          "base": "чита́ть",
+          "form": "мы",
+          "answers": ["чита́ем"],
+          "traps": [
+            {
+              "answer": "чита́ете",
+              "explain": "мы → -ем."
+            },
+            {
+              "answer": "чита́ют",
+              "explain": "-ют dùng cho они́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p07",
+      "type": "inflect",
+      "instruction": "Chia động từ писа́ть.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.conj1",
+      "difficulty": 3,
+      "text": "Я [[0]] письмо́, а ты [[1]] упражне́ние.",
+      "translation": "Tôi viết thư, còn cậu làm bài tập (viết).",
+      "gaps": [
+        {
+          "base": "писа́ть",
+          "form": "я",
+          "answers": ["пишу́"],
+          "traps": [
+            {
+              "answer": "писа́ю",
+              "explain": "Gốc đổi с → ш: пишу́."
+            }
+          ]
+        },
+        {
+          "base": "писа́ть",
+          "form": "ты",
+          "answers": ["пи́шешь"],
+          "traps": [
+            {
+              "answer": "писа́ешь",
+              "explain": "Gốc đổi с → ш: пи́шешь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p08",
+      "type": "inflect",
+      "instruction": "Chia động từ жить.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.conj1",
+      "difficulty": 3,
+      "text": "Они́ [[0]] в Хано́е, а мы [[1]] в Москве́.",
+      "translation": "Họ sống ở Hà Nội, còn chúng tôi sống ở Moskva.",
+      "gaps": [
+        {
+          "base": "жить",
+          "form": "они́",
+          "answers": ["живу́т"],
+          "traps": [
+            {
+              "answer": "живю́т",
+              "explain": "Sau phụ âm в, đuôi là -ут: живу́т."
+            },
+            {
+              "answer": "живёт",
+              "explain": "живёт dùng cho он, она́."
+            }
+          ]
+        },
+        {
+          "base": "жить",
+          "form": "мы",
+          "answers": ["живём"],
+          "traps": [
+            {
+              "answer": "живёте",
+              "explain": "-ёте dùng cho вы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p09",
+      "type": "gap",
+      "instruction": "Chọn trạng từ phù hợp.",
+      "skill": "vocab",
+      "grammarPoint": "a1-05.g.time-adverbs",
+      "difficulty": 1,
+      "text": "[[0]] я в университе́те, а [[1]] я до́ма.",
+      "translation": "Buổi sáng tôi ở trường, còn buổi tối tôi ở nhà.",
+      "gaps": [
+        {
+          "answers": ["У́тром"],
+          "options": ["У́тром", "Ве́чером", "Иногда́"],
+          "traps": []
+        },
+        {
+          "answers": ["ве́чером"],
+          "options": ["у́тром", "ве́чером", "всегда́"],
+          "traps": []
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p10",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["чита́ет", "чита́ют"],
+      "play": 1,
+      "explainPair": "чита́ет (anh ấy/cô ấy đọc) kết thúc bằng [-jɪt]; чита́ют (họ đọc) kết thúc bằng [-jʊt]. Nghe nguyên âm trước [t].",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "pair": ["пи́шет", "пи́шут"],
+      "play": 0,
+      "explainPair": "пи́шет (cô ấy viết) kết thúc bằng [-ɪt]; пи́шут (họ viết) kết thúc bằng [-ʊt].",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "писа́ть: пишу́ nhấn ở đuôi, nhưng пи́шешь nhấn ở gốc.",
+      "words": ["пишу́", "пи́шешь", "живёт", "отвеча́ют", "спра́шивает", "коне́чно"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p13",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "listening",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Что ты де́лаешь?"
+      },
+      "prompt": "Câu bạn nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Cậu đang làm gì?",
+          "correct": true,
+          "explain": "де́лаешь — ngôi ты của де́лать."
+        },
+        {
+          "text": "Cậu đang đọc gì?",
+          "correct": false,
+          "explain": "«Đọc» là чита́ть."
+        },
+        {
+          "text": "Cậu biết gì?",
+          "correct": false,
+          "explain": "«Biết» là знать."
+        },
+        {
+          "text": "Các bạn đang làm gì?",
+          "correct": false,
+          "explain": "Với вы sẽ là «Что вы де́лаете?»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p14",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng cho nghĩa «Tôi đang nghe nhạc».",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Tôi đang nghe nhạc.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я слу́шаю му́зыку.",
+          "correct": true,
+          "explain": "Thì hiện tại đã mang nghĩa «đang». му́зыка → му́зыку sau слу́шать."
+        },
+        {
+          "text": "Я слу́шать му́зыку.",
+          "correct": false,
+          "explain": "Phải chia động từ theo я: слу́шаю."
+        },
+        {
+          "text": "Я слу́шаю му́зыка.",
+          "correct": false,
+          "explain": "Sau слу́шать, му́зыка đổi thành му́зыку (cách 4, học ở bài 7)."
+        },
+        {
+          "text": "Я слу́шает му́зыку.",
+          "correct": false,
+          "explain": "слу́шает dùng cho он, она́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bạn có hiểu tiếng Nga không?",
+      "answers": ["Вы понима́ете по-ру́сски?", "Ты понима́ешь по-ру́сски?"],
+      "traps": [
+        {
+          "answer": "Вы понима́ть по-ру́сски?",
+          "explain": "Phải chia động từ: понима́ете."
+        },
+        {
+          "answer": "Вы понима́ете ру́сский?",
+          "explain": "Với понима́ть, «tiếng Nga» thường nói по-ру́сски."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Buổi tối chúng tôi thường đi dạo.",
+      "answers": ["Ве́чером мы ча́сто гуля́ем.", "Мы ча́сто гуля́ем ве́чером."],
+      "traps": [
+        {
+          "answer": "Ве́чером мы ча́сто гуля́ют.",
+          "explain": "мы → гуля́ем."
+        },
+        {
+          "answer": "В ве́чер мы ча́сто гуля́ем.",
+          "explain": "«Buổi tối» chỉ là một từ: ве́чером."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p17",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi không biết.",
+      "answers": ["Я не зна́ю.", "Не зна́ю."],
+      "traps": [
+        {
+          "answer": "Я нет зна́ю.",
+          "explain": "Phủ định động từ dùng не, không dùng нет."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "они́ → đuôi -ют: слу́шают.",
+      "sentence": "Они́ ча́сто слу́шает му́зыку.",
+      "errorIndex": 2,
+      "corrections": ["слу́шают"],
+      "translation": "Họ hay nghe nhạc.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p19",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "вы → đuôi -ете: де́лаете.",
+      "sentence": "Что вы де́лаешь?",
+      "errorIndex": 2,
+      "corrections": ["де́лаете"],
+      "translation": "Các bạn đang làm gì?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Ве́чером я всегда́ де́лаю упражне́ния.",
+      "alternatives": ["Я всегда́ де́лаю упражне́ния ве́чером."],
+      "translation": "Buổi tối tôi luôn làm bài tập.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p21",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Мы иногда́ гуля́ем в па́рке.",
+      "alternatives": ["Иногда́ мы гуля́ем в па́рке."],
+      "translation": "Thỉnh thoảng chúng tôi đi dạo trong công viên.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p22",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то Светла́на Ива́новна. Она́ преподава́тель. У́тром она́ в университе́те: она́ спра́шивает, а студе́нты отвеча́ют. Днём она́ чита́ет в библиоте́ке. Ве́чером она́ до́ма. Она́ отдыха́ет и слу́шает му́зыку.",
+      "translation": "Đây là cô Svetlana Ivanovna. Cô là giảng viên. Buổi sáng cô ở trường: cô hỏi, còn sinh viên trả lời. Buổi trưa cô đọc sách ở thư viện. Buổi tối cô ở nhà. Cô nghỉ ngơi và nghe nhạc.",
+      "statements": [
+        {
+          "text": "Buổi sáng Svetlana Ivanovna ở trường.",
+          "answer": "true",
+          "explain": "У́тром она́ в университе́те."
+        },
+        {
+          "text": "Buổi tối cô ấy làm việc ở thư viện.",
+          "answer": "false",
+          "explain": "Thư viện là buổi trưa (днём); buổi tối cô ở nhà."
+        },
+        {
+          "text": "Cô ấy thích nhạc Nga.",
+          "answer": "ni",
+          "explain": "Văn bản chỉ nói cô nghe nhạc, không nói nhạc gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p23",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Что ты де́лаешь?", "Я пишу́ текст.", "А пото́м?", "А пото́м я отдыха́ю."],
+      "translation": [
+        "Cậu đang làm gì đấy?",
+        "Mình đang viết một đoạn văn.",
+        "Thế sau đó?",
+        "Sau đó mình nghỉ ngơi."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p24",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.time-adverbs",
+      "difficulty": 2,
+      "prompt": "Ты ча́сто гуля́ешь?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Нет, иногда́.",
+          "correct": true,
+          "explain": "Trả lời về mức độ thường xuyên."
+        },
+        {
+          "text": "Нет, ве́чером.",
+          "correct": false,
+          "explain": "ве́чером trả lời «khi nào», không trả lời «có hay … không»."
+        },
+        {
+          "text": "Да, я гуля́ет.",
+          "correct": false,
+          "explain": "Với я dùng гуля́ю."
+        },
+        {
+          "text": "Да, всегда́ гуля́ть.",
+          "correct": false,
+          "explain": "Phải chia động từ: гуля́ю."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: một ngày của Ira",
+    "intro": "Ira kể về một ngày bình thường của mình.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. Я студе́нтка. У́тром я в университе́те: я слу́шаю, пишу́ и отвеча́ю. Днём я рабо́таю в кафе́. Ве́чером я до́ма. Я де́лаю упражне́ния и чита́ю. Иногда́ я гуля́ю в па́рке.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Mình là sinh viên. Buổi sáng mình ở trường: mình nghe giảng, viết bài và trả lời câu hỏi. Buổi trưa mình làm ở quán cà phê. Buổi tối mình ở nhà. Mình làm bài tập và đọc sách. Thỉnh thoảng mình đi dạo trong công viên.",
+    "exercises": [
+      {
+        "id": "a1-05.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Я студе́нтка. У́тром я в университе́те: я слу́шаю, пишу́ и отвеча́ю. Днём я рабо́таю в кафе́. Ве́чером я до́ма. Я де́лаю упражне́ния и чита́ю. Иногда́ я гуля́ю в па́рке."
+        },
+        "prompt": "Buổi trưa Ira làm gì?",
+        "options": [
+          {
+            "text": "Làm việc ở quán cà phê",
+            "correct": true,
+            "explain": "Днём я рабо́таю в кафе́."
+          },
+          {
+            "text": "Học ở trường",
+            "correct": false,
+            "explain": "Ira ở trường vào buổi sáng."
+          },
+          {
+            "text": "Đi dạo trong công viên",
+            "correct": false,
+            "explain": "Ira chỉ thỉnh thoảng đi dạo."
+          },
+          {
+            "text": "Ở nhà",
+            "correct": false,
+            "explain": "Ira ở nhà vào buổi tối."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Я студе́нтка. У́тром я в университе́те: я слу́шаю, пишу́ и отвеча́ю. Днём я рабо́таю в кафе́. Ве́чером я до́ма. Я де́лаю упражне́ния и чита́ю. Иногда́ я гуля́ю в па́рке."
+        },
+        "prompt": "Ira đi dạo trong công viên bao lâu một lần?",
+        "options": [
+          {
+            "text": "Thỉnh thoảng",
+            "correct": true,
+            "explain": "Иногда́ я гуля́ю в па́рке."
+          },
+          {
+            "text": "Luôn luôn",
+            "correct": false,
+            "explain": "Luôn luôn là всегда́."
+          },
+          {
+            "text": "Thường xuyên",
+            "correct": false,
+            "explain": "Thường xuyên là ча́сто."
+          },
+          {
+            "text": "Không bao giờ",
+            "correct": false,
+            "explain": "Ira có đi dạo, dù chỉ thỉnh thoảng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "ве́чером — một từ, không có giới từ.",
+        "audio": {
+          "ru": "Ве́чером я до́ма."
+        },
+        "answers": ["Ве́чером я до́ма."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: một ngày của tôi",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý đọc trọn phụ âm cuối của động từ.",
+    "lines": [
+      {
+        "ru": "У́тром я в университе́те.",
+        "vi": "Buổi sáng tôi ở trường."
+      },
+      {
+        "ru": "Я слу́шаю, пишу́ и отвеча́ю.",
+        "vi": "Tôi nghe giảng, viết bài và trả lời."
+      },
+      {
+        "ru": "Днём я чита́ю в библиоте́ке.",
+        "vi": "Buổi trưa tôi đọc sách ở thư viện."
+      },
+      {
+        "ru": "Ве́чером я отдыха́ю и слу́шаю му́зыку.",
+        "vi": "Buổi tối tôi nghỉ ngơi và nghe nhạc."
+      },
+      {
+        "ru": "Иногда́ мы гуля́ем в па́рке.",
+        "vi": "Thỉnh thoảng chúng tôi đi dạo trong công viên."
+      }
+    ],
+    "tasks": [
+      "Kể về một ngày của bạn: buổi sáng, buổi trưa, buổi tối bạn làm gì (3–4 câu).",
+      "Ghi âm «он чита́ет — они́ чита́ют», nghe lại: hai đuôi có khác nhau rõ không?",
+      "Hỏi bạn học «Что ты де́лаешь ве́чером?» và trả lời có dùng всегда́, ча́сто hoặc иногда́."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: một ngày của tôi",
+    "exercises": [
+      {
+        "id": "a1-05.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu về một ngày bình thường của bạn: buổi sáng, buổi trưa, buổi tối bạn ở đâu và làm gì.",
+        "sample": "У́тром я в университе́те. Я слу́шаю и пишу́. Днём я чита́ю в библиоте́ке. Ве́чером я до́ма. Я де́лаю упражне́ния, а пото́м отдыха́ю. Иногда́ я гуля́ю в па́рке.",
+        "sampleTranslation": "Buổi sáng tôi ở trường. Tôi nghe giảng và viết bài. Buổi trưa tôi đọc sách ở thư viện. Buổi tối tôi ở nhà. Tôi làm bài tập rồi nghỉ ngơi. Thỉnh thoảng tôi đi dạo trong công viên.",
+        "criteria": [
+          "Động từ chia đúng ngôi (я чита́ю, мы чита́ем…).",
+          "Dùng у́тром/днём/ве́чером không có giới từ.",
+          "Có ít nhất một trạng từ всегда́, ча́сто hoặc иногда́.",
+          "Nơi chốn ở cách 6: в университе́те, в библиоте́ке."
+        ],
+        "minWords": 20,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Họ hỏi, còn chúng tôi trả lời bằng tiếng Nga.",
+        "answers": ["Они́ спра́шивают, а мы отвеча́ем по-ру́сски."],
+        "traps": [
+          {
+            "answer": "Они́ спра́шивает, а мы отвеча́ем по-ру́сски.",
+            "explain": "они́ → спра́шивают."
+          },
+          {
+            "answer": "Они́ спра́шивают, а мы отвеча́ют по-ру́сски.",
+            "explain": "мы → отвеча́ем."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: một ngày của sinh viên Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở đại học Nga, một tiết học thường kéo dài 90 phút (gồm hai giờ học 45 phút). Buổi học thường bắt đầu từ khoảng 8–9 giờ sáng; nhiều sinh viên có 3–4 tiết như vậy mỗi ngày."
+      },
+      {
+        "kind": "p",
+        "text": "Câu «Что ты де́лаешь?» rất hay gặp khi gọi điện hoặc nhắn tin cho bạn bè, gần giống «Đang làm gì đấy?» trong tiếng Việt — người hỏi thường chỉ muốn bắt chuyện."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đi dạo là một thói quen",
+        "text": "Người Nga rất thích đi dạo (гуля́ть) trong công viên hay dọc bờ sông, kể cả khi trời lạnh. Lời rủ «Мы гуля́ем?» là cách hẹn gặp bạn bè rất tự nhiên."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "чита́ть", "писа́ть", "жить"],
+      "rows": [
+        ["я", "чита́ю", "пишу́", "живу́"],
+        ["ты", "чита́ешь", "пи́шешь", "живёшь"],
+        ["он, она́", "чита́ет", "пи́шет", "живёт"],
+        ["мы", "чита́ем", "пи́шем", "живём"],
+        ["вы", "чита́ете", "пи́шете", "живёте"],
+        ["они́", "чита́ют", "пи́шут", "живу́т"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-05.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Она́ ча́сто … му́зыку.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "слу́шает",
+            "correct": true,
+            "explain": "она́ → -ет."
+          },
+          {
+            "text": "слу́шают",
+            "correct": false,
+            "explain": "Cho они́."
+          },
+          {
+            "text": "слу́шаешь",
+            "correct": false,
+            "explain": "Cho ты."
+          },
+          {
+            "text": "слу́шать",
+            "correct": false,
+            "explain": "Nguyên mẫu, chưa chia."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Вы … по-ру́сски?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "понима́ете",
+            "correct": true,
+            "explain": "вы → -ете."
+          },
+          {
+            "text": "понима́ешь",
+            "correct": false,
+            "explain": "Cho ты."
+          },
+          {
+            "text": "понима́ем",
+            "correct": false,
+            "explain": "Cho мы."
+          },
+          {
+            "text": "понима́ет",
+            "correct": false,
+            "explain": "Cho он, она́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t03",
+        "type": "inflect",
+        "instruction": "Chia động từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я [[0]] письмо́.",
+        "translation": "Tôi đang viết thư.",
+        "gaps": [
+          {
+            "base": "писа́ть",
+            "form": "я",
+            "answers": ["пишу́"],
+            "traps": [
+              {
+                "answer": "писа́ю",
+                "explain": "Gốc đổi с → ш."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t04",
+        "type": "inflect",
+        "instruction": "Chia động từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Мы [[0]] в Москве́.",
+        "translation": "Chúng tôi sống ở Moskva.",
+        "gaps": [
+          {
+            "base": "жить",
+            "form": "мы",
+            "answers": ["живём"],
+            "traps": [
+              {
+                "answer": "живу́т",
+                "explain": "живу́т dùng cho они́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t05",
+        "type": "gap",
+        "instruction": "Chọn trạng từ phù hợp.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "[[0]] я отдыха́ю.",
+        "translation": "Buổi tối tôi nghỉ ngơi.",
+        "gaps": [
+          {
+            "answers": ["Ве́чером"],
+            "options": ["Ве́чером", "У́тром", "Днём"],
+            "traps": [
+              {
+                "answer": "У́тром",
+                "explain": "у́тром là buổi sáng."
+              },
+              {
+                "answer": "Днём",
+                "explain": "днём là buổi trưa."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "всегда́",
+            "right": "luôn luôn"
+          },
+          {
+            "left": "иногда́",
+            "right": "thỉnh thoảng"
+          },
+          {
+            "left": "пото́м",
+            "right": "sau đó"
+          },
+          {
+            "left": "коне́чно",
+            "right": "tất nhiên"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t07",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["де́лает", "де́лают"],
+        "play": 0,
+        "explainPair": "де́лает (cô ấy làm) kết thúc bằng [-jɪt]; де́лают (họ làm) kết thúc bằng [-jʊt].",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bạn đang làm gì?",
+        "answers": ["Что ты де́лаешь?", "Что вы де́лаете?"],
+        "traps": [
+          {
+            "answer": "Что ты де́лает?",
+            "explain": "ты → де́лаешь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["пи́шешь", "отдыха́ет", "иногда́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-05.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "студе́нты (они́) → отвеча́ют.",
+        "sentence": "Студе́нты отвеча́ет по-ру́сски.",
+        "errorIndex": 1,
+        "corrections": ["отвеча́ют"],
+        "translation": "Các sinh viên trả lời bằng tiếng Nga.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

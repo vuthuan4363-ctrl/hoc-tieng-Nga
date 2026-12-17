@@ -48,7 +48,28 @@ test('đủ 11 phần của Unit mẫu đều mở được và không lỗi a11
   }
 });
 
-const ORDER = ['a0-01', 'a0-02', 'a0-03', 'a0-04', 'a0-05', 'a0-06', 'a1-01'];
+const ORDER = [
+  'a0-01',
+  'a0-02',
+  'a0-03',
+  'a0-04',
+  'a0-05',
+  'a0-06',
+  'a1-01',
+  'a1-02',
+  'a1-03',
+  'a1-04',
+  'a1-05',
+  'a1-06',
+  'a1-07',
+  'a1-08',
+  'a1-09',
+  'a1-10',
+  'a1-11',
+  'a1-12',
+  'a1-13',
+  'a1-14',
+];
 for (const unit of ORDER.slice(1)) {
   test(`Unit ${unit}: các phần chính mở được, không lỗi a11y nghiêm trọng`, async ({ page }) => {
     await gotoApp(page, '/');

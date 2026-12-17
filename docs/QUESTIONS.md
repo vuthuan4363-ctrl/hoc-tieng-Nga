@@ -36,3 +36,8 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     nghe toàn bộ audio A0–A1 ở trang `#/admin/audio`, đánh dấu lỗi và xuất file; các đoạn sai được sửa hoặc thay
     bằng bản thu người thật theo `docs/RECORDING-GUIDE.md` (cần giấy đồng ý của người thu). Chủ dự án có tìm được
     người nghe duyệt / người thu âm (nên có một giọng nữ) không?
+12. **Ngưỡng đạt của bài thi thử (`content/exam/a1.json`, `passPercent: 66`).** Đặt 66% cho mỗi phần theo mô tả
+    ngưỡng đạt ТРКИ thường được nhắc tới (khoảng hai phần ba số điểm mỗi phân môn). Chưa đối chiếu được với văn bản
+    chính thức hiện hành của Bộ Giáo dục Nga, nên con số này chỉ là ước lượng và có thể chỉnh trong file. Bài thi thử
+    là đề tự soạn theo cấu trúc năm phần, ngắn hơn đề thật; chủ dự án có muốn bổ sung số câu cho sát thời lượng thi
+    thật không?

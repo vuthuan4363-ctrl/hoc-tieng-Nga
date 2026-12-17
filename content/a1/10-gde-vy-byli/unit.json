@@ -1,0 +1,1639 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-10",
+  "level": "a1",
+  "order": 10,
+  "titleRu": "Где вы бы́ли?",
+  "titleVi": "Bạn đã ở đâu? · Thì quá khứ",
+  "minutes": 55,
+  "topics": ["cuối tuần", "giải trí", "thì quá khứ"],
+  "goals": [
+    "Chia động từ ở thì quá khứ: -л, -ла, -ло, -ли.",
+    "Chọn đúng dạng theo giới tính của chính mình và người nghe: я был / я была́.",
+    "Kể đã ở đâu với был, была́, бы́ли + в/на.",
+    "Nói khi nào: вчера́, позавчера́, ле́том, зимо́й…",
+    "Đọc đúng л cứng và phân biệt был — бил."
+  ],
+  "vocab": [
+    {
+      "id": "byt",
+      "ru": "быть",
+      "ipa": "bɨtʲ",
+      "vi": ["là, có, ở (thì hiện tại thường bị bỏ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pastM": "был",
+        "pastF": "была́",
+        "pastPl": "бы́ли"
+      },
+      "viNote": "Ở thì hiện tại không nói «là»: Я студе́нт. Dạng есть chỉ dùng với nghĩa «có»: У меня́ есть …",
+      "examples": [
+        {
+          "ru": "Вчера́ я была́ до́ма.",
+          "vi": "Hôm qua tôi ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Quá khứ: был, была́, бы́ло, бы́ли. Phủ định: не́ был, не была́, не́ было, не́ были (trọng âm chuyển)."
+    },
+    {
+      "id": "vchera",
+      "ru": "вчера́",
+      "ipa": "ft͡ɕɪˈra",
+      "vi": ["hôm qua"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Что ты де́лала вчера́?",
+          "vi": "Hôm qua cậu làm gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozavchera",
+      "ru": "позавчера́",
+      "ipa": "pəzəft͡ɕɪˈra",
+      "vi": ["hôm kia"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Позавчера́ был дождь.",
+          "vi": "Hôm kia trời mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ranshe",
+      "ru": "ра́ньше",
+      "ipa": "ˈranʲʂɨ",
+      "vi": ["trước đây, sớm hơn"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Ра́ньше я жила́ в Хано́е.",
+          "vi": "Trước đây tôi sống ở Hà Nội."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "davno",
+      "ru": "давно́",
+      "ipa": "dɐˈvno",
+      "vi": ["từ lâu, lâu rồi"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я давно́ не была́ до́ма.",
+          "vi": "Lâu rồi tôi không về nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "letom",
+      "ru": "ле́том",
+      "ipa": "ˈlʲetəm",
+      "vi": ["vào mùa hè"],
+      "pos": "adv",
+      "note": "Từ ле́то. Tương tự: зимо́й, весно́й, о́сенью — không có giới từ.",
+      "examples": [
+        {
+          "ru": "Ле́том я была́ во Вьетна́ме.",
+          "vi": "Mùa hè tôi đã ở Việt Nam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zimoj",
+      "ru": "зимо́й",
+      "ipa": "zʲɪˈmoj",
+      "vi": ["vào mùa đông"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Зимо́й в Москве́ снег.",
+          "vi": "Mùa đông ở Moskva có tuyết."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vesnoj",
+      "ru": "весно́й",
+      "ipa": "vʲɪˈsnoj",
+      "vi": ["vào mùa xuân"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Весно́й мы гуля́ем в па́рке.",
+          "vi": "Mùa xuân chúng tôi đi dạo trong công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "osenyu",
+      "ru": "о́сенью",
+      "ipa": "ˈosʲɪnʲjʊ",
+      "vi": ["vào mùa thu"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "О́сенью начина́ются уро́ки.",
+          "vi": "Mùa thu các buổi học bắt đầu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "muzej",
+      "ru": "музе́й",
+      "ipa": "mʊˈzʲej",
+      "vi": ["bảo tàng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "музе́я",
+        "nomPl": "музе́и"
+      },
+      "note": "Cách 6: в музе́е.",
+      "examples": [
+        {
+          "ru": "В суббо́ту мы бы́ли в музе́е.",
+          "vi": "Thứ bảy chúng tôi đã ở bảo tàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kontsert",
+      "ru": "конце́рт",
+      "ipa": "kɐnˈt͡sɛrt",
+      "vi": ["buổi hoà nhạc"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "конце́рта",
+        "nomPl": "конце́рты"
+      },
+      "note": "Sự kiện → на: на конце́рте.",
+      "examples": [
+        {
+          "ru": "Вчера́ я была́ на конце́рте.",
+          "vi": "Hôm qua tôi đã đi xem hoà nhạc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vystavka",
+      "ru": "вы́ставка",
+      "ipa": "ˈvɨstəfkə",
+      "vi": ["triển lãm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "вы́ставки",
+        "nomPl": "вы́ставки"
+      },
+      "note": "Sự kiện → на: на вы́ставке. в trước к đọc [f].",
+      "examples": [
+        {
+          "ru": "Э́то была́ интере́сная вы́ставка.",
+          "vi": "Đó là một cuộc triển lãm thú vị."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekzamen",
+      "ru": "экза́мен",
+      "ipa": "ɪɡˈzamʲɪn",
+      "vi": ["kỳ thi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "экза́мена",
+        "nomPl": "экза́мены"
+      },
+      "examples": [
+        {
+          "ru": "Вчера́ у нас был экза́мен.",
+          "vi": "Hôm qua chúng tôi có bài thi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "на экза́мене — ở buổi thi."
+    },
+    {
+      "id": "lekcija",
+      "ru": "ле́кция",
+      "ipa": "ˈlʲektsɨjə",
+      "vi": ["bài giảng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ле́кции",
+        "nomPl": "ле́кции"
+      },
+      "examples": [
+        {
+          "ru": "Ле́кция была́ интере́сная.",
+          "vi": "Bài giảng rất thú vị."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "на ле́кции — ở buổi giảng."
+    },
+    {
+      "id": "dozhd",
+      "ru": "дождь",
+      "ipa": "doʂtʲ",
+      "vi": ["mưa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "дождя́",
+        "nomPl": "дожди́"
+      },
+      "note": "Hai chữ ж và д ở cuối từ đọc [ʂtʲ]: [doʂtʲ]. Quá khứ: «Был дождь» — Trời đã mưa.",
+      "examples": [
+        {
+          "ru": "Вчера́ был дождь.",
+          "vi": "Hôm qua trời mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podruga",
+      "ru": "подру́га",
+      "ipa": "pɐˈdruɡə",
+      "vi": ["bạn (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "подру́ги",
+        "nomPl": "подру́ги"
+      },
+      "examples": [
+        {
+          "ru": "Моя́ подру́га была́ в теа́тре.",
+          "vi": "Bạn (nữ) của tôi đã đi xem kịch."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "interesnyj",
+      "ru": "интере́сный",
+      "ipa": "ɪnʲtʲɪˈrʲesnɨj",
+      "vi": ["thú vị, hay"],
+      "pos": "adj",
+      "forms": {
+        "fem": "интере́сная",
+        "neut": "интере́сное",
+        "plural": "интере́сные"
+      },
+      "examples": [
+        {
+          "ru": "Э́то интере́сный фильм.",
+          "vi": "Đây là một bộ phim hay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "interesno",
+      "ru": "интере́сно",
+      "ipa": "ɪnʲtʲɪˈrʲesnə",
+      "vi": ["thú vị (trạng từ)"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Бы́ло о́чень интере́сно!",
+          "vi": "Rất thú vị!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skuchno",
+      "ru": "ску́чно",
+      "ipa": "ˈskuʂnə",
+      "vi": ["chán"],
+      "pos": "adv",
+      "note": "ч + н ở đây đọc [ʂn].",
+      "examples": [
+        {
+          "ru": "Вчера́ бы́ло ску́чно.",
+          "vi": "Hôm qua chán lắm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Cuối tuần cậu làm gì?",
+    "situation": "Sáng thứ ba, Masha và Minh gặp nhau ở trường và kể cho nhau nghe về những ngày đã qua.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Приве́т, Минь! Где ты была́ в суббо́ту?",
+        "vi": "Chào Minh! Thứ bảy cậu đi đâu thế?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "В суббо́ту я была́ в музе́е. Там была́ интере́сная вы́ставка.",
+        "vi": "Thứ bảy mình đi bảo tàng. Ở đó có một cuộc triển lãm hay lắm."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ты была́ одна́?",
+        "vi": "Cậu đi một mình à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Нет, И́ра то́же была́ там. А что ты де́лала?",
+        "vi": "Không, Ira cũng đi. Còn cậu làm gì?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "А я была́ на конце́рте. Бы́ло о́чень интере́сно!",
+        "vi": "Còn mình đi xem hoà nhạc. Hay lắm!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "А в воскресе́нье?",
+        "vi": "Thế còn chủ nhật?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "В воскресе́нье был дождь, и я была́ до́ма. Я чита́ла и смотре́ла фильм.",
+        "vi": "Chủ nhật trời mưa nên mình ở nhà. Mình đọc sách và xem phim."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А вчера́ у нас был экза́мен.",
+        "vi": "Còn hôm qua lớp mình có bài thi."
+      },
+      {
+        "speaker": "masha",
+        "ru": "И как экза́мен?",
+        "vi": "Thi thế nào?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Хорошо́! Я до́лго чита́ла и хорошо́ отвеча́ла.",
+        "vi": "Tốt lắm! Mình đã ôn rất lâu và trả lời tốt."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Thì quá khứ: -л, -ла, -ло, -ли",
+      "id": "a1-10.g.past",
+      "summary": "Bỏ -ть của nguyên mẫu, thêm -л (giống đực), -ла (giống cái), -ло (giống trung), -ли (số nhiều). Thì quá khứ đổi theo GIỐNG của chủ ngữ, không đổi theo ngôi.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "чита́ть → чита́-",
+          "head": ["Chủ ngữ", "Đuôi", "Ví dụ"],
+          "rows": [
+            ["он; я, ты (nam)", "-л", "чита́л"],
+            ["она́; я, ты (nữ)", "-ла", "чита́ла"],
+            ["оно́", "-ло", "чита́ло"],
+            ["мы, вы, они́", "-ли", "чита́ли"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Người nói là nam hay nữ?",
+          "text": "Với я và ты, chọn đuôi theo giới tính thật của người đó. Bạn nam nói «Я чита́л», bạn nữ nói «Я чита́ла». Hỏi một bạn nam: «Ты был до́ма?», hỏi một bạn nữ: «Ты была́ до́ма?»."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "вы lịch sự luôn là -ли",
+          "text": "Khi xưng вы với một người, động từ vẫn ở số nhiều: «Вы бы́ли в Москве́?» — dù người đó là nam hay nữ."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Мой брат был в Москве́.",
+              "vi": "Anh tôi đã ở Moskva."
+            },
+            {
+              "ru": "Моя́ сестра́ была́ в Хано́е.",
+              "vi": "Chị tôi đã ở Hà Nội."
+            },
+            {
+              "ru": "Я смотре́л фильм. (nam nói)",
+              "vi": "Tôi đã xem phim."
+            },
+            {
+              "ru": "Я смотре́ла фильм. (nữ nói)",
+              "vi": "Tôi đã xem phim."
+            },
+            {
+              "ru": "Мы гуля́ли в па́рке.",
+              "vi": "Chúng tôi đã đi dạo trong công viên."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt thêm «đã» hoặc dùng từ chỉ thời gian: «hôm qua tôi đọc». Tiếng Nga đổi đuôi động từ: чита́ю → чита́л/чита́ла.",
+        "Tiếng Việt không đổi theo giới tính người nói. Tiếng Nga ở thì quá khứ thì có: đây là lỗi người Việt hay mắc nhất ở bài này."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "был, была́, бы́ло, бы́ли: đã ở đâu",
+      "id": "a1-10.g.byl",
+      "summary": "Ở thì hiện tại không nói «là, ở» (Я до́ма). Ở thì quá khứ phải có быть: Я была́ до́ма. Trọng âm: была́ nhấn ở đuôi; phủ định не́ был, не была́, не́ были.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hiện tại và quá khứ",
+          "head": ["Hiện tại", "Quá khứ"],
+          "rows": [
+            ["Я до́ма.", "Я был до́ма. / Я была́ до́ма."],
+            ["Он в музе́е.", "Он был в музе́е."],
+            ["Она́ на конце́рте.", "Она́ была́ на конце́рте."],
+            ["Сего́дня дождь.", "Вчера́ был дождь."],
+            ["Интере́сно!", "Бы́ло интере́сно!"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Câu không có chủ ngữ",
+          "text": "«Бы́ло интере́сно», «Бы́ло ску́чно» — không có chủ ngữ nên dùng dạng trung бы́ло."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Trọng âm trong phủ định",
+          "text": "не́ был, не́ было, не́ были nhấn vào не́; riêng не была́ nhấn ở đuôi."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «Hôm qua tôi ở nhà» không cần từ nào thêm. Tiếng Nga bắt buộc có был/была́: «Вчера́ я была́ до́ма»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "л cứng: был — бил",
+    "id": "a1-10.pr.hard-l",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Đuôi -л của thì quá khứ là л cứng [ɫ]: đầu lưỡi chạm răng trên, cuống lưỡi nâng lên, nghe «đục» như cuối từ tiếng Anh «full». Đừng nuốt mất hay đọc thành «u»."
+      },
+      {
+        "kind": "p",
+        "text": "был [bɨɫ] (đã là, đã ở) và бил [bʲiɫ] (đã đánh, từ бить) chỉ khác nhau ở ы/и. ы phát âm sâu trong miệng, môi không tròn."
+      },
+      {
+        "kind": "table",
+        "caption": "Nghe và so sánh",
+        "head": ["ы", "и"],
+        "rows": [
+          ["был", "бил"],
+          ["мы́ло", "ми́ло"],
+          ["бы́ли", "би́ли"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Hai lỗi hay gặp",
+        "text": "Người Việt hay đọc был thành «bưu» (mất л) hoặc «bin». Giữ л rõ ở cuối, và luyện ы như «ư» nhưng lưỡi lùi sâu hơn."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "был — была́ — бы́ло — бы́ли",
+        "vi": "đã ở (đực — cái — trung — số nhiều)"
+      },
+      {
+        "ru": "Я была́ до́ма.",
+        "vi": "Tôi (nữ) đã ở nhà."
+      },
+      {
+        "ru": "Он был в музе́е.",
+        "vi": "Anh ấy đã ở bảo tàng."
+      },
+      {
+        "ru": "Бы́ло о́чень интере́сно!",
+        "vi": "Rất thú vị!"
+      }
+    ],
+    "exercises": ["a1-10.p10", "a1-10.p11", "a1-10.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-10.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "вчера́",
+          "right": "hôm qua"
+        },
+        {
+          "left": "позавчера́",
+          "right": "hôm kia"
+        },
+        {
+          "left": "музе́й",
+          "right": "bảo tàng"
+        },
+        {
+          "left": "вы́ставка",
+          "right": "triển lãm"
+        },
+        {
+          "left": "конце́рт",
+          "right": "buổi hoà nhạc"
+        },
+        {
+          "left": "ску́чно",
+          "right": "chán"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p02",
+      "type": "match",
+      "instruction": "Nối mùa với «vào mùa …».",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ле́то",
+          "right": "ле́том"
+        },
+        {
+          "left": "зима́",
+          "right": "зимо́й"
+        },
+        {
+          "left": "весна́",
+          "right": "весно́й"
+        },
+        {
+          "left": "о́сень",
+          "right": "о́сенью"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-10.g.past",
+      "difficulty": 1,
+      "prompt": "Вчера́ моя́ сестра́ … фильм.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "смотре́ла",
+          "correct": true,
+          "explain": "сестра́ — giống cái → -ла."
+        },
+        {
+          "text": "смотре́л",
+          "correct": false,
+          "explain": "-л dùng cho chủ ngữ giống đực."
+        },
+        {
+          "text": "смотре́ли",
+          "correct": false,
+          "explain": "-ли dùng cho số nhiều."
+        },
+        {
+          "text": "смо́трит",
+          "correct": false,
+          "explain": "Đây là thì hiện tại."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p04",
+      "type": "mcq",
+      "instruction": "Một bạn NAM nói: «Вчера́ я … до́ма».",
+      "skill": "grammar",
+      "grammarPoint": "a1-10.g.past",
+      "difficulty": 2,
+      "prompt": "Вчера́ я … до́ма.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "был",
+          "correct": true,
+          "explain": "Người nói là nam → был."
+        },
+        {
+          "text": "была́",
+          "correct": false,
+          "explain": "была́ là dạng bạn nữ nói."
+        },
+        {
+          "text": "бы́ло",
+          "correct": false,
+          "explain": "бы́ло dùng cho giống trung."
+        },
+        {
+          "text": "бы́ли",
+          "correct": false,
+          "explain": "бы́ли dùng cho số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p05",
+      "type": "mcq",
+      "instruction": "Hỏi một bạn NỮ: «Ты … в музе́е?»",
+      "skill": "grammar",
+      "grammarPoint": "a1-10.g.past",
+      "difficulty": 2,
+      "prompt": "Ты … в музе́е?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "была́",
+          "correct": true,
+          "explain": "Hỏi bạn nữ → была́."
+        },
+        {
+          "text": "был",
+          "correct": false,
+          "explain": "был dùng khi hỏi bạn nam."
+        },
+        {
+          "text": "бы́ли",
+          "correct": false,
+          "explain": "бы́ли dùng cho вы hoặc số nhiều."
+        },
+        {
+          "text": "есть",
+          "correct": false,
+          "explain": "Không dùng есть trong câu này."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-10.g.past",
+      "difficulty": 1,
+      "text": "Мы [[0]] в па́рке, а пото́м [[1]] в кафе́.",
+      "translation": "Chúng tôi đã đi dạo trong công viên, sau đó ăn trưa ở quán.",
+      "gaps": [
+        {
+          "answers": ["гуля́ли"],
+          "options": ["гуля́л", "гуля́ла", "гуля́ли"],
+          "traps": [
+            {
+              "answer": "гуля́л",
+              "explain": "мы → -ли."
+            },
+            {
+              "answer": "гуля́ла",
+              "explain": "мы → -ли."
+            }
+          ]
+        },
+        {
+          "answers": ["обе́дали"],
+          "options": ["обе́дал", "обе́дала", "обе́дали"],
+          "traps": [
+            {
+              "answer": "обе́дал",
+              "explain": "мы → -ли."
+            },
+            {
+              "answer": "обе́дала",
+              "explain": "мы → -ли."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p07",
+      "type": "inflect",
+      "instruction": "Viết động từ ở thì quá khứ.",
+      "skill": "grammar",
+      "grammarPoint": "a1-10.g.past",
+      "difficulty": 2,
+      "text": "Па́па [[0]] газе́ту, а ма́ма [[1]] письмо́.",
+      "translation": "Bố đọc báo, còn mẹ viết thư.",
+      "gaps": [
+        {
+          "base": "чита́ть",
+          "form": "quá khứ",
+          "answers": ["чита́л"],
+          "traps": [
+            {
+              "answer": "чита́ла",
+              "explain": "па́па là nam → чита́л."
+            }
+          ]
+        },
+        {
+          "base": "писа́ть",
+          "form": "quá khứ",
+          "answers": ["писа́ла"],
+          "traps": [
+            {
+              "answer": "писа́л",
+              "explain": "ма́ма là nữ → писа́ла."
+            },
+            {
+              "answer": "пи́шла",
+              "explain": "Quá khứ lấy từ nguyên mẫu писа́-, không lấy từ пишу́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p08",
+      "type": "inflect",
+      "instruction": "Viết быть ở thì quá khứ.",
+      "skill": "grammar",
+      "grammarPoint": "a1-10.g.byl",
+      "difficulty": 2,
+      "text": "Вчера́ [[0]] дождь.",
+      "translation": "Hôm qua trời mưa.",
+      "gaps": [
+        {
+          "base": "быть",
+          "form": "quá khứ",
+          "answers": ["был"],
+          "traps": [
+            {
+              "answer": "бы́ло",
+              "explain": "дождь giống đực → был."
+            },
+            {
+              "answer": "была́",
+              "explain": "дождь giống đực → был."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p09",
+      "type": "inflect",
+      "instruction": "Viết быть ở thì quá khứ.",
+      "skill": "grammar",
+      "grammarPoint": "a1-10.g.byl",
+      "difficulty": 3,
+      "text": "Конце́рт [[0]] интере́сный, а вы́ставка [[1]] не о́чень интере́сная.",
+      "translation": "Buổi hoà nhạc hay, còn triển lãm không hay lắm.",
+      "gaps": [
+        {
+          "base": "быть",
+          "form": "quá khứ",
+          "answers": ["был"],
+          "traps": [
+            {
+              "answer": "была́",
+              "explain": "конце́рт giống đực → был."
+            }
+          ]
+        },
+        {
+          "base": "быть",
+          "form": "quá khứ",
+          "answers": ["была́"],
+          "traps": [
+            {
+              "answer": "был",
+              "explain": "вы́ставка giống cái → была́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p10",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["был", "бил"],
+      "play": 0,
+      "explainPair": "был có ы [ɨ] sâu, б cứng; бил có и [i], б mềm.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Она́ была́ до́ма."
+      },
+      "prompt": "Trọng âm của была́ ở đâu?",
+      "options": [
+        {
+          "text": "Ở âm tiết cuối: -ла́",
+          "correct": true,
+          "explain": "была́ nhấn ở đuôi; các dạng khác был, бы́ло, бы́ли nhấn ở gốc."
+        },
+        {
+          "text": "Ở âm tiết đầu: бы́-",
+          "correct": false,
+          "explain": "бы́- được nhấn trong бы́ло, бы́ли, nhưng không phải была́."
+        },
+        {
+          "text": "Không có trọng âm",
+          "correct": false,
+          "explain": "Từ hai âm tiết luôn có một trọng âm."
+        },
+        {
+          "text": "Cả hai âm tiết",
+          "correct": false,
+          "explain": "Mỗi từ chỉ có một trọng âm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "была́ nhấn ở đuôi, бы́ли nhấn ở gốc.",
+      "words": ["была́", "бы́ли", "позавчера́", "музе́й", "интере́сно", "о́сенью"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hôm qua tôi (nữ) ở nhà.",
+      "answers": ["Вчера́ я была́ до́ма.", "Я была́ до́ма вчера́.", "Я вчера́ была́ до́ма."],
+      "traps": [
+        {
+          "answer": "Вчера́ я был до́ма.",
+          "explain": "Người nói là nữ → была́."
+        },
+        {
+          "answer": "Вчера́ я до́ма.",
+          "explain": "Quá khứ phải có была́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Các bạn đã ở Moskva chưa?",
+      "answers": ["Вы бы́ли в Москве́?"],
+      "traps": [
+        {
+          "answer": "Вы был в Москве́?",
+          "explain": "вы → бы́ли."
+        },
+        {
+          "answer": "Вы бы́ли в Москва́?",
+          "explain": "в + cách 6: Москве́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Rất thú vị!",
+      "answers": ["Бы́ло о́чень интере́сно!", "О́чень интере́сно!"],
+      "traps": [
+        {
+          "answer": "Был о́чень интере́сно!",
+          "explain": "Câu không có chủ ngữ → бы́ло."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "ма́ма giống cái → была́.",
+      "sentence": "Моя́ ма́ма был в больни́це.",
+      "errorIndex": 2,
+      "corrections": ["была́"],
+      "translation": "Mẹ tôi đã ở bệnh viện.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "они́ → -ли.",
+      "sentence": "Вчера́ они́ смотре́л фильм.",
+      "errorIndex": 2,
+      "corrections": ["смотре́ли"],
+      "translation": "Hôm qua họ đã xem phim.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "брат giống đực → был.",
+      "sentence": "Мой брат была́ на конце́рте.",
+      "errorIndex": 2,
+      "corrections": ["был"],
+      "translation": "Anh tôi đã đi xem hoà nhạc.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "В суббо́ту мы бы́ли в музе́е.",
+      "alternatives": ["Мы бы́ли в музе́е в суббо́ту."],
+      "translation": "Thứ bảy chúng tôi đã ở bảo tàng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Ле́том я была́ во Вьетна́ме.",
+      "alternatives": ["Я была́ во Вьетна́ме ле́том."],
+      "translation": "Mùa hè tôi (nữ) đã ở Việt Nam.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ле́том О́льга была́ в Хано́е. Она́ гуля́ла, смотре́ла го́род и была́ в музе́е. Бы́ло о́чень интере́сно. А её муж был до́ма в Москве́. Он рабо́тал.",
+      "translation": "Mùa hè Olga đã ở Hà Nội. Chị đi dạo, ngắm thành phố và vào bảo tàng. Rất thú vị. Còn chồng chị ở nhà, tại Moskva. Anh ấy làm việc.",
+      "statements": [
+        {
+          "text": "Olga đã ở Hà Nội vào mùa hè.",
+          "answer": "true",
+          "explain": "Ле́том О́льга была́ в Хано́е."
+        },
+        {
+          "text": "Chồng Olga cũng đi Hà Nội.",
+          "answer": "false",
+          "explain": "Её муж был до́ма в Москве́."
+        },
+        {
+          "text": "Ở Hà Nội trời mưa.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về thời tiết."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Где ты была́ вчера́?", "Я была́ на конце́рте.", "И как?", "Бы́ло о́чень интере́сно!"],
+      "translation": ["Hôm qua cậu đi đâu?", "Mình đi xem hoà nhạc.", "Thế nào?", "Hay lắm!"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-10.g.byl",
+      "difficulty": 3,
+      "prompt": "Hôm qua chúng tôi không ở nhà.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Вчера́ мы не́ были до́ма.",
+          "correct": true,
+          "explain": "мы → не́ были (nhấn vào не́)."
+        },
+        {
+          "text": "Вчера́ мы не был до́ма.",
+          "correct": false,
+          "explain": "мы → бы́ли."
+        },
+        {
+          "text": "Вчера́ мы нет до́ма.",
+          "correct": false,
+          "explain": "Phủ định động từ bằng не."
+        },
+        {
+          "text": "Вчера́ мы не до́ма.",
+          "correct": false,
+          "explain": "Quá khứ cần бы́ли."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p24",
+      "type": "mcq",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "… в Москве́ снег.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Зимо́й",
+          "correct": true,
+          "explain": "Mùa đông ở Moskva có tuyết."
+        },
+        {
+          "text": "Ле́том",
+          "correct": false,
+          "explain": "Mùa hè không có tuyết."
+        },
+        {
+          "text": "Вчера́",
+          "correct": false,
+          "explain": "Câu ở thì hiện tại, nói về điều chung, nên hợp với mùa."
+        },
+        {
+          "text": "Ра́ньше",
+          "correct": false,
+          "explain": "ра́ньше đi với thì quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: mùa hè của Ira",
+    "intro": "Ira kể về chuyến đi Việt Nam.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. Ле́том я была́ во Вьетна́ме. Я жила́ в Хано́е. Я гуля́ла, была́ в музе́е и на конце́рте. Мой брат то́же был там. Он ра́ньше жил в Хано́е и хорошо́ зна́ет го́род.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Mùa hè mình đã ở Việt Nam. Mình sống ở Hà Nội. Mình đi dạo, đi bảo tàng và đi xem hoà nhạc. Anh trai mình cũng ở đó. Trước đây anh ấy sống ở Hà Nội nên biết rõ thành phố.",
+    "exercises": [
+      {
+        "id": "a1-10.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Ле́том я была́ во Вьетна́ме. Я жила́ в Хано́е. Я гуля́ла, была́ в музе́е и на конце́рте. Мой брат то́же был там. Он ра́ньше жил в Хано́е и хорошо́ зна́ет го́род."
+        },
+        "prompt": "Ira ở Việt Nam khi nào?",
+        "options": [
+          {
+            "text": "Mùa hè",
+            "correct": true,
+            "explain": "Ле́том я была́ во Вьетна́ме."
+          },
+          {
+            "text": "Mùa đông",
+            "correct": false,
+            "explain": "Mùa đông là зимо́й."
+          },
+          {
+            "text": "Hôm qua",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          },
+          {
+            "text": "Mùa thu",
+            "correct": false,
+            "explain": "Mùa thu là о́сенью."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Ле́том я была́ во Вьетна́ме. Я жила́ в Хано́е. Я гуля́ла, была́ в музе́е и на конце́рте. Мой брат то́же был там. Он ра́ньше жил в Хано́е и хорошо́ зна́ет го́род."
+        },
+        "prompt": "Vì sao anh trai Ira biết rõ Hà Nội?",
+        "options": [
+          {
+            "text": "Trước đây anh ấy sống ở Hà Nội",
+            "correct": true,
+            "explain": "Он ра́ньше жил в Хано́е."
+          },
+          {
+            "text": "Anh ấy là người Việt",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          },
+          {
+            "text": "Anh ấy làm ở bảo tàng",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          },
+          {
+            "text": "Anh ấy đọc sách về Hà Nội",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Người nói là nữ → была́.",
+        "audio": {
+          "ru": "Я была́ в музе́е."
+        },
+        "answers": ["Я была́ в музе́е."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: những ngày đã qua",
+    "intro": "Nghe mẫu rồi đọc theo, giữ л cứng ở cuối. Mẫu dùng dạng nữ; bạn nam đổi thành был, чита́л…",
+    "lines": [
+      {
+        "ru": "Вчера́ я была́ до́ма.",
+        "vi": "Hôm qua tôi ở nhà."
+      },
+      {
+        "ru": "Я чита́ла и смотре́ла фильм.",
+        "vi": "Tôi đọc sách và xem phim."
+      },
+      {
+        "ru": "В суббо́ту мы бы́ли в музе́е.",
+        "vi": "Thứ bảy chúng tôi đi bảo tàng."
+      },
+      {
+        "ru": "Бы́ло о́чень интере́сно!",
+        "vi": "Rất thú vị!"
+      },
+      {
+        "ru": "Ле́том я была́ во Вьетна́ме.",
+        "vi": "Mùa hè tôi đã ở Việt Nam."
+      }
+    ],
+    "tasks": [
+      "Kể to 4–5 câu về cuối tuần vừa rồi, dùng đúng giống của chính bạn (был hay была́).",
+      "Ghi âm «был — бил — была́ — бы́ли», nghe lại: л cuối có rõ không?",
+      "Hỏi bạn học: «Где ты был / была́ вчера́?» và trả lời."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: cuối tuần của tôi",
+    "exercises": [
+      {
+        "id": "a1-10.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu: cuối tuần vừa rồi bạn ở đâu, làm gì, thấy thế nào. Dùng đúng giống của bạn (bạn nam: был, чита́л; bạn nữ: была́, чита́ла).",
+        "sample": "В суббо́ту я была́ в музе́е. Там была́ интере́сная вы́ставка. Пото́м мы гуля́ли в па́рке. В воскресе́нье был дождь. Я была́ до́ма, чита́ла и смотре́ла фильм. Бы́ло ску́чно!",
+        "sampleTranslation": "Thứ bảy tôi đi bảo tàng. Ở đó có một cuộc triển lãm hay. Sau đó chúng tôi đi dạo trong công viên. Chủ nhật trời mưa. Tôi ở nhà, đọc sách và xem phim. Chán lắm!",
+        "criteria": [
+          "Đuôi quá khứ đúng giống: -л / -ла / -ло / -ли.",
+          "Có был/была́/бы́ли khi nói đã ở đâu.",
+          "в/на + cách 6 cho nơi chốn (в музе́е, на конце́рте).",
+          "Có ít nhất một câu «Бы́ло …» (интере́сно, ску́чно)."
+        ],
+        "minWords": 22,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Trước đây bố mẹ tôi sống ở Hà Nội.",
+        "answers": ["Ра́ньше мои́ роди́тели жи́ли в Хано́е.", "Мои́ роди́тели ра́ньше жи́ли в Хано́е."],
+        "traps": [
+          {
+            "answer": "Ра́ньше мои́ роди́тели жил в Хано́е.",
+            "explain": "роди́тели số nhiều → жи́ли."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: cuối tuần của người Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở các thành phố lớn của Nga, nhiều bảo tàng, nhà hát và phòng hoà nhạc mở cửa vào cuối tuần. Sinh viên thường được mua vé giảm giá khi xuất trình thẻ sinh viên."
+      },
+      {
+        "kind": "p",
+        "text": "Mùa hè, nhiều gia đình về nhà nghỉ ở ngoại ô để trồng rau và nghỉ ngơi."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng quên giống của chính mình",
+        "text": "Bạn nữ luôn nói «Я была́», «Я чита́ла». Nếu nói «Я был» người Nga sẽ hiểu nhưng thấy rất lạ. Bạn nam thì ngược lại."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "быть", "чита́ть", "жить"],
+      "rows": [
+        ["он; я, ты (nam)", "был", "чита́л", "жил"],
+        ["она́; я, ты (nữ)", "была́", "чита́ла", "жила́"],
+        ["оно́", "бы́ло", "чита́ло", "жи́ло"],
+        ["мы, вы, они́", "бы́ли", "чита́ли", "жи́ли"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-10.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Вчера́ Ма́ша … в теа́тре.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "была́",
+            "correct": true,
+            "explain": "Ма́ша là nữ."
+          },
+          {
+            "text": "был",
+            "correct": false,
+            "explain": "Cho giống đực."
+          },
+          {
+            "text": "бы́ло",
+            "correct": false,
+            "explain": "Cho giống trung."
+          },
+          {
+            "text": "бы́ли",
+            "correct": false,
+            "explain": "Cho số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Студе́нты … текст.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "чита́ли",
+            "correct": true,
+            "explain": "Số nhiều → -ли."
+          },
+          {
+            "text": "чита́л",
+            "correct": false,
+            "explain": "Cho giống đực số ít."
+          },
+          {
+            "text": "чита́ла",
+            "correct": false,
+            "explain": "Cho giống cái."
+          },
+          {
+            "text": "чита́ют",
+            "correct": false,
+            "explain": "Thì hiện tại."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t03",
+        "type": "inflect",
+        "instruction": "Viết quá khứ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Мой оте́ц [[0]] на заво́де.",
+        "translation": "Bố tôi đã làm ở nhà máy.",
+        "gaps": [
+          {
+            "base": "рабо́тать",
+            "form": "quá khứ",
+            "answers": ["рабо́тал"],
+            "traps": [
+              {
+                "answer": "рабо́тала",
+                "explain": "оте́ц là nam."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t04",
+        "type": "inflect",
+        "instruction": "Viết быть ở quá khứ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Фильм [[0]] интере́сный.",
+        "translation": "Bộ phim rất hay.",
+        "gaps": [
+          {
+            "base": "быть",
+            "form": "quá khứ",
+            "answers": ["был"],
+            "traps": [
+              {
+                "answer": "была́",
+                "explain": "фильм giống đực."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "[[0]] я была́ на мо́ре.",
+        "translation": "Mùa hè tôi đã đi biển.",
+        "gaps": [
+          {
+            "answers": ["Ле́том"],
+            "options": ["Ле́том", "Ле́то", "В ле́то"],
+            "traps": [
+              {
+                "answer": "Ле́то",
+                "explain": "Cần trạng từ: ле́том."
+              },
+              {
+                "answer": "В ле́то",
+                "explain": "Không dùng giới từ: ле́том."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "ра́ньше",
+            "right": "trước đây"
+          },
+          {
+            "left": "давно́",
+            "right": "từ lâu"
+          },
+          {
+            "left": "интере́сно",
+            "right": "thú vị"
+          },
+          {
+            "left": "ску́чно",
+            "right": "chán"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t07",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["бы́ли", "би́ли"],
+        "play": 0,
+        "explainPair": "бы́ли có ы [ɨ]; би́ли có и [i].",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Hôm qua trời mưa.",
+        "answers": ["Вчера́ был дождь."],
+        "traps": [
+          {
+            "answer": "Вчера́ была́ дождь.",
+            "explain": "дождь giống đực → был."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["была́", "вы́ставка", "ле́том"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-10.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "мы → бы́ли.",
+        "sentence": "Мы был в кафе́.",
+        "errorIndex": 1,
+        "corrections": ["бы́ли"],
+        "translation": "Chúng tôi đã ở quán cà phê.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

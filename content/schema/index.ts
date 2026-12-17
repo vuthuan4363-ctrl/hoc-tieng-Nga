@@ -631,6 +631,61 @@ export type PlacementItem = Omit<
 };
 
 /* ------------------------------------------------------------------ */
+/* content/exam/<level>.json — bài thi thử cuối cấp theo định dạng ТРКИ  */
+/* ------------------------------------------------------------------ */
+
+/** Các phần thi theo thứ tự cố định của ТРКИ. */
+export const EXAM_SECTIONS = ['lexgram', 'reading', 'listening', 'writing', 'speaking'] as const;
+export type ExamSectionId = (typeof EXAM_SECTIONS)[number];
+
+/** Một nhiệm vụ nói (tự chấm): tình huống, câu trả lời mẫu có audio, tiêu chí tự chấm. */
+export const examSpeakingTaskSchema = z
+  .object({
+    id,
+    /** Yêu cầu bằng tiếng Việt. */
+    prompt: vi,
+    /** Câu hỏi của giám khảo (đọc bằng audio) — tuỳ chọn. */
+    question: audioTextSchema.optional(),
+    /** Câu trả lời mẫu. */
+    sample: z.array(audioTextSchema.extend({ vi })).min(1),
+    criteria: z.array(z.string().min(1)).min(2),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type ExamSpeakingTask = z.infer<typeof examSpeakingTaskSchema>;
+
+export const examSectionSchema = z
+  .object({
+    id: z.enum(EXAM_SECTIONS),
+    title: z.string().min(1),
+    /** Thời gian gợi ý (phút) — chỉ để tham khảo, app không đếm ngược. */
+    minutes: z.number().int().min(5).max(120),
+    intro: z.string().min(1),
+    /** Bài tập chấm tự động (hoặc bài viết tự chấm). Phần nói dùng `speaking`. */
+    exercises: z.array(exerciseSchema).default([]),
+    speaking: z.array(examSpeakingTaskSchema).default([]),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type ExamSection = z.infer<typeof examSectionSchema>;
+
+export const examFileSchema = z
+  .object({
+    $schema: z.string().optional(),
+    id,
+    level: levelSchema,
+    titleRu: ru,
+    titleVi: vi,
+    description: z.string().min(1),
+    /** Ngưỡng đạt cho MỖI phần (phần trăm). */
+    passPercent: z.number().int().min(50).max(100),
+    sections: z.array(examSectionSchema).length(EXAM_SECTIONS.length),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type ExamFile = z.infer<typeof examFileSchema>;
+
+/* ------------------------------------------------------------------ */
 /* Dữ liệu đã biên dịch (public/data) — dùng ở runtime                 */
 /* ------------------------------------------------------------------ */
 
@@ -652,6 +707,8 @@ export interface CatalogLevel {
   exam: string;
   canDo: string;
   vocabTarget: number;
+  /** Cấp có bài thi thử (public/data/<level>/exam.json). */
+  mockExam?: boolean;
   /** Số Unit dự kiến của cấp (0 = chưa lên danh sách). Ít Unit hơn số này = nội dung đang bổ sung. */
   unitsPlanned: number;
   units: CatalogUnit[];

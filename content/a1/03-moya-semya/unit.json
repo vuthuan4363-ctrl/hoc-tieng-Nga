@@ -1,0 +1,1747 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-03",
+  "level": "a1",
+  "order": 3,
+  "titleRu": "Моя́ семья́",
+  "titleVi": "Gia đình tôi · Tính từ",
+  "minutes": 50,
+  "topics": ["gia đình", "tính cách", "tính từ"],
+  "goals": [
+    "Gọi tên các thành viên trong gia đình.",
+    "Dùng tính từ đúng giống và số: но́вый, но́вая, но́вое, но́вые.",
+    "Hỏi «Како́й?» và mô tả người, đồ vật.",
+    "Phân biệt «Э́то но́вая кни́га» và «Э́та кни́га но́вая».",
+    "Giới thiệu gia đình mình bằng 5–6 câu."
+  ],
+  "vocab": [
+    {
+      "id": "otets",
+      "ru": "оте́ц",
+      "ipa": "ɐˈtʲets",
+      "vi": ["bố, cha"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "отца́",
+        "nomPl": "отцы́"
+      },
+      "note": "Khi đổi dạng, -е- biến mất: отца́, отцы́. Trong gia đình thường gọi là па́па.",
+      "examples": [
+        {
+          "ru": "Мой оте́ц — инжене́р.",
+          "vi": "Bố tôi là kỹ sư."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "muzh",
+      "ru": "муж",
+      "ipa": "muʂ",
+      "vi": ["chồng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "му́жа",
+        "nomPl": "мужья́"
+      },
+      "note": "Số nhiều đặc biệt: мужья́.",
+      "examples": [
+        {
+          "ru": "Её муж — врач.",
+          "vi": "Chồng cô ấy là bác sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhena",
+      "ru": "жена́",
+      "ipa": "ʐɨˈna",
+      "vi": ["vợ"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "жены́",
+        "nomPl": "жёны"
+      },
+      "note": "Số nhiều có ё: жёны.",
+      "examples": [
+        {
+          "ru": "Э́то его́ жена́.",
+          "vi": "Đây là vợ anh ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dedushka",
+      "ru": "де́душка",
+      "ipa": "ˈdʲedʊʂkə",
+      "vi": ["ông"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "де́душки",
+        "nomPl": "де́душки"
+      },
+      "note": "Tận cùng -а nhưng là giống đực vì chỉ nam giới: мой де́душка.",
+      "viNote": "Tính từ đi kèm cũng ở giống đực: «мой ста́рый де́душка», không phải «ста́рая».",
+      "examples": [
+        {
+          "ru": "Мой де́душка о́чень до́брый.",
+          "vi": "Ông tôi rất hiền."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "roditeli",
+      "ru": "роди́тели",
+      "ipa": "rɐˈdʲitʲɪlʲɪ",
+      "vi": ["bố mẹ"],
+      "pos": "noun",
+      "gender": "pl",
+      "note": "Thường dùng ở số nhiều.",
+      "examples": [
+        {
+          "ru": "Мои́ роди́тели — врачи́.",
+          "vi": "Bố mẹ tôi là bác sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "brat",
+      "ru": "брат",
+      "ipa": "brat",
+      "vi": ["anh trai", "em trai"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бра́та",
+        "nomPl": "бра́тья"
+      },
+      "examples": [
+        {
+          "ru": "Мой брат ещё ма́ленький.",
+          "vi": "Em trai tôi còn nhỏ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "deti",
+      "ru": "де́ти",
+      "ipa": "ˈdʲetʲɪ",
+      "vi": ["trẻ con, con cái"],
+      "pos": "noun",
+      "gender": "pl",
+      "animate": true,
+      "note": "Chỉ dùng ở số nhiều trong bài này.",
+      "examples": [
+        {
+          "ru": "Их де́ти уже́ больши́е.",
+          "vi": "Con của họ đã lớn rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kakoj",
+      "ru": "како́й",
+      "ipa": "kɐˈkoj",
+      "vi": ["như thế nào, nào (hỏi tính chất)"],
+      "pos": "pron",
+      "forms": {
+        "fem": "кака́я",
+        "neut": "како́е",
+        "plural": "каки́е"
+      },
+      "note": "Hoà hợp với danh từ như tính từ: како́й дом? кака́я семья́? Trong câu cảm thán: «Кака́я краси́вая фотогра́фия!»",
+      "examples": [
+        {
+          "ru": "Кака́я у вас семья́? — Больша́я.",
+          "vi": "Gia đình bạn thế nào? — Đông người."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "etot",
+      "ru": "э́тот",
+      "ipa": "ˈɛtət",
+      "vi": ["này"],
+      "pos": "pron",
+      "note": "э́тот дом, э́та кни́га, э́то окно́, э́ти кни́ги.",
+      "examples": [
+        {
+          "ru": "Э́тот дом но́вый.",
+          "vi": "Ngôi nhà này mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "forms": {
+        "fem": "э́та",
+        "neut": "э́то",
+        "plural": "э́ти"
+      }
+    },
+    {
+      "id": "bolshoj",
+      "ru": "большо́й",
+      "ipa": "bɐlʲˈʂoj",
+      "vi": ["to, lớn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "больша́я",
+        "neut": "большо́е",
+        "plural": "больши́е"
+      },
+      "examples": [
+        {
+          "ru": "Моя́ семья́ больша́я.",
+          "vi": "Gia đình tôi đông người."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "malenkij",
+      "ru": "ма́ленький",
+      "ipa": "ˈmalʲɪnʲkʲɪj",
+      "vi": ["nhỏ, bé"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ма́ленькая",
+        "neut": "ма́ленькое",
+        "plural": "ма́ленькие"
+      },
+      "examples": [
+        {
+          "ru": "Э́то ма́ленькая кварти́ра.",
+          "vi": "Đây là căn hộ nhỏ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "novyj",
+      "ru": "но́вый",
+      "ipa": "ˈnovɨj",
+      "vi": ["mới"],
+      "pos": "adj",
+      "forms": {
+        "fem": "но́вая",
+        "neut": "но́вое",
+        "plural": "но́вые"
+      },
+      "examples": [
+        {
+          "ru": "Э́то мой но́вый телефо́н.",
+          "vi": "Đây là điện thoại mới của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "staryj",
+      "ru": "ста́рый",
+      "ipa": "ˈstarɨj",
+      "vi": ["cũ", "già"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ста́рая",
+        "neut": "ста́рое",
+        "plural": "ста́рые"
+      },
+      "examples": [
+        {
+          "ru": "Наш дом ста́рый.",
+          "vi": "Nhà chúng tôi cũ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "horoshij",
+      "ru": "хоро́ший",
+      "ipa": "xɐˈroʂɨj",
+      "vi": ["tốt, hay"],
+      "pos": "adj",
+      "forms": {
+        "fem": "хоро́шая",
+        "neut": "хоро́шее",
+        "plural": "хоро́шие"
+      },
+      "examples": [
+        {
+          "ru": "Э́то хоро́шая кни́га.",
+          "vi": "Đây là một cuốn sách hay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plohoj",
+      "ru": "плохо́й",
+      "ipa": "plɐˈxoj",
+      "vi": ["xấu, tồi, kém"],
+      "pos": "adj",
+      "forms": {
+        "fem": "плоха́я",
+        "neut": "плохо́е",
+        "plural": "плохи́е"
+      },
+      "examples": [
+        {
+          "ru": "Пого́да сего́дня плоха́я.",
+          "vi": "Hôm nay thời tiết xấu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "molodoj",
+      "ru": "молодо́й",
+      "ipa": "məlɐˈdoj",
+      "vi": ["trẻ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "молода́я",
+        "neut": "молодо́е",
+        "plural": "молоды́е"
+      },
+      "note": "Trái nghĩa với ста́рый (già). Còn ста́рый với đồ vật thì trái nghĩa với но́вый.",
+      "examples": [
+        {
+          "ru": "Моя́ ма́ма ещё молода́я.",
+          "vi": "Mẹ tôi còn trẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "krasivyj",
+      "ru": "краси́вый",
+      "ipa": "krɐˈsʲivɨj",
+      "vi": ["đẹp"],
+      "pos": "adj",
+      "forms": {
+        "fem": "краси́вая",
+        "neut": "краси́вое",
+        "plural": "краси́вые"
+      },
+      "examples": [
+        {
+          "ru": "Москва́ — краси́вый го́род.",
+          "vi": "Moskva là một thành phố đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "umnyj",
+      "ru": "у́мный",
+      "ipa": "ˈumnɨj",
+      "vi": ["thông minh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "у́мная",
+        "neut": "у́мное",
+        "plural": "у́мные"
+      },
+      "examples": [
+        {
+          "ru": "Твоя́ сестра́ о́чень у́мная.",
+          "vi": "Chị gái bạn rất thông minh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vesyolyj",
+      "ru": "весёлый",
+      "ipa": "vʲɪˈsʲolɨj",
+      "vi": ["vui vẻ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "весёлая",
+        "neut": "весёлое",
+        "plural": "весёлые"
+      },
+      "viNote": "Viết ё và đọc [o]: весёлый, không đọc «ve-xe-lưi».",
+      "examples": [
+        {
+          "ru": "Мой брат весёлый.",
+          "vi": "Anh tôi vui tính."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dobryj",
+      "ru": "до́брый",
+      "ipa": "ˈdobrɨj",
+      "vi": ["tốt bụng, hiền"],
+      "pos": "adj",
+      "forms": {
+        "fem": "до́брая",
+        "neut": "до́брое",
+        "plural": "до́брые"
+      },
+      "examples": [
+        {
+          "ru": "Ба́бушка о́чень до́брая.",
+          "vi": "Bà rất hiền."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "druzhnyj",
+      "ru": "дру́жный",
+      "ipa": "ˈdruʐnɨj",
+      "vi": ["hoà thuận, gắn bó"],
+      "pos": "adj",
+      "forms": {
+        "fem": "дру́жная",
+        "neut": "дру́жное",
+        "plural": "дру́жные"
+      },
+      "note": "Hay đi với семья́: дру́жная семья́ — gia đình hoà thuận.",
+      "examples": [
+        {
+          "ru": "У нас дру́жная семья́.",
+          "vi": "Nhà chúng tôi hoà thuận."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "russkij",
+      "ru": "ру́сский",
+      "ipa": "ˈruskʲɪj",
+      "vi": ["thuộc về Nga; người Nga"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ру́сская",
+        "neut": "ру́сское",
+        "plural": "ру́сские"
+      },
+      "note": "Sau к viết -ий, -ие (quy tắc 7 chữ): ру́сский, ру́сские. Không viết hoa như tiếng Việt «Nga».",
+      "examples": [
+        {
+          "ru": "Э́то ру́сская кни́га.",
+          "vi": "Đây là sách tiếng Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyetnamskij",
+      "ru": "вьетна́мский",
+      "ipa": "vʲjɪtˈnamskʲɪj",
+      "vi": ["thuộc về Việt Nam"],
+      "pos": "adj",
+      "forms": {
+        "fem": "вьетна́мская",
+        "neut": "вьетна́мское",
+        "plural": "вьетна́мские"
+      },
+      "note": "Viết thường: вьетна́мский чай.",
+      "examples": [
+        {
+          "ru": "Э́то вьетна́мский чай.",
+          "vi": "Đây là trà Việt Nam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ảnh gia đình",
+    "situation": "Masha nhìn thấy ảnh gia đình trên bàn của Minh và hỏi về từng người.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng phòng người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, э́то твоя́ семья́?",
+        "vi": "Minh ơi, đây là gia đình cậu à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, э́то моя́ семья́. Она́ больша́я и дру́жная.",
+        "vi": "Ừ, đây là gia đình mình. Nhà mình đông người và hoà thuận lắm."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А кто э́то?",
+        "vi": "Còn đây là ai?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Э́то мой де́душка и моя́ ба́бушка. Они́ ста́рые, но весёлые.",
+        "vi": "Đây là ông và bà mình. Ông bà đã già nhưng vui tính lắm."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А э́то твой оте́ц?",
+        "vi": "Còn đây là bố cậu à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да. Он инжене́р. А э́то моя́ ма́ма. Она́ врач. Она́ о́чень до́брая.",
+        "vi": "Ừ. Bố mình là kỹ sư. Còn đây là mẹ mình. Mẹ là bác sĩ. Mẹ hiền lắm."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А кто э́та де́вочка?",
+        "vi": "Thế cô bé này là ai?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Э́то моя́ сестра́ Лан. Она́ ещё ма́ленькая, но о́чень у́мная.",
+        "vi": "Đây là em gái mình, Lan. Em còn nhỏ nhưng rất thông minh."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Кака́я краси́вая фотогра́фия!",
+        "vi": "Ảnh đẹp quá!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Tính từ hoà hợp với danh từ (cách 1)",
+      "id": "a1-03.g.adj-agreement",
+      "summary": "Tính từ tiếng Nga đứng trước danh từ và đổi đuôi theo giống, số của danh từ: но́вый дом, но́вая кни́га, но́вое окно́, но́вые кни́ги.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Các kiểu đuôi tính từ: (1) thường, (2) nhấn ở đuôi, (3) sau к г х, (4) sau ж ш щ ч",
+          "head": ["", "đực", "cái", "trung", "nhiều"],
+          "rows": [
+            ["(1)", "но́вый", "но́вая", "но́вое", "но́вые"],
+            ["(2)", "молодо́й", "молода́я", "молодо́е", "молоды́е"],
+            ["(3)", "ру́сский", "ру́сская", "ру́сское", "ру́сские"],
+            ["(4)", "хоро́ший", "хоро́шая", "хоро́шее", "хоро́шие"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Mẹo nhớ",
+          "text": "Đuôi tính từ «bắt vần» với đại từ: он — но́вый, она́ — но́вая, оно́ — но́вое, они́ — но́вые. Câu hỏi како́й/кака́я/како́е/каки́е cũng đổi giống hệt."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Giống theo người, không theo chữ",
+          "text": "де́душка, па́па, дя́дя tận cùng -а nhưng là nam → tính từ giống đực: мой до́брый де́душка."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Э́то но́вый телефо́н.",
+              "vi": "Đây là điện thoại mới."
+            },
+            {
+              "ru": "Э́то но́вая маши́на.",
+              "vi": "Đây là xe ô tô mới."
+            },
+            {
+              "ru": "Э́то но́вое окно́.",
+              "vi": "Đây là cửa sổ mới."
+            },
+            {
+              "ru": "Э́то но́вые кни́ги.",
+              "vi": "Đây là những cuốn sách mới."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «nhà mới», «xe mới» — tính từ đứng SAU và không đổi. Tiếng Nga: но́вый дом, но́вая маши́на — tính từ đứng TRƯỚC và đổi đuôi theo danh từ.",
+        "Lỗi hay gặp: học thuộc một dạng (но́вый) rồi dùng cho mọi danh từ. Hãy luôn hỏi: danh từ này là он, она́, оно́ hay они́?"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "«Э́то но́вая кни́га» hay «Э́та кни́га но́вая»?",
+      "id": "a1-03.g.eto-etot",
+      "summary": "э́то (không đổi) nghĩa là «đây là». э́тот/э́та/э́то/э́ти nghĩa là «… này» và đổi theo danh từ. Vị trí của tính từ đổi nghĩa của câu.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai kiểu câu",
+          "head": ["Câu tiếng Nga", "Nghĩa", "Ghi chú"],
+          "rows": [
+            ["Э́то но́вая кни́га.", "Đây là một cuốn sách mới.", "э́то không đổi"],
+            ["Э́та кни́га но́вая.", "Cuốn sách này mới.", "э́та hoà hợp với кни́га"],
+            ["Э́тот дом большо́й.", "Ngôi nhà này to.", "э́тот — giống đực"],
+            ["Э́ти де́ти весёлые.", "Những đứa trẻ này vui vẻ.", "э́ти — số nhiều"]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Tính từ làm vị ngữ",
+          "steps": [
+            "Chủ ngữ: Дом",
+            "(không có «là»)",
+            "Tính từ: большо́й",
+            "→ Дом большо́й. = Ngôi nhà to."
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Dạng của э́тот",
+          "text": "э́тот (đực) — э́та (cái) — э́то (trung) — э́ти (số nhiều). Dạng trung э́то trùng với «э́то = đây là», nên phải nhìn cả câu: «Э́то окно́ большо́е» = Cửa sổ này to."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «này» đứng sau danh từ: «cuốn sách này». Tiếng Nga э́та đứng trước: э́та кни́га.",
+        "Tiếng Việt nói «Ngôi nhà này to» không cần «là» — tiếng Nga cũng vậy: «Э́тот дом большо́й». Đừng thêm есть."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Đuôi tính từ không trọng âm",
+    "id": "a1-03.pr.adj-endings",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi trọng âm rơi vào gốc từ (но́вый), các đuôi -ая và -ое đều bị giảm và nghe gần giống nhau: но́вая [ˈnovəjə], но́вое [ˈnovəjə]. Khi trọng âm ở đuôi (молодо́й), đuôi nghe rõ: молода́я, молодо́е."
+      },
+      {
+        "kind": "table",
+        "caption": "So sánh",
+        "head": ["Không nhấn đuôi", "Nhấn đuôi"],
+        "rows": [
+          ["но́вая — но́вое", "молода́я — молодо́е"],
+          ["ста́рая — ста́рое", "больша́я — большо́е"],
+          ["до́брая — до́брое", "плоха́я — плохо́е"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đọc theo chữ là sai",
+        "text": "Người Việt hay đọc rõ từng chữ «nô-vai-a». Hãy đọc nhẹ, nhanh phần đuôi: [ˈnovəjə]. Khi viết vẫn phải viết đúng -ая hay -ое theo giống."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "но́вая кни́га — но́вое окно́",
+        "vi": "cuốn sách mới — cửa sổ mới"
+      },
+      {
+        "ru": "молода́я ма́ма — ста́рая ма́ма",
+        "vi": "người mẹ trẻ — người mẹ già"
+      },
+      {
+        "ru": "больша́я семья́ — большо́е окно́",
+        "vi": "gia đình đông người — cửa sổ lớn"
+      },
+      {
+        "ru": "Кака́я краси́вая фотогра́фия!",
+        "vi": "Ảnh đẹp quá!"
+      }
+    ],
+    "exercises": ["a1-03.p09", "a1-03.p10", "a1-03.p11"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-03.p01",
+      "type": "match",
+      "instruction": "Nối thành viên gia đình với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "оте́ц",
+          "right": "bố"
+        },
+        {
+          "left": "мать",
+          "right": "mẹ"
+        },
+        {
+          "left": "муж",
+          "right": "chồng"
+        },
+        {
+          "left": "жена́",
+          "right": "vợ"
+        },
+        {
+          "left": "де́душка",
+          "right": "ông"
+        },
+        {
+          "left": "ба́бушка",
+          "right": "bà"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p02",
+      "type": "match",
+      "instruction": "Nối các tính từ trái nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "большо́й",
+          "right": "ма́ленький"
+        },
+        {
+          "left": "молодо́й",
+          "right": "ста́рый"
+        },
+        {
+          "left": "хоро́ший",
+          "right": "плохо́й"
+        },
+        {
+          "left": "у́мный",
+          "right": "thông minh"
+        },
+        {
+          "left": "дру́жный",
+          "right": "hoà thuận"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng của tính từ.",
+      "skill": "grammar",
+      "grammarPoint": "a1-03.g.adj-agreement",
+      "difficulty": 1,
+      "prompt": "Э́то … маши́на.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "но́вая",
+          "correct": true,
+          "explain": "маши́на giống cái → đuôi -ая."
+        },
+        {
+          "text": "но́вый",
+          "correct": false,
+          "explain": "но́вый dùng cho giống đực (дом, телефо́н)."
+        },
+        {
+          "text": "но́вое",
+          "correct": false,
+          "explain": "но́вое dùng cho giống trung (окно́, письмо́)."
+        },
+        {
+          "text": "но́вые",
+          "correct": false,
+          "explain": "но́вые dùng cho số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng của tính từ.",
+      "skill": "grammar",
+      "grammarPoint": "a1-03.g.adj-agreement",
+      "difficulty": 2,
+      "prompt": "Мой де́душка о́чень …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "до́брый",
+          "correct": true,
+          "explain": "де́душка là nam → giống đực, dù tận cùng -а."
+        },
+        {
+          "text": "до́брая",
+          "correct": false,
+          "explain": "Đuôi -а của де́душка không làm nó thành giống cái."
+        },
+        {
+          "text": "до́брое",
+          "correct": false,
+          "explain": "до́брое là giống trung."
+        },
+        {
+          "text": "до́брые",
+          "correct": false,
+          "explain": "Chỉ có một người ông."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-03.g.adj-agreement",
+      "difficulty": 1,
+      "text": "Моя́ семья́ [[0]], а наш дом [[1]].",
+      "translation": "Gia đình tôi đông người, còn nhà chúng tôi thì nhỏ.",
+      "gaps": [
+        {
+          "answers": ["больша́я"],
+          "options": ["большо́й", "больша́я", "большо́е", "больши́е"],
+          "traps": [
+            {
+              "answer": "большо́й",
+              "explain": "семья́ giống cái → больша́я."
+            },
+            {
+              "answer": "большо́е",
+              "explain": "большо́е cho giống trung."
+            },
+            {
+              "answer": "больши́е",
+              "explain": "больши́е cho số nhiều."
+            }
+          ]
+        },
+        {
+          "answers": ["ма́ленький"],
+          "options": ["ма́ленький", "ма́ленькая", "ма́ленькое", "ма́ленькие"],
+          "traps": [
+            {
+              "answer": "ма́ленькая",
+              "explain": "дом giống đực → ма́ленький."
+            },
+            {
+              "answer": "ма́ленькое",
+              "explain": "Cho giống trung."
+            },
+            {
+              "answer": "ма́ленькие",
+              "explain": "Cho số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng tính từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-03.g.adj-agreement",
+      "difficulty": 2,
+      "text": "Э́то [[0]] окно́, а э́то [[1]] кни́ги.",
+      "translation": "Đây là cửa sổ cũ, còn đây là những cuốn sách hay.",
+      "gaps": [
+        {
+          "base": "ста́рый",
+          "form": "giống trung",
+          "answers": ["ста́рое"],
+          "traps": [
+            {
+              "answer": "ста́рый",
+              "explain": "окно́ giống trung → ста́рое."
+            },
+            {
+              "answer": "ста́рая",
+              "explain": "ста́рая là giống cái."
+            }
+          ]
+        },
+        {
+          "base": "хоро́ший",
+          "form": "số nhiều",
+          "answers": ["хоро́шие"],
+          "traps": [
+            {
+              "answer": "хоро́шые",
+              "explain": "Sau ш không viết ы → хоро́шие."
+            },
+            {
+              "answer": "хоро́шая",
+              "explain": "кни́ги là số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng tính từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-03.g.adj-agreement",
+      "difficulty": 3,
+      "text": "Э́то [[0]] студе́нтка, а э́то [[1]] студе́нты.",
+      "translation": "Đây là nữ sinh viên Nga, còn đây là các sinh viên Việt Nam.",
+      "gaps": [
+        {
+          "base": "ру́сский",
+          "form": "giống cái",
+          "answers": ["ру́сская"],
+          "traps": [
+            {
+              "answer": "ру́сский",
+              "explain": "студе́нтка giống cái → ру́сская."
+            }
+          ]
+        },
+        {
+          "base": "вьетна́мский",
+          "form": "số nhiều",
+          "answers": ["вьетна́мские"],
+          "traps": [
+            {
+              "answer": "вьетна́мскые",
+              "explain": "Sau к không viết ы → вьетна́мские."
+            },
+            {
+              "answer": "вьетна́мский",
+              "explain": "студе́нты là số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p08",
+      "type": "gap",
+      "instruction": "Chọn từ hỏi đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-03.g.adj-agreement",
+      "difficulty": 1,
+      "text": "[[0]] э́та кни́га? — Хоро́шая.",
+      "translation": "Cuốn sách này thế nào? — Hay.",
+      "gaps": [
+        {
+          "answers": ["Кака́я"],
+          "options": ["Како́й", "Кака́я", "Како́е", "Каки́е"],
+          "traps": [
+            {
+              "answer": "Како́й",
+              "explain": "кни́га giống cái → кака́я."
+            },
+            {
+              "answer": "Како́е",
+              "explain": "Cho giống trung."
+            },
+            {
+              "answer": "Каки́е",
+              "explain": "Cho số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p09",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "молода́я"
+      },
+      "prompt": "Bạn nghe dạng nào?",
+      "options": [
+        {
+          "text": "молода́я",
+          "correct": true,
+          "explain": "Trọng âm ở đuôi nên nghe rõ [-ajə]."
+        },
+        {
+          "text": "молодо́е",
+          "correct": false,
+          "explain": "молодо́е nhấn ở -о́-, nghe [-ojə]."
+        },
+        {
+          "text": "молодо́й",
+          "correct": false,
+          "explain": "молодо́й kết thúc bằng [-oj]."
+        },
+        {
+          "text": "молоды́е",
+          "correct": false,
+          "explain": "молоды́е có [ɨ] được nhấn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p10",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Chú ý: весёлые luôn nhấn ở ё.",
+      "words": ["но́вая", "молода́я", "больша́я", "ста́рое", "плохо́е", "весёлые"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Э́та кни́га но́вая."
+      },
+      "prompt": "Câu bạn nghe có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Cuốn sách này mới.",
+          "correct": true,
+          "explain": "э́та + danh từ + tính từ → «… này mới»."
+        },
+        {
+          "text": "Đây là một cuốn sách mới.",
+          "correct": false,
+          "explain": "Nghĩa này là «Э́то но́вая кни́га»."
+        },
+        {
+          "text": "Đây là những cuốn sách mới.",
+          "correct": false,
+          "explain": "Số nhiều sẽ là «Э́то но́вые кни́ги»."
+        },
+        {
+          "text": "Cuốn sách này cũ.",
+          "correct": false,
+          "explain": "Cũ là ста́рая."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p12",
+      "type": "transform",
+      "instruction": "Biến đổi câu theo yêu cầu.",
+      "skill": "grammar",
+      "grammarPoint": "a1-03.g.eto-etot",
+      "difficulty": 2,
+      "source": "Э́то но́вая кни́га.",
+      "task": "Đổi thành «Cuốn sách này mới».",
+      "answers": ["Э́та кни́га но́вая."],
+      "traps": [
+        {
+          "answer": "Э́то кни́га но́вая.",
+          "explain": "«này» đi với danh từ giống cái là э́та."
+        },
+        {
+          "answer": "Э́тот кни́га но́вая.",
+          "explain": "э́тот cho giống đực."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu theo yêu cầu.",
+      "skill": "grammar",
+      "grammarPoint": "a1-03.g.eto-etot",
+      "difficulty": 3,
+      "source": "Э́то большо́й дом.",
+      "task": "Đổi thành «Ngôi nhà này to».",
+      "answers": ["Э́тот дом большо́й."],
+      "traps": [
+        {
+          "answer": "Э́то дом большо́й.",
+          "explain": "дом giống đực → э́тот."
+        },
+        {
+          "answer": "Э́та дом больша́я.",
+          "explain": "дом giống đực: э́тот … большо́й."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Gia đình tôi hoà thuận.",
+      "answers": ["Моя́ семья́ дру́жная.", "У нас дру́жная семья́."],
+      "traps": [
+        {
+          "answer": "Моя́ семья́ дру́жный.",
+          "explain": "семья́ giống cái → дру́жная."
+        },
+        {
+          "answer": "Мой семья́ дру́жная.",
+          "explain": "семья́ giống cái → моя́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Bố mẹ tôi còn trẻ.",
+      "answers": ["Мои́ роди́тели ещё молоды́е."],
+      "traps": [
+        {
+          "answer": "Мои́ роди́тели ещё молодо́й.",
+          "explain": "роди́тели số nhiều → молоды́е."
+        },
+        {
+          "answer": "Мой роди́тели ещё молоды́е.",
+          "explain": "роди́тели số nhiều → мои́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p16",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Э́то мой ста́рый де́душка.",
+      "alternatives": [],
+      "translation": "Đây là ông tôi, ông đã già.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "жена́ giống cái → краси́вая.",
+      "sentence": "Его́ жена́ о́чень краси́вый.",
+      "errorIndex": 3,
+      "corrections": ["краси́вая"],
+      "translation": "Vợ anh ấy rất đẹp.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 3,
+      "explain": "де́ти là số nhiều → весёлые.",
+      "sentence": "Э́ти де́ти о́чень весёлая.",
+      "errorIndex": 3,
+      "corrections": ["весёлые"],
+      "translation": "Những đứa trẻ này rất vui vẻ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p19",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то семья́ Ива́на. Оте́ц — врач, он о́чень до́брый. Мать — журнали́ст. Она́ молода́я и краси́вая. Их де́ти ещё ма́ленькие. Э́то дру́жная семья́.",
+      "translation": "Đây là gia đình của Ivan. Người bố là bác sĩ, ông rất tốt bụng. Người mẹ là nhà báo. Bà còn trẻ và xinh đẹp. Con của họ còn nhỏ. Đây là một gia đình hoà thuận.",
+      "statements": [
+        {
+          "text": "Người bố là bác sĩ.",
+          "answer": "true",
+          "explain": "Оте́ц — врач."
+        },
+        {
+          "text": "Con của họ đã lớn.",
+          "answer": "false",
+          "explain": "Де́ти ещё ма́ленькие — còn nhỏ."
+        },
+        {
+          "text": "Gia đình sống ở Moskva.",
+          "answer": "ni",
+          "explain": "Văn bản không nói họ sống ở đâu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p20",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Кто э́то?", "Э́то мой брат.", "Како́й он?", "Он весёлый и у́мный."],
+      "translation": [
+        "Đây là ai?",
+        "Đây là anh tôi.",
+        "Anh ấy thế nào?",
+        "Anh ấy vui tính và thông minh."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: gia đình Ira",
+    "intro": "Ira giới thiệu gia đình mình.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. Моя́ семья́ ма́ленькая. Мой оте́ц — инжене́р. Он весёлый. Моя́ мать — учи́тель. Она́ о́чень до́брая. А э́то мой брат. Он ещё ма́ленький.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Tôi tên là Ira. Gia đình tôi ít người. Bố tôi là kỹ sư. Bố vui tính. Mẹ tôi là giáo viên. Mẹ rất hiền. Còn đây là em trai tôi. Em còn nhỏ.",
+    "exercises": [
+      {
+        "id": "a1-03.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Моя́ семья́ ма́ленькая. Мой оте́ц — инжене́р. Он весёлый. Моя́ мать — учи́тель. Она́ о́чень до́брая. А э́то мой брат. Он ещё ма́ленький."
+        },
+        "prompt": "Gia đình Ira thế nào?",
+        "options": [
+          {
+            "text": "Ít người",
+            "correct": true,
+            "explain": "Моя́ семья́ ма́ленькая."
+          },
+          {
+            "text": "Rất đông người",
+            "correct": false,
+            "explain": "Ira nói «ма́ленькая»."
+          },
+          {
+            "text": "Rất giàu",
+            "correct": false,
+            "explain": "Bài nghe không nói về điều này."
+          },
+          {
+            "text": "Sống ở Việt Nam",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Моя́ семья́ ма́ленькая. Мой оте́ц — инжене́р. Он весёлый. Моя́ мать — учи́тель. Она́ о́чень до́брая. А э́то мой брат. Он ещё ма́ленький."
+        },
+        "prompt": "Mẹ của Ira làm nghề gì?",
+        "options": [
+          {
+            "text": "Giáo viên",
+            "correct": true,
+            "explain": "Моя́ мать — учи́тель."
+          },
+          {
+            "text": "Kỹ sư",
+            "correct": false,
+            "explain": "Kỹ sư là bố."
+          },
+          {
+            "text": "Bác sĩ",
+            "correct": false,
+            "explain": "Bài nghe không nhắc tới bác sĩ."
+          },
+          {
+            "text": "Nhà báo",
+            "correct": false,
+            "explain": "Bài nghe không nhắc tới nhà báo."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "до́брая — giống cái vì nói về mẹ (она́).",
+        "audio": {
+          "ru": "Она́ о́чень до́брая."
+        },
+        "answers": ["Она́ о́чень до́брая."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: giới thiệu gia đình",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý đọc nhẹ phần đuôi tính từ không nhấn.",
+    "lines": [
+      {
+        "ru": "Э́то моя́ семья́. Она́ больша́я и дру́жная.",
+        "vi": "Đây là gia đình tôi. Gia đình tôi đông người và hoà thuận."
+      },
+      {
+        "ru": "Мой оте́ц — инжене́р. Он весёлый.",
+        "vi": "Bố tôi là kỹ sư. Bố vui tính."
+      },
+      {
+        "ru": "Моя́ ма́ма — врач. Она́ до́брая.",
+        "vi": "Mẹ tôi là bác sĩ. Mẹ hiền."
+      },
+      {
+        "ru": "Мой брат ещё ма́ленький.",
+        "vi": "Em trai tôi còn nhỏ."
+      },
+      {
+        "ru": "Кака́я краси́вая фотогра́фия!",
+        "vi": "Ảnh đẹp quá!"
+      }
+    ],
+    "tasks": [
+      "Lấy một tấm ảnh gia đình, giới thiệu từng người bằng 2 câu: nghề nghiệp và tính cách.",
+      "Ghi âm «но́вая — но́вое» và «молода́я — молодо́е», nghe lại: cặp nào nghe khác nhau rõ hơn?",
+      "Hỏi bạn học: «Кака́я у тебя́ семья́?» và trả lời bằng 2–3 tính từ."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: gia đình tôi",
+    "exercises": [
+      {
+        "id": "a1-03.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu về gia đình bạn: gia đình đông hay ít người, mỗi người làm nghề gì, tính cách thế nào.",
+        "sample": "Моя́ семья́ больша́я и дру́жная. Мой оте́ц — инжене́р. Он у́мный и весёлый. Моя́ мать — врач. Она́ до́брая. Мой брат ещё ма́ленький.",
+        "sampleTranslation": "Gia đình tôi đông người và hoà thuận. Bố tôi là kỹ sư. Bố thông minh và vui tính. Mẹ tôi là bác sĩ. Mẹ hiền. Em trai tôi còn nhỏ.",
+        "criteria": [
+          "Tính từ hoà hợp với danh từ (giống, số).",
+          "Dùng мой/моя́/мои́ đúng.",
+          "де́душка, па́па đi với tính từ giống đực.",
+          "Không thêm «là» trong câu «Он весёлый»."
+        ],
+        "minWords": 20,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Ông bà tôi đã già nhưng vui tính.",
+        "answers": [
+          "Мои́ де́душка и ба́бушка ста́рые, но весёлые.",
+          "Мой де́душка и моя́ ба́бушка ста́рые, но весёлые."
+        ],
+        "traps": [
+          {
+            "answer": "Мои́ де́душка и ба́бушка ста́рый, но весёлый.",
+            "explain": "Hai người → tính từ số nhiều: ста́рые, весёлые."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: gia đình Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nhiều gia đình Nga ở thành phố có một hoặc hai con. Ông bà (ба́бушка и де́душка) thường giúp con cái trông cháu; trong văn hoá Nga hình ảnh người bà chăm cháu rất quen thuộc."
+      },
+      {
+        "kind": "p",
+        "text": "Trẻ em Nga gọi bạn của bố mẹ là тётя (cô, dì) và дя́дя (chú, bác) kèm tên: тётя О́льга, дя́дя Серге́й — giống cách người Việt gọi «cô», «chú»."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Khác với tiếng Việt",
+        "text": "Tiếng Việt phân biệt anh/em, chị/em theo tuổi. Tiếng Nga chỉ có брат (anh hoặc em trai) và сестра́ (chị hoặc em gái). Vì vậy «Э́то мой брат» có thể là anh hoặc em — xem ngữ cảnh để dịch cho đúng."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "он", "она́", "оно́", "они́"],
+      "rows": [
+        ["tính từ", "но́вый", "но́вая", "но́вое", "но́вые"],
+        ["nhấn đuôi", "молодо́й", "молода́я", "молодо́е", "молоды́е"],
+        ["hỏi", "како́й", "кака́я", "како́е", "каки́е"],
+        ["«… này»", "э́тот", "э́та", "э́то", "э́ти"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-03.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Э́то … окно́.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "большо́е",
+            "correct": true,
+            "explain": "окно́ giống trung."
+          },
+          {
+            "text": "большо́й",
+            "correct": false,
+            "explain": "Cho giống đực."
+          },
+          {
+            "text": "больша́я",
+            "correct": false,
+            "explain": "Cho giống cái."
+          },
+          {
+            "text": "больши́е",
+            "correct": false,
+            "explain": "Cho số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мой па́па …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "весёлый",
+            "correct": true,
+            "explain": "па́па là nam → giống đực."
+          },
+          {
+            "text": "весёлая",
+            "correct": false,
+            "explain": "па́па tận cùng -а nhưng là giống đực."
+          },
+          {
+            "text": "весёлое",
+            "correct": false,
+            "explain": "Cho giống trung."
+          },
+          {
+            "text": "весёлые",
+            "correct": false,
+            "explain": "Cho số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t03",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng tính từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Э́то [[0]] де́вочка.",
+        "translation": "Đây là một cô bé thông minh.",
+        "gaps": [
+          {
+            "base": "у́мный",
+            "form": "giống cái",
+            "answers": ["у́мная"],
+            "traps": [
+              {
+                "answer": "у́мный",
+                "explain": "де́вочка giống cái."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t04",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng tính từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Э́то [[0]] кни́ги.",
+        "translation": "Đây là những cuốn sách tiếng Nga.",
+        "gaps": [
+          {
+            "base": "ру́сский",
+            "form": "số nhiều",
+            "answers": ["ру́сские"],
+            "traps": [
+              {
+                "answer": "ру́сскые",
+                "explain": "Sau к viết и."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "[[0]] дом ста́рый.",
+        "translation": "Ngôi nhà này cũ.",
+        "gaps": [
+          {
+            "answers": ["Э́тот"],
+            "options": ["Э́тот", "Э́та", "Э́то", "Э́ти"],
+            "traps": [
+              {
+                "answer": "Э́та",
+                "explain": "дом giống đực → э́тот."
+              },
+              {
+                "answer": "Э́ти",
+                "explain": "Cho số nhiều."
+              },
+              {
+                "answer": "Э́то",
+                "explain": "«Э́то дом ста́рый» không đúng; «này» với дом là э́тот."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "оте́ц",
+            "right": "bố"
+          },
+          {
+            "left": "жена́",
+            "right": "vợ"
+          },
+          {
+            "left": "молодо́й",
+            "right": "trẻ"
+          },
+          {
+            "left": "до́брый",
+            "right": "hiền"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Э́то но́вая маши́на."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Đây là xe ô tô mới.",
+            "correct": true,
+            "explain": "но́вая маши́на = xe mới."
+          },
+          {
+            "text": "Xe ô tô này mới.",
+            "correct": false,
+            "explain": "Nghĩa này là «Э́та маши́на но́вая»."
+          },
+          {
+            "text": "Đây là xe ô tô cũ.",
+            "correct": false,
+            "explain": "Cũ là ста́рая."
+          },
+          {
+            "text": "Đây là những xe ô tô mới.",
+            "correct": false,
+            "explain": "Số nhiều là «но́вые маши́ны»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Mẹ tôi rất hiền.",
+        "answers": ["Моя́ ма́ма о́чень до́брая.", "Моя́ мать о́чень до́брая."],
+        "traps": [
+          {
+            "answer": "Моя́ ма́ма о́чень до́брый.",
+            "explain": "ма́ма giống cái → до́брая."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["молода́я", "весёлый", "краси́вые"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-03.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "де́душка là nam → до́брый.",
+        "sentence": "Мой де́душка о́чень до́брая.",
+        "errorIndex": 3,
+        "corrections": ["до́брый"],
+        "translation": "Ông tôi rất hiền.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
