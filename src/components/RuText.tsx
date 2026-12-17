@@ -5,6 +5,7 @@
  */
 import type { JSX } from 'preact';
 import { useMemo, useRef } from 'preact/hooks';
+import { glue } from '../lib/glue';
 import { tokenize } from '../lib/russian';
 import { openLookup } from './lookup';
 import s from './RuText.module.css';
@@ -49,14 +50,18 @@ export function RuText({ text, as = 'span', class: c, plain, lang }: Props) {
     }
   };
 
+  // Dấu câu dính liền với từ (« ( trước, . , ) » sau) được gói cùng nút trong một khối
+  // không ngắt dòng, để dấu chấm hay ngoặc không rơi một mình xuống dòng dưới.
+  const glued = glue(tokens);
   let first = true;
   return (
     <Tag class={c} ref={ref as never} onKeyDown={onKeyDown as never} lang={lang}>
       {tokens.map((tok, i) => {
-        if (!tok.ru) return tok.text;
+        const g = glued[i]!;
+        if (!tok.ru) return g.text;
         const tabIndex = first ? 0 : -1;
         first = false;
-        return (
+        const btn = (
           <button
             key={i}
             type="button"
@@ -69,6 +74,14 @@ export function RuText({ text, as = 'span', class: c, plain, lang }: Props) {
           >
             {tok.text}
           </button>
+        );
+        if (!g.before && !g.after) return btn;
+        return (
+          <span key={i} class="nobr">
+            {g.before}
+            {btn}
+            {g.after}
+          </span>
         );
       })}
     </Tag>

@@ -71,6 +71,8 @@
 - [x] **A1-13 «О чём э́та кни́га?»** — о/об/обо + cách 6 (о бра́те, об исто́рии, о Росси́и, о жи́зни, о любви́);
       đại từ обо мне́, о нём, о ней…; О ком? О чём?; động từ đi với о. Hội thoại ở thư viện: И́ра (xenia) và Минь (kseniya,
       «я ещё не чита́ла»). Văn hoá: Pushkin và Ngày tiếng Nga. 15 từ, 23 bài luyện, 59 đoạn audio mới.
+- [x] Giao diện: dấu câu dính liền (. , ) » « () được gói cùng từ tiếng Nga trong khối không ngắt dòng (`src/lib/glue.ts`,
+      có unit test), để dấu chấm hay ngoặc không rơi một mình xuống dòng dưới trên điện thoại.
 - [ ] A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
