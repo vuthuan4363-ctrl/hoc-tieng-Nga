@@ -4,7 +4,8 @@ test('học viên mới: mục đích → tự đánh giá → test xếp lớp 
   page,
 }) => {
   await gotoApp(page, '/');
-  await page.getByRole('link', { name: 'Bắt đầu', exact: true }).first().click();
+  // Chưa có lộ trình: thẻ bài tiếp theo đứng đầu, lời mời lập lộ trình ngay sau.
+  await page.locator('main a[href="#/start"]').click();
   await expect(page).toHaveURL(/#\/start$/);
   await page.getByLabel(/Du học Nga/).check();
   await expectNoSeriousA11y(page, 'start-1');

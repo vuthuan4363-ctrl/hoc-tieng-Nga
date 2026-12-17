@@ -313,7 +313,7 @@ export function Illustration({ name, class: c }: { name: IllustrationName; class
     <svg
       class={c}
       viewBox="0 0 400 320"
-      preserveAspectRatio="xMidYMax slice"
+      preserveAspectRatio="xMidYMid slice"
       aria-hidden="true"
       focusable="false"
     >

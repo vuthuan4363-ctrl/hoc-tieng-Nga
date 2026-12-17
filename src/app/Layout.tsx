@@ -18,6 +18,7 @@ import {
 import { Logo } from '../components/Logo';
 import { StatChips } from '../components/StatChips';
 import { t } from '../lib/i18n';
+import { PwaToast, UpdateBar, useBottomNavHeight } from './PwaPrompt';
 import { href, type Route } from './router';
 import s from './Layout.module.css';
 
@@ -122,6 +123,8 @@ export function Layout({
 }) {
   const section = route.segments[0] ?? '';
   const isCur = (match: readonly string[]) => match.includes(section);
+  const bottomNav = useRef<HTMLElement>(null);
+  useBottomNavHeight(bottomNav);
   return (
     <div class={s.shell}>
       <a
@@ -153,11 +156,13 @@ export function Layout({
             <MenuButton section={section} />
           </div>
         </div>
+        <UpdateBar />
       </header>
       <main id="main" class={s.main} ref={mainRef} tabIndex={-1}>
         {children}
       </main>
-      <nav class={s.bottomNav} aria-label={t('nav.main')}>
+      <PwaToast />
+      <nav class={s.bottomNav} aria-label={t('nav.main')} ref={bottomNav}>
         <ul>
           {NAV.map((n) => {
             const Icon = n.icon;
