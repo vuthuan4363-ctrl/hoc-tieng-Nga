@@ -1,6 +1,7 @@
 /**
  * npm run build:audio
  * Sinh audio còn thiếu cho mọi văn bản tiếng Nga trong nội dung (xem collectAudio).
+ * Giọng: Silero TTS v5_6_ru (kseniya, xenia, baya), trọng âm truyền tường minh (scripts/lib/silero-text.ts).
  * File: public/audio/<cấp>/<hash>.mp3 — hash = audioKey(giọng, văn bản có trọng âm).
  * `--prune` xoá file audio không còn được dùng.
  */
@@ -11,6 +12,7 @@ import { join, relative } from 'node:path';
 import { audioKey } from '../src/lib/hash';
 import { CONTENT, ROOT, collectAudio, loadContent } from './lib/content';
 import { loadMorph } from './lib/dict';
+import { toSileroText } from './lib/silero-text';
 import { ttsIssues } from './lib/tts-check';
 
 interface Override {
@@ -58,7 +60,12 @@ for (const it of items) {
   const out = join(AUDIO, it.bucket, `${audioKey(it.voice, it.text)}.mp3`);
   wanted.add(out);
   if (!existsSync(out))
-    jobs.push({ voice: it.voice, text: it.text, say: sayText(it.text), out: relative(ROOT, out) });
+    jobs.push({
+      voice: it.voice,
+      text: it.text,
+      say: toSileroText(sayText(it.text)),
+      out: relative(ROOT, out),
+    });
 }
 console.log(`${items.length} đoạn audio, cần sinh mới ${jobs.length}.`);
 if (jobs.length) {
@@ -68,7 +75,7 @@ if (jobs.length) {
   const py = existsSync(join(ROOT, '.venv', 'bin', 'python'))
     ? join(ROOT, '.venv', 'bin', 'python')
     : 'python3';
-  execFileSync(py, [join(ROOT, 'scripts', 'tts_piper.py'), jobsFile], { stdio: 'inherit' });
+  execFileSync(py, [join(ROOT, 'scripts', 'tts_silero.py'), jobsFile], { stdio: 'inherit' });
   rmSync(dir, { recursive: true });
 }
 if (process.argv.includes('--prune') && existsSync(AUDIO)) {

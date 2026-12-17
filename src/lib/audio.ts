@@ -53,7 +53,7 @@ export function loadHumanAudio(): Promise<void> {
 }
 
 export function keyOf(req: Pick<PlayRequest, 'text' | 'voice'>): string {
-  return audioKey(req.voice ?? 'denis', req.text);
+  return audioKey(req.voice ?? 'kseniya', req.text);
 }
 
 /** File giọng máy. */
@@ -74,7 +74,7 @@ export function audioUrl(req: PlayRequest): string {
 export const SLOW_RATE = 0.75;
 
 export function requestId(req: PlayRequest): string {
-  return `${req.bucket}|${req.voice ?? 'denis'}|${req.rate ?? 1}|${req.text}`;
+  return `${req.bucket}|${req.voice ?? 'kseniya'}|${req.rate ?? 1}|${req.text}`;
 }
 
 let cancelCurrent: (() => void) | null = null;

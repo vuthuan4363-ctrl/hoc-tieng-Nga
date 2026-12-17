@@ -17,7 +17,7 @@ export const levelSchema = z.enum(LEVELS);
 export type Level = z.infer<typeof levelSchema>;
 
 /** Giọng đọc TTS đã kiểm tra giấy phép (xem CREDITS.md). */
-export const VOICES = ['denis', 'dmitri'] as const;
+export const VOICES = ['kseniya', 'xenia', 'baya'] as const;
 export const voiceSchema = z.enum(VOICES);
 export type Voice = z.infer<typeof voiceSchema>;
 

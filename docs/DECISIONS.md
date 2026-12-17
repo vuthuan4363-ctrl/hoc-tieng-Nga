@@ -19,11 +19,10 @@ Mỗi mục: quyết định — lý do — hệ quả.
 7. **Service worker chỉ precache vỏ ứng dụng** (JS, CSS, font, icon). Dữ liệu và audio cache khi dùng
    (StaleWhileRevalidate cho dữ liệu, CacheFirst cho audio vì tên file là băm nội dung). Cập nhật theo kiểu
    _prompt_: người dùng bấm «Cập nhật», không tự tải lại giữa bài.
-8. **Audio sinh sẵn bằng Piper lúc build**, mp3 mono 32 kbps (Giai đoạn 1 dùng 40 kbps; hạ xuống 32 kbps ở Giai đoạn 2 theo duyệt của chủ dự án); tên file = `cyrb53("v1|giọng|văn bản NFC")` →
+8. **Audio sinh sẵn lúc build** (Piper ở Giai đoạn 1–2a, Silero từ mục 32), mp3 mono 32 kbps (Giai đoạn 1 dùng 40 kbps; hạ xuống 32 kbps ở Giai đoạn 2 theo duyệt của chủ dự án); tên file = `cyrb53("v1|giọng|văn bản NFC")` →
    văn bản đổi thì tên đổi, cache không bao giờ cũ. Văn bản đưa vào TTS giữ dấu trọng âm U+0301 (Piper đọc đúng
    trọng âm); ngoại lệ phát âm trong `content/audio/overrides.json`. Thiếu file → Web Speech API.
-9. **Chỉ hai giọng nam (denis, dmitri).** Không có giọng nữ tiếng Nga có giấy phép rõ ràng trong piper-voices
-   (xem CREDITS.md, QUESTIONS.md).
+9. ~~**Chỉ hai giọng nam (denis, dmitri).**~~ Thay bằng giọng nữ Silero (mục 32).
 10. **Lưu trữ qua interface `ProgressStore`** (`src/lib/storage/types.ts`), cài đặt IndexedDB (`idb`) và bộ nhớ
     (fallback khi trình duyệt chặn IndexedDB, và cho unit test). Ngày giờ lưu dạng epoch ms để sao lưu JSON không
     mất kiểu. Sau này thêm store đồng bộ đám mây mà không phải sửa tính năng.
@@ -87,3 +86,16 @@ Mỗi mục: quyết định — lý do — hệ quả.
     phải thử tải rồi nhận 404; lỗi tải thì lùi về giọng máy rồi Web Speech. Bản thu người thật bắt buộc có người
     thu và ngày ký giấy đồng ý trong `content/audio/human.json`. Trang ẩn `#/admin/audio` để nghe duyệt và xuất lỗi.
     Nút «Nghe chậm» (0,75×, giữ cao độ) cho từng câu hội thoại.
+32. **Toàn bộ audio đổi sang giọng nữ Silero TTS, chuẩn phát âm văn học (chuẩn Moscow)** theo quyết định của chủ dự án.
+    - Mô hình `v5_6_ru`, bản tiếng Nga mới nhất trong kho. Giọng chính `kseniya`. Trong hội thoại, người nói thứ hai
+      dùng `xenia`; `baya` dành cho người nói thứ ba.
+    - Trọng âm truyền tường minh: dấu U+0301 trong nội dung được đổi thành `+` đặt trước nguyên âm nhấn
+      (`scripts/lib/silero-text.ts`). Từ một âm tiết có nghĩa cũng được đánh `+`, hư từ không nhấn (в, на, и, не…) thì
+      không. ё giữ nguyên. Silero chạy với `put_accent`, `put_yo`, `put_stress_homo`, `put_yo_homo` đều tắt, nên không
+      tự đoán trọng âm hay tự thêm ё.
+    - Bỏ Piper (denis, dmitri) khỏi bản build. Không dùng Piper `irina` vì giấy phép bộ dữ liệu là Unknown.
+    - **Giấy phép phi thương mại.** README của kho ghi CC BY-NC 4.0, còn file LICENSE là CC BY-NC-SA 4.0; dự án theo
+      bản chặt hơn. **Nếu web thu phí, gắn quảng cáo hoặc nhận tài trợ thương mại thì phải mua giấy phép thương mại
+      của Silero hoặc thay toàn bộ audio** (thu âm người thật theo `docs/RECORDING-GUIDE.md`, hoặc dùng giọng TTS có
+      giấy phép cho phép thương mại).
+    - Tên file audio có chứa tên giọng (`audioKey`), nên đổi giọng thì mọi file đổi tên và cache cũ tự hết hạn.

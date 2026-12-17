@@ -27,24 +27,30 @@ Ghi công theo yêu cầu CC BY-SA: «Dữ liệu hình thái: © OpenCorpora, C
 
 ## 3. Giọng đọc và công cụ TTS (dùng lúc build)
 
-Audio trong `public/audio/` được sinh sẵn lúc build bằng Piper, chạy offline. Ứng dụng chỉ phát file mp3 đã đóng gói;
-nếu thiếu file thì dùng Web Speech API của trình duyệt (không gọi mạng từ phía ứng dụng).
+Audio trong `public/audio/` được sinh sẵn lúc build bằng **Silero TTS**, chạy offline. Ứng dụng chỉ phát file mp3 đã
+đóng gói; nếu thiếu file thì dùng Web Speech API của trình duyệt (không gọi mạng từ phía ứng dụng).
 
-| Thành phần                                                                      | Dùng cho                                                              | Giấy phép                                                                                                                                                                    |
-| ------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Piper](https://github.com/OHF-Voice/piper1-gpl) (`piper-tts` 1.9.2)            | Công cụ tổng hợp giọng nói lúc build. **Không** đóng gói vào ứng dụng | GPL-3.0-or-later (chỉ là công cụ; file âm thanh đầu ra không phải mã dẫn xuất)                                                                                               |
-| onnxruntime 1.32.0                                                              | Chạy mô hình Piper lúc build                                          | MIT                                                                                                                                                                          |
-| Giọng `ru_RU-denis-medium`                                                      | Giọng nam 1 (mặc định, lời dẫn, nhân vật nam)                         | Dữ liệu huấn luyện: CC0 ([OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets)); tinh chỉnh từ mô hình gốc `rdh` (dữ liệu CC0) — theo MODEL_CARD của giọng |
-| Giọng `ru_RU-dmitri-medium`                                                     | Giọng nam 2 (nhân vật thứ hai trong hội thoại)                        | Dữ liệu huấn luyện: CC0 ([OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets)); tinh chỉnh từ mô hình gốc `hifi_tts_92` — xem ghi chú dưới                |
-| Kho mô hình [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices) | Nơi tải hai giọng trên                                                | MIT (giấy phép của kho)                                                                                                                                                      |
+| Thành phần                                                                                                                        | Dùng cho                                                       | Giấy phép                                                                                                                                                                                                               |
+| --------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Silero Models](https://github.com/snakers4/silero-models) — mô hình TTS tiếng Nga `v5_6_ru`, tác giả **Silero Team** (silero.ai) | Sinh toàn bộ audio tiếng Nga lúc build                         | **Phi thương mại.** README của kho ghi CC BY-NC 4.0; file [`LICENSE`](https://github.com/snakers4/silero-models/blob/master/LICENSE) của kho là **CC BY-NC-SA 4.0**. Dự án áp dụng điều khoản chặt hơn: CC BY-NC-SA 4.0 |
+| Giọng `kseniya` (nữ)                                                                                                              | Giọng chính: từ vựng, câu ví dụ, lời dẫn, người nói thứ nhất   | như trên                                                                                                                                                                                                                |
+| Giọng `xenia` (nữ)                                                                                                                | Người nói thứ hai trong hội thoại                              | như trên                                                                                                                                                                                                                |
+| Giọng `baya` (nữ)                                                                                                                 | Dự phòng cho người nói thứ ba (hiện chưa dùng)                 | như trên                                                                                                                                                                                                                |
+| [PyTorch](https://pytorch.org)                                                                                                    | Chạy mô hình Silero lúc build. **Không** đóng gói vào ứng dụng | BSD-3-Clause                                                                                                                                                                                                            |
+| ffmpeg + LAME                                                                                                                     | Nén MP3 32 kbps mono lúc build                                 | LGPL/GPL (công cụ hệ thống, không đóng gói)                                                                                                                                                                             |
+
+Ghi nguồn audio (hiển thị ở trang «Giới thiệu & bản quyền»): _Audio tiếng Nga được tổng hợp bằng Silero TTS
+(Silero Team, https://github.com/snakers4/silero-models), giấy phép phi thương mại CC BY-NC(-SA) 4.0._
 
 Ghi chú:
 
-- Giọng `irina` (giấy phép không rõ) và `ruslan` (CC BY-NC-SA — cấm dùng thương mại) **không** được dùng.
-- Hiện chưa có giọng **nữ** tiếng Nga nào trong piper-voices có giấy phép rõ ràng cho phép phân phối → hội thoại tạm dùng hai giọng nam. Xem `docs/QUESTIONS.md`.
-- `dmitri` tinh chỉnh từ mô hình gốc huấn luyện trên bộ Hi-Fi TTS (người đọc số 92). Giấy phép của bộ dữ liệu gốc đó
-  cần được chủ dự án xác minh thêm trước khi phát hành chính thức (`docs/QUESTIONS.md`). Nếu không đạt, chỉ cần chạy
-  lại `npm run build:audio` với một giọng.
+- Vì giấy phép mô hình là phi thương mại, **audio sinh ra chỉ được dùng cho mục đích phi thương mại**. Nếu web thu phí,
+  gắn quảng cáo hoặc có tài trợ thương mại thì phải mua giấy phép thương mại của Silero hoặc thay toàn bộ audio
+  (xem `docs/DECISIONS.md` mục 32).
+- Do file `LICENSE` có điều khoản ShareAlike, các file trong `public/audio/` (trừ `public/audio/human/`) được phát
+  hành theo **CC BY-NC-SA 4.0**, tách khỏi giấy phép của phần nội dung chữ.
+- Không dùng giọng Piper `irina` (giấy phép bộ dữ liệu: Unknown). Hai giọng Piper `denis`, `dmitri` dùng ở Giai đoạn
+  1–2a đã bị bỏ khỏi bản build cùng với Piper.
 
 ### Giọng người thật
 

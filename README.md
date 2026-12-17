@@ -7,7 +7,7 @@ thi ТРКИ/TORFL. Giải thích bằng tiếng Việt, có so sánh với ti�
   cần VPN. Cài được lên màn hình chính (PWA), **học offline** sau lần tải đầu.
 - **Không tài khoản, không thu thập dữ liệu.** Tiến độ lưu trong IndexedDB; sao lưu/nhập file `.json`, mã QR chuyển máy.
 - Bài học 11 phần, 16 dạng bài tập, ôn tập ngắt quãng FSRS, sổ lỗi sai, tra từ bằng một chạm, bàn phím ЙЦУКЕН ảo và
-  gõ chuyển tự, audio sinh sẵn (Piper), ghi âm so sánh dạng sóng.
+  gõ chuyển tự, audio sinh sẵn (Silero TTS, giọng nữ), ghi âm so sánh dạng sóng.
 
 ## Phát triển
 

@@ -66,14 +66,16 @@ Mọi văn bản cần đọc (từ, câu ví dụ, hội thoại, bài nghe, sh
 nội dung:
 
 ```bash
-bash scripts/fetch-voices.sh        # lần đầu: tải 2 giọng Piper (cần mạng tới huggingface.co)
+bash scripts/fetch-voices.sh        # lần đầu: tải mô hình Silero v5_6_ru (cần mạng tới models.silero.ai)
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements-audio.txt -r scripts/requirements-lemmas.txt
 npm run build:lemmas                # cập nhật bảng dạng từ
 npm run build:audio -- --prune      # sinh audio còn thiếu, xoá file không còn dùng
 npm run validate:content
 ```
 
-Giọng: thuộc tính `voice` (`denis` | `dmitri`) ở mục từ, người nói hoặc câu; mặc định `denis`.
+Giọng (Silero, đều là nữ): thuộc tính `voice` (`kseniya` | `xenia` | `baya`) ở mục từ, người nói hoặc câu; mặc định
+`kseniya`. Hội thoại hai người: người thứ nhất `kseniya`, người thứ hai `xenia`; người thứ ba (nếu có) `baya`.
+Trọng âm được truyền cho Silero từ dấu U+0301 (đổi thành `+`), nên văn bản bắt buộc có đủ trọng âm và ё.
 
 ## Duyệt nội dung
 
