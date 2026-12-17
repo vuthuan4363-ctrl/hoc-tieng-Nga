@@ -350,6 +350,26 @@
    },
    "known": true
   },
+  "dat": {
+   "forms": {
+    "pres1sg": {
+     "given": "дам",
+     "ok": true,
+     "pymorphy": "дам"
+    },
+    "pres2sg": {
+     "given": "дашь",
+     "ok": true,
+     "pymorphy": "дашь"
+    },
+    "pres3pl": {
+     "given": "даду́т",
+     "ok": true,
+     "pymorphy": "дадут"
+    }
+   },
+   "known": true
+  },
   "dedushka": {
    "forms": {
     "genSg": {
@@ -776,6 +796,21 @@
      "given": "фотогра́фии",
      "ok": true,
      "pymorphy": "фотографии"
+    }
+   },
+   "known": true
+  },
+  "frukt": {
+   "forms": {
+    "genSg": {
+     "given": "фру́кта",
+     "ok": true,
+     "pymorphy": "фрукта"
+    },
+    "nomPl": {
+     "given": "фру́кты",
+     "ok": true,
+     "pymorphy": "фрукты"
     }
    },
    "known": true
@@ -1215,6 +1250,16 @@
    },
    "known": true
   },
+  "kartoshka": {
+   "forms": {
+    "genSg": {
+     "given": "карто́шки",
+     "ok": true,
+     "pymorphy": "картошки"
+    }
+   },
+   "known": true
+  },
   "kazhdyj": {
    "forms": {
     "fem": {
@@ -1351,6 +1396,16 @@
      "given": "ко́ды",
      "ok": true,
      "pymorphy": "коды"
+    }
+   },
+   "known": true
+  },
+  "kolbasa": {
+   "forms": {
+    "genSg": {
+     "given": "колбасы́",
+     "ok": true,
+     "pymorphy": "колбасы"
     }
    },
    "known": true
@@ -2425,6 +2480,26 @@
    },
    "known": true
   },
+  "pokupat": {
+   "forms": {
+    "pres1sg": {
+     "given": "покупа́ю",
+     "ok": true,
+     "pymorphy": "покупаю"
+    },
+    "pres2sg": {
+     "given": "покупа́ешь",
+     "ok": true,
+     "pymorphy": "покупаешь"
+    },
+    "pres3pl": {
+     "given": "покупа́ют",
+     "ok": true,
+     "pymorphy": "покупают"
+    }
+   },
+   "known": true
+  },
   "pomnit": {
    "forms": {
     "pres1sg": {
@@ -2565,6 +2640,36 @@
    },
    "known": true
   },
+  "prodavets": {
+   "forms": {
+    "genSg": {
+     "given": "продавца́",
+     "ok": true,
+     "pymorphy": "продавца"
+    },
+    "nomPl": {
+     "given": "продавцы́",
+     "ok": true,
+     "pymorphy": "продавцы"
+    }
+   },
+   "known": true
+  },
+  "produkt": {
+   "forms": {
+    "genSg": {
+     "given": "проду́кта",
+     "ok": true,
+     "pymorphy": "продукта"
+    },
+    "nomPl": {
+     "given": "проду́кты",
+     "ok": true,
+     "pymorphy": "продукты"
+    }
+   },
+   "known": true
+  },
   "rabota": {
    "forms": {
     "genSg": {
@@ -2651,6 +2756,21 @@
      "given": "рты",
      "ok": true,
      "pymorphy": "рты"
+    }
+   },
+   "known": true
+  },
+  "rubl": {
+   "forms": {
+    "genSg": {
+     "given": "рубля́",
+     "ok": true,
+     "pymorphy": "рубля"
+    },
+    "nomPl": {
+     "given": "рубли́",
+     "ok": true,
+     "pymorphy": "рубли"
     }
    },
    "known": true
@@ -2841,6 +2961,16 @@
      "given": "шко́лы",
      "ok": true,
      "pymorphy": "школы"
+    }
+   },
+   "known": true
+  },
+  "shokolad": {
+   "forms": {
+    "genSg": {
+     "given": "шокола́да",
+     "ok": true,
+     "pymorphy": "шоколада"
     }
    },
    "known": true
@@ -5404,6 +5534,20 @@
     ]
    }
   ],
+  "брате": [
+   {
+    "lemma": "брат",
+    "lemmaYo": "брат",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "anim",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "братом": [
    {
     "lemma": "брат",
@@ -6362,6 +6506,32 @@
     "tags": [
      "NOUN",
      "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "воду": [
+   {
+    "lemma": "вода",
+    "lemmaYo": "вода",
+    "score": 0.9886,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "вод",
+    "lemmaYo": "вод",
+    "score": 0.0114,
+    "tags": [
+     "NOUN",
+     "datv",
      "inan",
      "masc",
      "sing"
@@ -8749,6 +8919,37 @@
     ]
    }
   ],
+  "дадут": [
+   {
+    "lemma": "дать",
+    "lemmaYo": "дать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "plur",
+     "tran"
+    ]
+   }
+  ],
+  "дайте": [
+   {
+    "lemma": "дать",
+    "lemmaYo": "дать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "excl",
+     "impr",
+     "perf",
+     "plur",
+     "tran"
+    ]
+   }
+  ],
   "далеко": [
    {
     "lemma": "далеко",
@@ -8768,6 +8969,74 @@
      "Qual",
      "neut",
      "sing"
+    ]
+   }
+  ],
+  "дам": [
+   {
+    "lemma": "дать",
+    "lemmaYo": "дать",
+    "score": 0.4167,
+    "tags": [
+     "1per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "sing",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "дама",
+    "lemmaYo": "дама",
+    "score": 0.375,
+    "tags": [
+     "NOUN",
+     "anim",
+     "femn",
+     "gent",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "дама",
+    "lemmaYo": "дама",
+    "score": 0.2083,
+    "tags": [
+     "NOUN",
+     "accs",
+     "anim",
+     "femn",
+     "plur"
+    ]
+   }
+  ],
+  "дать": [
+   {
+    "lemma": "дать",
+    "lemmaYo": "дать",
+    "score": 1.0,
+    "tags": [
+     "INFN",
+     "perf",
+     "tran"
+    ]
+   }
+  ],
+  "дашь": [
+   {
+    "lemma": "дать",
+    "lemmaYo": "дать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "sing",
+     "tran"
     ]
    }
   ],
@@ -8855,6 +9124,26 @@
      "NUMR",
      "femn",
      "nomn"
+    ]
+   }
+  ],
+  "двести": [
+   {
+    "lemma": "двести",
+    "lemmaYo": "двести",
+    "score": 0.5,
+    "tags": [
+     "NUMR",
+     "nomn"
+    ]
+   },
+   {
+    "lemma": "двести",
+    "lemmaYo": "двести",
+    "score": 0.5,
+    "tags": [
+     "NUMR",
+     "accs"
     ]
    }
   ],
@@ -9327,6 +9616,27 @@
     ]
    }
   ],
+  "дешево": [
+   {
+    "lemma": "дешево",
+    "lemmaYo": "дёшево",
+    "score": 0.6667,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "дешевый",
+    "lemmaYo": "дешёвый",
+    "score": 0.3333,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
   "днем": [
    {
     "lemma": "день",
@@ -9700,6 +10010,27 @@
      "accs",
      "inan",
      "plur"
+    ]
+   }
+  ],
+  "дорого": [
+   {
+    "lemma": "дорого",
+    "lemmaYo": "дорого",
+    "score": 0.6667,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "дорогой",
+    "lemmaYo": "дорогой",
+    "score": 0.3333,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
     ]
    }
   ],
@@ -15100,6 +15431,98 @@
     ]
    }
   ],
+  "картошка": [
+   {
+    "lemma": "картошка",
+    "lemmaYo": "картошка",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "картошке": [
+   {
+    "lemma": "картошка",
+    "lemmaYo": "картошка",
+    "score": 0.6667,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "картошка",
+    "lemmaYo": "картошка",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "картошки": [
+   {
+    "lemma": "картошка",
+    "lemmaYo": "картошка",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "картошка",
+    "lemmaYo": "картошка",
+    "score": 0.375,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "картошка",
+    "lemmaYo": "картошка",
+    "score": 0.125,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
+  "картошку": [
+   {
+    "lemma": "картошка",
+    "lemmaYo": "картошка",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
   "кафе": [
    {
     "lemma": "кафе",
@@ -15948,6 +16371,72 @@
     ]
    }
   ],
+  "колбаса": [
+   {
+    "lemma": "колбаса",
+    "lemmaYo": "колбаса",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "колбасу": [
+   {
+    "lemma": "колбаса",
+    "lemmaYo": "колбаса",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "колбасы": [
+   {
+    "lemma": "колбаса",
+    "lemmaYo": "колбаса",
+    "score": 0.6,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "колбаса",
+    "lemmaYo": "колбаса",
+    "score": 0.2,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "колбаса",
+    "lemmaYo": "колбаса",
+    "score": 0.2,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
   "ком": [
    {
     "lemma": "кто",
@@ -16284,6 +16773,176 @@
      "Pltm",
      "accs",
      "inan",
+     "plur"
+    ]
+   }
+  ],
+  "кофе": [
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.2143,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.2143,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.2143,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "ablt",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.1667,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.0238,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "datv",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.0238,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.0238,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.0238,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.0238,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "datv",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.0238,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.0238,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "ablt",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "кофе",
+    "lemmaYo": "кофе",
+    "score": 0.0238,
+    "tags": [
+     "Fixd",
+     "Ms-f",
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
      "plur"
     ]
    }
@@ -19086,6 +19745,48 @@
      "ms-f",
      "nomn",
      "plur"
+    ]
+   }
+  ],
+  "машу": [
+   {
+    "lemma": "маша",
+    "lemmaYo": "маша",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "Name",
+     "accs",
+     "anim",
+     "femn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "махать",
+    "lemmaYo": "махать",
+    "score": 0.25,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "маш",
+    "lemmaYo": "маш",
+    "score": 0.25,
+    "tags": [
+     "NOUN",
+     "Sgtm",
+     "datv",
+     "inan",
+     "masc",
+     "sing"
     ]
    }
   ],
@@ -25006,6 +25707,20 @@
     ]
    }
   ],
+  "папу": [
+   {
+    "lemma": "папа",
+    "lemmaYo": "папа",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "anim",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "папы": [
    {
     "lemma": "папа",
@@ -26400,6 +27115,178 @@
     ]
    }
   ],
+  "покупает": [
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.75,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.25,
+    "tags": [
+     "3per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "покупаете": [
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.5,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.5,
+    "tags": [
+     "2per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "plur",
+     "tran"
+    ]
+   }
+  ],
+  "покупаешь": [
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.5,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.5,
+    "tags": [
+     "2per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "покупать": [
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.5,
+    "tags": [
+     "INFN",
+     "impf",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.5,
+    "tags": [
+     "INFN",
+     "perf",
+     "tran"
+    ]
+   }
+  ],
+  "покупаю": [
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.75,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.25,
+    "tags": [
+     "1per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "покупают": [
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.5,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "покупать",
+    "lemmaYo": "покупать",
+    "score": 0.5,
+    "tags": [
+     "3per",
+     "VERB",
+     "futr",
+     "indc",
+     "perf",
+     "plur",
+     "tran"
+    ]
+   }
+  ],
   "помните": [
    {
     "lemma": "помнить",
@@ -27125,6 +28012,126 @@
     ]
    }
   ],
+  "продавец": [
+   {
+    "lemma": "продавец",
+    "lemmaYo": "продавец",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "anim",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "продавца": [
+   {
+    "lemma": "продавец",
+    "lemmaYo": "продавец",
+    "score": 0.8182,
+    "tags": [
+     "NOUN",
+     "anim",
+     "gent",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "продавец",
+    "lemmaYo": "продавец",
+    "score": 0.1818,
+    "tags": [
+     "NOUN",
+     "accs",
+     "anim",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "продавцы": [
+   {
+    "lemma": "продавец",
+    "lemmaYo": "продавец",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "anim",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   }
+  ],
+  "продукт": [
+   {
+    "lemma": "продукт",
+    "lemmaYo": "продукт",
+    "score": 0.6296,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "продукт",
+    "lemmaYo": "продукт",
+    "score": 0.3704,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "продукта": [
+   {
+    "lemma": "продукт",
+    "lemmaYo": "продукт",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "продукты": [
+   {
+    "lemma": "продукт",
+    "lemmaYo": "продукт",
+    "score": 0.675,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "продукт",
+    "lemmaYo": "продукт",
+    "score": 0.325,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   }
+  ],
   "прочитаешь": [
    {
     "lemma": "прочитать",
@@ -27218,6 +28225,26 @@
     "tags": [
      "NUMR",
      "nomn"
+    ]
+   }
+  ],
+  "пятьсот": [
+   {
+    "lemma": "пятьсот",
+    "lemmaYo": "пятьсот",
+    "score": 0.5,
+    "tags": [
+     "NUMR",
+     "nomn"
+    ]
+   },
+   {
+    "lemma": "пятьсот",
+    "lemmaYo": "пятьсот",
+    "score": 0.5,
+    "tags": [
+     "NUMR",
+     "accs"
     ]
    }
   ],
@@ -28091,6 +29118,86 @@
     ]
    }
   ],
+  "рублей": [
+   {
+    "lemma": "рубль",
+    "lemmaYo": "рубль",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   }
+  ],
+  "рубли": [
+   {
+    "lemma": "рубль",
+    "lemmaYo": "рубль",
+    "score": 0.6,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "рубль",
+    "lemmaYo": "рубль",
+    "score": 0.4,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   }
+  ],
+  "рубль": [
+   {
+    "lemma": "рубль",
+    "lemmaYo": "рубль",
+    "score": 0.7333,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "рубль",
+    "lemmaYo": "рубль",
+    "score": 0.2667,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "рубля": [
+   {
+    "lemma": "рубль",
+    "lemmaYo": "рубль",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "рука": [
    {
     "lemma": "рука",
@@ -28140,6 +29247,20 @@
      "inan",
      "nomn",
      "plur"
+    ]
+   }
+  ],
+  "руку": [
+   {
+    "lemma": "рука",
+    "lemmaYo": "рука",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
     ]
    }
   ],
@@ -28311,6 +29432,46 @@
      "anim",
      "femn",
      "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "рыбе": [
+   {
+    "lemma": "рыба",
+    "lemmaYo": "рыба",
+    "score": 0.75,
+    "tags": [
+     "NOUN",
+     "anim",
+     "datv",
+     "femn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "рыба",
+    "lemmaYo": "рыба",
+    "score": 0.25,
+    "tags": [
+     "NOUN",
+     "anim",
+     "femn",
+     "loct",
+     "sing"
+    ]
+   }
+  ],
+  "рыбу": [
+   {
+    "lemma": "рыба",
+    "lemmaYo": "рыба",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "anim",
+     "femn",
      "sing"
     ]
    }
@@ -28845,6 +30006,37 @@
     ]
    }
   ],
+  "семью": [
+   {
+    "lemma": "семья",
+    "lemmaYo": "семья",
+    "score": 0.7681,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "семь",
+    "lemmaYo": "семь",
+    "score": 0.2174,
+    "tags": [
+     "NUMR",
+     "ablt"
+    ]
+   },
+   {
+    "lemma": "семью",
+    "lemmaYo": "семью",
+    "score": 0.0145,
+    "tags": [
+     "ADVB"
+    ]
+   }
+  ],
   "семья": [
    {
     "lemma": "семья",
@@ -28986,6 +30178,43 @@
      "INFN",
      "perf",
      "tran"
+    ]
+   }
+  ],
+  "сколько": [
+   {
+    "lemma": "сколько",
+    "lemmaYo": "сколько",
+    "score": 0.25,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "сколько",
+    "lemmaYo": "сколько",
+    "score": 0.25,
+    "tags": [
+     "CONJ"
+    ]
+   },
+   {
+    "lemma": "сколько",
+    "lemmaYo": "сколько",
+    "score": 0.25,
+    "tags": [
+     "NUMR",
+     "nomn"
+    ]
+   },
+   {
+    "lemma": "сколько",
+    "lemmaYo": "сколько",
+    "score": 0.25,
+    "tags": [
+     "NUMR",
+     "accs",
+     "inan"
     ]
    }
   ],
@@ -30601,6 +31830,73 @@
     ]
    }
   ],
+  "стоит": [
+   {
+    "lemma": "стоить",
+    "lemmaYo": "стоить",
+    "score": 0.3333,
+    "tags": [
+     "Impe",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "стоить",
+    "lemmaYo": "стоить",
+    "score": 0.3333,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "стоять",
+    "lemmaYo": "стоять",
+    "score": 0.3333,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
+    ]
+   }
+  ],
+  "стоить": [
+   {
+    "lemma": "стоить",
+    "lemmaYo": "стоить",
+    "score": 0.5,
+    "tags": [
+     "INFN",
+     "Impe",
+     "impf",
+     "intr"
+    ]
+   },
+   {
+    "lemma": "стоить",
+    "lemmaYo": "стоить",
+    "score": 0.5,
+    "tags": [
+     "INFN",
+     "impf",
+     "tran"
+    ]
+   }
+  ],
   "стол": [
    {
     "lemma": "стол",
@@ -30678,6 +31974,36 @@
      "masc",
      "nomn",
      "plur"
+    ]
+   }
+  ],
+  "стоят": [
+   {
+    "lemma": "стоять",
+    "lemmaYo": "стоять",
+    "score": 0.6667,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   },
+   {
+    "lemma": "стоить",
+    "lemmaYo": "стоить",
+    "score": 0.3333,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
     ]
    }
   ],
@@ -33079,6 +34405,26 @@
     ]
    }
   ],
+  "триста": [
+   {
+    "lemma": "триста",
+    "lemmaYo": "триста",
+    "score": 0.5,
+    "tags": [
+     "NUMR",
+     "nomn"
+    ]
+   },
+   {
+    "lemma": "триста",
+    "lemmaYo": "триста",
+    "score": 0.5,
+    "tags": [
+     "NUMR",
+     "accs"
+    ]
+   }
+  ],
   "трки": [
    {
     "lemma": "трка",
@@ -34586,6 +35932,34 @@
     ]
    }
   ],
+  "фильме": [
+   {
+    "lemma": "фильм",
+    "lemmaYo": "фильм",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "фильму": [
+   {
+    "lemma": "фильм",
+    "lemmaYo": "фильм",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "datv",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "фильмы": [
    {
     "lemma": "фильм",
@@ -34685,6 +36059,120 @@
      "inan",
      "nomn",
      "sing"
+    ]
+   }
+  ],
+  "фрукт": [
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "anim",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "фрукта": [
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "anim",
+     "gent",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "accs",
+     "anim",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "фрукты": [
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.375,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "фрукт",
+    "lemmaYo": "фрукт",
+    "score": 0.125,
+    "tags": [
+     "NOUN",
+     "anim",
+     "masc",
+     "nomn",
+     "plur"
     ]
    }
   ],
@@ -35335,6 +36823,51 @@
     ]
    }
   ],
+  "хотим": [
+   {
+    "lemma": "хотеть",
+    "lemmaYo": "хотеть",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
+  "хотите": [
+   {
+    "lemma": "хотеть",
+    "lemmaYo": "хотеть",
+    "score": 0.5,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "хотеть",
+    "lemmaYo": "хотеть",
+    "score": 0.5,
+    "tags": [
+     "VERB",
+     "excl",
+     "impf",
+     "impr",
+     "plur",
+     "tran"
+    ]
+   }
+  ],
   "хотят": [
    {
     "lemma": "хотеть",
@@ -35347,6 +36880,40 @@
      "indc",
      "plur",
      "pres",
+     "tran"
+    ]
+   }
+  ],
+  "хочем": [
+   {
+    "lemma": "хотеть",
+    "lemmaYo": "хотеть",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "Erro",
+     "Infr",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
+  "хочет": [
+   {
+    "lemma": "хотеть",
+    "lemmaYo": "хотеть",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
      "tran"
     ]
    }
@@ -37034,6 +38601,46 @@
     ]
    }
   ],
+  "шоколад": [
+   {
+    "lemma": "шоколад",
+    "lemmaYo": "шоколад",
+    "score": 0.6667,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "шоколад",
+    "lemmaYo": "шоколад",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "шоколада": [
+   {
+    "lemma": "шоколад",
+    "lemmaYo": "шоколад",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "щ": [
    {
     "lemma": "щ",
@@ -37969,6 +39576,7 @@
   "веселые": "весёлые",
   "веселый": "весёлый",
   "возьмешь": "возьмёшь",
+  "дешево": "дёшево",
   "днем": "днём",
   "ее": "её",
   "елка": "ёлка",

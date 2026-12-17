@@ -44,7 +44,11 @@
       18 từ (6 từ chuyển từ lexicon), 23 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 62 đoạn audio mới.
 - [x] Tiêu đề Unit có từ gạch nối (по-ру́сски) không còn bị ngắt dòng sau «по-» (`src/lib/nobr.tsx`, lớp `.nobr`; từ bấm
       tra được trong RuText cũng vậy).
-- [ ] A1-07 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-07 «В магази́не»** — cách 4 số ít (-у/-ю; giống đực chỉ vật và giống trung giữ nguyên; giống đực chỉ người
+      -а/-я: бра́та; па́пу), хоте́ть (+ cách 4 / + nguyên mẫu), hỏi giá сто́ит/сто́ят, рубль/рубля́/рубле́й; phát âm: hai
+      mức giảm nguyên âm (молоко́ [məlɐˈko]). Hội thoại người bán hàng nữ (xenia) và Минь (kseniya). 19 từ (2 từ
+      chuyển từ lexicon), 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 72 đoạn audio mới.
+- [ ] A1-08 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 
