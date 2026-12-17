@@ -48,8 +48,8 @@ export default function AboutPage() {
             </thead>
             <tbody>
               <tr>
-                <td>Noto Sans (Google Fonts, tự host)</td>
-                <td>Phông chữ Kirin và tiếng Việt</td>
+                <td>Montserrat, Manrope, Noto Sans (tự host)</td>
+                <td>Phông chữ tiêu đề, nội dung, chữ Kirin và tiếng Việt</td>
                 <td>SIL Open Font License 1.1</td>
               </tr>
               <tr>

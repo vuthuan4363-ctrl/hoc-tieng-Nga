@@ -34,6 +34,16 @@ export { expect };
 
 /** Chạy axe-core, chỉ fail với lỗi mức serious/critical (Định nghĩa hoàn thành, mục 13). */
 export async function expectNoSeriousA11y(page: Page, label: string) {
+  // Chờ các chuyển động CSS hữu hạn kết thúc: axe đo màu giữa lúc nút đang chuyển từ «tắt» sang «bật»
+  // sẽ báo sai lỗi tương phản.
+  await page.evaluate(() =>
+    Promise.all(
+      document
+        .getAnimations()
+        .filter((a) => a.effect?.getComputedTiming().endTime !== Infinity)
+        .map((a) => a.finished.catch(() => undefined)),
+    ),
+  );
   // @axe-core/playwright khai báo kiểu Page của playwright-core bản khác; đối tượng thực là một.
   const r = await new AxeBuilder({
     page: page as unknown as ConstructorParameters<typeof AxeBuilder>[0]['page'],

@@ -32,7 +32,8 @@
 .statValue {
   font-family: var(--font-head);
   font-size: var(--fs-xl);
-  font-weight: 700;
+  font-weight: var(--head-weight-hero);
+  letter-spacing: var(--head-letter);
   line-height: 1.2;
   color: var(--pri);
 }
@@ -400,6 +401,9 @@ details.more > summary {
   font-family: var(--font-sans);
   font-size: var(--fs-lg);
   font-weight: 600;
+  /* Dòng phụ dùng font nội dung: không khít chữ như tiêu đề, giãn dòng như thân bài. */
+  letter-spacing: var(--letter);
+  line-height: 1.35;
   color: var(--mute);
 }
 .partNo {

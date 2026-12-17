@@ -11,6 +11,12 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
+  // Ảnh mẫu (fonts.spec.ts): trình chạy CI đặt glyph ở vị trí điểm ảnh lẻ khác máy phát triển (lệch khử răng cưa
+  // tới ~7% điểm ảnh dù nhìn giống hệt), nên CI có ảnh gốc riêng với hậu tố «-ci». Cập nhật ảnh gốc CI: tải artifact
+  // «reports» của lần chạy, lấy ảnh «-actual.png» trong playwright-report và đổi tên thành «…-linux-ci.png».
+  snapshotPathTemplate: `{testDir}/{testFilePath}-snapshots/{arg}{-projectName}{-snapshotSuffix}${
+    process.env.CI ? '-ci' : ''
+  }{ext}`,
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
   use: {
     baseURL: `http://localhost:${PORT}/`,
