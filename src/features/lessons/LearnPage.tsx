@@ -1,4 +1,4 @@
-import { CheckCircle2, Download, Lock, PlayCircle } from 'lucide-preact';
+import { CheckCircle2, Download, GraduationCap, Lock, PlayCircle } from 'lucide-preact';
 import { useEffect, useState } from 'preact/hooks';
 import type { CatalogLevel } from '../../../content/schema';
 import { href } from '../../app/router';
@@ -157,6 +157,23 @@ export default function LearnPage() {
                         </li>
                       );
                     })}
+                    {L.mockExam && (
+                      <li>
+                        <a class={`${p.listItem} ${p.linkItem}`} href={href(`/exam/${L.id}`)}>
+                          <span class={`${p.unitIcon} ${p.unit_open}`} aria-hidden="true">
+                            <GraduationCap size={22} />
+                          </span>
+                          <span class={p.listItemMain}>
+                            <span class={p.title}>
+                              Thi thử <span lang="ru">{L.exam}</span>
+                            </span>
+                            <span class={p.sub}>
+                              5 phần theo định dạng ТРКИ: từ vựng – ngữ pháp, đọc, nghe, viết, nói
+                            </span>
+                          </span>
+                        </a>
+                      </li>
+                    )}
                   </ul>
                   <OfflineButton level={L} />
                 </>

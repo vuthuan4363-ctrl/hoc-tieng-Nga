@@ -18,6 +18,7 @@ const PAGES = [
   '#/path',
   '#/start',
   '#/placement',
+  '#/exam/a1',
   '#/goal',
   '#/games',
   '#/unit/a0-01/vocab',

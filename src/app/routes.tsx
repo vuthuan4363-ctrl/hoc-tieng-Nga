@@ -25,6 +25,7 @@ const Onboarding = lazyPage<PageProps>(() => import('../features/plan/Onboarding
 const Placement = lazyPage<PageProps>(() => import('../features/plan/PlacementPage'));
 const Goal = lazyPage<PageProps>(() => import('../features/plan/GoalPage'));
 const Checkpoint = lazyPage<PageProps>(() => import('../features/plan/CheckpointPage'));
+const Exam = lazyPage<PageProps>(() => import('../features/exam/ExamPage'));
 const NotFound = lazyPage<PageProps>(() => import('./NotFound'));
 
 /** Bảng route: đoạn đầu của đường dẫn → trang. */
@@ -37,6 +38,7 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
   placement: (p) => <Placement {...p} />,
   goal: (p) => <Goal {...p} />,
   checkpoint: (p) => <Checkpoint {...p} />,
+  exam: (p) => <Exam {...p} />,
   unit: (p) => <UnitPage {...p} />,
   review: (p) => <Review {...p} />,
   mistakes: (p) => <Mistakes {...p} />,
@@ -73,6 +75,7 @@ export const ROUTE_TITLES: Record<string, string> = {
   placement: 'Test xếp lớp',
   goal: 'Mục tiêu',
   checkpoint: 'Kiểm tra cuối tuần',
+  exam: 'Thi thử',
   unit: 'Bài học',
   review: 'Ôn hôm nay',
   mistakes: 'Sổ lỗi sai',

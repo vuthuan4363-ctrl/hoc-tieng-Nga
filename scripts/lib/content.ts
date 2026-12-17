@@ -7,6 +7,7 @@ import { join, relative } from 'node:path';
 import type { z } from 'zod';
 import {
   demoFileSchema,
+  examFileSchema,
   levelHoursSchema,
   lexiconFileSchema,
   placementFileSchema,
@@ -14,6 +15,7 @@ import {
   unitSchema,
   LEVELS,
   type DemoFile,
+  type ExamFile,
   type Entry,
   type Exercise,
   type LevelHours,
@@ -56,6 +58,7 @@ export interface ContentSet {
   lexicons: Loaded<LexiconFile>[];
   references: Loaded<ReferenceFile & { level: Level }>[];
   placements: Loaded<PlacementFile>[];
+  exams: Loaded<ExamFile>[];
   demo: Loaded<DemoFile> | null;
   levels: LevelInfo[];
   levelHours: LevelHours | null;
@@ -151,6 +154,18 @@ export function loadContent(): ContentSet {
     if (pf) placements.push({ file: rel(f), data: pf });
   }
   placements.sort((a, b) => LEVELS.indexOf(a.data.level) - LEVELS.indexOf(b.data.level));
+  const exams: Loaded<ExamFile>[] = [];
+  for (const f of walk(join(CONTENT, 'exam')).filter((f) => f.endsWith('.json'))) {
+    const ef = parseFile(examFileSchema, f, issues);
+    if (ef && f.split('/').pop() !== `${ef.level}.json`)
+      issues.push({
+        level: 'error',
+        file: rel(f),
+        path: 'level',
+        message: `Tên file phải là ${ef.level}.json`,
+      });
+    if (ef) exams.push({ file: rel(f), data: ef });
+  }
   const demoPath = join(CONTENT, 'demo', 'exercises.json');
   const demoData = existsSync(demoPath) ? parseFile(demoFileSchema, demoPath, issues) : null;
   const levels = (
@@ -173,6 +188,7 @@ export function loadContent(): ContentSet {
     lexicons,
     references,
     placements,
+    exams,
     demo: demoData ? { file: rel(demoPath), data: demoData } : null,
     levels,
     levelHours,
@@ -210,6 +226,13 @@ export function unitExercises(u: Unit): { ex: Exercise; path: string }[] {
     ...u.writing.exercises.map((ex, i) => ({ ex, path: `writing.exercises[${i}]` })),
     ...u.summary.test.map((ex, i) => ({ ex, path: `summary.test[${i}]` })),
   ];
+}
+
+/** Mọi bài tập của một bài thi thử, kèm đường dẫn. */
+export function examExercises(e: ExamFile): { ex: Exercise; path: string }[] {
+  return e.sections.flatMap((sec, i) =>
+    sec.exercises.map((ex, j) => ({ ex, path: `sections[${i}].exercises[${j}]` })),
+  );
 }
 
 /** Duyệt mọi chuỗi trong một đối tượng, kèm đường dẫn JSON. */
@@ -377,6 +400,15 @@ export function collectAudio(c: ContentSet): AudioItem[] {
   for (const { data: pf, file } of c.placements)
     for (const q of pf.questions)
       if (q.audio) add('common', `${file}#${q.id}`, [{ text: q.audio.ru, voice: q.audio.voice }]);
+  for (const { data: e, file } of c.exams) {
+    for (const { ex } of examExercises(e)) add(e.level, `${file}#${ex.id}`, exerciseAudio(ex));
+    for (const sec of e.sections)
+      for (const t of sec.speaking)
+        add(e.level, `${file}#${t.id}`, [
+          ...(t.question ? [{ text: t.question.ru, voice: t.question.voice }] : []),
+          ...t.sample.map((x) => ({ text: x.ru, voice: x.voice })),
+        ]);
+  }
   if (c.demo)
     for (const ex of c.demo.data.exercises)
       add('common', `${c.demo.file}#${ex.id}`, exerciseAudio(ex));

@@ -76,7 +76,12 @@
 - [x] **A1-14 «Что ты лю́бишь де́лать?»** — люби́ть + nguyên thể / + cách 4, chèn л (люблю́, гото́влю), -ова-/-ева- → -у-
       (рису́ю, танцу́ю), петь bất quy tắc; игра́ть в + cách 4 (thể thao) và на + cách 6 (nhạc cụ); phát âm л cứng / л mềm
       (у́гол — у́голь). Hội thoại: Ма́ша (xenia) và Минь (kseniya, «я ча́сто игра́ла»). 14 từ, 23 bài luyện, 64 đoạn audio mới.
-- [ ] Thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **Thi thử Элементарный** (`#/exam/a1`, nối từ cuối danh sách A1 ở trang Lộ trình). Hạ tầng mới: schema
+      `examFileSchema` (5 phần cố định theo ТРКИ), nạp/validate/audio/review cho `content/exam/<cấp>.json`, `public/data/<cấp>/exam.json`
+      được cache theo cấp. Đề tự soạn: 30 câu từ vựng – ngữ pháp, 4 bài đọc (10 câu), 13 câu nghe (giọng kseniya, xenia, baya),
+      2 bài viết tự chấm, 4 nhiệm vụ nói có ghi âm và tiêu chí tự chấm. Ngưỡng đạt 66% mỗi phần (xem QUESTIONS mục 12),
+      giữ điểm cao nhất trong meta `exam:a1`. Logic `src/lib/exam.ts` có unit test; e2e `tests/e2e/exam.spec.ts`.
+- [ ] Rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 

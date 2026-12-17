@@ -60,6 +60,17 @@ content/
   `content/lexicon/<cấp>.json`; khi soạn Unit tương ứng thì chuyển mục từ đó vào `unit.json`.
 - Audio câu nghe nằm ở `public/audio/common/` (test xếp lớp chạy trước khi biết cấp).
 
+## Bài thi thử cuối cấp (`content/exam/<cấp>.json`)
+
+- Đúng 5 phần theo thứ tự ТРКИ: `lexgram`, `reading`, `listening`, `writing`, `speaking`. Mỗi phần có `title`,
+  `minutes` (chỉ là gợi ý, app không đếm ngược) và `intro`.
+- Ba phần đầu dùng các dạng bài tập chung (≥ 10 bài mỗi phần; phần nghe chỉ gồm `listen-choose`, `dictation`).
+  Phần viết gồm bài `writing` (tự chấm theo tiêu chí). Phần nói dùng `speaking`: ≥ 3 nhiệm vụ, mỗi nhiệm vụ có yêu cầu,
+  câu hỏi có audio (tuỳ chọn), câu trả lời mẫu có audio và tiêu chí tự chấm.
+- `passPercent`: ngưỡng đạt cho mỗi phần. id bài tập dạng `<id bài thi>.<mã>`, ví dụ `a1-exam.lg05`.
+- Đề phải tự soạn; không chép hay phỏng theo đề thi thật hoặc sách luyện thi có bản quyền.
+- Kết quả lưu trong meta `exam:<cấp>` của tiến độ (có trong file sao lưu).
+
 ## Âm thanh
 
 Mọi văn bản cần đọc (từ, câu ví dụ, hội thoại, bài nghe, shadowing, bài tập nghe) được thu thập tự động. Sau khi sửa

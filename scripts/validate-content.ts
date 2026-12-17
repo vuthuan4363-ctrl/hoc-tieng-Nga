@@ -17,6 +17,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import {
+  EXAM_SECTIONS,
   LEVELS,
   PLACEMENT_MIN_PER_LEVEL,
   PLACEMENT_MIN_PER_SKILL,
@@ -39,6 +40,7 @@ import {
   collectAudio,
   dictionaryItems,
   loadContent,
+  examExercises,
   unitExercises,
   walkStrings,
   type Issue,
@@ -113,6 +115,40 @@ if (c.demo)
   for (const [i, ex] of c.demo.data.exercises.entries())
     claim(ex.id, c.demo.file, `exercises[${i}]`);
 
+/* ---------- 2b. bài thi thử cuối cấp ---------- */
+for (const { file, data: e } of c.exams) {
+  claim(e.id, file, 'id');
+  for (const { ex, path } of examExercises(e)) {
+    claim(ex.id, file, path);
+    if (!ex.id.startsWith(`${e.id}.`)) warn(file, path, `id bài tập nên bắt đầu bằng "${e.id}."`);
+  }
+  e.sections.forEach((sec, i) => {
+    const path = `sections[${i}]`;
+    if (sec.id !== EXAM_SECTIONS[i])
+      err(file, `${path}.id`, `phần thứ ${i + 1} phải là "${EXAM_SECTIONS[i]}"`);
+    sec.speaking.forEach((t, j) => claim(t.id, file, `${path}.speaking[${j}]`));
+    if (sec.id === 'speaking') {
+      if (sec.speaking.length < 3) err(file, path, 'phần nói cần ít nhất 3 nhiệm vụ');
+      if (sec.exercises.length)
+        err(file, path, 'phần nói chỉ dùng `speaking`, không dùng `exercises`');
+    } else {
+      if (sec.speaking.length) err(file, path, 'chỉ phần nói mới có `speaking`');
+      const min = sec.id === 'writing' ? 2 : 10;
+      if (sec.exercises.length < min)
+        err(file, path, `phần ${sec.id} cần ít nhất ${min} bài, mới có ${sec.exercises.length}`);
+      if (sec.id === 'writing' && sec.exercises.some((x) => x.type !== 'writing'))
+        warn(file, path, 'phần viết nên chỉ gồm bài dạng writing (tự chấm theo tiêu chí)');
+      if (sec.id !== 'writing' && sec.exercises.some((x) => x.type === 'writing'))
+        err(file, path, 'bài writing chỉ đặt trong phần viết');
+      if (
+        sec.id === 'listening' &&
+        sec.exercises.some((x) => x.type !== 'listen-choose' && x.type !== 'dictation')
+      )
+        err(file, path, 'phần nghe chỉ gồm bài nghe (listen-choose, dictation)');
+    }
+  });
+}
+
 // Thứ tự Unit trong một cấp phải liên tục 1, 2, 3…
 for (const L of LEVELS) {
   const orders = c.units.filter((u) => u.data.level === L).map((u) => u.data.order);
@@ -168,6 +204,7 @@ function checkRussian(obj: unknown, file: string, level: Level | null, base = ''
 for (const u of c.units) checkRussian(u.data, u.file, u.data.level);
 for (const l of c.lexicons) checkRussian(l.data, l.file, l.data.level);
 for (const r of c.references) checkRussian(r.data, r.file, r.data.level);
+for (const e of c.exams) checkRussian(e.data, e.file, e.data.level);
 if (c.demo) checkRussian(c.demo.data, c.demo.file, null);
 for (const L of c.levels) {
   checkRussian({ exam: L.exam, canDo: L.canDo }, 'content/config/levels.json', null, L.id);
@@ -278,6 +315,8 @@ for (const u of c.units)
   for (const { ex, path } of unitExercises(u.data)) checkExercise(ex, u.file, path);
 if (c.demo)
   c.demo.data.exercises.forEach((ex, i) => checkExercise(ex, c.demo!.file, `exercises[${i}]`));
+for (const e of c.exams)
+  for (const { ex, path } of examExercises(e.data)) checkExercise(ex, e.file, path);
 
 /* ---------- 6. bảng dạng từ ---------- */
 if (morph)
@@ -448,6 +487,7 @@ for (const u of c.units) checkReview(u.data, u.file);
 for (const l of c.lexicons) checkReview(l.data, l.file);
 for (const r of c.references) checkReview(r.data, r.file);
 for (const pf of c.placements) checkReview(pf.data, pf.file);
+for (const e of c.exams) checkReview(e.data, e.file);
 if (c.demo) checkReview(c.demo.data, c.demo.file);
 
 /* ---------- Báo cáo ---------- */

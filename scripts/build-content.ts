@@ -37,6 +37,7 @@ import {
   collectAudio,
   dictionaryItems,
   loadContent,
+  examExercises,
   unitExercises,
   walkStrings,
 } from './lib/content';
@@ -82,6 +83,7 @@ for (const u of c.units) tokensOf(u.data, levelTokens(u.data.level));
 for (const l of c.lexicons) tokensOf(l.data, levelTokens(l.data.level));
 for (const r of c.references) tokensOf(r.data, levelTokens(r.data.level));
 for (const pf of c.placements) tokensOf(pf.data, levelTokens(pf.data.level));
+for (const e of c.exams) tokensOf(e.data, levelTokens(e.data.level));
 if (c.demo) tokensOf(c.demo.data, levelTokens('a1'));
 
 // Mọi dạng đã gặp của từng mục từ điển (để tìm theo dạng biến đổi).
@@ -156,6 +158,8 @@ for (const info of c.levels) {
 
   const ref = c.references.find((r) => r.data.level === L);
   if (ref) list.push(write(`${L}/reference.json`, ref.data));
+  const exam = c.exams.find((e) => e.data.level === L);
+  if (exam) list.push(write(`${L}/exam.json`, exam.data));
 
   const audioDir = join(ROOT, 'public', 'audio', L);
   if (existsSync(audioDir))
@@ -174,6 +178,7 @@ for (const info of c.levels) {
     exam: info.exam,
     canDo: info.canDo,
     vocabTarget: info.vocabTarget,
+    mockExam: !!exam,
     unitsPlanned: info.unitsPlanned,
     units: units.map((u) => ({
       id: u.data.id,
@@ -251,6 +256,29 @@ for (const { file, data: pf } of c.placements)
   pf.questions.forEach((q, i) =>
     R({ id: q.id, file, path: `questions[${i}]`, kind: 'Test xếp lớp', title: q.prompt }, q),
   );
+for (const { file, data: e } of c.exams) {
+  R({ id: e.id, file, path: '', kind: 'Thi thử', title: `${e.titleRu} — ${e.titleVi}` }, e);
+  e.sections.forEach((sec, i) => {
+    R(
+      { id: `${e.id}.${sec.id}`, file, path: `sections[${i}]`, kind: 'Phần thi', title: sec.title },
+      sec,
+    );
+    sec.speaking.forEach((t, j) =>
+      R(
+        {
+          id: t.id,
+          file,
+          path: `sections[${i}].speaking[${j}]`,
+          kind: 'Nhiệm vụ nói',
+          title: t.prompt,
+        },
+        t,
+      ),
+    );
+  });
+  for (const { ex, path } of examExercises(e))
+    R({ id: ex.id, file, path, kind: `Bài tập (${ex.type})`, title: ex.instruction }, ex);
+}
 if (c.demo)
   c.demo.data.exercises.forEach((ex, i) =>
     R(
@@ -271,6 +299,7 @@ function groupTitle(id: string): string {
   const [kind, lv = ''] = id.split('/');
   if (kind === 'lexicon') return `Từ điển bổ sung ${lv.toUpperCase()}`;
   if (kind === 'placement') return `Test xếp lớp ${lv.toUpperCase()}`;
+  if (kind === 'exam') return `Thi thử ${lv.toUpperCase()}`;
   if (kind === 'demo') return 'Thư viện dạng bài tập';
   return id;
 }
