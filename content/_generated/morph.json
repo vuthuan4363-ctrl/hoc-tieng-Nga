@@ -345,6 +345,26 @@
    },
    "known": true
   },
+  "delat": {
+   "forms": {
+    "pres1sg": {
+     "given": "де́лаю",
+     "ok": true,
+     "pymorphy": "делаю"
+    },
+    "pres2sg": {
+     "given": "де́лаешь",
+     "ok": true,
+     "pymorphy": "делаешь"
+    },
+    "pres3pl": {
+     "given": "де́лают",
+     "ok": true,
+     "pymorphy": "делают"
+    }
+   },
+   "known": true
+  },
   "delo": {
    "forms": {
     "genPl": {
@@ -1795,6 +1815,16 @@
    },
    "known": true
   },
+  "muzyka": {
+   "forms": {
+    "genSg": {
+     "given": "му́зыки",
+     "ok": true,
+     "pymorphy": "музыки"
+    }
+   },
+   "known": true
+  },
   "mylo": {
    "forms": {
     "genSg": {
@@ -2096,6 +2126,26 @@
      "given": "отцы́",
      "ok": true,
      "pymorphy": "отцы"
+    }
+   },
+   "known": true
+  },
+  "otvechat": {
+   "forms": {
+    "pres1sg": {
+     "given": "отвеча́ю",
+     "ok": true,
+     "pymorphy": "отвечаю"
+    },
+    "pres2sg": {
+     "given": "отвеча́ешь",
+     "ok": true,
+     "pymorphy": "отвечаешь"
+    },
+    "pres3pl": {
+     "given": "отвеча́ют",
+     "ok": true,
+     "pymorphy": "отвечают"
     }
    },
    "known": true
@@ -2790,6 +2840,26 @@
    },
    "known": true
   },
+  "slushat": {
+   "forms": {
+    "pres1sg": {
+     "given": "слу́шаю",
+     "ok": true,
+     "pymorphy": "слушаю"
+    },
+    "pres2sg": {
+     "given": "слу́шаешь",
+     "ok": true,
+     "pymorphy": "слушаешь"
+    },
+    "pres3pl": {
+     "given": "слу́шают",
+     "ok": true,
+     "pymorphy": "слушают"
+    }
+   },
+   "known": true
+  },
   "sneg": {
    "forms": {
     "genSg": {
@@ -2846,6 +2916,26 @@
      "given": "спо́рта",
      "ok": true,
      "pymorphy": "спорта"
+    }
+   },
+   "known": true
+  },
+  "sprashivat": {
+   "forms": {
+    "pres1sg": {
+     "given": "спра́шиваю",
+     "ok": true,
+     "pymorphy": "спрашиваю"
+    },
+    "pres2sg": {
+     "given": "спра́шиваешь",
+     "ok": true,
+     "pymorphy": "спрашиваешь"
+    },
+    "pres3pl": {
+     "given": "спра́шивают",
+     "ok": true,
+     "pymorphy": "спрашивают"
     }
    },
    "known": true
@@ -3291,6 +3381,21 @@
      "given": "университе́ты",
      "ok": true,
      "pymorphy": "университеты"
+    }
+   },
+   "known": true
+  },
+  "uprazhnenie": {
+   "forms": {
+    "genSg": {
+     "given": "упражне́ния",
+     "ok": true,
+     "pymorphy": "упражнения"
+    },
+    "nomPl": {
+     "given": "упражне́ния",
+     "ok": true,
+     "pymorphy": "упражнения"
     }
    },
    "known": true
@@ -6504,6 +6609,16 @@
     ]
    }
   ],
+  "всегда": [
+   {
+    "lemma": "всегда",
+    "lemmaYo": "всегда",
+    "score": 1.0,
+    "tags": [
+     "ADVB"
+    ]
+   }
+  ],
   "встретимся": [
    {
     "lemma": "встретиться",
@@ -7921,6 +8036,54 @@
     ]
    }
   ],
+  "гуляем": [
+   {
+    "lemma": "гулять",
+    "lemmaYo": "гулять",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   }
+  ],
+  "гуляет": [
+   {
+    "lemma": "гулять",
+    "lemmaYo": "гулять",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
+    ]
+   }
+  ],
+  "гуляете": [
+   {
+    "lemma": "гулять",
+    "lemmaYo": "гулять",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   }
+  ],
   "гуляешь": [
    {
     "lemma": "гулять",
@@ -8658,6 +8821,54 @@
     ]
    }
   ],
+  "делает": [
+   {
+    "lemma": "делать",
+    "lemmaYo": "делать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "делаете": [
+   {
+    "lemma": "делать",
+    "lemmaYo": "делать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
+  "делаешь": [
+   {
+    "lemma": "делать",
+    "lemmaYo": "делать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
   "делам": [
    {
     "lemma": "дело",
@@ -8686,6 +8897,18 @@
     ]
    }
   ],
+  "делать": [
+   {
+    "lemma": "делать",
+    "lemmaYo": "делать",
+    "score": 1.0,
+    "tags": [
+     "INFN",
+     "impf",
+     "tran"
+    ]
+   }
+  ],
   "делах": [
    {
     "lemma": "дело",
@@ -8697,6 +8920,38 @@
      "loct",
      "neut",
      "plur"
+    ]
+   }
+  ],
+  "делаю": [
+   {
+    "lemma": "делать",
+    "lemmaYo": "делать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "делают": [
+   {
+    "lemma": "делать",
+    "lemmaYo": "делать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
     ]
    }
   ],
@@ -8852,6 +9107,28 @@
      "masc",
      "nomn",
      "plur"
+    ]
+   }
+  ],
+  "днем": [
+   {
+    "lemma": "день",
+    "lemmaYo": "день",
+    "score": 0.6087,
+    "tags": [
+     "NOUN",
+     "ablt",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "днем",
+    "lemmaYo": "днём",
+    "score": 0.3913,
+    "tags": [
+     "ADVB"
     ]
    }
   ],
@@ -13448,16 +13725,6 @@
     ]
    }
   ],
-  "или": [
-   {
-    "lemma": "или",
-    "lemmaYo": "или",
-    "score": 1.0,
-    "tags": [
-     "CONJ"
-    ]
-   }
-  ],
   "им": [
    {
     "lemma": "они",
@@ -13680,6 +13947,16 @@
      "masc",
      "nomn",
      "plur"
+    ]
+   }
+  ],
+  "иногда": [
+   {
+    "lemma": "иногда",
+    "lemmaYo": "иногда",
+    "score": 1.0,
+    "tags": [
+     "ADVB"
     ]
    }
   ],
@@ -15595,6 +15872,36 @@
      "datv",
      "inan",
      "masc",
+     "sing"
+    ]
+   }
+  ],
+  "конечно": [
+   {
+    "lemma": "конечно",
+    "lemmaYo": "конечно",
+    "score": 0.9464,
+    "tags": [
+     "CONJ",
+     "Prnt"
+    ]
+   },
+   {
+    "lemma": "конечно",
+    "lemmaYo": "конечно",
+    "score": 0.0357,
+    "tags": [
+     "PRCL"
+    ]
+   },
+   {
+    "lemma": "конечный",
+    "lemmaYo": "конечный",
+    "score": 0.0179,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
      "sing"
     ]
    }
@@ -20038,6 +20345,72 @@
     ]
    }
   ],
+  "музыка": [
+   {
+    "lemma": "музыка",
+    "lemmaYo": "музыка",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "музыки": [
+   {
+    "lemma": "музыка",
+    "lemmaYo": "музыка",
+    "score": 0.9821,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "музыка",
+    "lemmaYo": "музыка",
+    "score": 0.0089,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "музыка",
+    "lemmaYo": "музыка",
+    "score": 0.0089,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
+  "музыку": [
+   {
+    "lemma": "музыка",
+    "lemmaYo": "музыка",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
   "мы": [
    {
     "lemma": "мы",
@@ -23282,6 +23655,114 @@
     ]
    }
   ],
+  "отвечаем": [
+   {
+    "lemma": "отвечать",
+    "lemmaYo": "отвечать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   }
+  ],
+  "отвечает": [
+   {
+    "lemma": "отвечать",
+    "lemmaYo": "отвечать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
+    ]
+   }
+  ],
+  "отвечаешь": [
+   {
+    "lemma": "отвечать",
+    "lemmaYo": "отвечать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
+    ]
+   }
+  ],
+  "отвечать": [
+   {
+    "lemma": "отвечать",
+    "lemmaYo": "отвечать",
+    "score": 1.0,
+    "tags": [
+     "INFN",
+     "impf",
+     "intr"
+    ]
+   }
+  ],
+  "отвечаю": [
+   {
+    "lemma": "отвечать",
+    "lemmaYo": "отвечать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "pres",
+     "sing"
+    ]
+   }
+  ],
+  "отвечают": [
+   {
+    "lemma": "отвечать",
+    "lemmaYo": "отвечать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   }
+  ],
+  "отдыхаем": [
+   {
+    "lemma": "отдыхать",
+    "lemmaYo": "отдыхать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   }
+  ],
   "отдыхает": [
    {
     "lemma": "отдыхать",
@@ -23295,6 +23776,22 @@
      "intr",
      "pres",
      "sing"
+    ]
+   }
+  ],
+  "отдыхаете": [
+   {
+    "lemma": "отдыхать",
+    "lemmaYo": "отдыхать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
     ]
    }
   ],
@@ -24763,6 +25260,54 @@
     ]
    }
   ],
+  "пишем": [
+   {
+    "lemma": "писать",
+    "lemmaYo": "писать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
+  "пишет": [
+   {
+    "lemma": "писать",
+    "lemmaYo": "писать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "пишете": [
+   {
+    "lemma": "писать",
+    "lemmaYo": "писать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
   "пишешь": [
    {
     "lemma": "писать",
@@ -25599,6 +26144,76 @@
     ]
    }
   ],
+  "понимаем": [
+   {
+    "lemma": "понимать",
+    "lemmaYo": "понимать",
+    "score": 0.96,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "понимать",
+    "lemmaYo": "понимать",
+    "score": 0.04,
+    "tags": [
+     "PRTS",
+     "impf",
+     "masc",
+     "pres",
+     "pssv",
+     "sing"
+    ]
+   }
+  ],
+  "понимает": [
+   {
+    "lemma": "понимать",
+    "lemmaYo": "понимать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "понимаете": [
+   {
+    "lemma": "понимать",
+    "lemmaYo": "понимать",
+    "score": 0.8148,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "понимаете",
+    "lemmaYo": "понимаете",
+    "score": 0.1852,
+    "tags": [
+     "CONJ",
+     "Prnt"
+    ]
+   }
+  ],
   "понимаешь": [
    {
     "lemma": "понимать",
@@ -25665,6 +26280,28 @@
      "plur",
      "pres",
      "tran"
+    ]
+   }
+  ],
+  "потом": [
+   {
+    "lemma": "потом",
+    "lemmaYo": "потом",
+    "score": 0.9874,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "пот",
+    "lemmaYo": "пот",
+    "score": 0.0126,
+    "tags": [
+     "NOUN",
+     "ablt",
+     "inan",
+     "masc",
+     "sing"
     ]
    }
   ],
@@ -27133,6 +27770,20 @@
     ]
    }
   ],
+  "русскую": [
+   {
+    "lemma": "русский",
+    "lemmaYo": "русский",
+    "score": 1.0,
+    "tags": [
+     "ADJF",
+     "Subx",
+     "accs",
+     "femn",
+     "sing"
+    ]
+   }
+  ],
   "ручка": [
    {
     "lemma": "ручка",
@@ -28003,6 +28654,82 @@
     ]
    }
   ],
+  "слушает": [
+   {
+    "lemma": "слушать",
+    "lemmaYo": "слушать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "слушаешь": [
+   {
+    "lemma": "слушать",
+    "lemmaYo": "слушать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "слушать": [
+   {
+    "lemma": "слушать",
+    "lemmaYo": "слушать",
+    "score": 1.0,
+    "tags": [
+     "INFN",
+     "impf",
+     "tran"
+    ]
+   }
+  ],
+  "слушаю": [
+   {
+    "lemma": "слушать",
+    "lemmaYo": "слушать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "слушают": [
+   {
+    "lemma": "слушать",
+    "lemmaYo": "слушать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
   "снег": [
    {
     "lemma": "снег",
@@ -28820,6 +29547,82 @@
      "inan",
      "masc",
      "sing"
+    ]
+   }
+  ],
+  "спрашивает": [
+   {
+    "lemma": "спрашивать",
+    "lemmaYo": "спрашивать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "спрашиваешь": [
+   {
+    "lemma": "спрашивать",
+    "lemmaYo": "спрашивать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "спрашивать": [
+   {
+    "lemma": "спрашивать",
+    "lemmaYo": "спрашивать",
+    "score": 1.0,
+    "tags": [
+     "INFN",
+     "impf",
+     "tran"
+    ]
+   }
+  ],
+  "спрашиваю": [
+   {
+    "lemma": "спрашивать",
+    "lemmaYo": "спрашивать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "спрашивают": [
+   {
+    "lemma": "спрашивать",
+    "lemmaYo": "спрашивать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
     ]
    }
   ],
@@ -32271,6 +33074,84 @@
     ]
    }
   ],
+  "упражнение": [
+   {
+    "lemma": "упражнение",
+    "lemmaYo": "упражнение",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "inan",
+     "neut",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "упражнение",
+    "lemmaYo": "упражнение",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
+  "упражнении": [
+   {
+    "lemma": "упражнение",
+    "lemmaYo": "упражнение",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
+  "упражнения": [
+   {
+    "lemma": "упражнение",
+    "lemmaYo": "упражнение",
+    "score": 0.4,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "neut",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "упражнение",
+    "lemmaYo": "упражнение",
+    "score": 0.3,
+    "tags": [
+     "NOUN",
+     "inan",
+     "neut",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "упражнение",
+    "lemmaYo": "упражнение",
+    "score": 0.3,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "neut",
+     "plur"
+    ]
+   }
+  ],
   "уровень": [
    {
     "lemma": "уровень",
@@ -34804,6 +35685,78 @@
     ]
    }
   ],
+  "читаем": [
+   {
+    "lemma": "читаемый",
+    "lemmaYo": "читаемый",
+    "score": 0.3333,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "читать",
+    "lemmaYo": "читать",
+    "score": 0.3333,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "читать",
+    "lemmaYo": "читать",
+    "score": 0.3333,
+    "tags": [
+     "PRTS",
+     "impf",
+     "masc",
+     "pres",
+     "pssv",
+     "sing"
+    ]
+   }
+  ],
+  "читает": [
+   {
+    "lemma": "читать",
+    "lemmaYo": "читать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "читаете": [
+   {
+    "lemma": "читать",
+    "lemmaYo": "читать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
   "читаешь": [
    {
     "lemma": "читать",
@@ -36259,6 +37212,7 @@
   "веселые": "весёлые",
   "веселый": "весёлый",
   "возьмешь": "возьмёшь",
+  "днем": "днём",
   "ее": "её",
   "елка": "ёлка",
   "елки": "ёлки",

@@ -70,6 +70,7 @@ bash scripts/fetch-voices.sh        # lần đầu: tải mô hình Silero v5_6_
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements-audio.txt -r scripts/requirements-lemmas.txt
 npm run build:lemmas                # cập nhật bảng dạng từ
 npm run build:audio -- --prune      # sinh audio còn thiếu, xoá file không còn dùng
+npm run build:audio -- --redo "коне́чно"  # sinh lại các đoạn chứa chuỗi này (sau khi thêm ngoại lệ trong content/audio/overrides.json)
 npm run validate:content
 ```
 

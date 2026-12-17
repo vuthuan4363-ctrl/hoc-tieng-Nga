@@ -56,10 +56,13 @@ if (bad.length) {
 const AUDIO = join(ROOT, 'public', 'audio');
 const wanted = new Set<string>();
 const jobs: { voice: string; text: string; say: string; out: string }[] = [];
+// `--redo <chuỗi>`: sinh lại các đoạn có chứa chuỗi này (ví dụ sau khi thêm một ngoại lệ phát âm).
+const redoAt = process.argv.indexOf('--redo');
+const redo = redoAt > 0 ? process.argv[redoAt + 1]?.normalize('NFC').toLowerCase() : undefined;
 for (const it of items) {
   const out = join(AUDIO, it.bucket, `${audioKey(it.voice, it.text)}.mp3`);
   wanted.add(out);
-  if (!existsSync(out))
+  if (!existsSync(out) || (redo && it.text.normalize('NFC').toLowerCase().includes(redo)))
     jobs.push({
       voice: it.voice,
       text: it.text,

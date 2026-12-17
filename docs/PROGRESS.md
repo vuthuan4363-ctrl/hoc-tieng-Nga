@@ -32,7 +32,13 @@
       учи́ться ở thì hiện tại; phát âm: giới từ đọc liền, в → [f] trước phụ âm vô thanh. Hội thoại hai người nói nữ
       (Ма́ша — xenia, Минь — kseniya), bài nghe do А́нна kể. 19 từ (7 từ chuyển từ lexicon), 26 bài luyện tập,
       3 bài nghe, 10 câu kiểm tra; 76 đoạn audio mới.
-- [ ] A1-05 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-05 «Что ты де́лаешь?»** — chia động từ nhóm 1 ở thì hiện tại (-ю/-ешь/-ет/-ем/-ете/-ют; đuôi nhấn -ёшь;
+      писа́ть: пишу́, пи́шешь), у́тром/днём/ве́чером, всегда́/ча́сто/иногда́; phát âm: đuôi động từ không nhấn,
+      phân biệt чита́ет/чита́ют. Hội thoại Ма́ша (xenia) và Минь (kseniya); bài nghe do И́ра kể. 21 từ (8 từ chuyển từ
+      lexicon), 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 92 đoạn audio mới.
+- [x] Ngoại lệ phát âm коне́чно → [ʂn] trong `content/audio/overrides.json`; `build:audio -- --redo <chuỗi>` sinh lại
+      các đoạn chứa chuỗi đó.
+- [ ] A1-06 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 
