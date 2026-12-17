@@ -99,3 +99,10 @@ Mỗi mục: quyết định — lý do — hệ quả.
       của Silero hoặc thay toàn bộ audio** (thu âm người thật theo `docs/RECORDING-GUIDE.md`, hoặc dùng giọng TTS có
       giấy phép cho phép thương mại).
     - Tên file audio có chứa tên giọng (`audioKey`), nên đổi giọng thì mọi file đổi tên và cache cũ tự hết hạn.
+33. **Người nói trong hội thoại là nữ**, để khớp với giọng đọc (mục 32).
+    - A0: Па́па/Сын → Ма́ма/Дочь.
+    - A1-01: Минь là nữ sinh viên; Серге́й Ива́нович → Светла́на Ива́новна; Макси́м → Ма́ша. Người kể bài nghe là И́ра,
+      thay cho Ива́н.
+    - Ba người nói dùng ba giọng: `kseniya`, `xenia`, `baya`.
+    - Nhân vật nam chỉ còn được nhắc tới trong câu. Ngữ pháp vẫn dạy đủ dạng nam và nữ.
+    - Quy tắc chi tiết ở `docs/CONTENT-GUIDE.md`.

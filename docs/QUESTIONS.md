@@ -6,9 +6,7 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
    - **Giấy phép.** Kho silero-models ghi hai giấy phép khác nhau: README là CC BY-NC 4.0, file LICENSE là
      CC BY-NC-SA 4.0. Agent đang áp dụng bản chặt hơn và phát hành audio theo CC BY-NC-SA 4.0. Chủ dự án có muốn
      hỏi Silero (hello@silero.ai) để xác nhận không?
-   - **Nhân vật nam trong hội thoại.** Mọi nhân vật hội thoại hiện có đều là nam (Па́па, Сын, Серге́й Ива́нович,
-     Макси́м) nhưng do giọng nữ đọc. Có nên đổi nhân vật sang nữ (Ма́ма, Дочь, А́нна Серге́евна…) và sửa các dạng
-     theo giống trong lời thoại không?
+   - ~~Nhân vật nam trong hội thoại~~: đã đổi sang nhân vật nữ theo quyết định của chủ dự án (DECISIONS mục 33).
 2. ~~**Chuỗi giấy phép của giọng `dmitri`.**~~ Không còn áp dụng: Piper đã bị bỏ khỏi bản build.
 3. **Tài liệu chính thức về tối thiểu từ vựng và yêu cầu ТРКИ.** Số từ ở `content/config/levels.json` lấy đúng theo
    bảng trong CLAUDE.md (mục 4.1, «xấp xỉ»). Agent chưa đối chiếu được với văn bản hiện hành của Минобрнауки /

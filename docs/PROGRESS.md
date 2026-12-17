@@ -13,7 +13,12 @@
       trang Giới thiệu, DECISIONS mục 32 (thu phí/quảng cáo thì phải mua giấy phép thương mại hoặc thay audio).
 - [x] Trang ẩn `#/admin/audio` (nghe thường/chậm, đánh dấu lỗi, xuất JSON), kiểm tra văn bản TTS, audio người thật,
       nút nghe chậm 0,75×: đưa từ nhánh 2b sang PR này.
-- Câu hỏi (QUESTIONS mục 1): xác nhận giấy phép với Silero; có đổi các nhân vật nam trong hội thoại sang nữ không.
+- [x] Theo quyết định của chủ dự án, người nói trong hội thoại là nữ.
+  - A0: Ма́ма/Дочь. A1-01: Минь (nữ), Светла́на Ива́новна, Ма́ша; người kể bài nghe là И́ра.
+  - Các nhân vật nam vẫn được nhắc tới trong câu, ngữ pháp vẫn dạy đủ dạng nam và nữ (DECISIONS mục 33,
+    CONTENT-GUIDE).
+  - Đã sinh lại 38 đoạn audio liên quan.
+- Câu hỏi (QUESTIONS mục 1): xác nhận giấy phép với Silero.
 
 ### Đổi font tiêu đề sang Montserrat (PR riêng, 2026-12-17)
 

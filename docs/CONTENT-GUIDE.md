@@ -77,6 +77,17 @@ Giọng (Silero, đều là nữ): thuộc tính `voice` (`kseniya` | `xenia` | 
 `kseniya`. Hội thoại hai người: người thứ nhất `kseniya`, người thứ hai `xenia`; người thứ ba (nếu có) `baya`.
 Trọng âm được truyền cho Silero từ dấu U+0301 (đổi thành `+`), nên văn bản bắt buộc có đủ trọng âm và ё.
 
+**Người nói là nữ (quy tắc của chủ dự án, áp dụng cho mọi Unit):**
+
+- Mọi giọng đọc đều là nữ, nên mọi nhân vật NÓI trong hội thoại, bài nghe độc thoại và nhập vai phải là nữ: Ма́ма,
+  Дочь, Светла́на Ива́новна, Ма́ша, И́ра…
+- Lời của người nói dùng đúng giống cái: động từ quá khứ (была́, пришла́), tính từ ngắn (ра́да, гото́ва), danh từ
+  nghề nghiệp (студе́нтка; преподава́тель, врач dùng chung cho cả hai giống). Bản dịch tiếng Việt phải khớp: «cô»,
+  «mẹ», «con gái»…
+- Nhân vật nam vẫn được NHẮC TỚI trong câu như bình thường: «Э́то мой брат.», «А па́па? Па́па до́ма?».
+- Phần ngữ pháp, bảng và câu ví dụ vẫn dạy đủ dạng nam và nữ (Я студе́нт / Я студе́нтка, был / была́), để người học
+  nam nói đúng giống của mình.
+
 ## Duyệt nội dung
 
 Nội dung mới luôn có `"reviewed": false, "reviewer": null`. Người duyệt dùng trang ẩn `#/admin/review`, xuất file và
