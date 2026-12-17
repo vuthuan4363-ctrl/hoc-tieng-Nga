@@ -48,7 +48,11 @@
       -а/-я: бра́та; па́пу), хоте́ть (+ cách 4 / + nguyên mẫu), hỏi giá сто́ит/сто́ят, рубль/рубля́/рубле́й; phát âm: hai
       mức giảm nguyên âm (молоко́ [məlɐˈko]). Hội thoại người bán hàng nữ (xenia) và Минь (kseniya). 19 từ (2 từ
       chuyển từ lexicon), 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 72 đoạn audio mới.
-- [ ] A1-08 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-08 «Кото́рый час?»** — hỏi và nói giờ (час/часа́/часо́в, мину́та/мину́ты/мину́т; в + giờ), ngày trong tuần
+      (в + cách 4: в сре́ду, во вто́рник), số đếm 11–1000; phát âm: -дцать [t͡sː], phân biệt двена́дцать/два́дцать.
+      Hội thoại Ма́ша (xenia) và Минь (kseniya); bài nghe do И́ра kể. 22 từ (3 từ chuyển từ lexicon), 16 số đếm phụ
+      thêm vào `content/lexicon/a1.json` cho bảng tra, 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 91 đoạn audio mới.
+- [ ] A1-09 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 
