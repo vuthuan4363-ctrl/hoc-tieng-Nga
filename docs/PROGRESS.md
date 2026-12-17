@@ -1,6 +1,15 @@
 # Tiến độ dự án
 
-## Trạng thái: PR 2a đã gộp (#2); PR sửa giao diện nhỏ (#3) chờ gộp; tiếp theo là PR 2b
+## Trạng thái: PR 2a (#2) và PR sửa giao diện (#3) đã gộp; PR đổi font tiêu đề chờ gộp; PR 2b đang làm (A1-02, A1-03 xong trên nhánh riêng)
+
+### Đổi font tiêu đề sang Montserrat (PR riêng, 2026-12-17)
+
+- [x] Tiêu đề Montserrat 700 (hero, số liệu lớn, logo 800), `letter-spacing -0.02em`, `line-height 1.1`; nội dung
+      Manrope 400–600. Bỏ Unbounded khỏi bản build, package.json, CREDITS. Logo và icon PWA vẽ lại từ glyph Я Montserrat.
+- [x] Phát hiện Manrope không có U+0301 → chữ Kirin trong nội dung dùng Montserrat 400–600 (DECISIONS mục 30).
+- [x] `tests/e2e/fonts.spec.ts`: phân tích điểm ảnh vị trí dấu trọng âm trên từng nguyên âm + ảnh mẫu «Моя́ семья́».
+- [x] DESIGN.md mục 2.2, trang Giới thiệu, `build:fonts` chạy prettier.
+- Bước tiếp: sau khi gộp, gộp main vào nhánh 2b (bỏ cách dùng Noto Sans cho Kirin ở đó) rồi làm tiếp A1-04.
 
 ### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
 
@@ -25,7 +34,7 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
 ### Giai đoạn 2a — từng bước
 
 - [x] **A. Design tokens** — `src/styles/tokens.css` theo DESIGN.md (đã chỉnh AA: `--ok` sáng `#0B7A4F`,
-      `--pri-soft` tối `#1B2349`, chữ tối trên nút chính/xanh lá ở chế độ tối); font Unbounded 600/700 + Manrope
+      `--pri-soft` tối `#1B2349`, chữ tối trên nút chính/xanh lá ở chế độ tối); font ~~Unbounded 600/700~~ (nay Montserrat) + Manrope
       biến thiên + Noto Sans dự phòng (IPA) tự host qua `npm run build:fonts`; logo chữ Я + chấm đỏ, favicon SVG và
       icon PWA mới (`npm run build:icons`); test tương phản `tests/unit/contrast.test.ts` (53 cặp).
 - [x] **B. Bố cục** — thanh trên (logo, chip chuỗi ngày/XP, nút menu trang phụ: Tiến độ, Sổ lỗi sai, Bảng tra,

@@ -42,13 +42,19 @@ Viết một test tự động kiểm tra độ tương phản của các cặp 
 
 ### 2.2 Chữ
 
-- **Tiêu đề**: Unbounded 600/700. Font này có đủ chữ Kirin và chữ Việt.
-- **Nội dung**: Manrope 400–800.
-- Tự host bằng gói `@fontsource/unbounded` và `@fontsource/manrope`, chỉ lấy các subset `latin`, `latin-ext`,
-  `cyrillic`, `vietnamese`, định dạng woff2, `font-display: swap`. Ghi giấy phép OFL vào `CREDITS.md`.
-- **Kiểm tra dấu trọng âm**: dấu ´ (U+0301) phải nằm đúng trên nguyên âm ở cả hai font, cả chữ thường lẫn chữ hoa.
-  Nếu font nào hiển thị lệch, dùng font dự phòng cho riêng các từ tiếng Nga có dấu (ví dụ Noto Sans)
-  và chụp ảnh so sánh trong test e2e.
+- **Tiêu đề**: Montserrat 700 (thẻ hero và số liệu lớn được dùng 800), `letter-spacing: -0.02em`, `line-height: 1.1`.
+  Token: `--font-head`, `--head-weight`, `--head-weight-hero`, `--head-letter`, `--head-lh`.
+- **Nội dung**: Manrope 400–600 cho chữ Latin và chữ Việt.
+- **Chữ Kirin trong nội dung**: Manrope **không có** ký tự dấu trọng âm U+0301 và không có điểm neo dấu cho nguyên âm
+  Kirin, nên trình duyệt ghép dấu lệch hoặc làm chữ rộng ra. Vì vậy subset `cyrillic` của Manrope không được nạp;
+  chữ Kirin trong nội dung rơi về Montserrat 400/500/600 (đặt dấu đúng trên mọi nguyên âm, chữ thường và chữ hoa).
+- Tự host bằng `@fontsource/montserrat` (700/800: subset `latin`, `latin-ext`, `cyrillic`, `vietnamese`;
+  400–600: chỉ `cyrillic`) và `@fontsource-variable/manrope` (`latin`, `latin-ext`, `vietnamese`); Noto Sans
+  `latin-ext` làm dự phòng cho ký hiệu IPA. Định dạng woff2, `font-display: swap`. Giấy phép OFL ghi trong `CREDITS.md`.
+- **Chế độ font dễ đọc**: tiêu đề dùng cùng font nội dung, bỏ khoảng chữ âm, `line-height` 1.3.
+- **Kiểm tra dấu trọng âm**: `tests/e2e/fonts.spec.ts` chụp từng nguyên âm có và không có U+0301 ở tiêu đề (700, 800)
+  và nội dung (400, 600), phân tích điểm ảnh: chữ không được rộng ra, dấu phải nằm trên đỉnh chữ và căn giữa trong
+  phạm vi nét chữ. Thêm một ảnh mẫu («Моя́ семья́», «А́нна и Ю́рий»…) so với ảnh gốc.
 - Cỡ chữ: tiêu đề trang `clamp(26px, 3.4vw, 38px)`; tiêu đề thẻ 17px; nội dung 16px; chữ phụ 13–14px (không nhỏ hơn 13px).
   **Câu tiếng Nga trong bài tập: 20–22px**, đậm, line-height 1.7 để dấu trọng âm không chạm dòng trên.
 
@@ -80,7 +86,7 @@ Viết một test tự động kiểm tra độ tương phản của các cặp 
 
 | Thành phần | Mô tả |
 |---|---|
-| **Logo** | Ô vuông bo góc 12px màu `--pri`, chữ Я trắng font Unbounded, chấm đỏ nhỏ ở góc trên bên phải. Xuất thêm `favicon.svg` và icon PWA 192/512px. |
+| **Logo** | Ô vuông bo góc 12px màu `--pri`, chữ Я trắng font Montserrat 800 (icon PWA vẽ từ đường nét glyph Я, không cần font lúc chạy), chấm đỏ nhỏ ở góc trên bên phải. Xuất thêm `favicon.svg` và icon PWA 192/512px. |
 | **Thẻ bài tiếp theo (hero)** | Nền `--pri`, chữ trắng. Trái: nhãn cấp/Unit, tên bài tiếng Nga (to), tên tiếng Việt, thanh các phần của bài (vàng là đã xong), nút trắng "Học tiếp". Phải: minh hoạ SVG. |
 | **Vòng mục tiêu ngày** | Vòng tròn tiến độ (conic-gradient hoặc SVG) màu `--ok`, số phút ở giữa; dưới là 7 ô ngày trong tuần (vàng là đã học, viền nét đứt là hôm nay). |
 | **Thẻ ôn tập** | Số thẻ đến hạn thật to màu `--pri`, ước tính số phút, nút "Ôn ngay", các chip phân loại. |

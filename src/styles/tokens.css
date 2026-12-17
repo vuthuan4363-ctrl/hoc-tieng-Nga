@@ -52,9 +52,17 @@
   --border-card: 1px solid var(--line);
 
   /* ---------- Chữ ---------- */
-  --font-head: 'Unbounded', 'Manrope', system-ui, sans-serif;
+  /* Tiêu đề: Montserrat 700 (800 cho thẻ hero, số liệu lớn), chữ khít -0.02em, dòng 1.1 (DESIGN.md 2.2). */
+  --font-head: 'Montserrat', 'Manrope', system-ui, sans-serif;
+  --head-weight: 700;
+  --head-weight-hero: 800;
+  --head-letter: -0.02em;
+  --head-lh: 1.1;
+  /* Nội dung: Manrope. Chữ Kirin rơi xuống Montserrat vì Manrope không có dấu trọng âm U+0301
+     (xem scripts/copy-fonts.ts). */
   --font-sans:
-    'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif;
+    'Manrope', 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Arial,
+    sans-serif;
   /* Ký hiệu IPA: Manrope thiếu nhiều ký tự IPA nên dùng Noto Sans. */
   --font-ipa: 'Noto Sans', 'Manrope', system-ui, sans-serif;
   --font-scale: 1;
@@ -192,7 +200,9 @@
   --letter: 0.02em;
   --word: 0.12em;
   --fs-ru: calc(1.1875rem * var(--font-scale));
-  --font-head: 'Manrope', system-ui, sans-serif;
+  --font-head: 'Manrope', 'Montserrat', system-ui, sans-serif;
+  --head-letter: var(--letter);
+  --head-lh: 1.3;
 }
 
 @media (prefers-reduced-motion: reduce) {
