@@ -11,6 +11,7 @@ import { loadPlanData } from '../../lib/plan-state';
 import { useAsync } from '../../lib/useAsync';
 import { PlanPanel } from '../plan/PlanPanel';
 import p from '../pages.module.css';
+import { noBreakHyphens } from '../../lib/nobr';
 
 function OfflineButton({ level }: { level: CatalogLevel }) {
   const [state, setState] = useState<
@@ -139,7 +140,8 @@ export default function LearnPage() {
                             </span>
                             <span class={p.listItemMain}>
                               <span class={p.title}>
-                                Unit {u.order}: <span lang="ru">{u.titleRu}</span> — {u.titleVi}
+                                Unit {u.order}: <span lang="ru">{noBreakHyphens(u.titleRu)}</span> —{' '}
+                                {u.titleVi}
                               </span>
                               <span class={p.sub}>
                                 {STATUS_TEXT[s]} · {u.minutes} phút · {u.vocabCount} từ ·{' '}

@@ -29,6 +29,7 @@ import { ExerciseRunner } from '../exercises/ExerciseRunner';
 import p from '../pages.module.css';
 import { PART_LABELS } from './parts';
 import { Recorder } from './Recorder';
+import { noBreakHyphens } from '../../lib/nobr';
 
 interface PartProps {
   unit: Unit;
@@ -487,7 +488,7 @@ export default function UnitPage({ route }: PageProps) {
           <a href={href('/path')}>Lộ trình</a> › {unit.level.toUpperCase()} · Unit {unit.order}
         </p>
         <h1 class={p.unitTitle}>
-          <span lang="ru">{unit.titleRu}</span>
+          <span lang="ru">{noBreakHyphens(unit.titleRu)}</span>
           <span class={p.unitTitleVi}>{unit.titleVi}</span>
         </h1>
         {!locked && (

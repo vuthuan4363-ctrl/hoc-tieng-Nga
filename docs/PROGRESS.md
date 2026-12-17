@@ -42,6 +42,8 @@
       trọng âm chuyển смотрю́ — смо́тришь), «говорю́ по-ру́сски» ↔ «зна́ю ру́сский язы́к», учи́ть ↔ учи́ться; phát âm:
       о không nhấn khi trọng âm chuyển. Hội thoại Светла́на Ива́новна (xenia) và Минь (kseniya); bài nghe do И́ра kể.
       18 từ (6 từ chuyển từ lexicon), 23 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 62 đoạn audio mới.
+- [x] Tiêu đề Unit có từ gạch nối (по-ру́сски) không còn bị ngắt dòng sau «по-» (`src/lib/nobr.tsx`, lớp `.nobr`; từ bấm
+      tra được trong RuText cũng vậy).
 - [ ] A1-07 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)

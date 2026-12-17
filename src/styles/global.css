@@ -241,3 +241,8 @@ html.immersive-open body {
   border-radius: 50% !important;
   flex: none;
 }
+
+/* Không ngắt dòng giữa từ có gạch nối (по-ру́сски): tránh «по-» ở cuối dòng. */
+.nobr {
+  white-space: nowrap;
+}

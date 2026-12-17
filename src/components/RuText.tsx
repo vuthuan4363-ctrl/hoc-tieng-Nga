@@ -60,7 +60,7 @@ export function RuText({ text, as = 'span', class: c, plain, lang }: Props) {
           <button
             key={i}
             type="button"
-            class={s.word}
+            class={tok.text.includes('-') ? `${s.word} nobr` : s.word}
             lang="ru"
             tabIndex={tabIndex}
             aria-haspopup="dialog"
