@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR 2a (#2) và PR sửa giao diện (#3) đã gộp; đang làm PR 2b
+## Trạng thái: PR 2a (#2), PR sửa giao diện (#3), PR đổi font (#4) đã gộp; đang làm PR 2b
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
 
@@ -10,8 +10,8 @@
       10 câu kiểm tra; 91 đoạn audio mới.
 - [x] **Sửa lỗi hiển thị dấu trọng âm (ảnh hưởng mọi trang, cả A0)**: Manrope không có dấu tổ hợp U+0301 và không
       có điểm neo dấu trên nguyên âm Kirin (kiểm tra bằng fontTools, kể cả bản đầy đủ trên google/fonts), nên «моя́»
-      bị vẽ dấu lệch. Bỏ subset cyrillic của Manrope; chữ Kirin trong thân bài dùng Noto Sans bản biến thiên
-      (100–900, có U+0301 và neo dấu cho mọi nguyên âm). Xem DECISIONS mục 30.
+      bị vẽ dấu lệch. Cách sửa tạm bằng Noto Sans trên nhánh này đã được thay bằng PR font #4: chữ Kirin trong
+      nội dung dùng Montserrat 400–600 (DECISIONS mục 30).
 - [x] Bảng 4–5 cột vừa khổ 375px (thu đệm ngang của ô bảng ở màn hình ≤ 480px).
 - [x] `build_lemmas.py`: chấp nhận biến thể chuẩn khác có trong bảng dạng của pymorphy3 (учителя́ / учители).
 - [x] **A1-03 «Моя́ семья́»** — gia đình; tính từ hoà hợp ở cách 1 (-ый/-о́й/-ий, quy tắc 7 chữ), како́й,
@@ -28,6 +28,15 @@
   - nút «Nghe chậm» 0,75× cho mỗi câu hội thoại (giữ cao độ); trò Nghe và gõ dùng chung tốc độ này;
   - QUESTIONS mục 11: cần người bản ngữ nghe duyệt audio A0–A1.
 - [ ] A1-04 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+
+### Đổi font tiêu đề sang Montserrat (PR riêng, 2026-12-17)
+
+- [x] Tiêu đề Montserrat 700 (hero, số liệu lớn, logo 800), `letter-spacing -0.02em`, `line-height 1.1`; nội dung
+      Manrope 400–600. Bỏ Unbounded khỏi bản build, package.json, CREDITS. Logo và icon PWA vẽ lại từ glyph Я Montserrat.
+- [x] Phát hiện Manrope không có U+0301 → chữ Kirin trong nội dung dùng Montserrat 400–600 (DECISIONS mục 30).
+- [x] `tests/e2e/fonts.spec.ts`: phân tích điểm ảnh vị trí dấu trọng âm trên từng nguyên âm + ảnh mẫu «Моя́ семья́».
+- [x] DESIGN.md mục 2.2, trang Giới thiệu, `build:fonts` chạy prettier.
+- [x] Đã gộp (#4) và gộp main vào nhánh 2b.
 
 ### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
 
@@ -52,7 +61,7 @@ Cài đặt. Audio nén MP3 32 kbps, tải theo cấp; dừng hỏi nếu repo v
 ### Giai đoạn 2a — từng bước
 
 - [x] **A. Design tokens** — `src/styles/tokens.css` theo DESIGN.md (đã chỉnh AA: `--ok` sáng `#0B7A4F`,
-      `--pri-soft` tối `#1B2349`, chữ tối trên nút chính/xanh lá ở chế độ tối); font Unbounded 600/700 + Manrope
+      `--pri-soft` tối `#1B2349`, chữ tối trên nút chính/xanh lá ở chế độ tối); font ~~Unbounded 600/700~~ (nay Montserrat) + Manrope
       biến thiên + Noto Sans dự phòng (IPA) tự host qua `npm run build:fonts`; logo chữ Я + chấm đỏ, favicon SVG và
       icon PWA mới (`npm run build:icons`); test tương phản `tests/unit/contrast.test.ts` (53 cặp).
 - [x] **B. Bố cục** — thanh trên (logo, chip chuỗi ngày/XP, nút menu trang phụ: Tiến độ, Sổ lỗi sai, Bảng tra,
