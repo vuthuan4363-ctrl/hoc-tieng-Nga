@@ -1,0 +1,1876 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-04",
+  "level": "a1",
+  "order": 4,
+  "titleRu": "Где вы живёте?",
+  "titleVi": "Bạn sống ở đâu? · Cách 6 với в, на",
+  "minutes": 55,
+  "topics": ["nơi ở", "nơi làm việc", "cách 6", "giới từ в, на"],
+  "goals": [
+    "Hỏi và trả lời «Где?» — ở đâu.",
+    "Đổi danh từ sang cách 6 sau в và на: в шко́ле, в Росси́и, на ры́нке.",
+    "Chọn đúng в hay на cho các nơi chốn thường gặp.",
+    "Nói mình và gia đình sống, học, làm việc ở đâu với жить, рабо́тать, учи́ться.",
+    "Đọc giới từ liền với từ sau, đúng [v] hay [f]."
+  ],
+  "vocab": [
+    {
+      "id": "zhit",
+      "ru": "жить",
+      "ipa": "ʐɨtʲ",
+      "vi": ["sống"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "живу́",
+        "pres2sg": "живёшь",
+        "pres3pl": "живу́т"
+      },
+      "examples": [
+        {
+          "ru": "Где ты живёшь? — Я живу́ в общежи́тии.",
+          "vi": "Cậu sống ở đâu? — Mình sống ở ký túc xá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Chia: живу́, живёшь, живёт, живём, живёте, живу́т. Có ё ở ngôi ты, он, мы, вы."
+    },
+    {
+      "id": "rabotat",
+      "ru": "рабо́тать",
+      "ipa": "rɐˈbotətʲ",
+      "vi": ["làm việc"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "рабо́таю",
+        "pres2sg": "рабо́таешь",
+        "pres3pl": "рабо́тают"
+      },
+      "examples": [
+        {
+          "ru": "Ма́ма рабо́тает в больни́це.",
+          "vi": "Mẹ làm việc ở bệnh viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Chia: рабо́таю, рабо́таешь, рабо́тает, рабо́таем, рабо́таете, рабо́тают."
+    },
+    {
+      "id": "uchitsja",
+      "ru": "учи́ться",
+      "ipa": "ʊˈtɕitsə",
+      "vi": ["học (ở trường, đại học)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "учу́сь",
+        "pres2sg": "у́чишься",
+        "pres3pl": "у́чатся"
+      },
+      "examples": [
+        {
+          "ru": "Я учу́сь в университе́те.",
+          "vi": "Tôi học ở trường đại học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Chia: учу́сь, у́чишься, у́чится, у́чимся, у́читесь, у́чатся. Trọng âm chuyển: учу́сь nhưng у́чишься. Đuôi -ться, -тся đọc [t͡sə]."
+    },
+    {
+      "id": "universitet",
+      "ru": "университе́т",
+      "ipa": "ʊnʲɪvʲɪrsʲɪˈtʲet",
+      "vi": ["trường đại học"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "университе́та",
+        "nomPl": "университе́ты"
+      },
+      "examples": [
+        {
+          "ru": "Университе́т в це́нтре.",
+          "vi": "Trường đại học ở trung tâm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "biblioteka",
+      "ru": "библиоте́ка",
+      "ipa": "bʲɪblʲɪɐˈtʲekə",
+      "vi": ["thư viện"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "библиоте́ки",
+        "nomPl": "библиоте́ки"
+      },
+      "examples": [
+        {
+          "ru": "Сейча́с я в библиоте́ке.",
+          "vi": "Bây giờ tôi đang ở thư viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "magazin",
+      "ru": "магази́н",
+      "ipa": "məɡɐˈzʲin",
+      "vi": ["cửa hàng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "магази́на",
+        "nomPl": "магази́ны"
+      },
+      "examples": [
+        {
+          "ru": "Ма́ша сейча́с в магази́не.",
+          "vi": "Masha đang ở cửa hàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kvartira",
+      "ru": "кварти́ра",
+      "ipa": "kvɐrˈtʲirə",
+      "vi": ["căn hộ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "кварти́ры",
+        "nomPl": "кварти́ры"
+      },
+      "examples": [
+        {
+          "ru": "Моя́ кварти́ра в це́нтре.",
+          "vi": "Căn hộ của tôi ở trung tâm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rabota",
+      "ru": "рабо́та",
+      "ipa": "rɐˈbotə",
+      "vi": ["công việc; chỗ làm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "рабо́ты",
+        "nomPl": "рабо́ты"
+      },
+      "note": "«Ở chỗ làm» là на рабо́те (dùng на, không dùng в).",
+      "examples": [
+        {
+          "ru": "Па́па сейча́с на рабо́те.",
+          "vi": "Bố đang ở chỗ làm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bolnitsa",
+      "ru": "больни́ца",
+      "ipa": "bɐlʲˈnʲit͡sə",
+      "vi": ["bệnh viện"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "больни́цы",
+        "nomPl": "больни́цы"
+      },
+      "examples": [
+        {
+          "ru": "Моя́ мать — врач. Она́ рабо́тает в больни́це.",
+          "vi": "Mẹ tôi là bác sĩ. Mẹ làm việc ở bệnh viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pochta",
+      "ru": "по́чта",
+      "ipa": "ˈpot͡ɕtə",
+      "vi": ["bưu điện"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "по́чты",
+        "nomPl": "по́чты"
+      },
+      "note": "Dùng на: на по́чте — ở bưu điện.",
+      "examples": [
+        {
+          "ru": "Ма́ма рабо́тает на по́чте.",
+          "vi": "Mẹ làm việc ở bưu điện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zavod",
+      "ru": "заво́д",
+      "ipa": "zɐˈvot",
+      "vi": ["nhà máy"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "заво́да",
+        "nomPl": "заво́ды"
+      },
+      "note": "Dùng на: на заво́де. Chữ д cuối từ đọc vô thanh [t].",
+      "examples": [
+        {
+          "ru": "Мой оте́ц — инжене́р, он рабо́тает на заво́де.",
+          "vi": "Bố tôi là kỹ sư, bố làm việc ở nhà máy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rynok",
+      "ru": "ры́нок",
+      "ipa": "ˈrɨnək",
+      "vi": ["chợ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ры́нка",
+        "nomPl": "ры́нки"
+      },
+      "note": "Khi đổi dạng, -о- biến mất: на ры́нке, ры́нка. Dùng на.",
+      "examples": [
+        {
+          "ru": "Ба́бушка сейча́с на ры́нке.",
+          "vi": "Bà đang ở chợ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tsentr",
+      "ru": "центр",
+      "ipa": "t͡sɛntr",
+      "vi": ["trung tâm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "це́нтра",
+        "nomPl": "це́нтры"
+      },
+      "note": "в це́нтре — ở trung tâm (thành phố).",
+      "examples": [
+        {
+          "ru": "Мы живём в це́нтре.",
+          "vi": "Chúng tôi sống ở trung tâm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "strana",
+      "ru": "страна́",
+      "ipa": "strɐˈna",
+      "vi": ["đất nước"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "страны́",
+        "nomPl": "стра́ны"
+      },
+      "note": "Số nhiều chuyển trọng âm: стра́ны.",
+      "examples": [
+        {
+          "ru": "Росси́я — больша́я страна́.",
+          "vi": "Nga là một đất nước rộng lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rossiya",
+      "ru": "Росси́я",
+      "ipa": "rɐˈsʲijə",
+      "vi": ["nước Nga"],
+      "pos": "name",
+      "gender": "f",
+      "forms": {
+        "genSg": "Росси́и"
+      },
+      "note": "Danh từ tận cùng -ия: cách 6 là -ии → в Росси́и.",
+      "examples": [
+        {
+          "ru": "Я сейча́с живу́ в Росси́и.",
+          "vi": "Bây giờ tôi sống ở Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khanoj",
+      "ru": "Хано́й",
+      "ipa": "xɐˈnoj",
+      "vi": ["Hà Nội"],
+      "pos": "name",
+      "gender": "m",
+      "forms": {
+        "genSg": "Хано́я"
+      },
+      "note": "-й đổi thành -е: в Хано́е.",
+      "examples": [
+        {
+          "ru": "Мои́ роди́тели живу́т в Хано́е.",
+          "vi": "Bố mẹ tôi sống ở Hà Nội."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ryadom",
+      "ru": "ря́дом",
+      "ipa": "ˈrʲadəm",
+      "vi": ["ở gần, ngay bên cạnh"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Библиоте́ка ря́дом.",
+          "vi": "Thư viện ở ngay gần đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "daleko",
+      "ru": "далеко́",
+      "ipa": "dəlʲɪˈko",
+      "vi": ["xa, ở xa"],
+      "pos": "adv",
+      "note": "Trọng âm ở âm tiết cuối; hai chữ а đầu bị giảm.",
+      "examples": [
+        {
+          "ru": "Вьетна́м о́чень далеко́.",
+          "vi": "Việt Nam ở rất xa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Cậu sống ở đâu?",
+    "situation": "Masha và Minh gặp nhau ở quán cà phê và hỏi nhau về chỗ ở, chỗ làm, chỗ học.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bác sĩ trẻ người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, где ты живёшь?",
+        "vi": "Minh ơi, cậu sống ở đâu?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Я живу́ в общежи́тии. А ты?",
+        "vi": "Mình sống ở ký túc xá. Còn cậu?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "А я живу́ в кварти́ре, в це́нтре.",
+        "vi": "Còn mình sống ở một căn hộ, ở trung tâm."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А где ты рабо́таешь?",
+        "vi": "Thế cậu làm việc ở đâu?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Я врач. Я рабо́таю в больни́це. А ты рабо́таешь?",
+        "vi": "Mình là bác sĩ. Mình làm ở bệnh viện. Còn cậu có đi làm không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Нет, я студе́нтка. Я учу́сь в университе́те.",
+        "vi": "Không, mình là sinh viên. Mình học ở trường đại học."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А где ты сейча́с?",
+        "vi": "Thế giờ cậu đang ở đâu?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Сейча́с я в библиоте́ке. Она́ ря́дом, в университе́те.",
+        "vi": "Giờ mình đang ở thư viện. Thư viện ở ngay trong trường."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А где живёт твоя́ семья́?",
+        "vi": "Còn gia đình cậu sống ở đâu?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Во Вьетна́ме, в Хано́е. Па́па рабо́тает на заво́де, а ма́ма — на по́чте.",
+        "vi": "Ở Việt Nam, ở Hà Nội. Bố mình làm ở nhà máy, còn mẹ làm ở bưu điện."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Хано́й о́чень далеко́!",
+        "vi": "Hà Nội xa thật đấy!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, далеко́. Но э́то о́чень краси́вый го́род.",
+        "vi": "Ừ, xa lắm. Nhưng đó là một thành phố rất đẹp."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Cách 6 (giới cách): trả lời câu hỏi «Где?»",
+      "id": "a1-04.g.prep-case",
+      "summary": "Để nói «ở đâu», tiếng Nga dùng в hoặc на + danh từ ở cách 6. Phần lớn danh từ đổi đuôi thành -е: шко́ла → в шко́ле, университе́т → в университе́те.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đuôi cách 6 số ít",
+          "head": ["Cách 1 tận cùng", "Cách 6", "Ví dụ"],
+          "rows": [
+            ["phụ âm (giống đực)", "+ е", "университе́т → в университе́те"],
+            ["-й", "-е", "Хано́й → в Хано́е"],
+            ["-а, -я", "-е", "шко́ла → в шко́ле, семья́ → в семье́"],
+            ["-о, -е (giống trung)", "-е", "окно́ → в окне́, мо́ре → на мо́ре"],
+            ["-ь (giống cái)", "-и", "тетра́дь → в тетра́ди"],
+            ["-ия, -ие", "-ии", "Росси́я → в Росси́и, общежи́тие → в общежи́тии"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Danh từ không biến đổi",
+          "text": "метро́, кафе́, кино́, такси́ giữ nguyên ở mọi cách: в метро́, в кафе́, в кино́."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Nguyên âm rơi",
+          "text": "ры́нок → на ры́нке: chữ -о- trong âm tiết cuối biến mất khi thêm đuôi."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "во thay cho в",
+          "text": "Trước một từ bắt đầu bằng в + phụ âm, giới từ в đổi thành во cho dễ đọc: во Вьетна́ме."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Một vài từ có đuôi riêng -у́",
+          "text": "Một số từ giống đực có đuôi riêng, luôn được nhấn: сад → в саду́, мост → на мосту́. Những từ như vậy sẽ được ghi chú riêng khi gặp."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я живу́ в Москве́.",
+              "vi": "Tôi sống ở Moskva."
+            },
+            {
+              "ru": "Кни́га на столе́.",
+              "vi": "Cuốn sách ở trên bàn."
+            },
+            {
+              "ru": "Мы в библиоте́ке.",
+              "vi": "Chúng tôi đang ở thư viện."
+            },
+            {
+              "ru": "Ма́ма до́ма.",
+              "vi": "Mẹ đang ở nhà."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ cần thêm «ở»: «ở trường», «ở Hà Nội». Tiếng Nga vừa cần giới từ, vừa phải đổi đuôi danh từ: в шко́ле, в Хано́е.",
+        "Lỗi hay gặp: giữ nguyên dạng từ điển «в Москва́», «в шко́ла». Cứ sau в/на (nghĩa «ở») là phải đổi đuôi.",
+        "«Ở nhà» nói gọn bằng một từ: до́ма. «в до́ме» là «bên trong toà nhà»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "в hay на?",
+      "id": "a1-04.g.v-na",
+      "summary": "в nghĩa là «ở bên trong» một không gian có ranh giới (phòng, toà nhà, thành phố, đất nước). на nghĩa là «ở trên bề mặt», và còn dùng với nơi mở, sự kiện và một nhóm từ cần học thuộc.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chọn giới từ",
+          "head": ["в + cách 6", "на + cách 6"],
+          "rows": [
+            ["в ко́мнате, в кварти́ре", "на столе́, на у́лице"],
+            ["в шко́ле, в университе́те", "на уро́ке, на рабо́те"],
+            ["в больни́це, в библиоте́ке", "на по́чте, на вокза́ле"],
+            ["в магази́не, в ба́нке", "на ры́нке, на заво́де"],
+            ["в Москве́, в Хано́е, в Росси́и", "на мо́ре"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Học theo cụm",
+          "text": "Không phải lúc nào cũng có quy tắc logic: по́чта và заво́д là toà nhà nhưng lại đi với на. Hãy học cả cụm: на по́чте, на заво́де, на рабо́те."
+        },
+        {
+          "kind": "diagram",
+          "caption": "Mẹo chọn",
+          "steps": [
+            "Thành phố, đất nước → в",
+            "Bề mặt, đường phố → на",
+            "Sự kiện, buổi học → на",
+            "Các từ «đặc biệt» → học thuộc"
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «ở», «trên», «trong» đều có thể dịch sang в hoặc на. Đừng dịch theo nghĩa từng chữ: «ở bưu điện» là на по́чте, không phải «в по́чте»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Ba động từ: жить, рабо́тать, учи́ться",
+      "id": "a1-04.g.zhit-rabotat",
+      "summary": "Để hỏi «Bạn sống, làm việc, học ở đâu?» cần ba động từ. Học thuộc trước các dạng dưới đây; quy tắc chia động từ sẽ có ở bài sau.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Thì hiện tại",
+          "head": ["", "жить", "рабо́тать", "учи́ться"],
+          "rows": [
+            ["я", "живу́", "рабо́таю", "учу́сь"],
+            ["ты", "живёшь", "рабо́таешь", "у́чишься"],
+            ["он, она́", "живёт", "рабо́тает", "у́чится"],
+            ["мы", "живём", "рабо́таем", "у́чимся"],
+            ["вы", "живёте", "рабо́таете", "у́читесь"],
+            ["они́", "живу́т", "рабо́тают", "у́чатся"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Nam hay nữ đều giống nhau",
+          "text": "Ở thì hiện tại, động từ chỉ đổi theo ngôi, không đổi theo giống. Bạn nam hay bạn nữ đều nói «Я живу́», «Я учу́сь». Chỉ danh từ chỉ người thì khác: nam nói «Я студе́нт», nữ nói «Я студе́нтка»."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "«Học» trong tiếng Nga",
+          "text": "учи́ться là «đi học, là học sinh hoặc sinh viên ở đâu đó»: Я учу́сь в университе́те. Câu này luôn cần nơi chốn hoặc cách học."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «tôi sống», «anh ấy sống» — động từ không đổi. Tiếng Nga: я живу́, он живёт, они́ живу́т — đuôi đổi theo ngôi."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Giới từ đọc liền với từ sau",
+    "id": "a1-04.pr.proclitics",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Giới từ в, на không có trọng âm riêng: đọc liền với từ đi sau như một từ. в шко́ле đọc như một từ [ˈfʂkolʲə]."
+      },
+      {
+        "kind": "p",
+        "text": "в trước phụ âm vô thanh (п, т, к, ф, с, ш, ц…) đọc thành [f]: в шко́ле [f], в це́нтре [f], в по́чте [f]. Trước nguyên âm, phụ âm hữu thanh (б, д, г, з, ж) và phụ âm vang (м, н, л, р) thì giữ [v]: в больни́це [v], в Москве́ [v], в университе́те [v]."
+      },
+      {
+        "kind": "table",
+        "caption": "Nghe và so sánh",
+        "head": ["[f]", "[v]"],
+        "rows": [
+          ["в шко́ле", "в больни́це"],
+          ["в це́нтре", "в Москве́"],
+          ["в па́рке", "в университе́те"],
+          ["в Кита́е", "в Хано́е"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng tách giới từ",
+        "text": "Người Việt hay đọc tách «vờ… sơ-cô-le». Hãy đọc в thành một phụ âm dính vào từ sau, không thêm nguyên âm."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "в шко́ле — в больни́це",
+        "vi": "ở trường — ở bệnh viện"
+      },
+      {
+        "ru": "в це́нтре — в Москве́",
+        "vi": "ở trung tâm — ở Moskva"
+      },
+      {
+        "ru": "на по́чте — на рабо́те",
+        "vi": "ở bưu điện — ở chỗ làm"
+      },
+      {
+        "ru": "Я живу́ в Хано́е.",
+        "vi": "Tôi sống ở Hà Nội."
+      }
+    ],
+    "exercises": ["a1-04.p10", "a1-04.p11", "a1-04.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-04.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "больни́ца",
+          "right": "bệnh viện"
+        },
+        {
+          "left": "по́чта",
+          "right": "bưu điện"
+        },
+        {
+          "left": "заво́д",
+          "right": "nhà máy"
+        },
+        {
+          "left": "ры́нок",
+          "right": "chợ"
+        },
+        {
+          "left": "центр",
+          "right": "trung tâm"
+        },
+        {
+          "left": "страна́",
+          "right": "đất nước"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p02",
+      "type": "match",
+      "instruction": "Nối dạng từ điển (cách 1) với dạng cách 6.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "шко́ла",
+          "right": "в шко́ле"
+        },
+        {
+          "left": "Росси́я",
+          "right": "в Росси́и"
+        },
+        {
+          "left": "общежи́тие",
+          "right": "в общежи́тии"
+        },
+        {
+          "left": "ры́нок",
+          "right": "на ры́нке"
+        },
+        {
+          "left": "Хано́й",
+          "right": "в Хано́е"
+        },
+        {
+          "left": "тетра́дь",
+          "right": "в тетра́ди"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.prep-case",
+      "difficulty": 1,
+      "prompt": "Я живу́ в …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Москве́",
+          "correct": true,
+          "explain": "Sau в (nghĩa «ở») dùng cách 6: -а → -е."
+        },
+        {
+          "text": "Москва́",
+          "correct": false,
+          "explain": "Москва́ là dạng từ điển (cách 1), không đứng sau в khi nói «ở đâu»."
+        },
+        {
+          "text": "Москвы́",
+          "correct": false,
+          "explain": "Москвы́ là cách 2 (ví dụ: из Москвы́ — từ Moskva)."
+        },
+        {
+          "text": "Москву́",
+          "correct": false,
+          "explain": "Москву́ là cách 4, dùng cho hướng «đi đến» — sẽ học sau."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p04",
+      "type": "mcq",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.v-na",
+      "difficulty": 1,
+      "prompt": "Па́па рабо́тает … заво́де.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "на",
+          "correct": true,
+          "explain": "заво́д thuộc nhóm từ đi với на: на заво́де."
+        },
+        {
+          "text": "в",
+          "correct": false,
+          "explain": "Dù là toà nhà, заво́д vẫn đi với на."
+        },
+        {
+          "text": "во",
+          "correct": false,
+          "explain": "во chỉ dùng thay в trước nhóm phụ âm khó đọc."
+        },
+        {
+          "text": "о",
+          "correct": false,
+          "explain": "о nghĩa là «về (điều gì)», không chỉ nơi chốn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p05",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.v-na",
+      "difficulty": 1,
+      "text": "Ма́ма рабо́тает [[0]] больни́це, а па́па — [[1]] по́чте.",
+      "translation": "Mẹ làm việc ở bệnh viện, còn bố làm ở bưu điện.",
+      "gaps": [
+        {
+          "answers": ["в"],
+          "options": ["в", "на"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "больни́ца đi với в: в больни́це."
+            }
+          ]
+        },
+        {
+          "answers": ["на"],
+          "options": ["в", "на"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "по́чта đi với на: на по́чте."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng cách 6 của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.prep-case",
+      "difficulty": 2,
+      "text": "Мы живём в [[0]].",
+      "translation": "Chúng tôi sống ở ký túc xá.",
+      "gaps": [
+        {
+          "base": "общежи́тие",
+          "form": "cách 6",
+          "answers": ["общежи́тии"],
+          "traps": [
+            {
+              "answer": "общежи́тие",
+              "explain": "Danh từ -ие ở cách 6 đổi thành -ии."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng cách 6 của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.prep-case",
+      "difficulty": 2,
+      "text": "Я учу́сь в [[0]], а моя́ сестра́ — в [[1]].",
+      "translation": "Tôi học ở trường đại học, còn em gái tôi học ở trường phổ thông.",
+      "gaps": [
+        {
+          "base": "университе́т",
+          "form": "cách 6",
+          "answers": ["университе́те"],
+          "traps": [
+            {
+              "answer": "университе́т",
+              "explain": "Sau в (nghĩa «ở») phải thêm -е."
+            }
+          ]
+        },
+        {
+          "base": "шко́ла",
+          "form": "cách 6",
+          "answers": ["шко́ле"],
+          "traps": [
+            {
+              "answer": "шко́ла",
+              "explain": "-а đổi thành -е: в шко́ле."
+            },
+            {
+              "answer": "шко́лы",
+              "explain": "шко́лы là cách 2 hoặc số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p08",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng cách 6 của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.prep-case",
+      "difficulty": 3,
+      "text": "Мои́ роди́тели живу́т во [[0]], а я сейча́с в [[1]].",
+      "translation": "Bố mẹ tôi sống ở Việt Nam, còn bây giờ tôi ở Nga.",
+      "gaps": [
+        {
+          "base": "Вьетна́м",
+          "form": "cách 6",
+          "answers": ["Вьетна́ме"],
+          "traps": [
+            {
+              "answer": "Вьетна́м",
+              "explain": "Thêm -е: во Вьетна́ме."
+            }
+          ]
+        },
+        {
+          "base": "Росси́я",
+          "form": "cách 6",
+          "answers": ["Росси́и"],
+          "traps": [
+            {
+              "answer": "Росси́е",
+              "explain": "Danh từ -ия ở cách 6 là -ии, không phải -ие."
+            },
+            {
+              "answer": "Росси́я",
+              "explain": "Phải đổi đuôi sau в."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p09",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng cách 6 của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.prep-case",
+      "difficulty": 3,
+      "text": "Ба́бушка сейча́с на [[0]].",
+      "translation": "Bà đang ở chợ.",
+      "gaps": [
+        {
+          "base": "ры́нок",
+          "form": "cách 6",
+          "answers": ["ры́нке"],
+          "traps": [
+            {
+              "answer": "ры́ноке",
+              "explain": "Chữ -о- trong ры́нок biến mất khi thêm đuôi: ры́нке."
+            },
+            {
+              "answer": "ры́нок",
+              "explain": "Phải đổi đuôi sau на."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "в шко́ле"
+      },
+      "prompt": "Giới từ в trong cụm này đọc thế nào?",
+      "options": [
+        {
+          "text": "[f], dính liền với từ sau",
+          "correct": true,
+          "explain": "ш là phụ âm vô thanh nên в bị vô thanh hoá thành [f]."
+        },
+        {
+          "text": "[v], dính liền với từ sau",
+          "correct": false,
+          "explain": "в chỉ giữ [v] trước nguyên âm hoặc phụ âm hữu thanh."
+        },
+        {
+          "text": "[və], tách riêng",
+          "correct": false,
+          "explain": "Giới từ không có nguyên âm riêng và không đọc tách."
+        },
+        {
+          "text": "Không đọc",
+          "correct": false,
+          "explain": "в vẫn được đọc, nhưng thành [f]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "в больни́це"
+      },
+      "prompt": "Giới từ в trong cụm này đọc thế nào?",
+      "options": [
+        {
+          "text": "[v], dính liền với từ sau",
+          "correct": true,
+          "explain": "б là phụ âm hữu thanh nên в giữ [v]."
+        },
+        {
+          "text": "[f], dính liền với từ sau",
+          "correct": false,
+          "explain": "[f] chỉ xuất hiện trước phụ âm vô thanh như ш, ц, п."
+        },
+        {
+          "text": "[və], tách riêng",
+          "correct": false,
+          "explain": "Giới từ đọc liền, không thêm nguyên âm."
+        },
+        {
+          "text": "[u]",
+          "correct": false,
+          "explain": "в không bao giờ đọc thành nguyên âm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "далеко́ nhấn ở âm tiết cuối; ря́дом nhấn ở âm tiết đầu.",
+      "words": ["больни́ца", "рабо́та", "по́чта", "далеко́", "ря́дом", "университе́те"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p13",
+      "type": "mcq",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.v-na",
+      "difficulty": 1,
+      "prompt": "Где кни́га? — … столе́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "На",
+          "correct": true,
+          "explain": "Sách nằm trên mặt bàn → на столе́."
+        },
+        {
+          "text": "В",
+          "correct": false,
+          "explain": "в столе́ là «bên trong cái bàn» (trong ngăn kéo) — không phải nghĩa ở đây."
+        },
+        {
+          "text": "Во",
+          "correct": false,
+          "explain": "во chỉ dùng trước nhóm phụ âm khó đọc."
+        },
+        {
+          "text": "О",
+          "correct": false,
+          "explain": "о nghĩa là «về»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p14",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng cho nghĩa «Tôi đang ở nhà».",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Tôi đang ở nhà.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я до́ма.",
+          "correct": true,
+          "explain": "«Ở nhà» nói bằng một từ: до́ма."
+        },
+        {
+          "text": "Я в до́ме.",
+          "correct": false,
+          "explain": "в до́ме là «ở bên trong toà nhà», không phải «ở nhà mình»."
+        },
+        {
+          "text": "Я на до́ме.",
+          "correct": false,
+          "explain": "на до́ме là «trên mái/trên bề mặt ngôi nhà»."
+        },
+        {
+          "text": "Я дом.",
+          "correct": false,
+          "explain": "Câu này nghĩa là «Tôi là ngôi nhà»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p15",
+      "type": "mcq",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.prep-case",
+      "difficulty": 1,
+      "prompt": "Мы сейча́с … кафе́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "в",
+          "correct": true,
+          "explain": "кафе́ đi với в và không đổi đuôi: в кафе́."
+        },
+        {
+          "text": "на",
+          "correct": false,
+          "explain": "кафе́ là không gian trong nhà → в."
+        },
+        {
+          "text": "о",
+          "correct": false,
+          "explain": "о nghĩa là «về»."
+        },
+        {
+          "text": "у",
+          "correct": false,
+          "explain": "у кафе́ là «ở cạnh quán cà phê» — cấu trúc này sẽ học sau."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi sống ở Hà Nội.",
+      "answers": ["Я живу́ в Хано́е."],
+      "traps": [
+        {
+          "answer": "Я живу́ в Хано́й.",
+          "explain": "Sau в phải đổi đuôi: Хано́е."
+        },
+        {
+          "answer": "Я живёт в Хано́е.",
+          "explain": "Với я dùng живу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p17",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bố tôi làm việc ở nhà máy.",
+      "answers": [
+        "Мой па́па рабо́тает на заво́де.",
+        "Мой оте́ц рабо́тает на заво́де.",
+        "Па́па рабо́тает на заво́де."
+      ],
+      "traps": [
+        {
+          "answer": "Мой па́па рабо́тает в заво́де.",
+          "explain": "заво́д đi với на."
+        },
+        {
+          "answer": "Мой па́па рабо́тает на заво́д.",
+          "explain": "Phải đổi đuôi: на заво́де."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p18",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bạn học ở đâu?",
+      "answers": ["Где ты у́чишься?", "Где вы у́читесь?"],
+      "traps": [
+        {
+          "answer": "Где ты учи́ться?",
+          "explain": "учи́ться là dạng nguyên mẫu; với ты dùng у́чишься."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p19",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "по́чта đi với на: на по́чте.",
+      "sentence": "Мой брат рабо́тает в по́чте.",
+      "errorIndex": 3,
+      "corrections": ["на"],
+      "translation": "Anh tôi làm việc ở bưu điện.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p20",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau в (nghĩa «ở») dùng cách 6: Москве́.",
+      "sentence": "Мы живём в Москва́.",
+      "errorIndex": 3,
+      "corrections": ["Москве́"],
+      "translation": "Chúng tôi sống ở Moskva.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p21",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Моя́ сестра́ у́чится в шко́ле.",
+      "alternatives": [],
+      "translation": "Em gái tôi học ở trường phổ thông.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p22",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Мои́ роди́тели живу́т во Вьетна́ме.",
+      "alternatives": [],
+      "translation": "Bố mẹ tôi sống ở Việt Nam.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "О́льга живёт в Москве́, в це́нтре. Она́ рабо́тает в ба́нке. Её муж — врач. Он рабо́тает в больни́це. Больни́ца далеко́. Их сын у́чится в шко́ле. Шко́ла ря́дом.",
+      "translation": "Olga sống ở Moskva, ở trung tâm. Chị làm việc ở ngân hàng. Chồng chị là bác sĩ. Anh ấy làm ở bệnh viện. Bệnh viện ở xa. Con trai họ học ở trường phổ thông. Trường ở ngay gần.",
+      "statements": [
+        {
+          "text": "Olga làm việc ở ngân hàng.",
+          "answer": "true",
+          "explain": "Она́ рабо́тает в ба́нке."
+        },
+        {
+          "text": "Bệnh viện ở gần.",
+          "answer": "false",
+          "explain": "Больни́ца далеко́ — bệnh viện ở xa."
+        },
+        {
+          "text": "Con trai họ là sinh viên đại học.",
+          "answer": "false",
+          "explain": "Их сын у́чится в шко́ле — học ở trường phổ thông."
+        },
+        {
+          "text": "Olga thích công việc của mình.",
+          "answer": "ni",
+          "explain": "Văn bản không nói Olga có thích công việc hay không."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p24",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Где ты живёшь?",
+        "Я живу́ в общежи́тии.",
+        "А где ты у́чишься?",
+        "В университе́те. Он ря́дом."
+      ],
+      "translation": [
+        "Cậu sống ở đâu?",
+        "Mình sống ở ký túc xá.",
+        "Thế cậu học ở đâu?",
+        "Ở trường đại học. Trường ở ngay gần."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p25",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.v-na",
+      "difficulty": 2,
+      "text": "Сейча́с ма́ма [[0]] рабо́те, а па́па [[1]] ба́нке.",
+      "translation": "Bây giờ mẹ đang ở chỗ làm, còn bố đang ở ngân hàng.",
+      "gaps": [
+        {
+          "answers": ["на"],
+          "options": ["в", "на"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "рабо́та đi với на: на рабо́те."
+            }
+          ]
+        },
+        {
+          "answers": ["в"],
+          "options": ["в", "на"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "банк là toà nhà, đi với в: в ба́нке."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p26",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.zhit-rabotat",
+      "difficulty": 2,
+      "prompt": "Где вы живёте?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я живу́ в Хано́е.",
+          "correct": true,
+          "explain": "Đúng giới từ, đúng đuôi cách 6, đúng ngôi."
+        },
+        {
+          "text": "Я живу́ Хано́й.",
+          "correct": false,
+          "explain": "Thiếu giới từ в và chưa đổi đuôi."
+        },
+        {
+          "text": "Я живу́ на Хано́е.",
+          "correct": false,
+          "explain": "Thành phố đi với в."
+        },
+        {
+          "text": "Я живёт в Хано́е.",
+          "correct": false,
+          "explain": "Với я dùng живу́; живёт dùng cho он, она́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Anna sống ở đâu?",
+    "intro": "Anna kể về nơi sống và nơi làm việc của gia đình mình.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т А́нна. Я живу́ в Москве́, в це́нтре. Я учи́тель, я рабо́таю в шко́ле. Мой муж — инжене́р. Он рабо́тает на заво́де. На́ши де́ти у́чатся в университе́те. А сейча́с они́ не в Москве́, а во Вьетна́ме!",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Tôi tên là Anna. Tôi sống ở Moskva, ở trung tâm. Tôi là giáo viên, tôi dạy ở một trường phổ thông. Chồng tôi là kỹ sư. Anh ấy làm việc ở nhà máy. Các con chúng tôi học đại học. Còn bây giờ chúng không ở Moskva mà đang ở Việt Nam!",
+    "exercises": [
+      {
+        "id": "a1-04.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. Я живу́ в Москве́, в це́нтре. Я учи́тель, я рабо́таю в шко́ле. Мой муж — инжене́р. Он рабо́тает на заво́де. На́ши де́ти у́чатся в университе́те. А сейча́с они́ не в Москве́, а во Вьетна́ме!"
+        },
+        "prompt": "Anna làm việc ở đâu?",
+        "options": [
+          {
+            "text": "Ở trường phổ thông",
+            "correct": true,
+            "explain": "Я рабо́таю в шко́ле."
+          },
+          {
+            "text": "Ở nhà máy",
+            "correct": false,
+            "explain": "Nhà máy là chỗ làm của chồng Anna."
+          },
+          {
+            "text": "Ở bệnh viện",
+            "correct": false,
+            "explain": "Bài nghe không nhắc tới bệnh viện."
+          },
+          {
+            "text": "Ở trường đại học",
+            "correct": false,
+            "explain": "Các con của Anna học ở trường đại học."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. Я живу́ в Москве́, в це́нтре. Я учи́тель, я рабо́таю в шко́ле. Мой муж — инжене́р. Он рабо́тает на заво́де. На́ши де́ти у́чатся в университе́те. А сейча́с они́ не в Москве́, а во Вьетна́ме!"
+        },
+        "prompt": "Bây giờ các con của Anna đang ở đâu?",
+        "options": [
+          {
+            "text": "Ở Việt Nam",
+            "correct": true,
+            "explain": "А сейча́с они́ … во Вьетна́ме."
+          },
+          {
+            "text": "Ở Moskva",
+            "correct": false,
+            "explain": "Anna nói «не в Москве́»."
+          },
+          {
+            "text": "Ở nhà máy",
+            "correct": false,
+            "explain": "Nhà máy là chỗ làm của chồng Anna."
+          },
+          {
+            "text": "Ở trung tâm",
+            "correct": false,
+            "explain": "Anna sống ở trung tâm, không phải các con."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "заво́д đi với на; đuôi cách 6 là -е.",
+        "audio": {
+          "ru": "Он рабо́тает на заво́де."
+        },
+        "answers": ["Он рабо́тает на заво́де."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: tôi sống và học ở đâu",
+    "intro": "Nghe mẫu rồi đọc theo. Đọc giới từ dính liền với từ sau.",
+    "lines": [
+      {
+        "ru": "Я живу́ в общежи́тии.",
+        "vi": "Tôi sống ở ký túc xá."
+      },
+      {
+        "ru": "Я учу́сь в университе́те.",
+        "vi": "Tôi học ở trường đại học."
+      },
+      {
+        "ru": "Сейча́с я в библиоте́ке.",
+        "vi": "Bây giờ tôi đang ở thư viện."
+      },
+      {
+        "ru": "Па́па рабо́тает на заво́де, а ма́ма — на по́чте.",
+        "vi": "Bố làm ở nhà máy, còn mẹ làm ở bưu điện."
+      },
+      {
+        "ru": "Мои́ роди́тели живу́т во Вьетна́ме, в Хано́е.",
+        "vi": "Bố mẹ tôi sống ở Việt Nam, ở Hà Nội."
+      }
+    ],
+    "tasks": [
+      "Trả lời to ba câu hỏi: «Где вы живёте?», «Где вы у́читесь?» (hoặc «Где вы рабо́таете?»), «Где живёт ва́ша семья́?».",
+      "Ghi âm «в шко́ле — в больни́це», nghe lại: bạn có đọc в thành [f] và [v] đúng chỗ không?",
+      "Hỏi bạn học: «Где ты сейча́с?» và trả lời bằng một câu có в hoặc на."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: nơi tôi sống",
+    "exercises": [
+      {
+        "id": "a1-04.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu: bạn sống ở đâu, học hoặc làm việc ở đâu, gia đình bạn sống và làm việc ở đâu.",
+        "sample": "Я живу́ в Москве́, в общежи́тии. Я учу́сь в университе́те. Университе́т ря́дом. Моя́ семья́ живёт во Вьетна́ме, в Хано́е. Мой оте́ц рабо́тает на заво́де. Моя́ мать рабо́тает в больни́це.",
+        "sampleTranslation": "Tôi sống ở Moskva, trong ký túc xá. Tôi học ở trường đại học. Trường ở ngay gần. Gia đình tôi sống ở Việt Nam, ở Hà Nội. Bố tôi làm việc ở nhà máy. Mẹ tôi làm ở bệnh viện.",
+        "criteria": [
+          "Sau в/на (nghĩa «ở») danh từ đổi sang cách 6.",
+          "Chọn đúng в hay на (на по́чте, на заво́де, на рабо́те).",
+          "Động từ đúng ngôi: я живу́, он живёт, они́ живу́т.",
+          "Dùng во trước Вьетна́ме."
+        ],
+        "minWords": 20,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Mẹ tôi làm việc ở bưu điện, còn chị gái tôi học ở trường đại học.",
+        "answers": [
+          "Моя́ ма́ма рабо́тает на по́чте, а моя́ сестра́ у́чится в университе́те.",
+          "Моя́ мать рабо́тает на по́чте, а моя́ сестра́ у́чится в университе́те.",
+          "Ма́ма рабо́тает на по́чте, а сестра́ у́чится в университе́те."
+        ],
+        "traps": [
+          {
+            "answer": "Моя́ ма́ма рабо́тает в по́чте, а моя́ сестра́ у́чится в университе́те.",
+            "explain": "по́чта đi với на."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: sống ở đâu tại Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở các thành phố Nga, phần lớn người dân sống trong căn hộ (кварти́ра) ở các khu chung cư nhiều tầng, chứ ít ai sống trong nhà riêng ngay giữa phố như ở Hà Nội hay Thành phố Hồ Chí Minh."
+      },
+      {
+        "kind": "p",
+        "text": "Sinh viên đến từ thành phố khác hoặc nước ngoài thường sống trong ký túc xá (общежи́тие) của trường. Nhiều sinh viên Việt Nam ở Nga sống chung phòng 2–3 người và tự nấu ăn trong bếp chung."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Hỏi chỗ ở có bất lịch sự không?",
+        "text": "Câu «Где вы живёте?» là câu hỏi bình thường khi làm quen. Người Nga thường chỉ trả lời tên thành phố hoặc khu vực, ít khi nói rõ địa chỉ với người mới quen — bạn cũng nên làm như vậy."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Cách 1", "Cách 6", "Ví dụ"],
+      "rows": [
+        ["phụ âm, -й", "-е", "в университе́те, в Хано́е"],
+        ["-а, -я, -о", "-е", "в шко́ле, в окне́"],
+        ["-ь (giống cái)", "-и", "в тетра́ди"],
+        ["-ия, -ие", "-ии", "в Росси́и, в общежи́тии"],
+        ["на + …", "cần học thuộc", "на рабо́те, на по́чте, на заво́де, на ры́нке"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-04.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы живём в …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Хано́е",
+            "correct": true,
+            "explain": "Хано́й → в Хано́е."
+          },
+          {
+            "text": "Хано́й",
+            "correct": false,
+            "explain": "Phải đổi đuôi sau в."
+          },
+          {
+            "text": "Хано́я",
+            "correct": false,
+            "explain": "Хано́я là cách 2."
+          },
+          {
+            "text": "Хано́ю",
+            "correct": false,
+            "explain": "Хано́ю là cách 3."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t02",
+        "type": "mcq",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Ма́ма рабо́тает … по́чте.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "на",
+            "correct": true,
+            "explain": "на по́чте."
+          },
+          {
+            "text": "в",
+            "correct": false,
+            "explain": "по́чта đi với на."
+          },
+          {
+            "text": "во",
+            "correct": false,
+            "explain": "во chỉ dùng trước nhóm phụ âm khó đọc."
+          },
+          {
+            "text": "о",
+            "correct": false,
+            "explain": "о nghĩa là «về»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t03",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng cách 6.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я сейча́с в [[0]].",
+        "translation": "Bây giờ tôi đang ở Nga.",
+        "gaps": [
+          {
+            "base": "Росси́я",
+            "form": "cách 6",
+            "answers": ["Росси́и"],
+            "traps": [
+              {
+                "answer": "Росси́е",
+                "explain": "-ия → -ии."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t04",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng cách 6.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Ба́бушка на [[0]].",
+        "translation": "Bà đang ở chợ.",
+        "gaps": [
+          {
+            "base": "ры́нок",
+            "form": "cách 6",
+            "answers": ["ры́нке"],
+            "traps": [
+              {
+                "answer": "ры́ноке",
+                "explain": "-о- biến mất: ры́нке."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t05",
+        "type": "gap",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Я учу́сь [[0]] университе́те.",
+        "translation": "Tôi học ở trường đại học.",
+        "gaps": [
+          {
+            "answers": ["в"],
+            "options": ["в", "на", "во"],
+            "traps": [
+              {
+                "answer": "на",
+                "explain": "университе́т đi với в."
+              },
+              {
+                "answer": "во",
+                "explain": "во chỉ dùng trước nhóm phụ âm khó đọc."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "больни́ца",
+            "right": "bệnh viện"
+          },
+          {
+            "left": "ря́дом",
+            "right": "ở gần"
+          },
+          {
+            "left": "далеко́",
+            "right": "ở xa"
+          },
+          {
+            "left": "страна́",
+            "right": "đất nước"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Па́па сейча́с на рабо́те."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Bố đang ở chỗ làm.",
+            "correct": true,
+            "explain": "на рабо́те = ở chỗ làm."
+          },
+          {
+            "text": "Bố đang ở nhà.",
+            "correct": false,
+            "explain": "«Ở nhà» là до́ма."
+          },
+          {
+            "text": "Bố đang ở nhà máy.",
+            "correct": false,
+            "explain": "«Ở nhà máy» là на заво́де."
+          },
+          {
+            "text": "Bố đang ở bưu điện.",
+            "correct": false,
+            "explain": "«Ở bưu điện» là на по́чте."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bạn sống ở đâu?",
+        "answers": ["Где ты живёшь?", "Где вы живёте?"],
+        "traps": [
+          {
+            "answer": "Где ты живёт?",
+            "explain": "Với ты dùng живёшь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["больни́це", "далеко́", "у́чится"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-04.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "заво́д đi với на.",
+        "sentence": "Мой брат рабо́тает в заво́де.",
+        "errorIndex": 3,
+        "corrections": ["на"],
+        "translation": "Anh tôi làm việc ở nhà máy.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

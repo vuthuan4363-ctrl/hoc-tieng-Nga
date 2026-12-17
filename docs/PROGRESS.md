@@ -27,7 +27,12 @@
     xuất danh sách cần thu; `docs/RECORDING-GUIDE.md`;
   - nút «Nghe chậm» 0,75× cho mỗi câu hội thoại (giữ cao độ); trò Nghe và gõ dùng chung tốc độ này;
   - QUESTIONS mục 11: cần người bản ngữ nghe duyệt audio A0–A1.
-- [ ] A1-04 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-04 «Где вы живёте?»** — cách 6 số ít sau в/на (-е, -и, -ии; danh từ không biến đổi; nguyên âm rơi
+      ры́нок → на ры́нке; во Вьетна́ме; в саду́), chọn в hay на (на рабо́те/по́чте/заво́де/ры́нке), жить/рабо́тать/
+      учи́ться ở thì hiện tại; phát âm: giới từ đọc liền, в → [f] trước phụ âm vô thanh. Hội thoại hai người nói nữ
+      (Ма́ша — xenia, Минь — kseniya), bài nghe do А́нна kể. 19 từ (7 từ chuyển từ lexicon), 26 bài luyện tập,
+      3 bài nghe, 10 câu kiểm tra; 76 đoạn audio mới.
+- [ ] A1-05 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 

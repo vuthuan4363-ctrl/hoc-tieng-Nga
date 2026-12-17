@@ -130,6 +130,21 @@
    },
    "known": true
   },
+  "bolnitsa": {
+   "forms": {
+    "genSg": {
+     "given": "больни́цы",
+     "ok": true,
+     "pymorphy": "больницы"
+    },
+    "nomPl": {
+     "given": "больни́цы",
+     "ok": true,
+     "pymorphy": "больницы"
+    }
+   },
+   "known": true
+  },
   "bolshoj": {
    "forms": {
     "fem": {
@@ -1161,6 +1176,16 @@
      "given": "ка́ждые",
      "ok": true,
      "pymorphy": "каждые"
+    }
+   },
+   "known": true
+  },
+  "khanoj": {
+   "forms": {
+    "genSg": {
+     "given": "Хано́я",
+     "ok": true,
+     "pymorphy": "ханоя"
     }
    },
    "known": true
@@ -2200,6 +2225,21 @@
    },
    "known": true
   },
+  "pochta": {
+   "forms": {
+    "genSg": {
+     "given": "по́чты",
+     "ok": true,
+     "pymorphy": "почты"
+    },
+    "nomPl": {
+     "given": "по́чты",
+     "ok": true,
+     "pymorphy": "почты"
+    }
+   },
+   "known": true
+  },
   "podjezd": {
    "forms": {
     "genSg": {
@@ -2420,6 +2460,21 @@
    },
    "known": true
   },
+  "rabota": {
+   "forms": {
+    "genSg": {
+     "given": "рабо́ты",
+     "ok": true,
+     "pymorphy": "работы"
+    },
+    "nomPl": {
+     "given": "рабо́ты",
+     "ok": true,
+     "pymorphy": "работы"
+    }
+   },
+   "known": true
+  },
   "rabotat": {
    "forms": {
     "pres1sg": {
@@ -2466,6 +2521,16 @@
      "given": "ре́ки",
      "ok": true,
      "pymorphy": "реки"
+    }
+   },
+   "known": true
+  },
+  "rossiya": {
+   "forms": {
+    "genSg": {
+     "given": "Росси́и",
+     "ok": true,
+     "pymorphy": "россии"
     }
    },
    "known": true
@@ -2546,6 +2611,21 @@
      "given": "ры́бы",
      "ok": true,
      "pymorphy": "рыбы"
+    }
+   },
+   "known": true
+  },
+  "rynok": {
+   "forms": {
+    "genSg": {
+     "given": "ры́нка",
+     "ok": true,
+     "pymorphy": "рынка"
+    },
+    "nomPl": {
+     "given": "ры́нки",
+     "ok": true,
+     "pymorphy": "рынки"
     }
    },
    "known": true
@@ -2805,6 +2885,21 @@
    },
    "known": true
   },
+  "strana": {
+   "forms": {
+    "genSg": {
+     "given": "страны́",
+     "ok": true,
+     "pymorphy": "страны"
+    },
+    "nomPl": {
+     "given": "стра́ны",
+     "ok": true,
+     "pymorphy": "страны"
+    }
+   },
+   "known": true
+  },
   "student": {
    "forms": {
     "genPl": {
@@ -3046,6 +3141,21 @@
      "given": "то́рты",
      "ok": true,
      "pymorphy": "торты"
+    }
+   },
+   "known": true
+  },
+  "tsentr": {
+   "forms": {
+    "genSg": {
+     "given": "це́нтра",
+     "ok": true,
+     "pymorphy": "центра"
+    },
+    "nomPl": {
+     "given": "це́нтры",
+     "ok": true,
+     "pymorphy": "центры"
     }
    },
    "known": true
@@ -3561,6 +3671,21 @@
      "given": "занима́ются",
      "ok": true,
      "pymorphy": "занимаются"
+    }
+   },
+   "known": true
+  },
+  "zavod": {
+   "forms": {
+    "genSg": {
+     "given": "заво́да",
+     "ok": true,
+     "pymorphy": "завода"
+    },
+    "nomPl": {
+     "given": "заво́ды",
+     "ok": true,
+     "pymorphy": "заводы"
     }
    },
    "known": true
@@ -4432,6 +4557,32 @@
     ]
    }
   ],
+  "библиотеке": [
+   {
+    "lemma": "библиотека",
+    "lemmaYo": "библиотека",
+    "score": 0.75,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "библиотека",
+    "lemmaYo": "библиотека",
+    "score": 0.25,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
   "библиотеки": [
    {
     "lemma": "библиотека",
@@ -4606,6 +4757,84 @@
      "INFN",
      "impf",
      "tran"
+    ]
+   }
+  ],
+  "больница": [
+   {
+    "lemma": "больница",
+    "lemmaYo": "больница",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "больнице": [
+   {
+    "lemma": "больница",
+    "lemmaYo": "больница",
+    "score": 0.84,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "больница",
+    "lemmaYo": "больница",
+    "score": 0.16,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "больницы": [
+   {
+    "lemma": "больница",
+    "lemmaYo": "больница",
+    "score": 0.7619,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "больница",
+    "lemmaYo": "больница",
+    "score": 0.1905,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "больница",
+    "lemmaYo": "больница",
+    "score": 0.0476,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
     ]
    }
   ],
@@ -5780,6 +6009,17 @@
     ]
    }
   ],
+  "во": [
+   {
+    "lemma": "в",
+    "lemmaYo": "в",
+    "score": 1.0,
+    "tags": [
+     "PREP",
+     "Vpre"
+    ]
+   }
+  ],
   "вода": [
    {
     "lemma": "вода",
@@ -5966,6 +6206,20 @@
      "NOUN",
      "gent",
      "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "вокзале": [
+   {
+    "lemma": "вокзал",
+    "lemmaYo": "вокзал",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
      "masc",
      "sing"
     ]
@@ -6400,6 +6654,21 @@
      "NOUN",
      "gent",
      "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "вьетнаме": [
+   {
+    "lemma": "вьетнам",
+    "lemmaYo": "вьетнам",
+    "score": 1.0,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "inan",
+     "loct",
      "masc",
      "sing"
     ]
@@ -8100,6 +8369,28 @@
     ]
    }
   ],
+  "далеко": [
+   {
+    "lemma": "далеко",
+    "lemmaYo": "далеко",
+    "score": 0.9773,
+    "tags": [
+     "ADVB",
+     "Prdx"
+    ]
+   },
+   {
+    "lemma": "далекий",
+    "lemmaYo": "далёкий",
+    "score": 0.0227,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
   "два": [
    {
     "lemma": "два",
@@ -8862,6 +9153,20 @@
      "inan",
      "masc",
      "plur"
+    ]
+   }
+  ],
+  "доме": [
+   {
+    "lemma": "дом",
+    "lemmaYo": "дом",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
     ]
    }
   ],
@@ -11033,6 +11338,178 @@
     ]
    }
   ],
+  "живете": [
+   {
+    "lemma": "жить",
+    "lemmaYo": "жить",
+    "score": 0.25,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "inan",
+     "neut",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "gent",
+     "inan",
+     "neut",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "datv",
+     "inan",
+     "neut",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "accs",
+     "inan",
+     "neut",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "ablt",
+     "inan",
+     "neut",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "inan",
+     "loct",
+     "neut",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "inan",
+     "neut",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "gent",
+     "inan",
+     "neut",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "datv",
+     "inan",
+     "neut",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "accs",
+     "inan",
+     "neut",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "ablt",
+     "inan",
+     "neut",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "живете",
+    "lemmaYo": "живете",
+    "score": 0.0625,
+    "tags": [
+     "Fixd",
+     "NOUN",
+     "inan",
+     "loct",
+     "neut",
+     "plur"
+    ]
+   }
+  ],
   "живешь": [
    {
     "lemma": "жить",
@@ -11496,6 +11973,86 @@
      "INFN",
      "perf",
      "tran"
+    ]
+   }
+  ],
+  "завод": [
+   {
+    "lemma": "завод",
+    "lemmaYo": "завод",
+    "score": 0.7368,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "завод",
+    "lemmaYo": "завод",
+    "score": 0.2632,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "завода": [
+   {
+    "lemma": "завод",
+    "lemmaYo": "завод",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "заводе": [
+   {
+    "lemma": "завод",
+    "lemmaYo": "завод",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "заводы": [
+   {
+    "lemma": "завод",
+    "lemmaYo": "завод",
+    "score": 0.8387,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "завод",
+    "lemmaYo": "завод",
+    "score": 0.1613,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
     ]
    }
   ],
@@ -12891,6 +13448,16 @@
     ]
    }
   ],
+  "или": [
+   {
+    "lemma": "или",
+    "lemmaYo": "или",
+    "score": 1.0,
+    "tags": [
+     "CONJ"
+    ]
+   }
+  ],
   "им": [
    {
     "lemma": "они",
@@ -14223,6 +14790,32 @@
     ]
    }
   ],
+  "квартире": [
+   {
+    "lemma": "квартира",
+    "lemmaYo": "квартира",
+    "score": 0.9524,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "квартира",
+    "lemmaYo": "квартира",
+    "score": 0.0476,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
   "квартиры": [
    {
     "lemma": "квартира",
@@ -14429,6 +15022,22 @@
      "inan",
      "neut",
      "plur"
+    ]
+   }
+  ],
+  "китае": [
+   {
+    "lemma": "китай",
+    "lemmaYo": "китай",
+    "score": 1.0,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
     ]
    }
   ],
@@ -14819,6 +15428,32 @@
      "femn",
      "inan",
      "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "комнате": [
+   {
+    "lemma": "комната",
+    "lemmaYo": "комната",
+    "score": 0.8182,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "комната",
+    "lemmaYo": "комната",
+    "score": 0.1818,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
      "sing"
     ]
    }
@@ -19236,6 +19871,32 @@
     ]
    }
   ],
+  "мосту": [
+   {
+    "lemma": "мост",
+    "lemmaYo": "мост",
+    "score": 0.625,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loc2",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "мост",
+    "lemmaYo": "мост",
+    "score": 0.375,
+    "tags": [
+     "NOUN",
+     "datv",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "мосты": [
    {
     "lemma": "мост",
@@ -22102,6 +22763,20 @@
     ]
    }
   ],
+  "общежитии": [
+   {
+    "lemma": "общежитие",
+    "lemmaYo": "общежитие",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
   "общежития": [
    {
     "lemma": "общежитие",
@@ -22219,6 +22894,20 @@
      "inan",
      "neut",
      "plur"
+    ]
+   }
+  ],
+  "окне": [
+   {
+    "lemma": "окно",
+    "lemmaYo": "окно",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "neut",
+     "sing"
     ]
    }
   ],
@@ -24979,6 +25668,84 @@
     ]
    }
   ],
+  "почта": [
+   {
+    "lemma": "почта",
+    "lemmaYo": "почта",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "почте": [
+   {
+    "lemma": "почта",
+    "lemmaYo": "почта",
+    "score": 0.5349,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "почта",
+    "lemmaYo": "почта",
+    "score": 0.4651,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   }
+  ],
+  "почты": [
+   {
+    "lemma": "почта",
+    "lemmaYo": "почта",
+    "score": 0.9574,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "почта",
+    "lemmaYo": "почта",
+    "score": 0.0213,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "почта",
+    "lemmaYo": "почта",
+    "score": 0.0213,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
   "пошел": [
    {
     "lemma": "пойти",
@@ -25690,6 +26457,36 @@
     ]
    }
   ],
+  "работа": [
+   {
+    "lemma": "работа",
+    "lemmaYo": "работа",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "работаем": [
+   {
+    "lemma": "работать",
+    "lemmaYo": "работать",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   }
+  ],
   "работает": [
    {
     "lemma": "работать",
@@ -25703,6 +26500,22 @@
      "intr",
      "pres",
      "sing"
+    ]
+   }
+  ],
+  "работаете": [
+   {
+    "lemma": "работать",
+    "lemmaYo": "работать",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
     ]
    }
   ],
@@ -25763,6 +26576,70 @@
      "intr",
      "plur",
      "pres"
+    ]
+   }
+  ],
+  "работе": [
+   {
+    "lemma": "работа",
+    "lemmaYo": "работа",
+    "score": 0.75,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "работа",
+    "lemmaYo": "работа",
+    "score": 0.25,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "работы": [
+   {
+    "lemma": "работа",
+    "lemmaYo": "работа",
+    "score": 0.758,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "работа",
+    "lemmaYo": "работа",
+    "score": 0.1576,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "работа",
+    "lemmaYo": "работа",
+    "score": 0.0844,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
     ]
    }
   ],
@@ -25923,6 +26800,66 @@
      "masc",
      "nomn",
      "plur"
+    ]
+   }
+  ],
+  "россии": [
+   {
+    "lemma": "россия",
+    "lemmaYo": "россия",
+    "score": 0.5397,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "россия",
+    "lemmaYo": "россия",
+    "score": 0.4109,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "россия",
+    "lemmaYo": "россия",
+    "score": 0.0493,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "россия": [
+   {
+    "lemma": "россия",
+    "lemmaYo": "россия",
+    "score": 1.0,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
     ]
    }
   ],
@@ -26288,6 +27225,109 @@
     ]
    }
   ],
+  "рынка": [
+   {
+    "lemma": "рынок",
+    "lemmaYo": "рынок",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "рынке": [
+   {
+    "lemma": "рынок",
+    "lemmaYo": "рынок",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "рынки": [
+   {
+    "lemma": "рынок",
+    "lemmaYo": "рынок",
+    "score": 0.6333,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "рынок",
+    "lemmaYo": "рынок",
+    "score": 0.3667,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   }
+  ],
+  "рынок": [
+   {
+    "lemma": "рынок",
+    "lemmaYo": "рынок",
+    "score": 0.6438,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "рынок",
+    "lemmaYo": "рынок",
+    "score": 0.3562,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "рядом": [
+   {
+    "lemma": "рядом",
+    "lemmaYo": "рядом",
+    "score": 0.7831,
+    "tags": [
+     "ADVB",
+     "Prdx"
+    ]
+   },
+   {
+    "lemma": "ряд",
+    "lemmaYo": "ряд",
+    "score": 0.2169,
+    "tags": [
+     "NOUN",
+     "ablt",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "с": [
    {
     "lemma": "с",
@@ -26354,6 +27394,32 @@
     "tags": [
      "NOUN",
      "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "саду": [
+   {
+    "lemma": "сад",
+    "lemmaYo": "сад",
+    "score": 0.8065,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loc2",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "сад",
+    "lemmaYo": "сад",
+    "score": 0.1935,
+    "tags": [
+     "NOUN",
+     "datv",
      "inan",
      "masc",
      "sing"
@@ -26596,6 +27662,32 @@
     "tags": [
      "NUMR",
      "accs"
+    ]
+   }
+  ],
+  "семье": [
+   {
+    "lemma": "семья",
+    "lemmaYo": "семья",
+    "score": 0.6887,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "семья",
+    "lemmaYo": "семья",
+    "score": 0.3113,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
     ]
    }
   ],
@@ -28160,6 +29252,20 @@
     ]
    }
   ],
+  "столе": [
+   {
+    "lemma": "стол",
+    "lemmaYo": "стол",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "столы": [
    {
     "lemma": "стол",
@@ -28182,6 +29288,58 @@
      "inan",
      "masc",
      "nomn",
+     "plur"
+    ]
+   }
+  ],
+  "страна": [
+   {
+    "lemma": "страна",
+    "lemmaYo": "страна",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "страны": [
+   {
+    "lemma": "страна",
+    "lemmaYo": "страна",
+    "score": 0.8336,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "страна",
+    "lemmaYo": "страна",
+    "score": 0.1114,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "страна",
+    "lemmaYo": "страна",
+    "score": 0.055,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
      "plur"
     ]
    }
@@ -31073,6 +32231,20 @@
     ]
    }
   ],
+  "университете": [
+   {
+    "lemma": "университет",
+    "lemmaYo": "университет",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "университеты": [
    {
     "lemma": "университет",
@@ -31243,6 +32415,20 @@
     ]
    }
   ],
+  "уроке": [
+   {
+    "lemma": "урок",
+    "lemmaYo": "урок",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "уроки": [
    {
     "lemma": "урок",
@@ -31371,6 +32557,22 @@
     ]
    }
   ],
+  "учимся": [
+   {
+    "lemma": "учиться",
+    "lemmaYo": "учиться",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   }
+  ],
   "учитель": [
    {
     "lemma": "учитель",
@@ -31420,6 +32622,35 @@
      "anim",
      "masc",
      "sing"
+    ]
+   }
+  ],
+  "учитесь": [
+   {
+    "lemma": "учиться",
+    "lemmaYo": "учиться",
+    "score": 0.5,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "plur",
+     "pres"
+    ]
+   },
+   {
+    "lemma": "учиться",
+    "lemmaYo": "учиться",
+    "score": 0.5,
+    "tags": [
+     "VERB",
+     "excl",
+     "impf",
+     "impr",
+     "intr",
+     "plur"
     ]
    }
   ],
@@ -31866,6 +33097,111 @@
     "score": 1.0,
     "tags": [
      "UNKN"
+    ]
+   }
+  ],
+  "ханое": [
+   {
+    "lemma": "ханой",
+    "lemmaYo": "ханой",
+    "score": 1.0,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "ханой": [
+   {
+    "lemma": "ханой",
+    "lemmaYo": "ханой",
+    "score": 0.3333,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "ханой",
+    "lemmaYo": "ханой",
+    "score": 0.3333,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "хана",
+    "lemmaYo": "хана",
+    "score": 0.3333,
+    "tags": [
+     "NOUN",
+     "Name",
+     "ablt",
+     "anim",
+     "femn",
+     "sing"
+    ]
+   }
+  ],
+  "ханою": [
+   {
+    "lemma": "ханой",
+    "lemmaYo": "ханой",
+    "score": 0.5,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "datv",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "хана",
+    "lemmaYo": "хана",
+    "score": 0.5,
+    "tags": [
+     "NOUN",
+     "Name",
+     "V-oy",
+     "ablt",
+     "anim",
+     "femn",
+     "sing"
+    ]
+   }
+  ],
+  "ханоя": [
+   {
+    "lemma": "ханой",
+    "lemmaYo": "ханой",
+    "score": 1.0,
+    "tags": [
+     "Geox",
+     "NOUN",
+     "Sgtm",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
     ]
    }
   ],
@@ -32416,6 +33752,86 @@
     "score": 1.0,
     "tags": [
      "UNKN"
+    ]
+   }
+  ],
+  "центр": [
+   {
+    "lemma": "центр",
+    "lemmaYo": "центр",
+    "score": 0.75,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "центр",
+    "lemmaYo": "центр",
+    "score": 0.25,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "центра": [
+   {
+    "lemma": "центр",
+    "lemmaYo": "центр",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "центре": [
+   {
+    "lemma": "центр",
+    "lemmaYo": "центр",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "центры": [
+   {
+    "lemma": "центр",
+    "lemmaYo": "центр",
+    "score": 0.5455,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "центр",
+    "lemmaYo": "центр",
+    "score": 0.4545,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
     ]
    }
   ],
@@ -33796,6 +35212,32 @@
      "femn",
      "inan",
      "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "школе": [
+   {
+    "lemma": "школа",
+    "lemmaYo": "школа",
+    "score": 0.875,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "школа",
+    "lemmaYo": "школа",
+    "score": 0.125,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
      "sing"
     ]
    }
