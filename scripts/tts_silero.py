@@ -5,7 +5,7 @@ rồi nén thành MP3 đơn kênh 32 kbps bằng ffmpeg.
 
 Đầu vào: file JSON danh sách việc [{ "voice", "text", "say", "out" }]; "say" đã ở dạng ghi trọng âm của
 Silero (dấu + trước nguyên âm nhấn, xem scripts/lib/silero-text.ts). Trọng âm và ё được truyền tường minh:
-put_accent / put_yo / put_stress_homo / put_yo_homo đều tắt để mô hình không tự đoán.
+put_accent / put_yo / put_stress_homo / put_yo_homo / stress_single_vowel đều tắt để mô hình không tự đoán.
 
 Mô hình: .cache/silero/v5_6_ru.pt (tải bằng scripts/fetch-voices.sh).
 """
@@ -25,7 +25,9 @@ SPEAKERS = {"kseniya", "xenia", "baya"}
 
 def synth(model, text: str, speaker: str):
     kwargs = dict(text=text, speaker=speaker, sample_rate=SAMPLE_RATE)
-    flags = dict(put_accent=False, put_yo=False, put_stress_homo=False, put_yo_homo=False)
+    flags = dict(
+        put_accent=False, put_yo=False, put_stress_homo=False, put_yo_homo=False, stress_single_vowel=False
+    )
     try:
         return model.apply_tts(**kwargs, **flags)
     except TypeError:

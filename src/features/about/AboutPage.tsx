@@ -36,7 +36,7 @@ export default function AboutPage() {
       </Card>
       <Card>
         <h2>Nguồn dữ liệu, phông chữ, giọng đọc và thư viện</h2>
-        <div class="table-wrap">
+        <div class="table-wrap" tabIndex={0} role="region" aria-label="Bảng ghi công">
           <table class="data-table">
             <caption>Ghi công (chi tiết trong CREDITS.md của mã nguồn)</caption>
             <thead>
