@@ -255,6 +255,11 @@ textarea.input {
   gap: var(--sp-2);
   align-items: flex-start;
 }
+.lineAudio {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+}
 .lineBody {
   flex: 1;
   min-width: 0;

@@ -1,8 +1,10 @@
 /**
  * Phát audio đóng gói sẵn (public/audio/<cấp>/<hash>.mp3).
- * Thiếu file hoặc lỗi → dùng Web Speech API của trình duyệt (giọng ru-RU) nếu có.
+ * Có bản thu người thật (public/audio/human/<hash>.mp3, liệt kê trong catalog.humanAudio) thì
+ * dùng bản đó trước. Thiếu file hoặc lỗi → giọng máy → Web Speech API của trình duyệt (ru-RU).
  * Không gửi âm thanh hay văn bản đi đâu.
  */
+import { loadCatalog } from './data';
 import { audioKey } from './hash';
 import { stripStress } from './russian';
 
@@ -31,12 +33,48 @@ export function onAudioState(l: (s: State) => void): () => void {
   return () => listeners.delete(l);
 }
 
-export function audioUrl(req: PlayRequest): string {
-  return `${BASE}audio/${req.bucket}/${audioKey(req.voice ?? 'denis', req.text)}.mp3`;
+/** Khoá các đoạn có bản thu người thật; null khi chưa đọc danh mục. */
+let human: Set<string> | null = null;
+let humanLoading: Promise<void> | null = null;
+
+export function setHumanAudio(keys: readonly string[]): void {
+  human = new Set(keys);
 }
 
+/** Đọc danh sách bản thu người thật từ danh mục (một lần). Gọi sớm khi mở ứng dụng. */
+export function loadHumanAudio(): Promise<void> {
+  if (human) return Promise.resolve();
+  humanLoading ??= loadCatalog()
+    .then((c) => setHumanAudio(c.humanAudio ?? []))
+    .catch(() => {
+      humanLoading = null;
+    });
+  return humanLoading;
+}
+
+export function keyOf(req: Pick<PlayRequest, 'text' | 'voice'>): string {
+  return audioKey(req.voice ?? 'kseniya', req.text);
+}
+
+/** File giọng máy. */
+export function machineUrl(req: PlayRequest): string {
+  return `${BASE}audio/${req.bucket}/${keyOf(req)}.mp3`;
+}
+
+export function hasHumanAudio(req: Pick<PlayRequest, 'text' | 'voice'>): boolean {
+  return human?.has(keyOf(req)) ?? false;
+}
+
+/** File nên phát: bản thu người thật nếu có, không thì giọng máy. */
+export function audioUrl(req: PlayRequest): string {
+  return hasHumanAudio(req) ? `${BASE}audio/human/${keyOf(req)}.mp3` : machineUrl(req);
+}
+
+/** Tốc độ «nghe chậm» dùng chung cho cả ứng dụng. */
+export const SLOW_RATE = 0.75;
+
 export function requestId(req: PlayRequest): string {
-  return `${req.bucket}|${req.voice ?? 'denis'}|${req.text}`;
+  return `${req.bucket}|${req.voice ?? 'kseniya'}|${req.rate ?? 1}|${req.text}`;
 }
 
 let cancelCurrent: (() => void) | null = null;
@@ -77,16 +115,26 @@ export async function play(req: PlayRequest): Promise<boolean> {
   stopAudio();
   const gen = generation;
   setPlaying(requestId(req));
-  const el = new Audio(audioUrl(req));
-  el.playbackRate = req.rate ?? 1;
-  current = el;
-  const fileOk = await new Promise<boolean>((resolve) => {
-    el.onended = () => resolve(true);
-    el.onerror = () => resolve(false);
-    cancelCurrent = () => resolve(false);
-    el.play().catch(() => resolve(false));
-  });
-  if (gen !== generation) return false; // đã bị dừng hoặc thay bằng đoạn khác
+  // Danh mục thường đã có sẵn trong bộ nhớ nên chờ ở đây gần như tức thì.
+  if (!human) await loadHumanAudio();
+  if (gen !== generation) return false;
+  const urls = [...new Set([audioUrl(req), machineUrl(req)])];
+  let fileOk = false;
+  for (const url of urls) {
+    const el = new Audio(url);
+    el.playbackRate = req.rate ?? 1;
+    // Nghe chậm: giữ nguyên cao độ giọng.
+    el.preservesPitch = true;
+    current = el;
+    fileOk = await new Promise<boolean>((resolve) => {
+      el.onended = () => resolve(true);
+      el.onerror = () => resolve(false);
+      cancelCurrent = () => resolve(false);
+      el.play().catch(() => resolve(false));
+    });
+    if (gen !== generation) return false; // đã bị dừng hoặc thay bằng đoạn khác
+    if (fileOk) break;
+  }
   let ok = fileOk;
   if (!fileOk) {
     current = null;

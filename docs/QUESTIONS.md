@@ -2,12 +2,12 @@
 
 Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an toàn nhất (ghi ở từng mục).
 
-1. **Giọng nữ cho hội thoại.** Trong piper-voices, giọng nữ tiếng Nga `irina` không ghi rõ giấy phép; `ruslan`
-   là CC BY-NC-SA (cấm thương mại). → Tạm dùng hai giọng nam `denis` và `dmitri` (dữ liệu CC0). Chủ dự án có muốn
-   thu âm giọng nữ (người bản ngữ, giấy phép rõ ràng) hoặc chấp nhận một giọng khác không?
-2. **Chuỗi giấy phép của giọng `dmitri`.** Dữ liệu tinh chỉnh là CC0, nhưng mô hình gốc huấn luyện trên bộ
-   Hi-Fi TTS (người đọc số 92). Cần xác minh giấy phép bộ dữ liệu gốc cho phép phân phối audio đầu ra. Nếu không,
-   chạy lại `npm run build:audio` chỉ với `denis`.
+1. ~~**Giọng nữ cho hội thoại.**~~ Đã giải quyết: chủ dự án chọn giọng nữ Silero (DECISIONS mục 32). **Câu hỏi mới:**
+   - **Giấy phép.** Kho silero-models ghi hai giấy phép khác nhau: README là CC BY-NC 4.0, file LICENSE là
+     CC BY-NC-SA 4.0. Agent đang áp dụng bản chặt hơn và phát hành audio theo CC BY-NC-SA 4.0. Chủ dự án có muốn
+     hỏi Silero (hello@silero.ai) để xác nhận không?
+   - ~~Nhân vật nam trong hội thoại~~: đã đổi sang nhân vật nữ theo quyết định của chủ dự án (DECISIONS mục 33).
+2. ~~**Chuỗi giấy phép của giọng `dmitri`.**~~ Không còn áp dụng: Piper đã bị bỏ khỏi bản build.
 3. **Tài liệu chính thức về tối thiểu từ vựng và yêu cầu ТРКИ.** Số từ ở `content/config/levels.json` lấy đúng theo
    bảng trong CLAUDE.md (mục 4.1, «xấp xỉ»). Agent chưa đối chiếu được với văn bản hiện hành của Минобрнауки /
    Институт Пушкина (môi trường phát triển không truy cập được các trang đó). Xin chủ dự án cung cấp hoặc xác nhận
@@ -30,3 +30,9 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
 10. **Từ trong test xếp lớp.** 43 từ A1 và 34 từ A2 dùng trong ngân hàng câu hỏi xếp lớp đang nằm ở
     `content/lexicon/`; chúng sẽ được chuyển vào các Unit A1 (PR 2b) và A2 (Giai đoạn 3). Chủ dự án có muốn người
     duyệt kiểm ngân hàng câu hỏi xếp lớp trước khi phát hành không?
+11. **Cần người bản ngữ nghe duyệt audio A0–A1 trước khi giới thiệu rộng rãi.** Toàn bộ audio hiện do máy đọc
+    (Silero, giọng nữ kseniya và xenia). Văn bản đã có đủ trọng âm và ё (được kiểm tra tự động), nhưng giọng máy vẫn có thể đọc
+    sai âm hoặc ngữ điệu, nhất là ở từ đơn và câu hỏi. Đề nghị: một người bản ngữ (lý tưởng là giáo viên tiếng Nga)
+    nghe toàn bộ audio A0–A1 ở trang `#/admin/audio`, đánh dấu lỗi và xuất file; các đoạn sai được sửa hoặc thay
+    bằng bản thu người thật theo `docs/RECORDING-GUIDE.md` (cần giấy đồng ý của người thu). Chủ dự án có tìm được
+    người nghe duyệt / người thu âm (nên có một giọng nữ) không?

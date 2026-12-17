@@ -10,11 +10,16 @@
  *   data/<cấp>/reference.json    bảng tra nhanh
  *   data/common/demo.json        thư viện dạng bài tập
  *   data/common/review-index.json  danh sách đơn vị nội dung cho trang duyệt
+ *   data/common/audio-index.json   mọi đoạn audio theo Unit cho trang nghe duyệt (#/admin/audio)
+ *
+ * Audio người thật: public/audio/human/<khoá>.mp3 (cùng tên với file giọng máy) được ghi vào
+ * catalog.humanAudio và vào danh sách file offline của cấp dùng đoạn đó.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
+  type AudioIndexGroup,
   type Catalog,
   type DictEntry,
   type Level,
@@ -24,10 +29,12 @@ import {
 } from '../content/schema';
 import { stripVietnamese } from '../src/lib/normalize';
 import { lookupKey, tokenize } from '../src/lib/russian';
+import { audioKey } from '../src/lib/hash';
 import {
   DEFAULT_VOICE,
   NON_TEXT_KEYS,
   ROOT,
+  collectAudio,
   dictionaryItems,
   loadContent,
   unitExercises,
@@ -88,12 +95,23 @@ for (const set of tokensByLevel.values())
     }
 
 const files: Catalog['files'] = {};
+const audioItems = collectAudio(c).map((it) => ({ ...it, key: audioKey(it.voice, it.text) }));
+const HUMAN = join(ROOT, 'public', 'audio', 'human');
+const humanFiles = existsSync(HUMAN)
+  ? readdirSync(HUMAN)
+      .filter((f) => f.endsWith('.mp3'))
+      .map((f) => f.slice(0, -4))
+  : [];
+const usedKeys = new Set(audioItems.map((it) => it.key));
+const humanAudio = humanFiles.filter((k) => usedKeys.has(k)).sort();
+const humanSet = new Set(humanAudio);
 const catalog: Catalog = {
   version: '',
   builtAt: new Date().toISOString(),
   levels: [],
   levelHours: c.levelHours!,
   files,
+  humanAudio,
 };
 
 for (const info of c.levels) {
@@ -143,6 +161,11 @@ for (const info of c.levels) {
   if (existsSync(audioDir))
     for (const f of readdirSync(audioDir).sort())
       if (f.endsWith('.mp3')) list.push(`audio/${L}/${f}`);
+  // Bản thu người thật của các đoạn thuộc cấp này cũng được tải trước khi học offline.
+  for (const k of new Set(
+    audioItems.filter((it) => it.bucket === L && humanSet.has(it.key)).map((it) => it.key),
+  ))
+    list.push(`audio/human/${k}.mp3`);
 
   if (list.length) files[L] = list;
   catalog.levels.push({
@@ -242,6 +265,35 @@ if (c.demo)
     ),
   );
 write('common/review-index.json', review);
+
+// Danh sách nghe duyệt audio, nhóm theo Unit.
+function groupTitle(id: string): string {
+  const [kind, lv = ''] = id.split('/');
+  if (kind === 'lexicon') return `Từ điển bổ sung ${lv.toUpperCase()}`;
+  if (kind === 'placement') return `Test xếp lớp ${lv.toUpperCase()}`;
+  if (kind === 'demo') return 'Thư viện dạng bài tập';
+  return id;
+}
+const groups = new Map<string, AudioIndexGroup>();
+const unitTitle = new Map(
+  c.units.map((u) => [u.file, `${u.data.id.toUpperCase()} · ${u.data.titleRu}`]),
+);
+const unitId = new Map(c.units.map((u) => [u.file, u.data.id]));
+for (const it of audioItems) {
+  const [file, where = ''] = it.source.split('#');
+  const id = unitId.get(file!) ?? file!.replace(/^content\//, '').replace(/\.json$/, '');
+  let g = groups.get(id);
+  if (!g) groups.set(id, (g = { id, title: unitTitle.get(file!) ?? groupTitle(id), items: [] }));
+  g.items.push({
+    key: it.key,
+    bucket: it.bucket,
+    voice: it.voice,
+    text: it.text,
+    where,
+    human: humanSet.has(it.key),
+  });
+}
+write('common/audio-index.json', [...groups.values()]);
 
 const hash = createHash('sha1')
   .update(JSON.stringify({ catalog, files }))

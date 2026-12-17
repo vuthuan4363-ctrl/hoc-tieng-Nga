@@ -1,6 +1,24 @@
 # Tiến độ dự án
 
-## Trạng thái: PR 2a (#2) và PR sửa giao diện (#3) đã gộp; PR đổi font tiêu đề chờ gộp; PR 2b đang làm (A1-02, A1-03 xong trên nhánh riêng)
+## Trạng thái: PR #2, #3, #4 đã gộp; PR giọng nữ Silero đang chờ duyệt; PR 2b đang làm (A1-02, A1-03 xong trên nhánh riêng)
+
+### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
+
+- [x] Toàn bộ audio sinh bằng Silero TTS `v5_6_ru`, giọng nữ: `kseniya` (chính), `xenia` (người nói thứ hai trong
+      hội thoại), `baya` (dự phòng). Bỏ Piper (denis, dmitri) khỏi bản build; không dùng Piper `irina`.
+- [x] Trọng âm tường minh: U+0301 → `+` trước nguyên âm nhấn (`scripts/lib/silero-text.ts`, 5 unit test); ё giữ
+      nguyên; tắt mọi chế độ tự đoán của Silero. Đã kiểm `+` và `ё` nằm trong bộ ký hiệu đầu vào của mô hình.
+- [x] Sinh lại toàn bộ audio A0, A1 (và câu nghe của test xếp lớp), MP3 32 kbps mono như trước.
+- [x] Giấy phép: README của kho ghi CC BY-NC 4.0, file LICENSE là CC BY-NC-SA 4.0 → áp dụng bản chặt hơn; CREDITS,
+      trang Giới thiệu, DECISIONS mục 32 (thu phí/quảng cáo thì phải mua giấy phép thương mại hoặc thay audio).
+- [x] Trang ẩn `#/admin/audio` (nghe thường/chậm, đánh dấu lỗi, xuất JSON), kiểm tra văn bản TTS, audio người thật,
+      nút nghe chậm 0,75×: đưa từ nhánh 2b sang PR này.
+- [x] Theo quyết định của chủ dự án, người nói trong hội thoại là nữ.
+  - A0: Ма́ма/Дочь. A1-01: Минь (nữ), Светла́на Ива́новна, Ма́ша; người kể bài nghe là И́ра.
+  - Các nhân vật nam vẫn được nhắc tới trong câu, ngữ pháp vẫn dạy đủ dạng nam và nữ (DECISIONS mục 33,
+    CONTENT-GUIDE).
+  - Đã sinh lại 38 đoạn audio liên quan.
+- Câu hỏi (QUESTIONS mục 1): xác nhận giấy phép với Silero.
 
 ### Đổi font tiêu đề sang Montserrat (PR riêng, 2026-12-17)
 
@@ -9,7 +27,7 @@
 - [x] Phát hiện Manrope không có U+0301 → chữ Kirin trong nội dung dùng Montserrat 400–600 (DECISIONS mục 30).
 - [x] `tests/e2e/fonts.spec.ts`: phân tích điểm ảnh vị trí dấu trọng âm trên từng nguyên âm + ảnh mẫu «Моя́ семья́».
 - [x] DESIGN.md mục 2.2, trang Giới thiệu, `build:fonts` chạy prettier.
-- Bước tiếp: sau khi gộp, gộp main vào nhánh 2b (bỏ cách dùng Noto Sans cho Kirin ở đó) rồi làm tiếp A1-04.
+- [x] Đã gộp (#4).
 
 ### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
 

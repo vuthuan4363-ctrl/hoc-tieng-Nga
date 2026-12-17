@@ -61,6 +61,17 @@ export default defineConfig({
             options: { cacheName: 'common' },
           },
           {
+            // Bản thu người thật có thể được thu lại với cùng tên file: phát bản đã cache,
+            // đồng thời tải bản mới cho lần sau.
+            urlPattern: /\/audio\/human\//,
+            handler: 'StaleWhileRevalidate',
+            options: {
+              cacheName: 'audio-human',
+              rangeRequests: true,
+              cacheableResponse: { statuses: [0, 200] },
+            },
+          },
+          {
             urlPattern: /\/audio\/common\//,
             handler: 'CacheFirst',
             options: { cacheName: 'common', cacheableResponse: { statuses: [0, 200] } },

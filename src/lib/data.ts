@@ -3,6 +3,7 @@
  * Service worker cache các file này theo từng cấp để học offline.
  */
 import type {
+  AudioIndexGroup,
   Catalog,
   DemoFile,
   DictEntry,
@@ -43,6 +44,7 @@ export const loadReference = (level: Level) =>
   getJson<ReferenceFile>(`data/${level}/reference.json`);
 export const loadDemo = () => getJson<DemoFile>('data/common/demo.json');
 export const loadReviewIndex = () => getJson<ReviewItem[]>('data/common/review-index.json');
+export const loadAudioIndex = () => getJson<AudioIndexGroup[]>('data/common/audio-index.json');
 export const loadPlacementBank = () => getJson<PlacementItem[]>('data/common/placement.json');
 
 export function levelOfUnit(unitId: string): Level {
