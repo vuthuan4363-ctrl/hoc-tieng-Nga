@@ -68,7 +68,10 @@
 - [x] **A1-12 «В го́роде»** — Где? (в/на + cách 6) và Куда́? (в/на + cách 4, домо́й); идти́/ходи́ть, е́хать/е́здить;
       phương tiện на + cách 6, пешко́м; chỉ đường пря́мо/сле́ва/спра́ва; phát âm в → [f]. Hội thoại: Ма́ша (xenia) và Минь (kseniya)
       ở bến xe. 20 từ, 24 bài luyện, 74 đoạn audio mới.
-- [ ] A1-13 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-13 «О чём э́та кни́га?»** — о/об/обо + cách 6 (о бра́те, об исто́рии, о Росси́и, о жи́зни, о любви́);
+      đại từ обо мне́, о нём, о ней…; О ком? О чём?; động từ đi với о. Hội thoại ở thư viện: И́ра (xenia) và Минь (kseniya,
+      «я ещё не чита́ла»). Văn hoá: Pushkin và Ngày tiếng Nga. 15 từ, 23 bài luyện, 59 đoạn audio mới.
+- [ ] A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 
