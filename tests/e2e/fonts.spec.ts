@@ -123,8 +123,28 @@ test('ảnh chụp mẫu chữ có dấu trọng âm (tiêu đề và nội dung
         <p style="font-size:16px;margin:0">О́льга, И́ра, У́лица, Ы́, мы́ло, люби́ть.</p>
       </section>`;
   });
-  await page.evaluate(() => document.fonts.ready);
-  await expect(page.locator('#specimen')).toHaveScreenshot('stress-specimen.png', {
-    maxDiffPixelRatio: 0.02,
+  // document.fonts.ready có thể xong trước khi font mới (do nội dung vừa chèn) bắt đầu tải: nạp tường minh.
+  await page.evaluate(async () => {
+    const sample = 'Моя́ семья́ А́нна Ю́рий её Ты́ люби́ть Aa';
+    const loads = ['700 32px', '400 20px', '600 20px', '400 16px'].flatMap((f) => [
+      document.fonts.load(`${f} Montserrat`, sample),
+      document.fonts.load(`${f} Manrope`, sample),
+    ]);
+    await Promise.all(loads);
+    await document.fonts.ready;
   });
+  try {
+    await expect(page.locator('#specimen')).toHaveScreenshot('stress-specimen.png', {
+      maxDiffPixelRatio: 0.02,
+    });
+  } catch (e) {
+    // TẠM: in ảnh thực tế trên CI ra log để so sánh (artifact không tải được từ môi trường phát triển).
+    if (process.env.CI) {
+      const buf = await page.locator('#specimen').screenshot();
+      console.log(
+        `SPECIMEN-${test.info().project.name}-BEGIN${buf.toString('base64')}SPECIMEN-END`,
+      );
+    }
+    throw e;
+  }
 });
