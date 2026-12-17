@@ -1,0 +1,1779 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-09",
+  "level": "a1",
+  "order": 9,
+  "titleRu": "В кафе́",
+  "titleVi": "Ở quán cà phê · есть, пить, các bữa ăn",
+  "minutes": 55,
+  "topics": ["ăn uống", "quán cà phê", "động từ bất quy tắc"],
+  "goals": [
+    "Chia và dùng есть, пить.",
+    "Nói về các bữa ăn với за́втракать, обе́дать, у́жинать và на за́втрак.",
+    "Gọi món, hỏi đồ uống, xin thanh toán ở quán.",
+    "Đọc đúng ь phân cách: пью, пьёт; phân biệt ест và есть.",
+    "Viết vài câu về bữa ăn hằng ngày."
+  ],
+  "vocab": [
+    {
+      "id": "est",
+      "ru": "есть",
+      "ipa": "jesʲtʲ",
+      "vi": ["ăn"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ем",
+        "pres2sg": "ешь",
+        "pres3pl": "едя́т"
+      },
+      "note": "Bất quy tắc: ем, ешь, ест, еди́м, еди́те, едя́т. Cùng cách viết với есть (= có, xem bài 11) — phân biệt nhờ ngữ cảnh.",
+      "examples": [
+        {
+          "ru": "Что ты ешь на за́втрак?",
+          "vi": "Bữa sáng cậu ăn gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pit",
+      "ru": "пить",
+      "ipa": "pʲitʲ",
+      "vi": ["uống"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "пью",
+        "pres2sg": "пьёшь",
+        "pres3pl": "пьют"
+      },
+      "note": "пью, пьёшь, пьёт, пьём, пьёте, пьют — ь tách [pʲ] và [j].",
+      "examples": [
+        {
+          "ru": "Я пью чай.",
+          "vi": "Tôi uống trà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zavtrak",
+      "ru": "за́втрак",
+      "ipa": "ˈzaftrək",
+      "vi": ["bữa sáng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "за́втрака",
+        "nomPl": "за́втраки"
+      },
+      "note": "в đọc [f] trước т.",
+      "examples": [
+        {
+          "ru": "На за́втрак я ем хлеб и сыр.",
+          "vi": "Bữa sáng tôi ăn bánh mì và phô mai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obed",
+      "ru": "обе́д",
+      "ipa": "ɐˈbʲet",
+      "vi": ["bữa trưa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "обе́да",
+        "nomPl": "обе́ды"
+      },
+      "examples": [
+        {
+          "ru": "Обе́д в два часа́.",
+          "vi": "Bữa trưa lúc hai giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uzhin",
+      "ru": "у́жин",
+      "ipa": "ˈuʐɨn",
+      "vi": ["bữa tối"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "у́жина",
+        "nomPl": "у́жины"
+      },
+      "note": "ж luôn cứng: у́жин đọc [ˈuʐɨn], không phải «u-zhin».",
+      "examples": [
+        {
+          "ru": "Что на у́жин?",
+          "vi": "Bữa tối có gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zavtrakat",
+      "ru": "за́втракать",
+      "ipa": "ˈzaftrəkətʲ",
+      "vi": ["ăn sáng"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "за́втракаю",
+        "pres2sg": "за́втракаешь",
+        "pres3pl": "за́втракают"
+      },
+      "examples": [
+        {
+          "ru": "Я за́втракаю до́ма.",
+          "vi": "Tôi ăn sáng ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obedat",
+      "ru": "обе́дать",
+      "ipa": "ɐˈbʲedətʲ",
+      "vi": ["ăn trưa"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "обе́даю",
+        "pres2sg": "обе́даешь",
+        "pres3pl": "обе́дают"
+      },
+      "examples": [
+        {
+          "ru": "Где ты обе́даешь?",
+          "vi": "Cậu ăn trưa ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uzhinat",
+      "ru": "у́жинать",
+      "ipa": "ˈuʐɨnətʲ",
+      "vi": ["ăn tối"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "у́жинаю",
+        "pres2sg": "у́жинаешь",
+        "pres3pl": "у́жинают"
+      },
+      "examples": [
+        {
+          "ru": "Мы у́жинаем в семь часо́в.",
+          "vi": "Chúng tôi ăn tối lúc bảy giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vkusnyj",
+      "ru": "вку́сный",
+      "ipa": "ˈfkusnɨj",
+      "vi": ["ngon"],
+      "pos": "adj",
+      "forms": {
+        "fem": "вку́сная",
+        "neut": "вку́сное",
+        "plural": "вку́сные"
+      },
+      "note": "в đầu từ đọc [f] trước к.",
+      "examples": [
+        {
+          "ru": "Э́то о́чень вку́сный суп.",
+          "vi": "Đây là món súp rất ngon."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vkusno",
+      "ru": "вку́сно",
+      "ipa": "ˈfkusnə",
+      "vi": ["ngon (trạng từ)"],
+      "pos": "adv",
+      "note": "«Ngon quá!» = О́чень вку́сно! (không cần chủ ngữ).",
+      "examples": [
+        {
+          "ru": "О́чень вку́сно!",
+          "vi": "Ngon quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "menyu",
+      "ru": "меню́",
+      "ipa": "mʲɪˈnʲu",
+      "vi": ["thực đơn"],
+      "pos": "noun",
+      "gender": "n",
+      "note": "Giống trung, không biến đổi: в меню́, но́вое меню́.",
+      "examples": [
+        {
+          "ru": "Вот меню́, пожа́луйста.",
+          "vi": "Thực đơn đây ạ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "salat",
+      "ru": "сала́т",
+      "ipa": "sɐˈlat",
+      "vi": ["món sa-lát"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сала́та",
+        "nomPl": "сала́ты"
+      },
+      "examples": [
+        {
+          "ru": "Мне, пожа́луйста, сала́т.",
+          "vi": "Cho tôi món sa-lát."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pitstsa",
+      "ru": "пи́цца",
+      "ipa": "ˈpʲit͡sə",
+      "vi": ["bánh pizza"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пи́ццы",
+        "nomPl": "пи́ццы"
+      },
+      "note": "Hai chữ ц đọc thành một [t͡s]. Cách 4: пи́ццу.",
+      "examples": [
+        {
+          "ru": "Ма́ша хо́чет пи́ццу.",
+          "vi": "Masha muốn ăn pizza."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "blin",
+      "ru": "блин",
+      "ipa": "blʲin",
+      "vi": ["bánh kếp kiểu Nga"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "блина́",
+        "nomPl": "блины́"
+      },
+      "note": "Thường dùng số nhiều: блины́ (trọng âm ở đuôi).",
+      "examples": [
+        {
+          "ru": "Здесь вку́сные блины́.",
+          "vi": "Ở đây bánh kếp ngon."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "schyot",
+      "ru": "счёт",
+      "ipa": "ɕːot",
+      "vi": ["hoá đơn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "счёта",
+        "nomPl": "счета́"
+      },
+      "note": "с + ч ở đây đọc như щ [ɕː]. Gọi thanh toán: «Счёт, пожа́луйста!»",
+      "examples": [
+        {
+          "ru": "Счёт, пожа́луйста!",
+          "vi": "Cho tôi thanh toán!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oficiant",
+      "ru": "официа́нт",
+      "ipa": "ɐfʲɪt͡sɨˈant",
+      "vi": ["bồi bàn (nam)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "официа́нта",
+        "nomPl": "официа́нты"
+      },
+      "examples": [
+        {
+          "ru": "Официа́нт и официа́нтка рабо́тают в кафе́.",
+          "vi": "Anh phục vụ và cô phục vụ làm việc ở quán cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oficiantka",
+      "ru": "официа́нтка",
+      "ipa": "ɐfʲɪt͡sɨˈantkə",
+      "vi": ["nữ bồi bàn, cô phục vụ"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "официа́нтки",
+        "nomPl": "официа́нтки"
+      },
+      "examples": [
+        {
+          "ru": "Официа́нтка говори́т: «Вот меню́».",
+          "vi": "Cô phục vụ nói: «Thực đơn đây ạ»."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chyornyj",
+      "ru": "чёрный",
+      "ipa": "ˈt͡ɕornɨj",
+      "vi": ["màu đen"],
+      "pos": "adj",
+      "forms": {
+        "fem": "чёрная",
+        "neut": "чёрное",
+        "plural": "чёрные"
+      },
+      "note": "чёрный ко́фе — cà phê đen; чёрный чай — trà đen (hồng trà).",
+      "examples": [
+        {
+          "ru": "Я пью чёрный ко́фе.",
+          "vi": "Tôi uống cà phê đen."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zelyonyj",
+      "ru": "зелёный",
+      "ipa": "zʲɪˈlʲonɨj",
+      "vi": ["màu xanh lá"],
+      "pos": "adj",
+      "forms": {
+        "fem": "зелёная",
+        "neut": "зелёное",
+        "plural": "зелёные"
+      },
+      "note": "зелёный чай — trà xanh.",
+      "examples": [
+        {
+          "ru": "Во Вьетна́ме пьют зелёный чай.",
+          "vi": "Ở Việt Nam người ta uống trà xanh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "priyatnyj",
+      "ru": "прия́тный",
+      "ipa": "prʲɪˈjatnɨj",
+      "vi": ["dễ chịu, thú vị"],
+      "pos": "adj",
+      "forms": {
+        "fem": "прия́тная",
+        "neut": "прия́тное",
+        "plural": "прия́тные"
+      },
+      "note": "Đã gặp trong «О́чень прия́тно!». Trong «Прия́тного аппети́та!» tính từ ở cách 2.",
+      "examples": [
+        {
+          "ru": "Э́то о́чень прия́тное кафе́.",
+          "vi": "Đây là một quán cà phê rất dễ chịu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "appetit",
+      "ru": "аппети́т",
+      "ipa": "ɐpʲɪˈtʲit",
+      "vi": ["sự thèm ăn, khẩu vị"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "аппети́та"
+      },
+      "note": "Câu chúc trước bữa ăn: «Прия́тного аппети́та!» — Chúc ngon miệng!",
+      "examples": [
+        {
+          "ru": "Прия́тного аппети́та!",
+          "vi": "Chúc ngon miệng!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở quán cà phê",
+    "situation": "Masha dẫn Minh đi ăn ở một quán cà phê nhỏ gần trường. Người phục vụ là một chị người Nga.",
+    "speakers": [
+      {
+        "id": "waitress",
+        "name": "Официа́нтка",
+        "role": "cô phục vụ",
+        "voice": "baya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "waitress",
+        "ru": "До́брый день! Вот меню́.",
+        "vi": "Xin chào! Thực đơn đây ạ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Спаси́бо. Минь, что ты хо́чешь?",
+        "vi": "Cảm ơn chị. Minh, cậu muốn ăn gì?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Я не зна́ю. А что ты обы́чно ешь здесь?",
+        "vi": "Mình không biết nữa. Cậu thường ăn gì ở đây?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Здесь о́чень вку́сные блины́. Я обы́чно ем блины́ и пью чай.",
+        "vi": "Ở đây bánh kếp ngon lắm. Mình thường ăn bánh kếp và uống trà."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Хорошо́. Мне, пожа́луйста, блины́ и сала́т.",
+        "vi": "Được. Cho em bánh kếp và sa-lát ạ."
+      },
+      {
+        "speaker": "waitress",
+        "ru": "А что вы бу́дете пить?",
+        "vi": "Còn chị uống gì ạ?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Зелёный чай, пожа́луйста.",
+        "vi": "Cho em trà xanh ạ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А мне пи́ццу и чёрный ко́фе.",
+        "vi": "Còn em thì pizza và cà phê đen."
+      },
+      {
+        "speaker": "waitress",
+        "ru": "Вот, пожа́луйста. Прия́тного аппети́та!",
+        "vi": "Đây ạ. Chúc hai chị ngon miệng!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Ма́ша, блины́ о́чень вку́сные!",
+        "vi": "Masha ơi, bánh kếp ngon thật!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Да, здесь всегда́ вку́сно. Счёт, пожа́луйста!",
+        "vi": "Ừ, ở đây món nào cũng ngon. Chị ơi, tính tiền giúp em!"
+      },
+      {
+        "speaker": "waitress",
+        "ru": "Вот счёт. Пятьсо́т два́дцать рубле́й.",
+        "vi": "Hoá đơn đây ạ. Năm trăm hai mươi rúp."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "есть và пить: hai động từ bất quy tắc",
+      "id": "a1-09.g.est-pit",
+      "summary": "есть (ăn) và пить (uống) không theo mẫu nhóm 1 hay nhóm 2 một cách đều đặn. Hãy học thuộc cả bảng.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Thì hiện tại",
+          "head": ["Ngôi", "есть", "пить"],
+          "rows": [
+            ["я", "ем", "пью"],
+            ["ты", "ешь", "пьёшь"],
+            ["он, она́", "ест", "пьёт"],
+            ["мы", "еди́м", "пьём"],
+            ["вы", "еди́те", "пьёте"],
+            ["они́", "едя́т", "пьют"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "ест và есть",
+          "text": "он ест (anh ấy ăn) không có ь; есть (nguyên mẫu «ăn», hoặc «có») có ь. Nghe: ест [jest] — есть [jesʲtʲ]."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Tân ngữ ở cách 4",
+          "text": "Sau есть, пить tân ngữ ở cách 4: ем ры́бу, пью во́ду, ем пи́ццу."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Что вы еди́те на обе́д?",
+              "vi": "Bữa trưa các bạn ăn gì?"
+            },
+            {
+              "ru": "Они́ пьют ко́фе.",
+              "vi": "Họ uống cà phê."
+            },
+            {
+              "ru": "Мой брат не ест мя́со.",
+              "vi": "Em trai tôi không ăn thịt."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «ăn», «uống» không đổi. Tiếng Nga: я ем, ты ешь, они́ едя́т — sáu dạng khác nhau.",
+        "Tiếng Việt «ăn cơm» có thể là «ăn bữa»; tiếng Nga có động từ riêng cho từng bữa: за́втракать, обе́дать, у́жинать."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Các bữa ăn",
+      "id": "a1-09.g.meals",
+      "summary": "за́втрак, обе́д, у́жин là danh từ; за́втракать, обе́дать, у́жинать là động từ «ăn bữa …». «Bữa sáng ăn gì» = на за́втрак (на + cách 4).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Danh từ và động từ",
+          "head": ["Bữa", "Danh từ", "Động từ", "«Cho bữa …»"],
+          "rows": [
+            ["sáng", "за́втрак", "за́втракать", "на за́втрак"],
+            ["trưa", "обе́д", "обе́дать", "на обе́д"],
+            ["tối", "у́жин", "у́жинать", "на у́жин"]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "На за́втрак я пью ко́фе.",
+              "vi": "Bữa sáng tôi uống cà phê."
+            },
+            {
+              "ru": "Мы обе́даем в два часа́.",
+              "vi": "Chúng tôi ăn trưa lúc hai giờ."
+            },
+            {
+              "ru": "Что у нас на у́жин?",
+              "vi": "Tối nay nhà mình ăn gì?"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Không nói «есть обе́д»",
+          "text": "Người Việt hay dịch «ăn trưa» thành «есть обе́д». Tự nhiên hơn là một động từ: обе́дать."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «ăn sáng / ăn trưa / ăn tối» = động từ «ăn» + tên bữa. Tiếng Nga gộp thành một động từ nhóm 1: за́втракаю, обе́даю, у́жинаю."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Gọi món: «Мне, пожа́луйста, …»",
+      "id": "a1-09.g.ordering",
+      "summary": "Cách gọi món đơn giản và lịch sự nhất: «Мне, пожа́луйста, …» + món ăn ở cách 4. Người phục vụ hay hỏi: «Что вы бу́дете?» (Anh/chị dùng gì?).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Câu thường gặp ở quán",
+          "head": ["Tiếng Nga", "Nghĩa"],
+          "rows": [
+            ["Вот меню́.", "Thực đơn đây ạ."],
+            ["Что вы бу́дете?", "Anh/chị dùng gì ạ?"],
+            ["Мне, пожа́луйста, пи́ццу.", "Cho tôi pizza."],
+            ["А что вы бу́дете пить?", "Anh/chị uống gì ạ?"],
+            ["Прия́тного аппети́та!", "Chúc ngon miệng!"],
+            ["Счёт, пожа́луйста!", "Cho tôi thanh toán!"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Cách 4 sau «Мне»",
+          "text": "«Мне» nghĩa là «cho tôi»; món ăn sau đó ở cách 4: Мне пи́ццу, Мне колбасу́ — nhưng Мне сала́т, Мне ко́фе (không đổi)."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «Cho em một …» — tiếng Nga «Мне, пожа́луйста, …», không cần số «một» khi gọi một phần."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ь phân cách: пью, пьёт, семья́",
+    "id": "a1-09.pr.soft-sign-sep",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi ь đứng trước е, ё, ю, я, nó tách phụ âm mềm khỏi âm [j]: пью [pʲju], пьёт [pʲjot], семья́ [sʲɪˈmʲja]. Có hai âm: phụ âm mềm + [j]."
+      },
+      {
+        "kind": "p",
+        "text": "Cũng chú ý cặp ест [jest] — есть [jesʲtʲ]: есть kết thúc bằng [sʲtʲ] mềm."
+      },
+      {
+        "kind": "table",
+        "caption": "Nghe và so sánh",
+        "head": ["Không có ь", "Có ь"],
+        "rows": [
+          ["ест", "есть"],
+          ["пью", "пьёт"],
+          ["меню́", "семья́"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng bỏ âm [j]",
+        "text": "Người Việt hay đọc пью thành «piu». Hãy đọc [pʲ] rồi trượt sang [ju]: gần giống «p-yu» liền một hơi."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "пью — пьёшь — пьют",
+        "vi": "tôi uống — bạn uống — họ uống"
+      },
+      {
+        "ru": "он ест — есть",
+        "vi": "anh ấy ăn — ăn (nguyên mẫu)"
+      },
+      {
+        "ru": "Прия́тного аппети́та!",
+        "vi": "Chúc ngon miệng!"
+      },
+      {
+        "ru": "Счёт, пожа́луйста!",
+        "vi": "Cho tôi thanh toán!"
+      }
+    ],
+    "exercises": ["a1-09.p10", "a1-09.p11", "a1-09.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-09.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "за́втрак",
+          "right": "bữa sáng"
+        },
+        {
+          "left": "обе́д",
+          "right": "bữa trưa"
+        },
+        {
+          "left": "у́жин",
+          "right": "bữa tối"
+        },
+        {
+          "left": "меню́",
+          "right": "thực đơn"
+        },
+        {
+          "left": "счёт",
+          "right": "hoá đơn"
+        },
+        {
+          "left": "вку́сный",
+          "right": "ngon"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p02",
+      "type": "match",
+      "instruction": "Nối đại từ với dạng động từ есть.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "я",
+          "right": "ем"
+        },
+        {
+          "left": "ты",
+          "right": "ешь"
+        },
+        {
+          "left": "она́",
+          "right": "ест"
+        },
+        {
+          "left": "мы",
+          "right": "еди́м"
+        },
+        {
+          "left": "вы",
+          "right": "еди́те"
+        },
+        {
+          "left": "они́",
+          "right": "едя́т"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-09.g.est-pit",
+      "difficulty": 1,
+      "prompt": "Что ты … на за́втрак?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ешь",
+          "correct": true,
+          "explain": "ты → ешь."
+        },
+        {
+          "text": "ест",
+          "correct": false,
+          "explain": "ест dùng cho он, она́."
+        },
+        {
+          "text": "ем",
+          "correct": false,
+          "explain": "ем dùng cho я."
+        },
+        {
+          "text": "еди́те",
+          "correct": false,
+          "explain": "еди́те dùng cho вы."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-09.g.est-pit",
+      "difficulty": 1,
+      "prompt": "Мы … зелёный чай.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "пьём",
+          "correct": true,
+          "explain": "мы → пьём."
+        },
+        {
+          "text": "пьёте",
+          "correct": false,
+          "explain": "пьёте dùng cho вы."
+        },
+        {
+          "text": "пьют",
+          "correct": false,
+          "explain": "пьют dùng cho они́."
+        },
+        {
+          "text": "пью",
+          "correct": false,
+          "explain": "пью dùng cho я."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-09.g.est-pit",
+      "difficulty": 2,
+      "text": "Ма́ша [[0]] пи́ццу, а мы [[1]] блины́.",
+      "translation": "Masha ăn pizza, còn chúng tôi ăn bánh kếp.",
+      "gaps": [
+        {
+          "answers": ["ест"],
+          "options": ["ест", "есть", "ешь"],
+          "traps": [
+            {
+              "answer": "есть",
+              "explain": "есть là nguyên mẫu; với она́ dùng ест."
+            },
+            {
+              "answer": "ешь",
+              "explain": "ешь dùng cho ты."
+            }
+          ]
+        },
+        {
+          "answers": ["еди́м"],
+          "options": ["еди́м", "еди́те", "едя́т"],
+          "traps": [
+            {
+              "answer": "еди́те",
+              "explain": "еди́те dùng cho вы."
+            },
+            {
+              "answer": "едя́т",
+              "explain": "едя́т dùng cho они́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p06",
+      "type": "inflect",
+      "instruction": "Chia động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-09.g.est-pit",
+      "difficulty": 2,
+      "text": "Они́ [[0]] ко́фе, а я [[1]] чай.",
+      "translation": "Họ uống cà phê, còn tôi uống trà.",
+      "gaps": [
+        {
+          "base": "пить",
+          "form": "они́",
+          "answers": ["пьют"],
+          "traps": [
+            {
+              "answer": "пиют",
+              "explain": "Gốc là пь-: пьют."
+            },
+            {
+              "answer": "пьёт",
+              "explain": "пьёт dùng cho он, она́."
+            }
+          ]
+        },
+        {
+          "base": "пить",
+          "form": "я",
+          "answers": ["пью"],
+          "traps": [
+            {
+              "answer": "пию",
+              "explain": "Gốc là пь-: пью."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p07",
+      "type": "inflect",
+      "instruction": "Viết dạng cách 4.",
+      "skill": "grammar",
+      "grammarPoint": "a1-09.g.ordering",
+      "difficulty": 2,
+      "text": "Мне, пожа́луйста, [[0]] и [[1]].",
+      "translation": "Cho tôi pizza và cà phê.",
+      "gaps": [
+        {
+          "base": "пи́цца",
+          "form": "cách 4",
+          "answers": ["пи́ццу"],
+          "traps": [
+            {
+              "answer": "пи́цца",
+              "explain": "Món ăn giống cái sau «Мне» → -у."
+            }
+          ]
+        },
+        {
+          "base": "ко́фе",
+          "form": "cách 4",
+          "answers": ["ко́фе"],
+          "traps": [
+            {
+              "answer": "ко́фу",
+              "explain": "ко́фе không biến đổi."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-09.g.meals",
+      "difficulty": 2,
+      "text": "Мы [[0]] в два часа́, а [[1]] в семь.",
+      "translation": "Chúng tôi ăn trưa lúc hai giờ, còn ăn tối lúc bảy giờ.",
+      "gaps": [
+        {
+          "answers": ["обе́даем"],
+          "options": ["обе́даем", "обе́д", "обе́дать"],
+          "traps": [
+            {
+              "answer": "обе́д",
+              "explain": "Cần động từ: обе́даем."
+            },
+            {
+              "answer": "обе́дать",
+              "explain": "Phải chia theo мы."
+            }
+          ]
+        },
+        {
+          "answers": ["у́жинаем"],
+          "options": ["у́жин", "у́жинаем", "у́жинать"],
+          "traps": [
+            {
+              "answer": "у́жин",
+              "explain": "Cần động từ «ăn tối»: у́жинаем."
+            },
+            {
+              "answer": "у́жинать",
+              "explain": "Phải chia theo мы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p09",
+      "type": "mcq",
+      "instruction": "Chọn câu tự nhiên nhất cho «Tôi ăn sáng ở nhà».",
+      "skill": "grammar",
+      "grammarPoint": "a1-09.g.meals",
+      "difficulty": 2,
+      "prompt": "Tôi ăn sáng ở nhà.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я за́втракаю до́ма.",
+          "correct": true,
+          "explain": "Một động từ: за́втракать."
+        },
+        {
+          "text": "Я ем за́втрак до́ма.",
+          "correct": false,
+          "explain": "Có thể hiểu được nhưng không tự nhiên; dùng за́втракать."
+        },
+        {
+          "text": "Я за́втракает до́ма.",
+          "correct": false,
+          "explain": "Với я dùng за́втракаю."
+        },
+        {
+          "text": "Я на за́втрак до́ма.",
+          "correct": false,
+          "explain": "Thiếu động từ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p10",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["ест", "есть"],
+      "play": 1,
+      "explainPair": "ест (anh ấy ăn) kết thúc bằng [st] cứng; есть kết thúc bằng [sʲtʲ] mềm.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "пьёт"
+      },
+      "prompt": "Từ bạn nghe bắt đầu thế nào?",
+      "options": [
+        {
+          "text": "[pʲ] mềm rồi [jo]",
+          "correct": true,
+          "explain": "ь phân cách: [pʲjot]."
+        },
+        {
+          "text": "[p] cứng rồi [jo]",
+          "correct": false,
+          "explain": "Phụ âm trước ь luôn mềm."
+        },
+        {
+          "text": "[pi]",
+          "correct": false,
+          "explain": "Không có nguyên âm [i] ở đây."
+        },
+        {
+          "text": "[pʲo] không có [j]",
+          "correct": false,
+          "explain": "ь phân cách tạo ra âm [j]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "зелёный nhấn ở ё; меню́ nhấn ở âm cuối.",
+      "words": ["за́втрак", "обе́д", "вку́сный", "меню́", "аппети́т", "зелёный"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cho tôi món sa-lát.",
+      "answers": ["Мне, пожа́луйста, сала́т.", "Мне сала́т, пожа́луйста.", "Да́йте, пожа́луйста, сала́т."],
+      "traps": [
+        {
+          "answer": "Я, пожа́луйста, сала́т.",
+          "explain": "«Cho tôi» = Мне."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi không uống cà phê.",
+      "answers": ["Я не пью ко́фе."],
+      "traps": [
+        {
+          "answer": "Я не пить ко́фе.",
+          "explain": "Phải chia: пью."
+        },
+        {
+          "answer": "Я нет пью ко́фе.",
+          "explain": "Phủ định động từ bằng не."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Ngon quá!",
+      "answers": ["О́чень вку́сно!", "Вку́сно!"],
+      "traps": [
+        {
+          "answer": "О́чень вку́сный!",
+          "explain": "Không có danh từ thì dùng trạng từ вку́сно."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "он → ест (không có ь).",
+      "sentence": "Мой брат не есть мя́со.",
+      "errorIndex": 3,
+      "corrections": ["ест"],
+      "translation": "Em trai tôi không ăn thịt.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "вы → пьёте.",
+      "sentence": "Вы пьют чай?",
+      "errorIndex": 1,
+      "corrections": ["пьёте"],
+      "translation": "Các bạn uống trà không?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "суп giống đực → вку́сный.",
+      "sentence": "Э́то о́чень вку́сная суп.",
+      "errorIndex": 2,
+      "corrections": ["вку́сный"],
+      "translation": "Đây là món súp rất ngon.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Что вы бу́дете пить?",
+      "alternatives": [],
+      "translation": "Anh/chị uống gì ạ?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "На за́втрак я ем хлеб и сыр.",
+      "alternatives": ["Я ем хлеб и сыр на за́втрак.", "На за́втрак я ем сыр и хлеб."],
+      "translation": "Bữa sáng tôi ăn bánh mì và phô mai.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ба́бушка всегда́ за́втракает в семь часо́в. На за́втрак она́ ест блины́. Обе́дает она́ до́ма. На обе́д у неё суп и ры́ба. Ве́чером ба́бушка пьёт чай.",
+      "translation": "Bà luôn ăn sáng lúc bảy giờ. Bữa sáng bà ăn bánh kếp. Bà ăn trưa ở nhà. Bữa trưa bà có súp và cá. Buổi tối bà uống trà.",
+      "statements": [
+        {
+          "text": "Bà ăn sáng lúc bảy giờ.",
+          "answer": "true",
+          "explain": "за́втракает в семь часо́в."
+        },
+        {
+          "text": "Bà ăn trưa ở quán cà phê.",
+          "answer": "false",
+          "explain": "Обе́дает она́ до́ма — ở nhà."
+        },
+        {
+          "text": "Bà uống cà phê vào buổi sáng.",
+          "answer": "ni",
+          "explain": "Văn bản không nói bà uống gì buổi sáng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Вот меню́.",
+        "Спаси́бо. Мне, пожа́луйста, сала́т.",
+        "А что вы бу́дете пить?",
+        "Чёрный чай, пожа́луйста."
+      ],
+      "translation": [
+        "Thực đơn đây ạ.",
+        "Cảm ơn. Cho tôi sa-lát.",
+        "Còn anh/chị uống gì ạ?",
+        "Cho tôi trà đen."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 1,
+      "prompt": "Bạn ăn xong và muốn trả tiền. Bạn nói với người phục vụ:",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Счёт, пожа́луйста!",
+          "correct": true,
+          "explain": "Câu chuẩn để gọi thanh toán."
+        },
+        {
+          "text": "Прия́тного аппети́та!",
+          "correct": false,
+          "explain": "Đây là lời chúc ngon miệng."
+        },
+        {
+          "text": "Вот меню́.",
+          "correct": false,
+          "explain": "Câu này người phục vụ nói."
+        },
+        {
+          "text": "Мне, пожа́луйста, сала́т.",
+          "correct": false,
+          "explain": "Câu này để gọi món."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Ira ăn gì?",
+    "intro": "Ira kể về các bữa ăn trong ngày.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. У́тром я за́втракаю до́ма. На за́втрак я обы́чно ем хлеб и сыр и пью ко́фе. Днём я обе́даю в университе́те. Там вку́сные сала́ты и суп. Ве́чером я у́жинаю до́ма. Я не ем мя́со, я ем ры́бу и карто́шку.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Buổi sáng mình ăn sáng ở nhà. Bữa sáng mình thường ăn bánh mì với phô mai và uống cà phê. Buổi trưa mình ăn ở trường. Ở đó sa-lát và súp ngon. Buổi tối mình ăn ở nhà. Mình không ăn thịt, mình ăn cá và khoai tây.",
+    "exercises": [
+      {
+        "id": "a1-09.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. У́тром я за́втракаю до́ма. На за́втрак я обы́чно ем хлеб и сыр и пью ко́фе. Днём я обе́даю в университе́те. Там вку́сные сала́ты и суп. Ве́чером я у́жинаю до́ма. Я не ем мя́со, я ем ры́бу и карто́шку."
+        },
+        "prompt": "Ira ăn trưa ở đâu?",
+        "options": [
+          {
+            "text": "Ở trường",
+            "correct": true,
+            "explain": "Днём я обе́даю в университе́те."
+          },
+          {
+            "text": "Ở nhà",
+            "correct": false,
+            "explain": "Ở nhà là bữa sáng và bữa tối."
+          },
+          {
+            "text": "Ở quán cà phê",
+            "correct": false,
+            "explain": "Bài nghe không nhắc quán cà phê."
+          },
+          {
+            "text": "Ở chợ",
+            "correct": false,
+            "explain": "Bài nghe không nhắc chợ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. У́тром я за́втракаю до́ма. На за́втрак я обы́чно ем хлеб и сыр и пью ко́фе. Днём я обе́даю в университе́те. Там вку́сные сала́ты и суп. Ве́чером я у́жинаю до́ма. Я не ем мя́со, я ем ры́бу и карто́шку."
+        },
+        "prompt": "Ira không ăn gì?",
+        "options": [
+          {
+            "text": "Thịt",
+            "correct": true,
+            "explain": "Я не ем мя́со."
+          },
+          {
+            "text": "Cá",
+            "correct": false,
+            "explain": "Ira ăn cá."
+          },
+          {
+            "text": "Phô mai",
+            "correct": false,
+            "explain": "Ira ăn phô mai vào bữa sáng."
+          },
+          {
+            "text": "Súp",
+            "correct": false,
+            "explain": "Ira nói súp ở trường ngon."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "пью có ь; зелёный có ё.",
+        "audio": {
+          "ru": "Я пью зелёный чай."
+        },
+        "answers": ["Я пью зелёный чай."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: gọi món",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý ь trong пью, пьёт.",
+    "lines": [
+      {
+        "ru": "Мне, пожа́луйста, блины́ и сала́т.",
+        "vi": "Cho tôi bánh kếp và sa-lát."
+      },
+      {
+        "ru": "Зелёный чай, пожа́луйста.",
+        "vi": "Cho tôi trà xanh."
+      },
+      {
+        "ru": "Я не ем мя́со.",
+        "vi": "Tôi không ăn thịt."
+      },
+      {
+        "ru": "О́чень вку́сно!",
+        "vi": "Ngon quá!"
+      },
+      {
+        "ru": "Счёт, пожа́луйста!",
+        "vi": "Cho tôi thanh toán!"
+      }
+    ],
+    "tasks": [
+      "Đóng vai với bạn học: một người phục vụ, một người gọi hai món ăn và một đồ uống, rồi xin thanh toán.",
+      "Ghi âm «ест — есть» và «пью — пьёт», nghe lại: ь có rõ không?",
+      "Kể to: bữa sáng, bữa trưa, bữa tối bạn thường ăn gì (3 câu)."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: bữa ăn của tôi",
+    "exercises": [
+      {
+        "id": "a1-09.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu: bạn ăn sáng, trưa, tối ở đâu, lúc mấy giờ, thường ăn và uống gì.",
+        "sample": "Я за́втракаю до́ма в семь часо́в. На за́втрак я ем хлеб и пью чай. Я обе́даю в университе́те. На обе́д я ем суп и сала́т. Ве́чером я у́жинаю до́ма. Я не пью ко́фе ве́чером.",
+        "sampleTranslation": "Tôi ăn sáng ở nhà lúc bảy giờ. Bữa sáng tôi ăn bánh mì và uống trà. Tôi ăn trưa ở trường. Bữa trưa tôi ăn súp và sa-lát. Buổi tối tôi ăn tối ở nhà. Tôi không uống cà phê buổi tối.",
+        "criteria": [
+          "есть, пить chia đúng (ем, ешь, ест…; пью, пьёшь…).",
+          "Dùng за́втракать, обе́дать, у́жинать.",
+          "на за́втрак / на обе́д / на у́жин + món ăn.",
+          "Món ăn sau động từ ở cách 4."
+        ],
+        "minWords": 22,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Họ ăn tối lúc tám giờ và uống trà xanh.",
+        "answers": [
+          "Они́ у́жинают в во́семь часо́в и пьют зелёный чай.",
+          "Они́ у́жинают в во́семь и пьют зелёный чай."
+        ],
+        "traps": [
+          {
+            "answer": "Они́ у́жинает в во́семь часо́в и пьёт зелёный чай.",
+            "explain": "они́ → у́жинают, пьют."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: ăn uống kiểu Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Bữa trưa (обе́д) truyền thống của người Nga thường có món súp — như щи hoặc борщ — rồi đến món chính. Nhiều quán gần trường và công sở có «bữa trưa định suất» giá rẻ."
+      },
+      {
+        "kind": "p",
+        "text": "Блины́ (bánh kếp mỏng) là món rất được yêu thích, ăn với kem chua, mứt hoặc mật ong. Người Nga uống trà (чай) nhiều trong ngày, thường là trà đen."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Gọi người phục vụ",
+        "text": "Ở quán, đừng gọi lớn hay vẫy tay liên tục. Hãy giao tiếp bằng mắt hoặc nói nhẹ «Извини́те!». Tiền boa (khoảng 5–10%) là tuỳ ý, không bắt buộc."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "есть", "пить"],
+      "rows": [
+        ["я", "ем", "пью"],
+        ["ты", "ешь", "пьёшь"],
+        ["он, она́", "ест", "пьёт"],
+        ["мы", "еди́м", "пьём"],
+        ["вы", "еди́те", "пьёте"],
+        ["они́", "едя́т", "пьют"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-09.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Она́ не … мя́со.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ест",
+            "correct": true,
+            "explain": "она́ → ест."
+          },
+          {
+            "text": "есть",
+            "correct": false,
+            "explain": "Nguyên mẫu."
+          },
+          {
+            "text": "ешь",
+            "correct": false,
+            "explain": "Cho ты."
+          },
+          {
+            "text": "едя́т",
+            "correct": false,
+            "explain": "Cho они́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Вы … ко́фе?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "пьёте",
+            "correct": true,
+            "explain": "вы → пьёте."
+          },
+          {
+            "text": "пьёшь",
+            "correct": false,
+            "explain": "Cho ты."
+          },
+          {
+            "text": "пьют",
+            "correct": false,
+            "explain": "Cho они́."
+          },
+          {
+            "text": "пить",
+            "correct": false,
+            "explain": "Nguyên mẫu."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t03",
+        "type": "inflect",
+        "instruction": "Chia động từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Мы [[0]] в час.",
+        "translation": "Chúng tôi ăn trưa lúc một giờ.",
+        "gaps": [
+          {
+            "base": "обе́дать",
+            "form": "мы",
+            "answers": ["обе́даем"],
+            "traps": [
+              {
+                "answer": "обе́даете",
+                "explain": "Cho вы."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t04",
+        "type": "inflect",
+        "instruction": "Viết dạng cách 4.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Мне, пожа́луйста, [[0]].",
+        "translation": "Cho tôi pizza.",
+        "gaps": [
+          {
+            "base": "пи́цца",
+            "form": "cách 4",
+            "answers": ["пи́ццу"],
+            "traps": [
+              {
+                "answer": "пи́цца",
+                "explain": "-а → -у."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "На [[0]] я пью ко́фе.",
+        "translation": "Bữa sáng tôi uống cà phê.",
+        "gaps": [
+          {
+            "answers": ["за́втрак"],
+            "options": ["за́втрак", "за́втракать", "за́втракаю"],
+            "traps": [
+              {
+                "answer": "за́втракать",
+                "explain": "Sau на cần danh từ."
+              },
+              {
+                "answer": "за́втракаю",
+                "explain": "Sau на cần danh từ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "вку́сно",
+            "right": "ngon"
+          },
+          {
+            "left": "сала́т",
+            "right": "sa-lát"
+          },
+          {
+            "left": "официа́нтка",
+            "right": "cô phục vụ"
+          },
+          {
+            "left": "чёрный",
+            "right": "màu đen"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t07",
+        "type": "minimal-pair",
+        "instruction": "Nghe và chọn từ bạn nghe thấy.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "pair": ["ест", "есть"],
+        "play": 0,
+        "explainPair": "ест kết thúc bằng [st] cứng; есть kết thúc bằng [sʲtʲ] mềm.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cho tôi thanh toán!",
+        "answers": ["Счёт, пожа́луйста!", "Пожа́луйста, счёт!"],
+        "traps": [
+          {
+            "answer": "Меню́, пожа́луйста!",
+            "explain": "меню́ là thực đơn."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["обе́дать", "у́жин", "аппети́т"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-09.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "я → пью.",
+        "sentence": "Я пьёт чай.",
+        "errorIndex": 1,
+        "corrections": ["пью"],
+        "translation": "Tôi uống trà.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

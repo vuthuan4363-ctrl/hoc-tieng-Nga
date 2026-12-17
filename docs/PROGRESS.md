@@ -52,7 +52,11 @@
       (в + cách 4: в сре́ду, во вто́рник), số đếm 11–1000; phát âm: -дцать [t͡sː], phân biệt двена́дцать/два́дцать.
       Hội thoại Ма́ша (xenia) và Минь (kseniya); bài nghe do И́ра kể. 22 từ (3 từ chuyển từ lexicon), 16 số đếm phụ
       thêm vào `content/lexicon/a1.json` cho bảng tra, 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 91 đoạn audio mới.
-- [ ] A1-09 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-09 «В кафе́»** — есть/пить (bất quy tắc), các bữa ăn (за́втракать/обе́дать/у́жинать, на за́втрак), gọi món
+      «Мне, пожа́луйста, …» + cách 4, «Счёт, пожа́луйста!»; phát âm: ь phân cách (пью, пьёт), ест ↔ есть. Hội thoại ba
+      người nói nữ: cô phục vụ (baya), Ма́ша (xenia), Минь (kseniya). 21 từ, 23 bài luyện tập, 3 bài nghe, 10 câu
+      kiểm tra; 73 đoạn audio mới.
+- [ ] A1-10 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 
