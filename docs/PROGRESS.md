@@ -14,7 +14,11 @@
       (100–900, có U+0301 và neo dấu cho mọi nguyên âm). Xem DECISIONS mục 30.
 - [x] Bảng 4–5 cột vừa khổ 375px (thu đệm ngang của ô bảng ở màn hình ≤ 480px).
 - [x] `build_lemmas.py`: chấp nhận biến thể chuẩn khác có trong bảng dạng của pymorphy3 (учителя́ / учители).
-- [ ] A1-03 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-03 «Моя́ семья́»** — gia đình; tính từ hoà hợp ở cách 1 (-ый/-о́й/-ий, quy tắc 7 chữ), како́й,
+      э́тот/э́та/э́то/э́ти, «Э́то но́вая кни́га» ↔ «Э́та кни́га но́вая»; phát âm: đuôi tính từ không nhấn bị giảm.
+      24 từ (9 từ chuyển từ lexicon), 20 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 85 đoạn audio mới.
+- [x] Bảng 5 cột trên điện thoại: chữ nhỏ một bậc, đệm hẹp; bóng mờ ở mép khi bảng vẫn phải cuộn ngang.
+- [ ] A1-04 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
 

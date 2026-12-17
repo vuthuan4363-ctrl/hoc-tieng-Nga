@@ -197,6 +197,25 @@ button {
   .data-table td:first-child {
     padding-inline-start: var(--sp-3);
   }
+  /* Bảng từ 5 cột trở lên: chữ nhỏ hơn một bậc. */
+  .data-table:has(tr > :nth-child(5)) {
+    font-size: var(--fs-xs);
+  }
+  .data-table:has(tr > :nth-child(5)) :is(th, td) {
+    padding-inline: var(--sp-1) var(--sp-2);
+  }
+}
+/* Nếu bảng vẫn rộng hơn khung: bóng mờ ở mép báo rằng còn nội dung, vuốt ngang để xem
+   (bóng "local" che bóng "scroll" khi đã cuộn tới mép). */
+.table-wrap {
+  background:
+    linear-gradient(to right, var(--card) 30%, transparent) left / 32px 100% no-repeat local,
+    linear-gradient(to left, var(--card) 30%, transparent) right / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.2), transparent) left / 12px 100%
+      no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.2), transparent) right / 12px 100%
+      no-repeat scroll,
+    var(--card);
 }
 
 @media (prefers-reduced-motion: reduce) {
