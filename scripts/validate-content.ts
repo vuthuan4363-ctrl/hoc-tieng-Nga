@@ -129,12 +129,16 @@ function checkRussian(obj: unknown, file: string, level: Level | null, base = ''
   walkStrings(obj, (s, path, key) => {
     if (NON_TEXT_KEYS.has(key)) return;
     const where = base ? `${base}.${path}` : path;
+    let prev = '';
     for (const t of tokenize(s)) {
       if (!t.ru) continue;
       const w = t.text;
+      // Trọng âm dời sang не́ (не́ был, не́ было, не́ были): từ ngay sau không mang trọng âm riêng.
+      const afterStressedNe = prev === 'не\u0301';
+      prev = w.normalize('NFC').toLowerCase();
       const isAbbr = w.length > 1 && w === w.toUpperCase();
       if (isAbbr) continue;
-      if (missingStress(w) && !UNSTRESSED_OK.has(w.toLowerCase()))
+      if (missingStress(w) && !UNSTRESSED_OK.has(w.toLowerCase()) && !afterStressedNe)
         err(file, where, `thiếu dấu trọng âm: «${w}»`);
       const k = lookupKey(w);
       if (morph && !/[ёЁ]/.test(w) && morph.yo[k])

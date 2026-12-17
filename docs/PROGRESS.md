@@ -56,7 +56,13 @@
       «Мне, пожа́луйста, …» + cách 4, «Счёт, пожа́луйста!»; phát âm: ь phân cách (пью, пьёт), ест ↔ есть. Hội thoại ba
       người nói nữ: cô phục vụ (baya), Ма́ша (xenia), Минь (kseniya). 21 từ, 23 bài luyện tập, 3 bài nghe, 10 câu
       kiểm tra; 73 đoạn audio mới.
-- [ ] A1-10 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-10 «Где вы бы́ли?»** — thì quá khứ -л/-ла/-ло/-ли theo giống chủ ngữ (я был — nam, я была́ — nữ; вы бы́ли),
+      был/была́/бы́ли + nơi chốn, «Бы́ло интере́сно», trọng âm не́ был / не была́; вчера́, ле́том, зимо́й…; phát âm: л cứng,
+      был ↔ бил. Hội thoại Ма́ша (xenia) và Минь (kseniya) dùng dạng nữ; ngữ pháp dạy đủ dạng nam và nữ. 19 từ (6 từ
+      chuyển từ lexicon), 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 74 đoạn audio mới.
+- [x] `validate:content` và kiểm tra văn bản TTS chấp nhận từ không dấu ngay sau не́ (не́ было, не́ были) — trọng âm
+      dời sang не́ theo chuẩn chính âm; có unit test.
+- [ ] A1-11 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 

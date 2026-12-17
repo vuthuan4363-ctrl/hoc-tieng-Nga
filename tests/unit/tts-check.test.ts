@@ -10,6 +10,10 @@ describe('ttsIssues — văn bản đưa vào TTS', () => {
   it('từ một âm tiết không cần dấu', () => {
     expect(ttsIssues('Вот мой дом и сад.', YO)).toEqual([]);
   });
+  it('không báo thiếu trọng âm ngay sau не́ (не́ был, не́ были)', () => {
+    expect(ttsIssues('Мы не́ были до́ма.')).toEqual([]);
+    expect(ttsIssues('Мы не были до́ма.').map((i) => i.word)).toEqual(['были']);
+  });
   it('báo thiếu trọng âm', () => {
     const r = ttsIssues('Это мой брат.', YO);
     expect(r.map((x) => [x.word, x.kind])).toEqual([['Это', 'stress']]);

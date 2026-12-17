@@ -1210,6 +1210,26 @@
    },
    "known": true
   },
+  "interesnyj": {
+   "forms": {
+    "fem": {
+     "given": "интере́сная",
+     "ok": true,
+     "pymorphy": "интересная"
+    },
+    "neut": {
+     "given": "интере́сное",
+     "ok": true,
+     "pymorphy": "интересное"
+    },
+    "plural": {
+     "given": "интере́сные",
+     "ok": true,
+     "pymorphy": "интересные"
+    }
+   },
+   "known": true
+  },
   "inzhener": {
    "forms": {
     "genSg": {
@@ -1536,6 +1556,21 @@
      "given": "конча́ются",
      "ok": true,
      "pymorphy": "кончаются"
+    }
+   },
+   "known": true
+  },
+  "kontsert": {
+   "forms": {
+    "genSg": {
+     "given": "конце́рта",
+     "ok": true,
+     "pymorphy": "концерта"
+    },
+    "nomPl": {
+     "given": "конце́рты",
+     "ok": true,
+     "pymorphy": "концерты"
     }
    },
    "known": true
@@ -2026,6 +2061,21 @@
      "given": "мосты́",
      "ok": true,
      "pymorphy": "мосты"
+    }
+   },
+   "known": true
+  },
+  "muzej": {
+   "forms": {
+    "genSg": {
+     "given": "музе́я",
+     "ok": true,
+     "pymorphy": "музея"
+    },
+    "nomPl": {
+     "given": "музе́и",
+     "ok": true,
+     "pymorphy": "музеи"
     }
    },
    "known": true
@@ -4336,6 +4386,21 @@
      "given": "вьетна́мские",
      "ok": true,
      "pymorphy": "вьетнамские"
+    }
+   },
+   "known": true
+  },
+  "vystavka": {
+   "forms": {
+    "genSg": {
+     "given": "вы́ставки",
+     "ok": true,
+     "pymorphy": "выставки"
+    },
+    "nomPl": {
+     "given": "вы́ставки",
+     "ok": true,
+     "pymorphy": "выставки"
     }
    },
    "known": true
@@ -6883,6 +6948,28 @@
     ]
    }
   ],
+  "весной": [
+   {
+    "lemma": "весна",
+    "lemmaYo": "весна",
+    "score": 0.7083,
+    "tags": [
+     "NOUN",
+     "ablt",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "весной",
+    "lemmaYo": "весной",
+    "score": 0.2917,
+    "tags": [
+     "ADVB"
+    ]
+   }
+  ],
   "весны": [
    {
     "lemma": "весна",
@@ -8131,6 +8218,84 @@
     ]
    }
   ],
+  "выставка": [
+   {
+    "lemma": "выставка",
+    "lemmaYo": "выставка",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "выставке": [
+   {
+    "lemma": "выставка",
+    "lemmaYo": "выставка",
+    "score": 0.9231,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "loct",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "выставка",
+    "lemmaYo": "выставка",
+    "score": 0.0769,
+    "tags": [
+     "NOUN",
+     "datv",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   }
+  ],
+  "выставки": [
+   {
+    "lemma": "выставка",
+    "lemmaYo": "выставка",
+    "score": 0.7674,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "выставка",
+    "lemmaYo": "выставка",
+    "score": 0.1163,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "выставка",
+    "lemmaYo": "выставка",
+    "score": 0.1163,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
   "вьетнам": [
    {
     "lemma": "вьетнам",
@@ -8622,6 +8787,20 @@
      "femn",
      "inan",
      "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "газету": [
+   {
+    "lemma": "газета",
+    "lemmaYo": "газета",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "accs",
+     "femn",
+     "inan",
      "sing"
     ]
    }
@@ -9500,6 +9679,38 @@
     ]
    }
   ],
+  "гулял": [
+   {
+    "lemma": "гулять",
+    "lemmaYo": "гулять",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "masc",
+     "past",
+     "sing"
+    ]
+   }
+  ],
+  "гуляла": [
+   {
+    "lemma": "гулять",
+    "lemmaYo": "гулять",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "femn",
+     "impf",
+     "indc",
+     "intr",
+     "past",
+     "sing"
+    ]
+   }
+  ],
   "гуляли": [
    {
     "lemma": "гулять",
@@ -9929,6 +10140,16 @@
     "score": 0.0337,
     "tags": [
      "INTJ"
+    ]
+   }
+  ],
+  "давно": [
+   {
+    "lemma": "давно",
+    "lemmaYo": "давно",
+    "score": 1.0,
+    "tags": [
+     "ADVB"
     ]
    }
   ],
@@ -10463,6 +10684,22 @@
      "impf",
      "indc",
      "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "делала": [
+   {
+    "lemma": "делать",
+    "lemmaYo": "делать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "femn",
+     "impf",
+     "indc",
+     "past",
      "sing",
      "tran"
     ]
@@ -13599,6 +13836,129 @@
     ]
    }
   ],
+  "жил": [
+   {
+    "lemma": "жить",
+    "lemmaYo": "жить",
+    "score": 0.9634,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "masc",
+     "past",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "жила",
+    "lemmaYo": "жила",
+    "score": 0.0122,
+    "tags": [
+     "NOUN",
+     "femn",
+     "gent",
+     "inan",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "жила",
+    "lemmaYo": "жила",
+    "score": 0.0122,
+    "tags": [
+     "NOUN",
+     "anim",
+     "gent",
+     "ms-f",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "жила",
+    "lemmaYo": "жила",
+    "score": 0.0122,
+    "tags": [
+     "NOUN",
+     "accs",
+     "anim",
+     "ms-f",
+     "plur"
+    ]
+   }
+  ],
+  "жила": [
+   {
+    "lemma": "жить",
+    "lemmaYo": "жить",
+    "score": 0.9444,
+    "tags": [
+     "VERB",
+     "femn",
+     "impf",
+     "indc",
+     "intr",
+     "past",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "жила",
+    "lemmaYo": "жила",
+    "score": 0.0278,
+    "tags": [
+     "NOUN",
+     "femn",
+     "inan",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "жила",
+    "lemmaYo": "жила",
+    "score": 0.0278,
+    "tags": [
+     "NOUN",
+     "anim",
+     "ms-f",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "жили": [
+   {
+    "lemma": "жить",
+    "lemmaYo": "жить",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "past",
+     "plur"
+    ]
+   }
+  ],
+  "жило": [
+   {
+    "lemma": "жить",
+    "lemmaYo": "жить",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "neut",
+     "past",
+     "sing"
+    ]
+   }
+  ],
   "жить": [
    {
     "lemma": "жить",
@@ -14664,6 +15024,28 @@
      "femn",
      "inan",
      "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "зимой": [
+   {
+    "lemma": "зимой",
+    "lemmaYo": "зимой",
+    "score": 0.7551,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "зима",
+    "lemmaYo": "зима",
+    "score": 0.2449,
+    "tags": [
+     "NOUN",
+     "ablt",
+     "femn",
+     "inan",
      "sing"
     ]
    }
@@ -15955,6 +16337,120 @@
     "score": 1.0,
     "tags": [
      "ADVB"
+    ]
+   }
+  ],
+  "интересная": [
+   {
+    "lemma": "интересный",
+    "lemmaYo": "интересный",
+    "score": 1.0,
+    "tags": [
+     "ADJF",
+     "Qual",
+     "femn",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "интересно": [
+   {
+    "lemma": "интересно",
+    "lemmaYo": "интересно",
+    "score": 0.8108,
+    "tags": [
+     "ADVB",
+     "Prdx"
+    ]
+   },
+   {
+    "lemma": "интересный",
+    "lemmaYo": "интересный",
+    "score": 0.1892,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
+  "интересное": [
+   {
+    "lemma": "интересный",
+    "lemmaYo": "интересный",
+    "score": 0.6667,
+    "tags": [
+     "ADJF",
+     "Qual",
+     "accs",
+     "neut",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "интересный",
+    "lemmaYo": "интересный",
+    "score": 0.3333,
+    "tags": [
+     "ADJF",
+     "Qual",
+     "neut",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "интересные": [
+   {
+    "lemma": "интересный",
+    "lemmaYo": "интересный",
+    "score": 0.6,
+    "tags": [
+     "ADJF",
+     "Qual",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "интересный",
+    "lemmaYo": "интересный",
+    "score": 0.4,
+    "tags": [
+     "ADJF",
+     "Qual",
+     "accs",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
+  "интересный": [
+   {
+    "lemma": "интересный",
+    "lemmaYo": "интересный",
+    "score": 0.6,
+    "tags": [
+     "ADJF",
+     "Qual",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "интересный",
+    "lemmaYo": "интересный",
+    "score": 0.4,
+    "tags": [
+     "ADJF",
+     "Qual",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
     ]
    }
   ],
@@ -18163,6 +18659,86 @@
      "Qual",
      "neut",
      "sing"
+    ]
+   }
+  ],
+  "концерт": [
+   {
+    "lemma": "концерт",
+    "lemmaYo": "концерт",
+    "score": 0.5652,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "концерт",
+    "lemmaYo": "концерт",
+    "score": 0.4348,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "концерта": [
+   {
+    "lemma": "концерт",
+    "lemmaYo": "концерт",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "концерте": [
+   {
+    "lemma": "концерт",
+    "lemmaYo": "концерт",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "концерты": [
+   {
+    "lemma": "концерт",
+    "lemmaYo": "концерт",
+    "score": 0.6296,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "концерт",
+    "lemmaYo": "концерт",
+    "score": 0.3704,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
     ]
    }
   ],
@@ -23206,6 +23782,86 @@
     ]
    }
   ],
+  "музее": [
+   {
+    "lemma": "музей",
+    "lemmaYo": "музей",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "музеи": [
+   {
+    "lemma": "музей",
+    "lemmaYo": "музей",
+    "score": 0.5789,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "музей",
+    "lemmaYo": "музей",
+    "score": 0.4211,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   }
+  ],
+  "музей": [
+   {
+    "lemma": "музей",
+    "lemmaYo": "музей",
+    "score": 0.6154,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "музей",
+    "lemmaYo": "музей",
+    "score": 0.3846,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "музея": [
+   {
+    "lemma": "музей",
+    "lemmaYo": "музей",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
   "музыка": [
    {
     "lemma": "музыка",
@@ -26067,6 +26723,53 @@
     ]
    }
   ],
+  "обедал": [
+   {
+    "lemma": "обедать",
+    "lemmaYo": "обедать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "masc",
+     "past",
+     "sing"
+    ]
+   }
+  ],
+  "обедала": [
+   {
+    "lemma": "обедать",
+    "lemmaYo": "обедать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "femn",
+     "impf",
+     "indc",
+     "intr",
+     "past",
+     "sing"
+    ]
+   }
+  ],
+  "обедали": [
+   {
+    "lemma": "обедать",
+    "lemmaYo": "обедать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "past",
+     "plur"
+    ]
+   }
+  ],
   "обедать": [
    {
     "lemma": "обедать",
@@ -26749,6 +27452,28 @@
     ]
    }
   ],
+  "осенью": [
+   {
+    "lemma": "осень",
+    "lemmaYo": "осень",
+    "score": 0.6774,
+    "tags": [
+     "NOUN",
+     "ablt",
+     "femn",
+     "inan",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "осенью",
+    "lemmaYo": "осенью",
+    "score": 0.3226,
+    "tags": [
+     "ADVB"
+    ]
+   }
+  ],
   "осталась": [
    {
     "lemma": "остаться",
@@ -26935,6 +27660,22 @@
      "indc",
      "intr",
      "pres",
+     "sing"
+    ]
+   }
+  ],
+  "отвечала": [
+   {
+    "lemma": "отвечать",
+    "lemmaYo": "отвечать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "femn",
+     "impf",
+     "indc",
+     "intr",
+     "past",
      "sing"
     ]
    }
@@ -29265,6 +30006,16 @@
     ]
    }
   ],
+  "позавчера": [
+   {
+    "lemma": "позавчера",
+    "lemmaYo": "позавчера",
+    "score": 1.0,
+    "tags": [
+     "ADVB"
+    ]
+   }
+  ],
   "позвони": [
    {
     "lemma": "позвонить",
@@ -31456,6 +32207,22 @@
     ]
    }
   ],
+  "работал": [
+   {
+    "lemma": "работать",
+    "lemmaYo": "работать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "intr",
+     "masc",
+     "past",
+     "sing"
+    ]
+   }
+  ],
   "работать": [
    {
     "lemma": "работать",
@@ -31666,6 +32433,16 @@
     "tags": [
      "ADVB",
      "Prdx"
+    ]
+   }
+  ],
+  "раньше": [
+   {
+    "lemma": "ранний",
+    "lemmaYo": "ранний",
+    "score": 1.0,
+    "tags": [
+     "COMP"
     ]
    }
   ],
@@ -33147,6 +33924,28 @@
     ]
    }
   ],
+  "скучно": [
+   {
+    "lemma": "скучно",
+    "lemmaYo": "скучно",
+    "score": 0.8,
+    "tags": [
+     "ADVB",
+     "Prdx"
+    ]
+   },
+   {
+    "lemma": "скучный",
+    "lemmaYo": "скучный",
+    "score": 0.2,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
   "слова": [
    {
     "lemma": "слово",
@@ -33349,6 +34148,53 @@
      "indc",
      "plur",
      "pres",
+     "tran"
+    ]
+   }
+  ],
+  "смотрел": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "masc",
+     "past",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "смотрела": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "femn",
+     "impf",
+     "indc",
+     "past",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "смотрели": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "past",
+     "plur",
      "tran"
     ]
    }
@@ -36940,6 +37786,20 @@
      "NOUN",
      "gent",
      "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "театре": [
+   {
+    "lemma": "театр",
+    "lemmaYo": "театр",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
      "masc",
      "sing"
     ]
@@ -41813,6 +42673,38 @@
     ]
    }
   ],
+  "читал": [
+   {
+    "lemma": "читать",
+    "lemmaYo": "читать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "masc",
+     "past",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "читала": [
+   {
+    "lemma": "читать",
+    "lemmaYo": "читать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "femn",
+     "impf",
+     "indc",
+     "past",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
   "читали": [
    {
     "lemma": "читать",
@@ -41824,6 +42716,22 @@
      "indc",
      "past",
      "plur",
+     "tran"
+    ]
+   }
+  ],
+  "читало": [
+   {
+    "lemma": "читать",
+    "lemmaYo": "читать",
+    "score": 1.0,
+    "tags": [
+     "VERB",
+     "impf",
+     "indc",
+     "neut",
+     "past",
+     "sing",
      "tran"
     ]
    }
@@ -42774,6 +43682,20 @@
      "NOUN",
      "gent",
      "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "экзамене": [
+   {
+    "lemma": "экзамен",
+    "lemmaYo": "экзамен",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "inan",
+     "loct",
      "masc",
      "sing"
     ]
