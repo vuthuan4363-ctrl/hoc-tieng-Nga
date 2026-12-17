@@ -15,6 +15,26 @@
    },
    "known": true
   },
+  "anglijskij": {
+   "forms": {
+    "fem": {
+     "given": "англи́йская",
+     "ok": true,
+     "pymorphy": "английская"
+    },
+    "neut": {
+     "given": "англи́йское",
+     "ok": true,
+     "pymorphy": "английское"
+    },
+    "plural": {
+     "given": "англи́йские",
+     "ok": true,
+     "pymorphy": "английские"
+    }
+   },
+   "known": true
+  },
   "babushka": {
    "forms": {
     "genSg": {
@@ -730,6 +750,21 @@
    },
    "known": true
   },
+  "film": {
+   "forms": {
+    "genSg": {
+     "given": "фи́льма",
+     "ok": true,
+     "pymorphy": "фильма"
+    },
+    "nomPl": {
+     "given": "фи́льмы",
+     "ok": true,
+     "pymorphy": "фильмы"
+    }
+   },
+   "known": true
+  },
   "fotografiya": {
    "forms": {
     "genSg": {
@@ -1251,6 +1286,26 @@
      "given": "Кита́я",
      "ok": true,
      "pymorphy": "китая"
+    }
+   },
+   "known": true
+  },
+  "kitajskij": {
+   "forms": {
+    "fem": {
+     "given": "кита́йская",
+     "ok": true,
+     "pymorphy": "китайская"
+    },
+    "neut": {
+     "given": "кита́йское",
+     "ok": true,
+     "pymorphy": "китайское"
+    },
+    "plural": {
+     "given": "кита́йские",
+     "ok": true,
+     "pymorphy": "китайские"
     }
    },
    "known": true
@@ -2860,6 +2915,26 @@
    },
    "known": true
   },
+  "smotret": {
+   "forms": {
+    "pres1sg": {
+     "given": "смотрю́",
+     "ok": true,
+     "pymorphy": "смотрю"
+    },
+    "pres2sg": {
+     "given": "смо́тришь",
+     "ok": true,
+     "pymorphy": "смотришь"
+    },
+    "pres3pl": {
+     "given": "смо́трят",
+     "ok": true,
+     "pymorphy": "смотрят"
+    }
+   },
+   "known": true
+  },
   "sneg": {
    "forms": {
     "genSg": {
@@ -3266,6 +3341,26 @@
      "given": "твои́",
      "ok": true,
      "pymorphy": "твои"
+    }
+   },
+   "known": true
+  },
+  "uchit": {
+   "forms": {
+    "pres1sg": {
+     "given": "учу́",
+     "ok": true,
+     "pymorphy": "учу"
+    },
+    "pres2sg": {
+     "given": "у́чишь",
+     "ok": true,
+     "pymorphy": "учишь"
+    },
+    "pres3pl": {
+     "given": "у́чат",
+     "ok": true,
+     "pymorphy": "учат"
     }
    },
    "known": true
@@ -4140,6 +4235,91 @@
      "masc",
      "nomn",
      "plur"
+    ]
+   }
+  ],
+  "английская": [
+   {
+    "lemma": "английский",
+    "lemmaYo": "английский",
+    "score": 1.0,
+    "tags": [
+     "ADJF",
+     "femn",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "английские": [
+   {
+    "lemma": "английский",
+    "lemmaYo": "английский",
+    "score": 0.9,
+    "tags": [
+     "ADJF",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "английский",
+    "lemmaYo": "английский",
+    "score": 0.1,
+    "tags": [
+     "ADJF",
+     "accs",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
+  "английский": [
+   {
+    "lemma": "английский",
+    "lemmaYo": "английский",
+    "score": 0.5714,
+    "tags": [
+     "ADJF",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "английский",
+    "lemmaYo": "английский",
+    "score": 0.4286,
+    "tags": [
+     "ADJF",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "английское": [
+   {
+    "lemma": "английский",
+    "lemmaYo": "английский",
+    "score": 0.5,
+    "tags": [
+     "ADJF",
+     "neut",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "английский",
+    "lemmaYo": "английский",
+    "score": 0.5,
+    "tags": [
+     "ADJF",
+     "accs",
+     "neut",
+     "sing"
     ]
    }
   ],
@@ -5481,6 +5661,27 @@
     ]
    }
   ],
+  "быстро": [
+   {
+    "lemma": "быстро",
+    "lemmaYo": "быстро",
+    "score": 0.9796,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "быстрый",
+    "lemmaYo": "быстрый",
+    "score": 0.0204,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
   "быть": [
    {
     "lemma": "быть",
@@ -6062,6 +6263,22 @@
     "tags": [
      "INFN",
      "impf",
+     "tran"
+    ]
+   }
+  ],
+  "видит": [
+   {
+    "lemma": "видеть",
+    "lemmaYo": "видеть",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
      "tran"
     ]
    }
@@ -15348,6 +15565,91 @@
     ]
    }
   ],
+  "китайская": [
+   {
+    "lemma": "китайский",
+    "lemmaYo": "китайский",
+    "score": 1.0,
+    "tags": [
+     "ADJF",
+     "femn",
+     "nomn",
+     "sing"
+    ]
+   }
+  ],
+  "китайские": [
+   {
+    "lemma": "китайский",
+    "lemmaYo": "китайский",
+    "score": 0.9231,
+    "tags": [
+     "ADJF",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "китайский",
+    "lemmaYo": "китайский",
+    "score": 0.0769,
+    "tags": [
+     "ADJF",
+     "accs",
+     "inan",
+     "plur"
+    ]
+   }
+  ],
+  "китайский": [
+   {
+    "lemma": "китайский",
+    "lemmaYo": "китайский",
+    "score": 0.5,
+    "tags": [
+     "ADJF",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "китайский",
+    "lemmaYo": "китайский",
+    "score": 0.5,
+    "tags": [
+     "ADJF",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "китайское": [
+   {
+    "lemma": "китайский",
+    "lemmaYo": "китайский",
+    "score": 0.5,
+    "tags": [
+     "ADJF",
+     "neut",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "китайский",
+    "lemmaYo": "китайский",
+    "score": 0.5,
+    "tags": [
+     "ADJF",
+     "accs",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
   "китая": [
    {
     "lemma": "китай",
@@ -18827,6 +19129,27 @@
     ]
    }
   ],
+  "медленно": [
+   {
+    "lemma": "медленно",
+    "lemmaYo": "медленно",
+    "score": 0.9167,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "медленный",
+    "lemmaYo": "медленный",
+    "score": 0.0833,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
   "меня": [
    {
     "lemma": "я",
@@ -21926,6 +22249,34 @@
      "loct",
      "neut",
      "sing"
+    ]
+   }
+  ],
+  "немного": [
+   {
+    "lemma": "немного",
+    "lemmaYo": "немного",
+    "score": 0.9885,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "немного",
+    "lemmaYo": "немного",
+    "score": 0.0057,
+    "tags": [
+     "NUMR",
+     "nomn"
+    ]
+   },
+   {
+    "lemma": "немного",
+    "lemmaYo": "немного",
+    "score": 0.0057,
+    "tags": [
+     "NUMR",
+     "accs"
     ]
    }
   ],
@@ -25395,6 +25746,37 @@
     ]
    }
   ],
+  "плохо": [
+   {
+    "lemma": "плохо",
+    "lemmaYo": "плохо",
+    "score": 0.3333,
+    "tags": [
+     "PRED",
+     "pres"
+    ]
+   },
+   {
+    "lemma": "плохо",
+    "lemmaYo": "плохо",
+    "score": 0.3333,
+    "tags": [
+     "ADVB",
+     "Prdx"
+    ]
+   },
+   {
+    "lemma": "плохой",
+    "lemmaYo": "плохой",
+    "score": 0.3333,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
+    ]
+   }
+  ],
   "плохое": [
    {
     "lemma": "плохой",
@@ -25496,6 +25878,16 @@
     ]
    }
   ],
+  "по-английски": [
+   {
+    "lemma": "по-английски",
+    "lemmaYo": "по-английски",
+    "score": 1.0,
+    "tags": [
+     "ADVB"
+    ]
+   }
+  ],
   "по-вьетнамски": [
    {
     "lemma": "по-вьетнамск",
@@ -25543,6 +25935,16 @@
      "inan",
      "masc",
      "plur"
+    ]
+   }
+  ],
+  "по-китайски": [
+   {
+    "lemma": "по-китайски",
+    "lemmaYo": "по-китайски",
+    "score": 1.0,
+    "tags": [
+     "ADVB"
     ]
    }
   ],
@@ -25995,6 +26397,48 @@
     "score": 0.0066,
     "tags": [
      "INTJ"
+    ]
+   }
+  ],
+  "помните": [
+   {
+    "lemma": "помнить",
+    "lemmaYo": "помнить",
+    "score": 0.3333,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "помнить",
+    "lemmaYo": "помнить",
+    "score": 0.3333,
+    "tags": [
+     "VERB",
+     "excl",
+     "impf",
+     "impr",
+     "plur",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "помять",
+    "lemmaYo": "помять",
+    "score": 0.3333,
+    "tags": [
+     "VERB",
+     "excl",
+     "impr",
+     "perf",
+     "plur",
+     "tran"
     ]
    }
   ],
@@ -26461,6 +26905,27 @@
     "score": 1.0,
     "tags": [
      "ADVB"
+    ]
+   }
+  ],
+  "правильно": [
+   {
+    "lemma": "правильно",
+    "lemmaYo": "правильно",
+    "score": 0.7647,
+    "tags": [
+     "ADVB"
+    ]
+   },
+   {
+    "lemma": "правильный",
+    "lemmaYo": "правильный",
+    "score": 0.2353,
+    "tags": [
+     "ADJS",
+     "Qual",
+     "neut",
+     "sing"
     ]
    }
   ],
@@ -28718,6 +29183,127 @@
    {
     "lemma": "слушать",
     "lemmaYo": "слушать",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
+  "смотреть": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 1.0,
+    "tags": [
+     "INFN",
+     "impf",
+     "tran"
+    ]
+   }
+  ],
+  "смотрим": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
+  "смотрит": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "смотрите": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 0.5,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 0.5,
+    "tags": [
+     "VERB",
+     "excl",
+     "impf",
+     "impr",
+     "plur",
+     "tran"
+    ]
+   }
+  ],
+  "смотришь": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "смотрю": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
+    ]
+   }
+  ],
+  "смотрят": [
+   {
+    "lemma": "смотреть",
+    "lemmaYo": "смотреть",
     "score": 1.0,
     "tags": [
      "3per",
@@ -33422,6 +34008,22 @@
     ]
    }
   ],
+  "учат": [
+   {
+    "lemma": "учить",
+    "lemmaYo": "учить",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   }
+  ],
   "учатся": [
    {
     "lemma": "учиться",
@@ -33438,6 +34040,35 @@
     ]
    }
   ],
+  "учим": [
+   {
+    "lemma": "учить",
+    "lemmaYo": "учить",
+    "score": 0.8,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "plur",
+     "pres",
+     "tran"
+    ]
+   },
+   {
+    "lemma": "учить",
+    "lemmaYo": "учить",
+    "score": 0.2,
+    "tags": [
+     "PRTS",
+     "impf",
+     "masc",
+     "pres",
+     "pssv",
+     "sing"
+    ]
+   }
+  ],
   "учимся": [
    {
     "lemma": "учиться",
@@ -33451,6 +34082,22 @@
      "intr",
      "plur",
      "pres"
+    ]
+   }
+  ],
+  "учит": [
+   {
+    "lemma": "учить",
+    "lemmaYo": "учить",
+    "score": 1.0,
+    "tags": [
+     "3per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
     ]
    }
   ],
@@ -33551,6 +34198,18 @@
     ]
    }
   ],
+  "учить": [
+   {
+    "lemma": "учить",
+    "lemmaYo": "учить",
+    "score": 1.0,
+    "tags": [
+     "INFN",
+     "impf",
+     "tran"
+    ]
+   }
+  ],
   "учиться": [
    {
     "lemma": "учиться",
@@ -33560,6 +34219,22 @@
      "INFN",
      "impf",
      "intr"
+    ]
+   }
+  ],
+  "учишь": [
+   {
+    "lemma": "учить",
+    "lemmaYo": "учить",
+    "score": 1.0,
+    "tags": [
+     "2per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
     ]
    }
   ],
@@ -33576,6 +34251,22 @@
      "intr",
      "pres",
      "sing"
+    ]
+   }
+  ],
+  "учу": [
+   {
+    "lemma": "учить",
+    "lemmaYo": "учить",
+    "score": 1.0,
+    "tags": [
+     "1per",
+     "VERB",
+     "impf",
+     "indc",
+     "pres",
+     "sing",
+     "tran"
     ]
    }
   ],
@@ -33852,6 +34543,72 @@
      "inan",
      "nomn",
      "sing"
+    ]
+   }
+  ],
+  "фильм": [
+   {
+    "lemma": "фильм",
+    "lemmaYo": "фильм",
+    "score": 0.6231,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "sing"
+    ]
+   },
+   {
+    "lemma": "фильм",
+    "lemmaYo": "фильм",
+    "score": 0.3769,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "фильма": [
+   {
+    "lemma": "фильм",
+    "lemmaYo": "фильм",
+    "score": 1.0,
+    "tags": [
+     "NOUN",
+     "gent",
+     "inan",
+     "masc",
+     "sing"
+    ]
+   }
+  ],
+  "фильмы": [
+   {
+    "lemma": "фильм",
+    "lemmaYo": "фильм",
+    "score": 0.5077,
+    "tags": [
+     "NOUN",
+     "inan",
+     "masc",
+     "nomn",
+     "plur"
+    ]
+   },
+   {
+    "lemma": "фильм",
+    "lemmaYo": "фильм",
+    "score": 0.4923,
+    "tags": [
+     "NOUN",
+     "accs",
+     "inan",
+     "masc",
+     "plur"
     ]
    }
   ],

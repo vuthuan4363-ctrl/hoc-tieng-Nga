@@ -38,7 +38,11 @@
       lexicon), 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 92 đoạn audio mới.
 - [x] Ngoại lệ phát âm коне́чно → [ʂn] trong `content/audio/overrides.json`; `build:audio -- --redo <chuỗi>` sinh lại
       các đoạn chứa chuỗi đó.
-- [ ] A1-06 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
+- [x] **A1-06 «Вы говори́те по-ру́сски?»** — chia động từ nhóm 2 (-ю/-ишь/-ит/-им/-ите/-ят; ви́жу; учу́, у́чат;
+      trọng âm chuyển смотрю́ — смо́тришь), «говорю́ по-ру́сски» ↔ «зна́ю ру́сский язы́к», учи́ть ↔ учи́ться; phát âm:
+      о không nhấn khi trọng âm chuyển. Hội thoại Светла́на Ива́новна (xenia) và Минь (kseniya); bài nghe do И́ра kể.
+      18 từ (6 từ chuyển từ lexicon), 23 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 62 đoạn audio mới.
+- [ ] A1-07 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 
