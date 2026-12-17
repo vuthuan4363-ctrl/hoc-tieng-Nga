@@ -9,7 +9,7 @@ import {
   setHumanAudio,
 } from '../../src/lib/audio';
 
-const req = { text: 'Э́то мой брат.', voice: 'denis', bucket: 'a1' };
+const req = { text: 'Э́то мой брат.', voice: 'kseniya', bucket: 'a1' };
 
 describe('audio: ưu tiên bản thu người thật', () => {
   it('không có bản thu người thật → file giọng máy theo cấp', () => {
@@ -23,7 +23,7 @@ describe('audio: ưu tiên bản thu người thật', () => {
     expect(hasHumanAudio(req)).toBe(true);
     expect(audioUrl(req)).toMatch(new RegExp(`audio/human/${keyOf(req)}\\.mp3$`));
     // Giọng khác (tên file khác) không bị ảnh hưởng.
-    expect(hasHumanAudio({ ...req, voice: 'dmitri' })).toBe(false);
+    expect(hasHumanAudio({ ...req, voice: 'xenia' })).toBe(false);
     setHumanAudio([]);
   });
   it('nghe chậm 0,75× là một yêu cầu phát riêng', () => {

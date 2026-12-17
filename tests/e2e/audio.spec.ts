@@ -77,7 +77,7 @@ test('#/admin/audio: nghe theo Unit, đánh dấu lỗi và xuất JSON', async 
   await spyPlay(page);
   await gotoApp(page, '/admin/audio');
   await expect(page.locator('main h1')).toHaveText('Nghe duyệt audio');
-  await page.getByLabel('Nhóm audio').selectOption('a1-02');
+  await page.getByLabel('Nhóm audio').selectOption('a1-01');
   await page.getByLabel('Tên người nghe duyệt').fill('Người duyệt thử');
   const first = page.locator('main ul li').first();
   const text = (await first.locator('[lang="ru"]').first().textContent())!;
@@ -92,7 +92,7 @@ test('#/admin/audio: nghe theo Unit, đánh dấu lỗi và xuất JSON', async 
 
   // Dấu lỗi được lưu lại sau khi tải lại trang.
   await page.reload();
-  await page.getByLabel('Nhóm audio').selectOption('a1-02');
+  await page.getByLabel('Nhóm audio').selectOption('a1-01');
   await page.getByLabel('Đã đánh dấu lỗi').check();
   await expect(page.getByRole('status')).toHaveText('1 đoạn');
 
@@ -118,7 +118,7 @@ test('#/admin/audio: nghe theo Unit, đánh dấu lỗi và xuất JSON', async 
     kind: 'stress',
     note: 'nhấn sai âm tiết',
     reviewer: 'Người duyệt thử',
-    group: 'a1-02',
+    group: 'a1-01',
   });
   expect(data.issues[0]!.humanFile).toMatch(/^public\/audio\/human\/[a-z0-9]+\.mp3$/);
 });

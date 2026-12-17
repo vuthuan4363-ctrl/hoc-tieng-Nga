@@ -468,24 +468,24 @@
   ],
   "dialogue": {
     "title": "Bức ảnh trên bàn",
-    "situation": "Minh và Maxim ở chung phòng ký túc xá. Maxim nhìn thấy một bức ảnh trên bàn của Minh.",
+    "situation": "Minh và Masha ở chung phòng ký túc xá. Masha nhìn thấy một bức ảnh trên bàn của Minh.",
     "speakers": [
       {
-        "id": "maxim",
-        "name": "Макси́м",
-        "role": "sinh viên Nga",
-        "voice": "denis"
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "nữ sinh viên Nga",
+        "voice": "xenia"
       },
       {
         "id": "minh",
         "name": "Минь",
-        "role": "sinh viên Việt Nam",
-        "voice": "dmitri"
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
       }
     ],
     "lines": [
       {
-        "speaker": "maxim",
+        "speaker": "masha",
         "ru": "Минь, чья э́то фотогра́фия?",
         "vi": "Minh ơi, ảnh này của ai thế?"
       },
@@ -495,7 +495,7 @@
         "vi": "Của mình. Đây là gia đình mình."
       },
       {
-        "speaker": "maxim",
+        "speaker": "masha",
         "ru": "А кто э́то?",
         "vi": "Thế đây là ai?"
       },
@@ -505,7 +505,7 @@
         "vi": "Đây là bố mình. Bố là kỹ sư."
       },
       {
-        "speaker": "maxim",
+        "speaker": "masha",
         "ru": "А э́то твоя́ ма́ма?",
         "vi": "Còn đây là mẹ cậu à?"
       },
@@ -515,7 +515,7 @@
         "vi": "Ừ. Mẹ là bác sĩ. Còn đây là anh trai mình và con chó của anh ấy."
       },
       {
-        "speaker": "maxim",
+        "speaker": "masha",
         "ru": "Хоро́шая фотогра́фия! А что э́то? Э́то твои́ пи́сьма?",
         "vi": "Ảnh đẹp đấy! Còn đây là gì? Thư của cậu à?"
       },
@@ -1307,14 +1307,14 @@
   ],
   "listening": {
     "title": "Nghe: phòng của chúng tôi",
-    "intro": "Một sinh viên giới thiệu đồ đạc trong phòng ký túc xá.",
+    "intro": "Một nữ sinh viên giới thiệu đồ đạc trong phòng ký túc xá.",
     "audio": [
       {
-        "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ива́на. Э́то его́ компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ его́.",
-        "voice": "denis"
+        "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ма́ши. Э́то её компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ её.",
+        "voice": "kseniya"
       }
     ],
-    "translation": "Đây là phòng của chúng tôi. Đây là bàn của tôi, còn đằng kia là bàn của Ivan. Đây là máy tính của cậu ấy. Những quyển sách này của ai? Đây là sách của tôi. Còn cái túi không phải của tôi, nó là của cậu ấy.",
+    "translation": "Đây là phòng của chúng tôi. Đây là bàn của tôi, còn đằng kia là bàn của Masha. Đây là máy tính của bạn ấy. Những quyển sách này của ai? Đây là sách của tôi. Còn cái túi không phải của tôi, nó là của bạn ấy.",
     "exercises": [
       {
         "id": "a1-02.l01",
@@ -1323,14 +1323,14 @@
         "skill": "listening",
         "difficulty": 1,
         "audio": {
-          "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ива́на. Э́то его́ компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ его́."
+          "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ма́ши. Э́то её компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ её."
         },
         "prompt": "Máy tính là của ai?",
         "options": [
           {
-            "text": "Của Ivan",
+            "text": "Của Masha",
             "correct": true,
-            "explain": "Э́то его́ компью́тер — его́ chỉ Ivan."
+            "explain": "Э́то её компью́тер — её chỉ Masha."
           },
           {
             "text": "Của người kể",
@@ -1340,12 +1340,12 @@
           {
             "text": "Của cả hai",
             "correct": false,
-            "explain": "Bài nghe nói его́ компью́тер."
+            "explain": "Bài nghe nói её компью́тер."
           },
           {
             "text": "Không rõ",
             "correct": false,
-            "explain": "Bài nghe nói rõ: его́."
+            "explain": "Bài nghe nói rõ: её."
           }
         ],
         "reviewed": false,
@@ -1358,14 +1358,14 @@
         "skill": "listening",
         "difficulty": 1,
         "audio": {
-          "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ива́на. Э́то его́ компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ его́."
+          "ru": "Э́то на́ша ко́мната. Вот мой стол, а там стол Ма́ши. Э́то её компью́тер. Чьи э́то кни́ги? Э́то мои́ кни́ги. А су́мка не моя́, она́ её."
         },
         "prompt": "Cái túi là của ai?",
         "options": [
           {
-            "text": "Của Ivan",
+            "text": "Của Masha",
             "correct": true,
-            "explain": "Су́мка не моя́, она́ его́."
+            "explain": "Су́мка не моя́, она́ её."
           },
           {
             "text": "Của người kể",
@@ -1375,7 +1375,7 @@
           {
             "text": "Của cả hai",
             "correct": false,
-            "explain": "Túi của Ivan."
+            "explain": "Túi của Masha."
           },
           {
             "text": "Của thầy giáo",

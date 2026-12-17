@@ -1,13 +1,13 @@
 # Tiến độ dự án
 
-## Trạng thái: PR 2a (#2), PR sửa giao diện (#3), PR đổi font (#4) đã gộp; đang làm PR 2b
+## Trạng thái: PR #2, #3, #4, #5 đã gộp; đang làm PR 2b
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
 
 - [x] **A1-02 «Кто э́то? Что э́то?»** — giống của danh từ (он/она́/оно́), số nhiều cách 1 (-ы/-и, -а/-я, quy tắc
       7 chữ), đại từ sở hữu мой/твой/наш/ваш/его́/её/их và чей; trọng âm di động ở số nhiều (пи́сьма, словари́,
       учителя́). 22 từ (мой, оно́, они́, письмо́ chuyển từ `content/lexicon/a1.json`), 21 bài luyện tập, 3 bài nghe,
-      10 câu kiểm tra; 91 đoạn audio mới.
+      10 câu kiểm tra; 91 đoạn audio mới (sinh lại bằng Silero sau khi gộp #5).
 - [x] **Sửa lỗi hiển thị dấu trọng âm (ảnh hưởng mọi trang, cả A0)**: Manrope không có dấu tổ hợp U+0301 và không
       có điểm neo dấu trên nguyên âm Kirin (kiểm tra bằng fontTools, kể cả bản đầy đủ trên google/fonts), nên «моя́»
       bị vẽ dấu lệch. Cách sửa tạm bằng Noto Sans trên nhánh này đã được thay bằng PR font #4: chữ Kirin trong
@@ -29,6 +29,25 @@
   - QUESTIONS mục 11: cần người bản ngữ nghe duyệt audio A0–A1.
 - [ ] A1-04 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
+### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
+
+- [x] Toàn bộ audio sinh bằng Silero TTS `v5_6_ru`, giọng nữ: `kseniya` (chính), `xenia` (người nói thứ hai trong
+      hội thoại), `baya` (dự phòng). Bỏ Piper (denis, dmitri) khỏi bản build; không dùng Piper `irina`.
+- [x] Trọng âm tường minh: U+0301 → `+` trước nguyên âm nhấn (`scripts/lib/silero-text.ts`, 5 unit test); ё giữ
+      nguyên; tắt mọi chế độ tự đoán của Silero. Đã kiểm `+` và `ё` nằm trong bộ ký hiệu đầu vào của mô hình.
+- [x] Sinh lại toàn bộ audio A0, A1 (và câu nghe của test xếp lớp), MP3 32 kbps mono như trước.
+- [x] Giấy phép: README của kho ghi CC BY-NC 4.0, file LICENSE là CC BY-NC-SA 4.0 → áp dụng bản chặt hơn; CREDITS,
+      trang Giới thiệu, DECISIONS mục 32 (thu phí/quảng cáo thì phải mua giấy phép thương mại hoặc thay audio).
+- [x] Trang ẩn `#/admin/audio` (nghe thường/chậm, đánh dấu lỗi, xuất JSON), kiểm tra văn bản TTS, audio người thật,
+      nút nghe chậm 0,75×: đưa từ nhánh 2b sang PR này.
+- [x] Theo quyết định của chủ dự án, người nói trong hội thoại là nữ.
+  - A0: Ма́ма/Дочь. A1-01: Минь (nữ), Светла́на Ива́новна, Ма́ша; người kể bài nghe là И́ра.
+  - Các nhân vật nam vẫn được nhắc tới trong câu, ngữ pháp vẫn dạy đủ dạng nam và nữ (DECISIONS mục 33,
+    CONTENT-GUIDE).
+  - Đã sinh lại 38 đoạn audio liên quan.
+- [x] Đã gộp (#5) và gộp main vào nhánh 2b; hội thoại A1-02, A1-03 cũng đổi người nói sang nữ.
+- Câu hỏi (QUESTIONS mục 1): xác nhận giấy phép với Silero.
+
 ### Đổi font tiêu đề sang Montserrat (PR riêng, 2026-12-17)
 
 - [x] Tiêu đề Montserrat 700 (hero, số liệu lớn, logo 800), `letter-spacing -0.02em`, `line-height 1.1`; nội dung
@@ -36,7 +55,7 @@
 - [x] Phát hiện Manrope không có U+0301 → chữ Kirin trong nội dung dùng Montserrat 400–600 (DECISIONS mục 30).
 - [x] `tests/e2e/fonts.spec.ts`: phân tích điểm ảnh vị trí dấu trọng âm trên từng nguyên âm + ảnh mẫu «Моя́ семья́».
 - [x] DESIGN.md mục 2.2, trang Giới thiệu, `build:fonts` chạy prettier.
-- [x] Đã gộp (#4) và gộp main vào nhánh 2b.
+- [x] Đã gộp (#4).
 
 ### Sửa giao diện sau PR 2a (PR riêng, 2026-12-17)
 

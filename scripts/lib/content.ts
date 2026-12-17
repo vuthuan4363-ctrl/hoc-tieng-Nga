@@ -248,7 +248,7 @@ export const NON_TEXT_KEYS = new Set([
 /* Audio                                                               */
 /* ------------------------------------------------------------------ */
 
-export const DEFAULT_VOICE: Voice = 'denis';
+export const DEFAULT_VOICE: Voice = 'kseniya';
 
 export interface AudioItem {
   /** Thư mục cấp: a0…c2 hoặc "common". */

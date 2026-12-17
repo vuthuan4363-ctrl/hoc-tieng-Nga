@@ -1,6 +1,6 @@
 # Hướng dẫn thu âm cho người bản ngữ
 
-Audio trong ứng dụng hiện do máy đọc (Piper TTS, xem `CREDITS.md`). Giọng máy có thể đọc sai trọng âm, sai âm
+Audio trong ứng dụng hiện do máy đọc (Silero TTS, giọng nữ; xem `CREDITS.md`). Giọng máy có thể đọc sai trọng âm, sai âm
 hoặc ngữ điệu lạ. Một **bản thu người thật** đặt đúng tên file sẽ được ứng dụng dùng **thay cho** giọng máy, không
 cần sửa nội dung hay mã nguồn. Tài liệu này dành cho người thu âm (người bản ngữ, giáo viên) và người quản lý mã
 nguồn.

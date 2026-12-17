@@ -1,5 +1,5 @@
 /**
- * Kiểm tra văn bản đưa vào TTS (Piper): mọi từ tiếng Nga nhiều âm tiết phải có dấu trọng âm
+ * Kiểm tra văn bản đưa vào TTS (Silero): mọi từ tiếng Nga nhiều âm tiết phải có dấu trọng âm
  * (U+0301) hoặc ё, từ cần ё phải viết ё, và dấu trọng âm phải đứng ngay sau một nguyên âm.
  * Thiếu những điều này giọng máy sẽ đọc sai trọng âm — lỗi khó phát hiện khi nghe lướt.
  *

@@ -1,15 +1,9 @@
 #!/usr/bin/env bash
-# Tải hai giọng Piper tiếng Nga đã kiểm tra giấy phép (xem CREDITS.md) vào .cache/voices.
-# Chỉ cần khi sinh audio mới; audio đã sinh được commit trong public/audio.
+# Tải mô hình Silero TTS tiếng Nga (v5_6_ru: giọng nữ kseniya, xenia, baya) vào .cache/silero.
+# Giấy phép: CC BY-NC 4.0 (xem CREDITS.md). Chỉ cần khi sinh audio mới; audio đã sinh được commit trong public/audio.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-mkdir -p .cache/voices
-BASE="https://huggingface.co/rhasspy/piper-voices/resolve/main/ru/ru_RU"
-for v in denis dmitri; do
-  for f in "ru_RU-$v-medium.onnx" "ru_RU-$v-medium.onnx.json" "MODEL_CARD"; do
-    out=".cache/voices/$f"
-    [ "$f" = "MODEL_CARD" ] && out=".cache/voices/MODEL_CARD-$v"
-    [ -s "$out" ] || curl -fsSL -o "$out" "$BASE/$v/medium/$f"
-  done
-done
-echo "Đã có giọng: $(ls .cache/voices/*.onnx | xargs -n1 basename | tr '\n' ' ')"
+mkdir -p .cache/silero
+[ -s .cache/silero/v5_6_ru.pt ] || curl -fsSL -o .cache/silero/v5_6_ru.pt https://models.silero.ai/models/tts/ru/v5_6_ru.pt
+[ -s .cache/silero/LICENSE ] || curl -fsSL -o .cache/silero/LICENSE https://raw.githubusercontent.com/snakers4/silero-models/master/LICENSE
+echo "Đã có mô hình: $(ls -lh .cache/silero/v5_6_ru.pt | awk '{print $5}')"

@@ -66,14 +66,27 @@ Mọi văn bản cần đọc (từ, câu ví dụ, hội thoại, bài nghe, sh
 nội dung:
 
 ```bash
-bash scripts/fetch-voices.sh        # lần đầu: tải 2 giọng Piper (cần mạng tới huggingface.co)
+bash scripts/fetch-voices.sh        # lần đầu: tải mô hình Silero v5_6_ru (cần mạng tới models.silero.ai)
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements-audio.txt -r scripts/requirements-lemmas.txt
 npm run build:lemmas                # cập nhật bảng dạng từ
 npm run build:audio -- --prune      # sinh audio còn thiếu, xoá file không còn dùng
 npm run validate:content
 ```
 
-Giọng: thuộc tính `voice` (`denis` | `dmitri`) ở mục từ, người nói hoặc câu; mặc định `denis`.
+Giọng (Silero, đều là nữ): thuộc tính `voice` (`kseniya` | `xenia` | `baya`) ở mục từ, người nói hoặc câu; mặc định
+`kseniya`. Hội thoại hai người: người thứ nhất `kseniya`, người thứ hai `xenia`; người thứ ba (nếu có) `baya`.
+Trọng âm được truyền cho Silero từ dấu U+0301 (đổi thành `+`), nên văn bản bắt buộc có đủ trọng âm và ё.
+
+**Người nói là nữ (quy tắc của chủ dự án, áp dụng cho mọi Unit):**
+
+- Mọi giọng đọc đều là nữ, nên mọi nhân vật NÓI trong hội thoại, bài nghe độc thoại và nhập vai phải là nữ: Ма́ма,
+  Дочь, Светла́на Ива́новна, Ма́ша, И́ра…
+- Lời của người nói dùng đúng giống cái: động từ quá khứ (была́, пришла́), tính từ ngắn (ра́да, гото́ва), danh từ
+  nghề nghiệp (студе́нтка; преподава́тель, врач dùng chung cho cả hai giống). Bản dịch tiếng Việt phải khớp: «cô»,
+  «mẹ», «con gái»…
+- Nhân vật nam vẫn được NHẮC TỚI trong câu như bình thường: «Э́то мой брат.», «А па́па? Па́па до́ма?».
+- Phần ngữ pháp, bảng và câu ví dụ vẫn dạy đủ dạng nam và nữ (Я студе́нт / Я студе́нтка, был / была́), để người học
+  nam nói đúng giống của mình.
 
 ## Duyệt nội dung
 

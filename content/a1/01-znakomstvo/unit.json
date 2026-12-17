@@ -12,7 +12,7 @@
   "goals": [
     "Chào và tạm biệt một cách lịch sự (Здра́вствуйте, До свида́ния) và thân mật (Приве́т, Пока́).",
     "Hỏi tên người khác và nói tên mình: Как вас зову́т? — Меня́ зову́т …",
-    "Nói mình là ai và đến từ đâu: Я студе́нт. Я из Вьетна́ма.",
+    "Nói mình là ai và đến từ đâu: Я студе́нт / Я студе́нтка. Я из Вьетна́ма.",
     "Đặt câu hỏi có/không chỉ bằng ngữ điệu và trả lời Да / Нет.",
     "Biết khi nào xưng ты, khi nào xưng вы, và cách gọi tên kèm phụ danh."
   ],
@@ -26,8 +26,8 @@
       "viNote": "Chữ в thứ nhất không đọc: nghe như [здра́ствуйте]. Người Việt hay chèn nguyên âm vào cụm здр- (thành «dơ-đơ-ra…»); hãy đọc liền ba phụ âm, không thêm âm nào.",
       "examples": [
         {
-          "ru": "Здра́вствуйте, Серге́й Ива́нович!",
-          "vi": "Em chào thầy Sergey Ivanovich ạ!"
+          "ru": "Здра́вствуйте, Светла́на Ива́новна!",
+          "vi": "Em chào cô Svetlana Ivanovna ạ!"
         }
       ],
       "tags": [],
@@ -362,8 +362,8 @@
       "note": "Từ giống đực nhưng dùng được cho cả nam lẫn nữ: Она́ преподава́тель.",
       "examples": [
         {
-          "ru": "Серге́й Ива́нович — преподава́тель.",
-          "vi": "Thầy Sergey Ivanovich là giảng viên."
+          "ru": "Светла́на Ива́новна — преподава́тель.",
+          "vi": "Cô Svetlana Ivanovna là giảng viên."
         }
       ],
       "tags": [],
@@ -389,47 +389,47 @@
   ],
   "dialogue": {
     "title": "Ngày đầu ở trường",
-    "situation": "Minh, sinh viên Việt Nam, đến khoa tiếng Nga ở một trường đại học tại Moskva. Cảnh 1: Minh gặp thầy giáo trong lớp. Cảnh 2: Minh làm quen với Maxim ngoài hành lang.",
+    "situation": "Minh, nữ sinh viên Việt Nam, đến khoa tiếng Nga ở một trường đại học tại Moskva. Cảnh 1: Minh gặp cô giáo trong lớp. Cảnh 2: Minh làm quen với Masha ngoài hành lang.",
     "speakers": [
       {
         "id": "minh",
         "name": "Минь",
-        "role": "sinh viên Việt Nam",
-        "voice": "dmitri"
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
       },
       {
-        "id": "sergey",
-        "name": "Серге́й Ива́нович",
+        "id": "svetlana",
+        "name": "Светла́на Ива́новна",
         "role": "giảng viên",
-        "voice": "denis"
+        "voice": "xenia"
       },
       {
-        "id": "maxim",
-        "name": "Макси́м",
-        "role": "sinh viên Nga",
-        "voice": "denis"
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "nữ sinh viên Nga",
+        "voice": "baya"
       }
     ],
     "lines": [
       {
         "speaker": "minh",
-        "ru": "Здра́вствуйте! Извини́те, вы Серге́й Ива́нович?",
-        "vi": "Em chào thầy ạ! Xin lỗi, thầy có phải là thầy Sergey Ivanovich không ạ?",
+        "ru": "Здра́вствуйте! Извини́те, вы Светла́на Ива́новна?",
+        "vi": "Em chào cô ạ! Xin lỗi, cô có phải là cô Svetlana Ivanovna không ạ?",
         "sceneNote": "Cảnh 1 — Trong lớp học"
       },
       {
-        "speaker": "sergey",
+        "speaker": "svetlana",
         "ru": "Да, э́то я. Здра́вствуйте! Как вас зову́т?",
-        "vi": "Đúng rồi, là tôi đây. Chào em! Em tên là gì?",
-        "literal": "Vâng, đó là tôi. … Người ta gọi anh thế nào?"
+        "vi": "Đúng rồi, là cô đây. Chào em! Em tên là gì?",
+        "literal": "Vâng, đó là tôi. … Người ta gọi anh/chị thế nào?"
       },
       {
         "speaker": "minh",
-        "ru": "Меня́ зову́т Минь. Я студе́нт.",
+        "ru": "Меня́ зову́т Минь. Я студе́нтка.",
         "vi": "Em tên là Minh. Em là sinh viên ạ."
       },
       {
-        "speaker": "sergey",
+        "speaker": "svetlana",
         "ru": "О́чень прия́тно, Минь. Вы из Кита́я?",
         "vi": "Rất vui được gặp em, Minh. Em đến từ Trung Quốc phải không?"
       },
@@ -439,18 +439,18 @@
         "vi": "Dạ không, em đến từ Việt Nam."
       },
       {
-        "speaker": "sergey",
+        "speaker": "svetlana",
         "ru": "Хорошо́. До свида́ния, Минь!",
         "vi": "Được rồi. Tạm biệt em, Minh!"
       },
       {
         "speaker": "minh",
         "ru": "До свида́ния!",
-        "vi": "Em chào thầy ạ!"
+        "vi": "Em chào cô ạ!"
       },
       {
-        "speaker": "maxim",
-        "ru": "Приве́т! Ты то́же студе́нт?",
+        "speaker": "masha",
+        "ru": "Приве́т! Ты то́же студе́нтка?",
         "vi": "Chào cậu! Cậu cũng là sinh viên à?",
         "sceneNote": "Cảnh 2 — Ngoài hành lang"
       },
@@ -460,9 +460,9 @@
         "vi": "Ừ. Mình tên là Minh. Còn cậu tên gì?"
       },
       {
-        "speaker": "maxim",
-        "ru": "Я Макси́м. О́чень прия́тно!",
-        "vi": "Mình là Maxim. Rất vui được làm quen!"
+        "speaker": "masha",
+        "ru": "Я Ма́ша. О́чень прия́тно!",
+        "vi": "Mình là Masha. Rất vui được làm quen!"
       },
       {
         "speaker": "minh",
@@ -470,17 +470,17 @@
         "vi": "Rất vui được làm quen! À, còn kia là ai vậy?"
       },
       {
-        "speaker": "maxim",
-        "ru": "Э́то Серге́й Ива́нович. Он преподава́тель.",
-        "vi": "Đó là thầy Sergey Ivanovich. Thầy ấy là giảng viên."
+        "speaker": "masha",
+        "ru": "Э́то Светла́на Ива́новна. Она́ преподава́тель.",
+        "vi": "Đó là cô Svetlana Ivanovna. Cô ấy là giảng viên."
       },
       {
         "speaker": "minh",
-        "ru": "Спаси́бо, Макси́м! Пока́!",
-        "vi": "Cảm ơn cậu, Maxim! Chào nhé!"
+        "ru": "Спаси́бо, Ма́ша! Пока́!",
+        "vi": "Cảm ơn cậu, Masha! Chào nhé!"
       },
       {
-        "speaker": "maxim",
+        "speaker": "masha",
         "ru": "Пока́!",
         "vi": "Chào nhé!"
       }
@@ -601,6 +601,10 @@
             {
               "ru": "А́нна — студе́нтка. Она́ студе́нтка.",
               "vi": "Anna là sinh viên. Cô ấy là sinh viên."
+            },
+            {
+              "ru": "Светла́на Ива́новна — преподава́тель. Она́ преподава́тель.",
+              "vi": "Cô Svetlana Ivanovna là giảng viên. Cô ấy là giảng viên. (преподава́тель dùng cho cả nam và nữ, không có dạng -ка.)"
             }
           ]
         }
@@ -784,7 +788,7 @@
       "skill": "grammar",
       "grammarPoint": "a1-01.g.zero-copula",
       "difficulty": 1,
-      "prompt": "Макси́м hỏi bạn: «Как тебя́ зову́т?» Bạn trả lời:",
+      "prompt": "Ма́ша hỏi bạn: «Как тебя́ зову́т?» Bạn trả lời:",
       "multiple": false,
       "options": [
         {
@@ -800,7 +804,7 @@
         {
           "text": "Как вас зову́т?",
           "correct": false,
-          "explain": "Đây là câu hỏi lại «Anh/chị tên gì?», chưa trả lời câu hỏi của Maxim."
+          "explain": "Đây là câu hỏi lại «Anh/chị tên gì?», chưa trả lời câu hỏi của Masha."
         },
         {
           "text": "Хорошо́, спаси́бо.",
@@ -1067,14 +1071,14 @@
       "items": [
         "Здра́вствуйте! Как вас зову́т?",
         "Меня́ зову́т Минь. А вас?",
-        "Меня́ зову́т Серге́й Ива́нович.",
+        "Меня́ зову́т Светла́на Ива́новна.",
         "О́чень прия́тно!"
       ],
       "translation": [
         "Chào em! Em tên là gì?",
-        "Em tên là Minh. Còn thầy ạ?",
-        "Thầy tên là Sergey Ivanovich.",
-        "Em rất vui được gặp thầy!"
+        "Em tên là Minh. Còn cô ạ?",
+        "Cô tên là Svetlana Ivanovna.",
+        "Em rất vui được gặp cô!"
       ],
       "reviewed": false,
       "reviewer": null
@@ -1282,23 +1286,23 @@
       "instruction": "Đọc đoạn văn và chọn Đúng, Sai hoặc Không có thông tin.",
       "skill": "reading",
       "difficulty": 2,
-      "text": "Э́то Минь. Он студе́нт. Минь из Вьетна́ма. А э́то Макси́м. Он то́же студе́нт. Макси́м из Москвы́.",
-      "translation": "Đây là Minh. Cậu ấy là sinh viên. Minh đến từ Việt Nam. Còn đây là Maxim. Cậu ấy cũng là sinh viên. Maxim đến từ Moskva.",
+      "text": "Э́то Минь. Она́ студе́нтка. Минь из Вьетна́ма. А э́то Ма́ша. Она́ то́же студе́нтка. Ма́ша из Москвы́.",
+      "translation": "Đây là Minh. Bạn ấy là sinh viên. Minh đến từ Việt Nam. Còn đây là Masha. Bạn ấy cũng là sinh viên. Masha đến từ Moskva.",
       "statements": [
         {
           "text": "Minh là sinh viên.",
           "answer": "true",
-          "explain": "Он студе́нт — Minh là sinh viên."
+          "explain": "Она́ студе́нтка — Minh là sinh viên."
         },
         {
-          "text": "Maxim đến từ Việt Nam.",
+          "text": "Masha đến từ Việt Nam.",
           "answer": "false",
-          "explain": "Макси́м из Москвы́ — Maxim đến từ Moskva."
+          "explain": "Ма́ша из Москвы́ — Masha đến từ Moskva."
         },
         {
-          "text": "Maxim là giảng viên.",
+          "text": "Masha là giảng viên.",
           "answer": "false",
-          "explain": "Он то́же студе́нт — Maxim cũng là sinh viên."
+          "explain": "Она́ то́же студе́нтка — Masha cũng là sinh viên."
         },
         {
           "text": "Minh 19 tuổi.",
@@ -1311,14 +1315,14 @@
     }
   ],
   "listening": {
-    "title": "Nghe: Ivan giới thiệu",
-    "intro": "Ivan, một sinh viên Nga, giới thiệu bản thân và những người xung quanh. Nghe ít nhất hai lần rồi trả lời câu hỏi. Lần đầu đừng xem bản dịch.",
+    "title": "Nghe: Ira giới thiệu",
+    "intro": "Ira, một nữ sinh viên Nga, giới thiệu bản thân và những người xung quanh. Nghe ít nhất hai lần rồi trả lời câu hỏi. Lần đầu đừng xem bản dịch.",
     "audio": [
       {
-        "ru": "Приве́т! Меня́ зову́т Ива́н."
+        "ru": "Приве́т! Меня́ зову́т И́ра."
       },
       {
-        "ru": "Я студе́нт. Я из Москвы́."
+        "ru": "Я студе́нтка. Я из Москвы́."
       },
       {
         "ru": "А э́то А́нна. Она́ то́же студе́нтка."
@@ -1330,7 +1334,7 @@
         "ru": "А э́то Серге́й Ива́нович. Он преподава́тель."
       }
     ],
-    "translation": "Chào các bạn! Mình tên là Ivan. Mình là sinh viên. Mình đến từ Moskva. Còn đây là Anna. Bạn ấy cũng là sinh viên. Anna đến từ Trung Quốc à? Không, bạn ấy đến từ Việt Nam. Còn đây là thầy Sergey Ivanovich. Thầy là giảng viên.",
+    "translation": "Chào các bạn! Mình tên là Ira. Mình là sinh viên. Mình đến từ Moskva. Còn đây là Anna. Bạn ấy cũng là sinh viên. Anna đến từ Trung Quốc à? Không, bạn ấy đến từ Việt Nam. Còn đây là thầy Sergey Ivanovich. Thầy là giảng viên.",
     "exercises": [
       {
         "id": "a1-01.l01",
@@ -1338,13 +1342,13 @@
         "instruction": "Chọn đáp án đúng.",
         "skill": "listening",
         "difficulty": 1,
-        "prompt": "Ivan là ai?",
+        "prompt": "Ira là ai?",
         "multiple": false,
         "options": [
           {
             "text": "Sinh viên",
             "correct": true,
-            "explain": "Ivan nói: Я студе́нт."
+            "explain": "Ira nói: Я студе́нтка."
           },
           {
             "text": "Giảng viên",
@@ -1354,7 +1358,7 @@
           {
             "text": "Không rõ",
             "correct": false,
-            "explain": "Ivan nói rõ: Я студе́нт."
+            "explain": "Ira nói rõ: Я студе́нтка."
           }
         ],
         "reviewed": false,
@@ -1377,12 +1381,12 @@
           {
             "text": "Trung Quốc",
             "correct": false,
-            "explain": "Ivan hỏi «А́нна из Кита́я?» rồi tự trả lời «Нет» — tức là KHÔNG phải Trung Quốc."
+            "explain": "Ira hỏi «А́нна из Кита́я?» rồi tự trả lời «Нет» — tức là KHÔNG phải Trung Quốc."
           },
           {
             "text": "Moskva",
             "correct": false,
-            "explain": "Người đến từ Moskva là Ivan: Я из Москвы́."
+            "explain": "Người đến từ Moskva là Ira: Я из Москвы́."
           }
         ],
         "reviewed": false,

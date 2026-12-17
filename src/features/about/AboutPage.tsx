@@ -36,7 +36,7 @@ export default function AboutPage() {
       </Card>
       <Card>
         <h2>Nguồn dữ liệu, phông chữ, giọng đọc và thư viện</h2>
-        <div class="table-wrap">
+        <div class="table-wrap" tabIndex={0} role="region" aria-label="Bảng ghi công">
           <table class="data-table">
             <caption>Ghi công (chi tiết trong CREDITS.md của mã nguồn)</caption>
             <thead>
@@ -53,9 +53,12 @@ export default function AboutPage() {
                 <td>SIL Open Font License 1.1</td>
               </tr>
               <tr>
-                <td>Piper TTS — giọng ru_RU denis, dmitri</td>
-                <td>Audio sinh sẵn lúc build</td>
-                <td>Piper: GPL-3.0 (chỉ là công cụ build); dữ liệu giọng: CC0</td>
+                <td>
+                  Silero TTS (Silero Team, github.com/snakers4/silero-models) — giọng nữ kseniya,
+                  xenia
+                </td>
+                <td>Toàn bộ audio tiếng Nga, sinh sẵn lúc build</td>
+                <td>CC BY-NC(-SA) 4.0 — chỉ dùng phi thương mại</td>
               </tr>
               <tr>
                 <td>OpenCorpora qua pymorphy3</td>
@@ -79,6 +82,11 @@ export default function AboutPage() {
       <Card>
         <h2>Giấy phép</h2>
         <p>Mã nguồn: MIT. Nội dung tự soạn: CC BY-SA 4.0 (đề xuất, chờ chủ dự án xác nhận).</p>
+        <p>
+          Audio tiếng Nga được tổng hợp bằng Silero TTS (Silero Team,
+          github.com/snakers4/silero-models), giấy phép phi thương mại CC BY-NC-SA 4.0. Audio chỉ
+          được dùng cho mục đích phi thương mại.
+        </p>
       </Card>
     </section>
   );
