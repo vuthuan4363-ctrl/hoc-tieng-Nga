@@ -63,11 +63,11 @@
 - [x] `validate:content` và kiểm tra văn bản TTS chấp nhận từ không dấu ngay sau не́ (не́ было, не́ были) — trọng âm
       dời sang не́ theo chuẩn chính âm; có unit test.
 - [x] **A1-11 «У меня́ есть…»** — у + đại từ cách 2 (у меня́, у него́, у неё…), есть / нет + cách 2 số ít, quy tắc 7 chữ,
-  не́ было ở quá khứ; phát âm г [v] trong его́/него́/сего́дня. Hội thoại: nhận phòng ký túc xá, А́нна Никола́евна (xenia)
-  và Минь (kseniya), Минь nói «Я о́чень ра́да». 17 từ, 23 bài luyện, 77 đoạn audio mới.
+      не́ было ở quá khứ; phát âm г [v] trong его́/него́/сего́дня. Hội thoại: nhận phòng ký túc xá, А́нна Никола́евна (xenia)
+      và Минь (kseniya), Минь nói «Я о́чень ра́да». 17 từ, 23 bài luyện, 77 đoạn audio mới.
 - [x] **A1-12 «В го́роде»** — Где? (в/на + cách 6) và Куда́? (в/на + cách 4, домо́й); идти́/ходи́ть, е́хать/е́здить;
-  phương tiện на + cách 6, пешко́м; chỉ đường пря́мо/сле́ва/спра́ва; phát âm в → [f]. Hội thoại: Ма́ша (xenia) và Минь (kseniya)
-  ở bến xe. 20 từ, 24 bài luyện, 74 đoạn audio mới.
+      phương tiện на + cách 6, пешко́м; chỉ đường пря́мо/сле́ва/спра́ва; phát âm в → [f]. Hội thoại: Ма́ша (xenia) và Минь (kseniya)
+      ở bến xe. 20 từ, 24 bài luyện, 74 đoạn audio mới.
 - [ ] A1-13 … A1-14, thi thử Элементарный, rà soát toàn bộ nội dung A1, tài liệu cuối.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
