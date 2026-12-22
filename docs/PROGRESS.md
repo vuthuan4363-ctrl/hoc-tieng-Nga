@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #7 đã gộp; PR 2d đang làm
+## Trạng thái: PR #2 đến #7 đã gộp; PR 2d đã mở, chờ duyệt
 
 ### PR 2d — A1-18…A1-21 và cập nhật thi thử (nhánh `claude/a1-units-2d-1797928532`, từ main sau khi gộp #7)
 
@@ -31,7 +31,10 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       thời tiết, sức khoẻ, phòng mới, đi tàu); nghe thêm 4 câu (l14–l17: giờ tàu, giá váy, đồ trong phòng, thời tiết ngày
       mai); nói thêm 2 nhiệm vụ (s05 ở phòng khám, s06 tả phòng). Tổng: 40 + 13 + 17 + 2 + 6; thời gian các phần tăng
       tương ứng. `docs/CURRICULUM.md` cập nhật bảng Unit, mô tả thi thử, từ điển A1 509 mục (cộng A0 là 640).
-- [ ] Kiểm thử cuối, tài liệu, mở PR 2d.
+- [x] Kiểm thử cuối: `npm run check` sạch (198 unit test, `validate:content --strict` 0/0), build, JS lần tải đầu 82,2 KB
+      gzip, e2e toàn bộ 138/138 (lần chạy đầu có 2 test chỉ qua khi chạy lại: /admin/review ở 375px và từ điển ở 1280px;
+      lần chạy thứ hai qua sạch), Lighthouse hiệu năng 95–97, ba mục còn lại 100. Audio A1 16,4 MB (1 885 file); tổng audio
+      19,0 MB; `.git` khoảng 43 MB.
 
 ### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, PR #7, đã gộp)
 
