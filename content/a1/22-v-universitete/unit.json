@@ -1,0 +1,1834 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-22",
+  "level": "a1",
+  "order": 22,
+  "titleRu": "В университе́те",
+  "titleVi": "Ở trường đại học · учи́ться, учи́ть, изуча́ть, занима́ться",
+  "minutes": 55,
+  "topics": ["học tập", "trường đại học", "bài tập và kỳ thi"],
+  "goals": [
+    "Nói về việc học của mình: trường, khoa, năm thứ mấy, môn học.",
+    "Chọn đúng một trong bốn động từ «học»: учи́ться, учи́ть, изуча́ть, занима́ться.",
+    "Dùng на / в đúng với факульте́т, курс, семина́р, гру́ппа, аудито́рия.",
+    "Hỏi về bài tập, kỳ thi và điểm số.",
+    "Đọc đúng âm [j] sau ъ, ь: объясня́ть, пьёт."
+  ],
+  "vocab": [
+    {
+      "id": "institut",
+      "ru": "институ́т",
+      "ipa": "ɪnsʲtʲɪˈtut",
+      "vi": ["học viện, trường đại học (chuyên ngành)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "институ́та",
+        "nomPl": "институ́ты"
+      },
+      "examples": [
+        {
+          "ru": "Мой брат у́чится в институ́те.",
+          "vi": "Anh tôi học ở học viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "fakultet",
+      "ru": "факульте́т",
+      "ipa": "fəkʊlʲˈtʲet",
+      "vi": ["khoa (trong trường đại học)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "факульте́та",
+        "nomPl": "факульте́ты"
+      },
+      "note": "Ở khoa: на факульте́те (dùng на).",
+      "examples": [
+        {
+          "ru": "На како́м факульте́те ты у́чишься?",
+          "vi": "Cậu học ở khoa nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kurs",
+      "ru": "курс",
+      "ipa": "kurs",
+      "vi": ["năm học (năm thứ…)", "khoá học"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ку́рса",
+        "nomPl": "ку́рсы"
+      },
+      "note": "Năm thứ mấy: на + số thứ tự cách 6 + ку́рсе (на пе́рвом ку́рсе).",
+      "examples": [
+        {
+          "ru": "Ма́ша на второ́м ку́рсе.",
+          "vi": "Masha là sinh viên năm thứ hai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gruppa",
+      "ru": "гру́ппа",
+      "ipa": "ˈɡrupːə",
+      "vi": ["nhóm, lớp (sinh viên)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "гру́ппы",
+        "nomPl": "гру́ппы"
+      },
+      "viNote": "Hai chữ п đọc thành một п hơi dài, không tách thành hai âm.",
+      "examples": [
+        {
+          "ru": "В на́шей гру́ппе пятна́дцать студе́нтов.",
+          "vi": "Lớp chúng tôi có mười lăm sinh viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "seminar",
+      "ru": "семина́р",
+      "ipa": "sʲɪmʲɪˈnar",
+      "vi": ["giờ xê-mi-na, giờ thảo luận"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "семина́ра",
+        "nomPl": "семина́ры"
+      },
+      "note": "Ở giờ xê-mi-na: на семина́ре (như на ле́кции).",
+      "examples": [
+        {
+          "ru": "Семина́р начина́ется в де́вять.",
+          "vi": "Giờ xê-mi-na bắt đầu lúc chín giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zadanie",
+      "ru": "зада́ние",
+      "ipa": "zɐˈdanʲɪje",
+      "vi": ["bài tập, nhiệm vụ"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "зада́ния",
+        "nomPl": "зада́ния"
+      },
+      "note": "дома́шнее зада́ние = bài tập về nhà.",
+      "examples": [
+        {
+          "ru": "Како́е дома́шнее зада́ние на за́втра?",
+          "vi": "Bài tập về nhà cho ngày mai là gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "domashnij",
+      "ru": "дома́шний",
+      "ipa": "dɐˈmaʂnʲɪj",
+      "vi": ["(ở) nhà, (thuộc) gia đình"],
+      "pos": "adj",
+      "forms": {
+        "fem": "дома́шняя",
+        "neut": "дома́шнее",
+        "plural": "дома́шние"
+      },
+      "note": "Tính từ mềm: -ний, -няя, -нее, -ние (như после́дний).",
+      "examples": [
+        {
+          "ru": "Э́то тру́дное дома́шнее зада́ние.",
+          "vi": "Đây là một bài tập về nhà khó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchebnik",
+      "ru": "уче́бник",
+      "ipa": "ʊˈt͡ɕebnʲɪk",
+      "vi": ["sách giáo khoa, giáo trình"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "уче́бника",
+        "nomPl": "уче́бники"
+      },
+      "examples": [
+        {
+          "ru": "Где мой уче́бник ру́сского языка́?",
+          "vi": "Sách giáo khoa tiếng Nga của mình đâu rồi?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "auditoriya",
+      "ru": "аудито́рия",
+      "ipa": "ɐʊdʲɪˈtorʲɪjə",
+      "vi": ["giảng đường, phòng học"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "аудито́рии",
+        "nomPl": "аудито́рии"
+      },
+      "note": "Danh từ -ия: cách 6 là -ии → в аудито́рии.",
+      "examples": [
+        {
+          "ru": "Ле́кция в аудито́рии но́мер сто два.",
+          "vi": "Bài giảng ở phòng học số một trăm linh hai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stipendiya",
+      "ru": "стипе́ндия",
+      "ipa": "sʲtʲɪˈpʲendʲɪjə",
+      "vi": ["học bổng (trả hằng tháng)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "стипе́ндии",
+        "nomPl": "стипе́ндии"
+      },
+      "examples": [
+        {
+          "ru": "Я получа́ю стипе́ндию.",
+          "vi": "Tôi nhận học bổng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pereryv",
+      "ru": "переры́в",
+      "ipa": "pʲɪrʲɪˈrɨf",
+      "vi": ["giờ giải lao, giờ nghỉ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "переры́ва",
+        "nomPl": "переры́вы"
+      },
+      "viNote": "в cuối từ đọc [ф]: [пиреры́ф].",
+      "examples": [
+        {
+          "ru": "У нас переры́в пятна́дцать мину́т.",
+          "vi": "Chúng tôi được nghỉ giải lao mười lăm phút."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otsenka",
+      "ru": "оце́нка",
+      "ipa": "ɐˈt͡sɛnkə",
+      "vi": ["điểm (số)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "оце́нки",
+        "nomPl": "оце́нки",
+        "genPl": "оце́нок"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ хоро́шие оце́нки.",
+          "vi": "Tôi được điểm tốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oshibka",
+      "ru": "оши́бка",
+      "ipa": "ɐˈʂɨpkə",
+      "vi": ["lỗi, chỗ sai"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "оши́бки",
+        "nomPl": "оши́бки",
+        "genPl": "оши́бок"
+      },
+      "viNote": "-бк- đọc [пк]: [аши́пка]. Sau ш, и đọc như [ы].",
+      "examples": [
+        {
+          "ru": "В те́ксте три оши́бки.",
+          "vi": "Trong bài có ba lỗi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "predlozhenie",
+      "ru": "предложе́ние",
+      "ipa": "prʲɪdlɐˈʐɛnʲɪje",
+      "vi": ["câu (ngữ pháp)", "lời đề nghị"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "предложе́ния",
+        "nomPl": "предложе́ния"
+      },
+      "examples": [
+        {
+          "ru": "Э́то о́чень дли́нное предложе́ние.",
+          "vi": "Đây là một câu rất dài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zadacha",
+      "ru": "зада́ча",
+      "ipa": "zɐˈdat͡ɕə",
+      "vi": ["bài toán", "nhiệm vụ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "зада́чи",
+        "nomPl": "зада́чи"
+      },
+      "examples": [
+        {
+          "ru": "Э́та зада́ча о́чень тру́дная.",
+          "vi": "Bài toán này rất khó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "grammatika",
+      "ru": "грамма́тика",
+      "ipa": "ɡrɐˈmatʲɪkə",
+      "vi": ["ngữ pháp"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "грамма́тики"
+      },
+      "examples": [
+        {
+          "ru": "Ру́сская грамма́тика тру́дная, но интере́сная.",
+          "vi": "Ngữ pháp tiếng Nga khó nhưng thú vị."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "izuchat",
+      "ru": "изуча́ть",
+      "ipa": "ɪzʊˈt͡ɕætʲ",
+      "vi": ["học, nghiên cứu (một môn, một cách có hệ thống)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "изуча́ю",
+        "pres2sg": "изуча́ешь",
+        "pres3pl": "изуча́ют"
+      },
+      "note": "Luôn cần tân ngữ cách 4: изуча́ю исто́рию, изуча́ю ру́сский язы́к.",
+      "examples": [
+        {
+          "ru": "В университе́те я изуча́ю ру́сский язы́к.",
+          "vi": "Ở trường đại học tôi học tiếng Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zanimatsja",
+      "ru": "занима́ться",
+      "ipa": "zənʲɪˈmat͡sə",
+      "vi": ["học bài, tự học", "tập luyện (thể thao)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "занима́юсь",
+        "pres2sg": "занима́ешься",
+        "pres3pl": "занима́ются"
+      },
+      "note": "Động từ -ся: занима́юсь, занима́ешься, занима́ется, занима́емся, занима́етесь, занима́ются. Không đi với cách 4.",
+      "viNote": "-ться đọc [цца]: [заниматца].",
+      "examples": [
+        {
+          "ru": "Ве́чером я занима́юсь в библиоте́ке.",
+          "vi": "Buổi tối tôi ngồi học ở thư viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyasnyat",
+      "ru": "объясня́ть",
+      "ipa": "ɐbjɪˈsʲnʲætʲ",
+      "vi": ["giải thích, giảng"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "объясня́ю",
+        "pres2sg": "объясня́ешь",
+        "pres3pl": "объясня́ют"
+      },
+      "viNote": "ъ không có âm riêng: nó báo hiệu có [й] trước я → [абйисня́ть].",
+      "examples": [
+        {
+          "ru": "Преподава́тель хорошо́ объясня́ет грамма́тику.",
+          "vi": "Giảng viên giảng ngữ pháp rất dễ hiểu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sdavat",
+      "ru": "сдава́ть",
+      "ipa": "zdɐˈvatʲ",
+      "vi": ["đi thi, dự thi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сдаю́",
+        "pres2sg": "сдаёшь",
+        "pres3pl": "сдаю́т"
+      },
+      "note": "сдава́ть экза́мен = đi thi. Chia như встава́ть: сдаю́, сдаёшь, сдаёт…",
+      "viNote": "Tiếng Việt «thi» chưa nói rõ đỗ hay trượt; сдава́ть экза́мен chỉ việc đi thi. «Thi đỗ» dùng một động từ khác, sẽ học ở A2. с đầu từ đọc [з] trước д.",
+      "examples": [
+        {
+          "ru": "Сего́дня я сдаю́ экза́мен.",
+          "vi": "Hôm nay tôi đi thi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "reshat",
+      "ru": "реша́ть",
+      "ipa": "rʲɪˈʂatʲ",
+      "vi": ["giải (bài toán)", "quyết định"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "реша́ю",
+        "pres2sg": "реша́ешь",
+        "pres3pl": "реша́ют"
+      },
+      "examples": [
+        {
+          "ru": "Мы реша́ем зада́чи на семина́ре.",
+          "vi": "Chúng tôi giải bài tập ở giờ xê-mi-na."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trudnyj",
+      "ru": "тру́дный",
+      "ipa": "ˈtrudnɨj",
+      "vi": ["khó"],
+      "pos": "adj",
+      "forms": {
+        "fem": "тру́дная",
+        "neut": "тру́дное",
+        "plural": "тру́дные"
+      },
+      "examples": [
+        {
+          "ru": "Сего́дня тру́дный экза́мен.",
+          "vi": "Hôm nay có một bài thi khó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lyogkij",
+      "ru": "лёгкий",
+      "ipa": "ˈlʲɵxʲkʲɪj",
+      "vi": ["dễ", "nhẹ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "лёгкая",
+        "neut": "лёгкое",
+        "plural": "лёгкие"
+      },
+      "viNote": "-гк- đọc [хк]: [лёхкий].",
+      "examples": [
+        {
+          "ru": "Сего́дня зада́ние лёгкое.",
+          "vi": "Hôm nay bài tập dễ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ponyatno",
+      "ru": "поня́тно",
+      "ipa": "pɐˈnʲatnə",
+      "vi": ["hiểu rồi, rõ rồi"],
+      "pos": "pred",
+      "note": "Câu hỏi quen thuộc của giảng viên trên lớp: Всё поня́тно?",
+      "examples": [
+        {
+          "ru": "Всё поня́тно? — Да, спаси́бо.",
+          "vi": "Rõ cả chưa? — Rõ rồi ạ, cảm ơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Giờ giải lao",
+    "situation": "Giờ giải lao giữa hai tiết học. Minh nói chuyện với Masha, bạn cùng nhóm.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng nhóm, sinh viên Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, приве́т! У нас сейча́с переры́в?",
+        "vi": "Minh ơi, chào cậu! Bây giờ được giải lao à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, де́сять мину́т. Пото́м семина́р в аудито́рии два́дцать пять.",
+        "vi": "Ừ, mười phút. Sau đó là giờ xê-mi-na ở phòng hai mươi lăm."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ты зна́ешь, како́е дома́шнее зада́ние на за́втра?",
+        "vi": "Cậu có biết bài tập về nhà cho ngày mai là gì không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Упражне́ние шесть и три зада́чи. Зада́чи о́чень тру́дные!",
+        "vi": "Bài tập số sáu và ba bài toán. Mấy bài toán khó lắm!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Не пробле́ма! Ве́чером мы мо́жем реша́ть их вме́сте. Ты занима́ешься в библиоте́ке?",
+        "vi": "Không sao! Tối nay mình cùng giải. Cậu có hay học ở thư viện không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, ка́ждый ве́чер. Я ещё учу́ ру́сские слова́: на уро́ке я ча́сто де́лаю оши́бки.",
+        "vi": "Có, tối nào mình cũng học ở đó. Mình còn học thuộc từ tiếng Nga nữa: trên lớp mình hay mắc lỗi."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Э́то не пробле́ма. Ты то́лько на пе́рвом ку́рсе!",
+        "vi": "Có gì đâu. Cậu mới năm thứ nhất mà!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "А что ты изуча́ешь на факульте́те?",
+        "vi": "Thế cậu học những gì ở khoa?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Исто́рию и англи́йский язы́к. Преподава́тели хорошо́ объясня́ют, но экза́мены тру́дные.",
+        "vi": "Lịch sử và tiếng Anh. Các thầy cô giảng dễ hiểu, nhưng thi thì khó."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А у тебя́ хоро́шие оце́нки?",
+        "vi": "Thế cậu có được điểm tốt không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Да, хоро́шие. И я получа́ю стипе́ндию.",
+        "vi": "Có, điểm tốt. Mình còn được học bổng nữa."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Отли́чно! Идём, семина́р уже́ начина́ется.",
+        "vi": "Giỏi quá! Đi thôi, giờ xê-mi-na sắp bắt đầu rồi."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Bốn động từ «học»: учи́ться, учи́ть, изуча́ть, занима́ться",
+      "id": "a1-22.g.uchit",
+      "summary": "Tiếng Việt chỉ có một chữ «học». Tiếng Nga chọn động từ theo ý muốn nói: là sinh viên ở đâu (учи́ться), học thuộc cái gì (учи́ть), học một môn (изуча́ть) hay ngồi học bài (занима́ться).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chọn động từ «học»",
+          "head": ["Động từ", "Nghĩa", "Đi với", "Ví dụ"],
+          "rows": [
+            [
+              "учи́ться",
+              "đi học, là học sinh, sinh viên",
+              "где? (в / на + cách 6)",
+              "Я учу́сь в университе́те."
+            ],
+            ["учи́ть", "học, học thuộc (từ, bài, ngôn ngữ)", "что? (cách 4)", "Я учу́ слова́."],
+            ["изуча́ть", "học, nghiên cứu một môn", "что? (cách 4)", "Я изуча́ю исто́рию."],
+            [
+              "занима́ться",
+              "ngồi học, ôn bài",
+              "где? когда́? (không có cách 4)",
+              "Я занима́юсь в библиоте́ке."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Lỗi hay gặp",
+          "text": "Không nói «Я учу́сь ру́сский язы́к»: учи́ться không có tân ngữ cách 4. Nói Я учу́ ру́сский язы́к hoặc Я изуча́ю ру́сский язы́к."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Động từ -ся",
+          "text": "Sau phụ âm viết -ся, sau nguyên âm viết -сь: занима́юсь, занима́ешься, занима́ется, занима́емся, занима́етесь, занима́ются. учи́ться: учу́сь, у́чишься, у́чится…"
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Где ты у́чишься? — Я учу́сь в институ́те.",
+              "vi": "Cậu học ở đâu? — Mình học ở học viện."
+            },
+            {
+              "ru": "Ве́чером я учу́ но́вые слова́.",
+              "vi": "Buổi tối tôi học từ mới."
+            },
+            {
+              "ru": "Мой брат изуча́ет исто́рию.",
+              "vi": "Anh tôi học ngành lịch sử."
+            },
+            {
+              "ru": "Ма́ша занима́ется ка́ждый день.",
+              "vi": "Ngày nào Masha cũng ngồi học."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «học» dùng cho mọi trường hợp. Tiếng Nga buộc chọn: học ở đâu (учи́ться), học cái gì (учи́ть, изуча́ть), hay ngồi học (занима́ться).",
+        "«Bạn học ở đâu?» → Где ты у́чишься?; «Bạn học gì?» → Что ты изуча́ешь?"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "На како́м ку́рсе? на факульте́те, в гру́ппе",
+      "id": "a1-22.g.na-kurse",
+      "summary": "Nhiều danh từ chỉ việc học đi với на: на факульте́те, на ку́рсе, на семина́ре, на ле́кции, на уро́ке, на экза́мене. Còn в: в университе́те, в институ́те, в гру́ппе, в аудито́рии.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "в hay на (+ cách 6)",
+          "head": ["на", "в"],
+          "rows": [
+            ["на факульте́те", "в университе́те"],
+            ["на пе́рвом ку́рсе", "в институ́те"],
+            ["на семина́ре", "в гру́ппе"],
+            ["на ле́кции", "в аудито́рии"],
+            ["на уро́ке", "в библиоте́ке"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Năm thứ mấy",
+          "text": "на + số thứ tự cách 6 + ку́рсе: на пе́рвом, второ́м, тре́тьем, четвёртом ку́рсе. Hỏi: На како́м ку́рсе ты у́чишься?"
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "На како́м ку́рсе ты у́чишься? — На второ́м.",
+              "vi": "Cậu học năm thứ mấy? — Năm thứ hai."
+            },
+            {
+              "ru": "Сего́дня мы на семина́ре.",
+              "vi": "Hôm nay chúng tôi có giờ xê-mi-na."
+            },
+            {
+              "ru": "Ле́кция в аудито́рии два́дцать.",
+              "vi": "Bài giảng ở phòng hai mươi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «học năm thứ hai», «học ở khoa Lịch sử» mà không cần giới từ đặc biệt. Tiếng Nga cần на + cách 6: на второ́м ку́рсе, на факульте́те.",
+        "в hay на không theo nghĩa «trong / trên» của tiếng Việt: học thuộc theo từng từ, như на ку́хне ở A1-21."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ъ và ь phân cách: объясня́ть, пьёт",
+    "id": "a1-22.pr.separating-signs",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi ъ hoặc ь đứng trước е, ё, ю, я, giữa phụ âm và nguyên âm có thêm âm [j] (như «i» rất ngắn): объясня́ть [ɐbjɪˈsʲnʲætʲ], семья́ [sʲɪmʲˈja], пьёт [pʲjɵt]."
+      },
+      {
+        "kind": "p",
+        "text": "ъ giữ phụ âm đứng trước cứng; ь làm phụ âm đứng trước mềm, rồi mới đến [j]. Cả hai chữ đều không có âm riêng."
+      },
+      {
+        "kind": "table",
+        "caption": "Có [j] sau ъ, ь",
+        "head": ["Từ", "Đọc gần như"],
+        "rows": [
+          ["объясня́ть", "[абйисня́ть]"],
+          ["семья́", "[сем’йа́]"],
+          ["статья́", "[стат’йа́]"],
+          ["пьёт", "[п’йот]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng biến ъ thành nguyên âm",
+        "text": "Người Việt hay đọc объясня́ть thành «ô-bơ-i-a-xnhát», chèn nguyên âm giữa б và я. Hãy đọc б rồi nối ngay sang [йа]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "объясня́ть",
+        "vi": "giải thích"
+      },
+      {
+        "ru": "Преподава́тель объясня́ет.",
+        "vi": "Giảng viên đang giảng bài."
+      },
+      {
+        "ru": "моя́ семья́",
+        "vi": "gia đình tôi"
+      },
+      {
+        "ru": "Она́ пьёт чай, а он поёт.",
+        "vi": "Cô ấy uống trà, còn anh ấy hát."
+      }
+    ],
+    "exercises": ["a1-22.p11", "a1-22.p12", "a1-22.p13"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-22.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "институ́т",
+          "right": "học viện"
+        },
+        {
+          "left": "факульте́т",
+          "right": "khoa"
+        },
+        {
+          "left": "курс",
+          "right": "năm học"
+        },
+        {
+          "left": "гру́ппа",
+          "right": "nhóm, lớp"
+        },
+        {
+          "left": "аудито́рия",
+          "right": "giảng đường"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "уче́бник",
+          "right": "sách giáo khoa"
+        },
+        {
+          "left": "зада́ние",
+          "right": "bài tập"
+        },
+        {
+          "left": "оце́нка",
+          "right": "điểm số"
+        },
+        {
+          "left": "оши́бка",
+          "right": "lỗi"
+        },
+        {
+          "left": "переры́в",
+          "right": "giờ giải lao"
+        },
+        {
+          "left": "стипе́ндия",
+          "right": "học bổng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p03",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-22.g.uchit",
+      "difficulty": 1,
+      "prompt": "Я … в университе́те.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "учу́сь",
+          "correct": true,
+          "explain": "Học ở đâu, là sinh viên trường nào → учи́ться: учу́сь."
+        },
+        {
+          "text": "учу́",
+          "correct": false,
+          "explain": "учи́ть cần tân ngữ: học cái gì."
+        },
+        {
+          "text": "изуча́ю",
+          "correct": false,
+          "explain": "изуча́ть cần tân ngữ cách 4: изуча́ю исто́рию."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p04",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-22.g.uchit",
+      "difficulty": 2,
+      "prompt": "Ве́чером я … но́вые слова́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "учу́",
+          "correct": true,
+          "explain": "Học thuộc cái gì (cách 4) → учи́ть: учу́ слова́."
+        },
+        {
+          "text": "учу́сь",
+          "correct": false,
+          "explain": "учи́ться không có tân ngữ cách 4."
+        },
+        {
+          "text": "занима́юсь",
+          "correct": false,
+          "explain": "занима́ться không đi với cách 4."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p05",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-22.g.uchit",
+      "difficulty": 2,
+      "prompt": "Мой брат … исто́рию в университе́те.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "изуча́ет",
+          "correct": true,
+          "explain": "Học một môn (cách 4) → изуча́ть."
+        },
+        {
+          "text": "у́чится",
+          "correct": false,
+          "explain": "учи́ться không có tân ngữ cách 4."
+        },
+        {
+          "text": "занима́ется",
+          "correct": false,
+          "explain": "занима́ться không đi với cách 4."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p06",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-22.g.uchit",
+      "difficulty": 3,
+      "text": "Где ты [[0]]? — В институ́те. — А что ты [[1]]? — Ру́сский язы́к.",
+      "translation": "Cậu học ở đâu? — Ở học viện. — Thế cậu học gì? — Tiếng Nga.",
+      "gaps": [
+        {
+          "answers": ["у́чишься"],
+          "options": ["у́чишься", "у́чишь", "изуча́ешь"],
+          "traps": [
+            {
+              "answer": "у́чишь",
+              "explain": "Hỏi «học ở đâu» → учи́ться: у́чишься."
+            },
+            {
+              "answer": "изуча́ешь",
+              "explain": "изуча́ть cần tân ngữ; câu này hỏi nơi học."
+            }
+          ]
+        },
+        {
+          "answers": ["изуча́ешь", "у́чишь"],
+          "options": ["изуча́ешь", "у́чишься", "занима́ешься"],
+          "traps": [
+            {
+              "answer": "у́чишься",
+              "explain": "Hỏi «học cái gì» (cách 4) → изуча́ешь hoặc у́чишь."
+            },
+            {
+              "answer": "занима́ешься",
+              "explain": "занима́ться không đi với cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-22.g.uchit",
+      "difficulty": 2,
+      "text": "Ве́чером мы [[0]] в библиоте́ке, а Ма́ша [[1]] до́ма.",
+      "translation": "Buổi tối chúng tôi ngồi học ở thư viện, còn Masha học ở nhà.",
+      "gaps": [
+        {
+          "base": "занима́ться",
+          "form": "мы",
+          "answers": ["занима́емся"],
+          "traps": [
+            {
+              "answer": "занима́ем",
+              "explain": "Thiếu -ся: занима́емся."
+            }
+          ]
+        },
+        {
+          "base": "занима́ться",
+          "form": "она́",
+          "answers": ["занима́ется"],
+          "traps": [
+            {
+              "answer": "занима́ет",
+              "explain": "Thiếu -ся: занима́ется."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-22.g.na-kurse",
+      "difficulty": 2,
+      "text": "Я учу́сь [[0]] университе́те [[1]] пе́рвом ку́рсе.",
+      "translation": "Tôi học năm thứ nhất ở trường đại học.",
+      "gaps": [
+        {
+          "answers": ["в"],
+          "options": ["в", "на"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "университе́т dùng в: в университе́те."
+            }
+          ]
+        },
+        {
+          "answers": ["на"],
+          "options": ["на", "в"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "курс dùng на: на пе́рвом ку́рсе."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-22.g.na-kurse",
+      "difficulty": 2,
+      "text": "Ле́кция [[0]] аудито́рии, а пото́м мы [[1]] семина́ре.",
+      "translation": "Bài giảng ở giảng đường, sau đó chúng tôi có giờ xê-mi-na.",
+      "gaps": [
+        {
+          "answers": ["в"],
+          "options": ["в", "на"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "аудито́рия là phòng → в аудито́рии."
+            }
+          ]
+        },
+        {
+          "answers": ["на"],
+          "options": ["на", "в"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "семина́р là hoạt động → на семина́ре (như на ле́кции)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p10",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "text": "Когда́ ты [[0]] экза́мен? — Я [[1]] его́ в пя́тницу.",
+      "translation": "Khi nào cậu thi? — Thứ Sáu mình thi.",
+      "gaps": [
+        {
+          "base": "сдава́ть",
+          "form": "ты",
+          "answers": ["сдаёшь"],
+          "traps": [
+            {
+              "answer": "сдава́ешь",
+              "explain": "Ở thì hiện tại mất -ва-: сдаёшь."
+            }
+          ]
+        },
+        {
+          "base": "сдава́ть",
+          "form": "я",
+          "answers": ["сдаю́"],
+          "traps": [
+            {
+              "answer": "сдава́ю",
+              "explain": "Ở thì hiện tại mất -ва-: сдаю́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["пьёт", "поёт"],
+      "play": 0,
+      "explainPair": "пьёт: п mềm rồi đến [й] (vì có ь); поёт: có nguyên âm о giữa п và ё.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p12",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Мой брат пьёт чай."
+      },
+      "prompt": "Bạn nghe пьёт hay поёт?",
+      "options": [
+        {
+          "text": "пьёт",
+          "correct": true,
+          "explain": "Мой брат пьёт чай: anh tôi uống trà."
+        },
+        {
+          "text": "поёт",
+          "correct": false,
+          "explain": "Không có nguyên âm о sau п."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p13",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "институ́т và факульте́т nhấn âm cuối; аудито́рия nhấn ở -то-.",
+      "words": ["институ́т", "факульте́т", "аудито́рия", "стипе́ндия", "оши́бка", "изуча́ть"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mình là sinh viên năm thứ hai.",
+      "answers": ["Я на второ́м ку́рсе.", "Я учу́сь на второ́м ку́рсе."],
+      "traps": [
+        {
+          "answer": "Я учу́сь в второ́м ку́рсе.",
+          "explain": "курс dùng на: на второ́м ку́рсе."
+        },
+        {
+          "answer": "Я на второ́й курс.",
+          "explain": "Cần cách 6: на второ́м ку́рсе."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Giảng viên giải thích rất dễ hiểu.",
+      "answers": ["Преподава́тель о́чень хорошо́ объясня́ет.", "Преподава́тель объясня́ет о́чень хорошо́."],
+      "traps": [
+        {
+          "answer": "Преподава́тель о́чень хоро́ший объясня́ет.",
+          "explain": "Bổ nghĩa cho động từ cần trạng từ: хорошо́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "учи́ться không có tân ngữ cách 4. Học một ngôn ngữ: учу́ hoặc изуча́ю ру́сский язы́к.",
+      "sentence": "Я учу́сь ру́сский язы́к.",
+      "errorIndex": 1,
+      "corrections": ["учу́", "изуча́ю"],
+      "translation": "Tôi học tiếng Nga.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "зада́ча giống cái → тру́дная.",
+      "sentence": "Э́то тру́дный зада́ча.",
+      "errorIndex": 1,
+      "corrections": ["тру́дная"],
+      "translation": "Đây là một bài toán khó.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p18",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Ве́чером я занима́юсь в библиоте́ке.",
+      "alternatives": ["Я занима́юсь в библиоте́ке ве́чером."],
+      "translation": "Buổi tối tôi ngồi học ở thư viện.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "На како́м ку́рсе ты у́чишься?",
+      "alternatives": [],
+      "translation": "Cậu học năm thứ mấy?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p20",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Меня́ зову́т Лан. Я из Вьетна́ма. Сейча́с я учу́сь в Москве́, в университе́те, на пе́рвом ку́рсе. Я изуча́ю ру́сский язы́к и исто́рию. В на́шей гру́ппе двена́дцать студе́нтов. Ле́кции начина́ются в де́вять часо́в. Ве́чером я занима́юсь в библиоте́ке. Ру́сская грамма́тика тру́дная, но у меня́ хоро́шие оце́нки.",
+      "translation": "Tên tôi là Lan. Tôi đến từ Việt Nam. Bây giờ tôi học năm thứ nhất ở một trường đại học tại Moskva. Tôi học tiếng Nga và lịch sử. Lớp chúng tôi có mười hai sinh viên. Các bài giảng bắt đầu lúc chín giờ. Buổi tối tôi ngồi học ở thư viện. Ngữ pháp tiếng Nga khó, nhưng tôi được điểm tốt.",
+      "statements": [
+        {
+          "text": "Lan là sinh viên năm thứ nhất.",
+          "answer": "true",
+          "explain": "на пе́рвом ку́рсе."
+        },
+        {
+          "text": "Buổi tối Lan học ở nhà.",
+          "answer": "false",
+          "explain": "Ве́чером я занима́юсь в библиоте́ке: ở thư viện."
+        },
+        {
+          "text": "Lan nhận học bổng.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về học bổng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p21",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Како́е дома́шнее зада́ние на за́втра?",
+        "Упражне́ние пять и две зада́чи.",
+        "Зада́чи тру́дные?",
+        "Нет, лёгкие."
+      ],
+      "translation": [
+        "Bài tập về nhà cho ngày mai là gì?",
+        "Bài tập số năm và hai bài toán.",
+        "Mấy bài toán có khó không?",
+        "Không, dễ thôi."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p22",
+      "type": "mcq",
+      "instruction": "Chọn cách nói đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "«Bài tập về nhà» là:",
+      "multiple": false,
+      "options": [
+        {
+          "text": "дома́шнее зада́ние",
+          "correct": true,
+          "explain": "зада́ние giống trung → дома́шнее."
+        },
+        {
+          "text": "дома́шний зада́ние",
+          "correct": false,
+          "explain": "дома́шний là giống đực; зада́ние giống trung."
+        },
+        {
+          "text": "дома́шняя зада́ние",
+          "correct": false,
+          "explain": "дома́шняя là giống cái; зада́ние giống trung."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-22.p23",
+      "type": "mcq",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "У нас … де́сять мину́т, мо́жно пить ко́фе.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "переры́в",
+          "correct": true,
+          "explain": "переры́в = giờ giải lao."
+        },
+        {
+          "text": "экза́мен",
+          "correct": false,
+          "explain": "Đang thi thì không uống cà phê được."
+        },
+        {
+          "text": "семина́р",
+          "correct": false,
+          "explain": "семина́р là giờ học, không phải giờ nghỉ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: một ngày ở trường",
+    "intro": "Masha kể về một ngày học của mình.",
+    "audio": [
+      {
+        "ru": "Я учу́сь в университе́те на второ́м ку́рсе. Ле́кции начина́ются в де́вять часо́в. В двена́дцать у нас переры́в, и мы обе́даем в кафе́. Пото́м у нас семина́р: мы реша́ем зада́чи и мно́го говори́м. Ве́чером я занима́юсь в библиоте́ке. За́втра у меня́ экза́мен. Наве́рное, он не о́чень тру́дный.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Mình học năm thứ hai ở trường đại học. Các bài giảng bắt đầu lúc chín giờ. Mười hai giờ chúng mình được nghỉ và ăn trưa ở quán cà phê. Sau đó có giờ xê-mi-na: chúng mình giải bài tập và nói rất nhiều. Buổi tối mình ngồi học ở thư viện. Ngày mai mình thi. Chắc là bài thi không khó lắm.",
+    "exercises": [
+      {
+        "id": "a1-22.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Я учу́сь в университе́те на второ́м ку́рсе. Ле́кции начина́ются в де́вять часо́в. В двена́дцать у нас переры́в, и мы обе́даем в кафе́. Пото́м у нас семина́р: мы реша́ем зада́чи и мно́го говори́м. Ве́чером я занима́юсь в библиоте́ке. За́втра у меня́ экза́мен. Наве́рное, он не о́чень тру́дный.",
+          "voice": "xenia"
+        },
+        "prompt": "Masha học năm thứ mấy?",
+        "options": [
+          {
+            "text": "Năm thứ hai",
+            "correct": true,
+            "explain": "на второ́м ку́рсе."
+          },
+          {
+            "text": "Năm thứ nhất",
+            "correct": false,
+            "explain": "Hãy nghe lại: второ́м = thứ hai."
+          },
+          {
+            "text": "Năm thứ ba",
+            "correct": false,
+            "explain": "Không phải năm thứ ba."
+          },
+          {
+            "text": "Năm thứ tư",
+            "correct": false,
+            "explain": "Không phải năm thứ tư."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я учу́сь в университе́те на второ́м ку́рсе. Ле́кции начина́ются в де́вять часо́в. В двена́дцать у нас переры́в, и мы обе́даем в кафе́. Пото́м у нас семина́р: мы реша́ем зада́чи и мно́го говори́м. Ве́чером я занима́юсь в библиоте́ке. За́втра у меня́ экза́мен. Наве́рное, он не о́чень тру́дный.",
+          "voice": "xenia"
+        },
+        "prompt": "Giờ nghỉ lúc mười hai giờ, các bạn làm gì?",
+        "options": [
+          {
+            "text": "Ăn trưa ở quán cà phê",
+            "correct": true,
+            "explain": "мы обе́даем в кафе́."
+          },
+          {
+            "text": "Ngồi học ở thư viện",
+            "correct": false,
+            "explain": "Ở thư viện là buổi tối."
+          },
+          {
+            "text": "Giải bài tập",
+            "correct": false,
+            "explain": "Giải bài tập là ở giờ xê-mi-na."
+          },
+          {
+            "text": "Đi thi",
+            "correct": false,
+            "explain": "Ngày mai mới thi."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "занима́юсь: -ся sau nguyên âm thành -сь.",
+        "audio": {
+          "ru": "Ве́чером я занима́юсь в библиоте́ке.",
+          "voice": "xenia"
+        },
+        "answers": ["Ве́чером я занима́юсь в библиоте́ке."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: việc học của tôi",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý âm [j] sau ъ và ь.",
+    "lines": [
+      {
+        "ru": "Где ты у́чишься?",
+        "vi": "Cậu học ở đâu?"
+      },
+      {
+        "ru": "Я учу́сь в университе́те.",
+        "vi": "Mình học ở trường đại học."
+      },
+      {
+        "ru": "На како́м ку́рсе ты у́чишься?",
+        "vi": "Cậu học năm thứ mấy?"
+      },
+      {
+        "ru": "Я на пе́рвом ку́рсе.",
+        "vi": "Mình học năm thứ nhất."
+      },
+      {
+        "ru": "Я изуча́ю ру́сский язы́к.",
+        "vi": "Mình học tiếng Nga."
+      },
+      {
+        "ru": "Преподава́тель хорошо́ объясня́ет.",
+        "vi": "Giảng viên giảng dễ hiểu."
+      }
+    ],
+    "tasks": [
+      "Kể về việc học của bạn trong 5–6 câu: học ở đâu, năm thứ mấy, học những gì, ngồi học khi nào và ở đâu.",
+      "Làm việc theo cặp: hỏi nhau Где ты у́чишься?, Что ты изуча́ешь?, Где ты занима́ешься?",
+      "Ghi âm «объясня́ть, семья́, пьёт — поёт»; nghe lại xem đã có âm [j] chưa."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: giới thiệu việc học",
+    "exercises": [
+      {
+        "id": "a1-22.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu giới thiệu việc học của bạn cho một người bạn Nga: học ở đâu, năm thứ mấy, học những gì, môn nào khó, môn nào dễ, thường ngồi học ở đâu.",
+        "sample": "Я учу́сь в университе́те в Хано́е, на пе́рвом ку́рсе. Я изуча́ю ру́сский язы́к и исто́рию. В на́шей гру́ппе пятна́дцать студе́нтов. Ру́сская грамма́тика тру́дная, но интере́сная. Ка́ждый день я учу́ но́вые слова́. Ве́чером я занима́юсь в библиоте́ке. Мои́ преподава́тели о́чень хорошо́ объясня́ют.",
+        "sampleTranslation": "Tôi học năm thứ nhất ở một trường đại học tại Hà Nội. Tôi học tiếng Nga và lịch sử. Lớp tôi có mười lăm sinh viên. Ngữ pháp tiếng Nga khó nhưng thú vị. Ngày nào tôi cũng học từ mới. Buổi tối tôi ngồi học ở thư viện. Các thầy cô của tôi giảng rất dễ hiểu.",
+        "criteria": [
+          "Dùng đúng учи́ться (học ở đâu), учи́ть / изуча́ть (học cái gì), занима́ться (ngồi học).",
+          "на + cách 6 với курс, факульте́т; в + cách 6 với университе́т, институ́т.",
+          "Tính từ hoà hợp với danh từ: тру́дный экза́мен, тру́дная грамма́тика.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 25,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cậu học ở đâu? — Mình học ở học viện.",
+        "answers": ["Где ты у́чишься? — Я учу́сь в институ́те."],
+        "traps": [
+          {
+            "answer": "Где ты у́чишь? — Я учу́ в институ́те.",
+            "explain": "Học ở đâu → учи́ться (có -ся): у́чишься, учу́сь."
+          },
+          {
+            "answer": "Где ты у́чишься? — Я учу́сь в институ́т.",
+            "explain": "Ở đâu → cách 6: в институ́те."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: điểm số và kỳ thi ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trường phổ thông và đại học ở Nga chấm theo thang điểm 5: điểm 5 là «xuất sắc» (отли́чно), điểm 4 là «khá» (хорошо́), điểm 3 là «đạt», điểm 2 là «không đạt». Vì vậy người Nga nói «được điểm năm» như người Việt nói «được điểm mười»."
+      },
+      {
+        "kind": "p",
+        "text": "Năm học đại học chia làm hai học kỳ. Cuối mỗi kỳ, thường vào tháng Một và tháng Sáu, là mùa thi. Nhiều môn thi vấn đáp: sinh viên bốc một phiếu câu hỏi (cũng gọi là биле́т, như «vé»), chuẩn bị vài chục phút rồi trả lời trực tiếp giảng viên."
+      },
+      {
+        "kind": "p",
+        "text": "Sinh viên học bằng ngân sách nhà nước và có điểm tốt thường được nhận học bổng hằng tháng (стипе́ндия)."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Gọi giảng viên thế nào?",
+        "text": "Sinh viên gọi giảng viên bằng tên và phụ danh, xưng вы: Светла́на Ива́новна, вы… Không gọi trống «thầy», «cô» như trong tiếng Việt."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["học ở đâu", "учи́ться + где?", "Я учу́сь в институ́те."],
+        ["học cái gì", "учи́ть / изуча́ть + cách 4", "Я учу́ слова́. Я изуча́ю исто́рию."],
+        ["ngồi học", "занима́ться (không có cách 4)", "Я занима́юсь в библиоте́ке."],
+        ["năm thứ mấy", "на + số thứ tự cách 6 + ку́рсе", "на пе́рвом ку́рсе"],
+        ["в hay на", "на факульте́те, на семина́ре; в гру́ппе, в аудито́рии", "Мы на семина́ре."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-22.t01",
+        "type": "mcq",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Где ты …?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "у́чишься",
+            "correct": true,
+            "explain": "Học ở đâu → учи́ться."
+          },
+          {
+            "text": "у́чишь",
+            "correct": false,
+            "explain": "учи́ть cần tân ngữ."
+          },
+          {
+            "text": "изуча́ешь",
+            "correct": false,
+            "explain": "изуча́ть cần tân ngữ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t02",
+        "type": "mcq",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я … ру́сский язы́к.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "изуча́ю",
+            "correct": true,
+            "explain": "Học một ngôn ngữ (cách 4): изуча́ю hoặc учу́."
+          },
+          {
+            "text": "учу́сь",
+            "correct": false,
+            "explain": "учи́ться không có tân ngữ cách 4."
+          },
+          {
+            "text": "занима́юсь",
+            "correct": false,
+            "explain": "занима́ться không đi với cách 4."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Ма́ша у́чится на … ку́рсе.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "пе́рвом",
+            "correct": true,
+            "explain": "на + cách 6: на пе́рвом ку́рсе."
+          },
+          {
+            "text": "пе́рвый",
+            "correct": false,
+            "explain": "Cần cách 6."
+          },
+          {
+            "text": "пе́рвого",
+            "correct": false,
+            "explain": "Đó là cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t04",
+        "type": "mcq",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы … семина́ре.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "на",
+            "correct": true,
+            "explain": "на семина́ре."
+          },
+          {
+            "text": "в",
+            "correct": false,
+            "explain": "семина́р dùng на."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "уче́бник",
+            "right": "sách giáo khoa"
+          },
+          {
+            "left": "оце́нка",
+            "right": "điểm số"
+          },
+          {
+            "left": "оши́бка",
+            "right": "lỗi"
+          },
+          {
+            "left": "переры́в",
+            "right": "giờ giải lao"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Сего́дня у меня́ экза́мен."
+        },
+        "prompt": "Hôm nay người nói làm gì?",
+        "options": [
+          {
+            "text": "Đi thi",
+            "correct": true,
+            "explain": "у меня́ экза́мен = tôi có bài thi."
+          },
+          {
+            "text": "Có giờ xê-mi-na",
+            "correct": false,
+            "explain": "Không có семина́р."
+          },
+          {
+            "text": "Được nghỉ giải lao",
+            "correct": false,
+            "explain": "Không có переры́в."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tối nay tôi ngồi học ở thư viện.",
+        "answers": [
+          "Сего́дня ве́чером я занима́юсь в библиоте́ке.",
+          "Ве́чером я занима́юсь в библиоте́ке."
+        ],
+        "traps": [
+          {
+            "answer": "Сего́дня ве́чером я занима́ю в библиоте́ке.",
+            "explain": "Cần -сь: занима́юсь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["уче́бник", "зада́ча", "переры́в"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "изуча́ть cần tân ngữ; nói nơi học → учу́сь.",
+        "sentence": "Я изуча́ю в университе́те.",
+        "errorIndex": 1,
+        "corrections": ["учу́сь"],
+        "translation": "Tôi học ở trường đại học.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-22.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Ты [[0]] экза́мен сего́дня?",
+        "translation": "Hôm nay cậu thi à?",
+        "gaps": [
+          {
+            "base": "сдава́ть",
+            "form": "ты",
+            "answers": ["сдаёшь"],
+            "traps": [
+              {
+                "answer": "сдава́ешь",
+                "explain": "Mất -ва-: сдаёшь."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

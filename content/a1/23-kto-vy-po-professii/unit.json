@@ -1,0 +1,1767 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-23",
+  "level": "a1",
+  "order": 23,
+  "titleRu": "Кто вы по профе́ссии?",
+  "titleVi": "Bạn làm nghề gì? · nghề nghiệp, помога́ть + cách 3",
+  "minutes": 50,
+  "topics": ["nghề nghiệp", "nơi làm việc", "đồng nghiệp"],
+  "goals": [
+    "Hỏi và nói về nghề nghiệp: Кто вы по профе́ссии? — Я юри́ст.",
+    "Biết danh từ chỉ nghề nào dùng chung cho nam và nữ, nghề nào có dạng riêng cho nữ.",
+    "Nói mình làm ở đâu, có bận không: Я сейча́с занята́.",
+    "Chia дава́ть, плати́ть; dùng помога́ть + cách 3.",
+    "Đọc phụ âm cứng trước е trong từ mượn: ме́неджер, бизнесме́н."
+  ],
+  "vocab": [
+    {
+      "id": "professiya",
+      "ru": "профе́ссия",
+      "ipa": "prɐˈfʲesʲɪjə",
+      "vi": ["nghề, nghề nghiệp"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "профе́ссии",
+        "nomPl": "профе́ссии"
+      },
+      "note": "Hỏi nghề: Кто вы по профе́ссии? (по профе́ссии = về nghề nghiệp).",
+      "examples": [
+        {
+          "ru": "Кто вы по профе́ссии? — Я врач.",
+          "vi": "Anh chị làm nghề gì? — Tôi là bác sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "menedzher",
+      "ru": "ме́неджер",
+      "ipa": "ˈmɛnɨdʐɨr",
+      "vi": ["nhân viên quản lý, nhân viên kinh doanh"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "ме́неджера",
+        "nomPl": "ме́неджеры"
+      },
+      "viNote": "Từ mượn: м và н trước е đọc cứng [мэ́нэджер].",
+      "examples": [
+        {
+          "ru": "Моя́ сестра́ — ме́неджер в фи́рме.",
+          "vi": "Chị tôi là nhân viên kinh doanh ở một hãng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "voditel",
+      "ru": "води́тель",
+      "ipa": "vɐˈdʲitʲɪlʲ",
+      "vi": ["tài xế, người lái xe"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "води́теля",
+        "nomPl": "води́тели"
+      },
+      "note": "Dùng cho cả nam lẫn nữ.",
+      "examples": [
+        {
+          "ru": "Мой па́па — води́тель авто́буса.",
+          "vi": "Bố tôi là tài xế xe buýt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povar",
+      "ru": "по́вар",
+      "ipa": "ˈpovər",
+      "vi": ["đầu bếp"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "по́вара",
+        "nomPl": "повара́"
+      },
+      "note": "Số nhiều nhấn cuối: повара́.",
+      "examples": [
+        {
+          "ru": "По́вар гото́вит обе́д.",
+          "vi": "Đầu bếp đang nấu bữa trưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "programmist",
+      "ru": "программи́ст",
+      "ipa": "prəɡrɐˈmʲist",
+      "vi": ["lập trình viên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "программи́ста",
+        "nomPl": "программи́сты"
+      },
+      "viNote": "Cụm -гр- và -ст cuối: đọc liền, không chèn nguyên âm.",
+      "examples": [
+        {
+          "ru": "Мой муж — программи́ст.",
+          "vi": "Chồng tôi là lập trình viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "yurist",
+      "ru": "юри́ст",
+      "ipa": "jʊˈrʲist",
+      "vi": ["luật sư, người làm nghề luật"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "юри́ста",
+        "nomPl": "юри́сты"
+      },
+      "note": "Dùng cho cả nam lẫn nữ.",
+      "examples": [
+        {
+          "ru": "Она́ хоро́ший юри́ст.",
+          "vi": "Cô ấy là một luật sư giỏi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "direktor",
+      "ru": "дире́ктор",
+      "ipa": "dʲɪˈrʲektər",
+      "vi": ["giám đốc", "hiệu trưởng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "дире́ктора",
+        "nomPl": "директора́"
+      },
+      "note": "Số nhiều nhấn cuối: директора́. Dùng cho cả nữ: Наш дире́ктор — же́нщина.",
+      "examples": [
+        {
+          "ru": "Дире́ктор сейча́с в о́фисе.",
+          "vi": "Giám đốc bây giờ đang ở văn phòng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "biznesmen",
+      "ru": "бизнесме́н",
+      "ipa": "bʲɪznɨsˈmɛn",
+      "vi": ["doanh nhân"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "бизнесме́на",
+        "nomPl": "бизнесме́ны"
+      },
+      "viNote": "Từ mượn: з và м trước е đọc cứng [бизнэсмэ́н].",
+      "examples": [
+        {
+          "ru": "Её оте́ц — бизнесме́н.",
+          "vi": "Bố cô ấy là doanh nhân."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "akter",
+      "ru": "актёр",
+      "ipa": "ɐkˈtʲɵr",
+      "vi": ["diễn viên (nam)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "актёра",
+        "nomPl": "актёры"
+      },
+      "examples": [
+        {
+          "ru": "Э́тот актёр о́чень изве́стный.",
+          "vi": "Nam diễn viên này rất nổi tiếng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "aktrisa",
+      "ru": "актри́са",
+      "ipa": "ɐˈktrʲisə",
+      "vi": ["nữ diễn viên"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "актри́сы",
+        "nomPl": "актри́сы"
+      },
+      "examples": [
+        {
+          "ru": "Моя́ подру́га — актри́са, она́ рабо́тает в теа́тре.",
+          "vi": "Bạn tôi là diễn viên, cô ấy làm ở nhà hát."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "medsestra",
+      "ru": "медсестра́",
+      "ipa": "mʲɪt͡sːɨˈstra",
+      "vi": ["y tá, điều dưỡng (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "медсестры́",
+        "nomPl": "медсёстры"
+      },
+      "note": "Số nhiều có ё: медсёстры.",
+      "viNote": "-дс- đọc thành [цс]: [мецсистра́].",
+      "examples": [
+        {
+          "ru": "Медсестра́ рабо́тает в больни́це.",
+          "vi": "Y tá làm việc ở bệnh viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bukhgalter",
+      "ru": "бухга́лтер",
+      "ipa": "bʊˈɡaltʲɪr",
+      "vi": ["kế toán"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "бухга́лтера",
+        "nomPl": "бухга́лтеры"
+      },
+      "viNote": "-хг- đọc thành [г]: [буга́лтир]. Dùng cho cả nữ.",
+      "examples": [
+        {
+          "ru": "В фи́рме рабо́тает оди́н бухга́лтер.",
+          "vi": "Hãng có một kế toán."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "firma",
+      "ru": "фи́рма",
+      "ipa": "ˈfʲirmə",
+      "vi": ["hãng, công ty"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "фи́рмы",
+        "nomPl": "фи́рмы"
+      },
+      "examples": [
+        {
+          "ru": "Э́та фи́рма о́чень больша́я.",
+          "vi": "Hãng này rất lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kompaniya",
+      "ru": "компа́ния",
+      "ipa": "kɐmˈpanʲɪjə",
+      "vi": ["công ty", "nhóm bạn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "компа́нии",
+        "nomPl": "компа́нии"
+      },
+      "note": "Danh từ -ия: в компа́нии.",
+      "examples": [
+        {
+          "ru": "Моя́ компа́ния в це́нтре.",
+          "vi": "Công ty tôi ở trung tâm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ofis",
+      "ru": "о́фис",
+      "ipa": "ˈofʲɪs",
+      "vi": ["văn phòng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "о́фиса",
+        "nomPl": "о́фисы"
+      },
+      "examples": [
+        {
+          "ru": "Наш о́фис на пя́том этаже́.",
+          "vi": "Văn phòng chúng tôi ở tầng năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zarplata",
+      "ru": "зарпла́та",
+      "ipa": "zɐrˈplatə",
+      "vi": ["lương"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "зарпла́ты",
+        "nomPl": "зарпла́ты"
+      },
+      "examples": [
+        {
+          "ru": "У него́ хоро́шая зарпла́та.",
+          "vi": "Anh ấy được lương cao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kollega",
+      "ru": "колле́га",
+      "ipa": "kɐˈlʲeɡə",
+      "vi": ["đồng nghiệp"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "колле́ги",
+        "nomPl": "колле́ги"
+      },
+      "note": "Dùng cho cả nam lẫn nữ, đổi đuôi như danh từ giống cái: мой колле́га (nam), моя́ колле́га (nữ).",
+      "examples": [
+        {
+          "ru": "Мои́ колле́ги о́чень хоро́шие.",
+          "vi": "Các đồng nghiệp của tôi rất tốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pomogat",
+      "ru": "помога́ть",
+      "ipa": "pəmɐˈɡatʲ",
+      "vi": ["giúp, giúp đỡ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "помога́ю",
+        "pres2sg": "помога́ешь",
+        "pres3pl": "помога́ют"
+      },
+      "note": "Giúp ai → cách 3: помога́ю ма́ме, помога́ю тебе́.",
+      "examples": [
+        {
+          "ru": "Я ча́сто помога́ю ма́ме.",
+          "vi": "Tôi hay giúp mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "davat",
+      "ru": "дава́ть",
+      "ipa": "dɐˈvatʲ",
+      "vi": ["đưa, cho"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "даю́",
+        "pres2sg": "даёшь",
+        "pres3pl": "даю́т"
+      },
+      "note": "Ở thì hiện tại mất -ва-: даю́, даёшь, даёт, даём, даёте, даю́т.",
+      "examples": [
+        {
+          "ru": "Преподава́тель даёт нам зада́ние.",
+          "vi": "Giảng viên giao bài cho chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poluchat",
+      "ru": "получа́ть",
+      "ipa": "pəlʊˈt͡ɕatʲ",
+      "vi": ["nhận, được (nhận)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "получа́ю",
+        "pres2sg": "получа́ешь",
+        "pres3pl": "получа́ют"
+      },
+      "examples": [
+        {
+          "ru": "Я ча́сто получа́ю пи́сьма.",
+          "vi": "Tôi hay nhận được thư."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "platit",
+      "ru": "плати́ть",
+      "ipa": "plɐˈtʲitʲ",
+      "vi": ["trả tiền"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "плачу́",
+        "pres2sg": "пла́тишь",
+        "pres3pl": "пла́тят"
+      },
+      "note": "Nhóm 2: т → ч ở ngôi я (плачу́); từ ngôi ты trọng âm lùi lên: пла́тишь, пла́тит…",
+      "examples": [
+        {
+          "ru": "Сего́дня я плачу́!",
+          "vi": "Hôm nay để tôi trả tiền!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zanyatyj",
+      "ru": "за́нятый",
+      "ipa": "ˈzanʲɪtɨj",
+      "vi": ["bận"],
+      "pos": "adj",
+      "forms": {
+        "fem": "за́нятая",
+        "neut": "за́нятое",
+        "plural": "за́нятые"
+      },
+      "note": "«Đang bận» dùng dạng ngắn, đổi theo người nói: за́нят (nam), занята́ (nữ), за́няты (вы, số nhiều).",
+      "examples": [
+        {
+          "ru": "Извини́, я сейча́с занята́.",
+          "vi": "Xin lỗi, bây giờ mình đang bận."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Chị làm nghề gì?",
+    "situation": "Lan, người Việt làm việc ở Moskva, làm quen với Ira, hàng xóm mới.",
+    "speakers": [
+      {
+        "id": "ira",
+        "name": "И́ра",
+        "role": "hàng xóm, y tá",
+        "voice": "xenia"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "phiên dịch viên người Việt",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "ira",
+        "ru": "Лан, а кто вы по профе́ссии?",
+        "vi": "Lan này, chị làm nghề gì vậy?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я перево́дчик. Я рабо́таю в компа́нии в це́нтре.",
+        "vi": "Tôi là phiên dịch viên. Tôi làm ở một công ty ở trung tâm."
+      },
+      {
+        "speaker": "ira",
+        "ru": "Интере́сно! А что вы де́лаете на рабо́те?",
+        "vi": "Hay quá! Thế ở chỗ làm chị làm những gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я перевожу́ пи́сьма и ча́сто помога́ю на́шему дире́ктору.",
+        "vi": "Tôi dịch thư từ và thường giúp việc cho giám đốc."
+      },
+      {
+        "speaker": "ira",
+        "ru": "Вы мно́го рабо́таете?",
+        "vi": "Chị có phải làm nhiều không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, я всегда́ занята́. Но у нас хоро́шие колле́ги и хоро́шая зарпла́та. А вы?",
+        "vi": "Có, lúc nào tôi cũng bận. Nhưng đồng nghiệp tốt và lương cũng khá. Còn chị?"
+      },
+      {
+        "speaker": "ira",
+        "ru": "Я медсестра́. Я рабо́таю в больни́це.",
+        "vi": "Tôi là y tá. Tôi làm ở bệnh viện."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Э́то тру́дная рабо́та!",
+        "vi": "Công việc vất vả đấy!"
+      },
+      {
+        "speaker": "ira",
+        "ru": "Да, но интере́сная. Я помога́ю врача́м и больны́м.",
+        "vi": "Vâng, nhưng thú vị. Tôi giúp các bác sĩ và người bệnh."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А ваш муж?",
+        "vi": "Thế còn chồng chị?"
+      },
+      {
+        "speaker": "ira",
+        "ru": "Он по́вар. Он рабо́тает в рестора́не, а до́ма то́же гото́вит!",
+        "vi": "Anh ấy là đầu bếp. Anh ấy làm ở nhà hàng, về nhà cũng nấu ăn!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Как хорошо́! А мой муж — программи́ст, он гото́вит то́лько ко́фе.",
+        "vi": "Thích thật! Còn chồng tôi là lập trình viên, anh ấy chỉ biết pha cà phê thôi."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Nghề nghiệp: một dạng cho cả nam lẫn nữ, hay có cặp nam — nữ",
+      "id": "a1-23.g.profession",
+      "summary": "Nhiều danh từ chỉ nghề chỉ có dạng giống đực và dùng cho cả nữ: врач, инжене́р, дире́ктор, бухга́лтер, юри́ст, программи́ст. Một số nghề có cặp nam — nữ: актёр — актри́са, учи́тель — учи́тельница, продаве́ц — продавщи́ца.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Danh từ chỉ nghề",
+          "head": ["Một dạng (nam và nữ)", "Cặp nam — nữ"],
+          "rows": [
+            ["врач", "актёр — актри́са"],
+            ["инжене́р", "учи́тель — учи́тельница"],
+            ["дире́ктор", "продаве́ц — продавщи́ца"],
+            ["бухга́лтер", "студе́нт — студе́нтка"],
+            ["программи́ст", "официа́нт — официа́нтка"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Tính từ đi kèm",
+          "text": "Tính từ đứng cạnh danh từ chỉ nghề vẫn để giống đực, dù người đó là nữ: Она́ хоро́ший врач. Ма́ма — о́чень хоро́ший юри́ст."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Không cần «là»",
+          "text": "Ở thì hiện tại không dùng động từ «là»: Я врач. Khi chủ ngữ là danh từ, viết dấu gạch ngang: Ма́ма — врач."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Кто вы по профе́ссии? — Я юри́ст.",
+              "vi": "Anh chị làm nghề gì? — Tôi là luật sư."
+            },
+            {
+              "ru": "Моя́ ма́ма — врач.",
+              "vi": "Mẹ tôi là bác sĩ."
+            },
+            {
+              "ru": "Она́ о́чень хоро́ший программи́ст.",
+              "vi": "Cô ấy là một lập trình viên rất giỏi."
+            },
+            {
+              "ru": "Мой брат — актёр, а сестра́ — актри́са.",
+              "vi": "Anh tôi là diễn viên, còn chị tôi cũng là diễn viên."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «bác sĩ», «diễn viên» dùng cho cả nam lẫn nữ. Tiếng Nga có từ chỉ một dạng (врач), có từ có cặp riêng cho nữ (актри́са); phải học thuộc theo từng từ.",
+        "Tiếng Việt nói «tôi là bác sĩ»; tiếng Nga bỏ «là»: Я врач. Đừng dịch «là» thành есть."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "дава́ть, плати́ть và помога́ть + cách 3",
+      "id": "a1-23.g.davat-pomogat",
+      "summary": "дава́ть mất -ва- ở thì hiện tại (như встава́ть, сдава́ть). плати́ть đổi т → ч ở ngôi я. помога́ть đi với cách 3 (giúp ai): помога́ю ма́ме, помога́ю тебе́.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chia ở thì hiện tại",
+          "head": ["", "дава́ть", "плати́ть", "помога́ть"],
+          "rows": [
+            ["я", "даю́", "плачу́", "помога́ю"],
+            ["ты", "даёшь", "пла́тишь", "помога́ешь"],
+            ["он, она́", "даёт", "пла́тит", "помога́ет"],
+            ["мы", "даём", "пла́тим", "помога́ем"],
+            ["вы", "даёте", "пла́тите", "помога́ете"],
+            ["они́", "даю́т", "пла́тят", "помога́ют"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Giúp ai: cách 3",
+          "text": "Đại từ cách 3 đã gặp ở A1-15: мне, тебе́, ему́, ей, нам, вам, им. Я помога́ю ей. Danh từ cách 3 (ма́ме, бра́ту) sẽ học kỹ ở A2; bây giờ hãy nhớ vài cụm hay dùng."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Кто вам помога́ет? — Мои́ колле́ги.",
+              "vi": "Ai giúp anh chị? — Các đồng nghiệp của tôi."
+            },
+            {
+              "ru": "Я даю́ тебе́ мой уче́бник.",
+              "vi": "Mình đưa cậu sách giáo khoa của mình."
+            },
+            {
+              "ru": "Сего́дня я плачу́!",
+              "vi": "Hôm nay để tôi trả tiền!"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «giúp mẹ», «giúp tôi» không đổi từ. Tiếng Nga: помога́ть + cách 3: помога́ю ма́ме, помога́ю тебе́. Không dùng cách 4."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "е sau phụ âm cứng trong từ mượn: ме́неджер, бизнесме́н",
+    "id": "a1-23.pr.loan-e",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Thường thì phụ âm trước е đọc mềm: нет [nʲet], де́ти. Nhưng trong nhiều từ mượn, phụ âm trước е vẫn cứng và е đọc như [э]: ме́неджер [ˈmɛnɨdʐɨr], бизнесме́н [bʲɪznɨsˈmɛn], кафе́ [kɐˈfɛ], компью́тер [kɐmˈpʲjutɛr]."
+      },
+      {
+        "kind": "table",
+        "caption": "Phụ âm trước е",
+        "head": ["Mềm (từ thuần Nga)", "Cứng (từ mượn)"],
+        "rows": [
+          ["нет", "ме́неджер"],
+          ["де́ти", "кафе́"],
+          ["лес", "бизнесме́н"],
+          ["тепло́", "компью́тер"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Học theo từng từ",
+        "text": "Không có quy tắc chắc chắn để biết từ nào đọc cứng: hãy nghe audio và nhớ từng từ. Đọc mềm ở những từ này hiếm khi làm người nghe hiểu nhầm, nên đừng quá lo."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "ме́неджер",
+        "vi": "nhân viên kinh doanh"
+      },
+      {
+        "ru": "бизнесме́н",
+        "vi": "doanh nhân"
+      },
+      {
+        "ru": "Мой брат — ме́неджер.",
+        "vi": "Anh tôi là nhân viên kinh doanh."
+      },
+      {
+        "ru": "В кафе́ сиди́т бизнесме́н.",
+        "vi": "Trong quán cà phê có một doanh nhân đang ngồi."
+      }
+    ],
+    "exercises": ["a1-23.p11", "a1-23.p12", "a1-23.p13"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-23.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ме́неджер",
+          "right": "nhân viên kinh doanh"
+        },
+        {
+          "left": "води́тель",
+          "right": "tài xế"
+        },
+        {
+          "left": "по́вар",
+          "right": "đầu bếp"
+        },
+        {
+          "left": "программи́ст",
+          "right": "lập trình viên"
+        },
+        {
+          "left": "юри́ст",
+          "right": "luật sư"
+        },
+        {
+          "left": "бухга́лтер",
+          "right": "kế toán"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "фи́рма",
+          "right": "hãng, công ty"
+        },
+        {
+          "left": "о́фис",
+          "right": "văn phòng"
+        },
+        {
+          "left": "зарпла́та",
+          "right": "lương"
+        },
+        {
+          "left": "колле́га",
+          "right": "đồng nghiệp"
+        },
+        {
+          "left": "медсестра́",
+          "right": "y tá"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p03",
+      "type": "mcq",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "grammarPoint": "a1-23.g.profession",
+      "difficulty": 2,
+      "prompt": "Моя́ сестра́ рабо́тает в теа́тре. Она́ …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "актри́са",
+          "correct": true,
+          "explain": "Nữ diễn viên: актри́са."
+        },
+        {
+          "text": "актёр",
+          "correct": false,
+          "explain": "актёр là nam; với nữ có từ riêng: актри́са."
+        },
+        {
+          "text": "по́вар",
+          "correct": false,
+          "explain": "Đầu bếp làm ở nhà hàng, không phải nhà hát."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p04",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-23.g.profession",
+      "difficulty": 2,
+      "prompt": "Кто вы по профе́ссии? — …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я врач.",
+          "correct": true,
+          "explain": "Không cần «là»: Я врач."
+        },
+        {
+          "text": "Я есть врач.",
+          "correct": false,
+          "explain": "Ở thì hiện tại không dùng есть với nghĩa «là»."
+        },
+        {
+          "text": "Я по профе́ссии.",
+          "correct": false,
+          "explain": "Câu thiếu tên nghề."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-23.g.profession",
+      "difficulty": 2,
+      "text": "Ма́ма — [[0]] врач.",
+      "translation": "Mẹ là một bác sĩ giỏi.",
+      "gaps": [
+        {
+          "answers": ["хоро́ший"],
+          "options": ["хоро́ший", "хоро́шая", "хоро́шее"],
+          "traps": [
+            {
+              "answer": "хоро́шая",
+              "explain": "Tính từ hoà hợp với danh từ врач (giống đực): хоро́ший врач, dù người đó là nữ."
+            },
+            {
+              "answer": "хоро́шее",
+              "explain": "хоро́шее là giống trung."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p06",
+      "type": "mcq",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-23.g.profession",
+      "difficulty": 1,
+      "prompt": "Он актёр, а она́ …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "актри́са",
+          "correct": true,
+          "explain": "Cặp nam — nữ: актёр — актри́са."
+        },
+        {
+          "text": "актёр",
+          "correct": false,
+          "explain": "Với nữ diễn viên tiếng Nga có từ riêng: актри́са."
+        },
+        {
+          "text": "медсестра́",
+          "correct": false,
+          "explain": "Không cùng nghề."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-23.g.davat-pomogat",
+      "difficulty": 3,
+      "text": "Преподава́тель [[0]] нам зада́ние, а мы [[1]] ему́ тетра́ди.",
+      "translation": "Giảng viên giao bài cho chúng tôi, còn chúng tôi nộp vở cho thầy.",
+      "gaps": [
+        {
+          "base": "дава́ть",
+          "form": "он",
+          "answers": ["даёт"],
+          "traps": [
+            {
+              "answer": "дава́ет",
+              "explain": "Ở thì hiện tại mất -ва-: даёт."
+            }
+          ]
+        },
+        {
+          "base": "дава́ть",
+          "form": "мы",
+          "answers": ["даём"],
+          "traps": [
+            {
+              "answer": "дава́ем",
+              "explain": "Ở thì hiện tại mất -ва-: даём."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p08",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-23.g.davat-pomogat",
+      "difficulty": 3,
+      "text": "Сего́дня я [[0]], а за́втра ты [[1]].",
+      "translation": "Hôm nay mình trả tiền, còn mai cậu trả.",
+      "gaps": [
+        {
+          "base": "плати́ть",
+          "form": "я",
+          "answers": ["плачу́"],
+          "traps": [
+            {
+              "answer": "пла́тит",
+              "explain": "пла́тит là ngôi он; ngôi я: т → ч, плачу́."
+            }
+          ]
+        },
+        {
+          "base": "плати́ть",
+          "form": "ты",
+          "answers": ["пла́тишь"],
+          "traps": [
+            {
+              "answer": "пла́тят",
+              "explain": "пла́тят là ngôi они́; ngôi ты: пла́тишь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-23.g.davat-pomogat",
+      "difficulty": 2,
+      "text": "Я ча́сто помога́ю [[0]].",
+      "translation": "Tôi hay giúp mẹ.",
+      "gaps": [
+        {
+          "answers": ["ма́ме"],
+          "options": ["ма́ме", "ма́му", "ма́ма"],
+          "traps": [
+            {
+              "answer": "ма́му",
+              "explain": "помога́ть + cách 3: ма́ме, không dùng cách 4."
+            },
+            {
+              "answer": "ма́ма",
+              "explain": "Cần cách 3: ма́ме."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p10",
+      "type": "mcq",
+      "instruction": "Chọn đại từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-23.g.davat-pomogat",
+      "difficulty": 2,
+      "prompt": "Ты мне помога́ешь? — Да, я … помога́ю.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "тебе́",
+          "correct": true,
+          "explain": "помога́ть + cách 3: тебе́."
+        },
+        {
+          "text": "тебя́",
+          "correct": false,
+          "explain": "тебя́ là cách 4 (hoặc 2); помога́ть cần cách 3."
+        },
+        {
+          "text": "ты",
+          "correct": false,
+          "explain": "Cần cách 3: тебе́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p11",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "медсестра́ nhấn âm cuối; бухга́лтер nhấn ở -га-.",
+      "words": ["профе́ссия", "води́тель", "программи́ст", "бухга́лтер", "медсестра́", "зарпла́та"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p12",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Моя́ сестра́ — ме́неджер."
+      },
+      "prompt": "Trong ме́неджер, м và н trước е đọc thế nào?",
+      "options": [
+        {
+          "text": "Cứng, như [мэ], [нэ]",
+          "correct": true,
+          "explain": "ме́неджер là từ mượn: phụ âm trước е đọc cứng."
+        },
+        {
+          "text": "Mềm, như trong нет",
+          "correct": false,
+          "explain": "Trong nhiều từ mượn, phụ âm trước е vẫn cứng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p13",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong бухга́лтер, cụm -хг- đọc là:",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[г]",
+          "correct": true,
+          "explain": "х bị đồng hoá và biến mất: [буга́лтир]."
+        },
+        {
+          "text": "[хг]",
+          "correct": false,
+          "explain": "Không đọc cả hai âm."
+        },
+        {
+          "text": "[к]",
+          "correct": false,
+          "explain": "Không vô thanh hoá thành [к]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mẹ tôi là y tá.",
+      "answers": ["Моя́ ма́ма — медсестра́.", "Моя́ ма́ма медсестра́.", "Ма́ма — медсестра́."],
+      "traps": [
+        {
+          "answer": "Мой ма́ма — медсестра́.",
+          "explain": "ма́ма giống cái → моя́."
+        },
+        {
+          "answer": "Моя́ ма́ма есть медсестра́.",
+          "explain": "Không dùng есть với nghĩa «là»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hôm nay tôi bận.",
+      "answers": ["Сего́дня я за́нят.", "Сего́дня я занята́.", "Я сего́дня за́нят.", "Я сего́дня занята́."],
+      "traps": [
+        {
+          "answer": "Сего́дня я за́нятый.",
+          "explain": "«Đang bận» dùng dạng ngắn: за́нят (nam), занята́ (nữ)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "врач là danh từ giống đực, tính từ đi kèm cũng giống đực: хоро́ший врач.",
+      "sentence": "Моя́ сестра́ — хоро́шая врач.",
+      "errorIndex": 3,
+      "corrections": ["хоро́ший"],
+      "translation": "Chị tôi là một bác sĩ giỏi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "помога́ть + cách 3: ма́ме.",
+      "sentence": "Я помога́ю ма́му.",
+      "errorIndex": 2,
+      "corrections": ["ма́ме"],
+      "translation": "Tôi giúp mẹ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p18",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Мой брат рабо́тает в большо́й компа́нии.",
+      "alternatives": [],
+      "translation": "Anh tôi làm ở một công ty lớn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Кто вы по профе́ссии?",
+      "alternatives": [],
+      "translation": "Anh chị làm nghề gì?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p20",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то моя́ подру́га О́льга. Она́ юри́ст и рабо́тает в фи́рме в це́нтре Москвы́. Её о́фис на деся́том этаже́. У неё мно́го рабо́ты, она́ всегда́ занята́. Но она́ лю́бит рабо́ту: у неё хоро́шие колле́ги. Ве́чером О́льга помога́ет ма́ме.",
+      "translation": "Đây là Olga, bạn tôi. Cô ấy là luật sư, làm ở một hãng ở trung tâm Moskva. Văn phòng của cô ấy ở tầng mười. Cô ấy có nhiều việc, lúc nào cũng bận. Nhưng cô ấy yêu công việc: đồng nghiệp của cô ấy tốt. Buổi tối Olga giúp mẹ.",
+      "statements": [
+        {
+          "text": "Olga là luật sư.",
+          "answer": "true",
+          "explain": "Она́ юри́ст."
+        },
+        {
+          "text": "Văn phòng của Olga ở tầng năm.",
+          "answer": "false",
+          "explain": "на деся́том этаже́: tầng mười."
+        },
+        {
+          "text": "Olga được lương cao.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về lương."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p21",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Где вы рабо́таете?", "В больни́це.", "Вы врач?", "Нет, я медсестра́."],
+      "translation": [
+        "Anh chị làm việc ở đâu?",
+        "Ở bệnh viện.",
+        "Chị là bác sĩ à?",
+        "Không, tôi là y tá."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p22",
+      "type": "mcq",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "… гото́вит в рестора́не.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "По́вар",
+          "correct": true,
+          "explain": "Đầu bếp nấu ăn ở nhà hàng."
+        },
+        {
+          "text": "Води́тель",
+          "correct": false,
+          "explain": "Tài xế lái xe."
+        },
+        {
+          "text": "Бухга́лтер",
+          "correct": false,
+          "explain": "Kế toán làm sổ sách."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-23.p23",
+      "type": "mcq",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Ка́ждый ме́сяц я получа́ю …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "зарпла́ту",
+          "correct": true,
+          "explain": "Tân ngữ giống cái: -а → -у, зарпла́ту."
+        },
+        {
+          "text": "зарпла́та",
+          "correct": false,
+          "explain": "Sau получа́ю cần cách 4: зарпла́ту."
+        },
+        {
+          "text": "о́фис",
+          "correct": false,
+          "explain": "Không ai nhận văn phòng hằng tháng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: nghề của Anna",
+    "intro": "Anna kể về công việc của mình.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т А́нна. Я води́тель тролле́йбуса. Я рабо́таю пять дней в неде́лю и встаю́ в пять часо́в. Рабо́та тру́дная, но зарпла́та хоро́шая. Мои́ колле́ги — весёлые лю́ди. В выходны́е я отдыха́ю и помога́ю ма́ме.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Tên tôi là Anna. Tôi lái xe buýt điện. Tôi làm năm ngày một tuần và dậy lúc năm giờ sáng. Công việc vất vả nhưng lương khá. Đồng nghiệp của tôi là những người vui tính. Cuối tuần tôi nghỉ ngơi và giúp mẹ.",
+    "exercises": [
+      {
+        "id": "a1-23.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. Я води́тель тролле́йбуса. Я рабо́таю пять дней в неде́лю и встаю́ в пять часо́в. Рабо́та тру́дная, но зарпла́та хоро́шая. Мои́ колле́ги — весёлые лю́ди. В выходны́е я отдыха́ю и помога́ю ма́ме."
+        },
+        "prompt": "Anna làm nghề gì?",
+        "options": [
+          {
+            "text": "Lái xe buýt điện",
+            "correct": true,
+            "explain": "води́тель тролле́йбуса."
+          },
+          {
+            "text": "Y tá",
+            "correct": false,
+            "explain": "Không có медсестра́."
+          },
+          {
+            "text": "Đầu bếp",
+            "correct": false,
+            "explain": "Không có по́вар."
+          },
+          {
+            "text": "Kế toán",
+            "correct": false,
+            "explain": "Không có бухга́лтер."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. Я води́тель тролле́йбуса. Я рабо́таю пять дней в неде́лю и встаю́ в пять часо́в. Рабо́та тру́дная, но зарпла́та хоро́шая. Мои́ колле́ги — весёлые лю́ди. В выходны́е я отдыха́ю и помога́ю ма́ме."
+        },
+        "prompt": "Anna dậy lúc mấy giờ?",
+        "options": [
+          {
+            "text": "Năm giờ",
+            "correct": true,
+            "explain": "встаю́ в пять часо́в."
+          },
+          {
+            "text": "Sáu giờ",
+            "correct": false,
+            "explain": "Hãy nghe lại: пять = năm."
+          },
+          {
+            "text": "Bảy giờ",
+            "correct": false,
+            "explain": "Không phải bảy giờ."
+          },
+          {
+            "text": "Chín giờ",
+            "correct": false,
+            "explain": "Không phải chín giờ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Hai tính từ đều giống cái: тру́дная, хоро́шая.",
+        "audio": {
+          "ru": "Рабо́та тру́дная, но зарпла́та хоро́шая."
+        },
+        "answers": ["Рабо́та тру́дная, но зарпла́та хоро́шая."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: nghề nghiệp",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý phụ âm cứng trước е trong từ mượn.",
+    "lines": [
+      {
+        "ru": "Кто вы по профе́ссии?",
+        "vi": "Anh chị làm nghề gì?"
+      },
+      {
+        "ru": "Я ме́неджер.",
+        "vi": "Tôi là nhân viên kinh doanh."
+      },
+      {
+        "ru": "Где вы рабо́таете?",
+        "vi": "Anh chị làm việc ở đâu?"
+      },
+      {
+        "ru": "Я рабо́таю в компа́нии.",
+        "vi": "Tôi làm ở một công ty."
+      },
+      {
+        "ru": "Мой брат — программи́ст.",
+        "vi": "Anh tôi là lập trình viên."
+      },
+      {
+        "ru": "Извини́те, я сейча́с занята́.",
+        "vi": "Xin lỗi, bây giờ tôi đang bận."
+      }
+    ],
+    "tasks": [
+      "Giới thiệu nghề của bạn (hoặc nghề mơ ước) trong 4–5 câu: là gì, làm ở đâu, làm việc gì, có bận không.",
+      "Làm việc theo cặp: hỏi nhau về nghề của người trong gia đình (Кто твоя́ ма́ма по профе́ссии?).",
+      "Ghi âm «ме́неджер, бизнесме́н, кафе́»; nghe lại: phụ âm trước е đã đọc cứng chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: nghề của người trong gia đình",
+    "exercises": [
+      {
+        "id": "a1-23.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu về nghề nghiệp của người trong gia đình bạn: ai làm nghề gì, làm ở đâu, có bận không.",
+        "sample": "Мой па́па — инжене́р, он рабо́тает на заво́де. Моя́ ма́ма — бухга́лтер в фи́рме. Она́ всегда́ занята́. Мой брат — программи́ст, он рабо́тает в о́фисе в це́нтре. Моя́ сестра́ — медсестра́. Она́ помога́ет врача́м в больни́це. А я студе́нтка. Я хочу́ рабо́тать в большо́й компа́нии.",
+        "sampleTranslation": "Bố tôi là kỹ sư, làm ở nhà máy. Mẹ tôi là kế toán ở một hãng. Mẹ lúc nào cũng bận. Anh tôi là lập trình viên, làm ở một văn phòng ở trung tâm. Chị tôi là y tá. Chị giúp các bác sĩ ở bệnh viện. Còn tôi là sinh viên. Tôi muốn làm việc ở một công ty lớn.",
+        "criteria": [
+          "Nói nghề không cần «là»: Ма́ма — бухга́лтер.",
+          "Đúng giống: врач, бухга́лтер dùng cho cả nữ; актри́са, медсестра́ cho nữ.",
+          "рабо́тать в / на + cách 6: в фи́рме, на заво́де.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 25,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi giúp đồng nghiệp.",
+        "answers": ["Я помога́ю колле́ге.", "Я помога́ю колле́гам."],
+        "traps": [
+          {
+            "answer": "Я помога́ю колле́гу.",
+            "explain": "помога́ть + cách 3: колле́ге (một người), колле́гам (nhiều người)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi làm ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tuần làm việc ở Nga thường là năm ngày, tám tiếng mỗi ngày; luật lao động giới hạn thời gian làm việc bình thường ở 40 giờ một tuần. Nhiều văn phòng làm từ 9 đến 18 giờ, nghỉ trưa một tiếng."
+      },
+      {
+        "kind": "p",
+        "text": "Ở chỗ làm, người ta gọi cấp trên và đồng nghiệp lớn tuổi bằng tên và phụ danh, xưng вы. Với đồng nghiệp trạc tuổi, sau một thời gian có thể gọi tên và xưng ты; thường người lớn tuổi hơn hoặc cấp trên đề nghị trước."
+      },
+      {
+        "kind": "p",
+        "text": "Ngày 1 tháng 5 là ngày lễ Mùa xuân và Lao động, cả nước được nghỉ."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng hỏi lương",
+        "text": "Người Việt hay hỏi «lương tháng bao nhiêu?» khi mới quen. Ở Nga câu hỏi này bị coi là tò mò, thiếu tế nhị; chỉ nên hỏi người thật thân."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["hỏi nghề", "Кто вы по профе́ссии?", "— Я юри́ст."],
+        ["nói nghề", "không có «là»; danh từ — danh từ", "Ма́ма — врач."],
+        ["nghề của nữ", "врач, дире́ктор (một dạng); актри́са, медсестра́", "Она́ хоро́ший врач."],
+        ["giúp ai", "помога́ть + cách 3", "Я помога́ю ма́ме."],
+        ["chia đặc biệt", "даю́, даёшь; плачу́, пла́тишь", "Сего́дня я плачу́."],
+        ["đang bận", "за́нят / занята́ / за́няты", "Я сейча́с занята́."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-23.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Кто вы по …?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "профе́ссии",
+            "correct": true,
+            "explain": "Кто вы по профе́ссии?"
+          },
+          {
+            "text": "профе́ссия",
+            "correct": false,
+            "explain": "Sau по cần cách 3: профе́ссии."
+          },
+          {
+            "text": "рабо́те",
+            "correct": false,
+            "explain": "Câu hỏi cố định: по профе́ссии."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Она́ … врач.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "хоро́ший",
+            "correct": true,
+            "explain": "врач giống đực → хоро́ший."
+          },
+          {
+            "text": "хоро́шая",
+            "correct": false,
+            "explain": "Tính từ hoà hợp với врач (giống đực)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Я ча́сто помога́ю …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ма́ме",
+            "correct": true,
+            "explain": "помога́ть + cách 3."
+          },
+          {
+            "text": "ма́му",
+            "correct": false,
+            "explain": "Đó là cách 4."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Сего́дня я …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "плачу́",
+            "correct": true,
+            "explain": "плати́ть: т → ч ở ngôi я."
+          },
+          {
+            "text": "пла́тишь",
+            "correct": false,
+            "explain": "Đó là ngôi ты."
+          },
+          {
+            "text": "пла́тит",
+            "correct": false,
+            "explain": "Đó là ngôi он."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "по́вар",
+            "right": "đầu bếp"
+          },
+          {
+            "left": "води́тель",
+            "right": "tài xế"
+          },
+          {
+            "left": "медсестра́",
+            "right": "y tá"
+          },
+          {
+            "left": "зарпла́та",
+            "right": "lương"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Мой муж — программи́ст."
+        },
+        "prompt": "Chồng người nói làm nghề gì?",
+        "options": [
+          {
+            "text": "Lập trình viên",
+            "correct": true,
+            "explain": "программи́ст."
+          },
+          {
+            "text": "Đầu bếp",
+            "correct": false,
+            "explain": "Không có по́вар."
+          },
+          {
+            "text": "Tài xế",
+            "correct": false,
+            "explain": "Không có води́тель."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bố tôi là tài xế.",
+        "answers": ["Мой па́па — води́тель.", "Мой па́па води́тель.", "Па́па — води́тель."],
+        "traps": [
+          {
+            "answer": "Мой па́па есть води́тель.",
+            "explain": "Không dùng есть với nghĩa «là»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["актёр", "о́фис", "колле́га"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Ở thì hiện tại mất -ва-: даёт.",
+        "sentence": "Преподава́тель дава́ет нам зада́ние.",
+        "errorIndex": 1,
+        "corrections": ["даёт"],
+        "translation": "Giảng viên giao bài cho chúng tôi.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-23.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Извини́, я сейча́с [[0]].",
+        "translation": "Xin lỗi, bây giờ mình (nữ) đang bận.",
+        "gaps": [
+          {
+            "base": "за́нятый",
+            "form": "dạng ngắn, giống cái",
+            "answers": ["занята́"],
+            "traps": [
+              {
+                "answer": "за́нятая",
+                "explain": "«Đang bận» dùng dạng ngắn: занята́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
