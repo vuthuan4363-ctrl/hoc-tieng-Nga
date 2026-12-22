@@ -13,9 +13,10 @@ test('học viên mới: mục đích → tự đánh giá → test xếp lớp 
   await page.getByLabel(/Tôi đã học một ít/).check();
   await page.getByRole('button', { name: 'Tiếp tục' }).click();
   await page.getByRole('button', { name: 'Làm bài test' }).click();
-  await expect(page).toHaveURL(/#\/placement$/);
-  await page.getByRole('button', { name: 'Bắt đầu test' }).click();
+  // Bước 3 đã giới thiệu bài test: vào thẳng câu đầu tiên, không có màn giới thiệu thứ hai.
+  await expect(page).toHaveURL(/#\/placement\?start=1$/);
   await expect(page.getByText(/^Câu 1 ·/)).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Bắt đầu test' })).toHaveCount(0);
   await expectNoSeriousA11y(page, 'placement-question');
   // Trả lời đến khi bài tự dừng (tối đa 30 câu).
   for (let i = 0; i < 31; i++) {

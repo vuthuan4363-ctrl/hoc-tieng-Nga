@@ -1,11 +1,12 @@
 /**
  * Đăng ký service worker và hiện hai loại thông báo (người dùng tự quyết, không tự tải lại giữa bài):
  * - Thanh «Đã có phiên bản mới — Tải lại» nằm ngay dưới thanh trên (dính theo khi cuộn): `UpdateBar`.
- * - Toast «Ứng dụng đã sẵn sàng dùng offline» nằm phía trên thanh điều hướng đáy, không che nó: `PwaToast`.
- * Vị trí toast dựa trên chiều cao THẬT của thanh đáy (đo bằng ResizeObserver → `--bottom-nav-real`),
- * nên vẫn đúng khi phóng chữ 200% hoặc có vùng an toàn của màn hình tai thỏ.
+ * - Ghi chú «Ứng dụng đã sẵn sàng dùng offline» chỉ hiện MỘT lần duy nhất (lần cài đầu), dạng thanh
+ *   mỏng trong thanh trên — nằm trong luồng trang nên không che nội dung — tự ẩn sau 10 giây
+ *   hoặc khi bấm Đóng: `OfflineReadyBar`. Cờ «đã báo» lưu trong localStorage (không phải dữ liệu cá nhân).
+ * `useBottomNavHeight` ghi chiều cao thật của thanh đáy vào `--bottom-nav-real` cho phần đệm cuối trang.
  */
-import { RefreshCw, X } from 'lucide-preact';
+import { CloudCheck, RefreshCw, X } from 'lucide-preact';
 import type { RefObject } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import { Button } from '../components/ui';
@@ -84,23 +85,54 @@ export function UpdateBar() {
   );
 }
 
-/** Toast «sẵn sàng offline», nằm trên thanh điều hướng đáy. */
-export function PwaToast() {
+const OFFLINE_SHOWN = 'htn-offline-ready-shown';
+const OFFLINE_SECONDS = 10;
+
+function offlineShown(): boolean {
+  try {
+    return localStorage.getItem(OFFLINE_SHOWN) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function markOfflineShown() {
+  try {
+    localStorage.setItem(OFFLINE_SHOWN, '1');
+  } catch {
+    /* Trình duyệt chặn localStorage: chỉ báo trong phiên này. */
+  }
+}
+
+/** Ghi chú «sẵn sàng offline»: chỉ một lần duy nhất, nằm trong thanh trên, tự ẩn. */
+export function OfflineReadyBar() {
   const { offlineReady, needRefresh } = usePwa();
-  if (!offlineReady || needRefresh) return null;
+  // Quyết định một lần khi sự kiện đến: đã từng báo thì thôi.
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    if (!offlineReady || needRefresh || offlineShown()) return;
+    markOfflineShown();
+    setShow(true);
+    const tm = setTimeout(() => setShow(false), OFFLINE_SECONDS * 1000);
+    return () => clearTimeout(tm);
+  }, [offlineReady, needRefresh]);
+  if (!show) return null;
   return (
-    <div class={s.toast} role="status">
-      <span>Ứng dụng đã sẵn sàng dùng offline.</span>
-      <Button variant="ghost" small onClick={() => set({ offlineReady: false })}>
-        Đóng
-      </Button>
+    <div class={s.updateBar} role="status">
+      <div class={s.updateIn}>
+        <CloudCheck size={18} aria-hidden="true" />
+        <span>Ứng dụng đã sẵn sàng dùng offline.</span>
+        <Button variant="ghost" small onClick={() => setShow(false)}>
+          Đóng
+        </Button>
+      </div>
     </div>
   );
 }
 
 /**
  * Ghi chiều cao thật của thanh điều hướng đáy vào biến CSS `--bottom-nav-real` (0 khi thanh bị ẩn
- * ở màn hình rộng) để toast và phần đệm cuối trang luôn nằm phía trên nó.
+ * ở màn hình rộng) để phần đệm cuối trang luôn nằm phía trên nó.
  */
 export function useBottomNavHeight(ref: RefObject<HTMLElement>) {
   useEffect(() => {

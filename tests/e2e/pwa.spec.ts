@@ -62,35 +62,30 @@ async function controlled(page: Page) {
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
 }
 
-/** Toast không được chồng lên thanh điều hướng đáy (nếu thanh đó đang hiện). */
-async function expectToastAboveNav(page: Page) {
-  const toast = page.getByRole('status').filter({ hasText: 'sẵn sàng dùng offline' });
-  await expect(toast).toBeVisible();
-  const t = (await toast.boundingBox())!;
-  const nav = page.locator('nav[aria-label]').last();
-  if (await nav.isVisible()) {
-    const n = (await nav.boundingBox())!;
-    expect(t.y + t.height).toBeLessThanOrEqual(n.y - 4);
-    // Cả thanh đáy vẫn bấm được.
-    await expect(nav.getByRole('link', { name: 'Từ điển' })).toBeVisible();
-  } else {
-    const vh = page.viewportSize()!.height;
-    expect(t.y + t.height).toBeLessThanOrEqual(vh);
-  }
-}
-
-test('toast «sẵn sàng offline» nằm trên thanh điều hướng đáy, kể cả khi chữ 200%', async ({
+test('ghi chú «sẵn sàng offline» chỉ hiện một lần, nằm trong thanh trên, không che nội dung', async ({
   page,
 }) => {
   await page.goto('./#/');
-  await expectToastAboveNav(page);
-  // Phóng chữ 200% (Cài đặt → cỡ chữ) làm thanh đáy cao lên: toast phải dời lên theo.
-  await page.evaluate(() => document.documentElement.style.setProperty('--font-scale', '2'));
-  await page.evaluate(() => (document.documentElement.style.fontSize = '200%'));
-  await page.waitForTimeout(200);
-  await expectToastAboveNav(page);
-  await expectNoSeriousA11y(page, 'pwa-toast');
-  await page.getByRole('button', { name: 'Đóng' }).click();
+  const note = page.getByRole('status').filter({ hasText: 'sẵn sàng dùng offline' });
+  await expect(note).toBeVisible({ timeout: 30_000 });
+  // Nằm trong thanh trên (trong luồng trang): nội dung chính bắt đầu bên dưới nó.
+  await expect(page.locator('header').getByText('sẵn sàng dùng offline')).toBeVisible();
+  const n = (await note.boundingBox())!;
+  const main = (await page.locator('main').boundingBox())!;
+  expect(n.y + n.height).toBeLessThanOrEqual(main.y + 1);
+  await expectNoSeriousA11y(page, 'pwa-offline-ready');
+  await note.getByRole('button', { name: 'Đóng' }).click();
+  await expect(note).toHaveCount(0);
+  // Cài lại service worker từ đầu (sự kiện «sẵn sàng offline» đến lần nữa): không báo lại.
+  await page.evaluate(async () => {
+    for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+    for (const k of await caches.keys()) await caches.delete(k);
+  });
+  await page.reload();
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await page.waitForTimeout(1500);
   await expect(page.getByText('sẵn sàng dùng offline')).toHaveCount(0);
 });
 

@@ -10,10 +10,13 @@
  *  6. bảng dạng từ trong từ điển khớp với pymorphy3;
  *  7. mọi văn bản cần audio đều đã có file audio; văn bản TTS có đủ trọng âm và ё;
  *     bản thu người thật (public/audio/human) khớp tên với một đoạn đang dùng;
- *  8. trạng thái duyệt (reviewed/reviewer) nhất quán.
+ *  8. trạng thái duyệt (reviewed/reviewer) nhất quán;
+ *  9. thư viện đọc: Unit mở truyện hợp lệ, truyện không dùng từ chưa học, nguồn hết bản quyền có trong CREDITS.md.
  *
  * Thoát với mã 1 nếu có lỗi. `--strict` coi cảnh báo là lỗi.
  */
+import { englishIn } from '../src/lib/lang-check';
+import { englishWords } from './lib/english';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import {
@@ -22,6 +25,7 @@ import {
   PLACEMENT_MIN_PER_LEVEL,
   PLACEMENT_MIN_PER_SKILL,
   PLACEMENT_SKILLS,
+  STORY_QUESTION_TYPES,
   type Exercise,
   type Level,
 } from '../content/schema';
@@ -41,6 +45,7 @@ import {
   dictionaryItems,
   loadContent,
   examExercises,
+  storyExercises,
   unitExercises,
   walkStrings,
   type Issue,
@@ -149,6 +154,51 @@ for (const { file, data: e } of c.exams) {
   });
 }
 
+/* ---------- 2c. thư viện đọc ---------- */
+// Mỗi Unit trong cùng cấp có minh hoạ riêng.
+{
+  const seenArt = new Map<string, string>();
+  for (const { file, data: u } of c.units) {
+    const k = `${u.level}:${u.art}`;
+    if (seenArt.has(k)) err(file, 'art', `minh hoạ «${u.art}» đã dùng cho ${seenArt.get(k)}`);
+    else seenArt.set(k, u.id);
+  }
+}
+const unitIndex = new Map(c.units.map((u, i) => [u.data.id, i]));
+const unitLevel = new Map(c.units.map((u) => [u.data.id, u.data.level]));
+for (const { file, data: st } of c.stories) {
+  claim(st.id, file, 'id');
+  const afterLevel = unitLevel.get(st.after);
+  if (!afterLevel) err(file, 'after', `Unit "${st.after}" không tồn tại`);
+  else if (LEVELS.indexOf(afterLevel) > LEVELS.indexOf(st.level))
+    err(file, 'after', `Unit mở truyện (${st.after}) ở cấp cao hơn truyện (${st.level})`);
+  for (const { ex, path } of storyExercises(st)) {
+    claim(ex.id, file, path);
+    if (!ex.id.startsWith(`${st.id}.`)) warn(file, path, `id câu hỏi nên bắt đầu bằng "${st.id}."`);
+    if (!(STORY_QUESTION_TYPES as readonly string[]).includes(ex.type))
+      err(file, path, `câu hỏi đọc hiểu chỉ dùng dạng ${STORY_QUESTION_TYPES.join(', ')}`);
+  }
+  if (st.source.kind === 'public-domain') {
+    const credits = existsSync(join(ROOT, 'CREDITS.md'))
+      ? readFileSync(join(ROOT, 'CREDITS.md'), 'utf8').normalize('NFC')
+      : '';
+    const plain = (x: string) =>
+      x
+        .normalize('NFD')
+        .replace(/\u0301/g, '')
+        .normalize('NFC');
+    if (!credits.includes(plain(st.source.work)))
+      err(file, 'source', `CREDITS.md chưa ghi tác phẩm «${plain(st.source.work)}»`);
+  }
+}
+for (const L of LEVELS) {
+  const orders = c.stories.filter((x) => x.data.level === L).map((x) => x.data.order);
+  orders.forEach((o, i) => {
+    if (o !== i + 1)
+      err(`content/library/${L}`, '', `thứ tự truyện không liên tục: ${orders.join(', ')}`);
+  });
+}
+
 // Thứ tự Unit trong một cấp phải liên tục 1, 2, 3…
 for (const L of LEVELS) {
   const orders = c.units.filter((u) => u.data.level === L).map((u) => u.data.order);
@@ -161,7 +211,14 @@ for (const L of LEVELS) {
 const reportedMissing = new Set<string>();
 /** Giới từ hai âm tiết luôn đọc lướt, không mang trọng âm riêng (обо мне́). */
 const UNSTRESSED_OK = new Set(['обо', 'ото', 'изо', 'подо', 'надо', 'передо', 'предо']);
-function checkRussian(obj: unknown, file: string, level: Level | null, base = '') {
+function checkRussian(
+  obj: unknown,
+  file: string,
+  level: Level | null,
+  base = '',
+  /** Từ được phép thiếu trong từ điển (đã có chú giải ngay trong bài). */
+  allow?: Set<string>,
+) {
   walkStrings(obj, (s, path, key) => {
     if (NON_TEXT_KEYS.has(key)) return;
     const where = base ? `${base}.${path}` : path;
@@ -192,6 +249,7 @@ function checkRussian(obj: unknown, file: string, level: Level | null, base = ''
       }
       const lvl = dict.lowestLevel(w, morph);
       if (lvl === null) {
+        if (allow?.has(k)) continue;
         const id = `${file}|${k}`;
         if (!reportedMissing.has(id)) {
           reportedMissing.add(id);
@@ -211,6 +269,47 @@ for (const u of c.units) checkRussian(u.data, u.file, u.data.level);
 for (const l of c.lexicons) checkRussian(l.data, l.file, l.data.level);
 for (const r of c.references) checkRussian(r.data, r.file, r.data.level);
 for (const e of c.exams) checkRussian(e.data, e.file, e.data.level);
+/** Khoá tra của mọi từ trong chú giải truyện. */
+const glossKeys = (g: { ru: string }[]) =>
+  new Set(g.flatMap((x) => tokenize(x.ru).flatMap((t) => (t.ru ? [lookupKey(t.text)] : []))));
+for (const st of c.stories)
+  checkRussian(st.data, st.file, st.data.level, '', glossKeys(st.data.glossary));
+// Truyện chỉ nên dùng từ đã học tới Unit mở truyện (từ trong mục từ điển bổ sung cùng cấp coi như đã biết).
+if (morph)
+  for (const { file, data: st } of c.stories) {
+    const limit = unitIndex.get(st.after);
+    if (limit === undefined) continue;
+    const gloss = glossKeys(st.glossary);
+    const seen = new Set<string>();
+    walkStrings({ paragraphs: st.paragraphs, questions: st.questions }, (s, path, key) => {
+      if (NON_TEXT_KEYS.has(key)) return;
+      for (const t of tokenize(s)) {
+        if (!t.ru || t.text.length === 1) continue;
+        const k = lookupKey(t.text);
+        if (seen.has(k) || gloss.has(k)) continue;
+        seen.add(k);
+        const hits = dict.resolve(k, morph);
+        if (!hits.length) continue;
+        const first = Math.min(
+          ...hits.map((h) =>
+            h.unit === null
+              ? LEVELS.indexOf(h.level) <= LEVELS.indexOf(st.level)
+                ? -1
+                : Infinity
+              : (unitIndex.get(h.unit) ?? Infinity),
+          ),
+        );
+        if (first > limit) {
+          const u = hits.find((h) => h.unit !== null)?.unit ?? 'cấp cao hơn';
+          warn(
+            file,
+            path,
+            `từ «${t.text}» học ở ${u}, sau Unit mở truyện (${st.after}); thêm vào glossary hoặc đổi từ`,
+          );
+        }
+      }
+    });
+  }
 if (c.demo) checkRussian(c.demo.data, c.demo.file, null);
 for (const L of c.levels) {
   checkRussian({ exam: L.exam, canDo: L.canDo }, 'content/config/levels.json', null, L.id);
@@ -223,6 +322,43 @@ for (const L of c.levels) {
     );
 }
 if (!c.levelHours) err('content/config/level-hours.json', '', 'thiếu hoặc sai cấu hình số giờ học');
+
+/* ---------- 4c. không lọt chữ tiếng Anh ra giao diện tiếng Việt ---------- */
+{
+  /** Khoá có giá trị là mã (enum), không hiện ra giao diện. */
+  const ENUM_KEYS = new Set([
+    'art',
+    'kind',
+    'tone',
+    'answer',
+    'gender',
+    'aspect',
+    'case',
+    'number',
+  ]);
+  const english = englishWords();
+  const files: { file: string; data: unknown }[] = [
+    ...c.units,
+    ...c.lexicons,
+    ...c.references,
+    ...c.placements,
+    ...c.exams,
+    ...c.stories,
+    ...(c.demo ? [c.demo] : []),
+    ...c.levels.map((L) => ({ file: 'content/config/levels.json', data: L })),
+  ];
+  for (const { file, data } of files)
+    walkStrings(data, (s, path, key) => {
+      if (NON_TEXT_KEYS.has(key) || ENUM_KEYS.has(key)) return;
+      const hits = englishIn(s.replace(/[\p{Script=Cyrillic}\u0301]+/gu, ' '), english);
+      if (hits.length)
+        err(
+          file,
+          path,
+          `chữ tiếng Anh trên giao diện tiếng Việt: ${hits.map((h) => `«${h}»`).join(', ')} — dịch sang tiếng Việt (hoặc thêm vào LATIN_ALLOW nếu là từ mượn, tên riêng)`,
+        );
+    });
+}
 
 /* ---------- 5. bài tập ---------- */
 function gapMarkers(text: string): number[] {
@@ -323,6 +459,8 @@ if (c.demo)
   c.demo.data.exercises.forEach((ex, i) => checkExercise(ex, c.demo!.file, `exercises[${i}]`));
 for (const e of c.exams)
   for (const { ex, path } of examExercises(e.data)) checkExercise(ex, e.file, path);
+for (const st of c.stories)
+  for (const { ex, path } of storyExercises(st.data)) checkExercise(ex, st.file, path);
 
 /* ---------- 6. bảng dạng từ ---------- */
 if (morph)
@@ -494,6 +632,7 @@ for (const l of c.lexicons) checkReview(l.data, l.file);
 for (const r of c.references) checkReview(r.data, r.file);
 for (const pf of c.placements) checkReview(pf.data, pf.file);
 for (const e of c.exams) checkReview(e.data, e.file);
+for (const st of c.stories) checkReview(st.data, st.file);
 if (c.demo) checkReview(c.demo.data, c.demo.file);
 
 /* ---------- Báo cáo ---------- */
@@ -504,7 +643,7 @@ for (const i of issues)
     `${i.level === 'error' ? '✗ LỖI' : '⚠ CẢNH BÁO'}  ${i.file}${i.path ? ` › ${i.path}` : ''}: ${i.message}`,
   );
 console.log(
-  `\nUnit: ${c.units.length} · mục từ điển: ${dict.items.length} · đoạn audio: ${audioItems.length} · ` +
+  `\nUnit: ${c.units.length} · truyện: ${c.stories.length} · mục từ điển: ${dict.items.length} · đoạn audio: ${audioItems.length} · ` +
     `đơn vị nội dung chờ duyệt: ${unreviewed}, đã duyệt: ${reviewedCount}`,
 );
 console.log(`Kết quả: ${errors.length} lỗi, ${warnings.length} cảnh báo.`);

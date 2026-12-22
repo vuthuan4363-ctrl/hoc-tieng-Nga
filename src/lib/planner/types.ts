@@ -54,6 +54,11 @@ export interface PlacementResult {
   overall: SkillEstimate;
   perSkill: Partial<Record<PlacementSkill, SkillEstimate>>;
   answers: PlacementAnswer[];
+  /**
+   * Cấp đo được cao hơn cấp cao nhất đang có nội dung: `overall.level` đã được hạ về cấp đó,
+   * còn `measured` giữ cấp đo được để giải thích cho người học. Không có = không bị hạ.
+   */
+  capped?: { measured: Level; maxContent: Level };
 }
 
 export interface LearnerProfile {

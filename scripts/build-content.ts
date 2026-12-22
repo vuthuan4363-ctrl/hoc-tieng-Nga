@@ -8,6 +8,7 @@
  *   data/<cấp>/dict.json         từ điển của cấp (kèm khoá tìm kiếm)
  *   data/<cấp>/morph.json        bảng tra dạng biến đổi → từ gốc (sinh từ pymorphy3)
  *   data/<cấp>/reference.json    bảng tra nhanh
+ *   data/<cấp>/lib-<id>.json     một truyện của thư viện đọc
  *   data/common/demo.json        thư viện dạng bài tập
  *   data/common/review-index.json  danh sách đơn vị nội dung cho trang duyệt
  *   data/common/audio-index.json   mọi đoạn audio theo Unit cho trang nghe duyệt (#/admin/audio)
@@ -39,6 +40,7 @@ import {
   dictionaryItems,
   loadContent,
   examExercises,
+  storyExercises,
   unitExercises,
   walkStrings,
 } from './lib/content';
@@ -85,6 +87,7 @@ for (const l of c.lexicons) tokensOf(l.data, levelTokens(l.data.level));
 for (const r of c.references) tokensOf(r.data, levelTokens(r.data.level));
 for (const pf of c.placements) tokensOf(pf.data, levelTokens(pf.data.level));
 for (const e of c.exams) tokensOf(e.data, levelTokens(e.data.level));
+for (const st of c.stories) tokensOf(st.data, levelTokens(st.data.level));
 if (c.demo) tokensOf(c.demo.data, levelTokens('a1'));
 
 // Mọi dạng đã gặp của từng mục từ điển (để tìm theo dạng biến đổi).
@@ -169,6 +172,8 @@ for (const info of c.levels) {
   if (ref) list.push(write(`${L}/reference.json`, ref.data));
   const exam = c.exams.find((e) => e.data.level === L);
   if (exam) list.push(write(`${L}/exam.json`, exam.data));
+  const stories = c.stories.filter((x) => x.data.level === L);
+  for (const st of stories) list.push(write(`${L}/${st.data.id}.json`, st.data));
 
   const audioDir = join(ROOT, 'public', 'audio', L);
   if (existsSync(audioDir))
@@ -183,6 +188,7 @@ for (const info of c.levels) {
   // Audio theo Unit và theo bài thi thử: app tải nền khi người học mở Unit đó.
   const groupOf = new Map<string, string>(units.map((u) => [u.file, u.data.id]));
   if (exam) groupOf.set(exam.file, `${L}-exam`);
+  for (const st of stories) groupOf.set(st.file, st.data.id);
   const manifest: LevelAudioManifest = {};
   for (const it of allAudioUses) {
     if (it.bucket !== L) continue;
@@ -219,8 +225,21 @@ for (const info of c.levels) {
       titleVi: u.data.titleVi,
       minutes: u.data.minutes,
       topics: u.data.topics,
+      art: u.data.art,
       vocabCount: u.data.vocab.length,
       exerciseCount: unitExercises(u.data).length,
+    })),
+    stories: stories.map(({ data: st }) => ({
+      id: st.id,
+      level: L,
+      order: st.order,
+      titleRu: st.titleRu,
+      titleVi: st.titleVi,
+      summary: st.summary,
+      after: st.after,
+      minutes: st.minutes,
+      words: st.paragraphs.reduce((n, x) => n + tokenize(x.ru).filter((t) => t.ru).length, 0),
+      source: st.source.kind,
     })),
   });
 }
@@ -310,6 +329,11 @@ for (const { file, data: e } of c.exams) {
   for (const { ex, path } of examExercises(e))
     R({ id: ex.id, file, path, kind: `Bài tập (${ex.type})`, title: ex.instruction }, ex);
 }
+for (const { file, data: st } of c.stories) {
+  R({ id: st.id, file, path: '', kind: 'Truyện đọc', title: `${st.titleRu} — ${st.titleVi}` }, st);
+  for (const { ex, path } of storyExercises(st))
+    R({ id: ex.id, file, path, kind: `Bài tập (${ex.type})`, title: ex.instruction }, ex);
+}
 if (c.demo)
   c.demo.data.exercises.forEach((ex, i) =>
     R(
@@ -339,6 +363,10 @@ const unitTitle = new Map(
   c.units.map((u) => [u.file, `${u.data.id.toUpperCase()} · ${u.data.titleRu}`]),
 );
 const unitId = new Map(c.units.map((u) => [u.file, u.data.id]));
+for (const st of c.stories) {
+  unitTitle.set(st.file, `Truyện ${st.data.level.toUpperCase()} · ${st.data.titleRu}`);
+  unitId.set(st.file, st.data.id);
+}
 for (const it of audioItems) {
   const [file, where = ''] = it.source.split('#');
   const id = unitId.get(file!) ?? file!.replace(/^content\//, '').replace(/\.json$/, '');
@@ -362,5 +390,5 @@ const hash = createHash('sha1')
 catalog.version = `${pkg.version}+${hash}`;
 write('catalog.json', catalog);
 console.log(
-  `public/data: ${c.units.length} Unit, ${dict.items.length} mục từ điển, ${review.length} đơn vị duyệt — phiên bản ${catalog.version}`,
+  `public/data: ${c.units.length} Unit, ${c.stories.length} truyện, ${dict.items.length} mục từ điển, ${review.length} đơn vị duyệt — phiên bản ${catalog.version}`,
 );

@@ -85,21 +85,22 @@ Bản thu người thật (`public/audio/human/`) được dùng thay cho giọn
 
 ## 6. Công cụ phát triển (không đóng gói)
 
-| Gói                                                             | Phiên bản | Giấy phép                           |
-| --------------------------------------------------------------- | --------- | ----------------------------------- |
-| vite                                                            | 8.4.4     | MIT                                 |
-| @preact/preset-vite                                             | 2.10.6    | MIT                                 |
-| vite-plugin-pwa                                                 | 2.0.0     | MIT                                 |
-| typescript                                                      | 6.0.3     | Apache-2.0                          |
-| zod (schema nội dung, chỉ lúc build)                            | 4.6.7     | MIT                                 |
-| tsx                                                             | 4.23.16   | MIT                                 |
-| vitest                                                          | 5.1.2     | MIT                                 |
-| fake-indexeddb                                                  | 6.2.9     | Apache-2.0                          |
-| happy-dom                                                       | 21.0.4    | MIT                                 |
-| @playwright/test                                                | 1.63.0    | Apache-2.0                          |
-| axe-core, @axe-core/playwright                                  | 4.14.1    | MPL-2.0                             |
-| lighthouse                                                      | 13.8.0    | Apache-2.0                          |
-| chrome-launcher                                                 | 1.2.3     | Apache-2.0                          |
-| eslint                                                          | 10.17.0   | MIT                                 |
-| prettier                                                        | 3.10.3    | MIT                                 |
-| ffmpeg (libmp3lame) — mã hoá mp3 lúc build, cài từ hệ điều hành | —         | LGPL/GPL (công cụ, không phân phối) |
+| Gói                                                                                                                                              | Phiên bản | Giấy phép                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | ----------------------------------------------------------------------------------------------------------- |
+| vite                                                                                                                                             | 8.4.4     | MIT                                                                                                         |
+| @preact/preset-vite                                                                                                                              | 2.10.6    | MIT                                                                                                         |
+| vite-plugin-pwa                                                                                                                                  | 2.0.0     | MIT                                                                                                         |
+| typescript                                                                                                                                       | 6.0.3     | Apache-2.0                                                                                                  |
+| zod (schema nội dung, chỉ lúc build)                                                                                                             | 4.6.7     | MIT                                                                                                         |
+| tsx                                                                                                                                              | 4.23.16   | MIT                                                                                                         |
+| vitest                                                                                                                                           | 5.1.2     | MIT                                                                                                         |
+| fake-indexeddb                                                                                                                                   | 6.2.9     | Apache-2.0                                                                                                  |
+| happy-dom                                                                                                                                        | 21.0.4    | MIT                                                                                                         |
+| @playwright/test                                                                                                                                 | 1.63.0    | Apache-2.0                                                                                                  |
+| axe-core, @axe-core/playwright                                                                                                                   | 4.14.1    | MPL-2.0                                                                                                     |
+| lighthouse                                                                                                                                       | 13.8.0    | Apache-2.0                                                                                                  |
+| chrome-launcher                                                                                                                                  | 1.2.3     | Apache-2.0                                                                                                  |
+| eslint                                                                                                                                           | 10.17.0   | MIT                                                                                                         |
+| prettier                                                                                                                                         | 3.10.3    | MIT                                                                                                         |
+| ffmpeg (libmp3lame) — mã hoá mp3 lúc build, cài từ hệ điều hành                                                                                  | —         | LGPL/GPL (công cụ, không phân phối)                                                                         |
+| wordlist-english (danh sách SCOWL mức 10–35 của Kevin Atkinson) — kiểm tra không lọt chữ tiếng Anh ra giao diện, chỉ dùng trong validate và test | 1.2.1     | Gói: MIT; danh sách SCOWL: giấy phép kiểu MIT/BSD của SCOWL (xem `node_modules/wordlist-english/Copyright`) |

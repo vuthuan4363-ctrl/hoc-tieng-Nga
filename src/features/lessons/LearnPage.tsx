@@ -101,10 +101,13 @@ export default function LearnPage() {
       {catalog.levels.map((L) => {
         const passed = L.units.filter((u) => statuses.get(u.id) === 'passed').length;
         return (
-          <Card key={L.id}>
+          <Card key={L.id} class={p.levelCard} data-level={L.id}>
             <section aria-labelledby={`lvl-${L.id}`} class="stack" style={{ gap: 'var(--sp-3)' }}>
               <div>
                 <h2 id={`lvl-${L.id}`} style={{ marginBottom: 'var(--sp-1)' }}>
+                  <span class={p.lvlPill} aria-hidden="true">
+                    {L.id.toUpperCase()}
+                  </span>{' '}
                   {L.title}
                 </h2>
                 <p class={p.sub}>

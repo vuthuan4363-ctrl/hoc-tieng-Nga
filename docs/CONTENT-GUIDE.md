@@ -38,6 +38,12 @@ content/
 
 - Dịch **tự nhiên**, không word-by-word. Khi cấu trúc khác xa, thêm `literal` (nghĩa đen).
 - Giải thích ngắn, có ví dụ, có mục «So với tiếng Việt» và lỗi người Việt hay mắc (`viNote`).
+- **Không để lọt chữ tiếng Anh** ra giao diện: nhãn chủ điểm (`topics`) và mọi chuỗi hiển thị viết bằng tiếng Việt
+  («bảng chữ cái», không phải «alphabet»). `validate:content` báo lỗi khi một từ có trong danh sách từ tiếng Anh thông
+  dụng mà không phải âm tiết tiếng Việt (`src/lib/lang-check.ts`). Từ mượn quen dùng (pizza, internet), tên riêng, tên
+  chữ cái Hy Lạp thì thêm vào `LATIN_ALLOW`; từ tiếng Anh trích làm ví dụ phát âm viết sau «tiếng Anh» («như "l" trong
+  tiếng Anh «ball»») hoặc để trong ngoặc vuông IPA.
+- Mỗi Unit chọn một minh hoạ bằng trường `art` (danh sách `ART_NAMES` trong schema); trong một cấp không trùng hình.
 
 ## Bài tập (16 dạng, mục 5)
 
@@ -70,6 +76,21 @@ content/
 - `passPercent`: ngưỡng đạt cho mỗi phần. id bài tập dạng `<id bài thi>.<mã>`, ví dụ `a1-exam.lg05`.
 - Đề phải tự soạn; không chép hay phỏng theo đề thi thật hoặc sách luyện thi có bản quyền.
 - Kết quả lưu trong meta `exam:<cấp>` của tiến độ (có trong file sao lưu).
+
+## Thư viện đọc (`content/library/<cấp>/<id>.json`)
+
+- Tên file trùng id, id dạng `lib-<tên>` (chữ Latin thường, số, gạch nối); thư mục trùng `level`. `order` liên tục
+  trong mỗi cấp.
+- `after`: Unit mà sau đó người học đã biết mọi từ trong truyện. Từ học ở Unit sau `after` bị cảnh báo; nếu thật sự
+  cần, ghi vào `glossary` (từ đó không cần có trong từ điển, hiện thành bảng chú giải cuối truyện).
+- 3–40 đoạn, mỗi đoạn có `ru`, `vi` (bản dịch tự nhiên, không dịch từng chữ) và `note` tuỳ chọn (nghĩa đen, giải
+  thích ngữ pháp). Giọng đọc đặt cho cả truyện (`voice`) hoặc từng đoạn; người kể và nhân vật nói là nữ.
+- 3–10 câu hỏi đọc hiểu, chỉ dùng các dạng `mcq`, `reading-tf`, `order-paragraph`, `translate`; id dạng
+  `<id truyện>.qNN`. Giải thích cho cả đáp án sai, trích câu trong truyện khi được.
+- `source`: `{"kind": "self"}` cho truyện tự soạn. Tác phẩm hết bản quyền dùng `{"kind": "public-domain", "author",
+"work", "edition", "year", "note"}`: văn bản lấy từ ấn bản cũng đã hết bản quyền, `note` ghi đã chuyển chính tả cũ
+  sang mới, thêm trọng âm và lược bớt (nếu có); tên tác phẩm phải có trong `CREDITS.md`.
+- Audio nằm cùng thư mục audio của cấp, tải theo từng truyện.
 
 ## Âm thanh
 
@@ -104,6 +125,9 @@ Trọng âm được truyền cho Silero từ dấu U+0301 (đổi thành `+`), 
 
 Nội dung mới luôn có `"reviewed": false, "reviewer": null`. Người duyệt dùng trang ẩn `#/admin/review`, xuất file và
 `npm run apply:review -- <file>` sẽ ghi `reviewed`, `reviewer`, `reviewNote` vào đúng chỗ.
+
+Giao diện học **không** gắn nhãn «chờ duyệt» ở từng bài, từng Unit hay thẻ tra từ; trạng thái chung chỉ ghi ở trang
+Giới thiệu và trang `#/admin/review`.
 
 ## Kiểm tra trước khi commit
 

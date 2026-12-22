@@ -12,6 +12,7 @@ import {
   lexiconFileSchema,
   placementFileSchema,
   referenceFileSchema,
+  storyFileSchema,
   unitSchema,
   LEVELS,
   type DemoFile,
@@ -23,6 +24,7 @@ import {
   type PlacementFile,
   type Level,
   type ReferenceFile,
+  type StoryFile,
   type Unit,
   type Voice,
 } from '../../content/schema';
@@ -59,6 +61,7 @@ export interface ContentSet {
   references: Loaded<ReferenceFile & { level: Level }>[];
   placements: Loaded<PlacementFile>[];
   exams: Loaded<ExamFile>[];
+  stories: Loaded<StoryFile>[];
   demo: Loaded<DemoFile> | null;
   levels: LevelInfo[];
   levelHours: LevelHours | null;
@@ -166,6 +169,32 @@ export function loadContent(): ContentSet {
       });
     if (ef) exams.push({ file: rel(f), data: ef });
   }
+  const stories: Loaded<StoryFile>[] = [];
+  for (const level of LEVELS)
+    for (const f of walk(join(CONTENT, 'library', level)).filter((f) => f.endsWith('.json'))) {
+      const st = parseFile(storyFileSchema, f, issues);
+      if (!st) continue;
+      if (f.split('/').pop() !== `${st.id}.json`)
+        issues.push({
+          level: 'error',
+          file: rel(f),
+          path: 'id',
+          message: `Tên file phải là ${st.id}.json`,
+        });
+      if (st.level !== level)
+        issues.push({
+          level: 'error',
+          file: rel(f),
+          path: 'level',
+          message: `Truyện nằm trong thư mục ${level} nhưng khai báo level=${st.level}`,
+        });
+      stories.push({ file: rel(f), data: st });
+    }
+  stories.sort((a, b) =>
+    a.data.level === b.data.level
+      ? a.data.order - b.data.order
+      : LEVELS.indexOf(a.data.level) - LEVELS.indexOf(b.data.level),
+  );
   const demoPath = join(CONTENT, 'demo', 'exercises.json');
   const demoData = existsSync(demoPath) ? parseFile(demoFileSchema, demoPath, issues) : null;
   const levels = (
@@ -189,6 +218,7 @@ export function loadContent(): ContentSet {
     references,
     placements,
     exams,
+    stories,
     demo: demoData ? { file: rel(demoPath), data: demoData } : null,
     levels,
     levelHours,
@@ -233,6 +263,11 @@ export function examExercises(e: ExamFile): { ex: Exercise; path: string }[] {
   return e.sections.flatMap((sec, i) =>
     sec.exercises.map((ex, j) => ({ ex, path: `sections[${i}].exercises[${j}]` })),
   );
+}
+
+/** Câu hỏi đọc hiểu của một truyện, kèm đường dẫn. */
+export function storyExercises(st: StoryFile): { ex: Exercise; path: string }[] {
+  return st.questions.map((ex, i) => ({ ex, path: `questions[${i}]` }));
 }
 
 /** Duyệt mọi chuỗi trong một đối tượng, kèm đường dẫn JSON. */
@@ -409,6 +444,14 @@ export function collectAudio(c: ContentSet, { dedupe = true } = {}): AudioItem[]
           ...(t.question ? [{ text: t.question.ru, voice: t.question.voice }] : []),
           ...t.sample.map((x) => ({ text: x.ru, voice: x.voice })),
         ]);
+  }
+  for (const { data: st, file } of c.stories) {
+    add(
+      st.level,
+      `${file}#paragraphs`,
+      st.paragraphs.map((x) => ({ text: x.ru, voice: x.voice ?? st.voice })),
+    );
+    for (const { ex } of storyExercises(st)) add(st.level, `${file}#${ex.id}`, exerciseAudio(ex));
   }
   if (c.demo)
     for (const ex of c.demo.data.exercises)

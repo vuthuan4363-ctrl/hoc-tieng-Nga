@@ -2,11 +2,12 @@
  * Trang Trò chơi (CLAUDE.md mục 7): ba trò đầu tiên, chỉ dùng từ của các bài đã học, có chọn độ khó.
  * Mở trò: #/games?g=match|listen|stress&d=easy|medium|hard. Kỷ lục và từ hay sai lưu trong meta.
  */
-import { Ear, Puzzle, RotateCcw, Target, Trophy } from 'lucide-preact';
+import { Lock, RotateCcw, Trophy } from 'lucide-preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import type { Unit } from '../../../content/schema';
+import type { ArtName, CatalogUnit, Unit } from '../../../content/schema';
 import type { PageProps } from '../../app/routes';
 import { href, navigate } from '../../app/router';
+import { Illustration } from '../../components/Illustration';
 import { Immersive } from '../../components/Immersive';
 import {
   Button,
@@ -15,7 +16,6 @@ import {
   ErrorState,
   LinkButton,
   Loading,
-  Note,
   PageHead,
   Segmented,
   cls,
@@ -42,25 +42,26 @@ import {
 import { addWordCards, recordGame } from '../../lib/progress';
 import { getStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
+import { Burst } from '../exercises/Burst';
 import { ListenGame, MatchGame, StressGame, type GameResult } from './games';
 import r from '../exercises/Exercise.module.css';
 import g from './Games.module.css';
 
-const INFO: Record<GameId, { title: string; lead: string; Icon: typeof Puzzle }> = {
+const INFO: Record<GameId, { title: string; lead: string; art: ArtName }> = {
   match: {
     title: 'Ghép cặp',
     lead: 'Ghép từ tiếng Nga với nghĩa tiếng Việt càng nhanh càng tốt. Đồng hồ chỉ đếm lên để bạn tự phá kỷ lục.',
-    Icon: Puzzle,
+    art: 'game-match',
   },
   listen: {
     title: 'Nghe và gõ',
     lead: 'Nghe một từ rồi gõ lại bằng chữ Kirin. Có bàn phím ảo và gõ chuyển tự.',
-    Icon: Ear,
+    art: 'game-listen',
   },
   stress: {
     title: 'Săn trọng âm',
     lead: 'Bấm vào nguyên âm được nhấn của từ — luyện thói quen nghe và đọc đúng trọng âm.',
-    Icon: Target,
+    art: 'game-stress',
   },
 };
 
@@ -72,7 +73,12 @@ const DIFF: { value: Difficulty; label: string }[] = [
 const isGame = (x: string | undefined): x is GameId => GAME_IDS.includes(x as GameId);
 const isDiff = (x: string | undefined): x is Difficulty => DIFF.some((d) => d.value === x);
 
-async function loadWords(): Promise<{ words: GameWord[]; best: Record<string, GameBest> }> {
+async function loadWords(): Promise<{
+  words: GameWord[];
+  best: Record<string, GameBest>;
+  /** Unit đầu tiên chưa học phần «Từ mới» — để hướng dẫn mở khoá. */
+  nextUnit: CatalogUnit | undefined;
+}> {
   const store = getStore();
   const [catalog, progress] = await Promise.all([loadCatalog(), store.listUnits()]);
   const byId = new Map(progress.map((p) => [p.unitId, p]));
@@ -86,7 +92,8 @@ async function loadWords(): Promise<{ words: GameWord[]; best: Record<string, Ga
       const b = await store.getMeta<GameBest>(bestKey(game, d.value));
       if (b) best[bestKey(game, d.value)] = b;
     }
-  return { words: learnedWords(units, progress), best };
+  const nextUnit = catalog.levels.flatMap((l) => l.units).find((u) => !unitLearned(byId.get(u.id)));
+  return { words: learnedWords(units, progress), best, nextUnit };
 }
 
 export default function GamesPage({ route }: PageProps) {
@@ -99,7 +106,8 @@ export default function GamesPage({ route }: PageProps) {
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
-  const { words, best } = st.data;
+  const { words, best, nextUnit } = st.data;
+  const noWords = words.length < MIN_WORDS.match;
 
   return (
     <section>
@@ -107,36 +115,43 @@ export default function GamesPage({ route }: PageProps) {
         title="Trò chơi"
         lead="Luyện lại đúng những từ bạn đã học, mỗi lượt vài phút. Từ bạn hay sai sẽ quay lại ở lượt sau."
       />
-      {words.length < MIN_WORDS.match ? (
-        <Note title="Chưa có từ để chơi">
-          Học xong phần «Từ mới» của Unit đầu tiên là trò chơi mở ra.{' '}
-          <a href={href('/path')}>Đi tới Lộ trình</a>
-        </Note>
-      ) : (
-        <div class="stack">
-          <p class="muted">Đang dùng {words.length} từ từ các bài bạn đã học.</p>
+      <div class="stack">
+        <p class="muted">
+          {noWords
+            ? 'Trò chơi dùng từ của các bài bạn đã học — học xong phần «Từ mới» của một Unit là mở.'
+            : `Đang dùng ${words.length} từ từ các bài bạn đã học.`}
+        </p>
+        {!noWords && (
           <Segmented label="Độ khó" options={DIFF} value={diff} onChange={setDiff} columns={3} />
-          <div class={g.games}>
-            {GAME_IDS.map((id) => {
-              const { title, lead, Icon } = INFO[id];
-              const pool = eligible(words, id, diff);
-              const enough = pool.length >= MIN_WORDS[id];
-              const b = best[bestKey(id, diff)];
-              return (
-                <Card key={id}>
+        )}
+        <ul class={g.games} aria-label="Các trò chơi">
+          {GAME_IDS.map((id) => {
+            const { title, lead, art } = INFO[id];
+            const pool = eligible(words, id, diff);
+            const enough = pool.length >= MIN_WORDS[id];
+            const b = best[bestKey(id, diff)];
+            const level = DIFF.find((x) => x.value === diff)!.label.toLowerCase();
+            return (
+              <li key={id}>
+                <Card class={cls(g.gameCard, !enough && g.locked)}>
+                  <div class={g.gameArt}>
+                    <Illustration name={art} />
+                    {!enough && (
+                      <span class={g.lockBadge}>
+                        <Lock size={16} aria-hidden="true" /> Đang khoá
+                      </span>
+                    )}
+                  </div>
                   <div class={g.game}>
-                    <span class={g.gameIcon} aria-hidden="true">
-                      <Icon size={28} />
-                    </span>
                     <CardTitle>{title}</CardTitle>
                     <p>{lead}</p>
-                    <div class={g.gameFoot}>
-                      <span class={g.best}>
-                        {b
-                          ? `Kỷ lục: ${b.percent}%${b.seconds !== undefined ? ` · ${clock(b.seconds)}` : ''}`
-                          : 'Chưa chơi ở mức này'}
-                      </span>
-                      {enough ? (
+                    {enough ? (
+                      <div class={g.gameFoot}>
+                        <span class={g.best}>
+                          {b
+                            ? `Kỷ lục: ${b.percent}%${b.seconds !== undefined ? ` · ${clock(b.seconds)}` : ''}`
+                            : 'Chưa chơi ở mức này'}
+                        </span>
                         <LinkButton
                           variant="primary"
                           href={href('/games', { g: id, d: diff })}
@@ -144,17 +159,38 @@ export default function GamesPage({ route }: PageProps) {
                         >
                           Chơi
                         </LinkButton>
-                      ) : (
-                        <span class={g.best}>Cần thêm từ ở mức này — thử mức dễ hơn.</span>
-                      )}
-                    </div>
+                      </div>
+                    ) : noWords ? (
+                      <div class={g.unlock}>
+                        <p>
+                          <strong>Cách mở:</strong> học xong phần «Từ mới» của
+                          {nextUnit ? ` Unit «${nextUnit.titleVi}»` : ' một Unit'}.
+                        </p>
+                        {nextUnit && (
+                          <LinkButton
+                            variant="soft"
+                            href={href(`/unit/${nextUnit.id}/vocab`)}
+                            aria-label={`Học từ mới để mở ${title}`}
+                          >
+                            Học từ mới
+                          </LinkButton>
+                        )}
+                      </div>
+                    ) : (
+                      <div class={g.unlock}>
+                        <p>
+                          <strong>Cách mở:</strong> mức {level} cần ít nhất {MIN_WORDS[id]} từ phù
+                          hợp, bạn đang có {pool.length}. Chọn mức dễ hơn hoặc học thêm một Unit.
+                        </p>
+                      </div>
+                    )}
                   </div>
                 </Card>
-              );
-            })}
-          </div>
-        </div>
-      )}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
       {game && (
         <GamePlay
           key={`${game}-${d}`}
@@ -265,6 +301,7 @@ function GamePlay({
               aria-hidden="true"
             >
               <Trophy size={44} />
+              {percent >= 80 && <Burst />}
             </span>
             <h2 ref={resultRef} tabIndex={-1}>
               {result.record ? 'Kỷ lục mới!' : percent >= 80 ? 'Rất tốt!' : 'Xong một lượt'}

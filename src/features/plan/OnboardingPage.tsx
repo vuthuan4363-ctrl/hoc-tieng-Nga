@@ -8,7 +8,7 @@ import type { Level } from '../../../content/schema';
 import { navigate } from '../../app/router';
 import { Button, Card, ErrorState, Loading, PageHead, Segmented } from '../../components/ui';
 import { loadPlanData, savePlanner } from '../../lib/plan-state';
-import { skippedPlacement } from '../../lib/planner/placement';
+import { MIN_FOR_RESULT, skippedPlacement } from '../../lib/planner/placement';
 import type { LearnerProfile, LearningPurpose, SelfAssessment } from '../../lib/planner/types';
 import { useAsync } from '../../lib/useAsync';
 import { LV, PURPOSES, SELF } from './labels';
@@ -171,11 +171,18 @@ export default function OnboardingPage() {
             <h2 ref={head} tabIndex={-1}>
               Bài test xếp lớp (khoảng 10 phút)
             </h2>
-            <p>
-              20–30 câu từ vựng, ngữ pháp, đọc và nghe. Câu sau khó hơn hoặc dễ hơn tuỳ câu trước,
-              và bài dừng khi đủ chắc chắn. Không cần chuẩn bị gì — cứ chọn đáp án bạn nghĩ là đúng.
-            </p>
-            <p class={s.optionSub}>Có câu nghe: hãy bật loa hoặc đeo tai nghe.</p>
+            <ul class="stack" style={{ gap: 'var(--sp-2)' }}>
+              <li>
+                20–30 câu từ vựng, ngữ pháp, đọc và nghe. Câu sau khó hơn hoặc dễ hơn tuỳ câu trước,
+                bài dừng khi đủ chắc chắn.
+              </li>
+              <li>Không cần chuẩn bị. Chưa biết thì chọn đáp án bạn đoán là đúng nhất.</li>
+              <li>Có câu nghe: hãy bật loa hoặc đeo tai nghe.</li>
+              <li>
+                Muốn dừng sớm thì làm ít nhất {MIN_FOR_RESULT} câu để có kết quả; hết 10 phút bài tự
+                dừng.
+              </li>
+            </ul>
             <div class={s.actions}>
               <Button
                 variant="primary"
@@ -183,7 +190,7 @@ export default function OnboardingPage() {
                 disabled={busy}
                 onClick={async () => {
                   await saveProfile(null);
-                  navigate('/placement');
+                  navigate('/placement', { start: '1' });
                 }}
               >
                 Làm bài test

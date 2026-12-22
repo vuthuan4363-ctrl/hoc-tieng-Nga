@@ -481,3 +481,57 @@
   letter-spacing: var(--head-letter);
   color: var(--pri);
 }
+
+/* ---------- Hiệu ứng nhẹ khi trả lời đúng / hoàn thành bài (DESIGN.md mục 6) ----------
+   Chỉ chạy khi người dùng không bật «giảm chuyển động»; tắt thì mọi thứ đứng yên, không mất thông tin. */
+.burst {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fbCorrect .fbTitle svg {
+    animation: pop var(--dur-slow) var(--ease) both;
+  }
+  .resultIcon {
+    position: relative;
+  }
+  .resultOk {
+    animation: pop 320ms var(--ease) both;
+  }
+  .burst {
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .burst span {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    opacity: 0;
+    animation: burst 520ms var(--ease) 120ms forwards;
+  }
+}
+@keyframes pop {
+  from {
+    transform: scale(0.6);
+  }
+  60% {
+    transform: scale(1.12);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+@keyframes burst {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(var(--a)) translateY(-40px) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(var(--a)) translateY(-78px) scale(0.4);
+  }
+}

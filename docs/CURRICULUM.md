@@ -68,10 +68,12 @@ nhóm 1 (-ешь), nhóm 2 (-ишь), bất quy tắc thường gặp (хоте�
 
 **A2** — đủ **6 cách** của danh từ, tính từ, đại từ số ít và số nhiều; **thể động từ** (НСВ/СВ) ở quá khứ, tương
 lai, mệnh lệnh; thì tương lai (буду + НСВ; СВ chia ngôi); động từ chuyển động không tiền tố (идти/ходить,
-ехать/ездить, нести/носить…); so sánh hơn (больше, интереснее, чем…); câu phức với что, где, когда, потому что,
+ехать/ездить, нести/носить…); động từ chuyển động có tiền tố thường dùng nhất (по-, при-, у-, в-, вы- với идти/ехать; за-, до-,
+пере- ở mức từ vựng — chủ dự án duyệt 2026-12-22, xem `docs/PLAN-A2.md`); so sánh hơn (больше, интереснее, чем…); câu phức với что, где, когда, потому что,
 поэтому, если; мочь, хотеть, нужно, можно, нельзя, надо + nguyên thể; cách 3 (мне нравится, мне 20 лет).
 
-**B1** — động từ chuyển động **có tiền tố** (при-, у-, в-, вы-, по-, про-, пере-, под-, от-, до-, за-, об-);
+**B1** — **hệ thống đầy đủ** động từ chuyển động có tiền tố (при-, у-, в-, вы-, по-, про-, пере-, под-, от-, до-, за-, об-,
+с-, раз-; cả với нести/вести/везти; A2 đã dạy các tiền tố thường dùng nhất);
 mệnh lệnh thức hai thể; giả định (бы, если бы, чтобы); mệnh đề который ở mọi cách; động từ -ся (phản thân, tương
 hỗ, bị động); thể trong mệnh lệnh và phủ định (не забудь / не надо звонить); trật tự từ và trọng tâm thông tin
 (тема–рема); số đếm đủ cách; số thứ tự, ngày tháng.
@@ -139,6 +141,10 @@ và tiếng lóng phổ thông (không thô tục); chuẩn chính âm (орфо
 **Thi thử Элементарный** (`content/exam/a1.json`, `#/exam/a1`): 5 phần theo định dạng ТРКИ (từ vựng–ngữ pháp 44
 câu, đọc 5 văn bản/13 câu, nghe 17 câu, viết 2 bài, nói 6 nhiệm vụ), phủ nội dung A1-01…A1-24. Chỉ mô phỏng **định
 dạng**, không chép đề thi thật. Ngưỡng đạt 66% mỗi phần là ước tính (xem `docs/QUESTIONS.md`).
+
+**Thư viện đọc A1** (`content/library/a1/`, `#/library`): «Письмо́ ма́ме» (sau A1-18) và «Пиро́г на день рожде́ния»
+(sau A1-24), tự soạn, chỉ dùng từ đã học tới Unit ghi ở `after`, mỗi truyện 5 câu hỏi đọc hiểu. Thư viện A2 (7 truyện
+tự soạn, 3 truyện Толсто́й) theo `docs/PLAN-A2.md` mục 5.
 
 **Khung ngữ pháp A1** (mục 4.2) đã phủ đủ, kể cả мне нра́вится, số thứ tự và ngày tháng. **Từ vựng:** từ điển có 651 mục
 cấp A1 (cộng 131 mục A0 là 782), xấp xỉ mức ~780 của tối thiểu từ vựng ТРКИ Элементарный. Danh sách bổ sung (2026-12-22)

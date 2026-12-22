@@ -12,6 +12,48 @@
  */
 import { z } from 'zod';
 
+/**
+ * Tên các minh hoạ SVG có trong app (src/components/illustrations/scenes.tsx). Mỗi Unit chọn một hình
+ * qua trường `art`; validate kiểm tra không có hai Unit cùng cấp dùng chung một hình.
+ */
+export const ART_NAMES = [
+  'dome',
+  'alphabet',
+  'family',
+  'cafe',
+  'station',
+  'school',
+  'winter',
+  'food',
+  'city',
+  'market',
+  'nature',
+  'greeting',
+  'desk',
+  'home',
+  'morning',
+  'speech',
+  'shop',
+  'clock',
+  'leisure',
+  'dorm',
+  'bus',
+  'books',
+  'hobby',
+  'clinic',
+  'weather',
+  'birthday',
+  'clothes',
+  'room',
+  'university',
+  'work',
+  'portrait',
+  'game-match',
+  'game-listen',
+  'game-stress',
+] as const;
+export type ArtName = (typeof ART_NAMES)[number];
+
 export const LEVELS = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const;
 export const levelSchema = z.enum(LEVELS);
 export type Level = z.infer<typeof levelSchema>;
@@ -455,6 +497,8 @@ export const unitSchema = z
     titleVi: vi,
     minutes: z.number().int().min(15).max(90),
     topics: z.array(z.string()).min(1),
+    /** Minh hoạ SVG của Unit (đầu trang Unit, thẻ «Bài tiếp theo» ở trang chủ). */
+    art: z.enum(ART_NAMES),
     /** 1. Mục tiêu: 3–5 câu "Sau bài này bạn có thể…". */
     goals: z.array(z.string().min(1)).min(3).max(5),
     /** 2. Từ mới: 10–25 mục. */
@@ -686,6 +730,72 @@ export const examFileSchema = z
 export type ExamFile = z.infer<typeof examFileSchema>;
 
 /* ------------------------------------------------------------------ */
+/* Thư viện đọc (content/library/<cấp>/<id>.json)                      */
+/* ------------------------------------------------------------------ */
+
+/** Nguồn của truyện: tự soạn, hoặc tác phẩm đã hết bản quyền (phải ghi rõ ấn bản và có trong CREDITS.md). */
+export const storySourceSchema = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('self') }).strict(),
+  z
+    .object({
+      kind: z.literal('public-domain'),
+      /** Tác giả, viết bằng tiếng Nga có trọng âm (ví dụ «Лев Толсто́й»). */
+      author: ru,
+      /** Tên tác phẩm gốc, tiếng Nga. */
+      work: ru,
+      /** Ấn bản đã lấy văn bản (cũng phải hết bản quyền), tiếng Việt hoặc Latin. */
+      edition: z.string().min(1),
+      year: z.number().int().min(1700).max(1960),
+      /** Đã sửa gì so với ấn bản: chuyển chính tả cũ sang mới, rút gọn, thêm trọng âm… */
+      note: z.string().min(1),
+    })
+    .strict(),
+]);
+export type StorySource = z.infer<typeof storySourceSchema>;
+
+export const storyParagraphSchema = z
+  .object({
+    ru,
+    vi,
+    /** Nghĩa đen hoặc ghi chú dịch, khi bản dịch tự nhiên khác xa câu gốc. */
+    note: z.string().min(1).optional(),
+    voice: voiceSchema.optional(),
+  })
+  .strict();
+
+/** Dạng bài tập dùng được cho câu hỏi đọc hiểu của truyện. */
+export const STORY_QUESTION_TYPES = ['mcq', 'reading-tf', 'order-paragraph', 'translate'] as const;
+
+export const storyFileSchema = z
+  .object({
+    $schema: z.string().optional(),
+    /** Bắt đầu bằng «lib-», trùng tên file. */
+    id: z
+      .string()
+      .regex(/^lib-[a-z0-9-]+$/, 'id truyện có dạng lib-<tên>, chữ thường Latin, số, -'),
+    level: levelSchema,
+    /** Thứ tự trong cấp. */
+    order: z.number().int().min(1),
+    titleRu: ru,
+    titleVi: vi,
+    /** Một câu giới thiệu bằng tiếng Việt, không lộ kết truyện. */
+    summary: vi,
+    /** Truyện mở khi Unit này đã đạt (người học vẫn có thể «đọc trước»). */
+    after: id,
+    minutes: z.number().int().min(3).max(30),
+    source: storySourceSchema,
+    /** Giọng đọc mặc định của cả truyện (đoạn có thể đặt riêng). */
+    voice: voiceSchema.optional(),
+    paragraphs: z.array(storyParagraphSchema).min(3).max(40),
+    /** Chú giải từ khó chưa học (đặc biệt trong tác phẩm gốc). */
+    glossary: z.array(z.object({ ru, vi }).strict()).default([]),
+    questions: z.array(exerciseSchema).min(3).max(10),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type StoryFile = z.infer<typeof storyFileSchema>;
+
+/* ------------------------------------------------------------------ */
 /* Dữ liệu đã biên dịch (public/data) — dùng ở runtime                 */
 /* ------------------------------------------------------------------ */
 
@@ -697,8 +807,23 @@ export interface CatalogUnit {
   titleVi: string;
   minutes: number;
   topics: string[];
+  art: ArtName;
   vocabCount: number;
   exerciseCount: number;
+}
+
+export interface CatalogStory {
+  id: string;
+  level: Level;
+  order: number;
+  titleRu: string;
+  titleVi: string;
+  summary: string;
+  after: string;
+  minutes: number;
+  /** Số từ tiếng Nga của truyện. */
+  words: number;
+  source: 'self' | 'public-domain';
 }
 
 export interface CatalogLevel {
@@ -712,6 +837,8 @@ export interface CatalogLevel {
   /** Số Unit dự kiến của cấp (0 = chưa lên danh sách). Ít Unit hơn số này = nội dung đang bổ sung. */
   unitsPlanned: number;
   units: CatalogUnit[];
+  /** Truyện trong thư viện đọc của cấp (catalog cũ không có). */
+  stories?: CatalogStory[];
 }
 
 /**

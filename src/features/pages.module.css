@@ -50,6 +50,29 @@
   flex-direction: column;
   gap: var(--sp-2);
 }
+/* Lưới thẻ từ (từ mới của Unit, kết quả từ điển): một cột trên điện thoại, 2–3 cột trên máy tính.
+   Thẻ đang mở chi tiết chiếm trọn một hàng để đọc thoải mái. */
+.wordGrid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2) var(--sp-3);
+}
+@media (min-width: 860px) {
+  .wordGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wordGrid > li:has(details[open]),
+  .wordGrid > li[data-open] {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 1100px) {
+  .wordGrid3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 .listItem {
   display: flex;
   align-items: center;
@@ -209,15 +232,36 @@ textarea.input {
   border-radius: var(--r-sm) var(--r-sm) 0 0;
 }
 
+/* Thanh 11 phần của Unit. Điện thoại: một hàng vuốt ngang, ẩn thanh cuộn hệ thống, mờ dần ở mép để
+   gợi ý còn phần khác; phần đang học tự cuộn vào giữa (UnitPage). Màn hình rộng: xuống dòng như stepper. */
 .toc {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 2px;
   display: flex;
   gap: var(--sp-2);
   overflow-x: auto;
-  padding-bottom: var(--sp-2);
-  scrollbar-width: thin;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent);
+  mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent);
+}
+.toc::-webkit-scrollbar {
+  display: none;
+}
+.toc li {
+  scroll-snap-align: center;
+}
+@media (min-width: 860px) {
+  .toc {
+    flex-wrap: wrap;
+    overflow: visible;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .toc a {
+    white-space: normal;
+  }
 }
 .toc a {
   display: inline-flex;
@@ -234,8 +278,8 @@ textarea.input {
   font-size: var(--fs-sm);
 }
 .toc a[aria-current='step'] {
-  border-color: var(--pri);
-  background: var(--pri-soft);
+  border-color: var(--lvl);
+  background: var(--lvl-soft);
   font-weight: 700;
 }
 .tocDone {
@@ -379,9 +423,9 @@ details.more > summary {
   color: var(--mute);
 }
 .unit_open {
-  background: var(--pri);
-  color: var(--on-pri);
-  box-shadow: 0 0 0 5px var(--pri-soft);
+  background: var(--lvl);
+  color: var(--on-lvl);
+  box-shadow: 0 0 0 5px var(--lvl-soft);
 }
 .unit_passed {
   background: var(--ok);
@@ -429,4 +473,49 @@ details.more > summary {
   object-fit: cover;
   border-radius: var(--r-md);
   background: #000;
+}
+
+/* ---------- Màu nhấn theo cấp (data-level) ---------- */
+.lvlPill {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: var(--r-pill);
+  background: var(--lvl-soft);
+  color: var(--lvl);
+  font-weight: 800;
+  font-size: 0.85em;
+  letter-spacing: 0.02em;
+  vertical-align: 0.1em;
+}
+.levelCard {
+  border-top: 6px solid var(--lvl);
+}
+/* Đầu trang Unit: minh hoạ của Unit, dải màu của cấp. Điện thoại: hình nằm trên; máy tính: bên phải. */
+.unitHead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.unitArt {
+  display: block;
+  width: 100%;
+  height: 128px;
+  border-radius: var(--r-lg);
+  border-bottom: 5px solid var(--lvl);
+  margin-bottom: var(--sp-2);
+}
+@media (min-width: 640px) {
+  .unitHead {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    column-gap: var(--sp-5);
+  }
+  .unitHead > * {
+    grid-column: 1;
+  }
+  .unitHead > .unitArt {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    height: 176px;
+    margin: 0;
+    align-self: start;
+  }
 }

@@ -9,6 +9,7 @@ const unit = (id: string, order: number) => ({
   level: id.slice(0, 2) as 'a1',
   order,
   topics: [],
+  art: 'dome' as const,
   titleRu: id,
   titleVi: id,
   minutes: 30,

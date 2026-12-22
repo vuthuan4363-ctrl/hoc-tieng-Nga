@@ -1,4 +1,5 @@
 /** Bài tập gõ chữ: điền chỗ trống, chia đúng dạng, chính tả, dịch, biến đổi câu, sửa lỗi, viết. */
+import { explainGap } from '../../lib/explain';
 import { useState } from 'preact/hooks';
 import type { Exercise, Gap } from '../../../content/schema';
 import { AudioButton } from '../../components/AudioButton';
@@ -26,9 +27,14 @@ export function GapExercise({ ex, bucket, onDone }: ExProps<GapEx>) {
   const set = (i: number, v: string) => setVals(vals.map((x, j) => (j === i ? v : x)));
 
   const check = () => {
-    const g = ex.gaps.map((gap: Gap, i) =>
-      gradeText(vals[i] ?? '', gap.answers, { traps: gap.traps }),
-    );
+    const g = ex.gaps.map((gap: Gap, i) => {
+      const r = gradeText(vals[i] ?? '', gap.answers, { traps: gap.traps });
+      // Câu trả lời không thuộc «bẫy» soạn sẵn: nhắc lại dạng cần chia / gợi ý.
+      const more = !r.correct && !r.feedback.some((f) => f.kind === 'trap') && explainGap(gap);
+      return more
+        ? { ...r, feedback: [...r.feedback, { kind: 'other' as const, message: more }] }
+        : r;
+    });
     setGrades(g);
     const score = g.filter((x) => x.correct).length / g.length;
     onDone({

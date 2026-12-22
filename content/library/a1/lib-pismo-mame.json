@@ -1,0 +1,176 @@
+{
+  "$schema": "../../schema/json/story.schema.json",
+  "id": "lib-pismo-mame",
+  "level": "a1",
+  "order": 1,
+  "titleRu": "Письмо́ ма́ме",
+  "titleVi": "Thư gửi mẹ",
+  "summary": "Minh mới sang Moskva được một tuần và viết thư đầu tiên về nhà.",
+  "after": "a1-18",
+  "minutes": 6,
+  "source": {
+    "kind": "self"
+  },
+  "voice": "kseniya",
+  "paragraphs": [
+    {
+      "ru": "Дорога́я ма́ма! Я уже́ неде́лю живу́ в Москве́. Всё хорошо́.",
+      "vi": "Mẹ yêu quý! Con sống ở Moskva được một tuần rồi. Mọi thứ đều ổn ạ."
+    },
+    {
+      "ru": "Я живу́ в общежи́тии. Моя́ ко́мната ма́ленькая, но о́чень тёплая. В ко́мнате живёт ещё одна́ студе́нтка. Её зову́т Ма́ша. Она́ ру́сская, весёлая и о́чень до́брая.",
+      "vi": "Con ở ký túc xá. Phòng con nhỏ nhưng rất ấm. Trong phòng còn một bạn sinh viên nữa, tên là Masha. Bạn ấy là người Nga, vui tính và rất tốt bụng."
+    },
+    {
+      "ru": "Ка́ждый день я встаю́ в семь часо́в. У́тром я за́втракаю, а пото́м е́ду в университе́т на метро́. Метро́ в Москве́ о́чень краси́вое, как музе́й!",
+      "vi": "Ngày nào con cũng dậy lúc bảy giờ. Con ăn sáng, rồi đi tàu điện ngầm đến trường. Tàu điện ngầm ở Moskva đẹp lắm, như một viện bảo tàng!"
+    },
+    {
+      "ru": "В университе́те мы мно́го говори́м и пи́шем по-ру́сски. Э́то о́чень интере́сно! Наш преподава́тель говори́т ме́дленно, и я мно́го понима́ю.",
+      "vi": "Ở trường bọn con nói và viết tiếng Nga rất nhiều. Thú vị lắm ạ! Cô giáo nói chậm nên con hiểu được nhiều.",
+      "note": "Преподава́тель là danh từ giống đực nhưng dùng cho cả giảng viên nữ; ở đây dịch là «cô giáo»."
+    },
+    {
+      "ru": "Вчера́ бы́ло воскресе́нье. Мы с Ма́шей бы́ли в це́нтре, на Кра́сной пло́щади. Пото́м мы е́ли моро́женое в кафе́. В Москве́ уже́ хо́лодно, а мы е́ли моро́женое!",
+      "vi": "Hôm qua là chủ nhật. Con với Masha ra trung tâm, đến Quảng trường Đỏ. Sau đó bọn con ăn kem ở quán. Ở Moskva trời đã lạnh rồi mà bọn con vẫn ăn kem!",
+      "note": "Мы с Ма́шей: nghĩa đen «chúng con với Masha» = «con với Masha»."
+    },
+    {
+      "ru": "Ма́ма, как ты? Как па́па и ба́бушка? Пиши́ мне ча́сто! Я о́чень люблю́ вас.",
+      "vi": "Mẹ ơi, mẹ khoẻ không? Bố và bà thế nào? Mẹ viết cho con thường xuyên nhé! Con thương cả nhà lắm."
+    },
+    {
+      "ru": "Твоя́ Минь.",
+      "vi": "Con gái của mẹ, Minh.",
+      "note": "Nghĩa đen: «Minh của mẹ»."
+    }
+  ],
+  "glossary": [],
+  "questions": [
+    {
+      "id": "lib-pismo-mame.q01",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 1,
+      "prompt": "Минь живёт…",
+      "multiple": false,
+      "options": [
+        {
+          "text": "в общежи́тии",
+          "correct": true,
+          "explain": "Я живу́ в общежи́тии."
+        },
+        {
+          "text": "в гости́нице",
+          "correct": false,
+          "explain": "Trong thư không có гости́ница."
+        },
+        {
+          "text": "у ба́бушки",
+          "correct": false,
+          "explain": "Bà của Minh ở Việt Nam."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-pismo-mame.q02",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Кто Ма́ша?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Студе́нтка, она́ живёт в ко́мнате с Минь.",
+          "correct": true,
+          "explain": "В ко́мнате живёт ещё одна́ студе́нтка. Её зову́т Ма́ша."
+        },
+        {
+          "text": "Преподава́тель в университе́те.",
+          "correct": false,
+          "explain": "Giảng viên là người khác."
+        },
+        {
+          "text": "Сестра́ Минь.",
+          "correct": false,
+          "explain": "Masha là bạn cùng phòng, không phải chị em."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-pismo-mame.q03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Как Минь е́дет в университе́т?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "На метро́.",
+          "correct": true,
+          "explain": "Пото́м е́ду в университе́т на метро́."
+        },
+        {
+          "text": "На авто́бусе.",
+          "correct": false,
+          "explain": "Minh đi tàu điện ngầm."
+        },
+        {
+          "text": "Она́ идёт пешко́м.",
+          "correct": false,
+          "explain": "Minh đi tàu điện ngầm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-pismo-mame.q04",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Почему́ Минь понима́ет преподава́теля?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Преподава́тель говори́т ме́дленно.",
+          "correct": true,
+          "explain": "Наш преподава́тель говори́т ме́дленно."
+        },
+        {
+          "text": "Преподава́тель говори́т по-вьетна́мски.",
+          "correct": false,
+          "explain": "Thư không nói như vậy."
+        },
+        {
+          "text": "Ма́ша перево́дит.",
+          "correct": false,
+          "explain": "Thư không nói như vậy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-pismo-mame.q05",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các sự việc theo đúng thứ tự trong truyện.",
+      "skill": "reading",
+      "difficulty": 1,
+      "items": ["Минь за́втракает.", "Минь е́дет в университе́т.", "Минь говори́т по-ру́сски на уро́ке."],
+      "translation": ["Minh ăn sáng.", "Minh đi đến trường.", "Minh nói tiếng Nga trong giờ học."],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

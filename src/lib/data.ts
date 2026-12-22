@@ -5,6 +5,7 @@
 import type {
   AudioIndexGroup,
   Catalog,
+  CatalogStory,
   DemoFile,
   DictEntry,
   ExamFile,
@@ -16,6 +17,7 @@ import type {
   PlacementItem,
   ReferenceFile,
   ReviewItem,
+  StoryFile,
   Unit,
 } from '../../content/schema';
 import { lookupKey } from './russian';
@@ -48,6 +50,20 @@ export const loadDemo = () => getJson<DemoFile>('data/common/demo.json');
 export const loadReviewIndex = () => getJson<ReviewItem[]>('data/common/review-index.json');
 export const loadAudioIndex = () => getJson<AudioIndexGroup[]>('data/common/audio-index.json');
 export const loadExam = (level: Level) => getJson<ExamFile>(`data/${level}/exam.json`);
+export const loadStory = (level: Level, id: string) =>
+  getJson<StoryFile>(`data/${level}/${id}.json`);
+
+/** Truyện theo id (tìm cấp trong danh mục). */
+export async function findStory(
+  id: string,
+): Promise<{ story: StoryFile; info: CatalogStory } | null> {
+  const c = await loadCatalog();
+  for (const l of c.levels) {
+    const info = l.stories?.find((x) => x.id === id);
+    if (info) return { story: await loadStory(l.id, id), info };
+  }
+  return null;
+}
 export const loadAudioManifest = (level: Level) =>
   getJson<LevelAudioManifest>(`data/${level}/audio.json`);
 export const loadPlacementBank = () => getJson<PlacementItem[]>('data/common/placement.json');
@@ -245,6 +261,22 @@ export async function isLevelCached(level: Level): Promise<boolean> {
 
 /** Tìm lại một bài tập theo id (dùng cho Sổ lỗi sai và thẻ ôn bài tập). */
 export async function findExercise(id: string, unitId: string | null): Promise<Exercise | null> {
+  // Câu hỏi của truyện (lib-<tên>.qNN) và của bài thi thử (<cấp>-exam.…) không thuộc Unit nào.
+  const owner = id.split('.')[0] ?? '';
+  try {
+    if (owner.startsWith('lib-')) {
+      const hit = (await findStory(owner))?.story.questions.find((e) => e.id === id);
+      if (hit) return hit;
+    }
+    const exam = /^([a-c][0-2])-exam$/.exec(owner);
+    if (exam) {
+      const e = await loadExam(exam[1] as Level);
+      const hit = e.sections.flatMap((s) => s.exercises).find((x) => x.id === id);
+      if (hit) return hit;
+    }
+  } catch {
+    // Không tải được (offline): rơi xuống tìm như cũ.
+  }
   if (unitId) {
     const u = await loadUnit(levelOfUnit(unitId), unitId);
     const all = [

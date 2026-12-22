@@ -1,8 +1,19 @@
 import { expect, expectNoSeriousA11y, gotoApp, markUnitsPassed, test } from './fixtures';
 
-test('chưa học bài nào: trò chơi hướng dẫn đi học trước', async ({ page }) => {
+test('chưa học bài nào: vẫn thấy đủ 3 trò, đang khoá, có cách mở', async ({ page }) => {
   await gotoApp(page, '/games');
-  await expect(page.getByText('Chưa có từ để chơi')).toBeVisible();
+  const cards = page.getByRole('list', { name: 'Các trò chơi' }).getByRole('listitem');
+  await expect(cards).toHaveCount(3);
+  for (const name of ['Ghép cặp', 'Nghe và gõ', 'Săn trọng âm']) {
+    const card = cards.filter({ hasText: name });
+    await expect(card.getByText('Đang khoá')).toBeVisible();
+    await expect(card.getByText(/Cách mở:.*Từ mới.*Unit «Chữ quen và chữ lạ»/)).toBeVisible();
+    await expect(card.locator('svg[aria-hidden="true"]').first()).toBeVisible();
+  }
+  await expect(page.getByRole('link', { name: 'Chơi Ghép cặp' })).toHaveCount(0);
+  await expectNoSeriousA11y(page, 'games-locked');
+  await page.getByRole('link', { name: 'Học từ mới để mở Ghép cặp' }).click();
+  await expect(page).toHaveURL(/#\/unit\/a0-01\/vocab$/);
 });
 
 test.describe('ba trò chơi với từ đã học', () => {

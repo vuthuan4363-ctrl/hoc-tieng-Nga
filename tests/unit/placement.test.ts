@@ -7,9 +7,13 @@ import type { PlacementQuestionRef, PlacementSession } from '../../src/lib/plann
 import {
   DEFAULT_TIME_LIMIT_SEC,
   MAX_QUESTIONS,
+  MIN_FOR_RESULT,
   MIN_QUESTIONS,
+  capToContent,
   createPlacementEngine,
+  enoughForResult,
   explainPlacement,
+  highestContentLevel,
   posterior,
   skippedPlacement,
 } from '../../src/lib/planner/placement';
@@ -181,5 +185,54 @@ describe('ngân hàng câu hỏi thật (content/placement)', () => {
     }
     expect(session.answers.length).toBeLessThanOrEqual(MAX_QUESTIONS);
     expect(engine.estimate(session, now).overall.level).toBe('a1');
+  });
+});
+
+describe('xếp lớp: dừng sớm và cấp chưa có nội dung', () => {
+  const ans = (n: number) =>
+    Array.from({ length: n }, (_, i) => ({
+      questionId: `q${i}`,
+      level: 'a1' as Level,
+      skill: 'vocab' as PlacementSkill,
+      correct: true,
+      seconds: 5,
+    }));
+
+  it(`cần ít nhất ${MIN_FOR_RESULT} câu mới đưa ra cấp`, () => {
+    expect(MIN_FOR_RESULT).toBeGreaterThanOrEqual(8);
+    expect(enoughForResult(ans(MIN_FOR_RESULT - 1))).toBe(false);
+    expect(enoughForResult(ans(MIN_FOR_RESULT))).toBe(true);
+  });
+
+  it('cấp cao nhất có nội dung là cấp cuối cùng có Unit', () => {
+    expect(
+      highestContentLevel([
+        { id: 'a0', units: [1] },
+        { id: 'a1', units: [1, 2] },
+        { id: 'a2', units: [] },
+        { id: 'b1', units: [] },
+      ]),
+    ).toBe('a1');
+    expect(highestContentLevel([])).toBe('a0');
+  });
+
+  it('kết quả cao hơn cấp có nội dung bị hạ về cấp đó và giải thích rõ', () => {
+    const { result } = simulate('a2');
+    expect(result.overall.level).toBe('a2');
+    const capped = capToContent(result, 'a1');
+    expect(capped.overall.level).toBe('a1');
+    expect(capped.capped).toEqual({ measured: 'a2', maxContent: 'a1' });
+    const text = explainPlacement(capped);
+    expect(text).toContain('A2');
+    expect(text).toContain('bắt đầu ở A1');
+    expect(text).toContain('đang được bổ sung');
+    expect(text).not.toMatch(/nên bắt đầu ở cấp A2/);
+  });
+
+  it('không hạ khi kết quả nằm trong nội dung hoặc người học tự chọn', () => {
+    const { result } = simulate('a1');
+    expect(capToContent(result, 'a1')).toBe(result);
+    const self = skippedPlacement('b2', 0);
+    expect(capToContent(self, 'a1')).toBe(self);
   });
 });

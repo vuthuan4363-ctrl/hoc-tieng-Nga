@@ -5,7 +5,7 @@
  */
 import { useState } from 'preact/hooks';
 import type { ReviewItem } from '../../../content/schema';
-import { Badge, Button, Card, ErrorState, Loading } from '../../components/ui';
+import { Badge, Button, Card, ErrorState, Loading, Note } from '../../components/ui';
 import { loadReviewIndex } from '../../lib/data';
 import type { ReviewDecision } from '../../lib/storage/types';
 import { useStore } from '../../lib/store';
@@ -147,6 +147,11 @@ export default function ReviewAdminPage() {
           quản lý mã nguồn để chạy <code>npm run apply:review -- review-….json</code>.
         </p>
       </div>
+      <Note tone="gold" title="Trạng thái duyệt chỉ hiện ở đây và ở trang Giới thiệu">
+        Nội dung tự soạn (có sự hỗ trợ của AI) đang ở trạng thái <code>reviewed: false</code> cho
+        tới khi có người duyệt. Để giao diện học gọn gàng, từng bài, từng Unit và thẻ tra từ không
+        còn gắn nhãn «chờ duyệt».
+      </Note>
       <Card>
         <label class={p.fieldLabel} for="reviewer">
           Tên người duyệt (ghi vào trường reviewer)

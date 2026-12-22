@@ -12,6 +12,7 @@ import { recordExercise } from '../../lib/progress';
 import { ChromeContext } from './chrome';
 import { ExerciseView } from './ExerciseView';
 import type { Outcome } from './shared';
+import { Burst } from './Burst';
 import s from './Exercise.module.css';
 
 interface Props {
@@ -139,6 +140,7 @@ function RunnerScreen({
           <div class={s.result}>
             <span class={cls(s.resultIcon, passed ? s.resultOk : s.resultTry)} aria-hidden="true">
               <Trophy size={44} />
+              {passed && <Burst />}
             </span>
             <h2 ref={resultRef} tabIndex={-1}>
               {passed ? t('ex.finished') : t('ex.almostThere')}

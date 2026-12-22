@@ -64,6 +64,16 @@ const PAIRS: [string, string, number][] = [
   ['pop-pri', 'pop', 4.5],
   ['pop-pri', 'pop-pri-soft', 4.5],
   ['pop-on-pri', 'pop-pri', 4.5],
+  // Màu nhấn theo cấp: chữ trên thẻ, chữ trên nền nhạt của cấp, chữ trắng/đen trên màu nhấn.
+  ...(['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const).flatMap(
+    (l): [string, string, number][] => [
+      [`lvl-${l}`, 'card', 4.5],
+      [`lvl-${l}`, 'bg', 4.5],
+      [`lvl-${l}`, `lvl-${l}-soft`, 4.5],
+      ['ink', `lvl-${l}-soft`, 4.5],
+      ['on-lvl', `lvl-${l}`, 4.5],
+    ],
+  ),
   // Thành phần giao diện (viền ô đang chọn, vòng focus): ≥ 3:1.
   ['pri', 'card', 3],
   ['ok', 'card', 3],

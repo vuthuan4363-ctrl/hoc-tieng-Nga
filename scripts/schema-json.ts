@@ -8,6 +8,7 @@ import {
   lexiconFileSchema,
   placementFileSchema,
   referenceFileSchema,
+  storyFileSchema,
   unitSchema,
 } from '../content/schema';
 import { CONTENT } from './lib/content';
@@ -21,6 +22,7 @@ const all = {
   demo: demoFileSchema,
   placement: placementFileSchema,
   exam: examFileSchema,
+  story: storyFileSchema,
 };
 for (const [name, schema] of Object.entries(all)) {
   const json = z.toJSONSchema(schema, { io: 'input', unrepresentable: 'any', reused: 'ref' });
