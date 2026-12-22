@@ -128,6 +128,12 @@ export default function LearnPage() {
                     value={passed / L.units.length}
                     label={`Cấp ${L.id.toUpperCase()}: đạt ${passed}/${L.units.length} Unit`}
                   />
+                  {L.unitsPlanned > L.units.length && (
+                    <p class={p.sub}>
+                      Đã có {L.units.length}/{L.unitsPlanned} Unit; các Unit còn lại đang được bổ
+                      sung.
+                    </p>
+                  )}
                   <ul class={p.list}>
                     {L.units.map((u) => {
                       const s = statuses.get(u.id) ?? 'locked';
