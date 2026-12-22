@@ -82,6 +82,8 @@ export interface UnitProgress {
   passed: boolean;
   /** Đạt nhờ bài test vượt cấp (bỏ qua phần học). */
   skippedByTest: boolean;
+  /** Lúc đạt lần đầu (epoch ms). Dữ liệu cũ không có: báo cáo tuần dùng updatedAt thay thế. */
+  passedAt?: number;
   startedAt: number;
   updatedAt: number;
 }
@@ -135,6 +137,10 @@ export interface Mistake {
   fixed: boolean;
 }
 
+/** Kỹ năng dùng cho báo cáo tuần (suy từ dạng bài tập, xem src/lib/report.ts). */
+export type ReportSkill =
+  'vocabulary' | 'grammar' | 'pronunciation' | 'listening' | 'reading' | 'writing';
+
 export interface DayActivity {
   /** YYYY-MM-DD theo giờ địa phương. */
   day: string;
@@ -143,6 +149,11 @@ export interface DayActivity {
   exercises: number;
   reviews: number;
   newWords: number;
+  /**
+   * Điểm bài tập theo kỹ năng trong ngày: [tổng điểm 0–1 cộng dồn, số câu].
+   * Tuỳ chọn: dữ liệu ghi trước bản có báo cáo tuần không có trường này.
+   */
+  skills?: Partial<Record<ReportSkill, [number, number]>>;
 }
 
 /** Ghi chú của người duyệt nội dung (trang #/admin/review). */

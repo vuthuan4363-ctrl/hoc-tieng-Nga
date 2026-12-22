@@ -246,3 +246,20 @@ html.immersive-open body {
 .nobr {
   white-space: nowrap;
 }
+
+/* In báo cáo (trang Báo cáo tuần): chỉ in phần nội dung, nền trắng. */
+@media print {
+  header,
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: #000;
+  }
+  main {
+    padding: 0 !important;
+  }
+}

@@ -12,6 +12,7 @@ import { shouldRemindBackup } from '../../lib/storage/backup';
 import type { UnitProgress } from '../../lib/storage/types';
 import { useProgressVersion, useSettings, useStore } from '../../lib/store';
 import { loadPlanData } from '../../lib/plan-state';
+import { lastWeekKey, weekTotals } from '../../lib/report';
 import { useAsync } from '../../lib/useAsync';
 import { TodayCard, todaySession } from '../plan/TodayCard';
 import { GoalCard, HeroCard, PathList, ReviewCard, WordOfDay, type PathStep } from './widgets';
@@ -87,22 +88,24 @@ export default function HomePage() {
   const settings = useSettings();
   const v = useProgressVersion();
   const st = useAsync(async () => {
-    const [catalog, units, cards, mistakes, activity, lastBackupAt, plan] = await Promise.all([
-      loadCatalog(),
-      store.listUnits(),
-      store.listCards(),
-      store.listMistakes(),
-      store.listActivity(),
-      store.getMeta<number>('lastBackupAt'),
-      loadPlanData(),
-    ]);
-    return { catalog, units, cards, mistakes, activity, lastBackupAt, plan };
+    const [catalog, units, cards, mistakes, activity, lastBackupAt, plan, reportSeen] =
+      await Promise.all([
+        loadCatalog(),
+        store.listUnits(),
+        store.listCards(),
+        store.listMistakes(),
+        store.listActivity(),
+        store.getMeta<number>('lastBackupAt'),
+        loadPlanData(),
+        store.getMeta<string>('reportSeen'),
+      ]);
+    return { catalog, units, cards, mistakes, activity, lastBackupAt, plan, reportSeen };
   }, [v]);
   const lex = useAsync(() => loadLexicon(), []);
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
-  const { catalog, units, cards, mistakes, activity, lastBackupAt, plan } = st.data;
+  const { catalog, units, cards, mistakes, activity, lastBackupAt, plan, reportSeen } = st.data;
   const now = Date.now();
   const todayK = dayKey(new Date());
   const today = activity.find((a) => a.day === todayK);
@@ -128,6 +131,10 @@ export default function HomePage() {
   // Có lộ trình thì mục tiêu ngày lấy theo quỹ thời gian của lộ trình.
   const dayGoal = plan.state.goal ? plan.state.goal.budget.minutesPerDay : goal;
   const left = Math.max(0, dayGoal - minutes);
+  // Tuần mới: mời xem báo cáo tuần trước (chỉ là thẻ trong app, không phải thông báo).
+  const lastWeek = lastWeekKey();
+  const lastWeekTotals = weekTotals(activity, lastWeek);
+  const showReport = reportSeen !== lastWeek && lastWeekTotals.activeDays > 0;
 
   return (
     <section>
@@ -166,6 +173,18 @@ export default function HomePage() {
             <GoalCard minutes={minutes} goal={dayGoal} activity={activity} />
             <ReviewCard words={words} grammar={grammar} mistakes={wrong} />
           </div>
+          {showReport && (
+            <Card aria-labelledby="report-card-h">
+              <CardTitle id="report-card-h">Báo cáo tuần trước</CardTitle>
+              <p>
+                Bạn học {lastWeekTotals.minutes} phút trong {lastWeekTotals.activeDays} ngày. Xem
+                điểm theo kỹ năng, lỗi hay gặp và gợi ý cho tuần này.
+              </p>
+              <LinkButton small variant="secondary" href={href('/report')}>
+                Xem báo cáo
+              </LinkButton>
+            </Card>
+          )}
           {remind && (
             <Note tone="warn" title="Nên sao lưu tiến độ">
               Tiến độ của bạn chỉ nằm trên trình duyệt này. Hãy xuất file sao lưu hoặc mã chuyển máy

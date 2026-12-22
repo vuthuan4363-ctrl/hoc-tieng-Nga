@@ -2,7 +2,7 @@
  * Mục tiêu ngày, chuỗi ngày học (có 1 ngày "đóng băng" mỗi tuần) và XP.
  * Không có đếm ngược gây áp lực; chuỗi ngày chỉ là thông tin khích lệ.
  */
-import type { DayActivity } from './storage/types';
+import type { DayActivity, ReportSkill } from './storage/types';
 
 /** YYYY-MM-DD theo giờ địa phương. */
 export function dayKey(d: Date | number): string {
@@ -12,12 +12,12 @@ export function dayKey(d: Date | number): string {
   return `${x.getFullYear()}-${m}-${day}`;
 }
 
-function parseDay(k: string): Date {
+export function parseDay(k: string): Date {
   const [y, m, d] = k.split('-').map(Number) as [number, number, number];
   return new Date(y, m - 1, d);
 }
 
-function addDays(d: Date, n: number): Date {
+export function addDays(d: Date, n: number): Date {
   const x = new Date(d);
   x.setDate(x.getDate() + n);
   return x;
@@ -34,7 +34,16 @@ export function emptyDay(day: string): DayActivity {
 }
 
 export function addToDay(a: DayActivity, delta: Partial<Omit<DayActivity, 'day'>>): DayActivity {
+  let skills = a.skills;
+  if (delta.skills) {
+    skills = { ...a.skills };
+    for (const [k, v] of Object.entries(delta.skills) as [ReportSkill, [number, number]][]) {
+      const cur = skills[k] ?? [0, 0];
+      skills[k] = [cur[0] + v[0], cur[1] + v[1]];
+    }
+  }
   return {
+    ...(skills ? { skills } : {}),
     day: a.day,
     seconds: a.seconds + (delta.seconds ?? 0),
     xp: a.xp + (delta.xp ?? 0),
