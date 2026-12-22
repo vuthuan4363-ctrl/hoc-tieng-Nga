@@ -30,3 +30,30 @@ export function glue(tokens: { text: string; ru: boolean }[]): Glued[] {
   });
   return out;
 }
+
+/** Từ tiếng Nga một hoặc hai chữ cái (в, с, к, на, из, до, не…), bỏ qua dấu trọng âm. */
+function isShort(text: string): boolean {
+  return text.normalize('NFD').replace(/\p{M}/gu, '').length <= 2;
+}
+
+/**
+ * Chia token thành các nhóm không được ngắt dòng bên trong: từ một, hai chữ cái (в, на, из, не…)
+ * đi liền với từ tiếng Nga ngay sau nó, như quy tắc trình bày chữ Nga. Trả về [đầu, cuối] (gồm cả hai đầu).
+ */
+export function bindShort(tokens: { text: string; ru: boolean }[]): [number, number][] {
+  const out: [number, number][] = [];
+  let i = 0;
+  while (i < tokens.length) {
+    let end = i;
+    while (
+      tokens[end]?.ru &&
+      isShort(tokens[end]!.text) &&
+      /^[ \u00A0]+$/u.test(tokens[end + 1]?.text ?? '') &&
+      tokens[end + 2]?.ru
+    )
+      end += 2;
+    out.push([i, end]);
+    i = end + 1;
+  }
+  return out;
+}

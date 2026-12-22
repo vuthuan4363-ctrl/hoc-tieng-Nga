@@ -1,0 +1,1769 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-17",
+  "level": "a1",
+  "order": 17,
+  "titleRu": "На вокза́ле",
+  "titleVi": "Ở nhà ga · отку́да, из / с, лете́ть",
+  "minutes": 55,
+  "topics": ["du lịch", "nhà ga", "tàu hoả", "máy bay"],
+  "goals": [
+    "Hỏi và trả lời Где? Куда́? Отку́да? với в / на / из / с.",
+    "Mua vé tàu: đi đâu, giờ nào, khứ hồi hay một chiều.",
+    "Nói đi bằng gì: е́хать на по́езде, лете́ть на самолёте.",
+    "Hiểu một thông báo đơn giản ở ga.",
+    "Đọc ё luôn có trọng âm."
+  ],
+  "vocab": [
+    {
+      "id": "poezd",
+      "ru": "по́езд",
+      "ipa": "ˈpo(j)ɪst",
+      "vi": ["tàu hoả"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "по́езда",
+        "nomPl": "поезда́"
+      },
+      "note": "Số nhiều bất quy tắc, nhấn cuối: поезда́. д cuối đọc [t].",
+      "examples": [
+        {
+          "ru": "По́езд идёт в Петербу́рг.",
+          "vi": "Tàu đi Peterburg."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "samoljot",
+      "ru": "самолёт",
+      "ipa": "səmɐˈlʲot",
+      "vi": ["máy bay"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "самолёта",
+        "nomPl": "самолёты"
+      },
+      "examples": [
+        {
+          "ru": "Я лечу́ на самолёте.",
+          "vi": "Tôi đi máy bay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kassir",
+      "ru": "касси́р",
+      "ipa": "kɐˈsʲir",
+      "vi": ["nhân viên bán vé, thu ngân"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "касси́ра",
+        "nomPl": "касси́ры"
+      },
+      "note": "Dùng cho cả nam và nữ.",
+      "examples": [
+        {
+          "ru": "Касси́р рабо́тает на вокза́ле.",
+          "vi": "Nhân viên bán vé làm việc ở ga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "aeroport",
+      "ru": "аэропо́рт",
+      "ipa": "ɐɛrɐˈport",
+      "vi": ["sân bay"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "аэропо́рта",
+        "nomPl": "аэропо́рты"
+      },
+      "note": "Đi đến sân bay: в аэропо́рт; ở sân bay: в аэропорту́.",
+      "examples": [
+        {
+          "ru": "Как е́хать в аэропо́рт?",
+          "vi": "Đi đến sân bay thế nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vagon",
+      "ru": "ваго́н",
+      "ipa": "vɐˈɡon",
+      "vi": ["toa tàu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ваго́на",
+        "nomPl": "ваго́ны"
+      },
+      "examples": [
+        {
+          "ru": "Мой ваго́н — пять.",
+          "vi": "Toa của tôi là toa năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kassa",
+      "ru": "ка́сса",
+      "ipa": "ˈkasə",
+      "vi": ["quầy bán vé; quầy thu ngân"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ка́ссы",
+        "nomPl": "ка́ссы"
+      },
+      "examples": [
+        {
+          "ru": "Где ка́сса?",
+          "vi": "Quầy bán vé ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "raspisanie",
+      "ru": "расписа́ние",
+      "ipa": "rəspʲɪˈsanʲɪjə",
+      "vi": ["lịch, thời gian biểu"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "расписа́ния",
+        "nomPl": "расписа́ния"
+      },
+      "examples": [
+        {
+          "ru": "Вот расписа́ние поездо́в.",
+          "vi": "Lịch tàu đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chemodan",
+      "ru": "чемода́н",
+      "ipa": "t͡ɕɪmɐˈdan",
+      "vi": ["va li"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "чемода́на",
+        "nomPl": "чемода́ны"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ большо́й чемода́н.",
+          "vi": "Tôi có một va li to."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nomer",
+      "ru": "но́мер",
+      "ipa": "ˈnomʲɪr",
+      "vi": ["số (thứ tự); phòng khách sạn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "но́мера",
+        "nomPl": "номера́"
+      },
+      "note": "Số nhiều nhấn cuối: номера́.",
+      "examples": [
+        {
+          "ru": "Како́й но́мер ваго́на?",
+          "vi": "Toa số mấy?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "puteshestvie",
+      "ru": "путеше́ствие",
+      "ipa": "pʊtʲɪˈʂɛstvʲɪjə",
+      "vi": ["chuyến du lịch, hành trình"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "путеше́ствия",
+        "nomPl": "путеше́ствия"
+      },
+      "examples": [
+        {
+          "ru": "Э́то бы́ло прекра́сное путеше́ствие.",
+          "vi": "Đó là một chuyến đi tuyệt vời."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "puteshestvovat",
+      "ru": "путеше́ствовать",
+      "ipa": "pʊtʲɪˈʂɛstvəvətʲ",
+      "vi": ["đi du lịch"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "путеше́ствую",
+        "pres2sg": "путеше́ствуешь",
+        "pres3pl": "путеше́ствуют"
+      },
+      "note": "-ова- → -у-: путеше́ствую.",
+      "examples": [
+        {
+          "ru": "Я люблю́ путеше́ствовать.",
+          "vi": "Tôi thích đi du lịch."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "letet",
+      "ru": "лете́ть",
+      "ipa": "lʲɪˈtʲetʲ",
+      "vi": ["bay (đang bay đến đâu)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "лечу́",
+        "pres2sg": "лети́шь",
+        "pres3pl": "летя́т",
+        "pastM": "лете́л",
+        "pastF": "лете́ла",
+        "pastPl": "лете́ли"
+      },
+      "note": "Nhóm 2, т → ч ở ngôi я: лечу́, лети́шь.",
+      "examples": [
+        {
+          "ru": "За́втра я лечу́ в Хано́й.",
+          "vi": "Mai tôi bay về Hà Nội."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otkuda",
+      "ru": "отку́да",
+      "ipa": "ɐtˈkudə",
+      "vi": ["từ đâu"],
+      "pos": "adv",
+      "note": "Отку́да? → из / с + cách 2.",
+      "examples": [
+        {
+          "ru": "Отку́да вы?",
+          "vi": "Anh/chị từ đâu đến?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obratno",
+      "ru": "обра́тно",
+      "ipa": "ɐˈbratnə",
+      "vi": ["trở lại, chiều về"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Биле́т туда́ и обра́тно.",
+          "vi": "Vé khứ hồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "opazdyvat",
+      "ru": "опа́здывать",
+      "ipa": "ɐˈpazdɨvətʲ",
+      "vi": ["đến muộn, trễ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "опа́здываю",
+        "pres2sg": "опа́здываешь",
+        "pres3pl": "опа́здывают"
+      },
+      "examples": [
+        {
+          "ru": "По́езд опа́здывает.",
+          "vi": "Tàu đến trễ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "passazhir",
+      "ru": "пассажи́р",
+      "ipa": "pəsɐˈʐɨr",
+      "vi": ["hành khách"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пассажи́ра",
+        "nomPl": "пассажи́ры"
+      },
+      "note": "ж cứng: [ʐɨ].",
+      "examples": [
+        {
+          "ru": "В ваго́не мно́го пассажи́ров.",
+          "vi": "Trong toa có nhiều hành khách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pervyj",
+      "ru": "пе́рвый",
+      "ipa": "ˈpʲervɨj",
+      "vi": ["thứ nhất, đầu tiên"],
+      "pos": "adj",
+      "forms": {
+        "fem": "пе́рвая",
+        "neut": "пе́рвое",
+        "plural": "пе́рвые"
+      },
+      "examples": [
+        {
+          "ru": "Я пе́рвый раз в Росси́и.",
+          "vi": "Đây là lần đầu tôi ở Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sleduyushchij",
+      "ru": "сле́дующий",
+      "ipa": "ˈslʲedʊjʊɕːɪj",
+      "vi": ["tiếp theo, sau"],
+      "pos": "adj",
+      "forms": {
+        "fem": "сле́дующая",
+        "neut": "сле́дующее",
+        "plural": "сле́дующие"
+      },
+      "examples": [
+        {
+          "ru": "Когда́ сле́дующий по́езд?",
+          "vi": "Chuyến tàu tiếp theo lúc nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peterburg",
+      "ru": "Петербу́рг",
+      "ipa": "pʲɪtʲɪrˈburk",
+      "vi": ["Peterburg (Saint Petersburg)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "Петербу́рга"
+      },
+      "note": "Tên đầy đủ là Sankt-Peterburg. г cuối đọc [k].",
+      "examples": [
+        {
+          "ru": "Петербу́рг — краси́вый го́род.",
+          "vi": "Peterburg là một thành phố đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở quầy bán vé",
+    "situation": "Minh muốn đi Peterburg vào cuối tuần và mua vé tàu ở ga Moskva.",
+    "speakers": [
+      {
+        "id": "kas",
+        "name": "Касси́р",
+        "role": "nhân viên bán vé (nữ)",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "kas",
+        "ru": "Здра́вствуйте! Слу́шаю вас.",
+        "vi": "Xin chào! Chị cần gì ạ?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Здра́вствуйте! Да́йте, пожа́луйста, оди́н биле́т до Петербу́рга.",
+        "vi": "Chào chị! Chị cho em một vé đi Peterburg ạ."
+      },
+      {
+        "speaker": "kas",
+        "ru": "Когда́ вы е́дете?",
+        "vi": "Em đi khi nào?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "В пя́тницу у́тром.",
+        "vi": "Sáng thứ sáu ạ."
+      },
+      {
+        "speaker": "kas",
+        "ru": "Есть по́езд в во́семь часо́в и в де́сять.",
+        "vi": "Có tàu lúc tám giờ và lúc mười giờ."
+      },
+      {
+        "speaker": "minh",
+        "ru": "В де́сять, пожа́луйста. А ско́лько сто́ит биле́т?",
+        "vi": "Chuyến mười giờ ạ. Vé bao nhiêu tiền ạ?"
+      },
+      {
+        "speaker": "kas",
+        "ru": "Три ты́сячи рубле́й. Вам туда́ и обра́тно?",
+        "vi": "Ba nghìn rúp. Em mua vé khứ hồi không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Нет, то́лько туда́. Обра́тно я лечу́ на самолёте.",
+        "vi": "Không ạ, chỉ chiều đi thôi. Chiều về em đi máy bay."
+      },
+      {
+        "speaker": "kas",
+        "ru": "Вы пе́рвый раз е́дете в Петербу́рг?",
+        "vi": "Em đi Peterburg lần đầu à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, я ещё не была́ там.",
+        "vi": "Vâng, em chưa đến đó bao giờ."
+      },
+      {
+        "speaker": "kas",
+        "ru": "Вот ваш биле́т: ваго́н пять, ме́сто два́дцать. По́езд идёт четы́ре часа́.",
+        "vi": "Vé của em đây: toa năm, chỗ hai mươi. Tàu chạy bốn tiếng."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Спаси́бо! А по́езд идёт с э́того вокза́ла?",
+        "vi": "Em cảm ơn! Tàu chạy từ ga này phải không ạ?"
+      },
+      {
+        "speaker": "kas",
+        "ru": "Да, с э́того. Не опа́здывайте!",
+        "vi": "Đúng rồi, từ ga này. Đừng đến muộn nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Где? Куда́? Отку́да?",
+      "id": "a1-17.g.otkuda",
+      "summary": "Ở đâu → в / на + cách 6. Đi đến đâu → в / на + cách 4. Từ đâu đến → из / с + cách 2. Từ dùng với в thì «từ» là из; từ dùng với на thì «từ» là с.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba câu hỏi",
+          "head": ["Câu hỏi", "Ví dụ"],
+          "rows": [
+            ["Где? (cách 6)", "в Москве́, на вокза́ле"],
+            ["Куда́? (cách 4)", "в Москву́, на вокза́л"],
+            ["Отку́да? (cách 2)", "из Москвы́, с вокза́ла"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "в ↔ из, на ↔ с",
+          "text": "Đã nói в университе́т thì về là из университе́та; đã nói на по́чту thì về là с по́чты. Nhớ theo cặp."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "до + cách 2",
+          "text": "до = đến tận, cho tới: биле́т до Петербу́рга (vé đi Peterburg), до ве́чера (đến tối)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Отку́да вы? — Я из Вьетна́ма.",
+              "vi": "Bạn từ đâu đến? — Tôi đến từ Việt Nam."
+            },
+            {
+              "ru": "По́езд идёт из Москвы́ в Петербу́рг.",
+              "vi": "Tàu chạy từ Moskva đến Peterburg."
+            },
+            {
+              "ru": "Ма́ма идёт с рабо́ты.",
+              "vi": "Mẹ đi làm về."
+            },
+            {
+              "ru": "Да́йте биле́т до Петербу́рга.",
+              "vi": "Cho tôi một vé đi Peterburg."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ thay giới từ: ở Moskva, đến Moskva, từ Moskva. Tiếng Nga đổi cả giới từ lẫn đuôi danh từ: в Москве́, в Москву́, из Москвы́.",
+        "Người Việt hay nói «с Москвы́». Moskva đi với в, nên «từ Moskva» là из Москвы́."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Đi bằng gì: е́хать на по́езде, лете́ть на самолёте",
+      "id": "a1-17.g.transport",
+      "summary": "Đi bằng xe, tàu → е́хать на + cách 6. Đi máy bay → лете́ть (bay) на самолёте. Tàu, xe buýt «đi» bằng идти́: по́езд идёт четы́ре часа́.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chia лете́ть",
+          "head": ["", "Hiện tại", "Quá khứ"],
+          "rows": [
+            ["я", "лечу́", "лете́л / лете́ла"],
+            ["ты", "лети́шь", "лете́л / лете́ла"],
+            ["он, она́", "лети́т", "лете́л / лете́ла"],
+            ["мы", "лети́м", "лете́ли"],
+            ["вы", "лети́те", "лете́ли"],
+            ["они́", "летя́т", "лете́ли"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "т → ч",
+          "text": "Giống хоте́ть → хочу́, ở лете́ть ngôi я đổi т thành ч: лечу́. Các ngôi khác giữ т."
+        },
+        {
+          "kind": "table",
+          "caption": "Phương tiện",
+          "head": ["Đi bằng", "Câu"],
+          "rows": [
+            ["tàu hoả", "Я е́ду на по́езде."],
+            ["xe buýt", "Мы е́дем на авто́бусе."],
+            ["máy bay", "Она́ лети́т на самолёте."]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Обра́тно я лечу́ на самолёте.",
+              "vi": "Chiều về tôi đi máy bay."
+            },
+            {
+              "ru": "По́езд идёт четы́ре часа́.",
+              "vi": "Tàu chạy bốn tiếng."
+            },
+            {
+              "ru": "Ле́том мы лете́ли во Вьетна́м.",
+              "vi": "Mùa hè chúng tôi bay về Việt Nam."
+            },
+            {
+              "ru": "Самолёт опа́здывает.",
+              "vi": "Máy bay bị trễ."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «đi máy bay», «đi tàu» dùng chung «đi». Tiếng Nga phân biệt: đi bằng phương tiện mặt đất → е́хать; bay → лете́ть.",
+        "Phương tiện «chạy» trong tiếng Việt → tiếng Nga dùng идти́: по́езд идёт, авто́бус идёт."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ё luôn mang trọng âm",
+    "id": "a1-17.pr.yo",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Chữ ё luôn được nhấn, nên từ có ё không cần đánh dấu trọng âm: самолёт, ещё, живёт, тёплый."
+      },
+      {
+        "kind": "p",
+        "text": "Trong sách báo, người Nga thường viết е thay cho ё. Người học cần biết từ nào có ё để đọc và nhấn đúng."
+      },
+      {
+        "kind": "table",
+        "caption": "Có ё",
+        "head": ["Từ", "Nhấn ở"],
+        "rows": [
+          ["самолёт", "-лё-"],
+          ["ещё", "-щё"],
+          ["тёплый", "тё-"],
+          ["идёт", "-дё-"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc ё thành е",
+        "text": "Đọc самолёт với [е] là sai cả âm lẫn trọng âm. ё = [jo] khi đứng đầu hoặc sau nguyên âm, = [o] làm mềm phụ âm đứng trước."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "самолёт",
+        "vi": "máy bay"
+      },
+      {
+        "ru": "Я лечу́ на самолёте.",
+        "vi": "Tôi đi máy bay."
+      },
+      {
+        "ru": "По́езд идёт.",
+        "vi": "Tàu đang chạy."
+      },
+      {
+        "ru": "Ещё оди́н биле́т, пожа́луйста.",
+        "vi": "Thêm một vé nữa ạ."
+      }
+    ],
+    "exercises": ["a1-17.p10", "a1-17.p11", "a1-17.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-17.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "по́езд",
+          "right": "tàu hoả"
+        },
+        {
+          "left": "самолёт",
+          "right": "máy bay"
+        },
+        {
+          "left": "ваго́н",
+          "right": "toa tàu"
+        },
+        {
+          "left": "ка́сса",
+          "right": "quầy bán vé"
+        },
+        {
+          "left": "чемода́н",
+          "right": "va li"
+        },
+        {
+          "left": "обра́тно",
+          "right": "chiều về"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p02",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-17.g.otkuda",
+      "difficulty": 1,
+      "prompt": "Я из …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Москвы́",
+          "correct": true,
+          "explain": "из + cách 2: Москва́ → Москвы́."
+        },
+        {
+          "text": "Москве́",
+          "correct": false,
+          "explain": "Москве́ là cách 6 (ở Moskva)."
+        },
+        {
+          "text": "Москву́",
+          "correct": false,
+          "explain": "Москву́ là cách 4 (đến Moskva)."
+        },
+        {
+          "text": "Москва́",
+          "correct": false,
+          "explain": "Sau из cần cách 2."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p03",
+      "type": "mcq",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-17.g.otkuda",
+      "difficulty": 1,
+      "prompt": "Па́па идёт … рабо́ты.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "с",
+          "correct": true,
+          "explain": "на рабо́ту ↔ с рабо́ты."
+        },
+        {
+          "text": "из",
+          "correct": false,
+          "explain": "рабо́та đi với на, nên «từ» là с."
+        },
+        {
+          "text": "на",
+          "correct": false,
+          "explain": "на рабо́ты không đúng; «từ chỗ làm» là с рабо́ты."
+        },
+        {
+          "text": "в",
+          "correct": false,
+          "explain": "в không dùng với рабо́та."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-17.g.otkuda",
+      "difficulty": 2,
+      "text": "По́езд идёт из [[0]] в [[1]].",
+      "translation": "Tàu chạy từ Moskva đến Peterburg.",
+      "gaps": [
+        {
+          "answers": ["Москвы́"],
+          "options": ["Москвы́", "Москве́", "Москву́"],
+          "traps": [
+            {
+              "answer": "Москве́",
+              "explain": "из + cách 2."
+            },
+            {
+              "answer": "Москву́",
+              "explain": "из + cách 2."
+            }
+          ]
+        },
+        {
+          "answers": ["Петербу́рг"],
+          "options": ["Петербу́рг", "Петербу́рге", "Петербу́рга"],
+          "traps": [
+            {
+              "answer": "Петербу́рге",
+              "explain": "Đến đâu → в + cách 4."
+            },
+            {
+              "answer": "Петербу́рга",
+              "explain": "Петербу́рга là cách 2; đến đâu → cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p05",
+      "type": "gap",
+      "instruction": "Chọn từ để hỏi đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-17.g.otkuda",
+      "difficulty": 2,
+      "text": "[[0]] вы? — Из Вьетна́ма. [[1]] вы е́дете? — В Петербу́рг.",
+      "translation": "Bạn từ đâu đến? — Từ Việt Nam. Bạn đi đâu? — Đi Peterburg.",
+      "gaps": [
+        {
+          "answers": ["Отку́да"],
+          "options": ["Отку́да", "Где", "Куда́"],
+          "traps": [
+            {
+              "answer": "Где",
+              "explain": "Câu trả lời có из → hỏi Отку́да."
+            },
+            {
+              "answer": "Куда́",
+              "explain": "Câu trả lời có из → hỏi Отку́да."
+            }
+          ]
+        },
+        {
+          "answers": ["Куда́"],
+          "options": ["Куда́", "Где", "Отку́да"],
+          "traps": [
+            {
+              "answer": "Где",
+              "explain": "Câu trả lời в + cách 4 → hỏi Куда́."
+            },
+            {
+              "answer": "Отку́да",
+              "explain": "Câu trả lời в + cách 4 → hỏi Куда́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p06",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-17.g.otkuda",
+      "difficulty": 1,
+      "prompt": "Да́йте, пожа́луйста, биле́т до …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Петербу́рга",
+          "correct": true,
+          "explain": "до + cách 2."
+        },
+        {
+          "text": "Петербу́рг",
+          "correct": false,
+          "explain": "Sau до cần cách 2."
+        },
+        {
+          "text": "Петербу́рге",
+          "correct": false,
+          "explain": "Петербу́рге là cách 6."
+        },
+        {
+          "text": "Петербу́ргу",
+          "correct": false,
+          "explain": "Петербу́ргу là cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p07",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì hiện tại.",
+      "skill": "grammar",
+      "grammarPoint": "a1-17.g.transport",
+      "difficulty": 2,
+      "text": "За́втра я [[0]] в Хано́й, а ты [[1]] в Петербу́рг.",
+      "translation": "Mai tôi bay về Hà Nội, còn cậu bay đi Peterburg.",
+      "gaps": [
+        {
+          "base": "лете́ть",
+          "form": "я",
+          "answers": ["лечу́"],
+          "traps": [
+            {
+              "answer": "лету́",
+              "explain": "т → ч ở ngôi я: лечу́."
+            }
+          ]
+        },
+        {
+          "base": "лете́ть",
+          "form": "ты",
+          "answers": ["лети́шь"],
+          "traps": [
+            {
+              "answer": "лече́шь",
+              "explain": "Chỉ ngôi я có ч."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p08",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-17.g.transport",
+      "difficulty": 2,
+      "prompt": "Tôi đi tàu hoả.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я е́ду на по́езде.",
+          "correct": true,
+          "explain": "е́хать на + cách 6."
+        },
+        {
+          "text": "Я иду́ на по́езде.",
+          "correct": false,
+          "explain": "Đi bằng phương tiện → е́хать."
+        },
+        {
+          "text": "Я лечу́ на по́езде.",
+          "correct": false,
+          "explain": "лете́ть dùng cho máy bay."
+        },
+        {
+          "text": "Я е́ду на по́езд.",
+          "correct": false,
+          "explain": "на по́езд (cách 4) = ra tàu; đi bằng tàu → на по́езде."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p09",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì quá khứ.",
+      "skill": "grammar",
+      "grammarPoint": "a1-17.g.transport",
+      "difficulty": 2,
+      "text": "Ле́том Минь [[0]] во Вьетна́м.",
+      "translation": "Mùa hè Minh (nữ) đã bay về Việt Nam.",
+      "gaps": [
+        {
+          "base": "лете́ть",
+          "form": "она́, quá khứ",
+          "answers": ["лете́ла"],
+          "traps": [
+            {
+              "answer": "лете́л",
+              "explain": "Minh là nữ → лете́ла."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "самолёт"
+      },
+      "prompt": "Trọng âm của từ bạn nghe rơi vào âm tiết nào?",
+      "options": [
+        {
+          "text": "Âm tiết cuối: -лёт",
+          "correct": true,
+          "explain": "ё luôn mang trọng âm."
+        },
+        {
+          "text": "Âm tiết đầu: са-",
+          "correct": false,
+          "explain": "са- không nhấn, đọc gần [sə]."
+        },
+        {
+          "text": "Âm tiết giữa: -мо-",
+          "correct": false,
+          "explain": "-мо- không nhấn, đọc gần [mɐ]."
+        },
+        {
+          "text": "Không có trọng âm",
+          "correct": false,
+          "explain": "Từ nhiều âm tiết luôn có trọng âm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "По́езд идёт."
+      },
+      "prompt": "Ở từ thứ hai, bạn nghe [jo] hay [je]?",
+      "options": [
+        {
+          "text": "[jo]",
+          "correct": true,
+          "explain": "идёт có ё → [ɪˈdʲot]."
+        },
+        {
+          "text": "[je]",
+          "correct": false,
+          "explain": "Đây là ё, không phải е."
+        },
+        {
+          "text": "[i]",
+          "correct": false,
+          "explain": "Âm nhấn là [o]."
+        },
+        {
+          "text": "[a]",
+          "correct": false,
+          "explain": "Âm nhấn là [o]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "по́езд nhấn ở đầu; аэропо́рт nhấn ở -по́-; опа́здывать nhấn ở -па́-.",
+      "words": ["по́езд", "ваго́н", "аэропо́рт", "расписа́ние", "чемода́н", "опа́здывать"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bạn từ đâu đến?",
+      "answers": ["Отку́да вы?", "Отку́да ты?"],
+      "traps": [
+        {
+          "answer": "Где вы?",
+          "explain": "Где = ở đâu; từ đâu → отку́да."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cho tôi một vé đi Peterburg.",
+      "answers": [
+        "Да́йте, пожа́луйста, биле́т до Петербу́рга.",
+        "Да́йте биле́т до Петербу́рга.",
+        "Да́йте, пожа́луйста, оди́н биле́т до Петербу́рга.",
+        "Да́йте оди́н биле́т до Петербу́рга."
+      ],
+      "traps": [
+        {
+          "answer": "Да́йте биле́т до Петербу́рг.",
+          "explain": "до + cách 2: до Петербу́рга."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Chiều về tôi đi máy bay.",
+      "answers": ["Обра́тно я лечу́ на самолёте.", "Я лечу́ обра́тно на самолёте."],
+      "traps": [
+        {
+          "answer": "Обра́тно я е́ду на самолёте.",
+          "explain": "Máy bay → лете́ть."
+        },
+        {
+          "answer": "Обра́тно я лечу́ на самолёт.",
+          "explain": "Bằng phương tiện → на + cách 6: на самолёте."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "из + cách 2.",
+      "sentence": "Я из Москва́.",
+      "errorIndex": 2,
+      "corrections": ["Москвы́"],
+      "translation": "Tôi đến từ Moskva.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "на рабо́ту ↔ с рабо́ты.",
+      "sentence": "Ма́ма идёт из рабо́ты.",
+      "errorIndex": 2,
+      "corrections": ["с"],
+      "translation": "Mẹ đi làm về.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "т → ч: лечу́.",
+      "sentence": "Я лету́ в Хано́й.",
+      "errorIndex": 1,
+      "corrections": ["лечу́"],
+      "translation": "Tôi bay về Hà Nội.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Когда́ сле́дующий по́езд?",
+      "alternatives": ["Сле́дующий по́езд когда́?"],
+      "translation": "Chuyến tàu tiếp theo lúc nào?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "По́езд идёт из Москвы́ в Петербу́рг.",
+      "alternatives": ["Из Москвы́ в Петербу́рг идёт по́езд.", "По́езд из Москвы́ идёт в Петербу́рг."],
+      "translation": "Tàu chạy từ Moskva đến Peterburg.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Моя́ подру́га И́ра лю́бит путеше́ствовать. Ле́том она́ была́ во Вьетна́ме: из Москвы́ в Хано́й она́ лете́ла на самолёте де́вять часо́в. А из Хано́я на мо́ре она́ е́хала на по́езде. Э́то бы́ло прекра́сное путеше́ствие!",
+      "translation": "Bạn tôi là Ira thích đi du lịch. Mùa hè cô ấy đã ở Việt Nam: từ Moskva đến Hà Nội cô ấy bay chín tiếng. Còn từ Hà Nội ra biển cô ấy đi tàu hoả. Đó là một chuyến đi tuyệt vời!",
+      "statements": [
+        {
+          "text": "Ira bay từ Moskva đến Hà Nội.",
+          "answer": "true",
+          "explain": "из Москвы́ в Хано́й она́ лете́ла на самолёте."
+        },
+        {
+          "text": "Ira đi từ Hà Nội ra biển bằng xe buýt.",
+          "answer": "false",
+          "explain": "она́ е́хала на по́езде."
+        },
+        {
+          "text": "Ira đi Việt Nam cùng gia đình.",
+          "answer": "ni",
+          "explain": "Văn bản không nói Ira đi cùng ai."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Здра́вствуйте! Оди́н биле́т до Петербу́рга, пожа́луйста.",
+        "Туда́ и обра́тно?",
+        "Нет, то́лько туда́.",
+        "Вот ваш биле́т: ваго́н три, ме́сто пять."
+      ],
+      "translation": [
+        "Chào chị! Cho em một vé đi Peterburg.",
+        "Khứ hồi không?",
+        "Không, chỉ chiều đi thôi.",
+        "Vé của em đây: toa ba, chỗ năm."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Mùa hè tôi (nữ) bay từ Moskva về Hà Nội.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ле́том я лете́ла из Москвы́ в Хано́й.",
+          "correct": true,
+          "explain": "лете́ла (nữ), из + cách 2, в + cách 4."
+        },
+        {
+          "text": "Ле́том я лете́л из Москвы́ в Хано́й.",
+          "correct": false,
+          "explain": "Người nói nữ → лете́ла."
+        },
+        {
+          "text": "Ле́том я лете́ла с Москвы́ в Хано́й.",
+          "correct": false,
+          "explain": "Moskva đi với в → «từ» là из."
+        },
+        {
+          "text": "Ле́том я лете́ла из Москвы́ в Хано́е.",
+          "correct": false,
+          "explain": "Đến đâu → cách 4: в Хано́й."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thông báo ở ga",
+    "intro": "Bạn đang ở ga và nghe thông báo về tàu đi Peterburg.",
+    "audio": [
+      {
+        "ru": "По́езд но́мер пятна́дцать Москва́ — Петербу́рг опа́здывает на два́дцать мину́т. Пассажи́ры, ваш по́езд идёт в де́сять часо́в два́дцать мину́т.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Tàu số mười lăm Moskva — Peterburg đến trễ hai mươi phút. Kính gửi hành khách, tàu của quý khách khởi hành lúc mười giờ hai mươi phút.",
+    "exercises": [
+      {
+        "id": "a1-17.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "По́езд но́мер пятна́дцать Москва́ — Петербу́рг опа́здывает на два́дцать мину́т. Пассажи́ры, ваш по́езд идёт в де́сять часо́в два́дцать мину́т."
+        },
+        "prompt": "Tàu đi Peterburg bị trễ bao lâu?",
+        "options": [
+          {
+            "text": "Hai mươi phút",
+            "correct": true,
+            "explain": "опа́здывает на два́дцать мину́т."
+          },
+          {
+            "text": "Mười lăm phút",
+            "correct": false,
+            "explain": "Mười lăm là số hiệu tàu."
+          },
+          {
+            "text": "Mười phút",
+            "correct": false,
+            "explain": "Hãy nghe lại: два́дцать = 20."
+          },
+          {
+            "text": "Không trễ",
+            "correct": false,
+            "explain": "По́езд опа́здывает."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "По́езд но́мер пятна́дцать Москва́ — Петербу́рг опа́здывает на два́дцать мину́т. Пассажи́ры, ваш по́езд идёт в де́сять часо́в два́дцать мину́т."
+        },
+        "prompt": "Tàu khởi hành lúc mấy giờ?",
+        "options": [
+          {
+            "text": "10:20",
+            "correct": true,
+            "explain": "в де́сять часо́в два́дцать мину́т."
+          },
+          {
+            "text": "10:00",
+            "correct": false,
+            "explain": "Tàu trễ 20 phút."
+          },
+          {
+            "text": "15:00",
+            "correct": false,
+            "explain": "15 là số hiệu tàu."
+          },
+          {
+            "text": "9:40",
+            "correct": false,
+            "explain": "Hãy nghe lại giờ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "самолёт viết với ё.",
+        "audio": {
+          "ru": "Я лечу́ на самолёте."
+        },
+        "answers": ["Я лечу́ на самолёте."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: mua vé tàu",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý nhấn đúng ё.",
+    "lines": [
+      {
+        "ru": "Да́йте, пожа́луйста, биле́т до Петербу́рга.",
+        "vi": "Cho tôi một vé đi Peterburg."
+      },
+      {
+        "ru": "Нет, то́лько туда́.",
+        "vi": "Không, chỉ chiều đi thôi."
+      },
+      {
+        "ru": "Когда́ сле́дующий по́езд?",
+        "vi": "Chuyến tàu tiếp theo lúc nào?"
+      },
+      {
+        "ru": "Я из Вьетна́ма, из Хано́я.",
+        "vi": "Tôi đến từ Việt Nam, từ Hà Nội."
+      },
+      {
+        "ru": "Ле́том я лете́ла во Вьетна́м.",
+        "vi": "Mùa hè tôi (nữ) đã bay về Việt Nam."
+      }
+    ],
+    "tasks": [
+      "Đóng vai mua vé tàu: nói đi đâu, ngày nào, giờ nào, khứ hồi hay một chiều.",
+      "Kể 3–4 câu về một chuyến đi: từ đâu đến đâu, đi bằng gì, đi bao lâu. Bạn nam dùng лете́л, е́хал.",
+      "Ghi âm «самолёт», «идёт», «ещё»; nghe lại: bạn đã nhấn đúng vào ё chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: kế hoạch chuyến đi",
+    "exercises": [
+      {
+        "id": "a1-17.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu về một chuyến đi bạn muốn làm hoặc đã làm: từ đâu đến đâu, đi bằng gì, đi bao lâu, ở đó bạn làm gì.",
+        "sample": "Я о́чень люблю́ путеше́ствовать. Ле́том я лете́ла из Москвы́ в Хано́й на самолёте. Самолёт лете́л де́вять часо́в. Пото́м я е́хала на по́езде на мо́ре. Там я гуля́ла и была́ в музе́е. Э́то бы́ло прекра́сное путеше́ствие!",
+        "sampleTranslation": "Tôi rất thích đi du lịch. Mùa hè tôi bay từ Moskva về Hà Nội. Máy bay bay chín tiếng. Sau đó tôi đi tàu ra biển. Ở đó tôi đi dạo và đi bảo tàng. Đó là một chuyến đi tuyệt vời!",
+        "criteria": [
+          "из / с + cách 2 (từ đâu), в / на + cách 4 (đến đâu).",
+          "е́хать на + cách 6 hoặc лете́ть на самолёте.",
+          "Động từ quá khứ hợp giống với người nói.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 25,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Tàu chạy từ Moskva đến Peterburg bốn tiếng.",
+        "answers": [
+          "По́езд идёт из Москвы́ в Петербу́рг четы́ре часа́.",
+          "Из Москвы́ в Петербу́рг по́езд идёт четы́ре часа́."
+        ],
+        "traps": [
+          {
+            "answer": "По́езд е́дет из Москвы́ в Петербу́рг четы́ре часа́.",
+            "explain": "Tàu xe «chạy» → идёт."
+          },
+          {
+            "answer": "По́езд идёт из Москвы́ в Петербу́рг четы́ре часо́в.",
+            "explain": "Sau 4 → часа́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi tàu ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nước Nga rất rộng, nên tàu hoả là cách đi lại quen thuộc. Tuyến tàu xuyên Siberia từ Moskva đến Vladivostok dài hơn chín nghìn ki-lô-mét và đi mất gần một tuần."
+      },
+      {
+        "kind": "p",
+        "text": "Giữa Moskva và Peterburg có tàu nhanh Sapsan, chạy khoảng bốn tiếng. Trên tàu đêm, hành khách được phát ga gối, có nước sôi để pha trà; người phục vụ toa mang trà trong cốc có quai kim loại truyền thống."
+      },
+      {
+        "kind": "p",
+        "text": "Mua vé tàu ở Nga cần hộ chiếu: tên trên vé phải khớp với giấy tờ. Ở mỗi toa có nhân viên kiểm tra vé và hộ chiếu trước khi lên tàu."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Câu hữu ích",
+        "text": "«Где ка́сса?» — Quầy bán vé ở đâu? «Како́й ваго́н?» — Toa số mấy? «Когда́ сле́дующий по́езд?» — Chuyến tiếp theo lúc nào?"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["ở đâu", "в / на + cách 6", "в Москве́, на вокза́ле"],
+        ["đến đâu", "в / на + cách 4", "в Москву́, на вокза́л"],
+        ["từ đâu", "из / с + cách 2", "из Москвы́, с вокза́ла"],
+        ["đi bằng gì", "е́хать на + cách 6; лете́ть", "на по́езде, на самолёте"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-17.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Она́ из …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Петербу́рга",
+            "correct": true,
+            "explain": "из + cách 2."
+          },
+          {
+            "text": "Петербу́рге",
+            "correct": false,
+            "explain": "Cách 6."
+          },
+          {
+            "text": "Петербу́рг",
+            "correct": false,
+            "explain": "Cách 1 hoặc 4."
+          },
+          {
+            "text": "Петербу́ргу",
+            "correct": false,
+            "explain": "Cách 3."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t02",
+        "type": "mcq",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы идём … вокза́ла.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "с",
+            "correct": true,
+            "explain": "на вокза́л ↔ с вокза́ла."
+          },
+          {
+            "text": "из",
+            "correct": false,
+            "explain": "вокза́л đi với на, nên «từ» là с."
+          },
+          {
+            "text": "в",
+            "correct": false,
+            "explain": "Cần «từ»."
+          },
+          {
+            "text": "на",
+            "correct": false,
+            "explain": "Cần «từ»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t03",
+        "type": "inflect",
+        "instruction": "Chia động từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Они́ [[0]] в Хано́й.",
+        "translation": "Họ bay về Hà Nội.",
+        "gaps": [
+          {
+            "base": "лете́ть",
+            "form": "они́",
+            "answers": ["летя́т"],
+            "traps": [
+              {
+                "answer": "лечу́т",
+                "explain": "Chỉ ngôi я có ч."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t04",
+        "type": "gap",
+        "instruction": "Chọn từ để hỏi đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "[[0]] идёт по́езд? — Из Москвы́.",
+        "translation": "Tàu chạy từ đâu? — Từ Moskva.",
+        "gaps": [
+          {
+            "answers": ["Отку́да"],
+            "options": ["Отку́да", "Куда́", "Где"],
+            "traps": [
+              {
+                "answer": "Куда́",
+                "explain": "Trả lời из → Отку́да."
+              },
+              {
+                "answer": "Где",
+                "explain": "Trả lời из → Отку́да."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t05",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Chúng tôi đi xe buýt.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Мы е́дем на авто́бусе.",
+            "correct": true,
+            "explain": "е́хать на + cách 6."
+          },
+          {
+            "text": "Мы идём на авто́бусе.",
+            "correct": false,
+            "explain": "Bằng phương tiện → е́хать."
+          },
+          {
+            "text": "Мы е́дем на авто́бус.",
+            "correct": false,
+            "explain": "Cần cách 6."
+          },
+          {
+            "text": "Мы лети́м на авто́бусе.",
+            "correct": false,
+            "explain": "лете́ть = bay."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "аэропо́рт",
+            "right": "sân bay"
+          },
+          {
+            "left": "пассажи́р",
+            "right": "hành khách"
+          },
+          {
+            "left": "расписа́ние",
+            "right": "lịch"
+          },
+          {
+            "left": "пе́рвый",
+            "right": "đầu tiên"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "По́езд опа́здывает."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Tàu đến trễ.",
+            "correct": true,
+            "explain": "опа́здывать = trễ."
+          },
+          {
+            "text": "Tàu đã đến.",
+            "correct": false,
+            "explain": "Không có nghĩa này."
+          },
+          {
+            "text": "Tàu chạy nhanh.",
+            "correct": false,
+            "explain": "«Nhanh» là бы́стро."
+          },
+          {
+            "text": "Tàu chạy bốn tiếng.",
+            "correct": false,
+            "explain": "Không có số giờ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi đến từ Việt Nam.",
+        "answers": ["Я из Вьетна́ма."],
+        "traps": [
+          {
+            "answer": "Я с Вьетна́ма.",
+            "explain": "Вьетна́м đi với в → из."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["чемода́н", "пассажи́р", "обра́тно"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-17.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Bằng phương tiện → на + cách 6.",
+        "sentence": "Я е́ду на по́езд в Петербу́рг.",
+        "errorIndex": 3,
+        "corrections": ["по́езде"],
+        "translation": "Tôi đi tàu đến Peterburg.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

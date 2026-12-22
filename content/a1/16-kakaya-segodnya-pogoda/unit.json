@@ -1,0 +1,1727 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-16",
+  "level": "a1",
+  "order": 16,
+  "titleRu": "Кака́я сего́дня пого́да?",
+  "titleVi": "Hôm nay thời tiết thế nào? · хо́лодно, мне тепло́, гра́дус",
+  "minutes": 50,
+  "topics": ["thời tiết", "mùa", "nhiệt độ", "khí hậu"],
+  "goals": [
+    "Hỏi và nói về thời tiết: Сего́дня хо́лодно, идёт снег.",
+    "Nói mình thấy nóng, lạnh: мне жа́рко, мне хо́лодно.",
+    "Kể thời tiết hôm qua và ngày mai: бы́ло, шёл, бу́дет.",
+    "Nói nhiệt độ với гра́дус đúng dạng.",
+    "Không đọc phụ âm câm: со́лнце, здра́вствуйте."
+  ],
+  "vocab": [
+    {
+      "id": "segodnja",
+      "ru": "сего́дня",
+      "ipa": "sʲɪˈvodnʲə",
+      "vi": ["hôm nay"],
+      "pos": "adv",
+      "note": "г đọc là [v]: [sʲɪˈvodnʲə].",
+      "examples": [
+        {
+          "ru": "Сего́дня хо́лодно.",
+          "vi": "Hôm nay trời lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zavtra",
+      "ru": "за́втра",
+      "ipa": "ˈzaftrə",
+      "vi": ["ngày mai"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "За́втра бу́дет со́лнце.",
+          "vi": "Ngày mai trời nắng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "teplo",
+      "ru": "тепло́",
+      "ipa": "tʲɪˈplo",
+      "vi": ["ấm, ấm áp"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Сего́дня тепло́.",
+          "vi": "Hôm nay trời ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "holodno",
+      "ru": "хо́лодно",
+      "ipa": "ˈxolədnə",
+      "vi": ["lạnh (trời lạnh, thấy lạnh)"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Мне хо́лодно.",
+          "vi": "Tôi thấy lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Hai chữ о không nhấn: [ˈxolədnə]."
+    },
+    {
+      "id": "zharko",
+      "ru": "жа́рко",
+      "ipa": "ˈʐarkə",
+      "vi": ["nóng"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Ле́том в Хано́е жа́рко.",
+          "vi": "Mùa hè ở Hà Nội nóng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "solntse",
+      "ru": "со́лнце",
+      "ipa": "ˈsont͡sə",
+      "vi": ["mặt trời; nắng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "со́лнца"
+      },
+      "note": "Chữ л không đọc: [ˈsont͡sə].",
+      "examples": [
+        {
+          "ru": "Сего́дня со́лнце.",
+          "vi": "Hôm nay trời nắng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "veter",
+      "ru": "ве́тер",
+      "ipa": "ˈvʲetʲɪr",
+      "vi": ["gió"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ве́тра",
+        "nomPl": "ве́тры"
+      },
+      "note": "Mất е khi biến đổi: ве́тер → ве́тра.",
+      "examples": [
+        {
+          "ru": "Сего́дня си́льный ве́тер.",
+          "vi": "Hôm nay gió mạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gradus",
+      "ru": "гра́дус",
+      "ipa": "ˈɡradʊs",
+      "vi": ["độ (nhiệt độ)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "гра́дуса",
+        "nomPl": "гра́дусы"
+      },
+      "note": "оди́н гра́дус, два гра́дуса, пять гра́дусов.",
+      "examples": [
+        {
+          "ru": "Сейча́с пять гра́дусов.",
+          "vi": "Bây giờ là năm độ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "minus",
+      "ru": "ми́нус",
+      "ipa": "ˈmʲinʊs",
+      "vi": ["âm (dưới không độ)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ми́нуса"
+      },
+      "examples": [
+        {
+          "ru": "Зимо́й в Москве́ ми́нус де́сять.",
+          "vi": "Mùa đông ở Moskva âm mười độ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plyus",
+      "ru": "плюс",
+      "ipa": "plʲus",
+      "vi": ["dương (trên không độ)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "плю́са"
+      },
+      "examples": [
+        {
+          "ru": "Сего́дня плюс два́дцать.",
+          "vi": "Hôm nay hai mươi độ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tyoplyj",
+      "ru": "тёплый",
+      "ipa": "ˈtʲoplɨj",
+      "vi": ["ấm"],
+      "pos": "adj",
+      "forms": {
+        "fem": "тёплая",
+        "neut": "тёплое",
+        "plural": "тёплые"
+      },
+      "note": "тёплый ↔ тепло́: trọng âm và ё đổi chỗ.",
+      "examples": [
+        {
+          "ru": "У меня́ есть тёплая ку́ртка.",
+          "vi": "Tôi có áo khoác ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "holodnyj",
+      "ru": "холо́дный",
+      "ipa": "xɐˈlodnɨj",
+      "vi": ["lạnh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "холо́дная",
+        "neut": "холо́дное",
+        "plural": "холо́дные"
+      },
+      "examples": [
+        {
+          "ru": "Э́то холо́дная зима́.",
+          "vi": "Đây là một mùa đông lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "холо́дный nhấn ở -ло́-, còn хо́лодно nhấn ở đầu."
+    },
+    {
+      "id": "prekrasnyj",
+      "ru": "прекра́сный",
+      "ipa": "prʲɪˈkrasnɨj",
+      "vi": ["tuyệt đẹp, tuyệt vời"],
+      "pos": "adj",
+      "forms": {
+        "fem": "прекра́сная",
+        "neut": "прекра́сное",
+        "plural": "прекра́сные"
+      },
+      "examples": [
+        {
+          "ru": "Сего́дня прекра́сная пого́да!",
+          "vi": "Hôm nay thời tiết tuyệt quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uzhasnyj",
+      "ru": "ужа́сный",
+      "ipa": "ʊˈʐasnɨj",
+      "vi": ["kinh khủng, rất tệ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ужа́сная",
+        "neut": "ужа́сное",
+        "plural": "ужа́сные"
+      },
+      "examples": [
+        {
+          "ru": "Вчера́ была́ ужа́сная пого́да.",
+          "vi": "Hôm qua thời tiết tệ kinh khủng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prognoz",
+      "ru": "прогно́з",
+      "ipa": "prɐɡˈnos",
+      "vi": ["dự báo"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "прогно́за",
+        "nomPl": "прогно́зы"
+      },
+      "note": "з cuối đọc thành [s].",
+      "examples": [
+        {
+          "ru": "Како́й прогно́з на за́втра?",
+          "vi": "Dự báo cho ngày mai thế nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nebo",
+      "ru": "не́бо",
+      "ipa": "ˈnʲebə",
+      "vi": ["bầu trời"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "не́ба"
+      },
+      "examples": [
+        {
+          "ru": "Не́бо сего́дня голубо́е.",
+          "vi": "Hôm nay trời xanh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "goluboj",
+      "ru": "голубо́й",
+      "ipa": "ɡəlʊˈboj",
+      "vi": ["xanh da trời"],
+      "pos": "adj",
+      "forms": {
+        "fem": "голуба́я",
+        "neut": "голубо́е",
+        "plural": "голубы́е"
+      },
+      "examples": [
+        {
+          "ru": "У неё голубы́е глаза́.",
+          "vi": "Cô ấy có đôi mắt xanh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "klimat",
+      "ru": "кли́мат",
+      "ipa": "ˈklʲimət",
+      "vi": ["khí hậu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "кли́мата"
+      },
+      "examples": [
+        {
+          "ru": "Во Вьетна́ме тёплый кли́мат.",
+          "vi": "Việt Nam có khí hậu ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kurtka",
+      "ru": "ку́ртка",
+      "ipa": "ˈkurtkə",
+      "vi": ["áo khoác"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ку́ртки",
+        "nomPl": "ку́ртки"
+      },
+      "examples": [
+        {
+          "ru": "Где моя́ ку́ртка?",
+          "vi": "Áo khoác của tôi đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Mùa đông đầu tiên",
+    "situation": "Tháng mười hai ở Moskva. Masha gọi điện cho Minh.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, приве́т! Как дела́?",
+        "vi": "Minh, chào cậu! Cậu khoẻ không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Приве́т! Хорошо́, но мне хо́лодно. Кака́я сего́дня пого́да?",
+        "vi": "Chào cậu! Mình khoẻ, nhưng mình thấy lạnh. Hôm nay thời tiết thế nào?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Сего́дня ми́нус де́сять. И идёт снег.",
+        "vi": "Hôm nay âm mười độ. Lại còn có tuyết rơi."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Ми́нус де́сять! А в Хано́е сейча́с плюс три́дцать. Там жа́рко.",
+        "vi": "Âm mười độ! Còn ở Hà Nội bây giờ ba mươi độ. Ở đó nóng lắm."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ты не лю́бишь зи́му?",
+        "vi": "Cậu không thích mùa đông à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Люблю́! Снег о́чень краси́вый. Но ве́тер си́льный, а у меня́ нет тёплой ку́ртки.",
+        "vi": "Thích chứ! Tuyết đẹp lắm. Nhưng gió mạnh, mà mình lại không có áo khoác ấm."
+      },
+      {
+        "speaker": "masha",
+        "ru": "За́втра я иду́ в магази́н. Хо́чешь вме́сте?",
+        "vi": "Mai mình đi cửa hàng. Cậu muốn đi cùng không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Хочу́! А како́й прогно́з на за́втра?",
+        "vi": "Muốn chứ! Thế dự báo ngày mai thế nào?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "За́втра бу́дет ми́нус два и со́лнце.",
+        "vi": "Mai trời âm hai độ và có nắng."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Отли́чно! А пото́м гуля́ем в па́рке?",
+        "vi": "Tuyệt! Thế sau đó mình đi dạo công viên nhé?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Коне́чно!",
+        "vi": "Tất nhiên rồi!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Nói về thời tiết: câu không có chủ ngữ",
+      "id": "a1-16.g.pogoda",
+      "summary": "Tiếng Nga nói «nóng», «lạnh» bằng một trạng từ, không cần chủ ngữ: Сего́дня хо́лодно. Muốn nói ai thấy lạnh → cách 3: Мне хо́лодно. Mưa, tuyết thì «đang đi»: идёт дождь, идёт снег.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bây giờ, hôm qua, ngày mai",
+          "head": ["Hiện tại", "Quá khứ", "Tương lai"],
+          "rows": [
+            ["Хо́лодно.", "Бы́ло хо́лодно.", "Бу́дет хо́лодно."],
+            ["Мне тепло́.", "Мне бы́ло тепло́.", "Мне бу́дет тепло́."],
+            ["Идёт дождь.", "Шёл дождь.", "Бу́дет дождь."],
+            ["Идёт снег.", "Шёл снег.", "Бу́дет снег."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Quá khứ của идти́",
+          "text": "идти́ có quá khứ bất quy tắc: шёл (giống đực), шла (giống cái), шли (số nhiều). дождь, снег là giống đực → шёл дождь, шёл снег."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "бу́дет = sẽ",
+          "text": "Ngày mai sẽ thế nào → бу́дет: За́втра бу́дет жа́рко. Thì tương lai sẽ học kỹ ở A2; ở đây chỉ cần nhớ cụm бу́дет + từ chỉ thời tiết."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Сего́дня жа́рко.",
+              "vi": "Hôm nay trời nóng."
+            },
+            {
+              "ru": "Вчера́ бы́ло хо́лодно.",
+              "vi": "Hôm qua trời lạnh."
+            },
+            {
+              "ru": "Мне хо́лодно.",
+              "vi": "Tôi thấy lạnh."
+            },
+            {
+              "ru": "Вчера́ шёл снег.",
+              "vi": "Hôm qua tuyết rơi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «Trời lạnh» có chủ ngữ «trời». Tiếng Nga không có «trời»: chỉ nói Хо́лодно.",
+        "Người thấy lạnh không ở cách 1: Мне хо́лодно (không nói «Я хо́лодно»), giống мне ну́жно ở bài trước.",
+        "Tiếng Việt «mưa rơi», «tuyết rơi»; tiếng Nga «mưa đi»: идёт дождь."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Nhiệt độ: гра́дус sau số",
+      "id": "a1-16.g.gradus",
+      "summary": "Sau số, гра́дус đổi dạng như рубль: 1 → гра́дус, 2–4 → гра́дуса, 5–20 → гра́дусов. Trên không độ là плюс, dưới không độ là ми́нус.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "гра́дус sau số",
+          "head": ["Số", "Dạng", "Ví dụ"],
+          "rows": [
+            ["1, 21, 31", "гра́дус", "два́дцать оди́н гра́дус"],
+            ["2, 3, 4, 22…", "гра́дуса", "три гра́дуса"],
+            ["5–20, 25…", "гра́дусов", "пятна́дцать гра́дусов"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Bỏ гра́дус cũng được",
+          "text": "Khi nói chuyện, người Nga hay chỉ nói số: «Сего́дня ми́нус де́сять» — ai cũng hiểu là độ."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Сейча́с плюс оди́н гра́дус.",
+              "vi": "Bây giờ là một độ."
+            },
+            {
+              "ru": "Сего́дня ми́нус три гра́дуса.",
+              "vi": "Hôm nay âm ba độ."
+            },
+            {
+              "ru": "Ле́том в Хано́е три́дцать пять гра́дусов.",
+              "vi": "Mùa hè ở Hà Nội ba mươi lăm độ."
+            },
+            {
+              "ru": "Ско́лько сего́дня гра́дусов?",
+              "vi": "Hôm nay bao nhiêu độ?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «độ» không đổi: một độ, năm độ. Tiếng Nga đổi đuôi theo số, giống рубль ở bài mua sắm: оди́н рубль, два рубля́, пять рубле́й."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Phụ âm không đọc",
+    "id": "a1-16.pr.silent",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong một số cụm phụ âm, có chữ viết ra nhưng không đọc: со́лнце đọc [ˈsont͡sə], không có [л]; здра́вствуйте đọc [ˈzdrastvʊjtʲe], chữ в đầu tiên không đọc; чу́вствовать đọc [ˈt͡ɕustvəvətʲ]."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết và đọc",
+        "head": ["Viết", "Đọc"],
+        "rows": [
+          ["со́лнце", "[ˈsont͡sə]"],
+          ["здра́вствуйте", "[ˈzdrastvʊjtʲe]"],
+          ["чу́вствую", "[ˈt͡ɕustvʊjʊ]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc theo chữ",
+        "text": "Người mới học hay cố đọc đủ mọi chữ: «xôn-lơ-nư-xê». Hãy nghe audio và đọc liền: [ˈsont͡sə]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "со́лнце",
+        "vi": "mặt trời"
+      },
+      {
+        "ru": "Сего́дня со́лнце.",
+        "vi": "Hôm nay trời nắng."
+      },
+      {
+        "ru": "Здра́вствуйте!",
+        "vi": "Xin chào!"
+      },
+      {
+        "ru": "Я чу́вствую себя́ хорошо́.",
+        "vi": "Tôi thấy khoẻ."
+      }
+    ],
+    "exercises": ["a1-16.p10", "a1-16.p11", "a1-16.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-16.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "тепло́",
+          "right": "ấm"
+        },
+        {
+          "left": "хо́лодно",
+          "right": "lạnh"
+        },
+        {
+          "left": "жа́рко",
+          "right": "nóng"
+        },
+        {
+          "left": "ве́тер",
+          "right": "gió"
+        },
+        {
+          "left": "со́лнце",
+          "right": "mặt trời"
+        },
+        {
+          "left": "прогно́з",
+          "right": "dự báo"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p02",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-16.g.pogoda",
+      "difficulty": 1,
+      "prompt": "Tôi thấy lạnh.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мне хо́лодно.",
+          "correct": true,
+          "explain": "Người thấy lạnh ở cách 3: мне."
+        },
+        {
+          "text": "Я хо́лодно.",
+          "correct": false,
+          "explain": "Không dùng cách 1 với хо́лодно."
+        },
+        {
+          "text": "Меня́ хо́лодно.",
+          "correct": false,
+          "explain": "меня́ là cách 2 hoặc 4."
+        },
+        {
+          "text": "Я холо́дный.",
+          "correct": false,
+          "explain": "Я холо́дный = tôi (là người) lạnh lùng, lạnh ngắt; không phải «tôi thấy lạnh»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-16.g.pogoda",
+      "difficulty": 1,
+      "prompt": "Вчера́ … дождь.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "шёл",
+          "correct": true,
+          "explain": "Quá khứ của идти́, giống đực (дождь): шёл."
+        },
+        {
+          "text": "шла",
+          "correct": false,
+          "explain": "шла là giống cái; дождь là giống đực."
+        },
+        {
+          "text": "идёт",
+          "correct": false,
+          "explain": "Hôm qua → quá khứ."
+        },
+        {
+          "text": "шли",
+          "correct": false,
+          "explain": "шли là số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-16.g.pogoda",
+      "difficulty": 2,
+      "text": "Сего́дня [[0]] снег, а вчера́ [[1]] дождь.",
+      "translation": "Hôm nay tuyết rơi, còn hôm qua trời mưa.",
+      "gaps": [
+        {
+          "answers": ["идёт"],
+          "options": ["идёт", "шёл", "бу́дет"],
+          "traps": [
+            {
+              "answer": "шёл",
+              "explain": "Hôm nay → hiện tại: идёт."
+            },
+            {
+              "answer": "бу́дет",
+              "explain": "бу́дет nói về tương lai."
+            }
+          ]
+        },
+        {
+          "answers": ["шёл"],
+          "options": ["шёл", "идёт", "бу́дет"],
+          "traps": [
+            {
+              "answer": "идёт",
+              "explain": "Hôm qua → quá khứ: шёл."
+            },
+            {
+              "answer": "бу́дет",
+              "explain": "бу́дет nói về tương lai."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-16.g.pogoda",
+      "difficulty": 2,
+      "text": "Вчера́ [[0]] жа́рко, а за́втра [[1]] хо́лодно.",
+      "translation": "Hôm qua trời nóng, còn ngày mai trời sẽ lạnh.",
+      "gaps": [
+        {
+          "answers": ["бы́ло"],
+          "options": ["бы́ло", "был", "бу́дет"],
+          "traps": [
+            {
+              "answer": "был",
+              "explain": "Câu không có chủ ngữ → giống trung: бы́ло."
+            },
+            {
+              "answer": "бу́дет",
+              "explain": "Hôm qua → quá khứ."
+            }
+          ]
+        },
+        {
+          "answers": ["бу́дет"],
+          "options": ["бу́дет", "бы́ло", "есть"],
+          "traps": [
+            {
+              "answer": "бы́ло",
+              "explain": "Ngày mai → tương lai: бу́дет."
+            },
+            {
+              "answer": "есть",
+              "explain": "есть không dùng ở đây."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p06",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-16.g.gradus",
+      "difficulty": 1,
+      "prompt": "Сего́дня ми́нус три …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "гра́дуса",
+          "correct": true,
+          "explain": "Sau 2, 3, 4 → гра́дуса."
+        },
+        {
+          "text": "гра́дусов",
+          "correct": false,
+          "explain": "гра́дусов dùng sau 5–20."
+        },
+        {
+          "text": "гра́дус",
+          "correct": false,
+          "explain": "гра́дус dùng sau 1, 21, 31."
+        },
+        {
+          "text": "гра́дусы",
+          "correct": false,
+          "explain": "Sau số không dùng dạng số nhiều cách 1."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-16.g.gradus",
+      "difficulty": 3,
+      "text": "У́тром бы́ло пять [[0]], а сейча́с два́дцать оди́н [[1]].",
+      "translation": "Buổi sáng năm độ, còn bây giờ hai mươi mốt độ.",
+      "gaps": [
+        {
+          "answers": ["гра́дусов"],
+          "options": ["гра́дусов", "гра́дуса", "гра́дус"],
+          "traps": [
+            {
+              "answer": "гра́дуса",
+              "explain": "Sau 5 → гра́дусов."
+            },
+            {
+              "answer": "гра́дус",
+              "explain": "Sau 5 → гра́дусов."
+            }
+          ]
+        },
+        {
+          "answers": ["гра́дус"],
+          "options": ["гра́дус", "гра́дуса", "гра́дусов"],
+          "traps": [
+            {
+              "answer": "гра́дуса",
+              "explain": "Số tận cùng bằng 1 → гра́дус."
+            },
+            {
+              "answer": "гра́дусов",
+              "explain": "Số tận cùng bằng 1 → гра́дус."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p08",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "prompt": "Э́то … ку́ртка.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "тёплая",
+          "correct": true,
+          "explain": "ку́ртка giống cái → тёплая."
+        },
+        {
+          "text": "тёплый",
+          "correct": false,
+          "explain": "тёплый là giống đực."
+        },
+        {
+          "text": "тепло́",
+          "correct": false,
+          "explain": "тепло́ là trạng từ (trời ấm), không đứng trước danh từ."
+        },
+        {
+          "text": "тёплое",
+          "correct": false,
+          "explain": "тёплое là giống trung."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p09",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Hôm nay trời nóng.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Сего́дня жа́рко.",
+          "correct": true,
+          "explain": "Thời tiết → trạng từ, không có chủ ngữ."
+        },
+        {
+          "text": "Сего́дня тепло́.",
+          "correct": false,
+          "explain": "тепло́ = ấm, chưa phải nóng."
+        },
+        {
+          "text": "Сего́дня есть жа́рко.",
+          "correct": false,
+          "explain": "Không thêm есть."
+        },
+        {
+          "text": "Сего́дня я жа́рко.",
+          "correct": false,
+          "explain": "Người thấy nóng ở cách 3: мне жа́рко."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "со́лнце"
+      },
+      "prompt": "Bạn có nghe thấy âm [л] trong từ này không?",
+      "options": [
+        {
+          "text": "Không",
+          "correct": true,
+          "explain": "Trong со́лнце, chữ л không đọc: [ˈsont͡sə]."
+        },
+        {
+          "text": "Có, rất rõ",
+          "correct": false,
+          "explain": "Hãy nghe lại: không có [л]."
+        },
+        {
+          "text": "Có, ở cuối từ",
+          "correct": false,
+          "explain": "Cuối từ là [t͡sə]."
+        },
+        {
+          "text": "Có, ở đầu từ",
+          "correct": false,
+          "explain": "Đầu từ là [s]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Здра́вствуйте!"
+      },
+      "prompt": "Bạn nghe thấy mấy âm [в] trong từ này?",
+      "options": [
+        {
+          "text": "Một",
+          "correct": true,
+          "explain": "Chữ в đầu tiên không đọc: [ˈzdrastvʊjtʲe]."
+        },
+        {
+          "text": "Hai",
+          "correct": false,
+          "explain": "Viết hai chữ в nhưng chỉ đọc một."
+        },
+        {
+          "text": "Không có",
+          "correct": false,
+          "explain": "Vẫn có một [v] trước [ʊ]."
+        },
+        {
+          "text": "Ba",
+          "correct": false,
+          "explain": "Từ này chỉ viết hai chữ в."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "хо́лодно nhấn ở đầu, nhưng холо́дный nhấn ở -ло́-; тепло́ nhấn ở cuối, nhưng тёплый nhấn ở đầu.",
+      "words": ["хо́лодно", "холо́дный", "тепло́", "тёплый", "прогно́з", "прекра́сный"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hôm nay trời lạnh.",
+      "answers": ["Сего́дня хо́лодно."],
+      "traps": [
+        {
+          "answer": "Сего́дня холо́дный.",
+          "explain": "Thời tiết → trạng từ хо́лодно."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hôm qua tuyết rơi.",
+      "answers": ["Вчера́ шёл снег.", "Вчера́ был снег."],
+      "traps": [
+        {
+          "answer": "Вчера́ шла снег.",
+          "explain": "снег giống đực → шёл."
+        },
+        {
+          "answer": "Вчера́ идёт снег.",
+          "explain": "Hôm qua → quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Ngày mai sẽ ấm, hai mươi độ.",
+      "answers": [
+        "За́втра бу́дет тепло́, два́дцать гра́дусов.",
+        "За́втра бу́дет тепло́, плюс два́дцать.",
+        "За́втра бу́дет тепло́, два́дцать."
+      ],
+      "traps": [
+        {
+          "answer": "За́втра бу́дет тепло́, два́дцать гра́дуса.",
+          "explain": "Sau 20 → гра́дусов."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Người thấy lạnh ở cách 3: мне.",
+      "sentence": "Я о́чень хо́лодно.",
+      "errorIndex": 0,
+      "corrections": ["Мне"],
+      "translation": "Tôi thấy rất lạnh.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "дождь giống đực → шёл.",
+      "sentence": "Вчера́ шла дождь.",
+      "errorIndex": 1,
+      "corrections": ["шёл"],
+      "translation": "Hôm qua trời mưa.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau 2, 3, 4 → гра́дуса.",
+      "sentence": "Сейча́с четы́ре гра́дусов.",
+      "errorIndex": 2,
+      "corrections": ["гра́дуса"],
+      "translation": "Bây giờ là bốn độ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Кака́я сего́дня пого́да?",
+      "alternatives": ["Кака́я пого́да сего́дня?", "Сего́дня кака́я пого́да?"],
+      "translation": "Hôm nay thời tiết thế nào?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Вчера́ шёл си́льный дождь.",
+      "alternatives": ["Си́льный дождь шёл вчера́.", "Вчера́ си́льный дождь шёл."],
+      "translation": "Hôm qua mưa to.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Во Вьетна́ме тёплый кли́мат. На ю́ге всегда́ жа́рко, а в Хано́е есть зима́. Зимо́й там хо́лодно: плюс де́сять, плюс пятна́дцать гра́дусов. Но снег в Хано́е не идёт.",
+      "translation": "Việt Nam có khí hậu ấm. Ở miền Nam lúc nào cũng nóng, còn ở Hà Nội có mùa đông. Mùa đông ở đó lạnh: mười, mười lăm độ. Nhưng ở Hà Nội không có tuyết.",
+      "statements": [
+        {
+          "text": "Ở Hà Nội có mùa đông.",
+          "answer": "true",
+          "explain": "в Хано́е есть зима́."
+        },
+        {
+          "text": "Mùa đông ở Hà Nội có tuyết.",
+          "answer": "false",
+          "explain": "снег в Хано́е не идёт."
+        },
+        {
+          "text": "Mùa hè ở Hà Nội có nhiều mưa.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về mùa hè."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Кака́я сего́дня пого́да?",
+        "Хо́лодно, ми́нус пять.",
+        "А снег идёт?",
+        "Нет, но ве́тер си́льный."
+      ],
+      "translation": [
+        "Hôm nay thời tiết thế nào?",
+        "Lạnh, âm năm độ.",
+        "Có tuyết rơi không?",
+        "Không, nhưng gió mạnh."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Hôm qua tôi thấy lạnh vì trời âm ba độ.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Вчера́ мне бы́ло хо́лодно: бы́ло ми́нус три гра́дуса.",
+          "correct": true,
+          "explain": "мне бы́ло хо́лодно; sau 3 → гра́дуса."
+        },
+        {
+          "text": "Вчера́ я была́ хо́лодно: бы́ло ми́нус три гра́дуса.",
+          "correct": false,
+          "explain": "Người thấy lạnh ở cách 3: мне бы́ло хо́лодно."
+        },
+        {
+          "text": "Вчера́ мне бы́ло хо́лодно: бы́ло ми́нус три гра́дусов.",
+          "correct": false,
+          "explain": "Sau 3 → гра́дуса."
+        },
+        {
+          "text": "Вчера́ мне хо́лодно: бы́ло ми́нус три гра́дуса.",
+          "correct": false,
+          "explain": "Hôm qua → quá khứ: мне бы́ло хо́лодно."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: hôm qua và hôm nay",
+    "intro": "Ira kể về thời tiết hôm qua và hôm nay.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. Вчера́ была́ ужа́сная пого́да: шёл дождь, и был си́льный ве́тер. Бы́ло хо́лодно, плюс пять гра́дусов. А сего́дня прекра́сная пого́да: со́лнце, не́бо голубо́е, плюс восемна́дцать. Я иду́ гуля́ть в парк!",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Hôm qua thời tiết tệ kinh khủng: trời mưa, gió mạnh. Trời lạnh, năm độ. Còn hôm nay thời tiết tuyệt đẹp: nắng, trời xanh, mười tám độ. Mình đi dạo công viên đây!",
+    "exercises": [
+      {
+        "id": "a1-16.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Вчера́ была́ ужа́сная пого́да: шёл дождь, и был си́льный ве́тер. Бы́ло хо́лодно, плюс пять гра́дусов. А сего́дня прекра́сная пого́да: со́лнце, не́бо голубо́е, плюс восемна́дцать. Я иду́ гуля́ть в парк!"
+        },
+        "prompt": "Hôm qua thời tiết thế nào?",
+        "options": [
+          {
+            "text": "Mưa và gió mạnh",
+            "correct": true,
+            "explain": "шёл дождь, и был си́льный ве́тер."
+          },
+          {
+            "text": "Nắng và ấm",
+            "correct": false,
+            "explain": "Đó là hôm nay."
+          },
+          {
+            "text": "Tuyết rơi",
+            "correct": false,
+            "explain": "Bài nghe nói về mưa, không phải tuyết."
+          },
+          {
+            "text": "Rất nóng",
+            "correct": false,
+            "explain": "Hôm qua chỉ có năm độ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Вчера́ была́ ужа́сная пого́да: шёл дождь, и был си́льный ве́тер. Бы́ло хо́лодно, плюс пять гра́дусов. А сего́дня прекра́сная пого́да: со́лнце, не́бо голубо́е, плюс восемна́дцать. Я иду́ гуля́ть в парк!"
+        },
+        "prompt": "Hôm nay bao nhiêu độ?",
+        "options": [
+          {
+            "text": "Mười tám độ",
+            "correct": true,
+            "explain": "плюс восемна́дцать."
+          },
+          {
+            "text": "Năm độ",
+            "correct": false,
+            "explain": "Năm độ là hôm qua."
+          },
+          {
+            "text": "Tám độ",
+            "correct": false,
+            "explain": "Hãy nghe lại: восемна́дцать = 18."
+          },
+          {
+            "text": "Âm năm độ",
+            "correct": false,
+            "explain": "Hôm qua là плюс пять."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "со́лнце viết có л, dù không đọc.",
+        "audio": {
+          "ru": "Сего́дня со́лнце."
+        },
+        "answers": ["Сего́дня со́лнце."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: thời tiết hôm nay",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý со́лнце và хо́лодно.",
+    "lines": [
+      {
+        "ru": "Кака́я сего́дня пого́да?",
+        "vi": "Hôm nay thời tiết thế nào?"
+      },
+      {
+        "ru": "Сего́дня хо́лодно, ми́нус пять.",
+        "vi": "Hôm nay lạnh, âm năm độ."
+      },
+      {
+        "ru": "Вчера́ шёл снег.",
+        "vi": "Hôm qua tuyết rơi."
+      },
+      {
+        "ru": "За́втра бу́дет со́лнце.",
+        "vi": "Ngày mai trời nắng."
+      },
+      {
+        "ru": "Мне тепло́, у меня́ тёплая ку́ртка.",
+        "vi": "Tôi thấy ấm, tôi có áo khoác ấm."
+      }
+    ],
+    "tasks": [
+      "Kể 4–5 câu về thời tiết hôm nay ở nơi bạn sống: nóng hay lạnh, bao nhiêu độ, có mưa, có gió không.",
+      "So sánh thời tiết ở thành phố của bạn và ở Moskva vào mùa đông.",
+      "Ghi âm «со́лнце», «здра́вствуйте»; nghe lại: bạn đã bỏ được âm không đọc chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tin nhắn về thời tiết",
+    "exercises": [
+      {
+        "id": "a1-16.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết tin nhắn 5–6 câu cho bạn ở Việt Nam: thời tiết hôm qua và hôm nay ở nơi bạn đang sống, bao nhiêu độ, bạn thấy nóng hay lạnh, ngày mai dự báo thế nào.",
+        "sample": "Приве́т! Как ты? У нас уже́ зима́. Вчера́ шёл снег, бы́ло ми́нус де́сять. Мне бы́ло о́чень хо́лодно! А сего́дня прекра́сная пого́да: со́лнце и ми́нус два. За́втра бу́дет тепло́. А кака́я пого́да в Хано́е?",
+        "sampleTranslation": "Chào cậu! Cậu khoẻ không? Ở đây đã sang đông rồi. Hôm qua tuyết rơi, âm mười độ. Mình thấy lạnh lắm! Còn hôm nay thời tiết tuyệt đẹp: nắng, âm hai độ. Mai trời sẽ ấm. Thế thời tiết ở Hà Nội thế nào?",
+        "criteria": [
+          "Câu thời tiết không có chủ ngữ: хо́лодно, тепло́.",
+          "Quá khứ бы́ло, шёл; tương lai бу́дет.",
+          "гра́дус đúng dạng sau số (nếu có).",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 22,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Ở Việt Nam khí hậu ấm.",
+        "answers": ["Во Вьетна́ме тёплый кли́мат.", "Во Вьетна́ме кли́мат тёплый."],
+        "traps": [
+          {
+            "answer": "Во Вьетна́ме тепло́ кли́мат.",
+            "explain": "Trước danh từ dùng tính từ: тёплый кли́мат."
+          },
+          {
+            "answer": "В Вьетна́ме тёплый кли́мат.",
+            "explain": "Trước Вьетна́м dùng во."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: mùa đông Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Moskva, mùa đông thường kéo dài từ tháng mười một đến tháng ba, nhiệt độ hay ở khoảng âm năm đến âm mười lăm độ, có năm lạnh tới âm hai mươi lăm. Ở Siberia còn lạnh hơn nhiều."
+      },
+      {
+        "kind": "p",
+        "text": "Trong nhà lại rất ấm: hệ thống sưởi trung tâm chạy suốt mùa đông, nhiều người mặc áo cộc tay trong nhà. Vì vậy người Nga mặc nhiều lớp: vào nhà là cởi áo khoác, mũ và gửi ở phòng gửi đồ."
+      },
+      {
+        "kind": "p",
+        "text": "Người Nga yêu mùa đông: trượt tuyết, trượt băng, đi dạo trong rừng phủ tuyết, và đón năm mới — ngày lễ lớn nhất trong năm."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Lời khuyên cho sinh viên Việt Nam",
+        "text": "Hãy mua áo khoác ấm, mũ, găng tay và giày chống trơn ngay từ tháng mười. Câu hữu ích: «Мне хо́лодно» — tôi thấy lạnh; «Кака́я сего́дня пого́да?» — hôm nay thời tiết thế nào?"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["thời tiết", "trạng từ, không chủ ngữ", "Сего́дня хо́лодно."],
+        ["ai thấy lạnh, nóng", "cách 3 + trạng từ", "Мне жа́рко."],
+        ["mưa, tuyết", "идёт / шёл / бу́дет", "Вчера́ шёл снег."],
+        ["nhiệt độ", "1 гра́дус, 2–4 гра́дуса, 5–20 гра́дусов", "ми́нус три гра́дуса"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-16.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Сего́дня … дождь.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "идёт",
+            "correct": true,
+            "explain": "Hôm nay → hiện tại."
+          },
+          {
+            "text": "шёл",
+            "correct": false,
+            "explain": "Quá khứ."
+          },
+          {
+            "text": "шла",
+            "correct": false,
+            "explain": "Quá khứ, giống cái."
+          },
+          {
+            "text": "идти́",
+            "correct": false,
+            "explain": "Cần dạng đã chia."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t02",
+        "type": "mcq",
+        "instruction": "Chọn đại từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "… жа́рко. (anh ấy)",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Ему́",
+            "correct": true,
+            "explain": "Cách 3 của он."
+          },
+          {
+            "text": "Он",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "Его́",
+            "correct": false,
+            "explain": "Cách 2 hoặc 4."
+          },
+          {
+            "text": "У него́",
+            "correct": false,
+            "explain": "Không dùng у ở đây."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Сейча́с два [[0]].",
+        "translation": "Bây giờ là hai độ.",
+        "gaps": [
+          {
+            "answers": ["гра́дуса"],
+            "options": ["гра́дуса", "гра́дус", "гра́дусов"],
+            "traps": [
+              {
+                "answer": "гра́дус",
+                "explain": "Sau 2 → гра́дуса."
+              },
+              {
+                "answer": "гра́дусов",
+                "explain": "Sau 2 → гра́дуса."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Вчера́ [[0]] тепло́.",
+        "translation": "Hôm qua trời ấm.",
+        "gaps": [
+          {
+            "answers": ["бы́ло"],
+            "options": ["бы́ло", "был", "была́"],
+            "traps": [
+              {
+                "answer": "был",
+                "explain": "Câu không chủ ngữ → бы́ло."
+              },
+              {
+                "answer": "была́",
+                "explain": "Câu không chủ ngữ → бы́ло."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t05",
+        "type": "mcq",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Сего́дня … пого́да!",
+        "multiple": false,
+        "options": [
+          {
+            "text": "прекра́сная",
+            "correct": true,
+            "explain": "пого́да giống cái."
+          },
+          {
+            "text": "прекра́сный",
+            "correct": false,
+            "explain": "Giống đực."
+          },
+          {
+            "text": "прекра́сно",
+            "correct": false,
+            "explain": "Trạng từ không đứng trước danh từ."
+          },
+          {
+            "text": "прекра́сное",
+            "correct": false,
+            "explain": "Giống trung."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "кли́мат",
+            "right": "khí hậu"
+          },
+          {
+            "left": "не́бо",
+            "right": "bầu trời"
+          },
+          {
+            "left": "ку́ртка",
+            "right": "áo khoác"
+          },
+          {
+            "left": "ве́тер",
+            "right": "gió"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "За́втра бу́дет хо́лодно."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Ngày mai trời sẽ lạnh.",
+            "correct": true,
+            "explain": "бу́дет = sẽ."
+          },
+          {
+            "text": "Hôm qua trời lạnh.",
+            "correct": false,
+            "explain": "Hôm qua là вчера́ бы́ло."
+          },
+          {
+            "text": "Hôm nay trời lạnh.",
+            "correct": false,
+            "explain": "Câu nói về ngày mai."
+          },
+          {
+            "text": "Ngày mai trời sẽ nóng.",
+            "correct": false,
+            "explain": "«Nóng» là жа́рко."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi thấy nóng.",
+        "answers": ["Мне жа́рко."],
+        "traps": [
+          {
+            "answer": "Я жа́рко.",
+            "explain": "Cách 3: мне."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["со́лнце", "ве́тер", "ужа́сный"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-16.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Câu không chủ ngữ → бы́ло.",
+        "sentence": "Вчера́ был хо́лодно.",
+        "errorIndex": 1,
+        "corrections": ["бы́ло"],
+        "translation": "Hôm qua trời lạnh.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

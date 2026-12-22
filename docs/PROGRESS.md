@@ -1,6 +1,31 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b đã mở, chờ duyệt
+## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b (#6) và PR 2c đã mở, chờ duyệt
+
+### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, xếp trên nhánh PR 2b)
+
+Kế hoạch: A1-15 sức khoẻ (у меня́ боли́т, мне ну́жно / мо́жно / нельзя́), A1-16 thời tiết, A1-17 du lịch, ga tàu;
+cập nhật thi thử nếu cần; tăng từ vựng A1.
+
+- [x] **A1-15 «Что у вас боли́т?»** — у + cách 2 + боли́т / боля́т, quá khứ боле́ла / боле́л; đại từ cách 3 (мне, тебе́, ему́,
+      ей, нам, вам, им) với ну́жно, на́до, мо́жно, нельзя́; phát âm ж, ш luôn cứng (живо́т [ʐɨ]), жар — шар. Hội thoại ở phòng
+      khám: bác sĩ nữ (xenia) và Минь (kseniya). Văn hoá: phòng khám, số cấp cứu, «Будь здоро́в!». 22 từ (ну́жно chuyển từ
+      lexicon A2), 23 bài luyện, 3 bài nghe, 10 câu kiểm tra; 92 đoạn audio mới.
+- [x] **A1-16 «Кака́я сего́дня пого́да?»** — câu thời tiết không chủ ngữ (хо́лодно, тепло́, жа́рко), мне хо́лодно (cách 3),
+      бы́ло / бу́дет, идёт / шёл дождь (quá khứ bất quy tắc шёл, шла, шли), nhiệt độ ми́нус / плюс + гра́дус sau số; phát âm phụ
+      âm không đọc (со́лнце, здра́вствуйте, чу́вствовать). Hội thoại: Ма́ша (xenia) gọi cho Минь (kseniya) mùa đông đầu tiên.
+      19 từ (сего́дня, за́втра từ lexicon A1; хо́лодно, холо́дный từ lexicon A2), 23 bài luyện, 72 đoạn audio mới.
+- [x] **A1-17 «На вокза́ле»** — Где? Куда́? Отку́да? (в / на + cách 6, в / на + cách 4, из / с + cách 2; cặp в ↔ из, на ↔ с),
+      до + cách 2 (биле́т до Петербу́рга); е́хать на по́езде, лете́ть (лечу́, лети́шь; т → ч), по́езд идёт; phát âm ё luôn
+      có trọng âm. Hội thoại ở quầy vé: nhân viên bán vé nữ (xenia) và Минь (kseniya, «я ещё не была́ там»); bài nghe là thông
+      báo ở ga (xenia). 19 từ (самолёт từ lexicon A2), 23 bài luyện, 77 đoạn audio mới.
+- [x] Giao diện: từ tiếng Nga một, hai chữ (в, на, из, не…) được gói cùng từ phía sau trong khối không ngắt dòng
+      (`bindShort` trong `src/lib/glue.ts`, có unit test), nên giới từ không đứng một mình ở cuối dòng. A1-17: bảng Где / Куда́ /
+      Отку́да đổi sang 2 cột cho vừa khổ 375px. E2E toàn bộ: 130/130 qua.
+- [x] Kiểm thử cuối: `npm run check` sạch (198 unit test, `validate:content --strict` 0/0), build, JS lần tải đầu 82,2 KB
+      gzip, e2e toàn bộ 130/130. Audio A1 tăng lên 13,1 MB (1 526 file); tổng audio 15,7 MB; `.git` khoảng 38 MB. Từ điển: 412
+      mục A1. `docs/CURRICULUM.md` cập nhật bảng Unit và phần còn thiếu (мне нра́вится, số thứ tự, ngày tháng; từ vựng còn
+      dưới ~780).
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
 
