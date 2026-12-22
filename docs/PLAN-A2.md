@@ -1,4 +1,4 @@
-# Kế hoạch Giai đoạn 3a — cấp A2 (ТРКИ Базовый) — CHỜ CHỦ DỰ ÁN DUYỆT
+# Kế hoạch Giai đoạn 3a — cấp A2 (ТРКИ Базовый) — ĐÃ DUYỆT (2026-12-22)
 
 > Tài liệu kế hoạch, chưa có code. Theo CLAUDE.md mục 12, Giai đoạn 3 gồm A2 **và** B1. Đề xuất chia làm hai:
 > **3a = A2** (tài liệu này) và **3b = B1**, lập kế hoạch riêng sau khi A2 xong.
@@ -171,7 +171,15 @@ báo dung lượng audio từng cấp.
 - **Audio:** A1 hiện 19,1 MB cho 24 Unit. Dự kiến A2 khoảng 22–28 MB (câu dài hơn), thư viện đọc A2 khoảng 3–5 MB.
 - **Repo:** hiện khoảng 77 MB (gồm `.git`), dự kiến khoảng 130 MB sau A2, vẫn dưới mức 500 MB.
 
-## 9. Cần anh quyết định
+## 9. Quyết định của chủ dự án (2026-12-22): duyệt theo đề xuất
+
+1. Tiền tố chuyển động: chia như mục 3 (A2 phần thường dùng nhất, B1 hệ thống đầy đủ). Đã sửa CURRICULUM.md.
+2. 24 Unit.
+3. Nguồn văn bản Толсто́й: chưa chọn; sẽ hỏi lại trước PR 3a-7. PR 3a-1…3a-6 không phụ thuộc câu này.
+4. Có làm trò chơi «Chuỗi cách» (PR 3a-3).
+5. Bắt đầu bằng PR 3a-1 (thư viện đọc).
+
+### Câu hỏi ban đầu
 
 1. **Động từ chuyển động có tiền tố.** CLAUDE.md mục 4.2 và CURRICULUM.md xếp phần này vào **B1**; anh yêu cầu đưa vào
    A2. Đề xuất chia như mục 3: A2 dạy tiền tố thường dùng nhất (по-, при-, у-, в-, вы-; за-, до-, пере- ở mức từ vựng)

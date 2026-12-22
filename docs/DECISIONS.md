@@ -139,3 +139,11 @@ Mỗi mục: quyết định — lý do — hệ quả.
       thêm theo các dạng khai báo trong `forms` của mục từ (`DictIndex.byForm`).
     - Sửa phát âm TTS bằng danh sách ngoại lệ (`ску́чн` → `ску́шн`), không sửa văn bản hiển thị.
     - Trang `#/admin/review` hiện từng trang 50 mục: nội dung đã hơn 2 000 mục, vẽ một lần làm điện thoại chậm.
+
+37. **Kế hoạch A2 (`docs/PLAN-A2.md`) được duyệt theo đề xuất** (chủ dự án, 2026-12-22).
+    - Giai đoạn 3 chia thành 3a (A2) và 3b (B1, lập kế hoạch sau).
+    - Động từ chuyển động có tiền tố: A2 dạy по-, при-, у-, в-, вы- với идти́ / е́хать, và за-, до-, пере- ở mức từ
+      vựng; B1 dạy hệ thống đầy đủ. Đây là điều chỉnh so với CLAUDE.md mục 4.2 (xếp tiền tố vào B1), theo yêu cầu
+      của chủ dự án.
+    - 24 Unit A2, ~520 từ mới; thư viện đọc là tính năng chung cho mọi cấp, làm trước (PR 3a-1); có trò chơi
+      «Chuỗi cách».

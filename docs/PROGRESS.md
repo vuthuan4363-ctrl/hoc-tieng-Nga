@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #10 đã gộp; kế hoạch Giai đoạn 3a (A2) đã viết, chờ chủ dự án duyệt
+## Trạng thái: PR #2 đến #10 đã gộp; kế hoạch Giai đoạn 3a (A2) đã được duyệt (PR #11)
 
 ### Kế hoạch Giai đoạn 3a — A2 (`docs/PLAN-A2.md`, chỉ tài liệu, chưa code)
 
@@ -11,10 +11,10 @@ từ vựng ~1 300, truyện đọc song ngữ, thi thử Базовый có ch�
       gian, -ся và ôn tập), ~520 từ mới; thư viện đọc 10 truyện (7 tự soạn, 3 truyện Толсто́й hết bản quyền); thi
       thử Базовый và chế độ «thi như thật» dùng chung cho A1 và A2; trò chơi «Động từ chuyển động», «Hội thoại nhập
       vai»; khoảng 9 PR.
-- [ ] Chờ chủ dự án trả lời 5 câu ở mục 9 của kế hoạch, trong đó có câu về tiền tố chuyển động: CLAUDE.md xếp vào B1,
-      chủ dự án muốn đưa vào A2.
+- [x] Chủ dự án duyệt theo đề xuất (2026-12-22): DECISIONS mục 37; CURRICULUM.md cập nhật phạm vi tiền tố A2 / B1.
+      Còn mở: nguồn văn bản truyện Толсто́й (QUESTIONS mục 13), cần trước PR 3a-7.
 
-**Bước tiếp theo:** sau khi kế hoạch được duyệt, làm PR 3a-1 (hoặc theo thứ tự chủ dự án chọn).
+**Bước tiếp theo:** PR 3a-1 — thư viện đọc.
 
 ### PR từ vựng A1 — đủ ~780 từ, 3 Unit mới, sửa 2 test e2e chập chờn (nhánh `claude/a1-vocab-1797933174`, PR #10, đã gộp)
 
