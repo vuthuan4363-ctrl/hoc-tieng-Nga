@@ -31,6 +31,9 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       thời tiết, sức khoẻ, phòng mới, đi tàu); nghe thêm 4 câu (l14–l17: giờ tàu, giá váy, đồ trong phòng, thời tiết ngày
       mai); nói thêm 2 nhiệm vụ (s05 ở phòng khám, s06 tả phòng). Tổng: 40 + 13 + 17 + 2 + 6; thời gian các phần tăng
       tương ứng. `docs/CURRICULUM.md` cập nhật bảng Unit, mô tả thi thử, từ điển A1 509 mục (cộng A0 là 640).
+- [x] `docs/IDEAS.md`: 8 tính năng chủ dự án đề xuất (luyện nói và nhận dạng giọng nói offline, nghe kiểu podcast, QR,
+      nhắc học `.ics`, truyện song ngữ, tô chữ viết tay, thi thử bấm giờ, báo cáo tuần), mỗi mục có phần đã có, phần cần
+      làm, độ khó, rủi ro và giai đoạn đề xuất. Chưa làm. Bước tiếp theo sau khi gộp PR #8: PR nhỏ gồm mục 2, 3, 4, 8.
 - [x] Kiểm thử cuối: `npm run check` sạch (198 unit test, `validate:content --strict` 0/0), build, JS lần tải đầu 82,2 KB
       gzip, e2e toàn bộ 138/138 (lần chạy đầu có 2 test chỉ qua khi chạy lại: /admin/review ở 375px và từ điển ở 1280px;
       lần chạy thứ hai qua sạch), Lighthouse hiệu năng 95–97, ba mục còn lại 100. Audio A1 16,4 MB (1 885 file); tổng audio
