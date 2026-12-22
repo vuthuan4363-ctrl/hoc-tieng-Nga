@@ -54,8 +54,15 @@ describe('nén thẻ ôn cho mã chuyển máy', () => {
       expect(b.fsrs.last_review === null).toBe(c.fsrs.last_review === null);
       expect(b.fsrs.stability).toBeCloseTo(c.fsrs.stability, 2);
       expect(b.fsrs.difficulty).toBeCloseTo(c.fsrs.difficulty, 2);
-      const { due: _d, stability: _s, difficulty: _f, last_review: _l, ...rest } = b.fsrs;
-      expect(c.fsrs).toMatchObject(rest);
+      for (const k of [
+        'elapsed_days',
+        'scheduled_days',
+        'learning_steps',
+        'reps',
+        'lapses',
+        'state',
+      ] as const)
+        expect(b.fsrs[k]).toBe(c.fsrs[k]);
     });
   });
 
