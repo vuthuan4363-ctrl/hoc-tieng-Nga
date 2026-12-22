@@ -418,6 +418,73 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "gostinitsa",
+      "ru": "гости́ница",
+      "ipa": "ɡɐˈsʲtʲinʲɪt͡sə",
+      "vi": ["khách sạn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "гости́ницы",
+        "nomPl": "гости́ницы"
+      },
+      "examples": [
+        {
+          "ru": "Мы живём в гости́нице у вокза́ла.",
+          "vi": "Chúng tôi ở khách sạn cạnh nhà ga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhdat",
+      "ru": "ждать",
+      "ipa": "ʐdatʲ",
+      "vi": ["đợi, chờ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "жду",
+        "pres2sg": "ждёшь",
+        "pres3pl": "ждут"
+      },
+      "note": "Chia: жду, ждёшь, ждёт, ждём, ждёте, ждут. Đợi ai → cách 4: жду тебя́, жду подру́гу.",
+      "examples": [
+        {
+          "ru": "Я жду тебя́ на вокза́ле.",
+          "vi": "Mình đợi cậu ở nhà ga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "iskat",
+      "ru": "иска́ть",
+      "ipa": "ɪˈskatʲ",
+      "vi": ["tìm"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ищу́",
+        "pres2sg": "и́щешь",
+        "pres3pl": "и́щут"
+      },
+      "note": "-ск- → щ ở mọi ngôi: ищу́, и́щешь, и́щет, и́щем, и́щете, и́щут.",
+      "examples": [
+        {
+          "ru": "Извини́те, я ищу́ ваго́н но́мер пять.",
+          "vi": "Xin lỗi, tôi đang tìm toa số năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1281,6 +1348,69 @@
           "text": "Ле́том я лете́ла из Москвы́ в Хано́е.",
           "correct": false,
           "explain": "Đến đâu → cách 4: в Хано́й."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "text": "Что вы [[0]]? — Мы [[1]] ка́ссу.",
+      "translation": "Các bạn đang tìm gì? — Chúng tôi tìm quầy vé.",
+      "gaps": [
+        {
+          "base": "иска́ть",
+          "form": "вы",
+          "answers": ["и́щете"],
+          "traps": [
+            {
+              "answer": "иска́ете",
+              "explain": "-ск- → щ: и́щете."
+            }
+          ]
+        },
+        {
+          "base": "иска́ть",
+          "form": "мы",
+          "answers": ["и́щем"],
+          "traps": [
+            {
+              "answer": "иска́ем",
+              "explain": "-ск- → щ: и́щем."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-17.p25",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng của ждать.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Мы … вас в гости́нице.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ждём",
+          "correct": true,
+          "explain": "ждать: жду, ждёшь, ждёт, ждём…"
+        },
+        {
+          "text": "жда́ем",
+          "correct": false,
+          "explain": "ждать không chia như чита́ть: ждём."
+        },
+        {
+          "text": "ждут",
+          "correct": false,
+          "explain": "ждут là ngôi они́; chủ ngữ là мы."
         }
       ],
       "reviewed": false,

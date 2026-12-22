@@ -487,6 +487,27 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "chasy",
+      "ru": "часы́",
+      "ipa": "tɕɪˈsɨ",
+      "vi": ["đồng hồ (đeo tay, treo tường)"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "часо́в"
+      },
+      "note": "Chỉ có số nhiều (giống брю́ки): чьи часы́?, мои́ часы́. Trùng dạng với часы́ «những giờ» (số nhiều của час).",
+      "examples": [
+        {
+          "ru": "Чьи э́то часы́? — Мои́.",
+          "vi": "Đồng hồ này của ai? — Của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1322,6 +1343,40 @@
         {
           "answer": "Э́то мои́ словаря́.",
           "explain": "Số nhiều của слова́рь có đuôi -и: словари́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-02.p22",
+      "type": "mcq",
+      "instruction": "Chọn từ để hỏi đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-02.g.possessive",
+      "difficulty": 2,
+      "prompt": "… э́то часы́? — Мои́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Чьи",
+          "correct": true,
+          "explain": "часы́ chỉ có số nhiều → чьи."
+        },
+        {
+          "text": "Чей",
+          "correct": false,
+          "explain": "чей dùng cho danh từ giống đực số ít; часы́ là số nhiều."
+        },
+        {
+          "text": "Чья",
+          "correct": false,
+          "explain": "чья dùng cho danh từ giống cái số ít."
+        },
+        {
+          "text": "Чьё",
+          "correct": false,
+          "explain": "чьё dùng cho danh từ giống trung số ít."
         }
       ],
       "reviewed": false,

@@ -374,6 +374,66 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "kanikuly",
+      "ru": "кани́кулы",
+      "ipa": "kɐˈnʲikʊlɨ",
+      "vi": ["kỳ nghỉ (của học sinh, sinh viên)"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "кани́кул"
+      },
+      "note": "Chỉ có số nhiều. «Vào kỳ nghỉ»: на кани́кулах.",
+      "examples": [
+        {
+          "ru": "Ле́том на кани́кулах я была́ до́ма.",
+          "vi": "Mùa hè, vào kỳ nghỉ, mình ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stadion",
+      "ru": "стадио́н",
+      "ipa": "stədʲɪˈon",
+      "vi": ["sân vận động"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "стадио́на",
+        "nomPl": "стадио́ны"
+      },
+      "note": "Dùng на: на стадио́не.",
+      "examples": [
+        {
+          "ru": "В суббо́ту мы бы́ли на стадио́не.",
+          "vi": "Thứ Bảy chúng tôi đã ở sân vận động."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vdrug",
+      "ru": "вдруг",
+      "ipa": "vdruk",
+      "vi": ["bỗng nhiên, đột nhiên"],
+      "pos": "adv",
+      "viNote": "Cụm вдр- ở đầu từ: đọc liền, không chèn nguyên âm; г cuối đọc [к].",
+      "examples": [
+        {
+          "ru": "Я иду́ домо́й и вдруг ви́жу подру́гу.",
+          "vi": "Tôi đang đi về nhà thì bỗng thấy bạn tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1194,6 +1254,59 @@
           "text": "Ра́ньше",
           "correct": false,
           "explain": "ра́ньше đi với thì quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p25",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hôm qua chúng tôi ở sân vận động.",
+      "answers": [
+        "Вчера́ мы бы́ли на стадио́не.",
+        "Мы вчера́ бы́ли на стадио́не.",
+        "Мы бы́ли вчера́ на стадио́не."
+      ],
+      "traps": [
+        {
+          "answer": "Вчера́ мы бы́ли в стадио́не.",
+          "explain": "стадио́н dùng на: на стадио́не."
+        },
+        {
+          "answer": "Вчера́ мы бы́ли на стадио́н.",
+          "explain": "«Ở đâu» → cách 6: на стадио́не."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-10.p26",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Где ты была́ на …?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "кани́кулах",
+          "correct": true,
+          "explain": "на + cách 6: на кани́кулах (vào kỳ nghỉ)."
+        },
+        {
+          "text": "кани́кулы",
+          "correct": false,
+          "explain": "Sau на, khi nói «vào lúc nào, ở đâu» cần cách 6: на кани́кулах."
+        },
+        {
+          "text": "кани́кулам",
+          "correct": false,
+          "explain": "кани́кулам là cách 3; sau на, khi nói «vào kỳ nghỉ», cần cách 6: на кани́кулах."
         }
       ],
       "reviewed": false,

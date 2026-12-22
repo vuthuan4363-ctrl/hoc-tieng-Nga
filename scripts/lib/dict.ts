@@ -26,12 +26,23 @@ export function loadMorph(): MorphFile | null {
 
 export class DictIndex {
   readonly byKey = new Map<string, DictItem[]>();
+  /**
+   * Dạng khai báo trong `forms` của mục từ (де́нег → де́ньги, овоще́й → о́вощи). pymorphy3 quy các dạng này về
+   * từ gốc khác (деньга́, о́вощ), nên phải tra thêm ở đây.
+   */
+  readonly byForm = new Map<string, DictItem[]>();
   constructor(readonly items: DictItem[]) {
     for (const it of items) {
       const k = lookupKey(it.entry.ru);
       const arr = this.byKey.get(k) ?? [];
       arr.push(it);
       this.byKey.set(k, arr);
+      for (const f of new Set(Object.values(it.entry.forms ?? {}).map((v) => lookupKey(v)))) {
+        if (f === k) continue;
+        const a = this.byForm.get(f) ?? [];
+        a.push(it);
+        this.byForm.set(f, a);
+      }
     }
   }
 
@@ -42,6 +53,7 @@ export class DictIndex {
     for (const it of this.byKey.get(k) ?? []) found.set(it.entry.id, it);
     for (const p of morph?.tokens[k] ?? [])
       for (const it of this.byKey.get(p.lemma) ?? []) found.set(it.entry.id, it);
+    for (const it of this.byForm.get(k) ?? []) found.set(it.entry.id, it);
     return [...found.values()];
   }
 

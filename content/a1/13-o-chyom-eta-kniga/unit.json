@@ -336,6 +336,114 @@
       "reviewed": false,
       "reviewer": null,
       "note": "Chia nhóm 2, chèn л ở ngôi я: люблю́, лю́бишь, лю́бят. люби́ть + động từ nguyên thể hoặc + cách 4."
+    },
+    {
+      "id": "roman",
+      "ru": "рома́н",
+      "ipa": "rɐˈman",
+      "vi": ["tiểu thuyết"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "рома́на",
+        "nomPl": "рома́ны"
+      },
+      "examples": [
+        {
+          "ru": "Я чита́ю рома́н о любви́.",
+          "vi": "Tôi đang đọc một cuốn tiểu thuyết về tình yêu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "geroj",
+      "ru": "геро́й",
+      "ipa": "ɡʲɪˈroj",
+      "vi": ["nhân vật (trong truyện, phim)", "anh hùng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "геро́я",
+        "nomPl": "геро́и"
+      },
+      "examples": [
+        {
+          "ru": "Кто гла́вный геро́й рома́на?",
+          "vi": "Nhân vật chính của tiểu thuyết là ai?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "glavnyj",
+      "ru": "гла́вный",
+      "ipa": "ˈɡlavnɨj",
+      "vi": ["chính, chủ yếu"],
+      "pos": "adj",
+      "forms": {
+        "fem": "гла́вная",
+        "neut": "гла́вное",
+        "plural": "гла́вные"
+      },
+      "examples": [
+        {
+          "ru": "Москва́ — гла́вный го́род Росси́и.",
+          "vi": "Moskva là thành phố chính của nước Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poslednij",
+      "ru": "после́дний",
+      "ipa": "pɐˈsʲlʲednʲɪj",
+      "vi": ["cuối cùng, mới nhất"],
+      "pos": "adj",
+      "forms": {
+        "fem": "после́дняя",
+        "neut": "после́днее",
+        "plural": "после́дние"
+      },
+      "note": "Tính từ mềm: -ний, -няя, -нее, -ние.",
+      "examples": [
+        {
+          "ru": "Э́то его́ после́дняя кни́га.",
+          "vi": "Đây là cuốn sách mới nhất của anh ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "takoj",
+      "ru": "тако́й",
+      "ipa": "tɐˈkoj",
+      "vi": ["như thế, như vậy"],
+      "pos": "pron",
+      "forms": {
+        "fem": "така́я",
+        "neut": "тако́е",
+        "plural": "таки́е"
+      },
+      "note": "Biến đổi như tính từ: тако́й, така́я, тако́е, таки́е.",
+      "examples": [
+        {
+          "ru": "Я никогда́ не чита́ла тако́й интере́сный рома́н.",
+          "vi": "Mình chưa bao giờ đọc cuốn tiểu thuyết nào hay như thế."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1127,6 +1235,61 @@
           "text": "Ты слы́шала э́тот фильм о?",
           "correct": false,
           "explain": "Giới từ о đứng trước danh từ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p24",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "рома́н",
+          "right": "tiểu thuyết"
+        },
+        {
+          "left": "геро́й",
+          "right": "nhân vật"
+        },
+        {
+          "left": "гла́вный",
+          "right": "chính"
+        },
+        {
+          "left": "после́дний",
+          "right": "cuối cùng, mới nhất"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p25",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-prep",
+      "difficulty": 2,
+      "text": "Э́то рома́н о [[0]].",
+      "translation": "Đây là tiểu thuyết về tình yêu.",
+      "gaps": [
+        {
+          "answers": ["любви́"],
+          "options": ["любви́", "любо́вь", "любо́вью"],
+          "traps": [
+            {
+              "answer": "любо́вь",
+              "explain": "Sau о cần cách 6: о любви́."
+            },
+            {
+              "answer": "любо́вью",
+              "explain": "любо́вью là cách 5; sau о cần cách 6: любви́ (о rơi mất)."
+            }
+          ]
         }
       ],
       "reviewed": false,

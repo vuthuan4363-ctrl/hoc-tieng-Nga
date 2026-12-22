@@ -453,6 +453,71 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "konfeta",
+      "ru": "конфе́та",
+      "ipa": "kɐnˈfʲetə",
+      "vi": ["kẹo"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "конфе́ты",
+        "nomPl": "конфе́ты"
+      },
+      "examples": [
+        {
+          "ru": "Э́ти конфе́ты о́чень вку́сные.",
+          "vi": "Kẹo này ngon lắm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pirog",
+      "ru": "пиро́г",
+      "ipa": "pʲɪˈrok",
+      "vi": ["bánh nướng có nhân"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пирога́",
+        "nomPl": "пироги́"
+      },
+      "note": "Bánh nướng nhân táo, bắp cải, thịt…; món quen thuộc trong ngày lễ.",
+      "examples": [
+        {
+          "ru": "Ба́бушка гото́вит пиро́г.",
+          "vi": "Bà đang làm bánh nướng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otkrytka",
+      "ru": "откры́тка",
+      "ipa": "ɐtˈkrɨtkə",
+      "vi": ["bưu thiếp, thiệp chúc mừng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "откры́тки",
+        "nomPl": "откры́тки",
+        "genPl": "откры́ток"
+      },
+      "examples": [
+        {
+          "ru": "Я пишу́ откры́тку подру́ге.",
+          "vi": "Tôi viết thiệp cho bạn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1287,6 +1352,37 @@
           "text": "Мой брат роди́лся двадца́того в октябре́.",
           "correct": false,
           "explain": "Sau ngày, tháng ở cách 2 không có в: двадца́того октября́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p24",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "конфе́та",
+          "right": "kẹo"
+        },
+        {
+          "left": "пиро́г",
+          "right": "bánh nướng nhân"
+        },
+        {
+          "left": "откры́тка",
+          "right": "thiệp chúc mừng"
+        },
+        {
+          "left": "пода́рок",
+          "right": "món quà"
+        },
+        {
+          "left": "пра́здник",
+          "right": "ngày lễ"
         }
       ],
       "reviewed": false,

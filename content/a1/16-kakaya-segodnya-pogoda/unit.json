@@ -391,6 +391,118 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "les",
+      "ru": "лес",
+      "ipa": "lʲes",
+      "vi": ["rừng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ле́са",
+        "nomPl": "леса́"
+      },
+      "note": "«Trong rừng»: в лесу́ (đuôi -у́, giống в шкафу́).",
+      "examples": [
+        {
+          "ru": "Ле́том мы гуля́ем в лесу́.",
+          "vi": "Mùa hè chúng tôi đi dạo trong rừng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ozero",
+      "ru": "о́зеро",
+      "ipa": "ˈozʲɪrə",
+      "vi": ["cái hồ"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "о́зера",
+        "nomPl": "озёра"
+      },
+      "note": "Số nhiều có ё: озёра.",
+      "examples": [
+        {
+          "ru": "Э́то о́чень краси́вое о́зеро.",
+          "vi": "Đây là một cái hồ rất đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tsvetok",
+      "ru": "цвето́к",
+      "ipa": "t͡svʲɪˈtok",
+      "vi": ["bông hoa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "цветка́",
+        "nomPl": "цветы́",
+        "genPl": "цвето́в"
+      },
+      "note": "Số nhiều đặc biệt: цветы́.",
+      "examples": [
+        {
+          "ru": "Весно́й в па́рке мно́го цвето́в.",
+          "vi": "Mùa xuân trong công viên có nhiều hoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "derevo",
+      "ru": "де́рево",
+      "ipa": "ˈdʲerʲɪvə",
+      "vi": ["cái cây"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "де́рева",
+        "nomPl": "дере́вья"
+      },
+      "note": "Số nhiều đặc biệt: дере́вья (trọng âm chuyển).",
+      "examples": [
+        {
+          "ru": "О́сенью дере́вья жёлтые и кра́сные.",
+          "vi": "Mùa thu cây cối vàng và đỏ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ptitsa",
+      "ru": "пти́ца",
+      "ipa": "ˈptʲit͡sə",
+      "vi": ["con chim"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "пти́цы",
+        "nomPl": "пти́цы"
+      },
+      "viNote": "Cụm пт- ở đầu từ: đọc liền, không chèn nguyên âm (không đọc «pơ-ti»).",
+      "examples": [
+        {
+          "ru": "Весно́й пти́цы пою́т.",
+          "vi": "Mùa xuân chim hót."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1239,6 +1351,64 @@
           "text": "Вчера́ мне хо́лодно: бы́ло ми́нус три гра́дуса.",
           "correct": false,
           "explain": "Hôm qua → quá khứ: мне бы́ло хо́лодно."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p24",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "лес",
+          "right": "rừng"
+        },
+        {
+          "left": "о́зеро",
+          "right": "cái hồ"
+        },
+        {
+          "left": "цвето́к",
+          "right": "bông hoa"
+        },
+        {
+          "left": "де́рево",
+          "right": "cái cây"
+        },
+        {
+          "left": "пти́ца",
+          "right": "con chim"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-16.p25",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "text": "Мы гуля́ли в [[0]].",
+      "translation": "Chúng tôi đã đi dạo trong rừng.",
+      "gaps": [
+        {
+          "answers": ["лесу́"],
+          "options": ["лесу́", "ле́се", "лес"],
+          "traps": [
+            {
+              "answer": "ле́се",
+              "explain": "лес có đuôi cách 6 riêng sau в: в лесу́."
+            },
+            {
+              "answer": "лес",
+              "explain": "«Ở đâu» → cách 6: в лесу́."
+            }
+          ]
         }
       ],
       "reviewed": false,

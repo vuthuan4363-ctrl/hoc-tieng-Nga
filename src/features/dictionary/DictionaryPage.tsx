@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { PageProps } from '../../app/routes';
 import { EntryDetails } from '../../components/WordPopup';
 import { Card, ErrorState, Loading } from '../../components/ui';
@@ -21,7 +21,14 @@ export default function DictionaryPage({ route }: PageProps) {
   const [open, setOpen] = useState<string | null>(null);
   const lex = useAsync(() => loadLexicon(), []);
   const qParam = route.query.get('q') ?? '';
-  useEffect(() => setQ(qParam), [qParam]);
+  // Chỉ đồng bộ khi ?q= trên URL thật sự đổi (bấm liên kết «Tra từ điển»). Nếu chạy cả lần đầu, effect
+  // này đến sau khi người dùng đã kịp gõ và xoá mất chữ vừa gõ (máy chậm hay gặp).
+  const lastParam = useRef(qParam);
+  useEffect(() => {
+    if (qParam === lastParam.current) return;
+    lastParam.current = qParam;
+    setQ(qParam);
+  }, [qParam]);
 
   const data = lex.status === 'ok' ? lex.data : null;
   const hits = useMemo(() => (data ? searchDictionary(q, data) : []), [q, data]);

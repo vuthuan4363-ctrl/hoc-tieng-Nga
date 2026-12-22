@@ -76,6 +76,9 @@ const ORDER = [
   'a1-19',
   'a1-20',
   'a1-21',
+  'a1-22',
+  'a1-23',
+  'a1-24',
 ];
 for (const unit of ORDER.slice(1)) {
   test(`Unit ${unit}: các phần chính mở được, không lỗi a11y nghiêm trọng`, async ({ page }) => {

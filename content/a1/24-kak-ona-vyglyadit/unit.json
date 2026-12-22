@@ -1,0 +1,1863 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-24",
+  "level": "a1",
+  "order": 24,
+  "titleRu": "Как она́ вы́глядит?",
+  "titleVi": "Cô ấy trông thế nào? · tả ngoại hình và tính cách, ôn tập A1",
+  "minutes": 55,
+  "topics": ["ngoại hình", "tính cách", "ôn tập A1"],
+  "goals": [
+    "Tả ngoại hình một người: dáng người, tóc, mắt (У неё дли́нные во́лосы).",
+    "Tả tính cách bằng các tính từ trái nghĩa: весёлый — гру́стный, до́брый — злой.",
+    "Dùng челове́к — лю́ди, ребёнок — де́ти; nói ai giống ai: похо́жа на ма́му.",
+    "Ôn lại các cách đã học ở A1: в + cách 6 và cách 4, нет + cách 2, thì quá khứ.",
+    "Đọc и như [ы] sau ж, ш: ры́жий, хоро́шие."
+  ],
+  "vocab": [
+    {
+      "id": "chelovek",
+      "ru": "челове́к",
+      "ipa": "t͡ɕɪlɐˈvʲek",
+      "vi": ["người"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "челове́ка",
+        "nomPl": "лю́ди"
+      },
+      "note": "Số nhiều là một từ khác: лю́ди. Sau số đếm: пять челове́к.",
+      "examples": [
+        {
+          "ru": "Э́то о́чень до́брый челове́к.",
+          "vi": "Đây là một người rất tốt bụng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lyudi",
+      "ru": "лю́ди",
+      "ipa": "ˈlʲudʲɪ",
+      "vi": ["người ta, những người"],
+      "pos": "noun",
+      "gender": "pl",
+      "animate": true,
+      "forms": {
+        "genPl": "люде́й"
+      },
+      "note": "Số nhiều của челове́к. «Nhiều người»: мно́го люде́й.",
+      "examples": [
+        {
+          "ru": "На у́лице мно́го люде́й.",
+          "vi": "Ngoài phố có nhiều người."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "muzhchina",
+      "ru": "мужчи́на",
+      "ipa": "mʊˈɕːinə",
+      "vi": ["đàn ông, người đàn ông"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "мужчи́ны",
+        "nomPl": "мужчи́ны"
+      },
+      "note": "Giống đực dù tận cùng -а: э́тот мужчи́на, высо́кий мужчи́на.",
+      "viNote": "-жч- đọc [щ]: [мущи́на].",
+      "examples": [
+        {
+          "ru": "Кто э́тот высо́кий мужчи́на?",
+          "vi": "Người đàn ông cao kia là ai?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhenshchina",
+      "ru": "же́нщина",
+      "ipa": "ˈʐɛnʲɕːɪnə",
+      "vi": ["phụ nữ, người phụ nữ"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "же́нщины",
+        "nomPl": "же́нщины"
+      },
+      "viNote": "ж luôn cứng nên е sau nó đọc như [э]: [жэ́нщина].",
+      "examples": [
+        {
+          "ru": "Э́та же́нщина — наш преподава́тель.",
+          "vi": "Người phụ nữ này là giảng viên của chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rebyonok",
+      "ru": "ребёнок",
+      "ipa": "rʲɪˈbʲɵnək",
+      "vi": ["đứa trẻ, con (nhỏ)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "ребёнка",
+        "nomPl": "де́ти"
+      },
+      "note": "Số nhiều là một từ khác: де́ти (A1-03).",
+      "examples": [
+        {
+          "ru": "У них оди́н ребёнок.",
+          "vi": "Họ có một đứa con."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "devushka",
+      "ru": "де́вушка",
+      "ipa": "ˈdʲevʊʂkə",
+      "vi": ["cô gái, thiếu nữ", "bạn gái (người yêu)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "де́вушки",
+        "nomPl": "де́вушки",
+        "genPl": "де́вушек"
+      },
+      "note": "Cũng dùng để gọi người phục vụ, người bán hàng nữ còn trẻ: Де́вушка, мо́жно меню́?",
+      "examples": [
+        {
+          "ru": "Кто э́та де́вушка?",
+          "vi": "Cô gái này là ai?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "volosy",
+      "ru": "во́лосы",
+      "ipa": "ˈvoləsɨ",
+      "vi": ["tóc"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "воло́с"
+      },
+      "note": "Thường dùng số nhiều: дли́нные во́лосы.",
+      "examples": [
+        {
+          "ru": "У неё дли́нные во́лосы.",
+          "vi": "Cô ấy có mái tóc dài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "litso",
+      "ru": "лицо́",
+      "ipa": "lʲɪˈt͡so",
+      "vi": ["khuôn mặt"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "лица́",
+        "nomPl": "ли́ца"
+      },
+      "examples": [
+        {
+          "ru": "У неё краси́вое лицо́.",
+          "vi": "Cô ấy có khuôn mặt đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vysokij",
+      "ru": "высо́кий",
+      "ipa": "vɨˈsokʲɪj",
+      "vi": ["cao"],
+      "pos": "adj",
+      "forms": {
+        "fem": "высо́кая",
+        "neut": "высо́кое",
+        "plural": "высо́кие"
+      },
+      "examples": [
+        {
+          "ru": "Мой брат высо́кий.",
+          "vi": "Anh tôi cao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nizkij",
+      "ru": "ни́зкий",
+      "ipa": "ˈnʲiskʲɪj",
+      "vi": ["thấp"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ни́зкая",
+        "neut": "ни́зкое",
+        "plural": "ни́зкие"
+      },
+      "viNote": "-зк- đọc [ск]: [ни́ский].",
+      "examples": [
+        {
+          "ru": "Он ни́зкий, а она́ высо́кая.",
+          "vi": "Anh ấy thấp, còn cô ấy cao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "strojnyj",
+      "ru": "стро́йный",
+      "ipa": "ˈstrojnɨj",
+      "vi": ["thon thả, cân đối"],
+      "pos": "adj",
+      "forms": {
+        "fem": "стро́йная",
+        "neut": "стро́йное",
+        "plural": "стро́йные"
+      },
+      "examples": [
+        {
+          "ru": "Она́ высо́кая и стро́йная.",
+          "vi": "Cô ấy cao và thon thả."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ryzhij",
+      "ru": "ры́жий",
+      "ipa": "ˈrɨʐɨj",
+      "vi": ["(tóc) đỏ hung"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ры́жая",
+        "neut": "ры́жее",
+        "plural": "ры́жие"
+      },
+      "note": "Màu tóc có từ riêng: không nói кра́сные во́лосы.",
+      "examples": [
+        {
+          "ru": "У него́ ры́жие во́лосы.",
+          "vi": "Anh ấy có tóc đỏ hung."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "karij",
+      "ru": "ка́рий",
+      "ipa": "ˈkarʲɪj",
+      "vi": ["(mắt) nâu"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ка́ряя",
+        "neut": "ка́рее",
+        "plural": "ка́рие"
+      },
+      "note": "Chỉ dùng cho mắt: ка́рие глаза́. Không nói кори́чневые глаза́.",
+      "examples": [
+        {
+          "ru": "У меня́ ка́рие глаза́.",
+          "vi": "Tôi có mắt nâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ochki",
+      "ru": "очки́",
+      "ipa": "ɐt͡ɕˈkʲi",
+      "vi": ["kính (đeo mắt)"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "очко́в"
+      },
+      "note": "Chỉ có số nhiều. «Đeo kính»: носи́ть очки́.",
+      "examples": [
+        {
+          "ru": "Он но́сит очки́.",
+          "vi": "Anh ấy đeo kính."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "boroda",
+      "ru": "борода́",
+      "ipa": "bərɐˈda",
+      "vi": ["râu (ở cằm)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "бороды́",
+        "nomPl": "бо́роды"
+      },
+      "examples": [
+        {
+          "ru": "У де́душки больша́я борода́.",
+          "vi": "Ông có bộ râu to."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "usy",
+      "ru": "усы́",
+      "ipa": "ʊˈsɨ",
+      "vi": ["ria mép"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "усо́в"
+      },
+      "note": "Thường dùng số nhiều.",
+      "examples": [
+        {
+          "ru": "У па́пы чёрные усы́.",
+          "vi": "Bố có bộ ria đen."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "seryoznyj",
+      "ru": "серьёзный",
+      "ipa": "sʲɪˈrʲjɵznɨj",
+      "vi": ["nghiêm túc, nghiêm nghị"],
+      "pos": "adj",
+      "forms": {
+        "fem": "серьёзная",
+        "neut": "серьёзное",
+        "plural": "серьёзные"
+      },
+      "viNote": "ь trước ё: có âm [й], [сирйо́зный].",
+      "examples": [
+        {
+          "ru": "Мой па́па о́чень серьёзный челове́к.",
+          "vi": "Bố tôi là người rất nghiêm nghị."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spokojnyj",
+      "ru": "споко́йный",
+      "ipa": "spɐˈkojnɨj",
+      "vi": ["điềm tĩnh, bình tĩnh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "споко́йная",
+        "neut": "споко́йное",
+        "plural": "споко́йные"
+      },
+      "examples": [
+        {
+          "ru": "Ма́ша споко́йная и до́брая.",
+          "vi": "Masha điềm tĩnh và tốt bụng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "grustnyj",
+      "ru": "гру́стный",
+      "ipa": "ˈɡrusnɨj",
+      "vi": ["buồn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "гру́стная",
+        "neut": "гру́стное",
+        "plural": "гру́стные"
+      },
+      "viNote": "Trong -стн- chữ т không đọc: [гру́сный].",
+      "examples": [
+        {
+          "ru": "Почему́ ты сего́дня гру́стная?",
+          "vi": "Sao hôm nay cậu buồn thế?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zloj",
+      "ru": "злой",
+      "ipa": "zloj",
+      "vi": ["dữ", "độc ác", "cáu kỉnh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "зла́я",
+        "neut": "зло́е",
+        "plural": "злы́е"
+      },
+      "examples": [
+        {
+          "ru": "Э́та соба́ка не зла́я.",
+          "vi": "Con chó này không dữ đâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vezhlivyj",
+      "ru": "ве́жливый",
+      "ipa": "ˈvʲeʐlʲɪvɨj",
+      "vi": ["lịch sự, lễ phép"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ве́жливая",
+        "neut": "ве́жливое",
+        "plural": "ве́жливые"
+      },
+      "examples": [
+        {
+          "ru": "Он всегда́ ве́жливый.",
+          "vi": "Anh ấy lúc nào cũng lịch sự."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obshchitelnyj",
+      "ru": "общи́тельный",
+      "ipa": "ɐpˈɕːitʲɪlʲnɨj",
+      "vi": ["cởi mở, dễ gần"],
+      "pos": "adj",
+      "forms": {
+        "fem": "общи́тельная",
+        "neut": "общи́тельное",
+        "plural": "общи́тельные"
+      },
+      "viNote": "-бщ- đọc [пщ’]: [апщи́тильный].",
+      "examples": [
+        {
+          "ru": "Моя́ сестра́ о́чень общи́тельная.",
+          "vi": "Chị tôi rất cởi mở."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyglyadet",
+      "ru": "вы́глядеть",
+      "ipa": "ˈvɨɡlʲɪdʲɪtʲ",
+      "vi": ["trông (có vẻ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "вы́гляжу",
+        "pres2sg": "вы́глядишь",
+        "pres3pl": "вы́глядят"
+      },
+      "note": "Как он вы́глядит? = Anh ấy trông thế nào? Nhóm 2, д → ж ở ngôi я: вы́гляжу. Trọng âm luôn ở вы́-.",
+      "examples": [
+        {
+          "ru": "Ты сего́дня хорошо́ вы́глядишь!",
+          "vi": "Hôm nay trông cậu đẹp lắm!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokhozhij",
+      "ru": "похо́жий",
+      "ipa": "pɐˈxoʐɨj",
+      "vi": ["giống (ai, cái gì)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "похо́жая",
+        "neut": "похо́жее",
+        "plural": "похо́жие"
+      },
+      "note": "Thường dùng dạng ngắn: похо́ж (nam), похо́жа (nữ), похо́жи (số nhiều) + на + cách 4.",
+      "examples": [
+        {
+          "ru": "Ты о́чень похо́жа на ма́му.",
+          "vi": "Cậu rất giống mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở sân bay",
+    "situation": "Em gái Minh bay sang Moskva. Minh bận học nên nhờ Masha ra sân bay đón giúp.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn của Minh",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, я е́ду в аэропо́рт. А как вы́глядит твоя́ сестра́?",
+        "vi": "Minh ơi, mình đang ra sân bay. Thế em gái cậu trông thế nào?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Она́ ни́зкая и стро́йная. У неё дли́нные чёрные во́лосы.",
+        "vi": "Em ấy thấp và mảnh mai. Em ấy có mái tóc đen dài."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А глаза́? Каки́е у неё глаза́?",
+        "vi": "Còn mắt? Mắt em ấy thế nào?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Ка́рие, как у меня́. Она́ о́чень похо́жа на меня́. И ещё она́ но́сит очки́.",
+        "vi": "Mắt nâu, giống mình. Em ấy giống mình lắm. À, em ấy còn đeo kính nữa."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Хорошо́. А что на ней сего́дня?",
+        "vi": "Được rồi. Thế hôm nay em ấy mặc gì?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Кра́сная ку́ртка и бе́лые джи́нсы. И у неё большо́й се́рый чемода́н.",
+        "vi": "Áo khoác đỏ và quần bò trắng. Em ấy có một cái va li to màu xám."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А она́ говори́т по-ру́сски?",
+        "vi": "Thế em ấy có nói tiếng Nga không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Немно́го. Она́ споко́йная и ве́жливая, но о́чень общи́тельная.",
+        "vi": "Một chút thôi. Em ấy điềm tĩnh, lễ phép, nhưng rất cởi mở."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Отли́чно! Всё поня́тно.",
+        "vi": "Tuyệt! Mình hình dung ra rồi."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Спаси́бо, Ма́ша! Ты хоро́шая подру́га!",
+        "vi": "Cảm ơn Masha! Cậu đúng là bạn tốt!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Tả người: у неё + tính từ + danh từ",
+      "id": "a1-24.g.vneshnost",
+      "summary": "Để tả ngoại hình, tiếng Nga dùng у него́ / у неё + danh từ cách 1 kèm tính từ: У неё дли́нные во́лосы и ка́рие глаза́. Khi tả đặc điểm như vậy thường bỏ есть, vì điều muốn nói là tóc, mắt thế nào chứ không phải có hay không có.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hỏi và tả",
+          "head": ["Hỏi", "Trả lời"],
+          "rows": [
+            ["Как она́ вы́глядит?", "Она́ высо́кая и стро́йная."],
+            ["Каки́е у неё во́лосы?", "У неё дли́нные ры́жие во́лосы."],
+            ["Каки́е у него́ глаза́?", "У него́ ка́рие глаза́."],
+            ["Како́й он челове́к?", "Он споко́йный и ве́жливый."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Có есть hay không?",
+          "text": "У меня́ есть брат: nói có hay không có (A1-11). У меня́ ка́рие глаза́: tả đặc điểm, bỏ есть."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Tính từ số nhiều",
+          "text": "во́лосы, глаза́, очки́, усы́ là số nhiều: tính từ có đuôi -ые / -ие (дли́нные во́лосы, ка́рие глаза́). Sau г, к, х, ж, ш, ч, щ viết -ие: высо́кие, ры́жие."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "У неё голубы́е глаза́.",
+              "vi": "Cô ấy có mắt xanh."
+            },
+            {
+              "ru": "У де́душки больша́я борода́.",
+              "vi": "Ông có bộ râu to."
+            },
+            {
+              "ru": "Он высо́кий, а она́ ни́зкая.",
+              "vi": "Anh ấy cao, còn cô ấy thấp."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «cô ấy tóc dài, mắt nâu». Tiếng Nga cần у неё: У неё дли́нные во́лосы и ка́рие глаза́.",
+        "Màu mắt, màu tóc có từ riêng: ка́рие глаза́ (mắt nâu), ры́жие во́лосы (tóc đỏ hung); không dùng кори́чневые, кра́сные."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "челове́к — лю́ди, ребёнок — де́ти; похо́ж на + cách 4",
+      "id": "a1-24.g.chelovek-lyudi",
+      "summary": "Hai danh từ rất hay gặp có số nhiều là một từ khác hẳn: челове́к → лю́ди, ребёнок → де́ти. Nói giống ai: похо́ж / похо́жа / похо́жи на + cách 4.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Số nhiều đặc biệt",
+          "head": ["Số ít", "Số nhiều", "Cách 2 số nhiều"],
+          "rows": [
+            ["челове́к", "лю́ди", "люде́й (мно́го люде́й)"],
+            ["ребёнок", "де́ти", "дете́й (мно́го дете́й)"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Sau số đếm",
+          "text": "Đếm người dùng челове́к: пять челове́к, де́сять челове́к. Nhưng «nhiều người»: мно́го люде́й."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "похо́ж на",
+          "text": "Dạng ngắn theo chủ ngữ: Он похо́ж на па́пу. Она́ похо́жа на ма́му. Они́ похо́жи. Sau на là cách 4: на ма́му, на па́пу, на бра́та."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "В на́шей гру́ппе де́сять челове́к.",
+              "vi": "Nhóm chúng tôi có mười người."
+            },
+            {
+              "ru": "На у́лице мно́го люде́й.",
+              "vi": "Ngoài phố có nhiều người."
+            },
+            {
+              "ru": "Ты о́чень похо́жа на ма́му!",
+              "vi": "Cậu giống mẹ quá!"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt thêm «những», «các» để chỉ số nhiều: «những người», «các em bé». Tiếng Nga dùng từ khác hẳn: лю́ди, де́ти.",
+        "«Giống mẹ» không có giới từ trong tiếng Việt; tiếng Nga cần на + cách 4: похо́жа на ма́му."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "и đọc như [ы] sau ж, ш: ры́жий, хоро́шие",
+    "id": "a1-24.pr.zh-sh-y",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "ж và ш luôn cứng (A0-04). Vì vậy chữ и đứng sau chúng đọc như [ы]: ры́жий [ˈrɨʐɨj], хоро́шие [xɐˈroʂɨje], жить [ʐɨtʲ]."
+      },
+      {
+        "kind": "p",
+        "text": "Chính tả không đổi: sau г, к, х, ж, ш, ч, щ luôn viết и, không viết ы (высо́кие, ры́жие). Viết и, nhưng sau ж, ш đọc [ы]. Còn ч, щ luôn mềm nên и sau chúng đọc [и] như thường: общи́тельный, чи́стый."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết и, đọc thế nào?",
+        "head": ["Viết", "Đọc"],
+        "rows": [
+          ["ры́жий", "[ры́жый]"],
+          ["хоро́шие", "[харо́шыи]"],
+          ["жить", "[жыть]"],
+          ["чи́стый", "[чи́стый] (ч mềm)"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Giữ lưỡi lùi về sau",
+        "text": "Người Việt hay đọc ры́жий thành «rư-di» hoặc «ri-zi». Hãy phát âm ж với lưỡi lùi về sau, rồi giữ nguyên vị trí đó để đọc [ы]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "ры́жий",
+        "vi": "(tóc) đỏ hung"
+      },
+      {
+        "ru": "У неё ры́жие во́лосы.",
+        "vi": "Cô ấy có tóc đỏ hung."
+      },
+      {
+        "ru": "хоро́шие лю́ди",
+        "vi": "những người tốt"
+      },
+      {
+        "ru": "Он высо́кий, а она́ ни́зкая.",
+        "vi": "Anh ấy cao, còn cô ấy thấp."
+      }
+    ],
+    "exercises": ["a1-24.p11", "a1-24.p12", "a1-24.p13"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-24.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "челове́к",
+          "right": "người"
+        },
+        {
+          "left": "мужчи́на",
+          "right": "đàn ông"
+        },
+        {
+          "left": "же́нщина",
+          "right": "phụ nữ"
+        },
+        {
+          "left": "ребёнок",
+          "right": "đứa trẻ"
+        },
+        {
+          "left": "де́вушка",
+          "right": "cô gái"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "во́лосы",
+          "right": "tóc"
+        },
+        {
+          "left": "лицо́",
+          "right": "khuôn mặt"
+        },
+        {
+          "left": "очки́",
+          "right": "kính"
+        },
+        {
+          "left": "борода́",
+          "right": "râu ở cằm"
+        },
+        {
+          "left": "усы́",
+          "right": "ria mép"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p03",
+      "type": "match",
+      "instruction": "Nối các từ trái nghĩa.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "pairs": [
+        {
+          "left": "высо́кий",
+          "right": "ни́зкий"
+        },
+        {
+          "left": "весёлый",
+          "right": "гру́стный"
+        },
+        {
+          "left": "до́брый",
+          "right": "злой"
+        },
+        {
+          "left": "тру́дный",
+          "right": "лёгкий"
+        },
+        {
+          "left": "большо́й",
+          "right": "ма́ленький"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p04",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời đúng.",
+      "skill": "vocab",
+      "grammarPoint": "a1-24.g.vneshnost",
+      "difficulty": 2,
+      "prompt": "Каки́е у неё глаза́? — …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ка́рие.",
+          "correct": true,
+          "explain": "Mắt nâu có từ riêng: ка́рие."
+        },
+        {
+          "text": "Кори́чневые.",
+          "correct": false,
+          "explain": "Với mắt không nói кори́чневые: ка́рие глаза́."
+        },
+        {
+          "text": "Ры́жие.",
+          "correct": false,
+          "explain": "ры́жий dùng cho tóc, không dùng cho mắt."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-24.g.vneshnost",
+      "difficulty": 2,
+      "text": "У него́ [[0]] во́лосы и [[1]] глаза́.",
+      "translation": "Anh ấy có tóc đỏ hung và mắt nâu.",
+      "gaps": [
+        {
+          "answers": ["ры́жие"],
+          "options": ["ры́жие", "ры́жий", "ры́жая"],
+          "traps": [
+            {
+              "answer": "ры́жий",
+              "explain": "во́лосы là số nhiều → ры́жие."
+            },
+            {
+              "answer": "ры́жая",
+              "explain": "во́лосы là số nhiều → ры́жие."
+            }
+          ]
+        },
+        {
+          "answers": ["ка́рие"],
+          "options": ["ка́рие", "ка́рий", "ка́ряя"],
+          "traps": [
+            {
+              "answer": "ка́рий",
+              "explain": "глаза́ là số nhiều → ка́рие."
+            },
+            {
+              "answer": "ка́ряя",
+              "explain": "глаза́ là số nhiều → ка́рие."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p06",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-24.g.chelovek-lyudi",
+      "difficulty": 2,
+      "prompt": "Ты о́чень похо́жа на …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ма́му",
+          "correct": true,
+          "explain": "похо́жа на + cách 4: ма́му."
+        },
+        {
+          "text": "ма́ма",
+          "correct": false,
+          "explain": "Sau на cần cách 4."
+        },
+        {
+          "text": "ма́мы",
+          "correct": false,
+          "explain": "ма́мы là cách 2."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-24.g.chelovek-lyudi",
+      "difficulty": 3,
+      "text": "Он [[0]] на па́пу, а она́ [[1]] на ма́му.",
+      "translation": "Anh ấy giống bố, còn cô ấy giống mẹ.",
+      "gaps": [
+        {
+          "base": "похо́жий",
+          "form": "dạng ngắn, giống đực",
+          "answers": ["похо́ж"],
+          "traps": [
+            {
+              "answer": "похо́жий",
+              "explain": "Nói «giống ai» dùng dạng ngắn: похо́ж."
+            }
+          ]
+        },
+        {
+          "base": "похо́жий",
+          "form": "dạng ngắn, giống cái",
+          "answers": ["похо́жа"],
+          "traps": [
+            {
+              "answer": "похо́жая",
+              "explain": "Nói «giống ai» dùng dạng ngắn: похо́жа."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p08",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-24.g.chelovek-lyudi",
+      "difficulty": 3,
+      "prompt": "В на́шей гру́ппе пять …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "челове́к",
+          "correct": true,
+          "explain": "Sau số đếm dùng челове́к: пять челове́к."
+        },
+        {
+          "text": "люде́й",
+          "correct": false,
+          "explain": "Sau số đếm dùng челове́к, không dùng люде́й."
+        },
+        {
+          "text": "лю́ди",
+          "correct": false,
+          "explain": "Sau пять cần cách 2 số nhiều; với người dùng челове́к."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p09",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-24.g.chelovek-lyudi",
+      "difficulty": 2,
+      "prompt": "На у́лице мно́го …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "люде́й",
+          "correct": true,
+          "explain": "Sau мно́го: cách 2 số nhiều, люде́й."
+        },
+        {
+          "text": "лю́ди",
+          "correct": false,
+          "explain": "Sau мно́го cần cách 2: люде́й."
+        },
+        {
+          "text": "челове́ка",
+          "correct": false,
+          "explain": "челове́ка là cách 2 số ít."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p10",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "text": "Как я [[0]]? — Ты [[1]] отли́чно!",
+      "translation": "Trông mình thế nào? — Trông cậu tuyệt lắm!",
+      "gaps": [
+        {
+          "base": "вы́глядеть",
+          "form": "я",
+          "answers": ["вы́гляжу"],
+          "traps": [
+            {
+              "answer": "вы́глядит",
+              "explain": "вы́глядит là ngôi он; ngôi я: д → ж, вы́гляжу."
+            }
+          ]
+        },
+        {
+          "base": "вы́глядеть",
+          "form": "ты",
+          "answers": ["вы́глядишь"],
+          "traps": [
+            {
+              "answer": "вы́глядит",
+              "explain": "вы́глядит là ngôi он; ngôi ты: вы́глядишь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p11",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "челове́к nhấn âm cuối; ребёнок có ё nên nhấn ở ё.",
+      "words": ["челове́к", "мужчи́на", "же́нщина", "ребёнок", "де́вушка", "лицо́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p12",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Trong ры́жий, chữ и sau ж đọc như:",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[ы]",
+          "correct": true,
+          "explain": "ж luôn cứng, nên и sau nó đọc như [ы]: [ры́жый]."
+        },
+        {
+          "text": "[и]",
+          "correct": false,
+          "explain": "Sau ж, ш không đọc [и] mềm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p13",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong мужчи́на, cụm -жч- đọc là:",
+      "multiple": false,
+      "options": [
+        {
+          "text": "[щ]",
+          "correct": true,
+          "explain": "-жч- đọc thành một âm [щ] dài: [мущи́на]."
+        },
+        {
+          "text": "[жч]",
+          "correct": false,
+          "explain": "Không đọc riêng từng chữ."
+        },
+        {
+          "text": "[ш]",
+          "correct": false,
+          "explain": "Âm này mềm và dài: [щ]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cô ấy cao và thon thả.",
+      "answers": ["Она́ высо́кая и стро́йная."],
+      "traps": [
+        {
+          "answer": "Она́ высо́кий и стро́йный.",
+          "explain": "Chủ ngữ là она́ → tính từ giống cái: высо́кая, стро́йная."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cô ấy có mắt nâu và tóc dài.",
+      "answers": ["У неё ка́рие глаза́ и дли́нные во́лосы.", "У неё дли́нные во́лосы и ка́рие глаза́."],
+      "traps": [
+        {
+          "answer": "У неё кори́чневые глаза́ и дли́нные во́лосы.",
+          "explain": "Mắt nâu: ка́рие глаза́."
+        },
+        {
+          "answer": "Она́ ка́рие глаза́ и дли́нные во́лосы.",
+          "explain": "Tả đặc điểm cần у неё: У неё ка́рие глаза́…"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Tóc đỏ hung có từ riêng: ры́жие во́лосы.",
+      "sentence": "У него́ кра́сные во́лосы.",
+      "errorIndex": 2,
+      "corrections": ["ры́жие"],
+      "translation": "Anh ấy có tóc đỏ hung.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "челове́к giống đực → серьёзный.",
+      "sentence": "Э́то о́чень серьёзная челове́к.",
+      "errorIndex": 2,
+      "corrections": ["серьёзный"],
+      "translation": "Đây là một người rất nghiêm túc.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p18",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "У неё дли́нные ры́жие во́лосы.",
+      "alternatives": [],
+      "translation": "Cô ấy có mái tóc dài màu đỏ hung.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p19",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то моя́ ба́бушка. Ей се́мьдесят лет. Она́ ни́зкая и о́чень споко́йная. У неё се́рые глаза́ и бе́лые во́лосы. Она́ но́сит очки́. Ба́бушка лю́бит чита́ть и гото́вить пироги́. Я похо́жа на неё: у меня́ то́же се́рые глаза́.",
+      "translation": "Đây là bà tôi. Bà bảy mươi tuổi. Bà thấp và rất điềm tĩnh. Bà có mắt xám và tóc bạc. Bà đeo kính. Bà thích đọc sách và làm bánh nướng. Tôi giống bà: tôi cũng có mắt xám.",
+      "statements": [
+        {
+          "text": "Bà đeo kính.",
+          "answer": "true",
+          "explain": "Она́ но́сит очки́."
+        },
+        {
+          "text": "Bà có mắt nâu.",
+          "answer": "false",
+          "explain": "се́рые глаза́: mắt xám."
+        },
+        {
+          "text": "Bà sống ở Moskva.",
+          "answer": "ni",
+          "explain": "Văn bản không nói bà sống ở đâu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p20",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Кто э́та де́вушка?",
+        "Э́то моя́ сестра́.",
+        "Вы о́чень похо́жи!",
+        "Да, у нас ка́рие глаза́."
+      ],
+      "translation": [
+        "Cô gái này là ai?",
+        "Đó là em gái mình.",
+        "Hai người giống nhau quá!",
+        "Ừ, bọn mình đều mắt nâu."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p21",
+      "type": "mcq",
+      "instruction": "Ôn tập A1: chọn dạng đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Я живу́ в …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Москве́",
+          "correct": true,
+          "explain": "Ở đâu → в + cách 6: в Москве́."
+        },
+        {
+          "text": "Москву́",
+          "correct": false,
+          "explain": "Москву́ là cách 4, dùng khi nói đi đâu: е́ду в Москву́."
+        },
+        {
+          "text": "Москва́",
+          "correct": false,
+          "explain": "Sau в cần cách 6."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p22",
+      "type": "mcq",
+      "instruction": "Ôn tập A1: chọn dạng đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "У меня́ нет …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "бра́та",
+          "correct": true,
+          "explain": "нет + cách 2: бра́та."
+        },
+        {
+          "text": "брат",
+          "correct": false,
+          "explain": "Sau нет cần cách 2."
+        },
+        {
+          "text": "бра́ту",
+          "correct": false,
+          "explain": "бра́ту là cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p23",
+      "type": "mcq",
+      "instruction": "Ôn tập A1: chọn dạng đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Вчера́ Ма́ша … в теа́тре.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "была́",
+          "correct": true,
+          "explain": "Ма́ша là nữ → была́."
+        },
+        {
+          "text": "был",
+          "correct": false,
+          "explain": "был dùng cho giống đực."
+        },
+        {
+          "text": "бы́ло",
+          "correct": false,
+          "explain": "бы́ло dùng cho giống trung."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-24.p24",
+      "type": "inflect",
+      "instruction": "Ôn tập A1: viết đúng dạng của từ.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "text": "Я иду́ в [[0]], а ма́ма уже́ в [[1]].",
+      "translation": "Tôi đang đi đến cửa hàng, còn mẹ đã ở cửa hàng rồi.",
+      "gaps": [
+        {
+          "base": "магази́н",
+          "form": "cách 4",
+          "answers": ["магази́н"],
+          "traps": [
+            {
+              "answer": "магази́не",
+              "explain": "Đi đến đâu (куда́?) → cách 4: в магази́н."
+            }
+          ]
+        },
+        {
+          "base": "магази́н",
+          "form": "cách 6",
+          "answers": ["магази́не"],
+          "traps": [
+            {
+              "answer": "магази́н",
+              "explain": "Ở đâu (где?) → cách 6: в магази́не."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: bạn tôi Olga",
+    "intro": "Một cô gái tả bạn mình và anh trai của bạn.",
+    "audio": [
+      {
+        "ru": "Моя́ подру́га О́льга — высо́кая и стро́йная де́вушка. У неё дли́нные ры́жие во́лосы и зелёные глаза́. Она́ но́сит очки́. О́льга о́чень общи́тельная и весёлая, но иногда́ серьёзная. Её брат совсе́м не похо́ж на неё: он ни́зкий и споко́йный, и у него́ чёрные во́лосы.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Olga, bạn tôi, là một cô gái cao, thon thả. Cô ấy có tóc dài màu đỏ hung và mắt xanh lá. Cô ấy đeo kính. Olga rất cởi mở và vui tính, nhưng đôi khi nghiêm túc. Anh trai cô ấy chẳng giống cô ấy chút nào: anh ấy thấp, điềm tĩnh, và có tóc đen.",
+    "exercises": [
+      {
+        "id": "a1-24.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Моя́ подру́га О́льга — высо́кая и стро́йная де́вушка. У неё дли́нные ры́жие во́лосы и зелёные глаза́. Она́ но́сит очки́. О́льга о́чень общи́тельная и весёлая, но иногда́ серьёзная. Её брат совсе́м не похо́ж на неё: он ни́зкий и споко́йный, и у него́ чёрные во́лосы.",
+          "voice": "xenia"
+        },
+        "prompt": "Tóc của Olga màu gì?",
+        "options": [
+          {
+            "text": "Đỏ hung",
+            "correct": true,
+            "explain": "ры́жие во́лосы."
+          },
+          {
+            "text": "Đen",
+            "correct": false,
+            "explain": "Tóc đen là của anh trai Olga."
+          },
+          {
+            "text": "Nâu",
+            "correct": false,
+            "explain": "Không có màu nâu."
+          },
+          {
+            "text": "Bạc",
+            "correct": false,
+            "explain": "Không có màu bạc."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Моя́ подру́га О́льга — высо́кая и стро́йная де́вушка. У неё дли́нные ры́жие во́лосы и зелёные глаза́. Она́ но́сит очки́. О́льга о́чень общи́тельная и весёлая, но иногда́ серьёзная. Её брат совсе́м не похо́ж на неё: он ни́зкий и споко́йный, и у него́ чёрные во́лосы.",
+          "voice": "xenia"
+        },
+        "prompt": "Anh trai Olga là người thế nào?",
+        "options": [
+          {
+            "text": "Thấp và điềm tĩnh",
+            "correct": true,
+            "explain": "он ни́зкий и споко́йный."
+          },
+          {
+            "text": "Cao và thon thả",
+            "correct": false,
+            "explain": "Đó là Olga."
+          },
+          {
+            "text": "Rất cởi mở",
+            "correct": false,
+            "explain": "Cởi mở là Olga."
+          },
+          {
+            "text": "Đeo kính",
+            "correct": false,
+            "explain": "Người đeo kính là Olga."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "во́лосы số nhiều: дли́нные, ры́жие.",
+        "audio": {
+          "ru": "У неё дли́нные ры́жие во́лосы.",
+          "voice": "xenia"
+        },
+        "answers": ["У неё дли́нные ры́жие во́лосы."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: tả một người",
+    "intro": "Nghe mẫu rồi đọc theo; sau ж, ш hãy đọc [ы].",
+    "lines": [
+      {
+        "ru": "Как она́ вы́глядит?",
+        "vi": "Cô ấy trông thế nào?"
+      },
+      {
+        "ru": "Она́ высо́кая и стро́йная.",
+        "vi": "Cô ấy cao và thon thả."
+      },
+      {
+        "ru": "У неё ка́рие глаза́.",
+        "vi": "Cô ấy có mắt nâu."
+      },
+      {
+        "ru": "У него́ ры́жие во́лосы и борода́.",
+        "vi": "Anh ấy có tóc đỏ hung và râu."
+      },
+      {
+        "ru": "Ты о́чень похо́жа на ма́му!",
+        "vi": "Cậu giống mẹ quá!"
+      },
+      {
+        "ru": "Он ве́жливый и споко́йный челове́к.",
+        "vi": "Anh ấy là người lịch sự và điềm tĩnh."
+      }
+    ],
+    "tasks": [
+      "Tả một người bạn hoặc người trong gia đình trong 5–6 câu: dáng người, tóc, mắt, tính cách, giống ai.",
+      "Trò chơi đoán: một người tả một bạn cùng lớp, người kia đoán đó là ai.",
+      "Ghi âm «ры́жий, хоро́шие, жить»; nghe lại: sau ж, ш đã đọc [ы] chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: bạn thân của tôi",
+    "exercises": [
+      {
+        "id": "a1-24.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu tả một người bạn thân: tên, dáng người, tóc, mắt, tính cách, bạn ấy giống ai.",
+        "sample": "Мою́ подру́гу зову́т Лан. Она́ ни́зкая и стро́йная. У неё дли́нные чёрные во́лосы и ка́рие глаза́. Она́ но́сит очки́. Лан о́чень до́брая и общи́тельная, но иногда́ серьёзная. Она́ похо́жа на ма́му. Я о́чень люблю́ её.",
+        "sampleTranslation": "Bạn tôi tên là Lan. Bạn ấy thấp và thon thả. Bạn ấy có mái tóc đen dài và mắt nâu. Bạn ấy đeo kính. Lan rất tốt bụng và cởi mở, nhưng đôi khi nghiêm túc. Bạn ấy giống mẹ. Tôi rất quý bạn ấy.",
+        "criteria": [
+          "Tả ngoại hình bằng у неё / у него́ + tính từ + danh từ, không dùng есть.",
+          "Tính từ hoà hợp: дли́нные во́лосы, высо́кая де́вушка.",
+          "Dùng đúng từ màu riêng: ка́рие глаза́, ры́жие во́лосы.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 25,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Anh tôi giống bố.",
+        "answers": ["Мой брат похо́ж на па́пу.", "Брат похо́ж на па́пу."],
+        "traps": [
+          {
+            "answer": "Мой брат похо́ж на па́па.",
+            "explain": "на + cách 4: на па́пу."
+          },
+          {
+            "answer": "Мой брат похо́жа на па́пу.",
+            "explain": "брат giống đực → похо́ж."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: khen và nhận xét về ngoại hình",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Người Nga hay khen thẳng: Ты сего́дня хорошо́ вы́глядишь! (Hôm nay trông cậu đẹp lắm!). Được khen, chỉ cần nói Спаси́бо!, không cần chối như người Việt hay làm."
+      },
+      {
+        "kind": "p",
+        "text": "Nhưng nhận xét về cân nặng («béo ra», «gầy đi»), tuổi tác hay tiền bạc khi chưa thân bị coi là thiếu tế nhị. Câu «dạo này béo ra nhỉ» người Việt nói để tỏ ra quan tâm, người Nga có thể thấy bị xúc phạm."
+      },
+      {
+        "kind": "p",
+        "text": "Khi tả người, người Nga hay nói đến màu tóc và màu mắt. Tiếng Nga có từ riêng cho mắt nâu (ка́рие) và tóc đỏ hung (ры́жие), thậm chí có cả một từ riêng cho màu tóc nâu nhạt rất phổ biến ở người Nga."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Nói giảm khi tả người",
+        "text": "Khi tả người khác trước mặt họ, người Nga hay nói giảm: «không cao lắm» thay cho «thấp». Hãy dùng các từ trung tính và khen tính cách nhiều hơn ngoại hình."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["hỏi ngoại hình", "Как он / она́ вы́глядит?", "— Она́ высо́кая."],
+        ["tả đặc điểm", "у него́ / у неё + tính từ + danh từ (không есть)", "У неё ка́рие глаза́."],
+        ["số nhiều đặc biệt", "челове́к → лю́ди; ребёнок → де́ти", "мно́го люде́й"],
+        ["giống ai", "похо́ж / похо́жа / похо́жи на + cách 4", "Ты похо́жа на ма́му."],
+        ["ôn A1", "в + cách 6 (ở đâu), в + cách 4 (đi đâu), нет + cách 2", "Я иду́ в магази́н."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-24.t01",
+        "type": "mcq",
+        "instruction": "Chọn câu trả lời đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Каки́е у тебя́ глаза́? — …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Ка́рие.",
+            "correct": true,
+            "explain": "Mắt nâu: ка́рие."
+          },
+          {
+            "text": "Ры́жие.",
+            "correct": false,
+            "explain": "ры́жий dùng cho tóc."
+          },
+          {
+            "text": "Кори́чневые.",
+            "correct": false,
+            "explain": "Với mắt dùng ка́рие."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t02",
+        "type": "mcq",
+        "instruction": "Chọn từ phù hợp.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "У неё дли́нные …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "во́лосы",
+            "correct": true,
+            "explain": "дли́нные là số nhiều, hợp với во́лосы."
+          },
+          {
+            "text": "лицо́",
+            "correct": false,
+            "explain": "лицо́ số ít, giống trung: дли́нное лицо́."
+          },
+          {
+            "text": "борода́",
+            "correct": false,
+            "explain": "борода́ số ít, giống cái."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Он о́чень похо́ж на …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "па́пу",
+            "correct": true,
+            "explain": "на + cách 4: па́пу."
+          },
+          {
+            "text": "па́па",
+            "correct": false,
+            "explain": "Cần cách 4."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Там мно́го …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "люде́й",
+            "correct": true,
+            "explain": "мно́го + cách 2 số nhiều."
+          },
+          {
+            "text": "лю́ди",
+            "correct": false,
+            "explain": "Cần cách 2."
+          },
+          {
+            "text": "челове́к",
+            "correct": false,
+            "explain": "челове́к sau số đếm, không sau мно́го."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t05",
+        "type": "match",
+        "instruction": "Nối các từ trái nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "высо́кий",
+            "right": "ни́зкий"
+          },
+          {
+            "left": "до́брый",
+            "right": "злой"
+          },
+          {
+            "left": "весёлый",
+            "right": "гру́стный"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "У него́ ры́жие во́лосы и борода́."
+        },
+        "prompt": "Người được tả có gì?",
+        "options": [
+          {
+            "text": "Tóc đỏ hung và râu",
+            "correct": true,
+            "explain": "ры́жие во́лосы и борода́."
+          },
+          {
+            "text": "Tóc đen và kính",
+            "correct": false,
+            "explain": "Không có чёрные, очки́."
+          },
+          {
+            "text": "Mắt nâu và ria mép",
+            "correct": false,
+            "explain": "Không có ка́рие глаза́, усы́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cô ấy là một cô gái rất lịch sự.",
+        "answers": ["Она́ о́чень ве́жливая де́вушка."],
+        "traps": [
+          {
+            "answer": "Она́ о́чень ве́жливый де́вушка.",
+            "explain": "де́вушка giống cái → ве́жливая."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["во́лосы", "борода́", "серьёзный"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Mắt nâu: ка́рие глаза́.",
+        "sentence": "У меня́ кори́чневые глаза́.",
+        "errorIndex": 2,
+        "corrections": ["ка́рие"],
+        "translation": "Tôi có mắt nâu.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-24.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Ты сего́дня хорошо́ [[0]]!",
+        "translation": "Hôm nay trông cậu đẹp lắm!",
+        "gaps": [
+          {
+            "base": "вы́глядеть",
+            "form": "ты",
+            "answers": ["вы́глядишь"],
+            "traps": [
+              {
+                "answer": "вы́глядит",
+                "explain": "Ngôi ты: вы́глядишь."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

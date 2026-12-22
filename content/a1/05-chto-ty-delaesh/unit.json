@@ -441,6 +441,86 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "vstavat",
+      "ru": "встава́ть",
+      "ipa": "fstɐˈvatʲ",
+      "vi": ["thức dậy, đứng dậy"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "встаю́",
+        "pres2sg": "встаёшь",
+        "pres3pl": "встаю́т"
+      },
+      "note": "Chia: встаю́, встаёшь, встаёт, встаём, встаёте, встаю́т. Ở thì hiện tại mất -ва-.",
+      "examples": [
+        {
+          "ru": "Ма́ма встаёт ра́но, а я по́здно.",
+          "vi": "Mẹ dậy sớm, còn tôi dậy muộn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nikogda",
+      "ru": "никогда́",
+      "ipa": "nʲɪkɐɡˈda",
+      "vi": ["không bao giờ"],
+      "pos": "adv",
+      "note": "Luôn có не trước động từ: никогда́ не…",
+      "viNote": "Tiếng Việt chỉ cần một chữ phủ định («không bao giờ»). Tiếng Nga cần cả никогда́ lẫn не; phủ định kép ở đây là đúng ngữ pháp.",
+      "examples": [
+        {
+          "ru": "Она́ никогда́ не отдыха́ет.",
+          "vi": "Cô ấy không bao giờ nghỉ ngơi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "redko",
+      "ru": "ре́дко",
+      "ipa": "ˈrʲetkə",
+      "vi": ["hiếm khi, ít khi"],
+      "pos": "adv",
+      "viNote": "-дк- đọc [тк] (vô thanh hoá): [ре́тка].",
+      "examples": [
+        {
+          "ru": "Мы ре́дко гуля́ем ве́чером.",
+          "vi": "Chúng tôi ít khi đi dạo buổi tối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povtoryat",
+      "ru": "повторя́ть",
+      "ipa": "pəftɐˈrʲætʲ",
+      "vi": ["nhắc lại, ôn lại"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "повторя́ю",
+        "pres2sg": "повторя́ешь",
+        "pres3pl": "повторя́ют"
+      },
+      "examples": [
+        {
+          "ru": "Ве́чером я повторя́ю слова́.",
+          "vi": "Buổi tối tôi ôn lại từ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1313,6 +1393,71 @@
           "text": "Да, всегда́ гуля́ть.",
           "correct": false,
           "explain": "Phải chia động từ: гуля́ю."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.time-adverbs",
+      "difficulty": 2,
+      "prompt": "Chọn câu đúng nghĩa «Tôi không bao giờ dậy muộn».",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я никогда́ не встаю́ по́здно.",
+          "correct": true,
+          "explain": "Đúng: никогда́ + не + động từ."
+        },
+        {
+          "text": "Я никогда́ встаю́ по́здно.",
+          "correct": false,
+          "explain": "Thiếu не: tiếng Nga cần cả никогда́ lẫn не."
+        },
+        {
+          "text": "Я не никогда́ встаю́ по́здно.",
+          "correct": false,
+          "explain": "не đứng ngay trước động từ: никогда́ не встаю́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-05.p26",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-05.g.conj1",
+      "difficulty": 3,
+      "text": "Ты ра́но [[0]]? — Да, я [[1]] в шесть.",
+      "translation": "Cậu dậy sớm à? — Ừ, mình dậy lúc sáu giờ.",
+      "gaps": [
+        {
+          "base": "встава́ть",
+          "form": "ты",
+          "answers": ["встаёшь"],
+          "traps": [
+            {
+              "answer": "встава́ешь",
+              "explain": "Ở thì hiện tại mất -ва-: встаёшь."
+            }
+          ]
+        },
+        {
+          "base": "встава́ть",
+          "form": "я",
+          "answers": ["встаю́"],
+          "traps": [
+            {
+              "answer": "встава́ю",
+              "explain": "Ở thì hiện tại mất -ва-: встаю́."
+            }
+          ]
         }
       ],
       "reviewed": false,

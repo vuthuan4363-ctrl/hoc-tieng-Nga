@@ -444,6 +444,43 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "vykhodnye",
+      "ru": "выходны́е",
+      "ipa": "vɨxɐdˈnɨjə",
+      "vi": ["ngày nghỉ cuối tuần"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "выходны́х"
+      },
+      "note": "Biến cách như tính từ số nhiều. «Vào cuối tuần»: в выходны́е.",
+      "examples": [
+        {
+          "ru": "Что ты де́лаешь в выходны́е?",
+          "vi": "Cuối tuần cậu làm gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skoro",
+      "ru": "ско́ро",
+      "ipa": "ˈskorə",
+      "vi": ["sắp, chẳng bao lâu nữa"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Ско́ро пя́тница.",
+          "vi": "Sắp đến thứ Sáu rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1340,6 +1377,55 @@
           "text": "четы́реста пять",
           "correct": false,
           "explain": "четы́реста là 400."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng nghĩa.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "«Sắp đến thứ Bảy rồi.»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ско́ро суббо́та.",
+          "correct": true,
+          "explain": "ско́ро = sắp, chẳng bao lâu nữa."
+        },
+        {
+          "text": "Ра́но суббо́та.",
+          "correct": false,
+          "explain": "ра́но = sớm (so với giờ giấc), không phải «sắp»."
+        },
+        {
+          "text": "По́здно суббо́та.",
+          "correct": false,
+          "explain": "по́здно = muộn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-08.p26",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cuối tuần bạn làm gì?",
+      "answers": ["Что ты де́лаешь в выходны́е?", "Что вы де́лаете в выходны́е?"],
+      "traps": [
+        {
+          "answer": "Что ты де́лаешь в выходны́х?",
+          "explain": "«Vào cuối tuần»: в выходны́е (cách 4)."
+        },
+        {
+          "answer": "Что ты де́лаешь выходны́е?",
+          "explain": "Cần giới từ в: в выходны́е."
         }
       ],
       "reviewed": false,

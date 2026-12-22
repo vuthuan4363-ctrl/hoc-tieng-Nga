@@ -61,6 +61,18 @@ function levelsWith(c: Catalog, name: string): Level[] {
   return (Object.keys(c.files) as Level[]).filter((L) => c.files[L]?.includes(`data/${L}/${name}`));
 }
 
+/**
+ * Chỉ danh sách mục từ (không kèm bảng dạng từ) của những cấp được hỏi, cho nơi không cần tra dạng biến đổi
+ * (ví dụ «từ của ngày» ở trang chủ): bảng dạng từ nặng gấp mấy lần và làm chậm lần tải đầu.
+ * Dùng chung bộ nhớ đệm với `loadLexicon`, nên không tải lại file nào.
+ */
+export async function loadDictEntries(levels: readonly string[]): Promise<DictEntry[]> {
+  const c = await loadCatalog();
+  const want = levelsWith(c, 'dict.json').filter((L) => levels.includes(L));
+  const rs = await Promise.allSettled(want.map((L) => getJson<DictEntry[]>(`data/${L}/dict.json`)));
+  return rs.flatMap((r) => (r.status === 'fulfilled' ? r.value : []));
+}
+
 export interface Lexicon {
   entries: Map<string, DictEntry>;
   all: DictEntry[];

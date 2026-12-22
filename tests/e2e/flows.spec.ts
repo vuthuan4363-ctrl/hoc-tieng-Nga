@@ -59,6 +59,30 @@ test('từ điển: tìm không dấu, dạng biến đổi và chuyển tự', 
   await expect(page.locator('main strong[lang="ru"]', { hasText: 'приве́т' }).first()).toBeVisible();
 });
 
+test('từ điển: chữ gõ ngay lúc trang vừa hiện không bị xoá; ?q= trên URL vẫn điền sẵn', async ({
+  page,
+}) => {
+  // Gõ ngay khi ô tìm kiếm vừa vào DOM, trước khi các effect của trang kịp chạy (máy chậm, CI bận).
+  await page.addInitScript(() => {
+    new MutationObserver((_, obs) => {
+      const el = document.getElementById('dict-q') as HTMLInputElement | null;
+      if (!el) return;
+      obs.disconnect();
+      el.value = 'sinh vien';
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+    }).observe(document, { childList: true, subtree: true });
+  });
+  await page.goto('./#/dictionary');
+  await expect(page.getByLabel('Từ cần tìm')).toHaveValue('sinh vien');
+  await expect(
+    page.locator('main strong[lang="ru"]', { hasText: 'студе́нт' }).first(),
+  ).toBeVisible();
+  // Liên kết «Tra từ điển» từ thẻ tra nhanh mang ?q=: đổi URL thì ô tìm kiếm đổi theo.
+  await page.goto('./#/dictionary?q=privet');
+  await expect(page.getByLabel('Từ cần tìm')).toHaveValue('privet');
+  await expect(page.locator('main strong[lang="ru"]', { hasText: 'приве́т' }).first()).toBeVisible();
+});
+
 test('cài đặt: đổi chế độ tối được lưu sau khi tải lại', async ({ page }) => {
   await gotoApp(page, '/settings');
   await page.getByLabel('Tối').check();
