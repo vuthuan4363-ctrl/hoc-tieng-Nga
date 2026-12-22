@@ -30,8 +30,12 @@ mới vào.
 - [x] Kết quả: từ điển 640 → 796 mục; **cấp A1 651 mục, cộng A0 là 782**. Danh sách dựa trên chủ điểm của tối thiểu
       Элементарный, chưa đối chiếu từng từ với bản chính thức (`docs/QUESTIONS.md` mục 3). Cố ý để lại cho A2: động
       từ chuyển động có tiền tố, phần lớn cặp thể hoàn thành.
-- [x] Kiểm tra: `npm run check` sạch (221 unit test), e2e 160/160 (375 và 1280), JS lần tải đầu 85,1 KB gzip,
-      Lighthouse điện thoại hiệu năng 93–98, ba mục còn lại 100.
+- [x] Trang chủ nhẹ hơn: «Từ của ngày» trước đây tải cả từ điển lẫn bảng dạng từ của mọi cấp (khoảng 0,95 MB JSON),
+      làm Lighthouse trang chủ trên CI tụt từ 90 xuống 89 khi A1 có thêm từ. Nay chỉ tải từ điển của cấp đang học
+      (`loadDictEntries`), không tải bảng dạng từ; người học mới chỉ tải 52 KB. Test e2e `home-loading.spec.ts`
+      (hỏng trên code cũ, qua sau khi sửa).
+- [x] Kiểm tra: `npm run check` sạch (221 unit test), e2e 162/162 (375 và 1280), JS lần tải đầu 85,1 KB gzip,
+      Lighthouse điện thoại hiệu năng 92–98 (trang chủ 92), ba mục còn lại 100.
 - [x] Audio (MP3 32 kbps mono, Silero, giọng nữ): **A0 2,2 MB (387 file, không đổi); A1 15,6 → 19,1 MB (1 885 → 2 304
       file)**. Audio vẫn tải theo Unit (quyết định 34).
 

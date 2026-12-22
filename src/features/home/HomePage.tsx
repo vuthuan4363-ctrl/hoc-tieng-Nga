@@ -4,7 +4,7 @@ import { href } from '../../app/router';
 import { Card, CardTitle, ErrorState, LinkButton, Loading, Note } from '../../components/ui';
 import { dayKey } from '../../lib/activity';
 import { nextUnit, unitStatuses } from '../../lib/course';
-import { loadCatalog, loadLexicon } from '../../lib/data';
+import { loadCatalog, loadDictEntries } from '../../lib/data';
 import { cyrb53 } from '../../lib/hash';
 import { GENDER_VI, POS_VI } from '../../lib/morph-labels';
 import { buildTodayQueue } from '../../lib/srs';
@@ -83,6 +83,12 @@ export function entryInfo(e: DictEntry): string {
   return bits.join(' · ');
 }
 
+/** Các cấp lấy «từ của ngày»: cấp của những Unit đã học và cấp của Unit kế tiếp. */
+export function levelsForWordOfDay(catalog: Catalog, units: UnitProgress[]): string[] {
+  const next = nextUnit(catalog, units);
+  return [...new Set([...units.map((u) => u.level), next?.level ?? catalog.levels[0]?.id ?? 'a1'])];
+}
+
 export default function HomePage() {
   const store = useStore();
   const settings = useSettings();
@@ -101,7 +107,13 @@ export default function HomePage() {
       ]);
     return { catalog, units, cards, mistakes, activity, lastBackupAt, plan, reportSeen };
   }, [v]);
-  const lex = useAsync(() => loadLexicon(), []);
+  // «Từ của ngày» chỉ cần danh sách từ của các cấp đang học, không cần bảng dạng từ (nặng, làm chậm trang chủ).
+  const wodLevels =
+    st.status === 'ok' ? levelsForWordOfDay(st.data.catalog, st.data.units).join(',') : '';
+  const dict = useAsync(
+    () => (wodLevels ? loadDictEntries(wodLevels.split(',')) : Promise.resolve([])),
+    [wodLevels],
+  );
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
@@ -119,10 +131,8 @@ export default function HomePage() {
   const nextProg = next ? units.find((u) => u.unitId === next.id) : undefined;
   const remind = shouldRemindBackup({ cards, units, activity }, lastBackupAt, now);
   const steps = pathSteps(catalog, units);
-  const learnedLevels = [
-    ...new Set([...units.map((u) => u.level), next?.level ?? catalog.levels[0]?.id ?? 'a1']),
-  ];
-  const wod = lex.status === 'ok' ? pickWordOfDay(lex.data.all, learnedLevels, todayK) : null;
+  const learnedLevels = levelsForWordOfDay(catalog, units);
+  const wod = dict.status === 'ok' ? pickWordOfDay(dict.data, learnedLevels, todayK) : null;
   const session = todaySession(plan, {
     dueCards: words + grammar,
     openMistakes: wrong,
