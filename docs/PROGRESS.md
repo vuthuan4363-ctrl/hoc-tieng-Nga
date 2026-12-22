@@ -31,6 +31,11 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       thời tiết, sức khoẻ, phòng mới, đi tàu); nghe thêm 4 câu (l14–l17: giờ tàu, giá váy, đồ trong phòng, thời tiết ngày
       mai); nói thêm 2 nhiệm vụ (s05 ở phòng khám, s06 tả phòng). Tổng: 40 + 13 + 17 + 2 + 6; thời gian các phần tăng
       tương ứng. `docs/CURRICULUM.md` cập nhật bảng Unit, mô tả thi thử, từ điển A1 509 mục (cộng A0 là 640).
+- [x] **Rà soát audio trước khi gộp** (chủ dự án yêu cầu): - Bitrate: cả 2 303 file đều MP3 32 kbps, mono, 22 050 Hz (kiểm bằng ffprobe). - Dung lượng A1 tăng tuyến tính theo số Unit: 1 Unit (PR #5) 1,0 MB → 14 Unit (#6) 10,9 MB → 17 Unit (#7) 13,1 MB →
+      21 Unit 16,4 MB. Mỗi Unit 71–98 đoạn, 0,65–0,85 MB; bài thi thử 0,9 MB. - File trùng: 31 file (106 KB) trùng nội dung giữa các thư mục cấp, do cùng một câu dùng ở hai cấp; giữ để gói
+      offline mỗi cấp tự đủ. - Sửa: trước đây mở Unit không tải gì, audio chỉ được cache từng đoạn khi phát, nên offline chỉ nghe được câu đã
+      nghe. Nay mở Unit thì tải nền audio của riêng Unit đó (`data/<cấp>/audio.json`, `OfflineUnit`), có nút tải thủ
+      công khi bật tiết kiệm dữ liệu. Service worker vẫn không precache audio. e2e mới: `audio-loading.spec.ts`.
 - [x] `docs/IDEAS.md`: 8 tính năng chủ dự án đề xuất (luyện nói và nhận dạng giọng nói offline, nghe kiểu podcast, QR,
       nhắc học `.ics`, truyện song ngữ, tô chữ viết tay, thi thử bấm giờ, báo cáo tuần), mỗi mục có phần đã có, phần cần
       làm, độ khó, rủi ro và giai đoạn đề xuất. Chưa làm. Bước tiếp theo sau khi gộp PR #8: PR nhỏ gồm mục 2, 3, 4, 8.

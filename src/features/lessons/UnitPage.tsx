@@ -28,6 +28,7 @@ import { useAsync } from '../../lib/useAsync';
 import { ExerciseRunner } from '../exercises/ExerciseRunner';
 import p from '../pages.module.css';
 import { PART_LABELS } from './parts';
+import { OfflineUnit } from './OfflineUnit';
 import { Recorder } from './Recorder';
 import { noBreakHyphens } from '../../lib/nobr';
 
@@ -566,6 +567,7 @@ export default function UnitPage({ route }: PageProps) {
               )}
             </div>
           )}
+          {!locked && <OfflineUnit level={unit.level} group={unit.id} />}
         </>
       )}
     </article>

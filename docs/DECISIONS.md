@@ -106,3 +106,14 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - Ba người nói dùng ba giọng: `kseniya`, `xenia`, `baya`.
     - Nhân vật nam chỉ còn được nhắc tới trong câu. Ngữ pháp vẫn dạy đủ dạng nam và nữ.
     - Quy tắc chi tiết ở `docs/CONTENT-GUIDE.md`.
+34. **Audio tải theo Unit, không tải trước cả cấp** (chủ dự án yêu cầu, 2026-12-22).
+    - Service worker chỉ precache vỏ app; `data/**` và `audio/**` không nằm trong precache. Có e2e kiểm tra
+      (`tests/e2e/audio-loading.spec.ts`).
+    - `npm run build:content` sinh `data/<cấp>/audio.json`: danh sách audio và tổng dung lượng của từng Unit và của bài
+      thi thử (`<cấp>-exam`).
+    - Mở một Unit (đã mở khoá) hoặc bài thi thử thì app tải nền audio của **riêng** bài đó vào cache `level-<cấp>`, tối
+      đa 4 file song song. Không tự tải khi trình duyệt bật «tiết kiệm dữ liệu» (`navigator.connection.saveData`) hoặc
+      đang offline; khi đó hiện nút «Tải bài này để học offline (… MB)». Mỗi Unit A1 khoảng 0,65–0,85 MB.
+    - Nút «Tải cấp … để học offline» ở trang Lộ trình vẫn giữ, chỉ chạy khi người học bấm.
+    - Cùng một đoạn audio dùng ở hai cấp được lưu ở cả hai thư mục cấp (hiện 31 file, 106 KB), để gói offline của
+      mỗi cấp tự đủ. Giữ nguyên vì phần trùng rất nhỏ.
