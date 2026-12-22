@@ -1,6 +1,36 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #10 đã gộp; kế hoạch A2 đã duyệt (PR #11); đang làm PR 3a-1 (thư viện đọc)
+## Trạng thái: PR #2 đến #10 đã gộp; PR #11 (kế hoạch A2), #12 (thư viện đọc) chờ gộp; PR «Hoàn thiện trải nghiệm» mở
+
+### PR «Hoàn thiện trải nghiệm» (nhánh `claude/ux-polish-1797941759`)
+
+Chủ dự án dùng thử và yêu cầu (2026-12-22) sửa 5 lỗi và 5 điểm giao diện trước khi bắt đầu A2. Nhánh tạo từ nhánh của
+PR #12 (chưa gộp), nên PR này chứa cả commit của #11 và #12.
+
+- [x] **1, 10. Test xếp lớp:** cần ít nhất 8 câu mới đưa ra cấp (dừng sớm hơn: «Bạn mới làm N câu», nút «Làm tiếp» hoặc
+      «Tự chọn cấp»); câu đã chọn đáp án mà bấm «Dừng» vẫn được tính; không bao giờ gợi ý cấp chưa có Unit — đo được
+      cao hơn thì gợi ý cấp cao nhất đang có và nói rõ. Bỏ màn giới thiệu trùng: bước 3 onboarding vào thẳng câu 1.
+- [x] **2. Chữ tiếng Anh:** dịch toàn bộ nhãn chủ điểm A0; kiểm tra tự động ở `validate:content`, unit test (chuỗi
+      i18n) và e2e (`no-english.spec.ts`: 20 trang, 35 phần Unit, cả aria-label).
+- [x] **3. Giải thích khi sai:** `src/lib/explain.ts` cho nối cặp, sắp xếp câu/đoạn, trọng âm, chính tả, chỗ trống.
+      Sửa lỗi `stripStress` làm mất dấu tiếng Việt.
+- [x] **4. «Sẵn sàng offline»:** thanh mỏng trong thanh trên, chỉ một lần, tự ẩn sau 10 giây, không che nội dung.
+- [x] **5. Thanh 11 phần:** ẩn thanh cuộn, mép mờ, tự cuộn tới phần đang học; máy tính xuống dòng.
+- [x] **6. Bỏ nhãn «chờ duyệt»** khỏi bài tập, đầu Unit, thẻ tra, thi thử, thư viện, bảng tra; ghi chú chung ở trang
+      Giới thiệu và trang admin.
+- [x] **7. Trò chơi:** luôn 3 thẻ có minh hoạ, trạng thái khoá kèm «Cách mở» và nút tới đúng Unit. **Từ điển** khi
+      chưa gõ: duyệt theo cấp và chủ điểm.
+- [x] **8. Máy tính:** từ mới và kết quả từ điển dạng lưới 2–3 cột (thẻ đang mở chiếm cả hàng).
+- [x] **9.** 30 minh hoạ SVG riêng cho từng Unit A0–A1 (trường `art`, < 8 KB mỗi hình, chunk riêng 6,6 KB nén); màu
+      nhấn theo cấp (sáng và tối, test tương phản AA); biểu tượng «Đúng rồi» bật nhẹ, màn kết quả đạt có cúp bật và
+      chùm chấm (tắt khi giảm chuyển động).
+- [x] Kiểm tra: `npm run check` sạch (validate 0 lỗi, unit test đều qua), e2e **182/182** (thêm placement, no-english,
+      feedback, unit-chrome, dictionary; sửa pwa, games, plan), JS lần tải đầu **83,9 KB** gzip, Lighthouse điện thoại
+      hiệu năng 92–97 trên 15 trang, ba mục còn lại 100. `LH_PAGES=` để chạy lại vài trang.
+- [x] Ảnh trước/sau 375 px và 1280 px: `reports/screens/ux/` (không commit, gửi kèm PR).
+- [x] Audio không đổi: A0 2,2 MB, A1 19,6 MB.
+
+**Bước tiếp theo:** sau khi gộp #11, #12 và PR này: PR 3a-2 — Unit A2-01…A2-04 (cách số ít).
 
 ### PR 3a-1 — Thư viện đọc (nhánh `claude/library-3a1-1797938812`)
 

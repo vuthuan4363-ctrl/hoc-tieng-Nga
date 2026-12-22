@@ -1,6 +1,6 @@
 /**
  * Minh hoạ SVG (DESIGN.md mục 5). Bộ hình nằm ở `illustrations/scenes.tsx`, tải lười một lần cho cả app
- * (khoảng 10 KB nén), nên trang đầu không phải gánh hơn 30 hình. Trong lúc tải hiện một nền trời cùng
+ * (khoảng 7 KB nén), nên lần tải đầu không phải gánh 34 hình. Trong lúc tải hiện một nền trời cùng
  * kích thước để bố cục không xê dịch.
  */
 import type { JSX } from 'preact';

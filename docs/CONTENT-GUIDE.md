@@ -38,6 +38,12 @@ content/
 
 - Dịch **tự nhiên**, không word-by-word. Khi cấu trúc khác xa, thêm `literal` (nghĩa đen).
 - Giải thích ngắn, có ví dụ, có mục «So với tiếng Việt» và lỗi người Việt hay mắc (`viNote`).
+- **Không để lọt chữ tiếng Anh** ra giao diện: nhãn chủ điểm (`topics`) và mọi chuỗi hiển thị viết bằng tiếng Việt
+  («bảng chữ cái», không phải «alphabet»). `validate:content` báo lỗi khi một từ có trong danh sách từ tiếng Anh thông
+  dụng mà không phải âm tiết tiếng Việt (`src/lib/lang-check.ts`). Từ mượn quen dùng (pizza, internet), tên riêng, tên
+  chữ cái Hy Lạp thì thêm vào `LATIN_ALLOW`; từ tiếng Anh trích làm ví dụ phát âm viết sau «tiếng Anh» («như "l" trong
+  tiếng Anh «ball»») hoặc để trong ngoặc vuông IPA.
+- Mỗi Unit chọn một minh hoạ bằng trường `art` (danh sách `ART_NAMES` trong schema); trong một cấp không trùng hình.
 
 ## Bài tập (16 dạng, mục 5)
 
@@ -119,6 +125,9 @@ Trọng âm được truyền cho Silero từ dấu U+0301 (đổi thành `+`), 
 
 Nội dung mới luôn có `"reviewed": false, "reviewer": null`. Người duyệt dùng trang ẩn `#/admin/review`, xuất file và
 `npm run apply:review -- <file>` sẽ ghi `reviewed`, `reviewer`, `reviewNote` vào đúng chỗ.
+
+Giao diện học **không** gắn nhãn «chờ duyệt» ở từng bài, từng Unit hay thẻ tra từ; trạng thái chung chỉ ghi ở trang
+Giới thiệu và trang `#/admin/review`.
 
 ## Kiểm tra trước khi commit
 

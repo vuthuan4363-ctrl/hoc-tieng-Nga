@@ -163,3 +163,19 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - Preload font Montserrat Kirin cỡ thường (11 KB) trong `index.html`: trang truyện có nhiều chữ Nga ngay màn hình
       đầu, font về muộn làm đoạn văn nhảy (CLS 0,12, Lighthouse hiệu năng 90). Sau khi preload: CLS gần 0, hiệu năng 93,
       các trang khác không giảm.
+39. **Hoàn thiện trải nghiệm trước A2** (chủ dự án yêu cầu sau khi dùng thử, 2026-12-22).
+    - Test xếp lớp: cần ít nhất **8 câu** mới đưa ra cấp (dừng sớm hơn thì mời làm tiếp hoặc tự chọn cấp); câu đã chọn
+      đáp án mà bấm «Dừng» vẫn được tính; kết quả **không vượt cấp cao nhất có Unit** (`capToContent`): khi đo được cao
+      hơn, gợi ý cấp cao nhất đang có, ghi cấp đo được và nói rõ nội dung cấp cao hơn đang được bổ sung. Từ «Bắt đầu
+      học» vào thẳng câu đầu (`#/placement?start=1`); lời dặn gộp vào bước 3.
+    - Kiểm tra chữ tiếng Anh: dùng danh sách SCOWL mức 10–35 (gói `wordlist-english`, chỉ lúc kiểm tra) kết hợp cấu trúc
+      âm tiết tiếng Việt, nên không bắt nhầm «con», «tin», «ban». Chạy ở ba chỗ: `validate:content` (nội dung), unit
+      test (chuỗi i18n), e2e quét chữ hiển thị và aria-label của 20 trang và 35 phần Unit.
+    - Giải thích khi sai được sinh bằng hàm thuần `src/lib/explain.ts` cho các dạng không có lời giải thích soạn sẵn cho
+      từng lựa chọn (nối cặp, sắp xếp, trọng âm, gõ một từ, chỗ trống ngoài «bẫy»), thay vì bắt người soạn viết thêm
+      cho hơn 1 000 bài. Kèm sửa lỗi `stripStress` làm mất dấu sắc/huyền tiếng Việt.
+    - Ghi chú «sẵn sàng offline» chỉ một lần duy nhất: cờ trong `localStorage` (không phải dữ liệu cá nhân, không
+      theo dõi), hiện thành thanh mỏng trong thanh trên thay cho toast nổi.
+    - Nhãn «chờ duyệt» bỏ khỏi giao diện học; trường `reviewed` vẫn giữ nguyên trong dữ liệu và trang admin.
+    - Minh hoạ tách thành chunk tải lười (6,6 KB nén cho 34 hình) để lần tải đầu không tăng; trong lúc tải hiện
+      nền trời cùng kích thước nên bố cục không xê dịch.

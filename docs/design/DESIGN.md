@@ -40,6 +40,20 @@ Khai báo toàn bộ bằng CSS custom properties trong `src/styles/tokens.css`,
 Mọi cặp chữ/nền phải đạt **WCAG AA** (≥ 4.5:1 cho chữ thường, ≥ 3:1 cho chữ lớn và thành phần giao diện).
 Viết một test tự động kiểm tra độ tương phản của các cặp token chính.
 
+**Màu nhấn theo cấp** (đặt bằng `data-level="a0"`… trên phần tử bọc; mặc định `--lvl` = `--pri`). Dùng cho nhãn cấp,
+dải màu thẻ cấp ở Lộ trình, biểu tượng Unit đang mở, phần đang học ở thanh 11 phần, viền minh hoạ Unit. Chữ trên màu
+nhấn dùng `--on-lvl` (trắng ở chế độ sáng, `#0D111D` ở chế độ tối). Mọi cặp được `tests/unit/contrast.test.ts` kiểm tra.
+
+| Cấp | `--lvl-*` sáng | nền nhạt sáng | `--lvl-*` tối | nền nhạt tối |
+|---|---|---|---|---|
+| A0 | `#0B6E78` (xanh mòng két) | `#DEF3F4` | `#4FD1DB` | `#12343A` |
+| A1 | `#2D4BE0` (xanh cô-ban) | `#E8ECFF` | `#8196FF` | `#1B2349` |
+| A2 | `#0B7A4F` (xanh lá) | `#E2F7EE` | `#4DD69B` | `#143327` |
+| B1 | `#8A5A00` (hổ phách) | `#FFF1D6` | `#F2C45C` | `#3A3118` |
+| B2 | `#6A3BD1` (tím) | `#EFE8FF` | `#B49BFF` | `#2A2050` |
+| C1 | `#B0215A` (hồng đậm) | `#FDE6EF` | `#FF8FB8` | `#3B1A29` |
+| C2 | `#1B2B8F` (chàm) | `#E3E6F7` | `#A9B6FF` | `#20264A` |
+
 ### 2.2 Chữ
 
 - **Tiêu đề**: Montserrat 700 (thẻ hero và số liệu lớn được dùng 800), `letter-spacing: -0.02em`, `line-height: 1.1`.
@@ -68,8 +82,10 @@ Viết một test tự động kiểm tra độ tương phản của các cặp 
 ### 2.4 Chuyển động
 
 - Thời lượng 150–250ms, easing `cubic-bezier(.2,.8,.2,1)`.
-- Hiệu ứng khi trả lời đúng: thẻ phản hồi trượt lên từ đáy, thanh tiến độ chạy tới.
-- Tắt mọi chuyển động khi `prefers-reduced-motion: reduce`.
+- Hiệu ứng khi trả lời đúng: thẻ phản hồi trượt lên từ đáy, thanh tiến độ chạy tới, biểu tượng «Đúng rồi» bật nhẹ.
+- Hoàn thành bài (bài tập, kiểm tra, trò chơi) đạt yêu cầu: cúp bật lên và một chùm chấm nhỏ toả ra (khoảng 0,5 giây,
+  component `Burst`). Chỉ trang trí, `aria-hidden`.
+- Tắt mọi chuyển động khi `prefers-reduced-motion: reduce` (chùm chấm ẩn hẳn).
 
 ## 3. Bố cục
 
@@ -102,8 +118,11 @@ Viết một test tự động kiểm tra độ tương phản của các cặp 
 ## 5. Minh hoạ và biểu tượng
 
 - **Minh hoạ**: SVG phẳng tự vẽ, không dùng ảnh chụp. Hình đơn giản, có một hướng sáng, gradient hai màu gần nhau.
-  Bộ minh hoạ theo chủ đề Unit: mái vòm (trang chủ), gia đình, quán cà phê, nhà ga, trường học, mùa đông, ẩm thực…
-  Mỗi hình dưới 8 KB. Tất cả là `aria-hidden` vì chỉ để trang trí.
+  Bộ minh hoạ nằm ở `src/components/illustrations/scenes.tsx`, tải lười một lần cho cả app: mái vòm (trang chủ),
+  ba hình trò chơi và **một hình riêng cho mỗi Unit** (trường `art` trong `unit.json`; trong một cấp không Unit nào
+  trùng hình). Hình Unit hiện ở đầu trang Unit (điện thoại: phía trên; máy tính: bên phải, viền dưới màu của cấp) và ở
+  thẻ «Bài tiếp theo». Không vẽ cờ, chữ thập đỏ hay biểu tượng chính trị. Mỗi hình dưới 8 KB (có unit test).
+  Tất cả là `aria-hidden` vì chỉ để trang trí.
 - **Biểu tượng**: bộ Lucide (giấy phép ISC), import từng icon qua npm để tree-shake. Không dùng emoji làm biểu tượng.
 
 ## 6. Giọng văn trên giao diện

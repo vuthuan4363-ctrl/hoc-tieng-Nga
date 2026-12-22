@@ -3,6 +3,7 @@
  * Yêu cầu (mục 13): ≥ 90 ở cả bốn mục Performance, Accessibility, Best Practices, SEO.
  * Cần `npm run build` trước; script tự chạy `vite preview`.
  * Chrome: biến CHROME_PATH, mặc định Chromium cài sẵn của Playwright.
+ * Chạy lại vài trang: LH_PAGES='#/unit/a0-01/vocab,#/' npm run lighthouse
  */
 import { spawn } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -47,7 +48,8 @@ const chrome = await chromeLauncher.launch({
 let failed = false;
 mkdirSync(resolve(root, 'reports'), { recursive: true });
 try {
-  for (const hash of PAGES) {
+  const only = process.env.LH_PAGES?.split(',').filter(Boolean);
+  for (const hash of only?.length ? only : PAGES) {
     const url = `http://localhost:${PORT}/${hash}`;
     const r = await lighthouse(url, {
       port: chrome.port,
@@ -58,6 +60,9 @@ try {
     if (!r) throw new Error('Lighthouse không trả kết quả');
     const name = hash.replace(/[#/]+/g, '-').replace(/^-|-$/g, '') || 'home';
     writeFileSync(resolve(root, `reports/lighthouse-${name}.html`), r.report as string);
+    const lcp = r.lhr.audits['largest-contentful-paint-element']?.details as
+      { items?: { items?: { node?: { snippet?: string } }[] }[] } | undefined;
+    const lcpNode = lcp?.items?.[0]?.items?.[0]?.node?.snippet;
     const scores = Object.fromEntries(
       Object.values(r.lhr.categories).map((c) => [c.id, Math.round((c.score ?? 0) * 100)]),
     );
@@ -65,6 +70,7 @@ try {
     console.log(`${bad.length ? '✗' : '✓'} ${hash.padEnd(26)} ${JSON.stringify(scores)}`);
     if (bad.length) {
       failed = true;
+      if (lcpNode) console.log(`    LCP: ${lcpNode.slice(0, 120)}`);
       for (const a of Object.values(r.lhr.audits))
         if (
           a.score !== null &&
