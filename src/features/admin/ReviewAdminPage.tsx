@@ -91,6 +91,8 @@ function ItemRow({
   );
 }
 
+const PAGE_SIZE = 50;
+
 export default function ReviewAdminPage() {
   const store = useStore();
   const [n, setN] = useState(0);
@@ -103,6 +105,8 @@ export default function ReviewAdminPage() {
     return { items, decisions: new Map(decisions.map((d) => [d.id, d])), reviewer: reviewer ?? '' };
   }, [n]);
   const [filter, setFilter] = useState<Filter>('pending');
+  // Vẽ theo trang: hơn 2 000 đơn vị cùng lúc làm trang đứng hình vài giây trên điện thoại.
+  const [limit, setLimit] = useState(PAGE_SIZE);
   const [reviewer, setReviewer] = useState<string | null>(null);
 
   if (st.status === 'loading') return <Loading />;
@@ -180,7 +184,10 @@ export default function ReviewAdminPage() {
                 type="radio"
                 name="review-filter"
                 checked={filter === v}
-                onChange={() => setFilter(v)}
+                onChange={() => {
+                  setFilter(v);
+                  setLimit(PAGE_SIZE);
+                }}
               />
               {l}
             </label>
@@ -189,9 +196,10 @@ export default function ReviewAdminPage() {
       </fieldset>
       <p role="status" class={p.sub}>
         {shown.length} mục
+        {shown.length > limit && ` · đang hiện ${limit} mục đầu`}
       </p>
       <ul class={p.list}>
-        {shown.map((it) => (
+        {shown.slice(0, limit).map((it) => (
           <ItemRow
             key={it.id}
             item={it}
@@ -205,6 +213,13 @@ export default function ReviewAdminPage() {
           />
         ))}
       </ul>
+      {shown.length > limit && (
+        <div class="row">
+          <Button onClick={() => setLimit((x) => x + PAGE_SIZE)}>
+            Hiện thêm {Math.min(PAGE_SIZE, shown.length - limit)} mục (còn {shown.length - limit})
+          </Button>
+        </div>
+      )}
     </section>
   );
 }
