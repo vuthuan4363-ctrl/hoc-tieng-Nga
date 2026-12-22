@@ -105,7 +105,7 @@ test('sao lưu: xuất file rồi nhập lại; mã chuyển máy tạo được
   await page.getByRole('button', { name: 'Tạo mã chuyển máy' }).click();
   await expect(page.getByRole('img', { name: /Mã QR/ })).toBeVisible();
   const code = await page.locator('#transfer-out').inputValue();
-  expect(code.startsWith('HTN1.')).toBe(true);
+  expect(code.startsWith('HTN2.')).toBe(true);
 
   // Xoá hết rồi khôi phục bằng mã chuyển máy.
   await page.getByRole('button', { name: 'Xoá toàn bộ dữ liệu…' }).click();

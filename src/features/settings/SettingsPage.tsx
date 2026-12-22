@@ -1,4 +1,4 @@
-import qrcode from 'qrcode-generator';
+import type { ComponentType } from 'preact';
 import { useRef, useState } from 'preact/hooks';
 import type { PageProps } from '../../app/routes';
 import { Button, Card, Note } from '../../components/ui';
@@ -10,6 +10,7 @@ import {
   parseBackup,
   slimForTransfer,
 } from '../../lib/storage/backup';
+import { splitTransfer } from '../../lib/storage/qrchunks';
 import type { BackupData, Settings } from '../../lib/storage/types';
 import {
   loadSettings,
@@ -21,9 +22,14 @@ import {
 } from '../../lib/store';
 import p from '../pages.module.css';
 import { ConfirmRestore } from './backupUi';
+import { QrSequence, qrSvg } from './QrSequence';
+import { ReminderSection } from './ReminderSection';
 
-/** Dung lượng tối đa của một mã QR phiên bản 40, mức sửa lỗi L, chế độ byte. */
-const QR_MAX_BYTES = 2953;
+/**
+ * Đường dẫn ngắn hơn ngưỡng này thì dùng một mã QR (quét được bằng app camera thường). Dài hơn thì chia
+ * thành chuỗi nhiều mã, quét bằng nút «Quét mã QR» trong app (QR quá dày rất khó quét từ màn hình).
+ */
+const SINGLE_QR_MAX_BYTES = 1200;
 
 function Radio<T extends string | number>({
   legend,
@@ -99,7 +105,10 @@ function BackupSection() {
     code: string;
     url: string;
     svg: string | null;
+    parts: string[] | null;
   } | null>(null);
+  type ScannerProps = { onCode: (code: string) => void; onClose: () => void };
+  const [Scanner, setScanner] = useState<ComponentType<ScannerProps> | null>(null);
   const [pasted, setPasted] = useState('');
 
   const exportFile = async () => {
@@ -115,14 +124,13 @@ function BackupSection() {
     const data = slimForTransfer(await store.exportAll());
     const code = await encodeTransfer(makeBackup(data, __APP_VERSION__));
     const url = `${location.origin}${location.pathname}#/import?c=${code}`;
-    let svg: string | null = null;
-    if (new TextEncoder().encode(url).length <= QR_MAX_BYTES) {
-      const qr = qrcode(0, 'L');
-      qr.addData(url, 'Byte');
-      qr.make();
-      svg = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
-    }
-    setTransfer({ code, url, svg });
+    const single = new TextEncoder().encode(url).length <= SINGLE_QR_MAX_BYTES;
+    setTransfer({
+      code,
+      url,
+      svg: single ? qrSvg(url) : null,
+      parts: single ? null : splitTransfer(code),
+    });
     await store.setMeta('lastBackupAt', Date.now());
     notifyProgress();
   };
@@ -195,9 +203,15 @@ function BackupSection() {
                 dangerouslySetInnerHTML={{ __html: transfer.svg }}
               />
             ) : (
-              <Note tone="info" title="Tiến độ quá nhiều để vừa một mã QR">
-                Hãy dùng mã chữ bên dưới hoặc file sao lưu .json.
-              </Note>
+              transfer.parts && (
+                <>
+                  <Note tone="info" title={`Tiến độ cần ${transfer.parts.length} mã QR`}>
+                    Máy kia phải quét bằng nút «Quét mã QR từ máy kia» ngay trong app này (app
+                    camera thường không ghép được nhiều mã).
+                  </Note>
+                  <QrSequence parts={transfer.parts} />
+                </>
+              )
             )}
             <label class={p.fieldLabel} for="transfer-out">
               Mã chữ ({transfer.code.length.toLocaleString('vi-VN')} ký tự)
@@ -222,6 +236,32 @@ function BackupSection() {
             </Button>
           </div>
         )}
+        <h3>Nhận tiến độ từ máy khác</h3>
+        {Scanner ? (
+          <Scanner
+            onClose={() => setScanner(null)}
+            onCode={(code) => {
+              setScanner(null);
+              setMsg(null);
+              decodeTransfer(code).then(setPending, (err: unknown) =>
+                setMsg(err instanceof BackupError ? err.message : 'Mã không hợp lệ.'),
+              );
+            }}
+          />
+        ) : (
+          <div class="row">
+            <Button
+              onClick={() =>
+                void import('./QrScanner').then(
+                  (m) => setScanner(() => m.QrScanner),
+                  () => setMsg('Không tải được phần quét QR. Kiểm tra kết nối rồi thử lại.'),
+                )
+              }
+            >
+              Quét mã QR từ máy kia
+            </Button>
+          </div>
+        )}
         <form
           class="stack"
           onSubmit={async (e) => {
@@ -235,7 +275,7 @@ function BackupSection() {
           }}
         >
           <label class={p.fieldLabel} for="transfer-in">
-            Dán mã chuyển máy (bắt đầu bằng HTN1.)
+            Dán mã chuyển máy (bắt đầu bằng HTN2. hoặc HTN1.)
           </label>
           <textarea
             id="transfer-in"
@@ -395,6 +435,7 @@ export default function SettingsPage(_: PageProps) {
           />
         </section>
       </Card>
+      <ReminderSection />
       <BackupSection />
       <DangerSection />
     </section>

@@ -25,6 +25,9 @@ const PAGES = [
   '#/unit/a1-01/dialogue',
   '#/unit/a1-01/practice',
   '#/dictionary',
+  '#/report',
+  '#/listen',
+  '#/settings',
 ];
 
 const root = resolve(import.meta.dirname, '..');

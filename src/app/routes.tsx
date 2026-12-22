@@ -25,6 +25,8 @@ const Onboarding = lazyPage<PageProps>(() => import('../features/plan/Onboarding
 const Placement = lazyPage<PageProps>(() => import('../features/plan/PlacementPage'));
 const Goal = lazyPage<PageProps>(() => import('../features/plan/GoalPage'));
 const Checkpoint = lazyPage<PageProps>(() => import('../features/plan/CheckpointPage'));
+const Listen = lazyPage<PageProps>(() => import('../features/listen/ListenPage'));
+const Report = lazyPage<PageProps>(() => import('../features/report/ReportPage'));
 const Exam = lazyPage<PageProps>(() => import('../features/exam/ExamPage'));
 const NotFound = lazyPage<PageProps>(() => import('./NotFound'));
 
@@ -39,6 +41,8 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
   goal: (p) => <Goal {...p} />,
   checkpoint: (p) => <Checkpoint {...p} />,
   exam: (p) => <Exam {...p} />,
+  report: (p) => <Report {...p} />,
+  listen: (p) => <Listen {...p} />,
   unit: (p) => <UnitPage {...p} />,
   review: (p) => <Review {...p} />,
   mistakes: (p) => <Mistakes {...p} />,
@@ -76,6 +80,8 @@ export const ROUTE_TITLES: Record<string, string> = {
   goal: 'Mục tiêu',
   checkpoint: 'Kiểm tra cuối tuần',
   exam: 'Thi thử',
+  report: 'Báo cáo tuần',
+  listen: 'Nghe liên tục',
   unit: 'Bài học',
   review: 'Ôn hôm nay',
   mistakes: 'Sổ lỗi sai',

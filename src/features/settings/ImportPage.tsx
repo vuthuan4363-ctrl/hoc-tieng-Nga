@@ -1,4 +1,4 @@
-/** Nhập tiến độ từ mã chuyển máy trong đường dẫn (#/import?c=HTN1.…), ví dụ khi quét QR. */
+/** Nhập tiến độ từ mã chuyển máy trong đường dẫn (#/import?c=HTN2.…), ví dụ khi quét QR. */
 import { useState } from 'preact/hooks';
 import type { PageProps } from '../../app/routes';
 import { href } from '../../app/router';

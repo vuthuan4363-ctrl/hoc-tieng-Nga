@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import {
   BookOpen,
   ChartNoAxesColumn,
+  Headphones,
   Gamepad2,
   House,
   Info,
@@ -39,6 +40,7 @@ const NAV = [
 /** Các trang phụ trong menu của thanh trên. */
 export const MENU = [
   { path: '/progress', key: 'progress', icon: ChartNoAxesColumn },
+  { path: '/listen', key: 'listen', icon: Headphones },
   { path: '/mistakes', key: 'mistakes', icon: NotebookPen },
   { path: '/reference', key: 'reference', icon: Table2 },
   { path: '/settings', key: 'settings', icon: SettingsIcon },

@@ -1,4 +1,12 @@
-import { BarChart3, BookMarked, Info, LayoutList, NotebookPen, Settings } from 'lucide-preact';
+import {
+  BarChart3,
+  BookMarked,
+  Headphones,
+  Info,
+  LayoutList,
+  NotebookPen,
+  Settings,
+} from 'lucide-preact';
 import { href } from '../../app/router';
 import p from '../pages.module.css';
 
@@ -8,6 +16,12 @@ const ITEMS = [
     label: 'Tiến độ',
     sub: 'Phần trăm từng cấp, từ đã thuộc, lịch học',
     icon: BarChart3,
+  },
+  {
+    path: '/listen',
+    label: 'Nghe liên tục',
+    sub: 'Phát nối tiếp hội thoại và từ đã học, có chế độ nhại theo',
+    icon: Headphones,
   },
   {
     path: '/reference',

@@ -5,6 +5,7 @@
 import type { Exercise, Level, Unit } from '../../content/schema';
 import { addToDay, dayKey, emptyDay, XP } from './activity';
 import type { Verdict } from './grading';
+import { skillOfExercise } from './report';
 import { exerciseCardId, grammarCardId, newCard, reviewCard, wordCardId, type Grade } from './srs';
 import { getStore, notifyProgress } from './store';
 import type { DayActivity, StoredCard, UnitPart, UnitProgress } from './storage/types';
@@ -104,7 +105,13 @@ export async function recordExercise(
       : o.verdict === 'almost'
         ? XP.exerciseAlmost
         : XP.exerciseWrong;
-  await bumpToday({ xp, exercises: 1 });
+  // Bài viết tự chấm không tính vào độ chính xác theo kỹ năng.
+  const skill = ex.type === 'writing' ? null : skillOfExercise(ex);
+  await bumpToday({
+    xp,
+    exercises: 1,
+    ...(skill ? { skills: { [skill]: [Math.max(0, Math.min(1, o.score)), 1] } } : {}),
+  });
   const existing = await s.getMistake(ex.id);
   // Bài viết tự chấm không đưa vào sổ lỗi sai.
   if (o.score < 1 && ex.type !== 'writing') {
@@ -155,6 +162,7 @@ export async function recordScore(
     const wasPassed = p.passed;
     if (percent >= unit.summary.passPercent) {
       p.passed = true;
+      p.passedAt ??= Date.now();
       if (opts.skippedByTest && !p.done.includes('summary')) p.skippedByTest = true;
       if (!p.done.includes('summary')) p.done = [...p.done, 'summary'];
       if (!wasPassed) await bumpToday({ xp: XP.unitPassed });
