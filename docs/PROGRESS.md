@@ -1,8 +1,27 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #7 đã gộp; PR 2d đã mở, chờ duyệt
+## Trạng thái: PR #2 đến #8 đã gộp; PR tiện ích nhỏ (IDEAS mục 4, 8, 2, 3) đã mở, chờ duyệt
 
-### PR 2d — A1-18…A1-21 và cập nhật thi thử (nhánh `claude/a1-units-2d-1797928532`, từ main sau khi gộp #7)
+### PR tiện ích nhỏ — IDEAS mục 4, 8, 2, 3 (nhánh `claude/ideas-small-1797931277`, từ main sau khi gộp #8)
+
+Chủ dự án duyệt (2026-12-22): làm các mục 4, 8, 2, 3 trong `docs/IDEAS.md` thành một PR nhỏ, theo thứ tự đó; mỗi mục
+một commit kèm ảnh chụp. Không đổi nội dung học, không thêm audio.
+
+- [x] **Mục 4 — Nhắc học bằng file lịch `.ics`** (Cài đặt → «Nhắc học hằng ngày»): - `src/lib/ics.ts` thuần, theo RFC 5545: CRLF, gập dòng 75 byte, thoát ký tự, `RRULE` theo thứ, `VALARM`, giờ
+      «trôi» theo máy. - Chọn giờ, ngày học (lấy sẵn từ quỹ thời gian của lộ trình) và thời gian nhắc trước. - Unit test `tests/unit/ics.test.ts`; e2e `tests/e2e/reminder.spec.ts` tải file và kiểm nội dung.
+- [x] **Mục 8 — Báo cáo học tập hằng tuần** (`#/report`, `#/report/<thứ Hai>`): - `src/lib/report.ts` thuần: phút so với mục tiêu, ngày học, từ mới, lượt ôn, độ chính xác theo kỹ năng, Unit
+      hoàn thành, điểm ngữ pháp hay sai, so với tuần trước, gợi ý tuần tới (kèm Unit lộ trình xếp cho tuần sau). - `DayActivity.skills` (tuỳ chọn) ghi điểm theo kỹ năng mỗi ngày; `UnitProgress.passedAt` (tuỳ chọn). Cả hai là
+      trường tuỳ chọn nên dữ liệu và file sao lưu cũ vẫn đọc được, không cần tăng `BACKUP_VERSION`. - Thẻ «Báo cáo tuần trước» ở trang chủ (chỉ là thẻ trong app), nút «In hoặc lưu PDF», nút mở từ trang Tiến độ. - Unit test `tests/unit/report.test.ts`; e2e `tests/e2e/report.spec.ts`. - Không làm «xuất ảnh»: bản PDF qua chức năng in của trình duyệt đã đủ để gửi giáo viên, không cần thêm thư viện.
+- [x] **Mục 2 — Nghe liên tục kiểu podcast** (`#/listen`, trong menu): - `src/lib/podcast.ts` thuần: danh sách phát từ các Unit đã học (hội thoại / từ mới kèm ví dụ / cả hai), khoảng
+      lặng để nhại theo, chuyển bài. - Một phần tử `<audio>` phát nối tiếp; nghe chậm 0,75×; lặp; Media Session (màn hình khoá, tai nghe); chỉ phát
+      file đóng gói sẵn, câu thiếu file thì bỏ qua và báo số câu bỏ qua; nút tải các bài đã chọn để nghe offline. - Unit test `tests/unit/podcast.test.ts`; e2e `tests/e2e/listen.spec.ts` (phát nối tiếp thật trong Chromium). - Chưa thử trên iPhone thật: Safari iOS có thể dừng phát nền sau một lúc; đã ghi chú trên màn hình.
+- [x] **Mục 3 — Chuỗi nhiều mã QR và quét trong app** (Cài đặt → Sao lưu và chuyển máy): - Mã chuyển máy mới `HTN2.`: thẻ ôn nén theo cột (`src/lib/storage/transfer-pack.ts`), ngắn hơn khoảng 3 lần;
+      mã cũ `HTN1.` vẫn nhập được. - Đường dẫn ≤ 1 200 byte: một QR như cũ (app camera thường quét được). Dài hơn: chuỗi QR tự chuyển mỗi 1,5 giây
+      (`src/lib/storage/qrchunks.ts`, 800 ký tự mỗi mã, có mã nhóm để kiểm tra khi ghép). - Quét trong app: `BarcodeDetector` nếu trình duyệt có, không thì jsQR (Apache-2.0, tải riêng 47 KB gzip khi bấm
+      «Quét»). Ảnh camera chỉ xử lý tại chỗ. - Unit test `qrchunks.test.ts`, `transfer-pack.test.ts`; e2e `tests/e2e/qr-transfer.spec.ts` giả lập camera và bộ
+      dò QR, quét lộn thứ tự có trùng, khôi phục đủ 400 thẻ (8 mã QR).
+
+### PR 2d — A1-18…A1-21 và cập nhật thi thử (nhánh `claude/a1-units-2d-1797928532`, PR #8, đã gộp)
 
 Chủ dự án yêu cầu (2026-12-22): không thêm Unit vào #7; sau khi #7 gộp, làm A1-18 мне нра́вится, A1-19 ngày tháng và số thứ
 tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nhánh mới, PR riêng; bổ sung câu hỏi về A1-15 trở đi vào thi thử.
@@ -44,10 +63,10 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       lần chạy thứ hai qua sạch), Lighthouse hiệu năng 95–97, ba mục còn lại 100. Audio A1 16,4 MB (1 885 file); tổng audio
       19,0 MB; `.git` khoảng 43 MB.
 
-**Bước tiếp theo (chủ dự án duyệt, 2026-12-22), làm sau khi gộp PR #8:**
+**Bước tiếp theo (chủ dự án duyệt, 2026-12-22):**
 
-1. PR nhỏ: mục 4 (nhắc học `.ics`), 8 (báo cáo tuần), 2 (nghe kiểu podcast), 3 (QR nhiều mã, quét trong app) trong
-   `docs/IDEAS.md`. Mục 7: đồng ý chế độ «thi như thật» tuỳ chọn, mặc định tắt (làm cùng thi thử A2).
+1. ~~PR nhỏ: mục 4, 8, 2, 3 trong `docs/IDEAS.md`~~ (đã làm, xem PR tiện ích nhỏ ở trên). Mục 7: đồng ý chế độ «thi
+   như thật» tuỳ chọn, mặc định tắt (làm cùng thi thử A2).
 2. Bổ sung từ vựng A1 cho đủ ~780 (ưu tiên từ thông dụng của danh sách ТРКИ Элементарный, phân vào Unit có sẵn hoặc
    thêm Unit ôn tập); sửa 2 test e2e chập chờn (`/admin/review` ở 375px, luồng từ điển ở 1280px).
 3. Lập kế hoạch Giai đoạn 3 (A2) để chủ dự án duyệt.

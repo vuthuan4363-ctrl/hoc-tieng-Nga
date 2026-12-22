@@ -1,5 +1,6 @@
 /** Trang Tiến độ: phần trăm từng cấp, số từ đã thuộc, điểm từng kỹ năng, lịch học dạng heatmap, XP theo tuần. */
-import { Badge, Card, ErrorState, Loading, ProgressBar } from '../../components/ui';
+import { href } from '../../app/router';
+import { Badge, Card, ErrorState, LinkButton, Loading, ProgressBar } from '../../components/ui';
 import { computeStreak, dayKey, weeklyTotals } from '../../lib/activity';
 import { unitStatuses } from '../../lib/course';
 import { loadCatalog } from '../../lib/data';
@@ -74,6 +75,11 @@ export default function ProgressPage() {
       <div class={p.pageHead}>
         <h1>Tiến độ</h1>
         <p class={p.lead}>Mọi số liệu tính từ dữ liệu trên máy này.</p>
+        <p>
+          <LinkButton small href={href('/report')}>
+            Xem báo cáo tuần
+          </LinkButton>
+        </p>
       </div>
       <div class={p.stats}>
         <div class={p.stat}>

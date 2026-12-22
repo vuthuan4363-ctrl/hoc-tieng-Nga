@@ -422,3 +422,11 @@ details.more > summary {
   font-size: var(--fs-sm);
   vertical-align: middle;
 }
+.scanVideo {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--r-md);
+  background: #000;
+}

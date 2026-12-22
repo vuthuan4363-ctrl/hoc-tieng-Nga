@@ -143,11 +143,22 @@ describe('backup', () => {
 
   it('mã chuyển máy nén và giải nén', async () => {
     const code = await encodeTransfer(makeBackup(data, '0.1.0'));
-    expect(code.startsWith('HTN1.')).toBe(true);
-    expect(code).toMatch(/^HTN1\.[A-Za-z0-9_-]+$/);
+    expect(code).toMatch(/^HTN2\.[A-Za-z0-9_-]+$/);
     expect(await decodeTransfer(code)).toEqual(data);
     await expect(decodeTransfer('HTN1.abc')).rejects.toThrow(BackupError);
+    await expect(decodeTransfer('HTN2.abc')).rejects.toThrow(BackupError);
     await expect(decodeTransfer('xyz')).rejects.toThrow(BackupError);
+  });
+
+  it('vẫn nhập được mã chuyển máy kiểu cũ HTN1 (JSON nguyên)', async () => {
+    const json = new TextEncoder().encode(JSON.stringify(makeBackup(data, '0.1.0')));
+    const out = await new Response(
+      new Blob([json]).stream().pipeThrough(new CompressionStream('deflate-raw')),
+    ).arrayBuffer();
+    let bin = '';
+    for (const b of new Uint8Array(out)) bin += String.fromCharCode(b);
+    const v1 = 'HTN1.' + btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    expect(await decodeTransfer(v1)).toEqual(data);
   });
 
   it('nhắc sao lưu khi có nhiều tiến độ', () => {
