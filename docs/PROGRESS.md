@@ -19,6 +19,9 @@ cập nhật thi thử nếu cần; tăng từ vựng A1.
       до + cách 2 (биле́т до Петербу́рга); е́хать на по́езде, лете́ть (лечу́, лети́шь; т → ч), по́езд идёт; phát âm ё luôn
       có trọng âm. Hội thoại ở quầy vé: nhân viên bán vé nữ (xenia) và Минь (kseniya, «я ещё не была́ там»); bài nghe là thông
       báo ở ga (xenia). 19 từ (самолёт từ lexicon A2), 23 bài luyện, 77 đoạn audio mới.
+- [x] Giao diện: từ tiếng Nga một, hai chữ (в, на, из, не…) được gói cùng từ phía sau trong khối không ngắt dòng
+      (`bindShort` trong `src/lib/glue.ts`, có unit test), nên giới từ không đứng một mình ở cuối dòng. A1-17: bảng Где / Куда́ /
+      Отку́да đổi sang 2 cột cho vừa khổ 375px. E2E toàn bộ: 130/130 qua.
 - [ ] Kiểm thử cuối, tài liệu, PR 2c.
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
