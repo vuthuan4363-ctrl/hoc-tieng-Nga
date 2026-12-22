@@ -1006,13 +1006,12 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
         <circle cx="290" cy="216" r="12" />
       </g>
       <rect x="184" y="196" width="40" height="30" rx="4" fill={`url(#${id}-gold)`} />
+      {/* Ghim bản đồ: đầu tròn, mũi nhọn chạm cuối đường đi. */}
       <path
-        d="M326 140 c-26 0 -40 -20 -40 -38 a40 40 0 0 1 80 0 c0 18 -14 38 -40 38z"
+        d="M336 168 C322 150 310 138 310 122 a26 26 0 0 1 52 0 c0 16 -12 28 -26 46z"
         fill={`url(#${id}-red)`}
-        transform="translate(0 -14)"
       />
-      <path d="M326 126 l-18 -24 h36z" fill={`url(#${id}-red)`} />
-      <circle cx="326" cy="86" r="14" fill="#fff" />
+      <circle cx="336" cy="122" r="10" fill="#fff" />
     </>
   ),
   /** Trò chơi «Ghép cặp»: hai thẻ nối với nhau. */

@@ -5,7 +5,7 @@ import { expect, expectNoSeriousA11y, gotoApp, test } from './fixtures';
 
 /** Đáp án đúng theo câu hỏi, đọc từ ngân hàng câu hỏi (để mô phỏng người học giỏi). */
 const correctByPrompt = new Map<string, Set<string>>();
-for (const lv of ['a0', 'a1', 'a2']) {
+for (const lv of ['a0', 'a1', 'a2', 'b1']) {
   const items = JSON.parse(
     readFileSync(resolve(import.meta.dirname, `../../content/placement/${lv}.json`), 'utf8'),
   ) as { questions: { prompt: string; options: { text: string; correct: boolean }[] }[] };
@@ -62,9 +62,9 @@ test('làm đúng hết: không gợi ý cấp chưa có nội dung', async ({ p
     await next.click();
   }
   await expect(page.getByRole('heading', { name: 'Kết quả xếp lớp' })).toBeVisible();
-  // Ngân hàng có câu A2 nhưng nội dung mới tới A1: gợi ý A1 và nói rõ lý do.
-  await expect(page.locator('main [class*="bigLevel"]')).toHaveText('A1');
+  // Ngân hàng có câu B1 nhưng nội dung mới tới A2: gợi ý A2 và nói rõ lý do.
+  await expect(page.locator('main [class*="bigLevel"]')).toHaveText('A2');
   await expect(page.getByText('Nội dung cấp cao hơn đang được bổ sung')).toBeVisible();
-  await expect(page.getByText(/nên bắt đầu ở cấp A2|nên bắt đầu ở cấp B1/)).toHaveCount(0);
+  await expect(page.getByText(/nên bắt đầu ở cấp B1|nên bắt đầu ở cấp B2/)).toHaveCount(0);
   await expectNoSeriousA11y(page, 'placement-capped');
 });
