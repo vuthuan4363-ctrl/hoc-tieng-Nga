@@ -26,7 +26,11 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       (на ку́хне, на стене́), đuôi đặc biệt в шкафу́, на полу́; у, напро́тив + cách 2; на … этаже́; phát âm т mềm và т cứng cuối
       từ (стоя́ть — стоя́т). Hội thoại: Хозя́йка (xenia) dẫn Минь (kseniya) xem phòng thuê. Văn hoá: nhà ở của người Nga.
       21 từ.
-- [ ] Thi thử Элементарный: thêm câu hỏi về A1-15 trở đi.
+- [x] **Thi thử Элементарный bổ sung A1-15…A1-21** — từ vựng–ngữ pháp thêm 10 câu (lg31–lg40: у меня́ боли́т, мне ну́жно,
+      гра́дусов, из, нра́вятся, пе́рвого ма́я, бе́лую руба́шку, идёт, виси́т, на полу́); đọc thêm thư của Ма́ша (r11–r13:
+      thời tiết, sức khoẻ, phòng mới, đi tàu); nghe thêm 4 câu (l14–l17: giờ tàu, giá váy, đồ trong phòng, thời tiết ngày
+      mai); nói thêm 2 nhiệm vụ (s05 ở phòng khám, s06 tả phòng). Tổng: 40 + 13 + 17 + 2 + 6; thời gian các phần tăng
+      tương ứng. `docs/CURRICULUM.md` cập nhật bảng Unit, mô tả thi thử, từ điển A1 509 mục (cộng A0 là 640).
 - [ ] Kiểm thử cuối, tài liệu, mở PR 2d.
 
 ### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, PR #7, đã gộp)
