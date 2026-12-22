@@ -11,7 +11,10 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       -лось / -лись hợp với cái được thích; нра́виться và люби́ть; nêu ý kiến по-мо́ему, не о́чень, совсе́м не, «Как тебе́…?»;
       phát âm -тся / -ться = [ца]. Hội thoại: И́ра (xenia) và Минь (kseniya, «я была́ там»). Văn hoá: tàu điện ngầm Moskva.
       23 từ (нра́виться, дорого́й từ lexicon A2), 23 bài luyện.
-- [ ] A1-19 ngày tháng, số thứ tự.
+- [x] **A1-19 «Когда́ у тебя́ день рожде́ния?»** — 12 tháng; số thứ tự 1–10, 20, 30 (biến đổi như tính từ; тре́тий đặc
+      biệt; trong số ghép chỉ từ cuối là số thứ tự); Сего́дня пя́тое ма́рта / пя́того ма́рта / в ма́рте; роди́лся / родила́сь;
+      С днём рожде́ния!; phát âm ию́нь — ию́ль (н mềm, л mềm cuối từ). Hội thoại: Ма́ша (xenia) và Минь (kseniya, «я
+      родила́сь»). Văn hoá: các ngày lễ ở Nga. 21 từ; 9 số thứ tự (четвёртый…тридца́тый) thêm vào `content/lexicon/a1.json`.
 - [ ] A1-20 quần áo, màu sắc.
 - [ ] A1-21 nhà ở, đồ đạc.
 - [ ] Thi thử Элементарный: thêm câu hỏi về A1-15 trở đi.

@@ -1,0 +1,1768 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-19",
+  "level": "a1",
+  "order": 19,
+  "titleRu": "Когда́ у тебя́ день рожде́ния?",
+  "titleVi": "Sinh nhật cậu khi nào? · số thứ tự, ngày tháng",
+  "minutes": 55,
+  "topics": ["ngày tháng", "sinh nhật", "ngày lễ", "tháng trong năm"],
+  "goals": [
+    "Gọi tên 12 tháng và dùng số thứ tự 1–10, 20, 30.",
+    "Hỏi và nói hôm nay ngày bao nhiêu: Сего́дня пя́тое ма́рта.",
+    "Nói sự việc xảy ra vào ngày nào, tháng nào: пя́того ма́рта, в ма́рте.",
+    "Nói mình sinh ra khi nào, ở đâu; chúc mừng sinh nhật.",
+    "Phân biệt ию́нь và ию́ль."
+  ],
+  "vocab": [
+    {
+      "id": "chislo",
+      "ru": "число́",
+      "ipa": "t͡ɕɪˈslo",
+      "vi": ["ngày (trong tháng); con số"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "числа́",
+        "nomPl": "чи́сла"
+      },
+      "note": "Како́е сего́дня число́? = Hôm nay ngày bao nhiêu?",
+      "examples": [
+        {
+          "ru": "Како́е сего́дня число́?",
+          "vi": "Hôm nay ngày bao nhiêu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mesyats",
+      "ru": "ме́сяц",
+      "ipa": "ˈmʲesʲɪt͡s",
+      "vi": ["tháng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ме́сяца",
+        "nomPl": "ме́сяцы"
+      },
+      "examples": [
+        {
+          "ru": "В году́ двена́дцать ме́сяцев.",
+          "vi": "Một năm có mười hai tháng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "yanvar",
+      "ru": "янва́рь",
+      "ipa": "jɪnˈvarʲ",
+      "vi": ["tháng một"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "января́"
+      },
+      "note": "Trọng âm dời về cuối khi biến đổi: января́.",
+      "examples": [
+        {
+          "ru": "Пя́того января́ у меня́ день рожде́ния.",
+          "vi": "Ngày năm tháng một là sinh nhật tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "fevral",
+      "ru": "февра́ль",
+      "ipa": "fʲɪvˈralʲ",
+      "vi": ["tháng hai"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "февраля́"
+      },
+      "note": "Trọng âm dời về cuối khi biến đổi: февраля́.",
+      "examples": [
+        {
+          "ru": "В феврале́ в Москве́ хо́лодно.",
+          "vi": "Tháng hai ở Moskva lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mart",
+      "ru": "март",
+      "ipa": "mart",
+      "vi": ["tháng ba"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ма́рта"
+      },
+      "examples": [
+        {
+          "ru": "Восьмо́го ма́рта — пра́здник.",
+          "vi": "Ngày tám tháng ba là ngày lễ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "aprel",
+      "ru": "апре́ль",
+      "ipa": "ɐˈprʲelʲ",
+      "vi": ["tháng tư"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "апре́ля"
+      },
+      "examples": [
+        {
+          "ru": "В апре́ле уже́ тепло́.",
+          "vi": "Tháng tư trời đã ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "maj",
+      "ru": "май",
+      "ipa": "maj",
+      "vi": ["tháng năm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ма́я"
+      },
+      "examples": [
+        {
+          "ru": "Пе́рвого ма́я мы отдыха́ем.",
+          "vi": "Ngày một tháng năm chúng tôi được nghỉ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "iyun",
+      "ru": "ию́нь",
+      "ipa": "ɪˈjunʲ",
+      "vi": ["tháng sáu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ию́ня"
+      },
+      "examples": [
+        {
+          "ru": "В ию́не начина́ется ле́то.",
+          "vi": "Tháng sáu bắt đầu mùa hè."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "iyul",
+      "ru": "ию́ль",
+      "ipa": "ɪˈjulʲ",
+      "vi": ["tháng bảy"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ию́ля"
+      },
+      "examples": [
+        {
+          "ru": "В ию́ле в Хано́е жа́рко.",
+          "vi": "Tháng bảy ở Hà Nội nóng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "avgust",
+      "ru": "а́вгуст",
+      "ipa": "ˈavɡʊst",
+      "vi": ["tháng tám"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "а́вгуста"
+      },
+      "examples": [
+        {
+          "ru": "В а́вгусте мы бы́ли на мо́ре.",
+          "vi": "Tháng tám chúng tôi đã đi biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sentyabr",
+      "ru": "сентя́брь",
+      "ipa": "sʲɪnˈtʲabrʲ",
+      "vi": ["tháng chín"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сентября́"
+      },
+      "note": "Trọng âm dời về cuối khi biến đổi: сентября́.",
+      "examples": [
+        {
+          "ru": "Пе́рвого сентября́ начина́ются уро́ки.",
+          "vi": "Ngày một tháng chín các lớp học bắt đầu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oktyabr",
+      "ru": "октя́брь",
+      "ipa": "ɐkˈtʲabrʲ",
+      "vi": ["tháng mười"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "октября́"
+      },
+      "note": "Trọng âm dời về cuối khi biến đổi: октября́.",
+      "examples": [
+        {
+          "ru": "В октябре́ идёт дождь.",
+          "vi": "Tháng mười trời mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "noyabr",
+      "ru": "ноя́брь",
+      "ipa": "nɐˈjabrʲ",
+      "vi": ["tháng mười một"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ноября́"
+      },
+      "note": "Trọng âm dời về cuối khi biến đổi: ноября́.",
+      "examples": [
+        {
+          "ru": "В ноябре́ уже́ хо́лодно.",
+          "vi": "Tháng mười một trời đã lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dekabr",
+      "ru": "дека́брь",
+      "ipa": "dʲɪˈkabrʲ",
+      "vi": ["tháng mười hai"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "декабря́"
+      },
+      "note": "Trọng âm dời về cuối khi biến đổi: декабря́.",
+      "examples": [
+        {
+          "ru": "В декабре́ идёт снег.",
+          "vi": "Tháng mười hai tuyết rơi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rozhdenie",
+      "ru": "рожде́ние",
+      "ipa": "rɐʐˈdʲenʲɪjə",
+      "vi": ["sự ra đời; день рожде́ния = sinh nhật"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "рожде́ния"
+      },
+      "note": "день рожде́ния (sinh nhật) = «ngày của sự ra đời»: рожде́ния là cách 2; khi biến đổi chỉ день đổi: с днём рожде́ния.",
+      "examples": [
+        {
+          "ru": "С днём рожде́ния!",
+          "vi": "Chúc mừng sinh nhật!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rodilas",
+      "ru": "роди́ться",
+      "ipa": "rɐˈdʲit͡sə",
+      "vi": ["được sinh ra"],
+      "pos": "verb",
+      "aspect": "pf",
+      "note": "Quá khứ: я роди́лся (nam), я родила́сь (nữ).",
+      "examples": [
+        {
+          "ru": "Я родила́сь в Хано́е.",
+          "vi": "Tôi (nữ) sinh ra ở Hà Nội."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podarok",
+      "ru": "пода́рок",
+      "ipa": "pɐˈdarək",
+      "vi": ["quà"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пода́рка",
+        "nomPl": "пода́рки"
+      },
+      "note": "Mất о khi biến đổi: пода́рок → пода́рка.",
+      "examples": [
+        {
+          "ru": "Како́й краси́вый пода́рок!",
+          "vi": "Món quà đẹp quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozdravlyat",
+      "ru": "поздравля́ть",
+      "ipa": "pəzdrɐˈvlʲatʲ",
+      "vi": ["chúc mừng"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "поздравля́ю",
+        "pres2sg": "поздравля́ешь",
+        "pres3pl": "поздравля́ют"
+      },
+      "note": "поздравля́ть кого́ (cách 4) с чем (cách 5): Поздравля́ю тебя́ с днём рожде́ния!",
+      "examples": [
+        {
+          "ru": "Поздравля́ю!",
+          "vi": "Chúc mừng!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prazdnik",
+      "ru": "пра́здник",
+      "ipa": "ˈpraznʲɪk",
+      "vi": ["ngày lễ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пра́здника",
+        "nomPl": "пра́здники"
+      },
+      "note": "д không đọc: [ˈpraznʲɪk].",
+      "examples": [
+        {
+          "ru": "Но́вый год — мой люби́мый пра́здник.",
+          "vi": "Năm mới là ngày lễ tôi thích nhất."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vtoroj",
+      "ru": "второ́й",
+      "ipa": "ftɐˈroj",
+      "vi": ["thứ hai (số thứ tự)"],
+      "pos": "num",
+      "forms": {
+        "fem": "втора́я",
+        "neut": "второ́е",
+        "plural": "вторы́е"
+      },
+      "note": "в đầu từ đọc [f].",
+      "examples": [
+        {
+          "ru": "Второ́го ма́я я до́ма.",
+          "vi": "Ngày hai tháng năm tôi ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tretij",
+      "ru": "тре́тий",
+      "ipa": "ˈtrʲetʲɪj",
+      "vi": ["thứ ba (số thứ tự)"],
+      "pos": "num",
+      "forms": {
+        "fem": "тре́тья",
+        "neut": "тре́тье",
+        "plural": "тре́тьи"
+      },
+      "note": "Biến đổi đặc biệt: тре́тья, тре́тье, тре́тьего.",
+      "examples": [
+        {
+          "ru": "Сего́дня тре́тье ию́ля.",
+          "vi": "Hôm nay là ngày ba tháng bảy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Sinh nhật vào ngày mai",
+    "situation": "Ở ký túc xá, Masha hỏi Minh về sinh nhật.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, когда́ у тебя́ день рожде́ния?",
+        "vi": "Minh, sinh nhật cậu là ngày nào?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Два́дцать пе́рвого ию́ня. А у тебя́?",
+        "vi": "Ngày hai mươi mốt tháng sáu. Còn cậu?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "А у меня́ — пя́того января́. Зимо́й!",
+        "vi": "Còn mình là ngày năm tháng một. Vào mùa đông!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Зимо́й? Как интере́сно! А я родила́сь ле́том, в Хано́е. Там в ию́не о́чень жа́рко.",
+        "vi": "Mùa đông à? Thú vị thật! Còn mình sinh vào mùa hè, ở Hà Nội. Tháng sáu ở đó nóng lắm."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А како́е сего́дня число́?",
+        "vi": "Thế hôm nay ngày bao nhiêu nhỉ?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Сего́дня двадца́тое ию́ня.",
+        "vi": "Hôm nay là ngày hai mươi tháng sáu."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Твой день рожде́ния за́втра!",
+        "vi": "Mai là sinh nhật cậu rồi!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да! За́втра ве́чером я гото́влю вьетна́мский у́жин. Хо́чешь у́жинать с на́ми?",
+        "vi": "Ừ! Tối mai mình nấu bữa tối kiểu Việt Nam. Cậu muốn ăn tối cùng bọn mình không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Коне́чно! А како́й пода́рок ты хо́чешь?",
+        "vi": "Tất nhiên rồi! Thế cậu muốn quà gì?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Пода́рок? Не на́до, спаси́бо!",
+        "vi": "Quà á? Không cần đâu, cảm ơn cậu!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "На́до, на́до! Э́то пра́здник!",
+        "vi": "Cần chứ, cần chứ! Sinh nhật mà!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Số thứ tự: пе́рвый, второ́й, тре́тий…",
+      "id": "a1-19.g.ordinal",
+      "summary": "Số thứ tự biến đổi như tính từ: hợp giống, số và cách với danh từ. Trong số ghép, chỉ từ cuối là số thứ tự: два́дцать пе́рвый (thứ hai mươi mốt).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "1–10, 20, 30",
+          "head": ["Số", "Số thứ tự", "Số", "Số thứ tự"],
+          "rows": [
+            ["1", "пе́рвый", "6", "шесто́й"],
+            ["2", "второ́й", "7", "седьмо́й"],
+            ["3", "тре́тий", "8", "восьмо́й"],
+            ["4", "четвёртый", "9", "девя́тый"],
+            ["5", "пя́тый", "10", "деся́тый"],
+            ["20", "двадца́тый", "30", "тридца́тый"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đổi đuôi như tính từ",
+          "text": "пе́рвый день, пе́рвая неде́ля, пе́рвое число́. Ngày trong tháng là giống trung vì hiểu ngầm число́: пя́тое (число́)."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "тре́тий đặc biệt",
+          "text": "тре́тий có đuôi riêng: тре́тья неде́ля, тре́тье число́, тре́тьего ма́я."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Э́то мой пе́рвый уро́к.",
+              "vi": "Đây là buổi học đầu tiên của tôi."
+            },
+            {
+              "ru": "Э́то мой тре́тий день в Москве́.",
+              "vi": "Đây là ngày thứ ba của tôi ở Moskva."
+            },
+            {
+              "ru": "Сего́дня два́дцать пе́рвое ию́ня.",
+              "vi": "Hôm nay là ngày hai mươi mốt tháng sáu."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt thêm «thứ» trước số: thứ nhất, thứ hai. Tiếng Nga có từ riêng cho từng số thứ tự, và chúng đổi đuôi như tính từ.",
+        "Tiếng Việt nói «ngày năm», tiếng Nga dùng số thứ tự: пя́тое (ngày thứ năm)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Ngày tháng: Како́е сего́дня число́? Когда́?",
+      "id": "a1-19.g.data",
+      "summary": "Hôm nay ngày bao nhiêu → số thứ tự giống trung + tháng ở cách 2: Сего́дня пя́тое ма́рта. Vào ngày nào → cả hai ở cách 2: пя́того ма́рта. Vào tháng nào → в + cách 6: в ма́рте.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba câu hỏi",
+          "head": ["Câu hỏi", "Trả lời"],
+          "rows": [
+            ["Како́е сего́дня число́?", "Сего́дня пя́тое ма́рта."],
+            ["Когда́ у тебя́ день рожде́ния?", "Пя́того ма́рта."],
+            ["В како́м ме́сяце?", "В ма́рте."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Tháng ở cách 2 và cách 6",
+          "head": ["Tháng", "Ngày … (cách 2)", "Trong tháng (cách 6)"],
+          "rows": [
+            ["янва́рь", "января́", "в январе́"],
+            ["март", "ма́рта", "в ма́рте"],
+            ["май", "ма́я", "в ма́е"],
+            ["ию́нь", "ию́ня", "в ию́не"],
+            ["сентя́брь", "сентября́", "в сентябре́"],
+            ["дека́брь", "декабря́", "в декабре́"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Trọng âm dời",
+          "text": "Các tháng -брь và янва́рь, февра́ль có trọng âm dời về cuối khi biến đổi: января́, в январе́; сентября́, в сентябре́."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Сего́дня пе́рвое сентября́.",
+              "vi": "Hôm nay là ngày một tháng chín."
+            },
+            {
+              "ru": "Я родила́сь пя́того ма́я.",
+              "vi": "Tôi (nữ) sinh ngày năm tháng năm."
+            },
+            {
+              "ru": "В ию́ле мы бы́ли во Вьетна́ме.",
+              "vi": "Tháng bảy chúng tôi ở Việt Nam."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «ngày năm tháng ba» — ngày trước, tháng sau, giống tiếng Nga: пя́тое ма́рта.",
+        "Tiếng Việt gọi tháng bằng số (tháng ba). Tiếng Nga có tên riêng cho từng tháng, và tên tháng đổi đuôi: март → ма́рта, в ма́рте."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "н mềm và л mềm cuối từ: ию́нь — ию́ль",
+    "id": "a1-19.pr.n-l-soft",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "ию́нь và ию́ль chỉ khác nhau ở phụ âm cuối: н mềm [nʲ] và л mềm [lʲ]. Cả hai đều mềm vì có ь."
+      },
+      {
+        "kind": "p",
+        "text": "Với н mềm, mặt lưỡi áp lên vòm miệng như khi nói «nh» tiếng Việt: ию́нь gần như «i-u-nh». Với л mềm, đầu lưỡi chạm răng trên, nghe sáng."
+      },
+      {
+        "kind": "table",
+        "caption": "Tháng tận cùng -ь",
+        "head": ["Tháng", "Âm cuối"],
+        "rows": [
+          ["ию́нь", "[nʲ]"],
+          ["ию́ль", "[lʲ]"],
+          ["апре́ль", "[lʲ]"],
+          ["янва́рь", "[rʲ]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng bỏ âm cuối",
+        "text": "Người Việt hay đọc ию́нь và ию́ль giống nhau là «i-un». Hãy giữ rõ âm cuối: «nh» mềm cho ию́нь, «l» mềm cho ию́ль."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "ию́нь — ию́ль",
+        "vi": "tháng sáu — tháng bảy"
+      },
+      {
+        "ru": "В ию́не о́чень жа́рко.",
+        "vi": "Tháng sáu rất nóng."
+      },
+      {
+        "ru": "В ию́ле я на мо́ре.",
+        "vi": "Tháng bảy tôi ở biển."
+      },
+      {
+        "ru": "Пе́рвого апре́ля.",
+        "vi": "Ngày một tháng tư."
+      }
+    ],
+    "exercises": ["a1-19.p10", "a1-19.p11", "a1-19.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-19.p01",
+      "type": "match",
+      "instruction": "Nối tháng với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "янва́рь",
+          "right": "tháng một"
+        },
+        {
+          "left": "март",
+          "right": "tháng ba"
+        },
+        {
+          "left": "май",
+          "right": "tháng năm"
+        },
+        {
+          "left": "ию́ль",
+          "right": "tháng bảy"
+        },
+        {
+          "left": "сентя́брь",
+          "right": "tháng chín"
+        },
+        {
+          "left": "дека́брь",
+          "right": "tháng mười hai"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p02",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-19.g.data",
+      "difficulty": 1,
+      "prompt": "Сего́дня … ма́я.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "пе́рвое",
+          "correct": true,
+          "explain": "Ngày hiểu ngầm число́ (giống trung) → пе́рвое."
+        },
+        {
+          "text": "пе́рвый",
+          "correct": false,
+          "explain": "пе́рвый là giống đực."
+        },
+        {
+          "text": "пе́рвая",
+          "correct": false,
+          "explain": "пе́рвая là giống cái."
+        },
+        {
+          "text": "пе́рвого",
+          "correct": false,
+          "explain": "пе́рвого trả lời câu hỏi Когда́? (vào ngày nào)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-19.g.data",
+      "difficulty": 1,
+      "prompt": "У меня́ день рожде́ния пя́того …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ма́рта",
+          "correct": true,
+          "explain": "Tháng sau ngày ở cách 2: ма́рта."
+        },
+        {
+          "text": "март",
+          "correct": false,
+          "explain": "Cần cách 2."
+        },
+        {
+          "text": "ма́рте",
+          "correct": false,
+          "explain": "ма́рте là cách 6 (в ма́рте)."
+        },
+        {
+          "text": "ма́ртом",
+          "correct": false,
+          "explain": "ма́ртом là cách 5."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-19.g.data",
+      "difficulty": 2,
+      "text": "Сего́дня [[0]] января́, а мой день рожде́ния [[1]] января́.",
+      "translation": "Hôm nay là ngày năm tháng một, còn sinh nhật tôi là ngày mười tháng một.",
+      "gaps": [
+        {
+          "answers": ["пя́тое"],
+          "options": ["пя́тое", "пя́того", "пя́тый"],
+          "traps": [
+            {
+              "answer": "пя́того",
+              "explain": "Hôm nay là ngày… → cách 1: пя́тое."
+            },
+            {
+              "answer": "пя́тый",
+              "explain": "Ngày là giống trung: пя́тое."
+            }
+          ]
+        },
+        {
+          "answers": ["деся́того"],
+          "options": ["деся́того", "деся́тое", "деся́тый"],
+          "traps": [
+            {
+              "answer": "деся́тое",
+              "explain": "Sinh nhật vào ngày… → cách 2: деся́того."
+            },
+            {
+              "answer": "деся́тый",
+              "explain": "Cần cách 2: деся́того."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p05",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-19.g.data",
+      "difficulty": 2,
+      "prompt": "Tháng mười hai tuyết rơi.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В декабре́ идёт снег.",
+          "correct": true,
+          "explain": "Trong tháng → в + cách 6: в декабре́."
+        },
+        {
+          "text": "В дека́брь идёт снег.",
+          "correct": false,
+          "explain": "Sau в chỉ thời gian trong tháng cần cách 6: в декабре́."
+        },
+        {
+          "text": "В декабря́ идёт снег.",
+          "correct": false,
+          "explain": "декабря́ là cách 2; sau в cần cách 6."
+        },
+        {
+          "text": "Дека́брь идёт снег.",
+          "correct": false,
+          "explain": "Cần в + cách 6."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p06",
+      "type": "gap",
+      "instruction": "Chọn số thứ tự đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-19.g.ordinal",
+      "difficulty": 3,
+      "text": "Э́то мой [[0]] уро́к, а э́то моя́ [[1]] неде́ля в Москве́.",
+      "translation": "Đây là buổi học thứ ba của tôi, còn đây là tuần thứ ba của tôi ở Moskva.",
+      "gaps": [
+        {
+          "answers": ["тре́тий"],
+          "options": ["тре́тий", "тре́тья", "тре́тье"],
+          "traps": [
+            {
+              "answer": "тре́тья",
+              "explain": "уро́к giống đực → тре́тий."
+            },
+            {
+              "answer": "тре́тье",
+              "explain": "уро́к giống đực → тре́тий."
+            }
+          ]
+        },
+        {
+          "answers": ["тре́тья"],
+          "options": ["тре́тья", "тре́тий", "тре́тье"],
+          "traps": [
+            {
+              "answer": "тре́тий",
+              "explain": "неде́ля giống cái → тре́тья."
+            },
+            {
+              "answer": "тре́тье",
+              "explain": "неде́ля giống cái → тре́тья."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p07",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-19.g.ordinal",
+      "difficulty": 2,
+      "prompt": "Сего́дня два́дцать … ию́ня.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "пе́рвое",
+          "correct": true,
+          "explain": "Chỉ từ cuối là số thứ tự: два́дцать пе́рвое."
+        },
+        {
+          "text": "оди́н",
+          "correct": false,
+          "explain": "Cần số thứ tự, không phải số đếm."
+        },
+        {
+          "text": "пе́рвый",
+          "correct": false,
+          "explain": "Ngày là giống trung: пе́рвое."
+        },
+        {
+          "text": "пе́рвого",
+          "correct": false,
+          "explain": "Hôm nay là ngày… → cách 1: пе́рвое."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p08",
+      "type": "inflect",
+      "instruction": "Chia động từ ở quá khứ.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "text": "Я [[0]] в Хано́е, а мой брат [[1]] в Москве́.",
+      "translation": "Tôi (nữ) sinh ra ở Hà Nội, còn anh trai tôi sinh ra ở Moskva.",
+      "gaps": [
+        {
+          "base": "роди́ться",
+          "form": "я (nữ), quá khứ",
+          "answers": ["родила́сь"],
+          "traps": [
+            {
+              "answer": "роди́лся",
+              "explain": "Người nói nữ → родила́сь."
+            }
+          ]
+        },
+        {
+          "base": "роди́ться",
+          "form": "он, quá khứ",
+          "answers": ["роди́лся"],
+          "traps": [
+            {
+              "answer": "родила́сь",
+              "explain": "брат là nam → роди́лся."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p09",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì hiện tại.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "text": "Я [[0]] тебя́, а ма́ма [[1]] па́пу.",
+      "translation": "Tôi chúc mừng cậu, còn mẹ chúc mừng bố.",
+      "gaps": [
+        {
+          "base": "поздравля́ть",
+          "form": "я",
+          "answers": ["поздравля́ю"],
+          "traps": [
+            {
+              "answer": "поздравля́м",
+              "explain": "Ngôi я: -ю."
+            }
+          ]
+        },
+        {
+          "base": "поздравля́ть",
+          "form": "она́",
+          "answers": ["поздравля́ет"],
+          "traps": [
+            {
+              "answer": "поздравля́ют",
+              "explain": "поздравля́ют là ngôi они́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p10",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["ию́нь", "ию́ль"],
+      "play": 1,
+      "explainPair": "ию́нь tận cùng [nʲ] (n mềm), ию́ль tận cùng [lʲ] (l mềm).",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "апре́ль"
+      },
+      "prompt": "Âm cuối của từ bạn nghe là gì?",
+      "options": [
+        {
+          "text": "[lʲ] (л mềm)",
+          "correct": true,
+          "explain": "апре́ль tận cùng -ль: л mềm."
+        },
+        {
+          "text": "[l] (л cứng)",
+          "correct": false,
+          "explain": "Có ь nên л mềm."
+        },
+        {
+          "text": "[n]",
+          "correct": false,
+          "explain": "Không có н."
+        },
+        {
+          "text": "Không có âm cuối",
+          "correct": false,
+          "explain": "л mềm cuối từ vẫn phải đọc rõ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Các tháng -брь, янва́рь, февра́ль dời trọng âm về cuối; а́вгуст, апре́ль giữ nguyên.",
+      "words": ["января́", "февраля́", "сентября́", "а́вгуста", "апре́ля", "декабря́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hôm nay ngày bao nhiêu?",
+      "answers": ["Како́е сего́дня число́?", "Како́е число́ сего́дня?"],
+      "traps": [
+        {
+          "answer": "Како́й сего́дня число́?",
+          "explain": "число́ giống trung → како́е."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Sinh nhật tôi là ngày ba tháng năm.",
+      "answers": ["Мой день рожде́ния тре́тьего ма́я.", "У меня́ день рожде́ния тре́тьего ма́я."],
+      "traps": [
+        {
+          "answer": "Мой день рожде́ния тре́тий ма́я.",
+          "explain": "Vào ngày… → cách 2: тре́тьего."
+        },
+        {
+          "answer": "Мой день рожде́ния тре́тьего май.",
+          "explain": "Tháng sau ngày ở cách 2: ма́я."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Chúc mừng sinh nhật!",
+      "answers": [
+        "С днём рожде́ния!",
+        "Поздравля́ю с днём рожде́ния!",
+        "Поздравля́ю тебя́ с днём рожде́ния!",
+        "Поздравля́ю вас с днём рожде́ния!"
+      ],
+      "traps": [
+        {
+          "answer": "С день рожде́ния!",
+          "explain": "Sau с dùng cách 5: с днём."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Ngày là giống trung: пе́рвое.",
+      "sentence": "Сего́дня пе́рвый января́.",
+      "errorIndex": 1,
+      "corrections": ["пе́рвое"],
+      "translation": "Hôm nay là ngày một tháng một.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Trong tháng → в + cách 6: в ма́е.",
+      "sentence": "Я родила́сь в ма́я.",
+      "errorIndex": 3,
+      "corrections": ["ма́е"],
+      "translation": "Tôi (nữ) sinh vào tháng năm.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Tháng sau ngày ở cách 2: сентября́.",
+      "sentence": "Пе́рвого сентя́брь начина́ются уро́ки.",
+      "errorIndex": 1,
+      "corrections": ["сентября́"],
+      "translation": "Ngày một tháng chín các lớp học bắt đầu.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Когда́ у тебя́ день рожде́ния?",
+      "alternatives": ["У тебя́ когда́ день рожде́ния?"],
+      "translation": "Sinh nhật cậu là ngày nào?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я родила́сь пя́того ма́я.",
+      "alternatives": ["Пя́того ма́я я родила́сь."],
+      "translation": "Tôi (nữ) sinh ngày năm tháng năm.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В Росси́и мно́го пра́здников. Пе́рвого января́ — Но́вый год, э́то о́чень люби́мый пра́здник. Восьмо́го ма́рта поздравля́ют мам, сестёр и подру́г. А пе́рвого сентября́ де́ти иду́т в шко́лу.",
+      "translation": "Ở Nga có nhiều ngày lễ. Ngày một tháng một là Năm mới, một ngày lễ rất được yêu thích. Ngày tám tháng ba người ta chúc mừng mẹ, chị em gái và bạn gái. Còn ngày một tháng chín trẻ em đi học.",
+      "statements": [
+        {
+          "text": "Năm mới ở Nga là ngày một tháng một.",
+          "answer": "true",
+          "explain": "Пе́рвого января́ — Но́вый год."
+        },
+        {
+          "text": "Ngày tám tháng ba trẻ em đi học.",
+          "answer": "false",
+          "explain": "Trẻ em đi học ngày một tháng chín."
+        },
+        {
+          "text": "Ngày một tháng năm người Nga đi biển.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về tháng năm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Когда́ у тебя́ день рожде́ния?",
+        "Два́дцать пе́рвого ию́ня.",
+        "Интере́сно! Что ты хо́чешь в пода́рок?",
+        "Кни́гу о Москве́."
+      ],
+      "translation": [
+        "Sinh nhật cậu là ngày nào?",
+        "Ngày hai mươi mốt tháng sáu.",
+        "Hay quá! Thế cậu muốn quà gì?",
+        "Một cuốn sách về Moskva."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-19.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Anh trai tôi sinh ngày hai mươi tháng mười.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мой брат роди́лся двадца́того октября́.",
+          "correct": true,
+          "explain": "роди́лся (nam); vào ngày → cách 2: двадца́того октября́."
+        },
+        {
+          "text": "Мой брат родила́сь двадца́того октября́.",
+          "correct": false,
+          "explain": "брат là nam → роди́лся."
+        },
+        {
+          "text": "Мой брат роди́лся двадца́тое октября́.",
+          "correct": false,
+          "explain": "Vào ngày → cách 2: двадца́того."
+        },
+        {
+          "text": "Мой брат роди́лся двадца́того в октябре́.",
+          "correct": false,
+          "explain": "Sau ngày, tháng ở cách 2 không có в: двадца́того октября́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: sinh nhật trong gia đình Anna",
+    "intro": "Anna kể về sinh nhật của mọi người trong nhà.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т А́нна. В на́шей семье́ мно́го пра́здников. У ма́мы день рожде́ния пе́рвого ма́рта, а у па́пы — деся́того октября́. Мой брат роди́лся тридца́того декабря́. А я родила́сь ле́том, седьмо́го ию́ля.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Tôi tên là Anna. Nhà tôi có nhiều ngày lễ. Sinh nhật mẹ là ngày một tháng ba, còn của bố là ngày mười tháng mười. Anh trai tôi sinh ngày ba mươi tháng mười hai. Còn tôi sinh vào mùa hè, ngày bảy tháng bảy.",
+    "exercises": [
+      {
+        "id": "a1-19.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. В на́шей семье́ мно́го пра́здников. У ма́мы день рожде́ния пе́рвого ма́рта, а у па́пы — деся́того октября́. Мой брат роди́лся тридца́того декабря́. А я родила́сь ле́том, седьмо́го ию́ля."
+        },
+        "prompt": "Sinh nhật bố là ngày nào?",
+        "options": [
+          {
+            "text": "Ngày 10 tháng 10",
+            "correct": true,
+            "explain": "у па́пы — деся́того октября́."
+          },
+          {
+            "text": "Ngày 1 tháng 3",
+            "correct": false,
+            "explain": "Đó là sinh nhật mẹ."
+          },
+          {
+            "text": "Ngày 30 tháng 12",
+            "correct": false,
+            "explain": "Đó là sinh nhật anh trai."
+          },
+          {
+            "text": "Ngày 7 tháng 7",
+            "correct": false,
+            "explain": "Đó là sinh nhật Anna."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. В на́шей семье́ мно́го пра́здников. У ма́мы день рожде́ния пе́рвого ма́рта, а у па́пы — деся́того октября́. Мой брат роди́лся тридца́того декабря́. А я родила́сь ле́том, седьмо́го ию́ля."
+        },
+        "prompt": "Anna sinh vào tháng nào?",
+        "options": [
+          {
+            "text": "Tháng bảy",
+            "correct": true,
+            "explain": "седьмо́го ию́ля."
+          },
+          {
+            "text": "Tháng sáu",
+            "correct": false,
+            "explain": "Hãy nghe lại: ию́ля = tháng bảy."
+          },
+          {
+            "text": "Tháng ba",
+            "correct": false,
+            "explain": "Tháng ba là sinh nhật mẹ."
+          },
+          {
+            "text": "Tháng mười hai",
+            "correct": false,
+            "explain": "Tháng mười hai là sinh nhật anh trai."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Ngày giống trung (пе́рвое), tháng ở cách 2 (ма́я).",
+        "audio": {
+          "ru": "Сего́дня пе́рвое ма́я."
+        },
+        "answers": ["Сего́дня пе́рвое ма́я."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: sinh nhật và ngày lễ",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý ию́нь và ию́ль.",
+    "lines": [
+      {
+        "ru": "Како́е сего́дня число́?",
+        "vi": "Hôm nay ngày bao nhiêu?"
+      },
+      {
+        "ru": "Сего́дня два́дцатое ию́ня.",
+        "vi": "Hôm nay là ngày hai mươi tháng sáu."
+      },
+      {
+        "ru": "Когда́ у тебя́ день рожде́ния?",
+        "vi": "Sinh nhật cậu là ngày nào?"
+      },
+      {
+        "ru": "Я родила́сь седьмо́го ию́ля.",
+        "vi": "Tôi (nữ) sinh ngày bảy tháng bảy."
+      },
+      {
+        "ru": "С днём рожде́ния!",
+        "vi": "Chúc mừng sinh nhật!"
+      }
+    ],
+    "tasks": [
+      "Nói ngày sinh của bạn và của 3 người trong gia đình. Bạn nam nói «я роди́лся».",
+      "Hỏi 3 bạn học «Когда́ у тебя́ день рожде́ния?» và ghi lại câu trả lời.",
+      "Ghi âm «ию́нь — ию́ль», «апре́ль»; nghe lại: âm cuối đã rõ và mềm chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: thiệp mời sinh nhật",
+    "exercises": [
+      {
+        "id": "a1-19.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết tin nhắn 4–6 câu mời bạn đến sinh nhật: sinh nhật ngày nào, mấy giờ, ở đâu, làm gì.",
+        "sample": "Приве́т, Ма́ша! У меня́ день рожде́ния два́дцать пе́рвого ию́ня. Ве́чером, в семь часо́в, мы у́жинаем в общежи́тии. Я гото́влю вьетна́мский суп и сала́т. Бу́дет му́зыка! Ты хо́чешь у́жинать с на́ми?",
+        "sampleTranslation": "Chào Masha! Sinh nhật mình vào ngày hai mươi mốt tháng sáu. Buổi tối, lúc bảy giờ, bọn mình ăn tối ở ký túc xá. Mình nấu súp Việt Nam và sa-lát. Sẽ có nhạc! Cậu muốn ăn tối cùng bọn mình không?",
+        "criteria": [
+          "Ngày tháng đúng dạng: два́дцать пе́рвого ию́ня.",
+          "Có giờ (в семь часо́в) và địa điểm.",
+          "Có lời mời.",
+          "Ít nhất 4 câu."
+        ],
+        "minWords": 20,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tháng chín các lớp học bắt đầu.",
+        "answers": ["В сентябре́ начина́ются уро́ки.", "Уро́ки начина́ются в сентябре́."],
+        "traps": [
+          {
+            "answer": "В сентябре́ начина́ется уро́ки.",
+            "explain": "уро́ки số nhiều → начина́ются."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: các ngày lễ ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Năm mới (ngày 1 tháng 1) là ngày lễ lớn nhất: cả nhà quây quần bên cây thông, ăn sa-lát truyền thống, nghe chuông điện Kremli lúc nửa đêm. Lễ Giáng sinh Chính thống giáo là ngày 7 tháng 1."
+      },
+      {
+        "kind": "p",
+        "text": "Ngày 8 tháng 3 là Ngày Quốc tế Phụ nữ: nam giới tặng hoa cho mẹ, vợ, bạn gái, đồng nghiệp nữ. Ngày 9 tháng 5 là Ngày Chiến thắng, có diễu hành và pháo hoa."
+      },
+      {
+        "kind": "p",
+        "text": "Ngày 1 tháng 9 là «Ngày Tri thức»: học sinh mặc đẹp, mang hoa tặng thầy cô. Sinh nhật được tổ chức ấm cúng, người có sinh nhật thường tự mời bạn bè và chiêu đãi."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng chúc sớm",
+        "text": "Người Nga tin rằng chúc mừng sinh nhật trước ngày là không may. Hãy chúc đúng ngày hoặc sau đó: «С днём рожде́ния!»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["hôm nay ngày…", "số thứ tự giống trung + tháng cách 2", "Сего́дня пя́тое ма́рта."],
+        ["vào ngày…", "cả hai ở cách 2", "пя́того ма́рта"],
+        ["trong tháng…", "в + cách 6", "в ма́рте, в январе́"],
+        ["sinh ra", "роди́лся / родила́сь", "Я родила́сь в ма́е."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-19.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Сего́дня … апре́ля.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "второ́е",
+            "correct": true,
+            "explain": "Giống trung."
+          },
+          {
+            "text": "второ́й",
+            "correct": false,
+            "explain": "Giống đực."
+          },
+          {
+            "text": "второ́го",
+            "correct": false,
+            "explain": "Trả lời Когда́?"
+          },
+          {
+            "text": "два",
+            "correct": false,
+            "explain": "Cần số thứ tự."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы бы́ли в Петербу́рге в …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "а́вгусте",
+            "correct": true,
+            "explain": "в + cách 6."
+          },
+          {
+            "text": "а́вгуста",
+            "correct": false,
+            "explain": "Cách 2."
+          },
+          {
+            "text": "а́вгуст",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "а́вгустом",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Я родила́сь [[0]] ию́ня.",
+        "translation": "Tôi (nữ) sinh ngày mười tháng sáu.",
+        "gaps": [
+          {
+            "answers": ["деся́того"],
+            "options": ["деся́того", "деся́тое", "деся́тый"],
+            "traps": [
+              {
+                "answer": "деся́тое",
+                "explain": "Vào ngày → cách 2."
+              },
+              {
+                "answer": "деся́тый",
+                "explain": "Vào ngày → cách 2."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t04",
+        "type": "inflect",
+        "instruction": "Chia động từ ở quá khứ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Где ты [[0]]? (hỏi một bạn nữ)",
+        "translation": "Cậu (nữ) sinh ra ở đâu?",
+        "gaps": [
+          {
+            "base": "роди́ться",
+            "form": "ты (nữ), quá khứ",
+            "answers": ["родила́сь"],
+            "traps": [
+              {
+                "answer": "роди́лся",
+                "explain": "Bạn nữ → родила́сь."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t05",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Э́то моя́ … неде́ля в Москве́.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "пе́рвая",
+            "correct": true,
+            "explain": "неде́ля giống cái."
+          },
+          {
+            "text": "пе́рвый",
+            "correct": false,
+            "explain": "Giống đực."
+          },
+          {
+            "text": "пе́рвое",
+            "correct": false,
+            "explain": "Giống trung."
+          },
+          {
+            "text": "пе́рвого",
+            "correct": false,
+            "explain": "Cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "пода́рок",
+            "right": "quà"
+          },
+          {
+            "left": "пра́здник",
+            "right": "ngày lễ"
+          },
+          {
+            "left": "ме́сяц",
+            "right": "tháng"
+          },
+          {
+            "left": "число́",
+            "right": "ngày (trong tháng)"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Восьмо́го ма́рта."
+        },
+        "prompt": "Bạn nghe ngày nào?",
+        "options": [
+          {
+            "text": "Ngày 8 tháng 3",
+            "correct": true,
+            "explain": "восьмо́го = thứ tám; ма́рта = tháng ba."
+          },
+          {
+            "text": "Ngày 7 tháng 3",
+            "correct": false,
+            "explain": "«Thứ bảy» là седьмо́го."
+          },
+          {
+            "text": "Ngày 8 tháng 5",
+            "correct": false,
+            "explain": "«Tháng năm» là ма́я."
+          },
+          {
+            "text": "Ngày 3 tháng 8",
+            "correct": false,
+            "explain": "Ngày đứng trước tháng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Hôm nay là ngày một tháng chín.",
+        "answers": ["Сего́дня пе́рвое сентября́."],
+        "traps": [
+          {
+            "answer": "Сего́дня пе́рвый сентября́.",
+            "explain": "Giống trung: пе́рвое."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["октября́", "пода́рок", "пра́здник"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-19.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "в + cách 6: в ию́ле.",
+        "sentence": "В ию́ль я на мо́ре.",
+        "errorIndex": 1,
+        "corrections": ["ию́ле"],
+        "translation": "Tháng bảy tôi ở biển.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
