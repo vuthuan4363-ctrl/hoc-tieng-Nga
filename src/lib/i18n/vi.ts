@@ -13,6 +13,8 @@ export const vi = {
     more: 'Thêm',
     reference: 'Bảng tra nhanh',
     mistakes: 'Sổ lỗi sai',
+    listen: 'Nghe liên tục',
+    report: 'Báo cáo tuần',
     settings: 'Cài đặt',
     demo: 'Các dạng bài tập',
     about: 'Giới thiệu & bản quyền',
