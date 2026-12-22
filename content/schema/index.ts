@@ -12,6 +12,48 @@
  */
 import { z } from 'zod';
 
+/**
+ * Tên các minh hoạ SVG có trong app (src/components/illustrations/scenes.tsx). Mỗi Unit chọn một hình
+ * qua trường `art`; validate kiểm tra không có hai Unit cùng cấp dùng chung một hình.
+ */
+export const ART_NAMES = [
+  'dome',
+  'alphabet',
+  'family',
+  'cafe',
+  'station',
+  'school',
+  'winter',
+  'food',
+  'city',
+  'market',
+  'nature',
+  'greeting',
+  'desk',
+  'home',
+  'morning',
+  'speech',
+  'shop',
+  'clock',
+  'leisure',
+  'dorm',
+  'bus',
+  'books',
+  'hobby',
+  'clinic',
+  'weather',
+  'birthday',
+  'clothes',
+  'room',
+  'university',
+  'work',
+  'portrait',
+  'game-match',
+  'game-listen',
+  'game-stress',
+] as const;
+export type ArtName = (typeof ART_NAMES)[number];
+
 export const LEVELS = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const;
 export const levelSchema = z.enum(LEVELS);
 export type Level = z.infer<typeof levelSchema>;
@@ -455,6 +497,8 @@ export const unitSchema = z
     titleVi: vi,
     minutes: z.number().int().min(15).max(90),
     topics: z.array(z.string()).min(1),
+    /** Minh hoạ SVG của Unit (đầu trang Unit, thẻ «Bài tiếp theo» ở trang chủ). */
+    art: z.enum(ART_NAMES),
     /** 1. Mục tiêu: 3–5 câu "Sau bài này bạn có thể…". */
     goals: z.array(z.string().min(1)).min(3).max(5),
     /** 2. Từ mới: 10–25 mục. */
@@ -763,6 +807,7 @@ export interface CatalogUnit {
   titleVi: string;
   minutes: number;
   topics: string[];
+  art: ArtName;
   vocabCount: number;
   exerciseCount: number;
 }

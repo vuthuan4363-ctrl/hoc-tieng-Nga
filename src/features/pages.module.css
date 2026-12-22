@@ -50,6 +50,29 @@
   flex-direction: column;
   gap: var(--sp-2);
 }
+/* Lưới thẻ từ (từ mới của Unit, kết quả từ điển): một cột trên điện thoại, 2–3 cột trên máy tính.
+   Thẻ đang mở chi tiết chiếm trọn một hàng để đọc thoải mái. */
+.wordGrid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2) var(--sp-3);
+}
+@media (min-width: 860px) {
+  .wordGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wordGrid > li:has(details[open]),
+  .wordGrid > li[data-open] {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 1100px) {
+  .wordGrid3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 .listItem {
   display: flex;
   align-items: center;

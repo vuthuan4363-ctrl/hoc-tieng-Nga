@@ -82,7 +82,7 @@ function Vocab({ unit, onDone }: PartProps) {
         Bấm loa để nghe; dấu ◌́ cho biết âm tiết được nhấn. Bấm «Xong» để đưa {unit.vocab.length} từ
         vào hàng đợi ôn tập (hai chiều Nga → Việt và Việt → Nga).
       </p>
-      <ul class={p.list}>
+      <ul class={p.wordGrid} aria-label="Từ mới">
         {unit.vocab.map((e) => (
           <li key={e.id} class={p.listItem} style={{ alignItems: 'flex-start' }}>
             <AudioButton text={e.ru} bucket={unit.level} voice={e.voice} />

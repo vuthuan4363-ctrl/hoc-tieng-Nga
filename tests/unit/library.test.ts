@@ -15,6 +15,7 @@ const unit = (id: string, order: number) => ({
   level: 'a1' as const,
   order,
   topics: [],
+  art: 'dome' as const,
   titleRu: id,
   titleVi: id,
   minutes: 30,

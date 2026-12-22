@@ -4,7 +4,7 @@ import type { ComponentChildren } from 'preact';
 import type { CatalogUnit, DictEntry } from '../../../content/schema';
 import { href } from '../../app/router';
 import { AudioButton } from '../../components/AudioButton';
-import { Illustration, illustrationFor } from '../../components/Illustration';
+import { Illustration } from '../../components/Illustration';
 import { Card, CardTitle, Chip, LinkButton, Ring, cls } from '../../components/ui';
 import { dayKey, isActive } from '../../lib/activity';
 import { UNIT_PARTS, type DayActivity, type UnitProgress } from '../../lib/storage/types';
@@ -61,7 +61,7 @@ export function HeroCard({
           {extra}
         </div>
       </div>
-      <Illustration name={illustrationFor(unit.topics, unit.level)} class={s.art} />
+      <Illustration name={unit.art} class={s.art} />
     </section>
   );
 }

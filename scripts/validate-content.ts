@@ -155,6 +155,15 @@ for (const { file, data: e } of c.exams) {
 }
 
 /* ---------- 2c. thư viện đọc ---------- */
+// Mỗi Unit trong cùng cấp có minh hoạ riêng.
+{
+  const seenArt = new Map<string, string>();
+  for (const { file, data: u } of c.units) {
+    const k = `${u.level}:${u.art}`;
+    if (seenArt.has(k)) err(file, 'art', `minh hoạ «${u.art}» đã dùng cho ${seenArt.get(k)}`);
+    else seenArt.set(k, u.id);
+  }
+}
 const unitIndex = new Map(c.units.map((u, i) => [u.data.id, i]));
 const unitLevel = new Map(c.units.map((u) => [u.data.id, u.data.level]));
 for (const { file, data: st } of c.stories) {

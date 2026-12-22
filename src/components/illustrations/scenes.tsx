@@ -1,0 +1,976 @@
+/**
+ * Bộ minh hoạ SVG phẳng tự vẽ (DESIGN.md mục 5): một hướng sáng (trên-trái), gradient hai màu gần nhau,
+ * mỗi hình dưới 8 KB, chỉ để trang trí (aria-hidden). Không dùng ảnh chụp, cờ, chữ thập đỏ hay biểu tượng
+ * chính trị. Cả bộ nằm trong một chunk tải lười (`Illustration.tsx` nạp khi cần).
+ */
+import type { JSX } from 'preact';
+import type { ArtName } from '../../../content/schema';
+
+/** Bầu trời + mặt đất dùng chung. */
+function Sky({
+  id,
+  top = '#3D5BF0',
+  bottom = '#7A8CFF',
+}: {
+  id: string;
+  top?: string;
+  bottom?: string;
+}) {
+  return (
+    <>
+      <defs>
+        <linearGradient id={`${id}-sky`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color={top} />
+          <stop offset="1" stop-color={bottom} />
+        </linearGradient>
+        <linearGradient id={`${id}-red`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FF5A64" />
+          <stop offset="1" stop-color="#C1121F" />
+        </linearGradient>
+        <linearGradient id={`${id}-gold`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FFD873" />
+          <stop offset="1" stop-color="#F2A900" />
+        </linearGradient>
+      </defs>
+      <rect width="400" height="320" fill={`url(#${id}-sky)`} />
+    </>
+  );
+}
+
+const ART: Record<ArtName, (id: string) => JSX.Element> = {
+  /** Mái vòm (trang chủ). */
+  dome: (id) => (
+    <>
+      <Sky id={id} />
+      <circle cx="320" cy="70" r="34" fill="#FFE59A" opacity=".9" />
+      <path d="M0 250 Q100 225 200 245 T400 235 V320 H0z" fill="#5670F5" opacity=".6" />
+      <g fill="#E9EDFF">
+        <rect x="60" y="170" width="70" height="110" />
+        <rect x="150" y="140" width="96" height="140" />
+        <rect x="262" y="180" width="64" height="100" />
+      </g>
+      <g fill="#C9D1FF">
+        <rect x="60" y="170" width="18" height="110" />
+        <rect x="150" y="140" width="22" height="140" />
+        <rect x="262" y="180" width="16" height="100" />
+      </g>
+      <g fill="#2D4BE0" opacity=".55">
+        <rect x="90" y="200" width="12" height="20" rx="6" />
+        <rect x="185" y="175" width="12" height="22" rx="6" />
+        <rect x="210" y="175" width="12" height="22" rx="6" />
+        <rect x="185" y="215" width="12" height="22" rx="6" />
+        <rect x="210" y="215" width="12" height="22" rx="6" />
+        <rect x="290" y="210" width="12" height="20" rx="6" />
+      </g>
+      <path d="M95 170 C60 150 72 118 95 100 C118 118 130 150 95 170z" fill={`url(#${id}-red)`} />
+      <path
+        d="M198 140 C150 112 166 66 198 40 C230 66 246 112 198 140z"
+        fill={`url(#${id}-gold)`}
+      />
+      <path
+        d="M294 180 C266 162 274 136 294 120 C314 136 322 162 294 180z"
+        fill={`url(#${id}-red)`}
+      />
+      <g stroke="#FFE59A" stroke-width="3" stroke-linecap="round">
+        <path d="M95 100V84M88 90h14M198 40V18M190 26h16M294 120V104M287 110h14" />
+      </g>
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Chữ cái Kirin (nhập môn A0). */
+  alphabet: (id) => (
+    <>
+      <Sky id={id} />
+      <circle cx="330" cy="60" r="26" fill="#FFE59A" opacity=".85" />
+      <g transform="rotate(-8 120 170)">
+        <rect x="56" y="100" width="120" height="130" rx="22" fill="#E9EDFF" />
+        <rect x="56" y="100" width="26" height="130" rx="13" fill="#C9D1FF" />
+        <path
+          d="M96 200 L116 130 L136 200 M104 176 H128"
+          stroke="#2D4BE0"
+          stroke-width="12"
+          fill="none"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </g>
+      <g transform="rotate(6 270 160)">
+        <rect x="210" y="92" width="120" height="130" rx="22" fill={`url(#${id}-gold)`} />
+        <path
+          d="M296 196 V122 H262 C246 122 238 132 238 144 C238 156 246 166 262 166 H296 M262 166 L238 196"
+          stroke="#fff"
+          stroke-width="12"
+          fill="none"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </g>
+      <circle cx="200" cy="256" r="22" fill={`url(#${id}-red)`} />
+      <path d="M0 282 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Gia đình: ngôi nhà gỗ và ba người. */
+  family: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#93A2FF" />
+      <circle cx="70" cy="64" r="28" fill="#FFE59A" opacity=".9" />
+      <path d="M200 70 L300 140 H100z" fill={`url(#${id}-red)`} />
+      <rect x="116" y="140" width="168" height="120" fill="#E9EDFF" />
+      <rect x="116" y="140" width="30" height="120" fill="#C9D1FF" />
+      <rect x="182" y="190" width="40" height="70" rx="6" fill="#2D4BE0" opacity=".7" />
+      <rect x="236" y="160" width="32" height="30" rx="6" fill="#FFD873" />
+      <rect x="140" y="160" width="32" height="30" rx="6" fill="#FFD873" />
+      <g fill="#1F36B8">
+        <circle cx="60" cy="214" r="13" />
+        <rect x="46" y="230" width="28" height="44" rx="12" />
+        <circle cx="340" cy="208" r="14" />
+        <rect x="325" y="225" width="30" height="50" rx="12" />
+        <circle cx="306" cy="236" r="10" fill={`url(#${id}-gold)`} />
+        <rect x="296" y="248" width="20" height="28" rx="9" fill={`url(#${id}-gold)`} />
+      </g>
+      <path d="M0 270 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Quán cà phê: cốc và ấm samovar cách điệu. */
+  cafe: (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#8193FF" />
+      <rect x="40" y="220" width="320" height="16" rx="8" fill="#E9EDFF" />
+      <path d="M150 100 h100 l-10 30 h-80z" fill={`url(#${id}-gold)`} />
+      <rect x="146" y="130" width="108" height="90" rx="30" fill={`url(#${id}-gold)`} />
+      <rect x="186" y="80" width="28" height="22" rx="8" fill="#F2A900" />
+      <path
+        d="M254 160 q34 4 34 30"
+        stroke="#F2A900"
+        stroke-width="10"
+        fill="none"
+        stroke-linecap="round"
+      />
+      <rect x="168" y="150" width="64" height="40" rx="12" fill="#FFF4D6" opacity=".55" />
+      <path
+        d="M70 170 h56 v40 a14 14 0 0 1 -14 14 h-28 a14 14 0 0 1 -14 -14z"
+        fill={`url(#${id}-red)`}
+      />
+      <path d="M126 180 q18 2 16 18 q-2 14 -16 14" stroke="#C1121F" stroke-width="7" fill="none" />
+      <g stroke="#FFE59A" stroke-width="4" stroke-linecap="round" fill="none" opacity=".9">
+        <path d="M86 150 q-8 -12 0 -24 M104 150 q-8 -12 0 -24" />
+      </g>
+      <circle cx="312" cy="196" r="22" fill="#E9EDFF" />
+      <circle cx="312" cy="196" r="12" fill="#C9D1FF" />
+      <path d="M0 236 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Nhà ga: tàu hoả và sân ga. */
+  station: (id) => (
+    <>
+      <Sky id={id} />
+      <circle cx="322" cy="62" r="26" fill="#FFE59A" opacity=".9" />
+      <path d="M40 120 h200 v40 h-200z" fill="#C9D1FF" />
+      <path d="M30 120 L140 80 L250 120z" fill={`url(#${id}-red)`} />
+      <rect x="128" y="96" width="24" height="16" rx="4" fill="#FFE59A" />
+      <rect x="40" y="160" width="200" height="60" fill="#E9EDFF" />
+      <rect x="60" y="172" width="26" height="48" rx="6" fill="#2D4BE0" opacity=".6" />
+      <rect x="110" y="172" width="26" height="48" rx="6" fill="#2D4BE0" opacity=".6" />
+      <rect x="160" y="172" width="26" height="48" rx="6" fill="#2D4BE0" opacity=".6" />
+      <rect x="150" y="200" width="230" height="56" rx="18" fill={`url(#${id}-gold)`} />
+      <rect x="172" y="212" width="40" height="22" rx="6" fill="#FFF4D6" />
+      <rect x="226" y="212" width="40" height="22" rx="6" fill="#FFF4D6" />
+      <rect x="280" y="212" width="40" height="22" rx="6" fill="#FFF4D6" />
+      <circle cx="190" cy="258" r="10" fill="#111726" />
+      <circle cx="340" cy="258" r="10" fill="#111726" />
+      <path d="M0 266 H400 V320 H0z" fill="#1F36B8" />
+      <path d="M0 280 H400" stroke="#C9D1FF" stroke-width="4" />
+    </>
+  ),
+  /** Trường học: toà nhà có tháp và quyển sách. */
+  school: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#8C9CFF" />
+      <rect x="70" y="130" width="260" height="140" fill="#E9EDFF" />
+      <rect x="70" y="130" width="40" height="140" fill="#C9D1FF" />
+      <rect x="170" y="80" width="60" height="60" fill="#E9EDFF" />
+      <path d="M160 82 L200 44 L240 82z" fill={`url(#${id}-red)`} />
+      <circle cx="200" cy="108" r="14" fill="#FFD873" />
+      <g fill="#2D4BE0" opacity=".55">
+        <rect x="128" y="160" width="22" height="30" rx="4" />
+        <rect x="170" y="160" width="22" height="30" rx="4" />
+        <rect x="212" y="160" width="22" height="30" rx="4" />
+        <rect x="254" y="160" width="22" height="30" rx="4" />
+        <rect x="128" y="210" width="22" height="30" rx="4" />
+        <rect x="254" y="210" width="22" height="30" rx="4" />
+      </g>
+      <rect x="180" y="214" width="40" height="56" rx="6" fill={`url(#${id}-gold)`} />
+      <path d="M0 270 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Mùa đông: tuyết, cây thông, mái vòm phủ tuyết. */
+  winter: (id) => (
+    <>
+      <Sky id={id} top="#2D4BE0" bottom="#6F86FF" />
+      <g fill="#E9EDFF" opacity=".85">
+        <circle cx="40" cy="40" r="4" />
+        <circle cx="120" cy="70" r="3" />
+        <circle cx="210" cy="30" r="4" />
+        <circle cx="300" cy="80" r="3" />
+        <circle cx="360" cy="36" r="4" />
+        <circle cx="260" cy="130" r="3" />
+        <circle cx="80" cy="130" r="3" />
+      </g>
+      <path d="M90 250 L130 150 L170 250z" fill="#1F36B8" />
+      <path d="M110 200 L130 150 L150 200z" fill="#E9EDFF" opacity=".8" />
+      <rect x="220" y="170" width="100" height="90" fill="#E9EDFF" />
+      <rect x="220" y="170" width="24" height="90" fill="#C9D1FF" />
+      <path
+        d="M270 170 C230 146 242 112 270 92 C298 112 310 146 270 170z"
+        fill={`url(#${id}-gold)`}
+      />
+      <path
+        d="M244 140 C252 116 262 104 270 92 C278 104 288 116 296 140 C280 132 260 132 244 140z"
+        fill="#fff"
+      />
+      <path d="M0 250 Q100 230 200 250 T400 245 V320 H0z" fill="#fff" />
+      <path d="M0 270 Q120 258 240 272 T400 268 V320 H0z" fill="#E9EDFF" />
+    </>
+  ),
+  /** Ẩm thực: bánh blin, bát súp. */
+  food: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#9AA8FF" />
+      <ellipse cx="200" cy="236" rx="170" ry="26" fill="#E9EDFF" />
+      <ellipse cx="130" cy="206" rx="78" ry="22" fill={`url(#${id}-gold)`} />
+      <ellipse cx="130" cy="196" rx="78" ry="22" fill="#FFD873" />
+      <ellipse cx="130" cy="186" rx="78" ry="22" fill={`url(#${id}-gold)`} />
+      <circle cx="130" cy="180" r="12" fill="#C1121F" />
+      <path d="M220 170 h120 a60 60 0 0 1 -120 0z" fill={`url(#${id}-red)`} />
+      <ellipse cx="280" cy="170" rx="60" ry="12" fill="#FF8A93" />
+      <g stroke="#FFE59A" stroke-width="4" stroke-linecap="round" fill="none">
+        <path d="M262 150 q-8 -14 0 -28 M282 150 q-8 -14 0 -28 M302 150 q-8 -14 0 -28" />
+      </g>
+      <path d="M0 262 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Thành phố: nhà cao tầng và đường đi. */
+  city: (id) => (
+    <>
+      <Sky id={id} />
+      <circle cx="80" cy="60" r="26" fill="#FFE59A" opacity=".9" />
+      <g fill="#E9EDFF">
+        <rect x="40" y="150" width="60" height="120" />
+        <rect x="110" y="110" width="70" height="160" />
+        <rect x="190" y="160" width="50" height="110" />
+        <rect x="250" y="90" width="70" height="180" />
+        <rect x="330" y="140" width="50" height="130" />
+      </g>
+      <g fill="#C9D1FF">
+        <rect x="40" y="150" width="14" height="120" />
+        <rect x="110" y="110" width="16" height="160" />
+        <rect x="250" y="90" width="16" height="180" />
+      </g>
+      <g fill="#2D4BE0" opacity=".5">
+        <rect x="134" y="130" width="12" height="14" rx="3" />
+        <rect x="156" y="130" width="12" height="14" rx="3" />
+        <rect x="134" y="160" width="12" height="14" rx="3" />
+        <rect x="156" y="160" width="12" height="14" rx="3" />
+        <rect x="274" y="110" width="12" height="14" rx="3" />
+        <rect x="296" y="110" width="12" height="14" rx="3" />
+        <rect x="274" y="140" width="12" height="14" rx="3" />
+        <rect x="296" y="140" width="12" height="14" rx="3" />
+      </g>
+      <path d="M265 90 C252 80 254 66 265 58 C276 66 278 80 265 90z" fill={`url(#${id}-red)`} />
+      <path d="M0 270 H400 V320 H0z" fill="#1F36B8" />
+      <path
+        d="M20 296 h60 M120 296 h60 M220 296 h60 M320 296 h60"
+        stroke="#FFD873"
+        stroke-width="5"
+        stroke-linecap="round"
+      />
+    </>
+  ),
+  /** Chợ: hai sạp có mái che, rổ quả, cân. */
+  market: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#93A2FF" />
+      <circle cx="330" cy="58" r="24" fill="#FFE59A" opacity=".9" />
+      <rect x="40" y="150" width="150" height="100" fill="#E9EDFF" />
+      <rect x="210" y="150" width="150" height="100" fill="#E9EDFF" />
+      <path d="M30 120 h170 l-10 34 h-150z" fill={`url(#${id}-red)`} />
+      <path d="M200 120 h170 l-10 34 h-150z" fill={`url(#${id}-gold)`} />
+      <g fill="#fff" opacity=".55">
+        <path d="M64 120 h20 l-4 34 h-20z M118 120 h20 l-4 34 h-20z" />
+        <path d="M234 120 h20 l-4 34 h-20z M288 120 h20 l-4 34 h-20z" />
+      </g>
+      <ellipse cx="115" cy="200" rx="56" ry="14" fill="#C9D1FF" />
+      <g>
+        <circle cx="88" cy="190" r="13" fill="#C1121F" />
+        <circle cx="114" cy="186" r="13" fill="#F2A900" />
+        <circle cx="140" cy="190" r="13" fill="#FF5A64" />
+        <circle cx="101" cy="176" r="12" fill="#FFD873" />
+        <circle cx="127" cy="174" r="12" fill="#E63946" />
+      </g>
+      <path d="M250 214 h80 l-10 26 h-60z" fill="#2D4BE0" opacity=".7" />
+      <rect x="286" y="180" width="8" height="34" fill="#2D4BE0" opacity=".7" />
+      <ellipse cx="290" cy="178" rx="34" ry="7" fill="#1F36B8" />
+      <path d="M0 250 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Thiên nhiên: rừng bạch dương, đồi và dòng sông. */
+  nature: (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#A3B0FF" />
+      <circle cx="300" cy="70" r="30" fill="#FFE59A" opacity=".9" />
+      <path d="M0 200 Q90 150 190 190 T400 170 V320 H0z" fill="#5670F5" opacity=".7" />
+      <path d="M0 236 Q120 212 240 236 T400 226 V320 H0z" fill="#1F36B8" />
+      <path d="M150 320 Q190 280 240 270 T330 236" stroke="#C9D1FF" stroke-width="18" fill="none" />
+      <g fill="#fff">
+        <rect x="60" y="120" width="12" height="130" rx="6" />
+        <rect x="100" y="100" width="12" height="150" rx="6" />
+        <rect x="350" y="130" width="12" height="110" rx="6" />
+      </g>
+      <g fill="#111726">
+        <rect x="60" y="150" width="7" height="4" rx="2" />
+        <rect x="65" y="190" width="7" height="4" rx="2" />
+        <rect x="100" y="132" width="8" height="4" rx="2" />
+        <rect x="104" y="176" width="8" height="4" rx="2" />
+        <rect x="350" y="170" width="7" height="4" rx="2" />
+      </g>
+      <g fill={`url(#${id}-gold)`}>
+        <ellipse cx="66" cy="112" rx="30" ry="26" />
+        <ellipse cx="106" cy="92" rx="32" ry="28" />
+        <ellipse cx="356" cy="120" rx="28" ry="24" />
+      </g>
+    </>
+  ),
+  /** Chào hỏi: hai người vẫy tay, bóng thoại. */
+  greeting: (id) => (
+    <>
+      <Sky id={id} />
+      <rect x="150" y="50" width="110" height="64" rx="22" fill="#E9EDFF" />
+      <path d="M180 112 l-8 22 l26 -22z" fill="#E9EDFF" />
+      <g fill="#2D4BE0">
+        <circle cx="180" cy="82" r="8" />
+        <circle cx="205" cy="82" r="8" />
+        <circle cx="230" cy="82" r="8" />
+      </g>
+      <circle cx="130" cy="160" r="26" fill="#FFD873" />
+      <rect x="100" y="190" width="60" height="90" rx="26" fill={`url(#${id}-red)`} />
+      <path d="M100 210 L70 160" stroke="#C1121F" stroke-width="16" stroke-linecap="round" />
+      <circle cx="68" cy="152" r="11" fill="#FFD873" />
+      <circle cx="280" cy="166" r="24" fill="#FFD873" />
+      <rect x="252" y="194" width="56" height="86" rx="24" fill={`url(#${id}-gold)`} />
+      <path d="M308 212 L338 168" stroke="#F2A900" stroke-width="15" stroke-linecap="round" />
+      <circle cx="340" cy="160" r="10" fill="#FFD873" />
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Đồ dùng: bàn học, đèn, vở, bút, cốc. */
+  desk: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#8C9CFF" />
+      <rect x="40" y="200" width="320" height="18" rx="6" fill="#E9EDFF" />
+      <rect x="60" y="218" width="14" height="70" fill="#C9D1FF" />
+      <rect x="326" y="218" width="14" height="70" fill="#C9D1FF" />
+      <path
+        d="M90 196 L90 110 L140 80"
+        stroke="#1F36B8"
+        stroke-width="8"
+        fill="none"
+        stroke-linecap="round"
+      />
+      <path d="M120 70 l50 20 l-20 30 l-50 -20z" fill={`url(#${id}-gold)`} />
+      <ellipse cx="90" cy="198" rx="26" ry="6" fill="#1F36B8" />
+      <path d="M150 140 l42 -6 v24 l-42 6z" fill="#FFE59A" opacity=".4" />
+      <rect x="170" y="166" width="90" height="34" rx="4" fill={`url(#${id}-red)`} />
+      <rect x="176" y="160" width="80" height="8" rx="3" fill="#fff" />
+      <path d="M270 190 l60 -40" stroke="#2D4BE0" stroke-width="7" stroke-linecap="round" />
+      <rect x="292" y="166" width="36" height="34" rx="8" fill="#fff" />
+      <path d="M328 174 q12 2 10 14 q-2 8 -10 8" stroke="#fff" stroke-width="5" fill="none" />
+      <path d="M0 288 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Nơi ở: toà chung cư nhiều tầng, cây và đèn đường. */
+  home: (id) => (
+    <>
+      <Sky id={id} top="#2D4BE0" bottom="#7A8CFF" />
+      <circle cx="70" cy="60" r="20" fill="#FFE59A" opacity=".9" />
+      <rect x="120" y="70" width="180" height="210" fill="#E9EDFF" />
+      <rect x="120" y="70" width="34" height="210" fill="#C9D1FF" />
+      <g fill="#2D4BE0" opacity=".5">
+        <rect x="170" y="90" width="22" height="20" rx="3" />
+        <rect x="210" y="90" width="22" height="20" rx="3" />
+        <rect x="250" y="90" width="22" height="20" rx="3" />
+        <rect x="170" y="130" width="22" height="20" rx="3" />
+        <rect x="250" y="130" width="22" height="20" rx="3" />
+        <rect x="210" y="170" width="22" height="20" rx="3" />
+        <rect x="250" y="170" width="22" height="20" rx="3" />
+        <rect x="170" y="210" width="22" height="20" rx="3" />
+      </g>
+      <g fill="#FFD873">
+        <rect x="210" y="130" width="22" height="20" rx="3" />
+        <rect x="170" y="170" width="22" height="20" rx="3" />
+        <rect x="250" y="210" width="22" height="20" rx="3" />
+      </g>
+      <rect x="200" y="244" width="40" height="36" rx="4" fill={`url(#${id}-red)`} />
+      <rect x="336" y="200" width="10" height="80" fill="#1F36B8" />
+      <circle cx="341" cy="180" r="34" fill={`url(#${id}-gold)`} />
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Buổi sáng: cửa sổ mặt trời mọc, đồng hồ báo thức, cốc trà. */
+  morning: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#B4BEFF" />
+      <rect x="40" y="40" width="190" height="170" rx="12" fill="#E9EDFF" />
+      <rect x="52" y="52" width="166" height="146" rx="6" fill="#FFE8B0" />
+      <circle cx="135" cy="198" r="50" fill={`url(#${id}-gold)`} />
+      <rect x="52" y="190" width="166" height="8" fill="#FFE8B0" />
+      <path d="M135 52 V198 M52 125 H218" stroke="#E9EDFF" stroke-width="8" />
+      <rect x="20" y="230" width="360" height="16" rx="8" fill="#E9EDFF" />
+      <circle cx="290" cy="190" r="36" fill={`url(#${id}-red)`} />
+      <circle cx="290" cy="190" r="26" fill="#fff" />
+      <path
+        d="M290 172 V190 L302 198"
+        stroke="#1F36B8"
+        stroke-width="5"
+        stroke-linecap="round"
+        fill="none"
+      />
+      <circle cx="266" cy="156" r="10" fill="#C1121F" />
+      <circle cx="314" cy="156" r="10" fill="#C1121F" />
+      <rect x="160" y="196" width="40" height="34" rx="8" fill="#fff" />
+      <g stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".9">
+        <path d="M172 186 q-6 -10 0 -20 M188 186 q-6 -10 0 -20" />
+      </g>
+      <path d="M0 246 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Ngôn ngữ: hai bóng thoại, một mang chữ Я, một mang chữ A. */
+  speech: (id) => (
+    <>
+      <Sky id={id} />
+      <rect x="50" y="70" width="160" height="120" rx="30" fill="#E9EDFF" />
+      <path d="M90 186 l-14 40 l46 -40z" fill="#E9EDFF" />
+      <path
+        d="M150 166 V96 H120 C104 96 96 106 96 118 C96 130 104 140 120 140 H150 M120 140 L96 166"
+        stroke="#2D4BE0"
+        stroke-width="11"
+        fill="none"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <rect x="200" y="120" width="150" height="110" rx="30" fill={`url(#${id}-gold)`} />
+      <path d="M310 226 l14 36 l-44 -36z" fill="#F2A900" />
+      <path
+        d="M250 206 L275 140 L300 206 M259 184 H291"
+        stroke="#fff"
+        stroke-width="11"
+        fill="none"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <circle cx="340" cy="70" r="16" fill={`url(#${id}-red)`} />
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Cửa hàng: mặt tiền có mái sọc, giỏ hàng. */
+  shop: (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#8C9CFF" />
+      <rect x="60" y="120" width="280" height="160" fill="#E9EDFF" />
+      <path d="M50 90 h300 v40 h-300z" fill={`url(#${id}-red)`} />
+      <g fill="#fff">
+        <path d="M86 90 h28 v40 h-28z M146 90 h28 v40 h-28z M206 90 h28 v40 h-28z M266 90 h28 v40 h-28z" />
+      </g>
+      <path
+        d="M50 130 q18 14 36 0 q18 14 36 0 q18 14 36 0 q18 14 36 0 q18 14 36 0 q18 14 36 0 q18 14 36 0 q18 14 36 0z"
+        fill="#C1121F"
+      />
+      <rect x="86" y="160" width="110" height="80" rx="6" fill="#2D4BE0" opacity=".55" />
+      <rect x="230" y="170" width="70" height="110" rx="6" fill={`url(#${id}-gold)`} />
+      <circle cx="288" cy="226" r="5" fill="#fff" />
+      <g fill="#FFD873">
+        <circle cx="116" cy="210" r="10" />
+        <circle cx="140" cy="214" r="10" />
+        <circle cx="164" cy="208" r="10" />
+      </g>
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Giờ giấc: mặt đồng hồ lớn và tờ lịch. */
+  clock: (id) => (
+    <>
+      <Sky id={id} top="#2D4BE0" bottom="#8193FF" />
+      <circle cx="160" cy="160" r="96" fill={`url(#${id}-gold)`} />
+      <circle cx="160" cy="160" r="80" fill="#fff" />
+      <g fill="#1F36B8">
+        <rect x="156" y="88" width="8" height="16" rx="3" />
+        <rect x="156" y="216" width="8" height="16" rx="3" />
+        <rect x="88" y="156" width="16" height="8" rx="3" />
+        <rect x="216" y="156" width="16" height="8" rx="3" />
+      </g>
+      <path
+        d="M160 160 V112 M160 160 L196 178"
+        stroke="#1F36B8"
+        stroke-width="8"
+        stroke-linecap="round"
+      />
+      <circle cx="160" cy="160" r="8" fill="#C1121F" />
+      <rect x="270" y="110" width="96" height="110" rx="12" fill="#E9EDFF" />
+      <rect x="270" y="110" width="96" height="30" rx="12" fill={`url(#${id}-red)`} />
+      <rect x="270" y="128" width="96" height="12" fill="#C1121F" />
+      <g fill="#2D4BE0" opacity=".6">
+        <rect x="286" y="156" width="14" height="12" rx="3" />
+        <rect x="311" y="156" width="14" height="12" rx="3" />
+        <rect x="336" y="156" width="14" height="12" rx="3" />
+        <rect x="286" y="182" width="14" height="12" rx="3" />
+        <rect x="336" y="182" width="14" height="12" rx="3" />
+      </g>
+      <rect x="311" y="182" width="14" height="12" rx="3" fill="#F2A900" />
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Giải trí cuối tuần: công viên, ghế băng, diều. */
+  leisure: (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#A3B0FF" />
+      <circle cx="80" cy="70" r="26" fill="#FFE59A" opacity=".9" />
+      <path d="M270 60 l40 30 l-30 40 l-40 -30z" fill={`url(#${id}-red)`} />
+      <path
+        d="M280 130 q-20 40 -60 60 q-30 16 -50 50"
+        stroke="#E9EDFF"
+        stroke-width="3"
+        fill="none"
+      />
+      <path d="M0 230 Q140 210 260 232 T400 226 V320 H0z" fill="#5670F5" />
+      <rect x="320" y="170" width="14" height="80" fill="#1F36B8" />
+      <circle cx="327" cy="160" r="40" fill={`url(#${id}-gold)`} />
+      <rect x="70" y="224" width="140" height="12" rx="4" fill="#E9EDFF" />
+      <rect x="70" y="200" width="140" height="10" rx="4" fill="#E9EDFF" />
+      <rect x="84" y="236" width="10" height="34" fill="#C9D1FF" />
+      <rect x="186" y="236" width="10" height="34" fill="#C9D1FF" />
+      <path d="M0 270 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Ký túc xá: giường tầng và chìa khoá phòng. */
+  dorm: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#93A2FF" />
+      <g fill="#E9EDFF">
+        <rect x="60" y="80" width="12" height="200" rx="4" />
+        <rect x="228" y="80" width="12" height="200" rx="4" />
+      </g>
+      <rect x="66" y="128" width="168" height="18" rx="6" fill="#C9D1FF" />
+      <rect x="66" y="226" width="168" height="18" rx="6" fill="#C9D1FF" />
+      <rect x="74" y="110" width="150" height="20" rx="8" fill={`url(#${id}-red)`} />
+      <rect x="74" y="208" width="150" height="20" rx="8" fill={`url(#${id}-gold)`} />
+      <rect x="80" y="100" width="40" height="14" rx="6" fill="#fff" />
+      <rect x="80" y="198" width="40" height="14" rx="6" fill="#fff" />
+      <path
+        d="M240 100 h20 M240 130 h20 M240 160 h20 M240 190 h20"
+        stroke="#E9EDFF"
+        stroke-width="6"
+      />
+      <circle cx="320" cy="130" r="26" fill="none" stroke={`url(#${id}-gold)`} stroke-width="12" />
+      <path
+        d="M320 156 V230 M320 196 h20 M320 216 h16"
+        stroke="#F2A900"
+        stroke-width="12"
+        stroke-linecap="round"
+      />
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Phương tiện: xe buýt và biển trạm dừng. */
+  bus: (id) => (
+    <>
+      <Sky id={id} />
+      <circle cx="330" cy="62" r="24" fill="#FFE59A" opacity=".9" />
+      <rect x="40" y="130" width="250" height="110" rx="22" fill={`url(#${id}-gold)`} />
+      <g fill="#E9EDFF">
+        <rect x="62" y="148" width="46" height="40" rx="6" />
+        <rect x="120" y="148" width="46" height="40" rx="6" />
+        <rect x="178" y="148" width="46" height="40" rx="6" />
+      </g>
+      <rect x="236" y="148" width="36" height="78" rx="6" fill="#2D4BE0" opacity=".6" />
+      <rect x="40" y="200" width="250" height="10" fill="#F2A900" />
+      <circle cx="96" cy="244" r="18" fill="#111726" />
+      <circle cx="96" cy="244" r="7" fill="#C9D1FF" />
+      <circle cx="240" cy="244" r="18" fill="#111726" />
+      <circle cx="240" cy="244" r="7" fill="#C9D1FF" />
+      <rect x="336" y="120" width="8" height="140" fill="#E9EDFF" />
+      <circle cx="340" cy="114" r="24" fill={`url(#${id}-red)`} />
+      <rect x="328" y="108" width="24" height="12" rx="3" fill="#fff" />
+      <path d="M0 260 H400 V320 H0z" fill="#1F36B8" />
+      <path
+        d="M20 290 h60 M120 290 h60 M220 290 h60 M320 290 h60"
+        stroke="#FFD873"
+        stroke-width="5"
+        stroke-linecap="round"
+      />
+    </>
+  ),
+  /** Sách: chồng sách và cuốn sách mở. */
+  books: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#9AA8FF" />
+      <rect x="50" y="230" width="150" height="30" rx="6" fill={`url(#${id}-red)`} />
+      <rect x="62" y="200" width="130" height="30" rx="6" fill="#E9EDFF" />
+      <rect x="56" y="170" width="140" height="30" rx="6" fill={`url(#${id}-gold)`} />
+      <g fill="#fff" opacity=".6">
+        <rect x="70" y="240" width="60" height="6" rx="3" />
+        <rect x="70" y="180" width="60" height="6" rx="3" />
+      </g>
+      <rect x="62" y="210" width="40" height="6" rx="3" fill="#2D4BE0" opacity=".5" />
+      <path
+        d="M220 140 q60 -20 80 10 q20 -30 80 -10 v120 q-60 -20 -80 10 q-20 -30 -80 -10z"
+        fill="#E9EDFF"
+      />
+      <path d="M300 150 v120" stroke="#C9D1FF" stroke-width="4" />
+      <g stroke="#2D4BE0" stroke-width="5" stroke-linecap="round" opacity=".5">
+        <path d="M238 168 h44 M238 188 h44 M238 208 h36 M318 168 h44 M318 188 h44 M318 208 h30" />
+      </g>
+      <circle cx="90" cy="80" r="22" fill="#FFE59A" opacity=".9" />
+      <path d="M0 260 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Sở thích: cây đàn ghi-ta và quả bóng. */
+  hobby: (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#8C9CFF" />
+      <g transform="rotate(-24 160 170)">
+        <rect x="150" y="40" width="20" height="110" rx="6" fill="#1F36B8" />
+        <rect x="144" y="30" width="32" height="24" rx="6" fill="#1F36B8" />
+        <circle cx="160" cy="200" r="58" fill={`url(#${id}-gold)`} />
+        <circle cx="160" cy="150" r="44" fill={`url(#${id}-gold)`} />
+        <circle cx="160" cy="180" r="16" fill="#1F36B8" />
+        <rect x="140" y="226" width="40" height="10" rx="4" fill="#C1121F" />
+        <path d="M156 40 V226 M164 40 V226" stroke="#fff" stroke-width="2" />
+      </g>
+      <circle cx="300" cy="220" r="46" fill="#E9EDFF" />
+      <path
+        d="M300 174 l18 26 l-18 22 l-18 -22z M262 206 l20 -6 l18 22 l-6 28 M338 206 l-20 -6 l-18 22 l6 28"
+        fill={`url(#${id}-red)`}
+      />
+      <path d="M0 266 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Sức khoẻ: tấm bảng có nhịp tim, nhiệt kế, viên thuốc (không dùng chữ thập đỏ). */
+  clinic: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#A3B0FF" />
+      <rect x="60" y="60" width="160" height="210" rx="16" fill="#E9EDFF" />
+      <rect x="110" y="48" width="60" height="26" rx="8" fill="#1F36B8" />
+      <path
+        d="M80 160 h30 l14 -36 l20 70 l16 -48 l12 14 h38"
+        stroke={`url(#${id}-red)`}
+        stroke-width="8"
+        fill="none"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <g fill="#2D4BE0" opacity=".45">
+        <rect x="84" y="210" width="110" height="10" rx="5" />
+        <rect x="84" y="232" width="80" height="10" rx="5" />
+      </g>
+      <rect x="262" y="70" width="26" height="160" rx="13" fill="#fff" />
+      <rect x="268" y="130" width="14" height="94" rx="7" fill="#E63946" />
+      <circle cx="275" cy="236" r="22" fill="#E63946" />
+      <g transform="rotate(30 330 210)">
+        <rect x="300" y="194" width="64" height="30" rx="15" fill="#fff" />
+        <path d="M332 194 h17 a15 15 0 0 1 0 30 h-17z" fill={`url(#${id}-gold)`} />
+      </g>
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Thời tiết: mặt trời sau mây, mưa và tuyết. */
+  weather: (id) => (
+    <>
+      <Sky id={id} top="#2D4BE0" bottom="#8C9CFF" />
+      <circle cx="150" cy="110" r="56" fill={`url(#${id}-gold)`} />
+      <g stroke="#FFD873" stroke-width="8" stroke-linecap="round">
+        <path d="M150 22 v20 M78 50 l14 14 M62 110 h20 M222 50 l-14 14" />
+      </g>
+      <g fill="#E9EDFF">
+        <circle cx="190" cy="160" r="44" />
+        <circle cx="250" cy="146" r="54" />
+        <circle cx="306" cy="170" r="38" />
+        <rect x="150" y="160" width="190" height="50" rx="25" />
+      </g>
+      <g stroke="#C9D1FF" stroke-width="7" stroke-linecap="round">
+        <path d="M190 232 l-8 20 M236 232 l-8 20 M282 232 l-8 20" />
+      </g>
+      <g fill="#fff">
+        <circle cx="214" cy="270" r="6" />
+        <circle cx="262" cy="276" r="6" />
+        <circle cx="310" cy="262" r="6" />
+      </g>
+      <path d="M0 292 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Sinh nhật: bánh có nến, hộp quà, bóng bay. */
+  birthday: (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#A3B0FF" />
+      <ellipse cx="72" cy="86" rx="28" ry="34" fill={`url(#${id}-red)`} />
+      <ellipse cx="116" cy="70" rx="24" ry="30" fill={`url(#${id}-gold)`} />
+      <path
+        d="M72 120 q8 40 -4 80 M116 100 q-6 40 6 100"
+        stroke="#E9EDFF"
+        stroke-width="2"
+        fill="none"
+      />
+      <rect x="140" y="170" width="140" height="90" rx="12" fill="#E9EDFF" />
+      <rect x="150" y="130" width="120" height="44" rx="10" fill={`url(#${id}-red)`} />
+      <path
+        d="M150 156 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0"
+        stroke="#fff"
+        stroke-width="6"
+        fill="none"
+      />
+      <g fill="#FFD873">
+        <rect x="174" y="100" width="8" height="30" rx="3" />
+        <rect x="206" y="100" width="8" height="30" rx="3" />
+        <rect x="238" y="100" width="8" height="30" rx="3" />
+      </g>
+      <g fill="#FFE59A">
+        <ellipse cx="178" cy="92" rx="5" ry="8" />
+        <ellipse cx="210" cy="92" rx="5" ry="8" />
+        <ellipse cx="242" cy="92" rx="5" ry="8" />
+      </g>
+      <rect x="300" y="196" width="70" height="64" rx="8" fill={`url(#${id}-gold)`} />
+      <rect x="330" y="196" width="10" height="64" fill="#C1121F" />
+      <rect x="296" y="186" width="78" height="16" rx="6" fill="#F2A900" />
+      <path d="M0 260 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Quần áo: móc treo áo len, khăn, mũ. */
+  clothes: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#93A2FF" />
+      <path d="M20 70 H380" stroke="#E9EDFF" stroke-width="6" stroke-linecap="round" />
+      <path
+        d="M140 70 v14 l-60 30 h120z"
+        stroke="#1F36B8"
+        stroke-width="5"
+        fill="none"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M80 114 l-30 40 l26 18 l14 -16 v114 h100 v-114 l14 16 l26 -18 l-30 -40z"
+        fill={`url(#${id}-red)`}
+      />
+      <path d="M110 114 q30 26 60 0" stroke="#fff" stroke-width="5" fill="none" />
+      <g stroke="#fff" stroke-width="5" opacity=".55">
+        <path d="M100 200 h80 M100 222 h80" />
+      </g>
+      <path d="M260 70 v20" stroke="#1F36B8" stroke-width="5" />
+      <path d="M250 90 h20 v170 h-20z" fill={`url(#${id}-gold)`} />
+      <g fill="#C1121F">
+        <rect x="250" y="236" width="20" height="8" />
+        <rect x="250" y="250" width="20" height="8" />
+      </g>
+      <path d="M300 180 a40 34 0 0 1 80 0z" fill="#E9EDFF" />
+      <rect x="296" y="176" width="88" height="14" rx="6" fill="#C9D1FF" />
+      <circle cx="340" cy="142" r="10" fill={`url(#${id}-gold)`} />
+      <path d="M0 280 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Nhà ở và đồ đạc: ghế sofa, đèn cây, tranh treo tường, thảm. */
+  room: (id) => (
+    <>
+      <Sky id={id} top="#C9D1FF" bottom="#E9EDFF" />
+      <rect x="140" y="40" width="110" height="78" rx="6" fill="#fff" />
+      <rect x="148" y="48" width="94" height="62" rx="4" fill="#3D5BF0" />
+      <circle cx="222" cy="66" r="8" fill="#FFE59A" />
+      <path d="M148 110 l32 -30 l22 18 l14 -10 l26 22z" fill="#1F36B8" />
+      <path d="M0 236 H400 V320 H0z" fill="#5670F5" />
+      <ellipse cx="190" cy="282" rx="150" ry="22" fill={`url(#${id}-gold)`} />
+      <rect x="80" y="150" width="200" height="66" rx="20" fill={`url(#${id}-red)`} />
+      <rect x="64" y="176" width="40" height="74" rx="16" fill="#C1121F" />
+      <rect x="256" y="176" width="40" height="74" rx="16" fill="#C1121F" />
+      <rect x="98" y="200" width="164" height="44" rx="12" fill="#E63946" />
+      <rect x="92" y="248" width="10" height="16" rx="3" fill="#1F36B8" />
+      <rect x="258" y="248" width="10" height="16" rx="3" fill="#1F36B8" />
+      <path d="M340 262 V112" stroke="#1F36B8" stroke-width="6" />
+      <path d="M316 112 h48 l-12 -44 h-24z" fill={`url(#${id}-gold)`} />
+      <ellipse cx="340" cy="264" rx="22" ry="6" fill="#1F36B8" />
+    </>
+  ),
+  /** Trường đại học: toà nhà có hàng cột, mũ tốt nghiệp. */
+  university: (id) => (
+    <>
+      <Sky id={id} />
+      <path d="M50 120 L200 60 L350 120z" fill="#E9EDFF" />
+      <rect x="60" y="120" width="280" height="20" fill="#C9D1FF" />
+      <g fill="#E9EDFF">
+        <rect x="80" y="140" width="22" height="110" />
+        <rect x="130" y="140" width="22" height="110" />
+        <rect x="180" y="140" width="22" height="110" />
+        <rect x="230" y="140" width="22" height="110" />
+        <rect x="280" y="140" width="22" height="110" />
+      </g>
+      <rect x="50" y="250" width="300" height="20" fill="#C9D1FF" />
+      <circle cx="200" cy="100" r="12" fill="#FFD873" />
+      <path d="M290 40 l50 18 l-50 18 l-50 -18z" fill="#1F36B8" />
+      <path d="M262 64 v20 q28 14 56 0 v-20" fill="#1F36B8" />
+      <path d="M340 58 v26" stroke={`url(#${id}-gold)`} stroke-width="4" />
+      <circle cx="340" cy="88" r="6" fill="#F2A900" />
+      <path d="M0 270 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Nghề nghiệp: cặp tài liệu và máy tính xách tay. */
+  work: (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#93A2FF" />
+      <rect x="40" y="226" width="320" height="14" rx="6" fill="#E9EDFF" />
+      <rect x="70" y="110" width="170" height="110" rx="10" fill="#1F36B8" />
+      <rect x="82" y="122" width="146" height="86" rx="4" fill="#E9EDFF" />
+      <g fill="#2D4BE0" opacity=".5">
+        <rect x="96" y="138" width="70" height="8" rx="4" />
+        <rect x="96" y="156" width="110" height="8" rx="4" />
+        <rect x="96" y="174" width="90" height="8" rx="4" />
+      </g>
+      <path d="M50 220 h210 l-14 8 h-182z" fill="#C9D1FF" />
+      <rect x="270" y="150" width="100" height="76" rx="12" fill={`url(#${id}-red)`} />
+      <path
+        d="M300 150 v-14 a8 8 0 0 1 8 -8 h24 a8 8 0 0 1 8 8 v14"
+        stroke="#C1121F"
+        stroke-width="8"
+        fill="none"
+      />
+      <rect x="270" y="178" width="100" height="10" fill="#C1121F" />
+      <rect x="312" y="174" width="16" height="18" rx="3" fill={`url(#${id}-gold)`} />
+      <circle cx="330" cy="70" r="22" fill="#FFE59A" opacity=".9" />
+      <path d="M0 240 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Ngoại hình: khung chân dung và gương soi. */
+  portrait: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#A3B0FF" />
+      <rect x="60" y="60" width="160" height="190" rx="10" fill={`url(#${id}-gold)`} />
+      <rect x="76" y="76" width="128" height="158" rx="6" fill="#E9EDFF" />
+      <path d="M100 234 q40 -70 80 0z" fill={`url(#${id}-red)`} />
+      <circle cx="140" cy="140" r="30" fill="#FFD873" />
+      <path d="M110 136 q4 -40 30 -40 q26 0 30 40 q-8 -22 -30 -24 q-22 2 -30 24z" fill="#1F36B8" />
+      <g fill="#1F36B8">
+        <circle cx="130" cy="142" r="3.5" />
+        <circle cx="150" cy="142" r="3.5" />
+      </g>
+      <path
+        d="M132 156 q8 6 16 0"
+        stroke="#C1121F"
+        stroke-width="3"
+        fill="none"
+        stroke-linecap="round"
+      />
+      <ellipse cx="300" cy="150" rx="56" ry="80" fill="#E9EDFF" />
+      <ellipse cx="300" cy="150" rx="44" ry="68" fill="#C9D1FF" />
+      <path
+        d="M276 110 l20 -20 M270 140 l40 -40"
+        stroke="#fff"
+        stroke-width="6"
+        stroke-linecap="round"
+        opacity=".8"
+      />
+      <rect x="292" y="228" width="16" height="36" fill="#E9EDFF" />
+      <path d="M0 264 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Trò chơi «Ghép cặp»: hai thẻ nối với nhau. */
+  'game-match': (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="rotate(-8 120 160)">
+        <rect x="50" y="90" width="130" height="140" rx="20" fill="#E9EDFF" />
+        <path
+          d="M95 200 L115 120 L135 200 M102 174 H128"
+          stroke="#2D4BE0"
+          stroke-width="12"
+          fill="none"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </g>
+      <g transform="rotate(8 290 160)">
+        <rect x="220" y="90" width="130" height="140" rx="20" fill={`url(#${id}-gold)`} />
+        <g stroke="#fff" stroke-width="10" stroke-linecap="round">
+          <path d="M248 130 h74 M248 160 h74 M248 190 h46" />
+        </g>
+      </g>
+      <path
+        d="M170 160 C190 120 210 200 230 160"
+        stroke={`url(#${id}-red)`}
+        stroke-width="8"
+        fill="none"
+        stroke-dasharray="4 12"
+        stroke-linecap="round"
+      />
+      <circle cx="200" cy="264" r="20" fill={`url(#${id}-red)`} />
+      <path
+        d="M190 264 l8 8 l14 -16"
+        stroke="#fff"
+        stroke-width="5"
+        fill="none"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </>
+  ),
+  /** Trò chơi «Nghe và gõ»: loa phát sóng âm và bàn phím. */
+  'game-listen': (id) => (
+    <>
+      <Sky id={id} top="#2D4BE0" bottom="#8193FF" />
+      <path d="M90 100 h30 l50 -40 v170 l-50 -40 h-30z" fill={`url(#${id}-gold)`} />
+      <g stroke="#E9EDFF" stroke-width="10" stroke-linecap="round" fill="none">
+        <path d="M200 110 q20 35 0 70" />
+        <path d="M230 90 q36 55 0 110" opacity=".75" />
+        <path d="M260 70 q52 75 0 150" opacity=".5" />
+      </g>
+      <rect x="60" y="230" width="280" height="62" rx="12" fill="#E9EDFF" />
+      <g fill="#C9D1FF">
+        <rect x="74" y="242" width="34" height="18" rx="4" />
+        <rect x="116" y="242" width="34" height="18" rx="4" />
+        <rect x="158" y="242" width="34" height="18" rx="4" />
+        <rect x="200" y="242" width="34" height="18" rx="4" />
+        <rect x="242" y="242" width="34" height="18" rx="4" />
+        <rect x="284" y="242" width="40" height="18" rx="4" />
+        <rect x="116" y="266" width="160" height="16" rx="4" />
+      </g>
+      <rect x="158" y="242" width="34" height="18" rx="4" fill={`url(#${id}-red)`} />
+    </>
+  ),
+  /** Trò chơi «Săn trọng âm»: dãy âm tiết, một âm được đánh dấu nhấn. */
+  'game-stress': (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#A3B0FF" />
+      <g fill="#E9EDFF">
+        <rect x="40" y="150" width="96" height="80" rx="18" />
+        <rect x="264" y="150" width="96" height="80" rx="18" />
+      </g>
+      <rect x="152" y="140" width="96" height="100" rx="18" fill={`url(#${id}-gold)`} />
+      <g fill="#2D4BE0" opacity=".55">
+        <circle cx="88" cy="190" r="16" />
+        <circle cx="312" cy="190" r="16" />
+      </g>
+      <circle cx="200" cy="190" r="22" fill="#fff" />
+      <path
+        d="M190 70 l26 -30"
+        stroke={`url(#${id}-red)`}
+        stroke-width="14"
+        stroke-linecap="round"
+      />
+      <circle
+        cx="200"
+        cy="190"
+        r="46"
+        fill="none"
+        stroke="#E63946"
+        stroke-width="6"
+        stroke-dasharray="10 10"
+      />
+      <path d="M0 270 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+};
+
+export default ART;

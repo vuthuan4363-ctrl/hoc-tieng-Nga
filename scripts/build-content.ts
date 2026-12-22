@@ -225,6 +225,7 @@ for (const info of c.levels) {
       titleVi: u.data.titleVi,
       minutes: u.data.minutes,
       topics: u.data.topics,
+      art: u.data.art,
       vocabCount: u.data.vocab.length,
       exerciseCount: unitExercises(u.data).length,
     })),

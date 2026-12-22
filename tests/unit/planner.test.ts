@@ -34,6 +34,7 @@ const unit = (level: Level, order: number): CatalogUnit => ({
   titleVi: 'Bài',
   minutes: 45,
   topics: [],
+  art: 'dome' as const,
   vocabCount: 20,
   exerciseCount: 30,
 });
