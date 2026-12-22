@@ -1,0 +1,1920 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-04",
+  "level": "a2",
+  "order": 4,
+  "titleRu": "Где э́то нахо́дится?",
+  "titleVi": "Cái đó ở đâu? · hỏi đường, vị trí, cách 5 và cách 6",
+  "minutes": 55,
+  "art": "map",
+  "topics": ["hỏi đường", "thành phố", "vị trí"],
+  "goals": [
+    "Hỏi đường lịch sự và hiểu lời chỉ đường đơn giản.",
+    "Tả vị trí bằng над, под, пе́ред, за, ме́жду + cách 5.",
+    "Dùng cách 6 đầy đủ: -ии, -и, -у́ (на мосту́), tính từ và đại từ sở hữu.",
+    "Nói «về ai, về cái gì» với о, об, обо + cách 6.",
+    "Dùng ngữ điệu ИК-3 trong câu hỏi dài: nâng giọng ở đúng từ được hỏi."
+  ],
+  "vocab": [
+    {
+      "id": "nakhoditsya",
+      "ru": "нахо́диться",
+      "ipa": "nɐˈxodʲɪt͡sə",
+      "vi": ["nằm ở, ở (vị trí)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "нахожу́сь",
+        "pres2sg": "нахо́дишься",
+        "pres3pl": "нахо́дятся"
+      },
+      "note": "Dùng để nói toà nhà, thành phố nằm ở đâu: Где нахо́дится музе́й? Văn nói hằng ngày có thể chỉ cần Где музе́й?",
+      "examples": [
+        {
+          "ru": "Где нахо́дится вход?",
+          "vi": "Lối vào ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nad",
+      "ru": "над",
+      "ipa": "nat",
+      "vi": ["phía trên (không chạm)"],
+      "pos": "prep",
+      "note": "над + cách 5: над столо́м, над две́рью. Trước мной thành надо: надо мной.",
+      "examples": [
+        {
+          "ru": "Над столо́м виси́т ла́мпа.",
+          "vi": "Phía trên bàn treo một cái đèn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pod",
+      "ru": "под",
+      "ipa": "pot",
+      "vi": ["phía dưới"],
+      "pos": "prep",
+      "note": "под + cách 5 khi ở đâu: под столо́м. Hỏi đi đâu thì под + cách 4: под стол.",
+      "examples": [
+        {
+          "ru": "Ко́шка спит под столо́м.",
+          "vi": "Con mèo ngủ dưới gầm bàn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pered",
+      "ru": "пе́ред",
+      "ipa": "ˈpʲerʲɪt",
+      "vi": ["trước, phía trước"],
+      "pos": "prep",
+      "note": "пе́ред + cách 5: пе́ред до́мом (vị trí), пе́ред уро́ком (thời gian, ngay trước giờ học).",
+      "examples": [
+        {
+          "ru": "Пе́ред до́мом есть парк.",
+          "vi": "Trước nhà có một công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "za",
+      "ru": "за",
+      "ipa": "za",
+      "vi": ["phía sau, bên kia", "cảm ơn vì (за + cách 4)"],
+      "pos": "prep",
+      "note": "за + cách 5: за до́мом, за мосто́м. Trong Спаси́бо за…, за đi với cách 4.",
+      "examples": [
+        {
+          "ru": "Остано́вка за угло́м.",
+          "vi": "Bến xe ở ngay sau góc phố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mezhdu",
+      "ru": "ме́жду",
+      "ipa": "ˈmʲeʐdʊ",
+      "vi": ["giữa"],
+      "pos": "prep",
+      "note": "ме́жду + cách 5: ме́жду ба́нком и по́чтой.",
+      "examples": [
+        {
+          "ru": "Кафе́ ме́жду ба́нком и по́чтой.",
+          "vi": "Quán cà phê nằm giữa ngân hàng và bưu điện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "karta",
+      "ru": "ка́рта",
+      "ipa": "ˈkartə",
+      "vi": ["bản đồ", "thẻ (ngân hàng)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ка́рты",
+        "nomPl": "ка́рты"
+      },
+      "examples": [
+        {
+          "ru": "Покажи́те, пожа́луйста, на ка́рте.",
+          "vi": "Làm ơn chỉ cho tôi trên bản đồ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perekryostok",
+      "ru": "перекрёсток",
+      "ipa": "pʲɪrʲɪˈkrʲɵstək",
+      "vi": ["ngã tư"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "перекрёстка",
+        "nomPl": "перекрёстки"
+      },
+      "note": "ё luôn nhấn. Mất о khi biến đổi: перекрёстка.",
+      "examples": [
+        {
+          "ru": "На перекрёстке иди́те нале́во.",
+          "vi": "Đến ngã tư thì rẽ trái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svetofor",
+      "ru": "светофо́р",
+      "ipa": "svʲɪtɐˈfor",
+      "vi": ["đèn giao thông"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "светофо́ра",
+        "nomPl": "светофо́ры"
+      },
+      "examples": [
+        {
+          "ru": "Иди́те пря́мо до светофо́ра.",
+          "vi": "Đi thẳng đến chỗ đèn giao thông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bashnya",
+      "ru": "ба́шня",
+      "ipa": "ˈbaʂnʲə",
+      "vi": ["toà tháp"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ба́шни",
+        "nomPl": "ба́шни"
+      },
+      "examples": [
+        {
+          "ru": "Ви́дите ба́шню?",
+          "vi": "Chị có thấy toà tháp không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "fontan",
+      "ru": "фонта́н",
+      "ipa": "fɐnˈtan",
+      "vi": ["đài phun nước"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "фонта́на",
+        "nomPl": "фонта́ны"
+      },
+      "examples": [
+        {
+          "ru": "Пе́ред музе́ем большо́й фонта́н.",
+          "vi": "Trước bảo tàng có một đài phun nước lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "naberezhnaya",
+      "ru": "на́бережная",
+      "ipa": "ˈnabʲɪrʲɪʐnəjə",
+      "vi": ["đường ven sông, kè sông"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "на́бережной",
+        "nomPl": "на́бережные"
+      },
+      "note": "Biến đổi như tính từ giống cái: на на́бережной (cách 6), по на́бережной (cách 3).",
+      "examples": [
+        {
+          "ru": "Мы гуля́ем по на́бережной.",
+          "vi": "Chúng tôi đi dạo dọc bờ sông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "torgovyy",
+      "ru": "торго́вый",
+      "ipa": "tɐrˈɡovɨj",
+      "vi": ["thương mại"],
+      "pos": "adj",
+      "forms": {
+        "fem": "торго́вая",
+        "neut": "торго́вое",
+        "plural": "торго́вые"
+      },
+      "note": "торго́вый центр — trung tâm thương mại.",
+      "examples": [
+        {
+          "ru": "Ря́дом с метро́ торго́вый центр.",
+          "vi": "Cạnh ga tàu điện ngầm có trung tâm thương mại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vkhod",
+      "ru": "вход",
+      "ipa": "fxot",
+      "vi": ["lối vào"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вхо́да",
+        "nomPl": "вхо́ды"
+      },
+      "note": "в trước х đọc [ф], д cuối từ đọc [т]: [фхот].",
+      "examples": [
+        {
+          "ru": "Где вход в музе́й?",
+          "vi": "Lối vào bảo tàng ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vykhod",
+      "ru": "вы́ход",
+      "ipa": "ˈvɨxət",
+      "vi": ["lối ra"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вы́хода",
+        "nomPl": "вы́ходы"
+      },
+      "examples": [
+        {
+          "ru": "Вы́ход из метро́ спра́ва.",
+          "vi": "Lối ra khỏi ga tàu điện ngầm ở bên phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sosedniy",
+      "ru": "сосе́дний",
+      "ipa": "sɐˈsʲednʲɪj",
+      "vi": ["bên cạnh, kế bên"],
+      "pos": "adj",
+      "forms": {
+        "fem": "сосе́дняя",
+        "neut": "сосе́днее",
+        "plural": "сосе́дние"
+      },
+      "note": "Tính từ gốc mềm: на сосе́дней у́лице, в сосе́днем до́ме.",
+      "examples": [
+        {
+          "ru": "Апте́ка на сосе́дней у́лице.",
+          "vi": "Hiệu thuốc ở phố bên cạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "blizhayshiy",
+      "ru": "ближа́йший",
+      "ipa": "blʲɪˈʐajʂɨj",
+      "vi": ["gần nhất"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ближа́йшая",
+        "neut": "ближа́йшее",
+        "plural": "ближа́йшие"
+      },
+      "examples": [
+        {
+          "ru": "Где ближа́йшая остано́вка?",
+          "vi": "Bến xe gần nhất ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doroga",
+      "ru": "доро́га",
+      "ipa": "dɐˈroɡə",
+      "vi": ["con đường, đường đi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "доро́ги",
+        "nomPl": "доро́ги"
+      },
+      "note": "Tìm được đường: найти́ доро́гу. Hỏi đường: Вы не зна́ете доро́гу в центр?",
+      "examples": [
+        {
+          "ru": "Я не зна́ю доро́гу.",
+          "vi": "Tôi không biết đường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nayti",
+      "ru": "найти́",
+      "ipa": "nɐjˈtʲi",
+      "vi": ["tìm thấy"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "найду́",
+        "pres2sg": "найдёшь",
+        "pres3pl": "найду́т"
+      },
+      "note": "Cặp thể: иска́ть (tìm) — найти́ (tìm thấy). Quá khứ: нашёл, нашла́.",
+      "examples": [
+        {
+          "ru": "Я найду́ доро́гу.",
+          "vi": "Tôi sẽ tìm được đường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokazat",
+      "ru": "показа́ть",
+      "ipa": "pəkɐˈzatʲ",
+      "vi": ["chỉ, cho xem"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "покажу́",
+        "pres2sg": "пока́жешь",
+        "pres3pl": "пока́жут"
+      },
+      "note": "показа́ть кому́ что: Покажи́те мне доро́гу. з → ж khi chia, trọng âm dời: покажу́, пока́жешь.",
+      "examples": [
+        {
+          "ru": "Я покажу́ вам на ка́рте.",
+          "vi": "Tôi sẽ chỉ cho chị trên bản đồ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zabluditsya",
+      "ru": "заблуди́ться",
+      "ipa": "zəblʊˈdʲit͡sə",
+      "vi": ["bị lạc đường"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "заблужу́сь",
+        "pres2sg": "заблу́дишься",
+        "pres3pl": "заблу́дятся"
+      },
+      "note": "Thường dùng ở quá khứ: Я заблуди́лась.",
+      "examples": [
+        {
+          "ru": "Извини́те, я заблуди́лась.",
+          "vi": "Xin lỗi, tôi bị lạc đường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "naverkhu",
+      "ru": "наверху́",
+      "ipa": "nəvʲɪrˈxu",
+      "vi": ["ở trên"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Кафе́ наверху́, на тре́тьем этаже́.",
+          "vi": "Quán cà phê ở trên, tầng ba."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vnizu",
+      "ru": "внизу́",
+      "ipa": "vnʲɪˈzu",
+      "vi": ["ở dưới"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Вход внизу́, спра́ва.",
+          "vi": "Lối vào ở dưới, bên phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Lạc đường bên bờ sông",
+    "situation": "Lan muốn đến bảo tàng Pushkin nhưng bị lạc. Cô hỏi đường một người phụ nữ trên phố.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "woman",
+        "name": "Же́нщина",
+        "role": "người đi đường",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lan",
+        "ru": "Извини́те, вы не зна́ете, где нахо́дится музе́й Пу́шкина? Я заблуди́лась.",
+        "vi": "Xin lỗi chị, chị có biết bảo tàng Pushkin ở đâu không? Em bị lạc mất rồi."
+      },
+      {
+        "speaker": "woman",
+        "ru": "Музе́й? Он бли́зко. Ви́дите ба́шню?",
+        "vi": "Bảo tàng à? Gần thôi. Em có thấy toà tháp kia không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, ви́жу.",
+        "vi": "Dạ, em thấy."
+      },
+      {
+        "speaker": "woman",
+        "ru": "Иди́те пря́мо до перекрёстка, там светофо́р. Пото́м нале́во, по на́бережной.",
+        "vi": "Em cứ đi thẳng đến ngã tư, ở đó có đèn giao thông. Rồi rẽ trái, đi dọc bờ sông."
+      },
+      {
+        "speaker": "lan",
+        "ru": "По на́бережной… А музе́й нахо́дится на на́бережной?",
+        "vi": "Dọc bờ sông… Vậy bảo tàng nằm trên đường ven sông ạ?"
+      },
+      {
+        "speaker": "woman",
+        "ru": "Да, ме́жду ба́шней и мосто́м. Пе́ред музе́ем большо́й фонта́н.",
+        "vi": "Đúng rồi, giữa toà tháp và cây cầu. Trước bảo tàng có một đài phun nước lớn."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А где вход?",
+        "vi": "Thế lối vào ở đâu ạ?"
+      },
+      {
+        "speaker": "woman",
+        "ru": "Вход за фонта́ном, спра́ва. А ка́сса внизу́.",
+        "vi": "Lối vào ở phía sau đài phun nước, bên phải. Còn quầy vé ở tầng dưới."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! А где ближа́йшая остано́вка авто́буса? Обра́тно я пое́ду на авто́бусе.",
+        "vi": "Em cảm ơn! Còn bến xe buýt gần nhất ở đâu ạ? Lúc về em sẽ đi xe buýt."
+      },
+      {
+        "speaker": "woman",
+        "ru": "На сосе́дней у́лице, о́коло апте́ки. Дава́йте я покажу́ вам на ка́рте.",
+        "vi": "Ở phố bên cạnh, gần hiệu thuốc. Để chị chỉ cho em trên bản đồ."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо большо́е! Я найду́ доро́гу.",
+        "vi": "Em cảm ơn chị nhiều! Em sẽ tìm được đường ạ."
+      },
+      {
+        "speaker": "woman",
+        "ru": "Не́ за что. Уда́чи!",
+        "vi": "Không có gì. Chúc em may mắn!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Ở đâu: над, под, пе́ред, за, ме́жду + cách 5",
+      "id": "a2-04.g.ins-place",
+      "summary": "Năm giới từ chỉ vị trí đi với cách 5 khi trả lời câu hỏi где? (ở đâu).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Giới từ chỉ vị trí + cách 5",
+          "head": ["Giới từ", "Nghĩa", "Ví dụ"],
+          "rows": [
+            ["над", "phía trên (không chạm)", "над столо́м, над две́рью"],
+            ["под", "phía dưới", "под мосто́м, под крова́тью"],
+            ["пе́ред", "phía trước", "пе́ред музе́ем, пе́ред до́мом"],
+            ["за", "phía sau, bên kia", "за фонта́ном, за угло́м, за реко́й"],
+            ["ме́жду", "giữa (hai vật)", "ме́жду ба́нком и по́чтой"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ở đâu hay đi đâu?",
+          "text": "под и за: hỏi где? (ở đâu) → cách 5: Ко́шка под столо́м. Hỏi куда́? (đi đâu) → cách 4: Ко́шка идёт под стол."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "на hay над?",
+          "text": "на столе́ = trên mặt bàn (chạm, cách 6). над столо́м = phía trên bàn (không chạm, cách 5)."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đại từ",
+          "text": "надо мной, пе́редо мной, за мной, ме́жду на́ми."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Над две́рью виси́т ка́рта.",
+              "vi": "Phía trên cửa treo một tấm bản đồ."
+            },
+            {
+              "ru": "Остано́вка за угло́м.",
+              "vi": "Bến xe ở ngay sau góc phố."
+            },
+            {
+              "ru": "Метро́ ме́жду па́рком и торго́вым це́нтром.",
+              "vi": "Ga tàu điện ngầm nằm giữa công viên và trung tâm thương mại."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ cần thêm «trên, dưới, trước, sau»: «trước nhà». Tiếng Nga còn đổi đuôi danh từ sang cách 5: пе́ред до́мом.",
+        "«Trên» trong tiếng Việt có hai nghĩa: trên mặt (на + cách 6) và phía trên (над + cách 5). Hãy chọn đúng giới từ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Cách 6 đầy đủ: danh từ, tính từ, đại từ",
+      "id": "a2-04.g.prep-full",
+      "summary": "Cách 6 (где? о ком? о чём?) đi với в, на (ở đâu) và о (về ai, về cái gì). Ở A1 bạn đã gặp đuôi -е; bài này bổ sung các nhóm còn lại.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Danh từ ở cách 6",
+          "head": ["Nhóm", "Cách 1", "Cách 6", "Đuôi"],
+          "rows": [
+            ["phần lớn danh từ", "музе́й, ба́шня, окно́", "в музе́е, на ба́шне, на окне́", "-е"],
+            ["-ия, -ие", "Росси́я, ле́кция, зда́ние", "в Росси́и, на ле́кции, в зда́нии", "-ии"],
+            ["giống cái -ь", "пло́щадь, тетра́дь", "на пло́щади, в тетра́ди", "-и"],
+            [
+              "một số giống đực",
+              "мост, у́гол, лес, сад",
+              "на мосту́, в углу́, в лесу́, в саду́",
+              "-у́ (luôn nhấn)"
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Tính từ và đại từ sở hữu ở cách 6",
+          "head": ["", "Giống đực, trung", "Giống cái"],
+          "rows": [
+            ["tính từ cứng", "в но́вом до́ме", "на но́вой у́лице"],
+            ["tính từ mềm", "в сосе́днем до́ме", "на сосе́дней у́лице"],
+            ["мой, твой", "в моём, в твоём", "в мое́й, в твое́й"],
+            ["наш, ваш", "в на́шем, в ва́шем", "в на́шей, в ва́шей"],
+            ["э́тот", "в э́том", "в э́той"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đại từ nhân xưng với о",
+          "text": "обо мне, о тебе́, о нём, о ней, о нас, о вас, о них."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "о hay об?",
+          "text": "Trước nguyên âm а, о, у, э, и dùng об: об И́ре, об э́том. Trước phụ âm dùng о: о музе́е. Riêng обо мне."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "-у́ chỉ sau в, на",
+          "text": "в лесу́, на мосту́ (ở đâu), nhưng о ле́се, о мо́сте (về cái gì)."
+        }
+      ],
+      "compareVi": [
+        "«Ở trên cầu», «ở góc phòng»: tiếng Việt không đổi từ. Tiếng Nga có nhóm giống đực nhận đuôi -у́ có nhấn: на мосту́, в углу́.",
+        "«Nói về», «kể về» → о + cách 6: говори́ть о Росси́и, расска́зывать о го́роде. Từ «về» không đổi, nhưng danh từ sau о phải đổi đuôi."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu ИК-3 trong câu hỏi dài",
+    "id": "a2-04.pr.ik3-long",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu hỏi có / không (không có từ để hỏi) dùng ИК-3: giọng vọt lên cao ở âm nhấn của từ bạn đang hỏi, rồi hạ xuống ở các từ sau."
+      },
+      {
+        "kind": "p",
+        "text": "Trong câu dài, chỉ một từ được nâng giọng. Đổi từ được nâng giọng là đổi điều bạn muốn hỏi."
+      },
+      {
+        "kind": "table",
+        "caption": "Cùng một câu, hai cách hỏi",
+        "head": ["Câu (từ in hoa được nâng giọng)", "Bạn muốn biết"],
+        "rows": [
+          ["Музе́й нахо́дится за МОСТО́М?", "Có phải sau cầu không (hay chỗ khác)?"],
+          ["МУЗЕ́Й нахо́дится за мосто́м?", "Có phải bảo tàng ở sau cầu không (hay toà nhà khác)?"],
+          ["Вы не ЗНА́ЕТЕ, где вход?", "Câu hỏi lịch sự: nâng giọng ở зна́ете."]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng lên giọng ở cuối câu",
+        "text": "Người Việt hay nâng giọng ở từ cuối mọi câu hỏi. Tiếng Nga nâng ở từ được hỏi, và từ đó không phải lúc nào cũng đứng cuối."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Вы не зна́ете, где нахо́дится вход?",
+        "vi": "Chị có biết lối vào ở đâu không?"
+      },
+      {
+        "ru": "Апте́ка на сосе́дней у́лице?",
+        "vi": "Hiệu thuốc ở phố bên cạnh phải không?"
+      },
+      {
+        "ru": "Музе́й нахо́дится за мосто́м?",
+        "vi": "Bảo tàng ở bên kia cầu phải không?"
+      },
+      {
+        "ru": "Вы мо́жете показа́ть на ка́рте?",
+        "vi": "Chị có thể chỉ trên bản đồ không?"
+      }
+    ],
+    "exercises": ["a2-04.p10", "a2-04.p11", "a2-04.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-04.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "над",
+          "right": "phía trên"
+        },
+        {
+          "left": "под",
+          "right": "phía dưới"
+        },
+        {
+          "left": "пе́ред",
+          "right": "phía trước"
+        },
+        {
+          "left": "за",
+          "right": "phía sau"
+        },
+        {
+          "left": "ме́жду",
+          "right": "giữa"
+        },
+        {
+          "left": "ря́дом с",
+          "right": "bên cạnh"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "перекрёсток",
+          "right": "ngã tư"
+        },
+        {
+          "left": "светофо́р",
+          "right": "đèn giao thông"
+        },
+        {
+          "left": "ба́шня",
+          "right": "toà tháp"
+        },
+        {
+          "left": "фонта́н",
+          "right": "đài phun nước"
+        },
+        {
+          "left": "вход",
+          "right": "lối vào"
+        },
+        {
+          "left": "вы́ход",
+          "right": "lối ra"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.ins-place",
+      "difficulty": 1,
+      "prompt": "Пе́ред … большо́й фонта́н.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "музе́ем",
+          "correct": true,
+          "explain": "пе́ред + cách 5: музе́й → музе́ем."
+        },
+        {
+          "text": "музе́е",
+          "correct": false,
+          "explain": "музе́е là cách 6 (в музе́е)."
+        },
+        {
+          "text": "музе́я",
+          "correct": false,
+          "explain": "музе́я là cách 2."
+        },
+        {
+          "text": "музе́й",
+          "correct": false,
+          "explain": "музе́й là cách 1."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p04",
+      "type": "mcq",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.ins-place",
+      "difficulty": 1,
+      "prompt": "Ла́мпа виси́т … столо́м.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "над",
+          "correct": true,
+          "explain": "Đèn treo phía trên bàn, không chạm: над + cách 5."
+        },
+        {
+          "text": "на",
+          "correct": false,
+          "explain": "на столе́ = đặt trên mặt bàn, và на đi với cách 6, không đi với столо́м."
+        },
+        {
+          "text": "в",
+          "correct": false,
+          "explain": "в không đi với cách 5."
+        },
+        {
+          "text": "у",
+          "correct": false,
+          "explain": "у đi với cách 2: у стола́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.ins-place",
+      "difficulty": 2,
+      "prompt": "Кафе́ ме́жду ба́нком и …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "по́чтой",
+          "correct": true,
+          "explain": "ме́жду + cách 5 cho cả hai danh từ: ба́нком и по́чтой."
+        },
+        {
+          "text": "по́чта",
+          "correct": false,
+          "explain": "по́чта là cách 1; sau ме́жду cả hai danh từ đều ở cách 5."
+        },
+        {
+          "text": "по́чты",
+          "correct": false,
+          "explain": "по́чты là cách 2."
+        },
+        {
+          "text": "по́чте",
+          "correct": false,
+          "explain": "по́чте là cách 3 hoặc 6."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.ins-place",
+      "difficulty": 2,
+      "text": "Остано́вка за [[0]], а апте́ка под [[1]].",
+      "translation": "Bến xe ở sau góc phố, còn hiệu thuốc ở dưới gầm cầu.",
+      "gaps": [
+        {
+          "base": "у́гол",
+          "form": "cách 5",
+          "answers": ["угло́м"],
+          "traps": [
+            {
+              "answer": "у́голом",
+              "explain": "у́гол mất о khi biến đổi: угло́м."
+            }
+          ]
+        },
+        {
+          "base": "мост",
+          "form": "cách 5",
+          "answers": ["мосто́м"],
+          "traps": [
+            {
+              "answer": "мосту́",
+              "explain": "мосту́ là cách 6 (на мосту́); под + cách 5: мосто́м."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.prep-full",
+      "difficulty": 2,
+      "text": "Мы живём в [[0]] [[1]].",
+      "translation": "Chúng tôi sống ở toà nhà bên cạnh.",
+      "gaps": [
+        {
+          "base": "сосе́дний",
+          "form": "cách 6",
+          "answers": ["сосе́днем"],
+          "traps": [
+            {
+              "answer": "сосе́дном",
+              "explain": "Tính từ gốc mềm: -ем, không phải -ом."
+            }
+          ]
+        },
+        {
+          "base": "дом",
+          "form": "cách 6",
+          "answers": ["до́ме"],
+          "traps": [
+            {
+              "answer": "до́му",
+              "explain": "до́му là cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.prep-full",
+      "difficulty": 2,
+      "text": "Ле́том мы отдыха́ли [[0]], а пото́м жи́ли в [[1]].",
+      "translation": "Mùa hè chúng tôi nghỉ ở Nga, rồi sống ở toà nhà này.",
+      "gaps": [
+        {
+          "answers": ["в Росси́и"],
+          "options": ["в Росси́и", "на Росси́и", "в Росси́ю"],
+          "traps": [
+            {
+              "answer": "на Росси́и",
+              "explain": "Với tên nước dùng в: в Росси́и."
+            },
+            {
+              "answer": "в Росси́ю",
+              "explain": "в Росси́ю trả lời куда́? (đi đâu)."
+            }
+          ]
+        },
+        {
+          "answers": ["э́том зда́нии"],
+          "options": ["э́том зда́нии", "э́том зда́ние", "э́тот зда́нии"],
+          "traps": [
+            {
+              "answer": "э́том зда́ние",
+              "explain": "зда́ние tận cùng -ие: cách 6 là -ии."
+            },
+            {
+              "answer": "э́тот зда́нии",
+              "explain": "э́тот ở cách 6 là э́том."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p09",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.prep-full",
+      "difficulty": 2,
+      "prompt": "Ма́ша ча́сто расска́зывает …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "обо мне",
+          "correct": true,
+          "explain": "о + cách 6 của я: обо мне."
+        },
+        {
+          "text": "о меня́",
+          "correct": false,
+          "explain": "меня́ là cách 2 hoặc 4."
+        },
+        {
+          "text": "об мне",
+          "correct": false,
+          "explain": "Với мне dùng обо: обо мне."
+        },
+        {
+          "text": "о мной",
+          "correct": false,
+          "explain": "мной là cách 5."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p10",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Bạn muốn hỏi bảo tàng có ở BÊN KIA CẦU không (chứ không phải chỗ khác). Câu «Музе́й нахо́дится за мосто́м?» nâng giọng ở từ nào?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "мосто́м",
+          "correct": true,
+          "explain": "Điều bạn hỏi là vị trí «за мосто́м»: nâng giọng ở âm nhấn của мосто́м."
+        },
+        {
+          "text": "музе́й",
+          "correct": false,
+          "explain": "Nâng ở музе́й nghĩa là hỏi «có phải bảo tàng không, hay toà nhà khác»."
+        },
+        {
+          "text": "нахо́дится",
+          "correct": false,
+          "explain": "Bạn không hỏi về việc «nằm ở»; nâng giọng ở từ chỉ vị trí."
+        },
+        {
+          "text": "Nâng đều ở mọi từ",
+          "correct": false,
+          "explain": "ИК-3 chỉ nâng giọng ở một từ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Вы не зна́ете, где нахо́дится вход?"
+      },
+      "prompt": "Người nói muốn gì?",
+      "options": [
+        {
+          "text": "Lịch sự hỏi lối vào ở đâu",
+          "correct": true,
+          "explain": "Вы не зна́ете… là cách hỏi lịch sự; вход = lối vào."
+        },
+        {
+          "text": "Hỏi lối ra ở đâu",
+          "correct": false,
+          "explain": "Lối ra là вы́ход."
+        },
+        {
+          "text": "Nói rằng mình không biết lối vào",
+          "correct": false,
+          "explain": "Đây là câu hỏi, giọng nâng lên ở зна́ете."
+        },
+        {
+          "text": "Hỏi giờ mở cửa",
+          "correct": false,
+          "explain": "Không có từ chỉ thời gian trong câu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "на́бережная nhấn âm đầu; перекрёсток nhấn ở ё.",
+      "words": ["нахо́дится", "перекрёсток", "светофо́р", "на́бережная", "ближа́йший", "наверху́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Trước nhà có một công viên.",
+      "answers": ["Пе́ред до́мом есть парк.", "Пе́ред до́мом парк."],
+      "traps": [
+        {
+          "answer": "Пе́ред дом есть парк.",
+          "explain": "пе́ред + cách 5: до́мом."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hiệu thuốc ở phố bên cạnh.",
+      "answers": ["Апте́ка на сосе́дней у́лице.", "Апте́ка нахо́дится на сосе́дней у́лице."],
+      "traps": [
+        {
+          "answer": "Апте́ка на сосе́днюю у́лицу.",
+          "explain": "Ở đâu: на + cách 6 — на сосе́дней у́лице."
+        },
+        {
+          "answer": "Апте́ка в сосе́дней у́лице.",
+          "explain": "Với у́лица dùng на: на у́лице."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Xin lỗi, tôi bị lạc đường.",
+      "answers": [
+        "Извини́те, я заблуди́лась.",
+        "Извини́те, я заблуди́лся.",
+        "Извини́, я заблуди́лась.",
+        "Извини́, я заблуди́лся."
+      ],
+      "traps": [
+        {
+          "answer": "Извини́те, я заблуди́ться.",
+          "explain": "Cần động từ ở quá khứ: заблуди́лась (nữ), заблуди́лся (nam)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Ở đâu: под + cách 5 — под столо́м.",
+      "sentence": "Ко́шка спит под стол.",
+      "errorIndex": 3,
+      "corrections": ["столо́м"],
+      "translation": "Con mèo ngủ dưới gầm bàn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "лес thuộc nhóm nhận -у́ sau в: в лесу́.",
+      "sentence": "Мы гуля́ли в ле́се.",
+      "errorIndex": 3,
+      "corrections": ["лесу́"],
+      "translation": "Chúng tôi đi dạo trong rừng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Trước nguyên âm э dùng об: об э́том.",
+      "sentence": "Я чита́ла о э́том музе́е.",
+      "errorIndex": 2,
+      "corrections": ["об"],
+      "translation": "Tôi đã đọc về bảo tàng này.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Вход в музе́й за фонта́ном.",
+      "alternatives": ["За фонта́ном вход в музе́й."],
+      "translation": "Lối vào bảo tàng ở phía sau đài phun nước.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Где нахо́дится ближа́йшая апте́ка?",
+      "translation": "Hiệu thuốc gần nhất ở đâu?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "На́ша у́лица не о́чень больша́я. Мой дом нахо́дится ме́жду апте́кой и по́чтой. Пе́ред до́мом ма́ленький парк, а за до́мом — остано́вка авто́буса. Ближа́йшее метро́ на сосе́дней у́лице, о́коло торго́вого це́нтра.",
+      "translation": "Phố của tôi không lớn lắm. Nhà tôi nằm giữa hiệu thuốc và bưu điện. Trước nhà có một công viên nhỏ, còn sau nhà là bến xe buýt. Ga tàu điện ngầm gần nhất ở phố bên cạnh, gần trung tâm thương mại.",
+      "statements": [
+        {
+          "text": "Bến xe buýt ở sau nhà.",
+          "answer": "true",
+          "explain": "за до́мом — остано́вка авто́буса."
+        },
+        {
+          "text": "Ga tàu điện ngầm ở ngay trước nhà.",
+          "answer": "false",
+          "explain": "Trước nhà là công viên; ga tàu ở phố bên cạnh."
+        },
+        {
+          "text": "Trong công viên có đài phun nước.",
+          "answer": "ni",
+          "explain": "Văn bản chỉ nói công viên nhỏ, không nói có đài phun nước."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Извини́те, где здесь апте́ка?",
+        "Иди́те пря́мо до светофо́ра.",
+        "А пото́м?",
+        "Пото́м напра́во. Апте́ка за угло́м."
+      ],
+      "translation": [
+        "Xin lỗi, ở đây hiệu thuốc ở đâu ạ?",
+        "Chị cứ đi thẳng đến đèn giao thông.",
+        "Rồi sao nữa ạ?",
+        "Rồi rẽ phải. Hiệu thuốc ở ngay sau góc phố."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.prep-full",
+      "difficulty": 3,
+      "prompt": "Chúng tôi sống trên tầng ba, trong căn hộ của chúng tôi có một cái bàn lớn ở góc phòng.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мы живём на тре́тьем этаже́, в на́шей кварти́ре в углу́ большо́й стол.",
+          "correct": true,
+          "explain": "на тре́тьем этаже́, в на́шей кварти́ре, в углу́ — đều là cách 6."
+        },
+        {
+          "text": "Мы живём на тре́тьем этаже́, в на́шей кварти́ре в у́гле большо́й стол.",
+          "correct": false,
+          "explain": "у́гол thuộc nhóm -у́: в углу́."
+        },
+        {
+          "text": "Мы живём на тре́тий эта́ж, в на́шей кварти́ре в углу́ большо́й стол.",
+          "correct": false,
+          "explain": "Ở đâu cần cách 6: на тре́тьем этаже́."
+        },
+        {
+          "text": "Мы живём на тре́тьем этаже́, в на́ша кварти́ра в углу́ большо́й стол.",
+          "correct": false,
+          "explain": "в + cách 6: в на́шей кварти́ре."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.prep-full",
+      "difficulty": 3,
+      "text": "Ве́чером мы до́лго говори́ли о [[0]] и о [[1]] [[2]].",
+      "translation": "Tối hôm đó chúng tôi nói chuyện rất lâu về Nga và về thành phố của chúng tôi.",
+      "gaps": [
+        {
+          "base": "Росси́я",
+          "form": "cách 6",
+          "answers": ["Росси́и"],
+          "traps": [
+            {
+              "answer": "Росси́е",
+              "explain": "Danh từ -ия: cách 6 là -ии."
+            }
+          ]
+        },
+        {
+          "base": "наш",
+          "form": "cách 6",
+          "answers": ["на́шем"],
+          "traps": [
+            {
+              "answer": "на́шим",
+              "explain": "на́шим là cách 5."
+            }
+          ]
+        },
+        {
+          "base": "го́род",
+          "form": "cách 6",
+          "answers": ["го́роде"],
+          "traps": [
+            {
+              "answer": "го́рода",
+              "explain": "го́рода là cách 2."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-04.p25",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-04.g.prep-full",
+      "difficulty": 2,
+      "text": "Мы стоя́ли [[0]] и смотре́ли на ба́шню. Кафе́ бы́ло [[1]], на второ́м этаже́.",
+      "translation": "Chúng tôi đứng trên cầu và ngắm toà tháp. Quán cà phê ở trên, tầng hai.",
+      "gaps": [
+        {
+          "answers": ["на мосту́"],
+          "options": ["на мосту́", "на мо́сте", "над мосто́м"],
+          "traps": [
+            {
+              "answer": "на мо́сте",
+              "explain": "мост thuộc nhóm -у́: на мосту́."
+            },
+            {
+              "answer": "над мосто́м",
+              "explain": "над мосто́м = phía trên cây cầu (không chạm), ví dụ máy bay bay qua."
+            }
+          ]
+        },
+        {
+          "answers": ["наверху́"],
+          "options": ["наверху́", "внизу́", "над"],
+          "traps": [
+            {
+              "answer": "внизу́",
+              "explain": "Tầng hai là ở trên: наверху́."
+            },
+            {
+              "answer": "над",
+              "explain": "над cần danh từ ở cách 5 đi kèm."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: hẹn gặp ở đâu?",
+    "intro": "Minh để lại tin nhắn thoại cho Ira, hẹn gặp ở một quán cà phê.",
+    "audio": [
+      {
+        "ru": "Приве́т, И́ра! Э́то Минь. Я сего́дня в це́нтре, о́коло ба́шни. Дава́й встре́тимся в кафе́ на на́бережной. Оно́ нахо́дится пе́ред торго́вым це́нтром, ме́жду мосто́м и фонта́ном. Вход с у́лицы, а кафе́ наверху́, на второ́м этаже́. Я бу́ду там в три часа́.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Chào Ira! Minh đây. Hôm nay mình ở trung tâm, gần toà tháp. Mình gặp nhau ở quán cà phê bên bờ sông nhé. Quán nằm trước trung tâm thương mại, giữa cây cầu và đài phun nước. Lối vào từ phía đường phố, còn quán ở trên, tầng hai. Mình sẽ ở đó lúc ba giờ.",
+    "exercises": [
+      {
+        "id": "a2-04.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Приве́т, И́ра! Э́то Минь. Я сего́дня в це́нтре, о́коло ба́шни. Дава́й встре́тимся в кафе́ на на́бережной. Оно́ нахо́дится пе́ред торго́вым це́нтром, ме́жду мосто́м и фонта́ном. Вход с у́лицы, а кафе́ наверху́, на второ́м этаже́. Я бу́ду там в три часа́.",
+          "voice": "kseniya"
+        },
+        "prompt": "Quán cà phê nằm ở đâu?",
+        "options": [
+          {
+            "text": "Giữa cây cầu và đài phun nước",
+            "correct": true,
+            "explain": "ме́жду мосто́м и фонта́ном."
+          },
+          {
+            "text": "Phía sau trung tâm thương mại",
+            "correct": false,
+            "explain": "Quán ở trước trung tâm thương mại: пе́ред торго́вым це́нтром."
+          },
+          {
+            "text": "Bên trong toà tháp",
+            "correct": false,
+            "explain": "Minh chỉ đang ở gần toà tháp: о́коло ба́шни."
+          },
+          {
+            "text": "Dưới gầm cầu",
+            "correct": false,
+            "explain": "Không có под мосто́м trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т, И́ра! Э́то Минь. Я сего́дня в це́нтре, о́коло ба́шни. Дава́й встре́тимся в кафе́ на на́бережной. Оно́ нахо́дится пе́ред торго́вым це́нтром, ме́жду мосто́м и фонта́ном. Вход с у́лицы, а кафе́ наверху́, на второ́м этаже́. Я бу́ду там в три часа́.",
+          "voice": "kseniya"
+        },
+        "prompt": "Quán cà phê ở tầng mấy?",
+        "options": [
+          {
+            "text": "Tầng hai",
+            "correct": true,
+            "explain": "наверху́, на второ́м этаже́."
+          },
+          {
+            "text": "Tầng một",
+            "correct": false,
+            "explain": "Quán ở trên: наверху́."
+          },
+          {
+            "text": "Tầng ba",
+            "correct": false,
+            "explain": "Số ba là giờ hẹn: в три часа́."
+          },
+          {
+            "text": "Tầng hầm",
+            "correct": false,
+            "explain": "Tầng dưới là внизу́; quán ở наверху́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "за + cách 5: фонта́ном.",
+        "audio": {
+          "ru": "Вход за фонта́ном."
+        },
+        "answers": ["Вход за фонта́ном."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: hỏi và chỉ đường",
+    "intro": "Nghe mẫu rồi đọc theo, nâng giọng (ИК-3) ở đúng một từ trong câu hỏi.",
+    "lines": [
+      {
+        "ru": "Извини́те, вы не зна́ете, где нахо́дится музе́й?",
+        "vi": "Xin lỗi, chị có biết bảo tàng ở đâu không?"
+      },
+      {
+        "ru": "Иди́те пря́мо до перекрёстка.",
+        "vi": "Chị cứ đi thẳng đến ngã tư."
+      },
+      {
+        "ru": "Музе́й ме́жду ба́шней и мосто́м.",
+        "vi": "Bảo tàng nằm giữa toà tháp và cây cầu."
+      },
+      {
+        "ru": "Вход за фонта́ном, спра́ва.",
+        "vi": "Lối vào ở sau đài phun nước, bên phải."
+      },
+      {
+        "ru": "Я покажу́ вам на ка́рте.",
+        "vi": "Tôi sẽ chỉ cho chị trên bản đồ."
+      }
+    ],
+    "tasks": [
+      "Tả đường từ nhà bạn đến trường hoặc chỗ làm, 5–6 câu, dùng ít nhất ba giới từ: пе́ред, за, ме́жду, над, под.",
+      "Làm việc theo cặp: một người hỏi đường đến apteka, bưu điện, ga tàu; người kia chỉ đường theo một bản đồ tự vẽ.",
+      "Ghi âm «Музе́й нахо́дится за мосто́м?» hai lần, nâng giọng ở hai từ khác nhau; nghe lại xem có rõ không."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tả khu phố của bạn",
+    "exercises": [
+      {
+        "id": "a2-04.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu tả khu phố hoặc con đường nơi bạn sống: nhà bạn ở đâu, trước và sau nhà có gì, cửa hàng, bến xe gần nhất ở đâu.",
+        "sample": "Я живу́ в общежи́тии на у́лице Пу́шкина. Общежи́тие нахо́дится ме́жду апте́кой и по́чтой. Пе́ред общежи́тием ма́ленький парк с фонта́ном. За общежи́тием стадио́н. Ближа́йшая остано́вка авто́буса на сосе́дней у́лице, а метро́ о́коло торго́вого це́нтра. Мне нра́вится мой райо́н.",
+        "sampleTranslation": "Tôi sống ở ký túc xá trên phố Pushkin. Ký túc xá nằm giữa hiệu thuốc và bưu điện. Trước ký túc xá có một công viên nhỏ với đài phun nước. Sau ký túc xá là sân vận động. Bến xe buýt gần nhất ở phố bên cạnh, còn ga tàu điện ngầm ở gần trung tâm thương mại. Tôi thích khu phố của mình.",
+        "criteria": [
+          "Ít nhất ba giới từ + cách 5: пе́ред, за, ме́жду, над, под.",
+          "Ở đâu: в / на + cách 6 có tính từ (на сосе́дней у́лице).",
+          "Dùng нахо́дится ít nhất một lần.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 35,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Quán cà phê nằm giữa ngân hàng và bưu điện.",
+        "answers": ["Кафе́ нахо́дится ме́жду ба́нком и по́чтой.", "Кафе́ ме́жду ба́нком и по́чтой."],
+        "traps": [
+          {
+            "answer": "Кафе́ нахо́дится ме́жду банк и по́чта.",
+            "explain": "ме́жду + cách 5: ба́нком и по́чтой."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: hỏi đường ở thành phố Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Người Nga thường sẵn lòng chỉ đường. Hãy mở đầu bằng «Извини́те, вы не зна́ете…?» — cách hỏi lịch sự, có phủ định не."
+      },
+      {
+        "kind": "p",
+        "text": "Địa chỉ ở Nga ghi theo thứ tự: thành phố, phố, số nhà, số căn hộ. Một toà nhà lớn có nhiều cửa vào (подъе́зд), mỗi cửa dẫn đến một nhóm căn hộ, nên hãy hỏi số подъе́зд."
+      },
+      {
+        "kind": "p",
+        "text": "Nhiều thành phố Nga nằm bên sông, và на́бережная là nơi đi dạo yêu thích. Ở Saint Petersburg, mùa hè các cây cầu lớn được nâng lên vào ban đêm cho tàu đi qua: đừng ở lại bên kia sông quá khuya."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Phố mang tên người",
+        "text": "Ở Việt Nam, phố thường mang tên danh nhân: phố Trần Hưng Đạo. Ở Nga cũng vậy, nhưng tên đặt ở cách 2: у́лица Пу́шкина — phố «của Pushkin»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["vị trí + cách 5", "над, под, пе́ред, за, ме́жду", "пе́ред музе́ем, ме́жду ба́нком и по́чтой"],
+        ["cách 6 danh từ", "-е, -ии, -и, -у́", "в музе́е, в Росси́и, на пло́щади, на мосту́"],
+        ["cách 6 tính từ", "-ом / -ем, -ой / -ей", "в но́вом, на сосе́дней"],
+        ["о + cách 6", "о / об / обо", "о музе́е, об э́том, обо мне"],
+        ["hỏi đường", "Вы не зна́ете, где…? Где нахо́дится…?", "Где нахо́дится вход?"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-04.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Парк нахо́дится пе́ред …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "до́мом",
+            "correct": true,
+            "explain": "пе́ред + cách 5."
+          },
+          {
+            "text": "до́ме",
+            "correct": false,
+            "explain": "Cách 6."
+          },
+          {
+            "text": "до́ма",
+            "correct": false,
+            "explain": "Cách 2."
+          },
+          {
+            "text": "дом",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t02",
+        "type": "mcq",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Ко́шка спит … крова́тью.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "под",
+            "correct": true,
+            "explain": "под + cách 5: dưới gầm giường."
+          },
+          {
+            "text": "на",
+            "correct": false,
+            "explain": "на đi với cách 6: на крова́ти."
+          },
+          {
+            "text": "в",
+            "correct": false,
+            "explain": "в không đi với cách 5."
+          },
+          {
+            "text": "у",
+            "correct": false,
+            "explain": "у đi với cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Мы живём в …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Росси́и",
+            "correct": true,
+            "explain": "-ия → -ии ở cách 6."
+          },
+          {
+            "text": "Росси́ей",
+            "correct": false,
+            "explain": "Cách 5."
+          },
+          {
+            "text": "Росси́ю",
+            "correct": false,
+            "explain": "Cách 4 (đi đâu)."
+          },
+          {
+            "text": "Росси́я",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Апте́ка на … у́лице.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "сосе́дней",
+            "correct": true,
+            "explain": "Tính từ gốc mềm, giống cái, cách 6."
+          },
+          {
+            "text": "сосе́днем",
+            "correct": false,
+            "explain": "Đuôi giống đực, trung; у́лица giống cái: сосе́дней."
+          },
+          {
+            "text": "сосе́днюю",
+            "correct": false,
+            "explain": "Cách 4."
+          },
+          {
+            "text": "сосе́дняя",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "перекрёсток",
+            "right": "ngã tư"
+          },
+          {
+            "left": "вход",
+            "right": "lối vào"
+          },
+          {
+            "left": "заблуди́ться",
+            "right": "bị lạc"
+          },
+          {
+            "left": "найти́",
+            "right": "tìm thấy"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Остано́вка за угло́м."
+        },
+        "prompt": "Bến xe ở đâu?",
+        "options": [
+          {
+            "text": "Sau góc phố",
+            "correct": true,
+            "explain": "за угло́м."
+          },
+          {
+            "text": "Trước góc phố",
+            "correct": false,
+            "explain": "Trước là пе́ред."
+          },
+          {
+            "text": "Giữa hai góc phố",
+            "correct": false,
+            "explain": "Giữa là ме́жду."
+          },
+          {
+            "text": "Trên cầu",
+            "correct": false,
+            "explain": "Trên cầu là на мосту́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Lối vào ở phía sau đài phun nước.",
+        "answers": ["Вход за фонта́ном.", "Вход нахо́дится за фонта́ном."],
+        "traps": [
+          {
+            "answer": "Вход за фонта́н.",
+            "explain": "Ở đâu: за + cách 5 — фонта́ном."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["на́бережная", "перекрёсток", "ближа́йший"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "мост thuộc nhóm -у́: на мосту́.",
+        "sentence": "Мы гуля́ли на мо́сте.",
+        "errorIndex": 3,
+        "corrections": ["мосту́"],
+        "translation": "Chúng tôi đi dạo trên cầu.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-04.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Кафе́ ме́жду [[0]] и по́чтой.",
+        "translation": "Quán cà phê nằm giữa ngân hàng và bưu điện.",
+        "gaps": [
+          {
+            "base": "банк",
+            "form": "cách 5",
+            "answers": ["ба́нком"],
+            "traps": [
+              {
+                "answer": "ба́нка",
+                "explain": "ме́жду + cách 5: ба́нком."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
