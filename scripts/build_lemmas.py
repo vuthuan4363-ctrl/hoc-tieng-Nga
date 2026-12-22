@@ -42,13 +42,21 @@ FORM_GRAMMEMES = {
     "neut": ({"neut", "sing", "nomn"}, "ADJF"),
     "plural": ({"plur", "nomn"}, "ADJF"),
 }
+# Từ gốc cổ mà OpenCorpora dùng làm dạng từ điển, khác dạng hiện đại ghi trong nội dung.
+LEMMA_ALIASES = {"счастие": "счастье"}
+
+
+def norm_lemma(s: str) -> str:
+    return LEMMA_ALIASES.get(s, s)
+
+
 PERSON_FORMS = {"pres1sg": {"1per", "sing"}, "pres2sg": {"2per", "sing"}, "pres3pl": {"3per", "plur"}}
 
 
 def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None):
     want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
     parses = morph.parse(lemma)
-    cands = [p for p in parses if p.normal_form == lemma]
+    cands = [p for p in parses if norm_lemma(p.normal_form) == lemma]
     if not cands and pos == "noun" and gender == "pl":
         # Mục từ ghi ở số nhiều (де́ньги, о́вощи, выходны́е): pymorphy3 coi là số nhiều của деньга́, о́вощ,
         # выходно́й. Lấy đúng dạng số nhiều cách 1 đó; inflect() vẫn cho các cách số nhiều.
@@ -71,11 +79,12 @@ def main() -> int:
             if p.score < 0.0001 and lst:
                 continue
             tags = sorted(str(p.tag).replace(" ", ",").split(","))
-            sig = (p.normal_form, tuple(tags))
+            sig = (norm_lemma(p.normal_form), tuple(tags))
             if sig in seen:
                 continue
             seen.add(sig)
-            lst.append({"lemma": p.normal_form.replace("ё", "е"), "lemmaYo": p.normal_form, "tags": tags, "score": round(p.score, 4)})
+            nf = norm_lemma(p.normal_form)
+            lst.append({"lemma": nf.replace("ё", "е"), "lemmaYo": nf, "tags": tags, "score": round(p.score, 4)})
         tokens[t] = lst
         words = {p.word for p in parses}
         if words and all("ё" in w for w in words) and "ё" not in t:
