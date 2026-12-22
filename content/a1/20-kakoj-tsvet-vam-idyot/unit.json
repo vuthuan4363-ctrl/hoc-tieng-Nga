@@ -1,0 +1,1830 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-20",
+  "level": "a1",
+  "order": 20,
+  "titleRu": "Како́й цвет вам идёт?",
+  "titleVi": "Màu nào hợp với bạn? · quần áo, màu sắc, cách 4 của tính từ",
+  "minutes": 55,
+  "topics": ["quần áo", "màu sắc", "mua sắm", "thời trang"],
+  "goals": [
+    "Gọi tên quần áo và màu sắc thường gặp.",
+    "Nói muốn mua, lấy, mặc cái gì với tính từ đúng cách 4: бе́лую руба́шку, се́рый сви́тер.",
+    "Nói mình thường mặc gì: ношу́, но́сишь.",
+    "Khen, nhận xét: Вам идёт э́тот цвет.",
+    "Hỏi cỡ, xin mặc thử trong cửa hàng."
+  ],
+  "vocab": [
+    {
+      "id": "odezhda",
+      "ru": "оде́жда",
+      "ipa": "ɐˈdʲeʐdə",
+      "vi": ["quần áo"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "оде́жды"
+      },
+      "note": "Chỉ dùng ở số ít: Э́то моя́ оде́жда.",
+      "examples": [
+        {
+          "ru": "В э́том магази́не о́чень мо́дная оде́жда.",
+          "vi": "Cửa hàng này có quần áo rất hợp thời."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tsvet",
+      "ru": "цвет",
+      "ipa": "t͡svʲet",
+      "vi": ["màu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "цве́та",
+        "nomPl": "цвета́"
+      },
+      "note": "Trọng âm dời ở số nhiều: цвета́.",
+      "examples": [
+        {
+          "ru": "Како́й твой люби́мый цвет?",
+          "vi": "Màu cậu thích nhất là màu gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "belyj",
+      "ru": "бе́лый",
+      "ipa": "ˈbʲelɨj",
+      "vi": ["trắng"],
+      "pos": "adj",
+      "forms": {
+        "fem": "бе́лая",
+        "neut": "бе́лое",
+        "plural": "бе́лые"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ бе́лая руба́шка.",
+          "vi": "Tôi có cái áo sơ mi trắng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sinij",
+      "ru": "си́ний",
+      "ipa": "ˈsʲinʲɪj",
+      "vi": ["xanh lam đậm"],
+      "pos": "adj",
+      "forms": {
+        "fem": "си́няя",
+        "neut": "си́нее",
+        "plural": "си́ние"
+      },
+      "note": "Tính từ mềm: си́няя, си́нее, си́ние. Tiếng Nga tách hai màu: си́ний (xanh lam đậm) và голубо́й (xanh da trời nhạt).",
+      "examples": [
+        {
+          "ru": "Мне нра́вится си́нее пла́тье.",
+          "vi": "Tôi thích cái váy xanh lam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhyoltyj",
+      "ru": "жёлтый",
+      "ipa": "ˈʐoltɨj",
+      "vi": ["vàng"],
+      "pos": "adj",
+      "forms": {
+        "fem": "жёлтая",
+        "neut": "жёлтое",
+        "plural": "жёлтые"
+      },
+      "examples": [
+        {
+          "ru": "У неё жёлтая ку́ртка.",
+          "vi": "Cô ấy có cái áo khoác màu vàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "seryj",
+      "ru": "се́рый",
+      "ipa": "ˈsʲerɨj",
+      "vi": ["xám"],
+      "pos": "adj",
+      "forms": {
+        "fem": "се́рая",
+        "neut": "се́рое",
+        "plural": "се́рые"
+      },
+      "examples": [
+        {
+          "ru": "Сего́дня се́рое не́бо.",
+          "vi": "Hôm nay trời xám."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plate",
+      "ru": "пла́тье",
+      "ipa": "ˈplatʲjə",
+      "vi": ["váy liền"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "пла́тья",
+        "nomPl": "пла́тья"
+      },
+      "note": "ь phân cách: [tʲj].",
+      "examples": [
+        {
+          "ru": "Э́то пла́тье о́чень краси́вое.",
+          "vi": "Cái váy này rất đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rubashka",
+      "ru": "руба́шка",
+      "ipa": "rʊˈbaʂkə",
+      "vi": ["áo sơ mi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "руба́шки",
+        "nomPl": "руба́шки"
+      },
+      "examples": [
+        {
+          "ru": "Он но́сит бе́лую руба́шку.",
+          "vi": "Anh ấy mặc áo sơ mi trắng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bryuki",
+      "ru": "брю́ки",
+      "ipa": "ˈbrʲʊkʲɪ",
+      "vi": ["quần dài"],
+      "pos": "noun",
+      "gender": "pl",
+      "note": "Chỉ có số nhiều: э́ти брю́ки, мои́ брю́ки.",
+      "examples": [
+        {
+          "ru": "Э́ти брю́ки мне нра́вятся.",
+          "vi": "Tôi thích cái quần này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dzhinsy",
+      "ru": "джи́нсы",
+      "ipa": "ˈd͡ʐɨnsɨ",
+      "vi": ["quần bò"],
+      "pos": "noun",
+      "gender": "pl",
+      "note": "Chỉ có số nhiều, như брю́ки.",
+      "examples": [
+        {
+          "ru": "Я ча́сто ношу́ джи́нсы.",
+          "vi": "Tôi hay mặc quần bò."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sviter",
+      "ru": "сви́тер",
+      "ipa": "ˈsvʲitɨr",
+      "vi": ["áo len"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сви́тера",
+        "nomPl": "сви́теры"
+      },
+      "examples": [
+        {
+          "ru": "Зимо́й я ношу́ тёплый сви́тер.",
+          "vi": "Mùa đông tôi mặc áo len ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "palto",
+      "ru": "пальто́",
+      "ipa": "pɐlʲˈto",
+      "vi": ["áo khoác dài (măng tô)"],
+      "pos": "noun",
+      "gender": "n",
+      "note": "Không biến đổi: пальто́ ở mọi cách, mọi số.",
+      "examples": [
+        {
+          "ru": "Мне ну́жно тёплое пальто́.",
+          "vi": "Tôi cần một cái áo khoác ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kostyum",
+      "ru": "костю́м",
+      "ipa": "kɐˈstʲʉm",
+      "vi": ["bộ com-lê"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "костю́ма",
+        "nomPl": "костю́мы"
+      },
+      "examples": [
+        {
+          "ru": "Па́па купи́л чёрный костю́м.",
+          "vi": "Bố đã mua bộ com-lê đen."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sapog",
+      "ru": "сапо́г",
+      "ipa": "sɐˈpok",
+      "vi": ["chiếc giày ủng; сапоги́ = đôi ủng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сапога́",
+        "nomPl": "сапоги́"
+      },
+      "note": "Hay dùng ở số nhiều: сапоги́. Cuối từ г đọc [k].",
+      "examples": [
+        {
+          "ru": "У меня́ но́вые сапоги́.",
+          "vi": "Tôi có đôi ủng mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razmer",
+      "ru": "разме́р",
+      "ipa": "rɐzˈmʲer",
+      "vi": ["cỡ (quần áo, giày)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "разме́ра",
+        "nomPl": "разме́ры"
+      },
+      "examples": [
+        {
+          "ru": "Како́й у вас разме́р?",
+          "vi": "Anh/chị mặc cỡ bao nhiêu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nosit",
+      "ru": "носи́ть",
+      "ipa": "nɐˈsʲitʲ",
+      "vi": ["mặc (thường xuyên), mang"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ношу́",
+        "pres2sg": "но́сишь",
+        "pres3pl": "но́сят"
+      },
+      "note": "Nhóm 2, с → ш ở ngôi я: ношу́, но́сишь. Trọng âm dời: ношу́ nhưng но́сишь.",
+      "examples": [
+        {
+          "ru": "Что ты обы́чно но́сишь?",
+          "vi": "Cậu thường mặc gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "brat-take",
+      "ru": "брать",
+      "ipa": "bratʲ",
+      "vi": ["lấy; mua (khi chọn hàng)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "беру́",
+        "pres2sg": "берёшь",
+        "pres3pl": "беру́т"
+      },
+      "note": "Trong cửa hàng, «Я беру́ …» = tôi lấy (mua) cái này.",
+      "examples": [
+        {
+          "ru": "Я беру́ э́ту ку́ртку.",
+          "vi": "Tôi lấy cái áo khoác này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nadet",
+      "ru": "наде́ть",
+      "ipa": "nɐˈdʲetʲ",
+      "vi": ["mặc vào (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "наде́ну",
+        "pres2sg": "наде́нешь",
+        "pres3pl": "наде́нут"
+      },
+      "note": "Thể hoàn thành: mặc vào một lần cụ thể. Mặc thường xuyên: носи́ть.",
+      "examples": [
+        {
+          "ru": "Что ты наде́нешь в теа́тр?",
+          "vi": "Cậu sẽ mặc gì đi nhà hát?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "primerit",
+      "ru": "приме́рить",
+      "ipa": "prʲɪˈmʲerʲɪtʲ",
+      "vi": ["mặc thử"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "приме́рю",
+        "pres2sg": "приме́ришь",
+        "pres3pl": "приме́рят"
+      },
+      "examples": [
+        {
+          "ru": "Мо́жно приме́рить?",
+          "vi": "Tôi mặc thử được không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dlinnyj",
+      "ru": "дли́нный",
+      "ipa": "ˈdlʲinːɨj",
+      "vi": ["dài"],
+      "pos": "adj",
+      "forms": {
+        "fem": "дли́нная",
+        "neut": "дли́нное",
+        "plural": "дли́нные"
+      },
+      "examples": [
+        {
+          "ru": "У неё дли́нное пла́тье.",
+          "vi": "Cô ấy mặc váy dài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "korotkij",
+      "ru": "коро́ткий",
+      "ipa": "kɐˈrotkʲɪj",
+      "vi": ["ngắn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "коро́ткая",
+        "neut": "коро́ткое",
+        "plural": "коро́ткие"
+      },
+      "note": "Sau к viết и: коро́ткие.",
+      "examples": [
+        {
+          "ru": "Э́та ю́бка о́чень коро́ткая.",
+          "vi": "Cái chân váy này rất ngắn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "modnyj",
+      "ru": "мо́дный",
+      "ipa": "ˈmodnɨj",
+      "vi": ["hợp thời trang"],
+      "pos": "adj",
+      "forms": {
+        "fem": "мо́дная",
+        "neut": "мо́дное",
+        "plural": "мо́дные"
+      },
+      "examples": [
+        {
+          "ru": "Э́то о́чень мо́дный цвет.",
+          "vi": "Đây là màu rất mốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prodavshchitsa",
+      "ru": "продавщи́ца",
+      "ipa": "prədɐfˈɕːit͡sə",
+      "vi": ["cô bán hàng"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "продавщи́цы",
+        "nomPl": "продавщи́цы"
+      },
+      "note": "Nữ của продаве́ц. в trước щ đọc [f].",
+      "examples": [
+        {
+          "ru": "Продавщи́ца говори́т по-англи́йски.",
+          "vi": "Cô bán hàng nói tiếng Anh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Mua áo khoác mùa đông",
+    "situation": "Trời bắt đầu lạnh. Minh vào cửa hàng quần áo mua áo khoác.",
+    "speakers": [
+      {
+        "id": "seller",
+        "name": "Продавщи́ца",
+        "role": "cô bán hàng",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "seller",
+        "ru": "Здра́вствуйте! Что вы хоти́те?",
+        "vi": "Xin chào! Chị muốn tìm gì ạ?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Здра́вствуйте! Мне ну́жно тёплое пальто́. Уже́ хо́лодно.",
+        "vi": "Chào chị! Em cần một cái áo khoác ấm. Trời lạnh rồi ạ."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Како́й у вас разме́р?",
+        "vi": "Em mặc cỡ bao nhiêu?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Со́рок второ́й.",
+        "vi": "Cỡ bốn mươi hai ạ."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Вот: чёрное, се́рое и кра́сное.",
+        "vi": "Đây em: màu đen, màu xám và màu đỏ."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Мо́жно приме́рить кра́сное?",
+        "vi": "Em mặc thử cái màu đỏ được không ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Коне́чно. … Вам о́чень идёт э́тот цвет!",
+        "vi": "Tất nhiên rồi. … Màu này rất hợp với em!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Спаси́бо! А ско́лько оно́ сто́ит?",
+        "vi": "Cảm ơn chị! Thế nó giá bao nhiêu ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Пять ты́сяч рубле́й.",
+        "vi": "Năm nghìn rúp."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Хорошо́, я беру́ э́то кра́сное пальто́. И ещё я хочу́ купи́ть бра́ту се́рый сви́тер.",
+        "vi": "Vâng, em lấy cái áo khoác đỏ này. Em còn muốn mua cho anh trai một cái áo len xám nữa."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Пожа́луйста, вот сви́теры.",
+        "vi": "Mời em, áo len ở đây."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Cách 4 của tính từ và э́тот",
+      "id": "a1-20.g.acc-adj",
+      "summary": "Sau хочу́, беру́, ношу́, купи́ть… tân ngữ ở cách 4. Tính từ đi kèm cũng đổi theo: giống cái -ую, giống đực (vật) và giống trung giữ nguyên như cách 1.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cách 1 → cách 4",
+          "head": ["Giống", "Cách 1", "Cách 4"],
+          "rows": [
+            ["đực (vật)", "э́тот се́рый сви́тер", "э́тот се́рый сви́тер"],
+            ["cái", "э́та бе́лая руба́шка", "э́ту бе́лую руба́шку"],
+            ["trung", "э́то кра́сное пальто́", "э́то кра́сное пальто́"],
+            ["số nhiều (vật)", "э́ти си́ние джи́нсы", "э́ти си́ние джи́нсы"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Đuôi tính từ giống cái",
+          "head": ["Cách 1", "Cách 4"],
+          "rows": [
+            ["-ая: бе́лая", "-ую: бе́лую"],
+            ["-яя: си́няя", "-юю: си́нюю"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Chỉ giống cái đổi",
+          "text": "Ở A1, khi tân ngữ là đồ vật, bạn chỉ cần nhớ: giống cái đổi -ая → -ую, -а → -у, э́та → э́ту. Các giống khác giữ nguyên."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я хочу́ купи́ть бе́лую руба́шку.",
+              "vi": "Tôi muốn mua một cái áo sơ mi trắng."
+            },
+            {
+              "ru": "Ты но́сишь э́ту си́нюю ю́бку?",
+              "vi": "Cậu có mặc cái chân váy xanh này không?"
+            },
+            {
+              "ru": "Мы берём э́то пла́тье.",
+              "vi": "Chúng tôi lấy cái váy này."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «mua áo trắng», «mặc váy xanh» — tính từ không đổi. Tiếng Nga: бе́лая руба́шка → купи́ть бе́лую руба́шку.",
+        "Người Việt hay quên đổi tính từ khi đã đổi danh từ: «бе́лая руба́шку» là sai; cả hai phải cùng cách: бе́лую руба́шку."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Mặc gì, hợp với ai: носи́ть và идти́",
+      "id": "a1-20.g.idti-nosit",
+      "summary": "носи́ть: mặc thường xuyên (ношу́, но́сишь, но́сят). «Хợp với ai» dùng идёт / иду́т + cách 3: Вам идёт э́тот цвет.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "носи́ть ở thì hiện tại",
+          "head": ["Ngôi", "Dạng"],
+          "rows": [
+            ["я", "ношу́"],
+            ["ты", "но́сишь"],
+            ["он, она́", "но́сит"],
+            ["мы", "но́сим"],
+            ["вы", "но́сите"],
+            ["они́", "но́сят"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Hợp với ai?",
+          "head": ["Câu", "Nghĩa"],
+          "rows": [
+            ["Тебе́ идёт э́то пла́тье.", "Cái váy này hợp với cậu."],
+            ["Ей иду́т э́ти брю́ки.", "Cái quần này hợp với cô ấy."],
+            ["Мне не идёт кра́сный цвет.", "Màu đỏ không hợp với tôi."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Giống нра́вится",
+          "text": "Cấu trúc giống мне нра́вится: người ở cách 3, đồ vật là chủ ngữ. Một thứ → идёт, nhiều thứ → иду́т."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Что ты обы́чно но́сишь?",
+              "vi": "Cậu thường mặc gì?"
+            },
+            {
+              "ru": "Я ношу́ джи́нсы и сви́тер.",
+              "vi": "Tôi mặc quần bò và áo len."
+            },
+            {
+              "ru": "Вам о́чень идёт э́та ша́пка.",
+              "vi": "Cái mũ này rất hợp với chị."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «mặc» dùng cho mọi loại trang phục. Tiếng Nga носи́ть là mặc thường xuyên, thói quen: Она́ ча́сто но́сит джи́нсы — cô ấy hay mặc quần bò.",
+        "идёт ở đây không phải «đi»: Вам идёт = hợp với anh/chị. Đây là nghĩa thứ hai của идти́."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Cụm phụ âm đầu từ: không chèn nguyên âm",
+    "id": "a1-20.pr.clusters",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nhiều từ Nga bắt đầu bằng hai, ba phụ âm liền nhau: сви́тер, пла́тье, брю́ки, цвет. Người Việt hay chèn thêm nguyên âm: «xơ-vi-tơ», «bơ-riu-ki». Hãy đọc liền: [svʲ], [pl], [brʲ]."
+      },
+      {
+        "kind": "table",
+        "caption": "Đếm âm tiết",
+        "head": ["Từ", "Số âm tiết"],
+        "rows": [
+          ["сви́тер", "2"],
+          ["пла́тье", "2"],
+          ["брю́ки", "2"],
+          ["цвет", "1"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Mẹo",
+        "text": "Phát âm phụ âm thứ nhất thật ngắn và nhẹ, gần như chỉ đặt miệng sẵn, rồi bật ngay phụ âm thứ hai cùng nguyên âm."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "сви́тер — пла́тье — брю́ки",
+        "vi": "áo len — váy — quần dài"
+      },
+      {
+        "ru": "Како́й цвет?",
+        "vi": "Màu gì?"
+      },
+      {
+        "ru": "Мне нра́вится э́то пла́тье.",
+        "vi": "Tôi thích cái váy này."
+      },
+      {
+        "ru": "Я ношу́ се́рый сви́тер.",
+        "vi": "Tôi mặc áo len xám."
+      }
+    ],
+    "exercises": ["a1-20.p10", "a1-20.p11", "a1-20.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-20.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "пла́тье",
+          "right": "váy liền"
+        },
+        {
+          "left": "руба́шка",
+          "right": "áo sơ mi"
+        },
+        {
+          "left": "брю́ки",
+          "right": "quần dài"
+        },
+        {
+          "left": "сви́тер",
+          "right": "áo len"
+        },
+        {
+          "left": "пальто́",
+          "right": "áo khoác dài"
+        },
+        {
+          "left": "сапоги́",
+          "right": "giày ủng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p02",
+      "type": "match",
+      "instruction": "Nối màu với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "бе́лый",
+          "right": "trắng"
+        },
+        {
+          "left": "чёрный",
+          "right": "đen"
+        },
+        {
+          "left": "си́ний",
+          "right": "xanh lam đậm"
+        },
+        {
+          "left": "жёлтый",
+          "right": "vàng"
+        },
+        {
+          "left": "се́рый",
+          "right": "xám"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-20.g.acc-adj",
+      "difficulty": 1,
+      "prompt": "Я хочу́ купи́ть … руба́шку.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "бе́лую",
+          "correct": true,
+          "explain": "руба́шку là cách 4 giống cái → бе́лую."
+        },
+        {
+          "text": "бе́лая",
+          "correct": false,
+          "explain": "бе́лая là cách 1; cần cách 4."
+        },
+        {
+          "text": "бе́лый",
+          "correct": false,
+          "explain": "бе́лый là giống đực."
+        },
+        {
+          "text": "бе́лое",
+          "correct": false,
+          "explain": "бе́лое là giống trung."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-20.g.acc-adj",
+      "difficulty": 1,
+      "prompt": "Мы берём … сви́тер.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "э́тот",
+          "correct": true,
+          "explain": "Giống đực (vật) ở cách 4 giữ nguyên: э́тот."
+        },
+        {
+          "text": "э́ту",
+          "correct": false,
+          "explain": "э́ту là giống cái."
+        },
+        {
+          "text": "э́то",
+          "correct": false,
+          "explain": "э́то là giống trung."
+        },
+        {
+          "text": "э́ти",
+          "correct": false,
+          "explain": "э́ти là số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-20.g.acc-adj",
+      "difficulty": 2,
+      "text": "Она́ но́сит [[0]] ю́бку и [[1]] пальто́.",
+      "translation": "Cô ấy mặc chân váy xanh và áo khoác trắng.",
+      "gaps": [
+        {
+          "answers": ["си́нюю"],
+          "options": ["си́нюю", "си́няя", "си́нее"],
+          "traps": [
+            {
+              "answer": "си́няя",
+              "explain": "Cách 4 giống cái: си́нюю."
+            },
+            {
+              "answer": "си́нее",
+              "explain": "ю́бка giống cái."
+            }
+          ]
+        },
+        {
+          "answers": ["бе́лое"],
+          "options": ["бе́лое", "бе́лую", "бе́лый"],
+          "traps": [
+            {
+              "answer": "бе́лую",
+              "explain": "пальто́ giống trung → бе́лое."
+            },
+            {
+              "answer": "бе́лый",
+              "explain": "пальто́ giống trung."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p06",
+      "type": "inflect",
+      "instruction": "Chia động từ носи́ть.",
+      "skill": "grammar",
+      "grammarPoint": "a1-20.g.idti-nosit",
+      "difficulty": 2,
+      "text": "Я [[0]] джи́нсы, а ты [[1]] брю́ки.",
+      "translation": "Tôi mặc quần bò, còn cậu mặc quần âu.",
+      "gaps": [
+        {
+          "base": "носи́ть",
+          "form": "я",
+          "answers": ["ношу́"],
+          "traps": [
+            {
+              "answer": "носю́",
+              "explain": "с đổi thành ш ở ngôi я: ношу́."
+            }
+          ]
+        },
+        {
+          "base": "носи́ть",
+          "form": "ты",
+          "answers": ["но́сишь"],
+          "traps": [
+            {
+              "answer": "но́сит",
+              "explain": "Ngôi ты: но́сишь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p07",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-20.g.idti-nosit",
+      "difficulty": 2,
+      "prompt": "Тебе́ … э́ти брю́ки.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "иду́т",
+          "correct": true,
+          "explain": "брю́ки số nhiều → иду́т."
+        },
+        {
+          "text": "идёт",
+          "correct": false,
+          "explain": "идёт dùng cho số ít."
+        },
+        {
+          "text": "нра́вится",
+          "correct": false,
+          "explain": "нра́вится dùng cho số ít; với брю́ки phải là нра́вятся, nhưng ở đây cần «hợp với»: иду́т."
+        },
+        {
+          "text": "но́сишь",
+          "correct": false,
+          "explain": "Câu cần chủ ngữ ты: Ты но́сишь…"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p08",
+      "type": "mcq",
+      "instruction": "Chọn đại từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-20.g.idti-nosit",
+      "difficulty": 1,
+      "prompt": "… о́чень идёт э́тот цвет. (chị — lịch sự)",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Вам",
+          "correct": true,
+          "explain": "Người ở cách 3: вам."
+        },
+        {
+          "text": "Вы",
+          "correct": false,
+          "explain": "Cần cách 3."
+        },
+        {
+          "text": "Вас",
+          "correct": false,
+          "explain": "вас là cách 2 hoặc 4."
+        },
+        {
+          "text": "Ваш",
+          "correct": false,
+          "explain": "ваш là sở hữu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p09",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Мне нра́вятся … сапоги́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "э́ти чёрные",
+          "correct": true,
+          "explain": "сапоги́ số nhiều: э́ти чёрные."
+        },
+        {
+          "text": "э́тот чёрный",
+          "correct": false,
+          "explain": "Giống đực số ít."
+        },
+        {
+          "text": "э́та чёрная",
+          "correct": false,
+          "explain": "Giống cái."
+        },
+        {
+          "text": "э́то чёрное",
+          "correct": false,
+          "explain": "Giống trung."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "сви́тер"
+      },
+      "prompt": "Từ bạn nghe có mấy âm tiết?",
+      "options": [
+        {
+          "text": "Hai",
+          "correct": true,
+          "explain": "Hai nguyên âm и, е; с và в đọc liền."
+        },
+        {
+          "text": "Ba",
+          "correct": false,
+          "explain": "Không có nguyên âm giữa с và в."
+        },
+        {
+          "text": "Một",
+          "correct": false,
+          "explain": "Có hai nguyên âm: и, е."
+        },
+        {
+          "text": "Bốn",
+          "correct": false,
+          "explain": "Chỉ có hai nguyên âm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "брю́ки"
+      },
+      "prompt": "Bạn nghe gì ở đầu từ?",
+      "options": [
+        {
+          "text": "[brʲ] liền nhau",
+          "correct": true,
+          "explain": "б và р đọc liền."
+        },
+        {
+          "text": "[bə-rʲ] có nguyên âm chèn",
+          "correct": false,
+          "explain": "Không chèn nguyên âm."
+        },
+        {
+          "text": "[pr]",
+          "correct": false,
+          "explain": "б hữu thanh trước р."
+        },
+        {
+          "text": "[r]",
+          "correct": false,
+          "explain": "Có б ở đầu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "пальто́ và сапоги́ nhấn ở âm cuối.",
+      "words": ["пла́тье", "руба́шка", "пальто́", "сапоги́", "костю́м", "приме́рить"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi mặc thử được không?",
+      "answers": ["Мо́жно приме́рить?", "Мо́жно мне приме́рить?"],
+      "traps": [
+        {
+          "answer": "Мо́жно приме́рю?",
+          "explain": "Sau мо́жно dùng nguyên thể."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi muốn mua cái áo sơ mi trắng này.",
+      "answers": ["Я хочу́ купи́ть э́ту бе́лую руба́шку."],
+      "traps": [
+        {
+          "answer": "Я хочу́ купи́ть э́та бе́лая руба́шка.",
+          "explain": "Cần cách 4: э́ту бе́лую руба́шку."
+        },
+        {
+          "answer": "Я хочу́ купи́ть э́ту бе́лая руба́шку.",
+          "explain": "Tính từ cũng ở cách 4: бе́лую."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Màu này rất hợp với cậu.",
+      "answers": ["Тебе́ о́чень идёт э́тот цвет.", "Э́тот цвет тебе́ о́чень идёт."],
+      "traps": [
+        {
+          "answer": "Ты о́чень идёт э́тот цвет.",
+          "explain": "Người ở cách 3: тебе́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Cách 4 giống cái: кра́сную.",
+      "sentence": "Я беру́ э́ту кра́сная ку́ртку.",
+      "errorIndex": 3,
+      "corrections": ["кра́сную"],
+      "translation": "Tôi lấy cái áo khoác đỏ này.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "джи́нсы số nhiều → иду́т.",
+      "sentence": "Ей идёт э́ти джи́нсы.",
+      "errorIndex": 1,
+      "corrections": ["иду́т"],
+      "translation": "Cái quần bò này hợp với cô ấy.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Ngôi я: ношу́ (с → ш).",
+      "sentence": "Зимо́й я но́сит сви́тер.",
+      "errorIndex": 2,
+      "corrections": ["ношу́"],
+      "translation": "Mùa đông tôi mặc áo len.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Мне нра́вится э́то си́нее пла́тье.",
+      "alternatives": ["Э́то си́нее пла́тье мне нра́вится."],
+      "translation": "Tôi thích cái váy xanh lam này.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я хочу́ купи́ть бе́лую руба́шку.",
+      "alternatives": ["Бе́лую руба́шку я хочу́ купи́ть."],
+      "translation": "Tôi muốn mua một cái áo sơ mi trắng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Мою́ подру́гу зову́т Ма́ша. Она́ о́чень лю́бит мо́дную оде́жду. Ле́том она́ но́сит коро́ткие пла́тья, а зимо́й — джи́нсы и тёплые сви́теры. Её люби́мый цвет — жёлтый. А мне жёлтый цвет совсе́м не идёт.",
+      "translation": "Bạn tôi tên là Masha. Cô ấy rất thích quần áo hợp thời trang. Mùa hè cô ấy mặc váy ngắn, còn mùa đông thì mặc quần bò và áo len ấm. Màu cô ấy thích nhất là màu vàng. Còn màu vàng thì chẳng hợp với tôi chút nào.",
+      "statements": [
+        {
+          "text": "Mùa đông Masha mặc áo len.",
+          "answer": "true",
+          "explain": "зимо́й — джи́нсы и тёплые сви́теры."
+        },
+        {
+          "text": "Màu vàng rất hợp với người viết.",
+          "answer": "false",
+          "explain": "мне жёлтый цвет совсе́м не идёт."
+        },
+        {
+          "text": "Masha làm việc ở cửa hàng quần áo.",
+          "answer": "ni",
+          "explain": "Văn bản không nói Masha làm gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Мо́жно приме́рить э́то пла́тье?",
+        "Коне́чно. Како́й у вас разме́р?",
+        "Со́рок четвёртый.",
+        "Вот, пожа́луйста."
+      ],
+      "translation": [
+        "Tôi mặc thử cái váy này được không?",
+        "Tất nhiên. Chị mặc cỡ bao nhiêu?",
+        "Cỡ bốn mươi tư.",
+        "Đây, mời chị."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Tôi muốn mua cho mẹ một cái áo len xám.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я хочу́ купи́ть ма́ме се́рый сви́тер.",
+          "correct": true,
+          "explain": "Người nhận ở cách 3 (ма́ме); сви́тер giống đực, vật → се́рый giữ nguyên."
+        },
+        {
+          "text": "Я хочу́ купи́ть ма́ма се́рый сви́тер.",
+          "correct": false,
+          "explain": "Người nhận ở cách 3: ма́ме."
+        },
+        {
+          "text": "Я хочу́ купи́ть ма́ме се́рую сви́тер.",
+          "correct": false,
+          "explain": "сви́тер giống đực → се́рый."
+        },
+        {
+          "text": "Я хочу́ купи́ть ма́му се́рый сви́тер.",
+          "correct": false,
+          "explain": "ма́му là cách 4; người nhận cần cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Anna mặc gì?",
+    "intro": "Anna kể về quần áo của mình.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т А́нна. Я студе́нтка. В университе́т я обы́чно ношу́ джи́нсы и бе́лую руба́шку. Сего́дня ве́чером я иду́ в теа́тр и наде́ну си́нее пла́тье. Мне о́чень идёт си́ний цвет.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Tôi tên là Anna. Tôi là sinh viên. Đến trường tôi thường mặc quần bò và áo sơ mi trắng. Tối nay tôi đi nhà hát và sẽ mặc cái váy xanh lam. Màu xanh lam rất hợp với tôi.",
+    "exercises": [
+      {
+        "id": "a1-20.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. Я студе́нтка. В университе́т я обы́чно ношу́ джи́нсы и бе́лую руба́шку. Сего́дня ве́чером я иду́ в теа́тр и наде́ну си́нее пла́тье. Мне о́чень идёт си́ний цвет."
+        },
+        "prompt": "Anna thường mặc gì đến trường?",
+        "options": [
+          {
+            "text": "Quần bò và áo sơ mi trắng",
+            "correct": true,
+            "explain": "джи́нсы и бе́лую руба́шку."
+          },
+          {
+            "text": "Váy xanh lam",
+            "correct": false,
+            "explain": "Váy để đi nhà hát."
+          },
+          {
+            "text": "Áo len xám",
+            "correct": false,
+            "explain": "Bài nghe không nói về áo len."
+          },
+          {
+            "text": "Com-lê đen",
+            "correct": false,
+            "explain": "Bài nghe không nói về com-lê."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. Я студе́нтка. В университе́т я обы́чно ношу́ джи́нсы и бе́лую руба́шку. Сего́дня ве́чером я иду́ в теа́тр и наде́ну си́нее пла́тье. Мне о́чень идёт си́ний цвет."
+        },
+        "prompt": "Tối nay Anna đi đâu?",
+        "options": [
+          {
+            "text": "Nhà hát",
+            "correct": true,
+            "explain": "я иду́ в теа́тр."
+          },
+          {
+            "text": "Trường",
+            "correct": false,
+            "explain": "Đi học là ban ngày."
+          },
+          {
+            "text": "Cửa hàng",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          },
+          {
+            "text": "Nhà ga",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "ношу́: с → ш; сви́тер đọc liền [svʲ].",
+        "audio": {
+          "ru": "Я ношу́ се́рый сви́тер."
+        },
+        "answers": ["Я ношу́ се́рый сви́тер."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: trong cửa hàng quần áo",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý cụm phụ âm đầu từ.",
+    "lines": [
+      {
+        "ru": "Мо́жно приме́рить?",
+        "vi": "Tôi mặc thử được không?"
+      },
+      {
+        "ru": "Како́й у вас разме́р?",
+        "vi": "Anh/chị mặc cỡ bao nhiêu?"
+      },
+      {
+        "ru": "Вам о́чень идёт э́тот цвет.",
+        "vi": "Màu này rất hợp với chị."
+      },
+      {
+        "ru": "Я беру́ э́ту бе́лую руба́шку.",
+        "vi": "Tôi lấy cái áo sơ mi trắng này."
+      },
+      {
+        "ru": "Ско́лько сто́ит э́то пла́тье?",
+        "vi": "Cái váy này giá bao nhiêu?"
+      }
+    ],
+    "tasks": [
+      "Đóng vai với bạn học: một người bán hàng, một người mua áo khoác mùa đông (hỏi cỡ, màu, giá, mặc thử).",
+      "Nói 4–5 câu: hôm nay bạn mặc gì, màu gì; màu nào hợp với bạn.",
+      "Ghi âm «сви́тер, пла́тье, брю́ки»; nghe lại: có chèn nguyên âm thừa không?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tủ quần áo của tôi",
+    "exercises": [
+      {
+        "id": "a1-20.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu: bạn thường mặc gì vào mùa hè và mùa đông, màu bạn thích, màu hợp với bạn, bạn muốn mua gì.",
+        "sample": "Ле́том я обы́чно ношу́ коро́ткие пла́тья и ю́бки. Зимо́й я ношу́ джи́нсы, тёплый сви́тер и пальто́. Мой люби́мый цвет — си́ний. Мне о́чень идёт си́ний цвет, а жёлтый совсе́м не идёт. Я хочу́ купи́ть но́вую бе́лую руба́шку.",
+        "sampleTranslation": "Mùa hè tôi thường mặc váy ngắn và chân váy. Mùa đông tôi mặc quần bò, áo len ấm và áo khoác dài. Màu tôi thích nhất là xanh lam. Màu xanh lam rất hợp với tôi, còn màu vàng thì không hợp chút nào. Tôi muốn mua một cái áo sơ mi trắng mới.",
+        "criteria": [
+          "ношу́ / но́сишь đúng ngôi.",
+          "Cách 4 của tính từ giống cái: но́вую бе́лую руба́шку.",
+          "мне идёт / иду́т đúng số.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 25,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Cái quần bò này không hợp với tôi.",
+        "answers": ["Мне не иду́т э́ти джи́нсы.", "Э́ти джи́нсы мне не иду́т."],
+        "traps": [
+          {
+            "answer": "Мне не идёт э́ти джи́нсы.",
+            "explain": "джи́нсы số nhiều → иду́т."
+          },
+          {
+            "answer": "Я не иду́т э́ти джи́нсы.",
+            "explain": "Người ở cách 3: мне."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: ăn mặc ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Mùa đông ở Nga dài và lạnh, nên người Nga mặc nhiều lớp: áo len, áo khoác dày, mũ len, khăn quàng, găng tay và giày ủng ấm. Trong nhà có lò sưởi nên rất ấm; vào nhà là cởi áo khoác ngay."
+      },
+      {
+        "kind": "p",
+        "text": "Ở nhà hát, viện bảo tàng, cơ quan đều có phòng gửi áo khoác. Mặc áo khoác vào khán phòng bị xem là bất lịch sự."
+      },
+      {
+        "kind": "p",
+        "text": "Người Nga thường ăn mặc chỉn chu khi ra đường, đi nhà hát hay đi làm. Khi đến nhà ai, khách thường cởi giày ở cửa và được mời đi dép trong nhà."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Cỡ quần áo",
+        "text": "Cỡ quần áo nữ ở Nga ghi bằng số: 42, 44, 46… Cỡ 42 của Nga tương đương khoảng cỡ S. Nên mặc thử trước khi mua."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["mua, mặc cái gì (giống cái)", "-ую + -у", "бе́лую руба́шку"],
+        ["giống đực, trung, số nhiều (vật)", "giữ nguyên", "се́рый сви́тер, кра́сное пальто́"],
+        ["mặc thường xuyên", "ношу́, но́сишь, но́сят", "Я ношу́ джи́нсы."],
+        ["hợp với ai", "cách 3 + идёт / иду́т", "Вам идёт э́тот цвет."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-20.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я беру́ … ю́бку.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "э́ту чёрную",
+            "correct": true,
+            "explain": "Cách 4 giống cái."
+          },
+          {
+            "text": "э́та чёрная",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "э́тот чёрный",
+            "correct": false,
+            "explain": "Giống đực."
+          },
+          {
+            "text": "э́ти чёрные",
+            "correct": false,
+            "explain": "Số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Ему́ … э́тот костю́м.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "идёт",
+            "correct": true,
+            "explain": "костю́м số ít."
+          },
+          {
+            "text": "иду́т",
+            "correct": false,
+            "explain": "Số nhiều."
+          },
+          {
+            "text": "но́сит",
+            "correct": false,
+            "explain": "Cần chủ ngữ он."
+          },
+          {
+            "text": "ношу́",
+            "correct": false,
+            "explain": "Ngôi я."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t03",
+        "type": "inflect",
+        "instruction": "Chia động từ носи́ть.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Они́ [[0]] тёплые сапоги́.",
+        "translation": "Họ đi giày ủng ấm.",
+        "gaps": [
+          {
+            "base": "носи́ть",
+            "form": "они́",
+            "answers": ["но́сят"],
+            "traps": [
+              {
+                "answer": "но́сит",
+                "explain": "они́ → но́сят."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мне ну́жно … пальто́.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "тёплое",
+            "correct": true,
+            "explain": "пальто́ giống trung."
+          },
+          {
+            "text": "тёплый",
+            "correct": false,
+            "explain": "Giống đực."
+          },
+          {
+            "text": "тёплую",
+            "correct": false,
+            "explain": "Giống cái cách 4."
+          },
+          {
+            "text": "тёплые",
+            "correct": false,
+            "explain": "Số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "разме́р",
+            "right": "cỡ"
+          },
+          {
+            "left": "цвет",
+            "right": "màu"
+          },
+          {
+            "left": "оде́жда",
+            "right": "quần áo"
+          },
+          {
+            "left": "приме́рить",
+            "right": "mặc thử"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вам о́чень идёт э́то пла́тье."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Cái váy này rất hợp với chị.",
+            "correct": true,
+            "explain": "идёт + cách 3 = hợp với."
+          },
+          {
+            "text": "Chị đang đi mua váy.",
+            "correct": false,
+            "explain": "идёт ở đây không phải «đi»."
+          },
+          {
+            "text": "Chị rất thích cái váy này.",
+            "correct": false,
+            "explain": "Không có нра́вится."
+          },
+          {
+            "text": "Cái váy này rất đắt.",
+            "correct": false,
+            "explain": "Không nói về giá."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi lấy cái áo len xám này.",
+        "answers": ["Я беру́ э́тот се́рый сви́тер."],
+        "traps": [
+          {
+            "answer": "Я беру́ э́ту се́рую сви́тер.",
+            "explain": "сви́тер giống đực."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["пальто́", "сви́тер", "разме́р"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Cách 4 giống cái của си́няя là си́нюю.",
+        "sentence": "Я хочу́ си́няя руба́шку.",
+        "errorIndex": 2,
+        "corrections": ["си́нюю"],
+        "translation": "Tôi muốn cái áo sơ mi xanh.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-20.t10",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Cậu thường mặc gì?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Что ты обы́чно но́сишь?",
+            "correct": true,
+            "explain": "но́сишь: mặc thường xuyên."
+          },
+          {
+            "text": "Что ты обы́чно наде́нешь?",
+            "correct": false,
+            "explain": "наде́ть: mặc vào một lần; thói quen dùng носи́ть."
+          },
+          {
+            "text": "Что тебе́ обы́чно идёт?",
+            "correct": false,
+            "explain": "Nghĩa là «cái gì thường hợp với cậu»."
+          },
+          {
+            "text": "Что ты обы́чно но́сит?",
+            "correct": false,
+            "explain": "Ngôi ты: но́сишь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

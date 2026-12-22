@@ -15,7 +15,10 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       biệt; trong số ghép chỉ từ cuối là số thứ tự); Сего́дня пя́тое ма́рта / пя́того ма́рта / в ма́рте; роди́лся / родила́сь;
       С днём рожде́ния!; phát âm ию́нь — ию́ль (н mềm, л mềm cuối từ). Hội thoại: Ма́ша (xenia) và Минь (kseniya, «я
       родила́сь»). Văn hoá: các ngày lễ ở Nga. 21 từ; 9 số thứ tự (четвёртый…тридца́тый) thêm vào `content/lexicon/a1.json`.
-- [ ] A1-20 quần áo, màu sắc.
+- [x] **A1-20 «Како́й цвет вам идёт?»** — quần áo, màu sắc; cách 4 của tính từ và э́тот (giống cái -ую / -юю, э́ту; giống
+      khác giữ nguyên với đồ vật); носи́ть (ношу́, но́сишь) và наде́ть; «hợp với ai»: cách 3 + идёт / иду́т; phát âm cụm phụ âm
+      đầu từ (сви́тер, пла́тье, брю́ки), không chèn nguyên âm. Hội thoại trong cửa hàng: Продавщи́ца (xenia) và Минь
+      (kseniya). Văn hoá: ăn mặc ở Nga, phòng gửi áo, cỡ quần áo. 23 từ.
 - [ ] A1-21 nhà ở, đồ đạc.
 - [ ] Thi thử Элементарный: thêm câu hỏi về A1-15 trở đi.
 - [ ] Kiểm thử cuối, tài liệu, mở PR 2d.
