@@ -1,8 +1,58 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b (#6) và PR 2c đã mở, chờ duyệt
+## Trạng thái: PR #2 đến #7 đã gộp; PR 2d đã mở, chờ duyệt
 
-### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, xếp trên nhánh PR 2b)
+### PR 2d — A1-18…A1-21 và cập nhật thi thử (nhánh `claude/a1-units-2d-1797928532`, từ main sau khi gộp #7)
+
+Chủ dự án yêu cầu (2026-12-22): không thêm Unit vào #7; sau khi #7 gộp, làm A1-18 мне нра́вится, A1-19 ngày tháng và số thứ
+tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nhánh mới, PR riêng; bổ sung câu hỏi về A1-15 trở đi vào thi thử.
+
+- [x] **A1-18 «Мне нра́вится Москва́»** — мне нра́вится / нра́вятся (người thích ở cách 3), quá khứ понра́вился / -лась /
+      -лось / -лись hợp với cái được thích; нра́виться và люби́ть; nêu ý kiến по-мо́ему, не о́чень, совсе́м не, «Как тебе́…?»;
+      phát âm -тся / -ться = [ца]. Hội thoại: И́ра (xenia) và Минь (kseniya, «я была́ там»). Văn hoá: tàu điện ngầm Moskva.
+      23 từ (нра́виться, дорого́й từ lexicon A2), 23 bài luyện.
+- [x] **A1-19 «Когда́ у тебя́ день рожде́ния?»** — 12 tháng; số thứ tự 1–10, 20, 30 (biến đổi như tính từ; тре́тий đặc
+      biệt; trong số ghép chỉ từ cuối là số thứ tự); Сего́дня пя́тое ма́рта / пя́того ма́рта / в ма́рте; роди́лся / родила́сь;
+      С днём рожде́ния!; phát âm ию́нь — ию́ль (н mềm, л mềm cuối từ). Hội thoại: Ма́ша (xenia) và Минь (kseniya, «я
+      родила́сь»). Văn hoá: các ngày lễ ở Nga. 21 từ; 9 số thứ tự (четвёртый…тридца́тый) thêm vào `content/lexicon/a1.json`.
+- [x] **A1-20 «Како́й цвет вам идёт?»** — quần áo, màu sắc; cách 4 của tính từ và э́тот (giống cái -ую / -юю, э́ту; giống
+      khác giữ nguyên với đồ vật); носи́ть (ношу́, но́сишь) và наде́ть; «hợp với ai»: cách 3 + идёт / иду́т; phát âm cụm phụ âm
+      đầu từ (сви́тер, пла́тье, брю́ки), không chèn nguyên âm. Hội thoại trong cửa hàng: Продавщи́ца (xenia) và Минь
+      (kseniya). Văn hoá: ăn mặc ở Nga, phòng gửi áo, cỡ quần áo. 23 từ.
+- [x] `validate:content` thêm luật: báo lỗi từ trộn chữ Kirin với chữ Latin hoặc tiếng Việt (gõ nhầm bàn phím). Luật tìm
+      ra và đã sửa «Хợp» (A1-20) và «гạch» (A1-06); A0-01 «[мамơ]» viết lại thành «ma-mơ». Ký hiệu phiên âm (ə, ʲ) vẫn được
+      phép, như «мəлако́» ở A0-05.
+- [x] **A1-21 «Где что стои́т?»** — phòng, đồ đạc; стои́т / лежи́т / виси́т theo tư thế đồ vật; vị trí в / на + cách 6
+      (на ку́хне, на стене́), đuôi đặc biệt в шкафу́, на полу́; у, напро́тив + cách 2; на … этаже́; phát âm т mềm và т cứng cuối
+      từ (стоя́ть — стоя́т). Hội thoại: Хозя́йка (xenia) dẫn Минь (kseniya) xem phòng thuê. Văn hoá: nhà ở của người Nga.
+      21 từ.
+- [x] **Thi thử Элементарный bổ sung A1-15…A1-21** — từ vựng–ngữ pháp thêm 10 câu (lg31–lg40: у меня́ боли́т, мне ну́жно,
+      гра́дусов, из, нра́вятся, пе́рвого ма́я, бе́лую руба́шку, идёт, виси́т, на полу́); đọc thêm thư của Ма́ша (r11–r13:
+      thời tiết, sức khoẻ, phòng mới, đi tàu); nghe thêm 4 câu (l14–l17: giờ tàu, giá váy, đồ trong phòng, thời tiết ngày
+      mai); nói thêm 2 nhiệm vụ (s05 ở phòng khám, s06 tả phòng). Tổng: 40 + 13 + 17 + 2 + 6; thời gian các phần tăng
+      tương ứng. `docs/CURRICULUM.md` cập nhật bảng Unit, mô tả thi thử, từ điển A1 509 mục (cộng A0 là 640).
+- [x] **Rà soát audio trước khi gộp** (chủ dự án yêu cầu): - Bitrate: cả 2 303 file đều MP3 32 kbps, mono, 22 050 Hz (kiểm bằng ffprobe). - Dung lượng A1 tăng tuyến tính theo số Unit: 1 Unit (PR #5) 1,0 MB → 14 Unit (#6) 10,9 MB → 17 Unit (#7) 13,1 MB →
+      21 Unit 16,4 MB. Mỗi Unit 71–98 đoạn, 0,65–0,85 MB; bài thi thử 0,9 MB. - File trùng: 31 file (106 KB) trùng nội dung giữa các thư mục cấp, do cùng một câu dùng ở hai cấp; giữ để gói
+      offline mỗi cấp tự đủ. - Sửa: trước đây mở Unit không tải gì, audio chỉ được cache từng đoạn khi phát, nên offline chỉ nghe được câu đã
+      nghe. Nay mở Unit thì tải nền audio của riêng Unit đó (`data/<cấp>/audio.json`, `OfflineUnit`), có nút tải thủ
+      công khi bật tiết kiệm dữ liệu. Service worker vẫn không precache audio. e2e mới: `audio-loading.spec.ts`.
+- [x] `docs/IDEAS.md`: 8 tính năng chủ dự án đề xuất (luyện nói và nhận dạng giọng nói offline, nghe kiểu podcast, QR,
+      nhắc học `.ics`, truyện song ngữ, tô chữ viết tay, thi thử bấm giờ, báo cáo tuần), mỗi mục có phần đã có, phần cần
+      làm, độ khó, rủi ro và giai đoạn đề xuất. Chưa làm. Bước tiếp theo sau khi gộp PR #8: PR nhỏ gồm mục 2, 3, 4, 8.
+- [x] Kiểm thử cuối: `npm run check` sạch (198 unit test, `validate:content --strict` 0/0), build, JS lần tải đầu 82,2 KB
+      gzip, e2e toàn bộ 138/138 (lần chạy đầu có 2 test chỉ qua khi chạy lại: /admin/review ở 375px và từ điển ở 1280px;
+      lần chạy thứ hai qua sạch), Lighthouse hiệu năng 95–97, ba mục còn lại 100. Audio A1 16,4 MB (1 885 file); tổng audio
+      19,0 MB; `.git` khoảng 43 MB.
+
+**Bước tiếp theo (chủ dự án duyệt, 2026-12-22), làm sau khi gộp PR #8:**
+
+1. PR nhỏ: mục 4 (nhắc học `.ics`), 8 (báo cáo tuần), 2 (nghe kiểu podcast), 3 (QR nhiều mã, quét trong app) trong
+   `docs/IDEAS.md`. Mục 7: đồng ý chế độ «thi như thật» tuỳ chọn, mặc định tắt (làm cùng thi thử A2).
+2. Bổ sung từ vựng A1 cho đủ ~780 (ưu tiên từ thông dụng của danh sách ТРКИ Элементарный, phân vào Unit có sẵn hoặc
+   thêm Unit ôn tập); sửa 2 test e2e chập chờn (`/admin/review` ở 375px, luồng từ điển ở 1280px).
+3. Lập kế hoạch Giai đoạn 3 (A2) để chủ dự án duyệt.
+
+### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, PR #7, đã gộp)
 
 Kế hoạch: A1-15 sức khoẻ (у меня́ боли́т, мне ну́жно / мо́жно / нельзя́), A1-16 thời tiết, A1-17 du lịch, ga tàu;
 cập nhật thi thử nếu cần; tăng từ vựng A1.

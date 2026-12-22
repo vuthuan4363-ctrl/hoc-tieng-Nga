@@ -714,6 +714,12 @@ export interface CatalogLevel {
   units: CatalogUnit[];
 }
 
+/**
+ * public/data/<level>/audio.json — audio của từng Unit (khoá = id Unit) và của bài thi thử (khoá = `<cấp>-exam`).
+ * Mở một Unit thì app tải nền đúng danh sách này; không tải trước audio của cả cấp.
+ */
+export type LevelAudioManifest = Record<string, { files: string[]; bytes: number }>;
+
 export interface Catalog {
   version: string;
   builtAt: string;

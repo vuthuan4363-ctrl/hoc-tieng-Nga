@@ -10,6 +10,7 @@ import type {
   ExamFile,
   Exercise,
   Level,
+  LevelAudioManifest,
   MorphParse,
   MorphTable,
   PlacementItem,
@@ -47,6 +48,8 @@ export const loadDemo = () => getJson<DemoFile>('data/common/demo.json');
 export const loadReviewIndex = () => getJson<ReviewItem[]>('data/common/review-index.json');
 export const loadAudioIndex = () => getJson<AudioIndexGroup[]>('data/common/audio-index.json');
 export const loadExam = (level: Level) => getJson<ExamFile>(`data/${level}/exam.json`);
+export const loadAudioManifest = (level: Level) =>
+  getJson<LevelAudioManifest>(`data/${level}/audio.json`);
 export const loadPlacementBank = () => getJson<PlacementItem[]>('data/common/placement.json');
 
 export function levelOfUnit(unitId: string): Level {
@@ -132,7 +135,7 @@ export function lookupWord(lex: Lexicon, word: string): WordLookup {
   return { word, parses, main, phrases };
 }
 
-/** Tải trước toàn bộ file của một cấp vào cache để học offline. */
+/** Tải trước toàn bộ file của một cấp vào cache để học offline (chỉ khi người học bấm nút). */
 export async function downloadLevel(
   level: Level,
   onProgress?: (done: number, total: number) => void,
@@ -140,17 +143,82 @@ export async function downloadLevel(
   const c = await loadCatalog();
   const files = c.files[level] ?? [];
   if (!('caches' in window)) throw new Error('Trình duyệt không hỗ trợ lưu offline.');
+  await cacheFiles(level, files, onProgress);
+  return files.length;
+}
+
+/** Lưu các file vào cache của cấp; bỏ qua file đã có. Tải song song tối đa 4 file một lúc. */
+async function cacheFiles(
+  level: Level,
+  rels: string[],
+  onProgress?: (done: number, total: number) => void,
+) {
   const cache = await caches.open(`level-${level}`);
   let done = 0;
-  for (const f of files) {
-    const url = dataUrl(f);
-    if (!(await cache.match(url))) {
-      const r = await fetch(url);
-      if (r.ok) await cache.put(url, r);
+  let next = 0;
+  let failed = 0;
+  const worker = async () => {
+    while (next < rels.length) {
+      const url = dataUrl(rels[next++]!);
+      try {
+        if (!(await cache.match(url))) {
+          const r = await fetch(url);
+          if (r.ok) await cache.put(url, r);
+          else failed++;
+        }
+      } catch {
+        failed++;
+      }
+      onProgress?.(++done, rels.length);
     }
-    onProgress?.(++done, files.length);
-  }
+  };
+  await Promise.all(Array.from({ length: Math.min(4, rels.length) }, worker));
+  if (failed) throw new Error(`${failed} tệp chưa tải được`);
+}
+
+/**
+ * Danh sách file cần để học offline một Unit (hoặc bài thi thử, khoá `<cấp>-exam`):
+ * dữ liệu Unit, audio của chính Unit đó và các file chung của cấp (từ điển, bảng dạng từ).
+ */
+export async function unitFiles(
+  level: Level,
+  group: string,
+): Promise<{ files: string[]; bytes: number }> {
+  const m = await loadAudioManifest(level);
+  const a = m[group] ?? { files: [], bytes: 0 };
+  const data = group.endsWith('-exam') ? `data/${level}/exam.json` : `data/${level}/${group}.json`;
+  const shared = [
+    `data/${level}/dict.json`,
+    `data/${level}/morph.json`,
+    `data/${level}/audio.json`,
+  ];
+  return { files: [data, ...shared, ...a.files], bytes: a.bytes };
+}
+
+/** Tải audio và dữ liệu của MỘT Unit vào cache (khi mở Unit, hoặc khi bấm «Tải Unit để học offline»). */
+export async function downloadUnit(
+  level: Level,
+  group: string,
+  onProgress?: (done: number, total: number) => void,
+) {
+  if (!('caches' in window)) throw new Error('Trình duyệt không hỗ trợ lưu offline.');
+  const { files } = await unitFiles(level, group);
+  await cacheFiles(level, files, onProgress);
   return files.length;
+}
+
+export async function isUnitCached(level: Level, group: string): Promise<boolean> {
+  if (!('caches' in window)) return false;
+  const { files } = await unitFiles(level, group);
+  const cache = await caches.open(`level-${level}`);
+  for (const f of files) if (!(await cache.match(dataUrl(f)))) return false;
+  return true;
+}
+
+/** Người dùng bật chế độ tiết kiệm dữ liệu thì không tự tải nền. */
+export function saveDataOn(): boolean {
+  const c = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+  return !!c?.saveData;
 }
 
 export async function isLevelCached(level: Level): Promise<boolean> {

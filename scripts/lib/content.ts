@@ -357,7 +357,8 @@ function blocksAudio(blocks: Unit['culture']['blocks']): { text: string }[] {
 }
 
 /** Danh sách mọi đoạn văn bản cần có audio. */
-export function collectAudio(c: ContentSet): AudioItem[] {
+/** `dedupe: false` giữ mọi lần dùng (cần cho danh sách audio theo Unit). */
+export function collectAudio(c: ContentSet, { dedupe = true } = {}): AudioItem[] {
   const items: AudioItem[] = [];
   const add = (
     bucket: AudioItem['bucket'],
@@ -412,6 +413,7 @@ export function collectAudio(c: ContentSet): AudioItem[] {
   if (c.demo)
     for (const ex of c.demo.data.exercises)
       add('common', `${c.demo.file}#${ex.id}`, exerciseAudio(ex));
+  if (!dedupe) return items;
   // Bỏ trùng trong cùng một thư mục cấp.
   const seen = new Set<string>();
   return items.filter((it) => {

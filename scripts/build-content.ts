@@ -16,13 +16,14 @@
  * catalog.humanAudio và vào danh sách file offline của cấp dùng đoạn đó.
  */
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   type AudioIndexGroup,
   type Catalog,
   type DictEntry,
   type Level,
+  type LevelAudioManifest,
   type MorphTable,
   type PlacementItem,
   type ReviewItem,
@@ -98,6 +99,10 @@ for (const set of tokensByLevel.values())
 
 const files: Catalog['files'] = {};
 const audioItems = collectAudio(c).map((it) => ({ ...it, key: audioKey(it.voice, it.text) }));
+const allAudioUses = collectAudio(c, { dedupe: false }).map((it) => ({
+  ...it,
+  key: audioKey(it.voice, it.text),
+}));
 const HUMAN = join(ROOT, 'public', 'audio', 'human');
 const humanFiles = existsSync(HUMAN)
   ? readdirSync(HUMAN)
@@ -170,6 +175,28 @@ for (const info of c.levels) {
     audioItems.filter((it) => it.bucket === L && humanSet.has(it.key)).map((it) => it.key),
   ))
     list.push(`audio/human/${k}.mp3`);
+
+  // Audio theo Unit và theo bài thi thử: app tải nền khi người học mở Unit đó.
+  const groupOf = new Map<string, string>(units.map((u) => [u.file, u.data.id]));
+  if (exam) groupOf.set(exam.file, `${L}-exam`);
+  const manifest: LevelAudioManifest = {};
+  for (const it of allAudioUses) {
+    if (it.bucket !== L) continue;
+    const g = groupOf.get(it.source.split('#')[0]!);
+    if (!g) continue;
+    const m = (manifest[g] ??= { files: [], bytes: 0 });
+    for (const f of [
+      `audio/${L}/${it.key}.mp3`,
+      ...(humanSet.has(it.key) ? [`audio/human/${it.key}.mp3`] : []),
+    ]) {
+      if (m.files.includes(f)) continue;
+      const path = join(ROOT, 'public', f);
+      if (!existsSync(path)) continue;
+      m.files.push(f);
+      m.bytes += statSync(path).size;
+    }
+  }
+  if (Object.keys(manifest).length) list.push(write(`${L}/audio.json`, manifest));
 
   if (list.length) files[L] = list;
   catalog.levels.push({

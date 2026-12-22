@@ -30,6 +30,7 @@ import { examKey, recordSection, selfScore, summarize, type ExamResult } from '.
 import { notifyProgress, useProgressVersion, useStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
 import { ExerciseRunner } from '../exercises/ExerciseRunner';
+import { OfflineUnit } from '../lessons/OfflineUnit';
 import { Recorder } from '../lessons/Recorder';
 import p from '../pages.module.css';
 import x from './Exam.module.css';
@@ -95,6 +96,7 @@ export default function ExamPage({ route }: PageProps) {
       <PageHead title={<RuText text={exam.titleRu} />} lead={exam.titleVi} />
       <Badge tone="warn">Nội dung đang chờ giáo viên duyệt</Badge>
       <p>{exam.description}</p>
+      <OfflineUnit level={level} group={`${level}-exam`} />
       <Note tone="info" title={`Đạt: mỗi phần từ ${exam.passPercent}% trở lên`}>
         Làm từng phần theo thứ tự nào cũng được, làm lại bao nhiêu lần cũng được; app giữ điểm cao
         nhất. Thời gian ghi ở mỗi phần chỉ để bạn tự canh, không có đồng hồ đếm ngược.

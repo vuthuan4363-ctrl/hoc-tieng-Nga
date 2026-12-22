@@ -1,0 +1,1753 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-21",
+  "level": "a1",
+  "order": 21,
+  "titleRu": "Где что стои́т?",
+  "titleVi": "Cái gì ở đâu? · nhà ở, đồ đạc, стои́т / лежи́т / виси́т",
+  "minutes": 55,
+  "topics": ["nhà ở", "đồ đạc", "vị trí", "thuê phòng"],
+  "goals": [
+    "Gọi tên các phòng và đồ đạc trong nhà.",
+    "Nói đồ vật ở đâu với стои́т, лежи́т, виси́т theo tư thế.",
+    "Chỉ vị trí: в / на + cách 6 (в шкафу́, на полу́), у và напро́тив + cách 2.",
+    "Nói mình sống ở tầng mấy.",
+    "Phân biệt т mềm và т cứng cuối từ: стоя́ть — стоя́т."
+  ],
+  "vocab": [
+    {
+      "id": "kukhnya",
+      "ru": "ку́хня",
+      "ipa": "ˈkuxnʲə",
+      "vi": ["bếp"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ку́хни",
+        "nomPl": "ку́хни"
+      },
+      "note": "Ở trong bếp: на ку́хне (dùng на).",
+      "examples": [
+        {
+          "ru": "Ма́ма гото́вит на ку́хне.",
+          "vi": "Mẹ nấu ăn trong bếp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spalnya",
+      "ru": "спа́льня",
+      "ipa": "ˈspalʲnʲə",
+      "vi": ["phòng ngủ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "спа́льни",
+        "nomPl": "спа́льни"
+      },
+      "examples": [
+        {
+          "ru": "В спа́льне стои́т крова́ть.",
+          "vi": "Trong phòng ngủ có cái giường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vannaya",
+      "ru": "ва́нная",
+      "ipa": "ˈvanːəjə",
+      "vi": ["phòng tắm"],
+      "pos": "noun",
+      "gender": "f",
+      "note": "Biến đổi như tính từ giống cái: в ва́нной.",
+      "examples": [
+        {
+          "ru": "Ва́нная спра́ва.",
+          "vi": "Phòng tắm ở bên phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "balkon",
+      "ru": "балко́н",
+      "ipa": "bɐlˈkon",
+      "vi": ["ban công"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "балко́на",
+        "nomPl": "балко́ны"
+      },
+      "note": "Ở ngoài ban công: на балко́не.",
+      "examples": [
+        {
+          "ru": "На балко́не мно́го цвето́в.",
+          "vi": "Ngoài ban công có nhiều hoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "etazh",
+      "ru": "эта́ж",
+      "ipa": "ɪˈtaʂ",
+      "vi": ["tầng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "этажа́",
+        "nomPl": "этажи́"
+      },
+      "note": "Ở tầng mấy: на пя́том этаже́. ж cuối từ đọc [ш].",
+      "examples": [
+        {
+          "ru": "Я живу́ на пя́том этаже́.",
+          "vi": "Tôi sống ở tầng năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dver",
+      "ru": "дверь",
+      "ipa": "dvʲerʲ",
+      "vi": ["cửa (ra vào)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "две́ри",
+        "nomPl": "две́ри"
+      },
+      "note": "Giống cái, tận cùng -ь.",
+      "examples": [
+        {
+          "ru": "Дверь спра́ва.",
+          "vi": "Cửa ở bên phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stena",
+      "ru": "стена́",
+      "ipa": "sʲtʲɪˈna",
+      "vi": ["tường"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "стены́",
+        "nomPl": "сте́ны"
+      },
+      "note": "Trọng âm dời: стена́, сте́ны; на стене́.",
+      "examples": [
+        {
+          "ru": "На стене́ виси́т карти́на.",
+          "vi": "Trên tường treo một bức tranh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pol",
+      "ru": "пол",
+      "ipa": "pol",
+      "vi": ["sàn nhà"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "по́ла",
+        "nomPl": "полы́"
+      },
+      "note": "Ở trên sàn: на полу́ (đuôi -у đặc biệt, có trọng âm).",
+      "examples": [
+        {
+          "ru": "Ко́шка лежи́т на полу́.",
+          "vi": "Con mèo nằm trên sàn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mebel",
+      "ru": "ме́бель",
+      "ipa": "ˈmʲebʲɪlʲ",
+      "vi": ["đồ đạc (bàn ghế, tủ giường)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ме́бели"
+      },
+      "note": "Chỉ dùng số ít: Ме́бель о́чень удо́бная.",
+      "examples": [
+        {
+          "ru": "В кварти́ре уже́ есть ме́бель.",
+          "vi": "Trong căn hộ đã có đồ đạc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "divan",
+      "ru": "дива́н",
+      "ipa": "dʲɪˈvan",
+      "vi": ["ghế sô-pha"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "дива́на",
+        "nomPl": "дива́ны"
+      },
+      "examples": [
+        {
+          "ru": "Дива́н стои́т у окна́.",
+          "vi": "Ghế sô-pha kê cạnh cửa sổ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kartina",
+      "ru": "карти́на",
+      "ipa": "kɐrˈtʲinə",
+      "vi": ["bức tranh"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "карти́ны",
+        "nomPl": "карти́ны"
+      },
+      "examples": [
+        {
+          "ru": "Э́то о́чень краси́вая карти́на.",
+          "vi": "Đây là một bức tranh rất đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polka",
+      "ru": "по́лка",
+      "ipa": "ˈpolkə",
+      "vi": ["giá, kệ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "по́лки",
+        "nomPl": "по́лки"
+      },
+      "examples": [
+        {
+          "ru": "Кни́ги стоя́т на по́лке.",
+          "vi": "Sách được xếp trên kệ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zerkalo",
+      "ru": "зе́ркало",
+      "ipa": "ˈzʲerkələ",
+      "vi": ["gương"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "зе́ркала",
+        "nomPl": "зеркала́"
+      },
+      "note": "Trọng âm dời ở số nhiều: зеркала́.",
+      "examples": [
+        {
+          "ru": "Зе́ркало виси́т в ва́нной.",
+          "vi": "Cái gương treo trong phòng tắm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kovyor",
+      "ru": "ковёр",
+      "ipa": "kɐˈvʲor",
+      "vi": ["thảm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ковра́",
+        "nomPl": "ковры́"
+      },
+      "note": "Mất ё khi biến đổi: ковёр → ковра́, на ковре́.",
+      "examples": [
+        {
+          "ru": "На полу́ лежи́т ковёр.",
+          "vi": "Trên sàn trải một tấm thảm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "televizor",
+      "ru": "телеви́зор",
+      "ipa": "tʲɪlʲɪˈvʲizər",
+      "vi": ["ti vi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "телеви́зора",
+        "nomPl": "телеви́зоры"
+      },
+      "examples": [
+        {
+          "ru": "Телеви́зор стои́т напро́тив дива́на.",
+          "vi": "Ti vi đặt đối diện ghế sô-pha."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stoyat",
+      "ru": "стоя́ть",
+      "ipa": "stɐˈjætʲ",
+      "vi": ["đứng; được đặt (đứng thẳng)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "стою́",
+        "pres2sg": "стои́шь",
+        "pres3pl": "стоя́т"
+      },
+      "note": "Nhóm 2. Dùng cho đồ vật đứng thẳng: bàn, tủ, giường, sách xếp đứng.",
+      "examples": [
+        {
+          "ru": "Стол стои́т у окна́.",
+          "vi": "Cái bàn kê cạnh cửa sổ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "viset",
+      "ru": "висе́ть",
+      "ipa": "vʲɪˈsʲetʲ",
+      "vi": ["treo"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "вишу́",
+        "pres2sg": "виси́шь",
+        "pres3pl": "вися́т"
+      },
+      "note": "Nhóm 2, с → ш ở ngôi я: вишу́. Dùng cho tranh, gương, đèn, áo trong tủ.",
+      "examples": [
+        {
+          "ru": "Карти́на виси́т на стене́.",
+          "vi": "Bức tranh treo trên tường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "naprotiv",
+      "ru": "напро́тив",
+      "ipa": "nɐˈprotʲɪf",
+      "vi": ["đối diện"],
+      "pos": "prep",
+      "note": "напро́тив + cách 2: напро́тив окна́, напро́тив две́ри.",
+      "examples": [
+        {
+          "ru": "Шкаф стои́т напро́тив две́ри.",
+          "vi": "Cái tủ kê đối diện cửa ra vào."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svetlyj",
+      "ru": "све́тлый",
+      "ipa": "ˈsvʲetlɨj",
+      "vi": ["sáng sủa; (màu) nhạt"],
+      "pos": "adj",
+      "forms": {
+        "fem": "све́тлая",
+        "neut": "све́тлое",
+        "plural": "све́тлые"
+      },
+      "examples": [
+        {
+          "ru": "У нас све́тлая ко́мната.",
+          "vi": "Phòng chúng tôi sáng sủa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tyomnyj",
+      "ru": "тёмный",
+      "ipa": "ˈtʲomnɨj",
+      "vi": ["tối; (màu) đậm"],
+      "pos": "adj",
+      "forms": {
+        "fem": "тёмная",
+        "neut": "тёмное",
+        "plural": "тёмные"
+      },
+      "examples": [
+        {
+          "ru": "Ко́мната ма́ленькая и тёмная.",
+          "vi": "Phòng nhỏ và tối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khozyajka",
+      "ru": "хозя́йка",
+      "ipa": "xɐˈzʲæjkə",
+      "vi": ["bà chủ nhà, chủ nhà (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "хозя́йки",
+        "nomPl": "хозя́йки"
+      },
+      "examples": [
+        {
+          "ru": "Хозя́йка кварти́ры живёт ря́дом.",
+          "vi": "Bà chủ căn hộ sống ở gần đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Phòng mới của Minh",
+    "situation": "Minh thuê một phòng trong căn hộ. Bà chủ nhà dẫn Minh đi xem.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Хозя́йка",
+        "role": "bà chủ nhà",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "host",
+        "ru": "Здра́вствуйте! Вот ва́ша ко́мната.",
+        "vi": "Chào cháu! Đây là phòng của cháu."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Кака́я све́тлая ко́мната! И окно́ большо́е.",
+        "vi": "Phòng sáng quá! Cửa sổ cũng to nữa."
+      },
+      {
+        "speaker": "host",
+        "ru": "Да. Крова́ть стои́т здесь, сле́ва, а стол — у окна́.",
+        "vi": "Ừ. Giường kê ở đây, bên trái, còn bàn thì cạnh cửa sổ."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А где шкаф?",
+        "vi": "Thế tủ ở đâu ạ?"
+      },
+      {
+        "speaker": "host",
+        "ru": "Шкаф стои́т напро́тив две́ри. А вот на стене́ виси́т зе́ркало.",
+        "vi": "Tủ kê đối diện cửa ra vào. Còn đây, trên tường có treo cái gương."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Отли́чно! А где ку́хня?",
+        "vi": "Tuyệt quá! Thế bếp ở đâu ạ?"
+      },
+      {
+        "speaker": "host",
+        "ru": "Ку́хня спра́ва. Там стои́т холоди́льник, и там мы обы́чно у́жинаем.",
+        "vi": "Bếp ở bên phải. Ở đó có tủ lạnh, và chúng ta thường ăn tối ở đó."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А что лежи́т на по́лке?",
+        "vi": "Còn cái gì để trên kệ thế ạ?"
+      },
+      {
+        "speaker": "host",
+        "ru": "Э́то кни́ги. Мо́жете их чита́ть.",
+        "vi": "Đó là sách. Cháu cứ lấy đọc nhé."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Спаси́бо! Мне о́чень нра́вится кварти́ра. Здесь о́чень ую́тно!",
+        "vi": "Cháu cảm ơn ạ! Cháu rất thích căn hộ. Ở đây ấm cúng quá!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "стои́т, лежи́т hay виси́т?",
+      "id": "a1-21.g.stoyat-lezhat-viset",
+      "summary": "Tiếng Việt nói «cái bàn ở…», «quyển sách để…». Tiếng Nga chọn động từ theo tư thế của đồ vật: đứng thẳng → стои́т, nằm ngang → лежи́т, treo → виси́т.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba động từ vị trí",
+          "head": ["Tư thế", "Động từ", "Ví dụ"],
+          "rows": [
+            ["đứng thẳng", "стои́т / стоя́т", "Шкаф стои́т у стены́."],
+            ["nằm ngang", "лежи́т / лежа́т", "Ковёр лежи́т на полу́."],
+            ["treo", "виси́т / вися́т", "Пла́тья вися́т в шкафу́."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Cùng một đồ vật, hai cách",
+          "text": "Sách xếp đứng trên kệ: кни́ги стоя́т на по́лке. Sách đặt nằm trên bàn: кни́га лежи́т на столе́. Chén, cốc, đĩa trên bàn: стоя́т."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Chia như говори́ть",
+          "text": "Cả ba thuộc nhóm 2: стои́т — стоя́т, лежи́т — лежа́т, виси́т — вися́т."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Где стои́т крова́ть?",
+              "vi": "Giường kê ở đâu?"
+            },
+            {
+              "ru": "Ключи́ лежа́т на столе́.",
+              "vi": "Chìa khoá để trên bàn."
+            },
+            {
+              "ru": "На стене́ вися́т карти́ны.",
+              "vi": "Trên tường treo những bức tranh."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng chung «ở», «để», «có». Tiếng Nga bắt buộc chọn стои́т / лежи́т / виси́т theo tư thế đồ vật.",
+        "Câu «Trong phòng có cái giường» rất tự nhiên với стои́т: В ко́мнате стои́т крова́ть."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Ở đâu? на столе́, в шкафу́, напро́тив окна́",
+      "id": "a1-21.g.gde-mesto",
+      "summary": "Hầu hết dùng в / на + cách 6 (на столе́, в ко́мнате). Một số từ có đuôi riêng -у́ sau в / на: в шкафу́, на полу́. у, напро́тив đi với cách 2: у окна́, напро́тив две́ри.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chỉ vị trí",
+          "head": ["Giới từ", "Cách", "Ví dụ"],
+          "rows": [
+            ["в, на", "6", "на столе́, на стене́, в ку́хне"],
+            ["в, на (đuôi -у́)", "6 đặc biệt", "в шкафу́, на полу́"],
+            ["у (cạnh)", "2", "у окна́, у стены́"],
+            ["напро́тив (đối diện)", "2", "напро́тив две́ри"],
+            ["сле́ва, спра́ва", "—", "Ку́хня спра́ва."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "в шкафу́, на полу́",
+          "text": "шкаф và пол không dùng đuôi -е sau в / на, mà dùng -у́ có trọng âm: в шкафу́, на полу́. Học thuộc như từ mới."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Пла́тье виси́т в шкафу́.",
+              "vi": "Cái váy treo trong tủ."
+            },
+            {
+              "ru": "Ко́шка лежи́т на полу́.",
+              "vi": "Con mèo nằm trên sàn."
+            },
+            {
+              "ru": "Дива́н стои́т у окна́.",
+              "vi": "Ghế sô-pha kê cạnh cửa sổ."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt có «trên, trong, cạnh, đối diện» và danh từ không đổi. Tiếng Nga: giới từ quyết định cách của danh từ đi sau.",
+        "на ку́хне: tiếng Nga coi bếp là «bề mặt» nên dùng на, dù tiếng Việt nói «trong bếp»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "т mềm cuối từ: стоя́ть — стоя́т",
+    "id": "a1-21.pr.t-soft",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nguyên thể tận cùng -ть, có т mềm [tʲ]: стоя́ть. Ngôi они́ tận cùng -т cứng [t]: стоя́т. Chỉ một âm cuối khác nhau, mà nghĩa khác hẳn."
+      },
+      {
+        "kind": "p",
+        "text": "Với т mềm, mặt lưỡi nâng lên vòm miệng, nghe gần như có một chút [ть-i] rất nhẹ ở cuối. Với т cứng, đầu lưỡi chạm răng rồi dừng gọn."
+      },
+      {
+        "kind": "table",
+        "caption": "Cặp tối thiểu",
+        "head": ["Nguyên thể (т mềm)", "Ngôi они́ (т cứng)"],
+        "rows": [
+          ["стоя́ть", "стоя́т"],
+          ["лежа́ть", "лежа́т"],
+          ["говори́ть", "говоря́т"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng nuốt âm cuối",
+        "text": "Người Việt hay bỏ hẳn phụ âm cuối hoặc đọc mọi -т giống nhau. Hãy để ý ь: có ь là mềm."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "стоя́ть — стоя́т",
+        "vi": "đứng (nguyên thể) — họ / chúng đứng"
+      },
+      {
+        "ru": "лежа́ть — лежа́т",
+        "vi": "nằm (nguyên thể) — chúng nằm"
+      },
+      {
+        "ru": "Кни́ги стоя́т на по́лке.",
+        "vi": "Sách xếp trên kệ."
+      },
+      {
+        "ru": "Ковёр лежи́т на полу́.",
+        "vi": "Thảm trải trên sàn."
+      }
+    ],
+    "exercises": ["a1-21.p10", "a1-21.p11", "a1-21.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-21.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ку́хня",
+          "right": "bếp"
+        },
+        {
+          "left": "спа́льня",
+          "right": "phòng ngủ"
+        },
+        {
+          "left": "ва́нная",
+          "right": "phòng tắm"
+        },
+        {
+          "left": "стена́",
+          "right": "tường"
+        },
+        {
+          "left": "пол",
+          "right": "sàn nhà"
+        },
+        {
+          "left": "дверь",
+          "right": "cửa ra vào"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "дива́н",
+          "right": "ghế sô-pha"
+        },
+        {
+          "left": "зе́ркало",
+          "right": "gương"
+        },
+        {
+          "left": "ковёр",
+          "right": "thảm"
+        },
+        {
+          "left": "по́лка",
+          "right": "kệ"
+        },
+        {
+          "left": "карти́на",
+          "right": "bức tranh"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p03",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-21.g.stoyat-lezhat-viset",
+      "difficulty": 1,
+      "prompt": "Карти́на … на стене́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "виси́т",
+          "correct": true,
+          "explain": "Tranh treo trên tường → виси́т."
+        },
+        {
+          "text": "стои́т",
+          "correct": false,
+          "explain": "стои́т dùng cho đồ đứng thẳng trên sàn, bàn."
+        },
+        {
+          "text": "лежи́т",
+          "correct": false,
+          "explain": "лежи́т dùng cho đồ nằm ngang."
+        },
+        {
+          "text": "вися́т",
+          "correct": false,
+          "explain": "вися́т là số nhiều; карти́на số ít."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p04",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-21.g.stoyat-lezhat-viset",
+      "difficulty": 1,
+      "prompt": "Ковёр … на полу́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "лежи́т",
+          "correct": true,
+          "explain": "Thảm nằm ngang trên sàn → лежи́т."
+        },
+        {
+          "text": "стои́т",
+          "correct": false,
+          "explain": "Thảm không đứng thẳng."
+        },
+        {
+          "text": "виси́т",
+          "correct": false,
+          "explain": "Thảm trải trên sàn, không treo."
+        },
+        {
+          "text": "лежа́т",
+          "correct": false,
+          "explain": "ковёр số ít → лежи́т."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-21.g.stoyat-lezhat-viset",
+      "difficulty": 2,
+      "text": "Кни́ги [[0]] на по́лке, а телефо́н [[1]] на столе́.",
+      "translation": "Sách xếp trên kệ, còn điện thoại để trên bàn.",
+      "gaps": [
+        {
+          "answers": ["стоя́т"],
+          "options": ["стоя́т", "стои́т", "вися́т"],
+          "traps": [
+            {
+              "answer": "стои́т",
+              "explain": "кни́ги số nhiều → стоя́т."
+            },
+            {
+              "answer": "вися́т",
+              "explain": "Sách trên kệ không treo."
+            }
+          ]
+        },
+        {
+          "answers": ["лежи́т"],
+          "options": ["лежи́т", "стои́т", "лежа́т"],
+          "traps": [
+            {
+              "answer": "стои́т",
+              "explain": "Điện thoại đặt nằm trên bàn → лежи́т."
+            },
+            {
+              "answer": "лежа́т",
+              "explain": "телефо́н số ít."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p06",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-21.g.gde-mesto",
+      "difficulty": 2,
+      "prompt": "Пла́тье виси́т в …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "шкафу́",
+          "correct": true,
+          "explain": "Sau в, шкаф có đuôi đặc biệt -у́: в шкафу́."
+        },
+        {
+          "text": "шка́фе",
+          "correct": false,
+          "explain": "шкаф không dùng đuôi -е ở đây."
+        },
+        {
+          "text": "шкаф",
+          "correct": false,
+          "explain": "Cần cách 6."
+        },
+        {
+          "text": "шка́фа",
+          "correct": false,
+          "explain": "шка́фа là cách 2."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p07",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-21.g.gde-mesto",
+      "difficulty": 2,
+      "prompt": "Дива́н стои́т напро́тив …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "окна́",
+          "correct": true,
+          "explain": "напро́тив + cách 2: окна́."
+        },
+        {
+          "text": "окне́",
+          "correct": false,
+          "explain": "окне́ là cách 6; напро́тив cần cách 2."
+        },
+        {
+          "text": "окно́",
+          "correct": false,
+          "explain": "Cần cách 2."
+        },
+        {
+          "text": "окну́",
+          "correct": false,
+          "explain": "окну́ là cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-21.g.gde-mesto",
+      "difficulty": 3,
+      "text": "Ко́шка лежи́т на [[0]], а ма́ма гото́вит на [[1]].",
+      "translation": "Con mèo nằm trên sàn, còn mẹ nấu ăn trong bếp.",
+      "gaps": [
+        {
+          "answers": ["полу́"],
+          "options": ["полу́", "по́ле", "пол"],
+          "traps": [
+            {
+              "answer": "по́ле",
+              "explain": "Sau на, пол có đuôi -у́: на полу́."
+            },
+            {
+              "answer": "пол",
+              "explain": "Cần cách 6."
+            }
+          ]
+        },
+        {
+          "answers": ["ку́хне"],
+          "options": ["ку́хне", "ку́хню", "ку́хня"],
+          "traps": [
+            {
+              "answer": "ку́хню",
+              "explain": "ку́хню là cách 4 (đi đâu)."
+            },
+            {
+              "answer": "ку́хня",
+              "explain": "Cần cách 6."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p09",
+      "type": "inflect",
+      "instruction": "Chia động từ.",
+      "skill": "grammar",
+      "grammarPoint": "a1-21.g.stoyat-lezhat-viset",
+      "difficulty": 3,
+      "text": "Пла́тья [[0]] в шкафу́, а я [[1]] на дива́не.",
+      "translation": "Váy treo trong tủ, còn tôi nằm trên ghế sô-pha.",
+      "gaps": [
+        {
+          "base": "висе́ть",
+          "form": "они́",
+          "answers": ["вися́т"],
+          "traps": [
+            {
+              "answer": "виси́т",
+              "explain": "пла́тья số nhiều → вися́т."
+            }
+          ]
+        },
+        {
+          "base": "лежа́ть",
+          "form": "я",
+          "answers": ["лежу́"],
+          "traps": [
+            {
+              "answer": "лежа́ю",
+              "explain": "Nhóm 2: лежу́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p10",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["стоя́ть", "стоя́т"],
+      "play": 0,
+      "explainPair": "стоя́ть kết thúc bằng т mềm [tʲ]; стоя́т kết thúc bằng т cứng [t].",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Они́ стоя́т у окна́."
+      },
+      "prompt": "Bạn nghe стоя́ть hay стоя́т?",
+      "options": [
+        {
+          "text": "стоя́т",
+          "correct": true,
+          "explain": "Sau они́ là ngôi они́: стоя́т, т cứng."
+        },
+        {
+          "text": "стоя́ть",
+          "correct": false,
+          "explain": "Không có т mềm ở cuối."
+        },
+        {
+          "text": "стои́т",
+          "correct": false,
+          "explain": "стои́т là ngôi он."
+        },
+        {
+          "text": "стою́",
+          "correct": false,
+          "explain": "стою́ là ngôi я."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "стена́ nhấn ở âm cuối; ковёр có ё nên nhấn ở ё.",
+      "words": ["стена́", "зе́ркало", "ковёр", "телеви́зор", "напро́тив", "хозя́йка"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bức tranh treo trên tường.",
+      "answers": ["Карти́на виси́т на стене́.", "На стене́ виси́т карти́на."],
+      "traps": [
+        {
+          "answer": "Карти́на стои́т на стене́.",
+          "explain": "Tranh treo → виси́т."
+        },
+        {
+          "answer": "Карти́на виси́т на стена́.",
+          "explain": "на + cách 6: на стене́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cái váy treo trong tủ.",
+      "answers": ["Пла́тье виси́т в шкафу́.", "В шкафу́ виси́т пла́тье."],
+      "traps": [
+        {
+          "answer": "Пла́тье виси́т в шка́фе.",
+          "explain": "в шкафу́ (đuôi -у́)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi sống ở tầng năm.",
+      "answers": ["Я живу́ на пя́том этаже́."],
+      "traps": [
+        {
+          "answer": "Я живу́ в пя́том этаже́.",
+          "explain": "Tầng dùng на: на этаже́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Thảm nằm ngang → лежи́т.",
+      "sentence": "Ковёр стои́т на полу́.",
+      "errorIndex": 1,
+      "corrections": ["лежи́т"],
+      "translation": "Tấm thảm trải trên sàn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "напро́тив + cách 2: две́ри.",
+      "sentence": "Шкаф стои́т напро́тив дверь.",
+      "errorIndex": 3,
+      "corrections": ["две́ри"],
+      "translation": "Cái tủ kê đối diện cửa ra vào.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "ва́нная biến đổi như tính từ: в ва́нной.",
+      "sentence": "Зе́ркало виси́т в ва́нная.",
+      "errorIndex": 3,
+      "corrections": ["ва́нной"],
+      "translation": "Cái gương treo trong phòng tắm.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "На стене́ виси́т зе́ркало.",
+      "alternatives": ["Зе́ркало виси́т на стене́."],
+      "translation": "Trên tường treo một cái gương.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Ключи́ лежа́т на столе́.",
+      "alternatives": ["На столе́ лежа́т ключи́."],
+      "translation": "Chìa khoá để trên bàn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Я живу́ в общежи́тии на тре́тьем этаже́. Моя́ ко́мната ма́ленькая, но све́тлая. У окна́ стои́т стол, а сле́ва — крова́ть. На стене́ вися́т фотогра́фии мое́й семьи́. Ку́хня ря́дом.",
+      "translation": "Tôi sống ở ký túc xá, tầng ba. Phòng tôi nhỏ nhưng sáng sủa. Cạnh cửa sổ kê cái bàn, còn bên trái là giường. Trên tường treo ảnh gia đình tôi. Bếp ở ngay bên cạnh.",
+      "statements": [
+        {
+          "text": "Phòng của người viết sáng sủa.",
+          "answer": "true",
+          "explain": "Моя́ ко́мната ма́ленькая, но све́тлая."
+        },
+        {
+          "text": "Giường kê cạnh cửa sổ.",
+          "answer": "false",
+          "explain": "Cạnh cửa sổ là bàn; giường ở bên trái."
+        },
+        {
+          "text": "Trong phòng có ti vi.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về ti vi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Где мой телефо́н?", "Он лежи́т на дива́не.", "А где ключи́?", "Вот они́, на по́лке."],
+      "translation": [
+        "Điện thoại của mình đâu nhỉ?",
+        "Nó ở trên ghế sô-pha.",
+        "Thế chìa khoá đâu?",
+        "Đây này, trên kệ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Trong phòng ngủ có cái giường và cái tủ.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В спа́льне стоя́т крова́ть и шкаф.",
+          "correct": true,
+          "explain": "Hai đồ vật đứng thẳng → стоя́т; в + cách 6: в спа́льне."
+        },
+        {
+          "text": "В спа́льне лежа́т крова́ть и шкаф.",
+          "correct": false,
+          "explain": "Giường và tủ kê đứng → стоя́т."
+        },
+        {
+          "text": "В спа́льня стоя́т крова́ть и шкаф.",
+          "correct": false,
+          "explain": "в + cách 6: в спа́льне."
+        },
+        {
+          "text": "В спа́льне виси́т крова́ть и шкаф.",
+          "correct": false,
+          "explain": "Giường và tủ không treo."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: căn hộ mới",
+    "intro": "Một cô gái kể về căn hộ mới của mình.",
+    "audio": [
+      {
+        "ru": "Э́то моя́ но́вая кварти́ра. Она́ на пя́том этаже́. Здесь есть спа́льня, ку́хня и ва́нная. В спа́льне стои́т большо́й шкаф, а на полу́ лежи́т ковёр. На ку́хне стои́т ма́ленький стол. А на балко́не мно́го цвето́в.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Đây là căn hộ mới của tôi. Nó ở tầng năm. Ở đây có phòng ngủ, bếp và phòng tắm. Trong phòng ngủ kê một cái tủ lớn, còn trên sàn trải một tấm thảm. Trong bếp kê một cái bàn nhỏ. Còn ngoài ban công có nhiều hoa.",
+    "exercises": [
+      {
+        "id": "a1-21.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Э́то моя́ но́вая кварти́ра. Она́ на пя́том этаже́. Здесь есть спа́льня, ку́хня и ва́нная. В спа́льне стои́т большо́й шкаф, а на полу́ лежи́т ковёр. На ку́хне стои́т ма́ленький стол. А на балко́не мно́го цвето́в."
+        },
+        "prompt": "Căn hộ ở tầng mấy?",
+        "options": [
+          {
+            "text": "Tầng năm",
+            "correct": true,
+            "explain": "на пя́том этаже́."
+          },
+          {
+            "text": "Tầng ba",
+            "correct": false,
+            "explain": "Hãy nghe lại: пя́том = thứ năm."
+          },
+          {
+            "text": "Tầng một",
+            "correct": false,
+            "explain": "Không phải tầng một."
+          },
+          {
+            "text": "Tầng mười",
+            "correct": false,
+            "explain": "Không phải tầng mười."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Э́то моя́ но́вая кварти́ра. Она́ на пя́том этаже́. Здесь есть спа́льня, ку́хня и ва́нная. В спа́льне стои́т большо́й шкаф, а на полу́ лежи́т ковёр. На ку́хне стои́т ма́ленький стол. А на балко́не мно́го цвето́в."
+        },
+        "prompt": "Trên sàn phòng ngủ có gì?",
+        "options": [
+          {
+            "text": "Một tấm thảm",
+            "correct": true,
+            "explain": "на полу́ лежи́т ковёр."
+          },
+          {
+            "text": "Một cái tủ lớn",
+            "correct": false,
+            "explain": "Tủ kê trong phòng, không nói «trên sàn»."
+          },
+          {
+            "text": "Một cái bàn nhỏ",
+            "correct": false,
+            "explain": "Bàn nhỏ ở trong bếp."
+          },
+          {
+            "text": "Nhiều hoa",
+            "correct": false,
+            "explain": "Hoa ở ngoài ban công."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "на полу́ có đuôi -у́ đặc biệt.",
+        "audio": {
+          "ru": "Ковёр лежи́т на полу́."
+        },
+        "answers": ["Ковёр лежи́т на полу́."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: phòng của tôi",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý т mềm ở cuối nguyên thể.",
+    "lines": [
+      {
+        "ru": "Где стои́т крова́ть?",
+        "vi": "Giường kê ở đâu?"
+      },
+      {
+        "ru": "Крова́ть стои́т у окна́.",
+        "vi": "Giường kê cạnh cửa sổ."
+      },
+      {
+        "ru": "На стене́ виси́т карти́на.",
+        "vi": "Trên tường treo một bức tranh."
+      },
+      {
+        "ru": "Ковёр лежи́т на полу́.",
+        "vi": "Thảm trải trên sàn."
+      },
+      {
+        "ru": "Я живу́ на тре́тьем этаже́.",
+        "vi": "Tôi sống ở tầng ba."
+      }
+    ],
+    "tasks": [
+      "Tả phòng của bạn trong 5–6 câu: đồ vật nào, ở đâu, đứng, nằm hay treo.",
+      "Làm việc theo cặp: một người tả phòng, người kia vẽ sơ đồ theo lời tả rồi so sánh.",
+      "Ghi âm «стоя́ть — стоя́т, лежа́ть — лежа́т»; nghe lại: т mềm và т cứng đã khác nhau chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: căn hộ mơ ước",
+    "exercises": [
+      {
+        "id": "a1-21.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu tả phòng hoặc căn hộ của bạn: ở tầng mấy, có những phòng nào, đồ vật gì ở đâu (стои́т, лежи́т, виси́т).",
+        "sample": "Я живу́ в кварти́ре на пя́том этаже́. У нас есть спа́льня, ку́хня, ва́нная и балко́н. В спа́льне стоя́т крова́ть и шкаф. На стене́ виси́т большо́е зе́ркало. На полу́ лежи́т си́ний ковёр. На ку́хне стои́т холоди́льник. Мне о́чень нра́вится на́ша кварти́ра.",
+        "sampleTranslation": "Tôi sống trong một căn hộ ở tầng năm. Nhà chúng tôi có phòng ngủ, bếp, phòng tắm và ban công. Trong phòng ngủ kê giường và tủ. Trên tường treo một cái gương lớn. Trên sàn trải tấm thảm xanh lam. Trong bếp có tủ lạnh. Tôi rất thích căn hộ của chúng tôi.",
+        "criteria": [
+          "стои́т / лежи́т / виси́т đúng tư thế và đúng số.",
+          "в / на + cách 6; в шкафу́, на полу́.",
+          "Có на … этаже́.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 25,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Ti vi đặt đối diện ghế sô-pha.",
+        "answers": ["Телеви́зор стои́т напро́тив дива́на.", "Напро́тив дива́на стои́т телеви́зор."],
+        "traps": [
+          {
+            "answer": "Телеви́зор стои́т напро́тив дива́н.",
+            "explain": "напро́тив + cách 2: дива́на."
+          },
+          {
+            "answer": "Телеви́зор лежи́т напро́тив дива́на.",
+            "explain": "Ti vi đặt đứng → стои́т."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: nhà ở của người Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Phần lớn người Nga ở thành phố sống trong căn hộ chung cư nhiều tầng. Người Nga đếm phòng không tính bếp: «căn hộ hai phòng» gồm hai phòng ở cộng bếp, phòng tắm."
+      },
+      {
+        "kind": "p",
+        "text": "Sinh viên thường ở ký túc xá, mỗi phòng hai, ba người, bếp và phòng tắm dùng chung theo tầng. Nhiều sinh viên thuê một phòng trong căn hộ của người dân."
+      },
+      {
+        "kind": "p",
+        "text": "Bếp là trung tâm của căn hộ: người Nga hay ngồi uống trà và trò chuyện trong bếp đến khuya. Mùa đông hệ thống sưởi trung tâm chạy suốt, nên trong nhà rất ấm."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Vào nhà người Nga",
+        "text": "Cởi giày ở cửa, đi dép trong nhà chủ đưa. Không bắt tay hay trao đồ qua ngưỡng cửa: người Nga coi đó là điều không may."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["đồ đứng thẳng", "стои́т / стоя́т", "Шкаф стои́т у стены́."],
+        ["đồ nằm ngang", "лежи́т / лежа́т", "Ковёр лежи́т на полу́."],
+        ["đồ treo", "виси́т / вися́т", "Карти́на виси́т на стене́."],
+        ["vị trí", "в / на + cách 6; у, напро́тив + cách 2", "в шкафу́, у окна́"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-21.t01",
+        "type": "mcq",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Зе́ркало … на стене́.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "виси́т",
+            "correct": true,
+            "explain": "Gương treo."
+          },
+          {
+            "text": "лежи́т",
+            "correct": false,
+            "explain": "Đồ nằm ngang."
+          },
+          {
+            "text": "стои́т",
+            "correct": false,
+            "explain": "Đồ đứng thẳng."
+          },
+          {
+            "text": "вися́т",
+            "correct": false,
+            "explain": "Số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t02",
+        "type": "mcq",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Холоди́льник … на ку́хне.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "стои́т",
+            "correct": true,
+            "explain": "Tủ lạnh đứng thẳng."
+          },
+          {
+            "text": "лежи́т",
+            "correct": false,
+            "explain": "Không nằm ngang."
+          },
+          {
+            "text": "виси́т",
+            "correct": false,
+            "explain": "Không treo."
+          },
+          {
+            "text": "стоя́т",
+            "correct": false,
+            "explain": "Số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Ко́шка лежи́т на …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "полу́",
+            "correct": true,
+            "explain": "на полу́."
+          },
+          {
+            "text": "по́ле",
+            "correct": false,
+            "explain": "пол dùng -у́."
+          },
+          {
+            "text": "пол",
+            "correct": false,
+            "explain": "Cần cách 6."
+          },
+          {
+            "text": "по́ла",
+            "correct": false,
+            "explain": "Cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Стол стои́т у …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "окна́",
+            "correct": true,
+            "explain": "у + cách 2."
+          },
+          {
+            "text": "окне́",
+            "correct": false,
+            "explain": "Cách 6."
+          },
+          {
+            "text": "окно́",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "окно́м",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "эта́ж",
+            "right": "tầng"
+          },
+          {
+            "left": "ме́бель",
+            "right": "đồ đạc"
+          },
+          {
+            "left": "хозя́йка",
+            "right": "chủ nhà (nữ)"
+          },
+          {
+            "left": "напро́тив",
+            "right": "đối diện"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Ключи́ лежа́т в шкафу́."
+        },
+        "prompt": "Chìa khoá ở đâu?",
+        "options": [
+          {
+            "text": "Trong tủ",
+            "correct": true,
+            "explain": "в шкафу́ = trong tủ."
+          },
+          {
+            "text": "Trên bàn",
+            "correct": false,
+            "explain": "Không có столе́."
+          },
+          {
+            "text": "Trên sàn",
+            "correct": false,
+            "explain": "Không có полу́."
+          },
+          {
+            "text": "Cạnh cửa sổ",
+            "correct": false,
+            "explain": "Không có у окна́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Sách xếp trên kệ.",
+        "answers": ["Кни́ги стоя́т на по́лке.", "На по́лке стоя́т кни́ги."],
+        "traps": [
+          {
+            "answer": "Кни́ги стои́т на по́лке.",
+            "explain": "кни́ги số nhiều → стоя́т."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["ку́хня", "стена́", "балко́н"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "карти́ны số nhiều → вися́т.",
+        "sentence": "Карти́ны виси́т на стене́.",
+        "errorIndex": 1,
+        "corrections": ["вися́т"],
+        "translation": "Những bức tranh treo trên tường.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-21.t10",
+        "type": "inflect",
+        "instruction": "Chia động từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я [[0]] на дива́не и чита́ю.",
+        "translation": "Tôi nằm trên ghế sô-pha và đọc sách.",
+        "gaps": [
+          {
+            "base": "лежа́ть",
+            "form": "я",
+            "answers": ["лежу́"],
+            "traps": [
+              {
+                "answer": "лежи́т",
+                "explain": "Ngôi я: лежу́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
