@@ -876,6 +876,145 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       <path d="M0 264 H400 V320 H0z" fill="#1F36B8" />
     </>
   ),
+  /** A2-01, gặp lại sau kỳ nghỉ: va li dán nhãn, mặt trời, hai cốc trà. */
+  suitcase: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#A3B0FF" />
+      <circle cx="330" cy="68" r="30" fill="#FFE59A" />
+      <path d="M0 262 H400 V320 H0z" fill="#1F36B8" />
+      <path
+        d="M126 118 v-28 q0 -12 12 -12 h44 q12 0 12 12 v28"
+        stroke="#1F36B8"
+        stroke-width="10"
+        fill="none"
+      />
+      <rect x="86" y="116" width="148" height="138" rx="18" fill={`url(#${id}-red)`} />
+      <g stroke="#C1121F" stroke-width="8">
+        <path d="M124 122 V248 M196 122 V248" />
+      </g>
+      <circle cx="160" cy="160" r="20" fill={`url(#${id}-gold)`} />
+      <rect
+        x="140"
+        y="200"
+        width="44"
+        height="28"
+        rx="6"
+        fill="#E9EDFF"
+        transform="rotate(-8 162 214)"
+      />
+      <g fill="#1F36B8">
+        <circle cx="106" cy="258" r="8" />
+        <circle cx="214" cy="258" r="8" />
+      </g>
+      <g fill="#E9EDFF">
+        <path d="M262 206 h44 v36 q0 14 -14 14 h-16 q-14 0 -14 -14z" />
+        <path d="M318 206 h44 v36 q0 14 -14 14 h-16 q-14 0 -14 -14z" />
+      </g>
+      <g fill={`url(#${id}-gold)`}>
+        <rect x="266" y="212" width="36" height="10" rx="3" />
+        <rect x="322" y="212" width="36" height="10" rx="3" />
+      </g>
+      <path
+        d="M276 196 q-8 -12 0 -24 M292 196 q-8 -12 0 -24 M332 196 q-8 -12 0 -24 M348 196 q-8 -12 0 -24"
+        stroke="#fff"
+        stroke-width="3"
+        fill="none"
+        opacity=".7"
+      />
+    </>
+  ),
+  /** A2-02, quà tặng: ba hộp quà buộc nơ, bó hoa. */
+  gifts: (id) => (
+    <>
+      <Sky id={id} top="#3D5BF0" bottom="#93A2FF" />
+      <path d="M0 258 H400 V320 H0z" fill="#1F36B8" />
+      <rect x="60" y="150" width="120" height="108" rx="10" fill={`url(#${id}-red)`} />
+      <rect x="52" y="134" width="136" height="26" rx="8" fill="#C1121F" />
+      <rect x="112" y="134" width="16" height="124" fill={`url(#${id}-gold)`} />
+      <path d="M120 134 q-34 -34 -40 -6 q4 14 40 6 q34 -34 40 -6 q-4 14 -40 6z" fill="#FFD873" />
+      <rect x="196" y="186" width="96" height="72" rx="10" fill={`url(#${id}-gold)`} />
+      <rect x="190" y="174" width="108" height="20" rx="6" fill="#F2A900" />
+      <rect x="236" y="174" width="14" height="84" fill="#E9EDFF" />
+      <path d="M243 174 q-24 -26 -30 -4 q4 10 30 4 q24 -26 30 -4 q-4 10 -30 4z" fill="#fff" />
+      <rect x="306" y="214" width="64" height="44" rx="8" fill="#E9EDFF" />
+      <rect x="332" y="214" width="12" height="44" fill="#E63946" />
+      <g stroke="#0B7A4F" stroke-width="5" stroke-linecap="round">
+        <path d="M330 206 l8 -66 M338 206 l18 -58 M346 206 l-2 -70" />
+      </g>
+      <g fill={`url(#${id}-red)`}>
+        <circle cx="334" cy="138" r="14" />
+        <circle cx="358" cy="146" r="12" />
+      </g>
+      <circle cx="342" cy="130" r="13" fill="#FFD873" />
+    </>
+  ),
+  /** A2-03, bạn bè: hai cốc chạm nhau, trái tim, nốt nhạc. */
+  friends: (id) => (
+    <>
+      <Sky id={id} top="#4D66F2" bottom="#B5C0FF" />
+      <path d="M0 256 H400 V320 H0z" fill="#1F36B8" />
+      <g transform="rotate(-12 150 190)">
+        <path d="M100 130 h96 v100 q0 26 -26 26 h-44 q-26 0 -26 -26z" fill={`url(#${id}-red)`} />
+        <path
+          d="M196 150 q34 0 34 30 q0 30 -34 30"
+          stroke="#C1121F"
+          stroke-width="12"
+          fill="none"
+        />
+      </g>
+      <g transform="rotate(12 250 190)">
+        <path d="M204 130 h96 v100 q0 26 -26 26 h-44 q-26 0 -26 -26z" fill={`url(#${id}-gold)`} />
+        <path
+          d="M204 150 q-34 0 -34 30 q0 30 34 30"
+          stroke="#F2A900"
+          stroke-width="12"
+          fill="none"
+        />
+      </g>
+      <path
+        d="M200 92 c-10 -22 -40 -14 -32 8 c6 14 32 30 32 30 c0 0 26 -16 32 -30 c8 -22 -22 -30 -32 -8z"
+        fill="#fff"
+      />
+      <g fill="#E9EDFF">
+        <circle cx="74" cy="92" r="10" />
+        <rect x="80" y="44" width="6" height="48" />
+        <path d="M86 44 q20 6 20 24 q-8 -10 -20 -10z" />
+        <circle cx="334" cy="80" r="10" />
+        <rect x="340" y="32" width="6" height="48" />
+        <path d="M346 32 q20 6 20 24 q-8 -10 -20 -10z" />
+      </g>
+    </>
+  ),
+  /** A2-04, vị trí: bản đồ gấp ba, đường đi nét đứt, ghim đánh dấu. */
+  map: (id) => (
+    <>
+      <Sky id={id} top="#C9D1FF" bottom="#E9EDFF" />
+      <path d="M50 90 l100 -24 l100 24 l100 -24 v190 l-100 24 l-100 -24 l-100 24z" fill="#fff" />
+      <path d="M150 66 v190 l100 24 v-190z" fill="#E9EDFF" />
+      <path
+        d="M70 130 q60 -30 110 20 q50 50 110 0 q30 -26 50 -10"
+        stroke="#2D4BE0"
+        stroke-width="6"
+        fill="none"
+        stroke-dasharray="12 10"
+        stroke-linecap="round"
+      />
+      <path d="M60 220 q40 -10 80 6 q40 16 90 -10" stroke="#93A2FF" stroke-width="16" fill="none" />
+      <g fill="#0B7A4F" opacity=".75">
+        <circle cx="92" cy="186" r="12" />
+        <circle cx="112" cy="176" r="9" />
+        <circle cx="290" cy="216" r="12" />
+      </g>
+      <rect x="184" y="196" width="40" height="30" rx="4" fill={`url(#${id}-gold)`} />
+      <path
+        d="M326 140 c-26 0 -40 -20 -40 -38 a40 40 0 0 1 80 0 c0 18 -14 38 -40 38z"
+        fill={`url(#${id}-red)`}
+        transform="translate(0 -14)"
+      />
+      <path d="M326 126 l-18 -24 h36z" fill={`url(#${id}-red)`} />
+      <circle cx="326" cy="86" r="14" fill="#fff" />
+    </>
+  ),
   /** Trò chơi «Ghép cặp»: hai thẻ nối với nhau. */
   'game-match': (id) => (
     <>
