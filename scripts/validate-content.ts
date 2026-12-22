@@ -15,6 +15,8 @@
  *
  * Thoát với mã 1 nếu có lỗi. `--strict` coi cảnh báo là lỗi.
  */
+import { englishIn } from '../src/lib/lang-check';
+import { englishWords } from './lib/english';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import {
@@ -311,6 +313,34 @@ for (const L of c.levels) {
     );
 }
 if (!c.levelHours) err('content/config/level-hours.json', '', 'thiếu hoặc sai cấu hình số giờ học');
+
+/* ---------- 4c. không lọt chữ tiếng Anh ra giao diện tiếng Việt ---------- */
+{
+  /** Khoá có giá trị là mã (enum), không hiện ra giao diện. */
+  const ENUM_KEYS = new Set(['kind', 'tone', 'answer', 'gender', 'aspect', 'case', 'number']);
+  const english = englishWords();
+  const files: { file: string; data: unknown }[] = [
+    ...c.units,
+    ...c.lexicons,
+    ...c.references,
+    ...c.placements,
+    ...c.exams,
+    ...c.stories,
+    ...(c.demo ? [c.demo] : []),
+    ...c.levels.map((L) => ({ file: 'content/config/levels.json', data: L })),
+  ];
+  for (const { file, data } of files)
+    walkStrings(data, (s, path, key) => {
+      if (NON_TEXT_KEYS.has(key) || ENUM_KEYS.has(key)) return;
+      const hits = englishIn(s.replace(/[\p{Script=Cyrillic}\u0301]+/gu, ' '), english);
+      if (hits.length)
+        err(
+          file,
+          path,
+          `chữ tiếng Anh trên giao diện tiếng Việt: ${hits.map((h) => `«${h}»`).join(', ')} — dịch sang tiếng Việt (hoặc thêm vào LATIN_ALLOW nếu là từ mượn, tên riêng)`,
+        );
+    });
+}
 
 /* ---------- 5. bài tập ---------- */
 function gapMarkers(text: string): number[] {

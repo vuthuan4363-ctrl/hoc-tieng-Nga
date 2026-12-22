@@ -48,7 +48,7 @@ export default function AboutPage() {
             </thead>
             <tbody>
               <tr>
-                <td>Montserrat, Manrope, Noto Sans (tự host)</td>
+                <td>Montserrat, Manrope, Noto Sans (đóng gói trong app)</td>
                 <td>Phông chữ tiêu đề, nội dung, chữ Kirin và tiếng Việt</td>
                 <td>SIL Open Font License 1.1</td>
               </tr>
@@ -57,7 +57,7 @@ export default function AboutPage() {
                   Silero TTS (Silero Team, github.com/snakers4/silero-models) — giọng nữ kseniya,
                   xenia
                 </td>
-                <td>Toàn bộ audio tiếng Nga, sinh sẵn lúc build</td>
+                <td>Toàn bộ audio tiếng Nga, sinh sẵn khi đóng gói app</td>
                 <td>CC BY-NC(-SA) 4.0 — chỉ dùng phi thương mại</td>
               </tr>
               <tr>
