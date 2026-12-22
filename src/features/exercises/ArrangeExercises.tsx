@@ -5,6 +5,7 @@ import type { Exercise } from '../../../content/schema';
 import { AudioButton } from '../../components/AudioButton';
 import { RuText } from '../../components/RuText';
 import { Button, cls } from '../../components/ui';
+import { explainMatch, explainParagraphOrder, explainStress, sameRight } from '../../lib/explain';
 import { gradeOrder, gradeText, type TextGrade } from '../../lib/grading';
 import { t } from '../../lib/i18n';
 import { isRuVowel, stressedVowelIndex, stripStress } from '../../lib/russian';
@@ -25,36 +26,43 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
     [ex],
   );
   const [left, setLeft] = useState<number | null>(null);
-  const [matched, setMatched] = useState<number[]>([]);
+  /** Cặp đã nối, theo cột trái và cột phải (hai mục phải trùng chữ thì nối mục nào cũng được). */
+  const [matchedL, setMatchedL] = useState<number[]>([]);
+  const [matchedR, setMatchedR] = useState<number[]>([]);
   const [wrongFlash, setWrongFlash] = useState<number | null>(null);
+  /** Các lần nối nhầm, mỗi lần một lời giải thích (không lặp). */
+  const [confusions, setConfusions] = useState<string[]>([]);
   const [errors, setErrors] = useState(0);
   const [msg, setMsg] = useState('');
-  const done = matched.length === ex.pairs.length;
+  const done = matchedL.length === ex.pairs.length;
 
   const pickRight = (r: number) => {
     if (left === null) {
       setMsg('Hãy chọn một mục ở cột trái trước.');
       return;
     }
-    if (r === left) {
-      const m = [...matched, r];
-      setMatched(m);
+    if (r === left || sameRight(ex.pairs, r, left)) {
+      const mL = [...matchedL, left];
+      setMatchedL(mL);
+      setMatchedR([...matchedR, r]);
       setLeft(null);
-      setMsg(`Đúng: ${ex.pairs[r]!.left} — ${ex.pairs[r]!.right}`);
-      if (m.length === ex.pairs.length) {
+      setMsg(`Đúng: ${ex.pairs[left]!.left} — ${ex.pairs[left]!.right}`);
+      if (mL.length === ex.pairs.length) {
         const score = Math.max(0, (ex.pairs.length - errors) / ex.pairs.length);
         onDone({
           score,
           verdict: errors === 0 ? 'correct' : verdictOf(score),
           answer: `${errors} lần nối sai`,
           expected: ex.pairs.map((p) => `${p.left} — ${p.right}`).join('; '),
-          explanation: '',
+          explanation: confusions.join(' '),
         });
       }
     } else {
+      const why = explainMatch(ex.pairs, left, r);
       setErrors((e) => e + 1);
+      setConfusions((c) => (c.includes(why) ? c : [...c, why]));
       setWrongFlash(r);
-      setMsg('Chưa đúng, thử lại.');
+      setMsg(`Chưa khớp. ${why} Chọn lại nhé.`);
       setTimeout(() => setWrongFlash(null), 400);
     }
   };
@@ -71,7 +79,7 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
                 class={s.matchBtn}
                 lang="ru"
                 aria-pressed={left === i}
-                disabled={matched.includes(i)}
+                disabled={matchedL.includes(i)}
                 onClick={() => setLeft(i)}
               >
                 {p.left}
@@ -85,7 +93,7 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
               <button
                 type="button"
                 class={cls(s.matchBtn, wrongFlash === r && s.shake)}
-                disabled={matched.includes(r)}
+                disabled={matchedR.includes(r)}
                 onClick={() => pickRight(r)}
               >
                 {ex.pairs[r]!.right}
@@ -100,7 +108,11 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
       {done && (
         <Feedback
           verdict={errors === 0 ? 'correct' : 'almost'}
-          messages={errors ? [`Bạn đã nối sai ${errors} lần trước khi đúng.`] : []}
+          messages={
+            errors
+              ? [`Bạn đã nối nhầm ${errors} lần trước khi đúng:`, ...confusions.slice(0, 4)]
+              : []
+          }
         />
       )}
     </div>
@@ -270,7 +282,7 @@ export function OrderParagraphExercise({ ex, bucket, onDone }: ExProps<OrderPara
               verdict: verdictOf(score),
               answer: order.join(','),
               expected: ex.items.join(' / '),
-              explanation: '',
+              explanation: explainParagraphOrder(ex.items, order).join(' '),
             });
           }}
         />
@@ -278,7 +290,10 @@ export function OrderParagraphExercise({ ex, bucket, onDone }: ExProps<OrderPara
         <>
           <Feedback
             verdict={verdictOf(score)}
-            messages={[`${correctPositions}/${order.length} câu đúng vị trí.`]}
+            messages={[
+              `${correctPositions}/${order.length} câu đúng vị trí.`,
+              ...explainParagraphOrder(ex.items, order),
+            ]}
           />
           <ol>
             {ex.items.map((it, i) => (
@@ -313,7 +328,12 @@ export function StressExercise({ ex, bucket, onDone }: ExProps<Stress>) {
         verdict: verdictOf(score),
         answer: next.join(','),
         expected: ex.words.join(', '),
-        explanation: ex.explain ?? '',
+        explanation: [
+          ...next.flatMap((p, j) => (p === answers[j] ? [] : [explainStress(ex.words[j]!, p!)])),
+          ex.explain ?? '',
+        ]
+          .join(' ')
+          .trim(),
       });
     }
   };
@@ -360,7 +380,7 @@ export function StressExercise({ ex, bucket, onDone }: ExProps<Stress>) {
             </div>
             {p !== null && (
               <>
-                <span aria-live="polite">{p === answers[wi] ? '✓' : `✗ → ${w}`}</span>
+                <span aria-live="polite">{p === answers[wi] ? '✓ Đúng' : `Chưa đúng → ${w}`}</span>
                 <AudioButton text={w} bucket={bucket} small />
               </>
             )}
@@ -372,6 +392,9 @@ export function StressExercise({ ex, bucket, onDone }: ExProps<Stress>) {
           verdict={verdictOf(picks.filter((p, j) => p === answers[j]).length / ex.words.length)}
           messages={[
             `Đúng ${picks.filter((p, j) => p === answers[j]).length}/${ex.words.length} từ.`,
+            ...picks.flatMap((p, j) =>
+              p === answers[j] || p === null ? [] : [explainStress(ex.words[j]!, p)],
+            ),
           ]}
           explain={ex.explain}
         />

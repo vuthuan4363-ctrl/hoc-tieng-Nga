@@ -13,9 +13,15 @@ export function isRuVowel(ch: string): boolean {
   return VOWEL_SET.has(ch);
 }
 
-/** Bỏ dấu trọng âm (và dấu huyền phụ) khỏi chuỗi. */
+/**
+ * Bỏ dấu trọng âm (và dấu huyền phụ) khỏi chuỗi — chỉ dấu đứng sau chữ Kirin,
+ * để không làm mất dấu sắc / dấu huyền của chữ tiếng Việt đứng cùng chuỗi («bố» vẫn là «bố»).
+ */
 export function stripStress(s: string): string {
-  return s.normalize('NFD').replace(/[́̀]/g, '').normalize('NFC');
+  return s
+    .normalize('NFD')
+    .replace(/(\p{Script=Cyrillic})[\u0300\u0301]+/gu, '$1')
+    .normalize('NFC');
 }
 
 /**

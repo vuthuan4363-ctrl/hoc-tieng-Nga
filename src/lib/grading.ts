@@ -6,6 +6,7 @@
  * - "Bẫy" (traps): các đáp án sai thường gặp kèm giải thích riêng.
  * - Phản hồi cụ thể: sai đuôi từ, thiếu từ, thừa từ, sai trật tự… chứ không chỉ "Sai".
  */
+import { explainSpelling, explainWordOrder } from './explain';
 import { levenshtein, normalizeAnswer } from './normalize';
 import { stripStress } from './russian';
 
@@ -133,7 +134,12 @@ function diagnose(input: string, expectedRaw: string): { feedback: Feedback[]; w
         message: `Phần gốc từ đúng nhưng sai đuôi: bạn viết «-${d.given}», cần «-${d.expected}».`,
       });
     } else {
-      feedback.push({ kind: 'word', message: `Chưa đúng. Đáp án: «${stripStress(expectedRaw)}».` });
+      const sp = explainSpelling(g[0]!, e[0]!);
+      feedback.push(
+        sp
+          ? { kind: 'word', message: sp }
+          : { kind: 'word', message: `Chưa đúng. Đáp án: «${stripStress(expectedRaw)}».` },
+      );
     }
     wrong.push(g[0]!);
     return { feedback, wrong };
@@ -142,7 +148,7 @@ function diagnose(input: string, expectedRaw: string): { feedback: Feedback[]; w
   if (sameMultiset(g, e)) {
     feedback.push({
       kind: 'order',
-      message: 'Bạn dùng đúng các từ nhưng trật tự chưa đúng.',
+      message: `Bạn dùng đúng các từ nhưng trật tự chưa đúng. ${explainWordOrder(g, e)}`,
     });
     return { feedback, wrong };
   }
@@ -161,7 +167,15 @@ function diagnose(input: string, expectedRaw: string): { feedback: Feedback[]; w
         message: `«${x}»: sai đuôi — bạn viết «-${d.given}», cần «-${d.expected}» («${y}»).`,
       });
       wrong.push(x);
-    } else restExtra.push(x);
+    } else {
+      // Cùng một từ nhưng viết sai vài chữ (ы/и, ш/щ…).
+      const k2 = restMissing.findIndex((y) => explainSpelling(x, y) !== null);
+      if (k2 >= 0) {
+        const y = restMissing.splice(k2, 1)[0]!;
+        feedback.push({ kind: 'word', message: explainSpelling(x, y)! });
+        wrong.push(x);
+      } else restExtra.push(x);
+    }
   }
   for (const x of restExtra) {
     feedback.push({ kind: 'extra', message: `Thừa hoặc sai từ «${x}».` });
@@ -245,7 +259,7 @@ export function gradeText(input: string, answers: string[], opts: GradeOptions =
           feedback: [
             {
               kind: 'typo',
-              message: `Gần đúng — có lỗi chính tả nhẹ. Viết chuẩn: «${stripStress(best)}».`,
+              message: `Gần đúng — có lỗi chính tả nhẹ. Viết chuẩn: «${stripStress(best)}».${typoDetail(inN, best)}`,
             },
           ],
           wrongWords: diag.wrong,
@@ -262,6 +276,19 @@ export function gradeText(input: string, answers: string[], opts: GradeOptions =
     feedback: diag.feedback,
     wrongWords: diag.wrong,
   };
+}
+
+/** Chỉ ra chữ viết sai trong lỗi chính tả nhẹ (so từng từ cùng vị trí). */
+function typoDetail(input: string, expectedRaw: string): string {
+  const g = words(input);
+  const e = words(normalizeAnswer(expectedRaw));
+  if (g.length !== e.length) return '';
+  for (let i = 0; i < g.length; i++)
+    if (g[i] !== e[i]) {
+      const sp = explainSpelling(g[i]!, e[i]!);
+      return sp ? ` ${sp}` : '';
+    }
+  return '';
 }
 
 /** Chấm trắc nghiệm nhiều đáp án: đúng khi chọn đúng toàn bộ và không chọn thừa. */

@@ -14,6 +14,8 @@ describe('russian', () => {
   it('đếm nguyên âm, bỏ dấu trọng âm', () => {
     expect(countVowels('здра́вствуйте')).toBe(3);
     expect(stripStress('студе́нт')).toBe('студент');
+    // Không làm mất dấu sắc / huyền của tiếng Việt đứng cùng chuỗi.
+    expect(stripStress('ма́ма — mẹ, па́па — bố, дом — nhà')).toBe('мама — mẹ, папа — bố, дом — nhà');
   });
 
   it('xác định nguyên âm được nhấn', () => {
