@@ -45,9 +45,14 @@ FORM_GRAMMEMES = {
 PERSON_FORMS = {"pres1sg": {"1per", "sing"}, "pres2sg": {"2per", "sing"}, "pres3pl": {"3per", "plur"}}
 
 
-def lemma_parse(morph, lemma: str, pos: str):
+def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None):
     want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
-    cands = [p for p in morph.parse(lemma) if p.normal_form == lemma]
+    parses = morph.parse(lemma)
+    cands = [p for p in parses if p.normal_form == lemma]
+    if not cands and pos == "noun" and gender == "pl":
+        # Mục từ ghi ở số nhiều (де́ньги, о́вощи, выходны́е): pymorphy3 coi là số nhiều của деньга́, о́вощ,
+        # выходно́й. Lấy đúng dạng số nhiều cách 1 đó; inflect() vẫn cho các cách số nhiều.
+        cands = [p for p in parses if p.tag.POS == "NOUN" and {"plur", "nomn"} <= p.tag.grammemes]
     if want:
         cands = [p for p in cands if p.tag.POS in want] or cands
     return cands[0] if cands else None
@@ -82,7 +87,7 @@ def main() -> int:
         if not forms:
             continue
         lemma = plain(e["ru"])
-        p = lemma_parse(morph, lemma, e["pos"])
+        p = lemma_parse(morph, lemma, e["pos"], e.get("gender"))
         res = {}
         for field, value in forms.items():
             got = None

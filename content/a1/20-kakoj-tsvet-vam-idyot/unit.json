@@ -502,6 +502,48 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "korichnevyj",
+      "ru": "кори́чневый",
+      "ipa": "kɐˈrʲit͡ɕnʲɪvɨj",
+      "vi": ["nâu"],
+      "pos": "adj",
+      "forms": {
+        "fem": "кори́чневая",
+        "neut": "кори́чневое",
+        "plural": "кори́чневые"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ кори́чневые сапоги́.",
+          "vi": "Tôi có đôi bốt màu nâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rozovyj",
+      "ru": "ро́зовый",
+      "ipa": "ˈrozəvɨj",
+      "vi": ["hồng"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ро́зовая",
+        "neut": "ро́зовое",
+        "plural": "ро́зовые"
+      },
+      "examples": [
+        {
+          "ru": "Мне нра́вится ро́зовое пла́тье.",
+          "vi": "Tôi thích cái váy màu hồng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1339,6 +1381,46 @@
           "text": "Я хочу́ купи́ть ма́му се́рый сви́тер.",
           "correct": false,
           "explain": "ма́му là cách 4; người nhận cần cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-20.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-20.g.acc-adj",
+      "difficulty": 3,
+      "text": "Я хочу́ купи́ть [[0]] пла́тье и [[1]] сви́тер.",
+      "translation": "Tôi muốn mua một cái váy hồng và một cái áo len nâu.",
+      "gaps": [
+        {
+          "base": "ро́зовый",
+          "form": "cách 4",
+          "answers": ["ро́зовое"],
+          "traps": [
+            {
+              "answer": "ро́зовый",
+              "explain": "пла́тье giống trung → ро́зовое."
+            },
+            {
+              "answer": "ро́зовую",
+              "explain": "-ую dùng cho danh từ giống cái."
+            }
+          ]
+        },
+        {
+          "base": "кори́чневый",
+          "form": "cách 4",
+          "answers": ["кори́чневый"],
+          "traps": [
+            {
+              "answer": "кори́чневого",
+              "explain": "сви́тер là đồ vật (bất động vật): cách 4 giống cách 1."
+            }
+          ]
         }
       ],
       "reviewed": false,

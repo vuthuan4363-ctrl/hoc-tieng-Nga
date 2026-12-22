@@ -156,6 +156,10 @@ for (const info of c.levels) {
       // Mục khớp trực tiếp (thán từ, cụm cố định) luôn đứng đầu.
       if (direct.length && !rows.some((r) => r.entry === direct[0]!.entry.id))
         rows.unshift({ entry: direct[0]!.entry.id, lemma: k, tags: [] });
+      // Dạng khai báo trong `forms` mà pymorphy3 quy về từ gốc khác (де́нег → деньга́): trỏ về đúng mục.
+      for (const it of dict.byForm.get(k) ?? [])
+        if (!rows.some((r) => r.entry === it.entry.id))
+          rows.unshift({ entry: it.entry.id, lemma: lookupKey(it.entry.ru), tags: [] });
       table[k] = rows;
     }
     list.push(write(`${L}/morph.json`, table));

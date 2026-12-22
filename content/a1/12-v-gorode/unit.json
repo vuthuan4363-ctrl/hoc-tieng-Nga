@@ -415,6 +415,101 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "trollejbus",
+      "ru": "тролле́йбус",
+      "ipa": "trɐˈlʲejbʊs",
+      "vi": ["xe buýt điện"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "тролле́йбуса",
+        "nomPl": "тролле́йбусы"
+      },
+      "note": "Đi bằng xe gì: на тролле́йбусе.",
+      "examples": [
+        {
+          "ru": "Я е́ду на тролле́йбусе.",
+          "vi": "Tôi đi bằng xe buýt điện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "napravo",
+      "ru": "напра́во",
+      "ipa": "nɐˈpravə",
+      "vi": ["sang phải, rẽ phải (hướng đi)"],
+      "pos": "adv",
+      "note": "Trả lời куда́? (đi về hướng nào). «Ở bên phải» (где?) là спра́ва.",
+      "viNote": "Tiếng Việt dùng «bên phải» cho cả vị trí lẫn hướng đi. Tiếng Nga tách hai từ: напра́во (đi sang phải), спра́ва (ở bên phải).",
+      "examples": [
+        {
+          "ru": "Пото́м на́до идти́ напра́во.",
+          "vi": "Sau đó phải rẽ phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nalevo",
+      "ru": "нале́во",
+      "ipa": "nɐˈlʲevə",
+      "vi": ["sang trái, rẽ trái (hướng đi)"],
+      "pos": "adv",
+      "note": "Trả lời куда́?. «Ở bên trái» (где?) là сле́ва.",
+      "examples": [
+        {
+          "ru": "Сейча́с нале́во, а пото́м пря́мо.",
+          "vi": "Bây giờ rẽ trái, rồi đi thẳng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "syuda",
+      "ru": "сюда́",
+      "ipa": "sʲʊˈda",
+      "vi": ["đến đây, lại đây (hướng)"],
+      "pos": "adv",
+      "note": "Trả lời куда́?. «Ở đây» (где?) là здесь. Đi khỏi: туда́.",
+      "examples": [
+        {
+          "ru": "Мы ча́сто хо́дим сюда́.",
+          "vi": "Chúng tôi hay đến đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pamyatnik",
+      "ru": "па́мятник",
+      "ipa": "ˈpamʲɪtnʲɪk",
+      "vi": ["tượng đài"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "па́мятника",
+        "nomPl": "па́мятники"
+      },
+      "examples": [
+        {
+          "ru": "Вот изве́стный па́мятник.",
+          "vi": "Đây là một tượng đài nổi tiếng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1303,6 +1398,69 @@
           "text": "хожу́",
           "correct": false,
           "explain": "Ra biển xa thì đi xe, không đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng nghĩa.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.kuda",
+      "difficulty": 2,
+      "prompt": "«Rẽ phải, rồi đi thẳng.»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Напра́во, а пото́м пря́мо.",
+          "correct": true,
+          "explain": "Hướng đi (куда́?) → напра́во."
+        },
+        {
+          "text": "Спра́ва, а пото́м пря́мо.",
+          "correct": false,
+          "explain": "спра́ва = ở bên phải (vị trí, где?), không chỉ hướng đi."
+        },
+        {
+          "text": "Сле́ва, а пото́м пря́мо.",
+          "correct": false,
+          "explain": "сле́ва = ở bên trái; câu gốc là rẽ phải."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-12.p26",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-12.g.kuda",
+      "difficulty": 3,
+      "text": "Где апте́ка? — Она́ [[0]]. — А куда́ идти́? — [[1]].",
+      "translation": "Hiệu thuốc ở đâu? — Ở bên phải. — Thế đi hướng nào? — Rẽ phải.",
+      "gaps": [
+        {
+          "answers": ["спра́ва"],
+          "options": ["спра́ва", "напра́во"],
+          "traps": [
+            {
+              "answer": "напра́во",
+              "explain": "Hỏi где? (ở đâu) → спра́ва."
+            }
+          ]
+        },
+        {
+          "answers": ["Напра́во"],
+          "options": ["Напра́во", "Спра́ва"],
+          "traps": [
+            {
+              "answer": "Спра́ва",
+              "explain": "Hỏi куда́? (đi hướng nào) → напра́во."
+            }
+          ]
         }
       ],
       "reviewed": false,

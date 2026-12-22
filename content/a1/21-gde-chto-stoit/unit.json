@@ -461,6 +461,92 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "kreslo",
+      "ru": "кре́сло",
+      "ipa": "ˈkrʲeslə",
+      "vi": ["ghế bành"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "кре́сла",
+        "nomPl": "кре́сла",
+        "genPl": "кре́сел"
+      },
+      "note": "Ngồi trên ghế bành: в кре́сле (vì ngồi lọt vào trong); ghế thường: на сту́ле.",
+      "examples": [
+        {
+          "ru": "Ба́бушка сиди́т в кре́сле.",
+          "vi": "Bà đang ngồi trên ghế bành."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lift",
+      "ru": "лифт",
+      "ipa": "lʲift",
+      "vi": ["thang máy"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ли́фта",
+        "nomPl": "ли́фты"
+      },
+      "examples": [
+        {
+          "ru": "В до́ме есть лифт?",
+          "vi": "Nhà có thang máy không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tualet",
+      "ru": "туале́т",
+      "ipa": "tʊɐˈlʲet",
+      "vi": ["nhà vệ sinh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "туале́та",
+        "nomPl": "туале́ты"
+      },
+      "examples": [
+        {
+          "ru": "Извини́те, где туале́т?",
+          "vi": "Xin lỗi, nhà vệ sinh ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gostinaya",
+      "ru": "гости́ная",
+      "ipa": "ɡɐˈsʲtʲinəjə",
+      "vi": ["phòng khách"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "гости́ной"
+      },
+      "note": "Biến cách như tính từ: в гости́ной.",
+      "examples": [
+        {
+          "ru": "В гости́ной стои́т большо́й дива́н.",
+          "vi": "Trong phòng khách có một ghế sô-pha lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1262,6 +1348,69 @@
           "text": "В спа́льне виси́т крова́ть и шкаф.",
           "correct": false,
           "explain": "Giường và tủ không treo."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p24",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "кре́сло",
+          "right": "ghế bành"
+        },
+        {
+          "left": "лифт",
+          "right": "thang máy"
+        },
+        {
+          "left": "туале́т",
+          "right": "nhà vệ sinh"
+        },
+        {
+          "left": "гости́ная",
+          "right": "phòng khách"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-21.p25",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-21.g.gde-mesto",
+      "difficulty": 3,
+      "text": "Ба́бушка сиди́т в [[0]], а дива́н стои́т в [[1]].",
+      "translation": "Bà ngồi trên ghế bành, còn ghế sô-pha kê trong phòng khách.",
+      "gaps": [
+        {
+          "base": "кре́сло",
+          "form": "cách 6",
+          "answers": ["кре́сле"],
+          "traps": [
+            {
+              "answer": "кре́слу",
+              "explain": "Cách 6 của danh từ giống trung: -о → -е."
+            }
+          ]
+        },
+        {
+          "base": "гости́ная",
+          "form": "cách 6",
+          "answers": ["гости́ной"],
+          "traps": [
+            {
+              "answer": "гости́не",
+              "explain": "гости́ная biến cách như tính từ: в гости́ной."
+            }
+          ]
         }
       ],
       "reviewed": false,

@@ -307,6 +307,119 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "fotografirovat",
+      "ru": "фотографи́ровать",
+      "ipa": "fətəɡrɐˈfʲirəvətʲ",
+      "vi": ["chụp ảnh"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "фотографи́рую",
+        "pres2sg": "фотографи́руешь",
+        "pres3pl": "фотографи́руют"
+      },
+      "note": "Đuôi -ова- → -у- ở thì hiện tại: фотографи́рую, фотографи́руешь…",
+      "examples": [
+        {
+          "ru": "Я люблю́ фотографи́ровать го́род.",
+          "vi": "Tôi thích chụp ảnh thành phố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "begat",
+      "ru": "бе́гать",
+      "ipa": "ˈbʲeɡətʲ",
+      "vi": ["chạy (thể thao, thói quen)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "бе́гаю",
+        "pres2sg": "бе́гаешь",
+        "pres3pl": "бе́гают"
+      },
+      "examples": [
+        {
+          "ru": "Ка́ждое у́тро я бе́гаю в па́рке.",
+          "vi": "Sáng nào tôi cũng chạy bộ trong công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "muzykant",
+      "ru": "музыка́нт",
+      "ipa": "mʊzɨˈkant",
+      "vi": ["nhạc công, nhạc sĩ"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "музыка́нта",
+        "nomPl": "музыка́нты"
+      },
+      "examples": [
+        {
+          "ru": "Мой брат — музыка́нт, он игра́ет на гита́ре.",
+          "vi": "Anh tôi là nhạc công, anh ấy chơi ghi-ta."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khudozhnik",
+      "ru": "худо́жник",
+      "ipa": "xʊˈdoʐnʲɪk",
+      "vi": ["hoạ sĩ"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "худо́жника",
+        "nomPl": "худо́жники"
+      },
+      "note": "Dùng cho cả nam lẫn nữ.",
+      "examples": [
+        {
+          "ru": "Худо́жник рису́ет го́род.",
+          "vi": "Hoạ sĩ vẽ thành phố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pevitsa",
+      "ru": "певи́ца",
+      "ipa": "pʲɪˈvʲit͡sə",
+      "vi": ["nữ ca sĩ"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "певи́цы",
+        "nomPl": "певи́цы"
+      },
+      "note": "Từ chỉ nữ; nam ca sĩ có từ riêng, sẽ học sau.",
+      "examples": [
+        {
+          "ru": "Она́ певи́ца и о́чень краси́во поёт.",
+          "vi": "Cô ấy là ca sĩ và hát rất hay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1116,6 +1229,72 @@
           "text": "Он лю́бит в футбо́л и игра́ет на пиани́но.",
           "correct": false,
           "explain": "люби́ть không cần в: лю́бит футбо́л."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p24",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "фотографи́ровать",
+          "right": "chụp ảnh"
+        },
+        {
+          "left": "бе́гать",
+          "right": "chạy bộ"
+        },
+        {
+          "left": "музыка́нт",
+          "right": "nhạc công"
+        },
+        {
+          "left": "худо́жник",
+          "right": "hoạ sĩ"
+        },
+        {
+          "left": "певи́ца",
+          "right": "nữ ca sĩ"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-14.p25",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "text": "Ты [[0]] го́род? — Да, я ча́сто [[1]] у́лицы.",
+      "translation": "Cậu chụp ảnh thành phố à? — Ừ, mình hay chụp đường phố.",
+      "gaps": [
+        {
+          "base": "фотографи́ровать",
+          "form": "ты",
+          "answers": ["фотографи́руешь"],
+          "traps": [
+            {
+              "answer": "фотографи́роваешь",
+              "explain": "-ова- → -у-: фотографи́руешь."
+            }
+          ]
+        },
+        {
+          "base": "фотографи́ровать",
+          "form": "я",
+          "answers": ["фотографи́рую"],
+          "traps": [
+            {
+              "answer": "фотографи́роваю",
+              "explain": "-ова- → -у-: фотографи́рую."
+            }
+          ]
         }
       ],
       "reviewed": false,

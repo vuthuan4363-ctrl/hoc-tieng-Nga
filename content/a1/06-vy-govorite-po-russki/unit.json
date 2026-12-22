@@ -361,6 +361,142 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "spat",
+      "ru": "спать",
+      "ipa": "spatʲ",
+      "vi": ["ngủ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сплю",
+        "pres2sg": "спишь",
+        "pres3pl": "спят"
+      },
+      "note": "Nhóm 2, ngôi я thêm л: сплю, спишь, спит, спим, спи́те, спят.",
+      "examples": [
+        {
+          "ru": "Ма́ма ещё спит.",
+          "vi": "Mẹ vẫn còn ngủ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sidet",
+      "ru": "сиде́ть",
+      "ipa": "sʲɪˈdʲetʲ",
+      "vi": ["ngồi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сижу́",
+        "pres2sg": "сиди́шь",
+        "pres3pl": "сидя́т"
+      },
+      "note": "Nhóm 2, д → ж ở ngôi я: сижу́, сиди́шь, сиди́т…",
+      "examples": [
+        {
+          "ru": "Я сижу́ в библиоте́ке.",
+          "vi": "Tôi đang ngồi ở thư viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "inostrannyj",
+      "ru": "иностра́нный",
+      "ipa": "ɪnɐˈstrannɨj",
+      "vi": ["nước ngoài"],
+      "pos": "adj",
+      "forms": {
+        "fem": "иностра́нная",
+        "neut": "иностра́нное",
+        "plural": "иностра́нные"
+      },
+      "note": "иностра́нный язы́к = ngoại ngữ.",
+      "examples": [
+        {
+          "ru": "Ру́сский — мой пе́рвый иностра́нный язы́к.",
+          "vi": "Tiếng Nga là ngoại ngữ đầu tiên của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rodnoj",
+      "ru": "родно́й",
+      "ipa": "rɐdˈnoj",
+      "vi": ["ruột thịt", "(tiếng) mẹ đẻ, (quê) nhà"],
+      "pos": "adj",
+      "forms": {
+        "fem": "родна́я",
+        "neut": "родно́е",
+        "plural": "родны́е"
+      },
+      "note": "родно́й язы́к = tiếng mẹ đẻ; родно́й го́род = thành phố quê hương.",
+      "examples": [
+        {
+          "ru": "Мой родно́й язы́к — вьетна́мский.",
+          "vi": "Tiếng mẹ đẻ của tôi là tiếng Việt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perevodit",
+      "ru": "переводи́ть",
+      "ipa": "pʲɪrʲɪvɐˈdʲitʲ",
+      "vi": ["dịch"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "перевожу́",
+        "pres2sg": "перево́дишь",
+        "pres3pl": "перево́дят"
+      },
+      "note": "Nhóm 2: д → ж ở ngôi я (перевожу́); từ ngôi ты trọng âm lùi lên: перево́дишь, перево́дит.",
+      "examples": [
+        {
+          "ru": "Она́ перево́дит кни́ги.",
+          "vi": "Cô ấy dịch sách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perevodchik",
+      "ru": "перево́дчик",
+      "ipa": "pʲɪrʲɪˈvot͡ɕːɪk",
+      "vi": ["phiên dịch viên, biên dịch viên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "перево́дчика",
+        "nomPl": "перево́дчики"
+      },
+      "viNote": "-дч- đọc như một ч dài: [перево́ччик]. Dùng cho cả nữ: она́ перево́дчик.",
+      "examples": [
+        {
+          "ru": "Моя́ сестра́ — перево́дчик.",
+          "vi": "Chị tôi là phiên dịch viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1169,6 +1305,77 @@
           "text": "Я по́мню.",
           "correct": false,
           "explain": "Câu này nghĩa là «Tôi nhớ»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p24",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "спать",
+          "right": "ngủ"
+        },
+        {
+          "left": "сиде́ть",
+          "right": "ngồi"
+        },
+        {
+          "left": "родно́й язы́к",
+          "right": "tiếng mẹ đẻ"
+        },
+        {
+          "left": "иностра́нный язы́к",
+          "right": "ngoại ngữ"
+        },
+        {
+          "left": "перево́дчик",
+          "right": "phiên dịch viên"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p25",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-06.g.conj2",
+      "difficulty": 3,
+      "text": "Ты [[0]]? — Нет, я не [[1]], я чита́ю.",
+      "translation": "Cậu đang ngủ à? — Không, mình không ngủ, mình đang đọc.",
+      "gaps": [
+        {
+          "base": "спать",
+          "form": "ты",
+          "answers": ["спишь"],
+          "traps": [
+            {
+              "answer": "спа́ешь",
+              "explain": "спать thuộc nhóm 2: спишь."
+            }
+          ]
+        },
+        {
+          "base": "спать",
+          "form": "я",
+          "answers": ["сплю"],
+          "traps": [
+            {
+              "answer": "спа́ю",
+              "explain": "Nhóm 2, ngôi я thêm л: сплю."
+            },
+            {
+              "answer": "спю",
+              "explain": "Ngôi я thêm л: сплю."
+            }
+          ]
         }
       ],
       "reviewed": false,

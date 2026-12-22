@@ -508,6 +508,52 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "vnuk",
+      "ru": "внук",
+      "ipa": "vnuk",
+      "vi": ["cháu trai (con của con mình)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "вну́ка",
+        "nomPl": "вну́ки"
+      },
+      "viNote": "Tiếng Việt «cháu» chỉ cả con của con lẫn con của anh chị em. внук chỉ con của con mình; con của anh chị em có từ riêng, sẽ học sau.",
+      "examples": [
+        {
+          "ru": "Э́то мой внук. Он студе́нт.",
+          "vi": "Đây là cháu trai tôi. Nó là sinh viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vnuchka",
+      "ru": "вну́чка",
+      "ipa": "ˈvnut͡ɕkə",
+      "vi": ["cháu gái (con của con mình)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "вну́чки",
+        "nomPl": "вну́чки",
+        "genPl": "вну́чек"
+      },
+      "examples": [
+        {
+          "ru": "Моя́ вну́чка о́чень у́мная.",
+          "vi": "Cháu gái tôi rất thông minh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1273,6 +1319,27 @@
         "Đây là anh tôi.",
         "Anh ấy thế nào?",
         "Anh ấy vui tính và thông minh."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-03.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cháu gái của tôi rất vui tính.",
+      "answers": ["Моя́ вну́чка о́чень весёлая."],
+      "traps": [
+        {
+          "answer": "Мой вну́чка о́чень весёлая.",
+          "explain": "вну́чка giống cái → моя́."
+        },
+        {
+          "answer": "Моя́ вну́чка о́чень весёлый.",
+          "explain": "Tính từ hoà hợp với вну́чка (giống cái): весёлая."
+        }
       ],
       "reviewed": false,
       "reviewer": null

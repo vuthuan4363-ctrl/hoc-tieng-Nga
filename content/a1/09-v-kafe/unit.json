@@ -466,6 +466,90 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "kuritsa",
+      "ru": "ку́рица",
+      "ipa": "ˈkurʲɪt͡sə",
+      "vi": ["thịt gà", "con gà mái"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ку́рицы",
+        "nomPl": "ку́рицы"
+      },
+      "examples": [
+        {
+          "ru": "На обе́д у нас ку́рица и рис.",
+          "vi": "Bữa trưa nhà mình có thịt gà và cơm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ris",
+      "ru": "рис",
+      "ipa": "rʲis",
+      "vi": ["cơm", "gạo"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ри́са"
+      },
+      "viNote": "Tiếng Việt phân biệt lúa, gạo, cơm; tiếng Nga gọi chung là рис.",
+      "examples": [
+        {
+          "ru": "Во Вьетна́ме едя́т рис ка́ждый день.",
+          "vi": "Ở Việt Nam người ta ăn cơm hằng ngày."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "morozhenoe",
+      "ru": "моро́женое",
+      "ipa": "mɐˈroʐɨnəjə",
+      "vi": ["kem (ăn)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "моро́женого"
+      },
+      "note": "Biến cách như tính từ giống trung.",
+      "examples": [
+        {
+          "ru": "Мо́жно моро́женое, пожа́луйста?",
+          "vi": "Cho tôi một cây kem nhé?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stakan",
+      "ru": "стака́н",
+      "ipa": "stɐˈkan",
+      "vi": ["cái cốc (thuỷ tinh)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "стака́на",
+        "nomPl": "стака́ны"
+      },
+      "examples": [
+        {
+          "ru": "Да́йте, пожа́луйста, стака́н воды́.",
+          "vi": "Cho tôi một cốc nước."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1329,6 +1413,60 @@
           "text": "Мне, пожа́луйста, сала́т.",
           "correct": false,
           "explain": "Câu này để gọi món."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p24",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ку́рица",
+          "right": "thịt gà"
+        },
+        {
+          "left": "рис",
+          "right": "cơm, gạo"
+        },
+        {
+          "left": "моро́женое",
+          "right": "kem"
+        },
+        {
+          "left": "стака́н",
+          "right": "cái cốc"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-09.p25",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "text": "Я хочу́ [[0]] и рис.",
+      "translation": "Tôi muốn ăn thịt gà và cơm.",
+      "gaps": [
+        {
+          "answers": ["ку́рицу"],
+          "options": ["ку́рицу", "ку́рица", "ку́рицы"],
+          "traps": [
+            {
+              "answer": "ку́рица",
+              "explain": "Tân ngữ sau хочу́: cách 4, -а → -у."
+            },
+            {
+              "answer": "ку́рицы",
+              "explain": "ку́рицы là cách 2 hoặc số nhiều."
+            }
+          ]
         }
       ],
       "reviewed": false,

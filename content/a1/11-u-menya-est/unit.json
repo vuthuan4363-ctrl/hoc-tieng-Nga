@@ -369,6 +369,117 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "lozhka",
+      "ru": "ло́жка",
+      "ipa": "ˈloʂkə",
+      "vi": ["cái thìa"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ло́жки",
+        "nomPl": "ло́жки",
+        "genPl": "ло́жек"
+      },
+      "viNote": "-жк- đọc [шк] (vô thanh hoá): [ло́шка].",
+      "examples": [
+        {
+          "ru": "У меня́ нет ло́жки.",
+          "vi": "Mình không có thìa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vilka",
+      "ru": "ви́лка",
+      "ipa": "ˈvʲilkə",
+      "vi": ["cái nĩa"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ви́лки",
+        "nomPl": "ви́лки",
+        "genPl": "ви́лок"
+      },
+      "examples": [
+        {
+          "ru": "Да́йте, пожа́луйста, ви́лку.",
+          "vi": "Cho tôi cái nĩa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tarelka",
+      "ru": "таре́лка",
+      "ipa": "tɐˈrʲelkə",
+      "vi": ["cái đĩa (ăn)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "таре́лки",
+        "nomPl": "таре́лки",
+        "genPl": "таре́лок"
+      },
+      "examples": [
+        {
+          "ru": "На столе́ стоя́т таре́лки.",
+          "vi": "Trên bàn có mấy cái đĩa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dengi",
+      "ru": "де́ньги",
+      "ipa": "ˈdʲenʲɡʲɪ",
+      "vi": ["tiền"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "де́нег"
+      },
+      "note": "Chỉ có số nhiều. Cách 2: де́нег — у меня́ нет де́нег.",
+      "examples": [
+        {
+          "ru": "Извини́, у меня́ сейча́с нет де́нег.",
+          "vi": "Xin lỗi, bây giờ mình không có tiền."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "veshch",
+      "ru": "вещь",
+      "ipa": "vʲeɕː",
+      "vi": ["đồ đạc, đồ vật"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ве́щи",
+        "nomPl": "ве́щи",
+        "genPl": "веще́й"
+      },
+      "viNote": "щ đọc như ш mềm, dài: [вещ’].",
+      "examples": [
+        {
+          "ru": "Где мои́ ве́щи?",
+          "vi": "Đồ của mình đâu rồi?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1173,6 +1284,77 @@
           "text": "У меня́ нет ма́ленькая ко́мната.",
           "correct": false,
           "explain": "Câu phủ định này sai cả nghĩa lẫn cách."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p24",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ло́жка",
+          "right": "cái thìa"
+        },
+        {
+          "left": "ви́лка",
+          "right": "cái nĩa"
+        },
+        {
+          "left": "таре́лка",
+          "right": "cái đĩa"
+        },
+        {
+          "left": "де́ньги",
+          "right": "tiền"
+        },
+        {
+          "left": "вещь",
+          "right": "đồ vật"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p25",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.net-gen",
+      "difficulty": 3,
+      "text": "У меня́ нет [[0]] и нет [[1]].",
+      "translation": "Mình không có thìa và không có tiền.",
+      "gaps": [
+        {
+          "base": "ло́жка",
+          "form": "cách 2",
+          "answers": ["ло́жки"],
+          "traps": [
+            {
+              "answer": "ло́жка",
+              "explain": "Sau нет: cách 2, -а → -и (sau ж viết и)."
+            },
+            {
+              "answer": "ло́жкы",
+              "explain": "Sau к, г, х, ж, ш không viết ы: ло́жки."
+            }
+          ]
+        },
+        {
+          "base": "де́ньги",
+          "form": "cách 2",
+          "answers": ["де́нег"],
+          "traps": [
+            {
+              "answer": "де́ньги",
+              "explain": "Sau нет cần cách 2: де́нег (dạng đặc biệt, học thuộc)."
+            }
+          ]
         }
       ],
       "reviewed": false,

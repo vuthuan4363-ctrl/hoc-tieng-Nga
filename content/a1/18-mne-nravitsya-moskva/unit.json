@@ -486,6 +486,45 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "skuchnyj",
+      "ru": "ску́чный",
+      "ipa": "ˈskuʂnɨj",
+      "vi": ["chán, tẻ nhạt"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ску́чная",
+        "neut": "ску́чное",
+        "plural": "ску́чные"
+      },
+      "viNote": "-чн- thường đọc [шн]: [ску́шный], giống ску́чно [ску́шна].",
+      "examples": [
+        {
+          "ru": "Како́й ску́чный фильм!",
+          "vi": "Phim chán quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "navernoe",
+      "ru": "наве́рное",
+      "ipa": "nɐˈvʲernəjə",
+      "vi": ["có lẽ, chắc là"],
+      "pos": "adv",
+      "note": "Thường tách bằng dấu phẩy khi đứng giữa câu.",
+      "examples": [
+        {
+          "ru": "Э́то, наве́рное, о́чень дорого́й рестора́н.",
+          "vi": "Đây chắc là một nhà hàng rất đắt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1326,6 +1365,34 @@
           "text": "Им о́чень понра́вились ста́нция метро́.",
           "correct": false,
           "explain": "«Các ga» → ста́нции."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-18.p24",
+      "type": "mcq",
+      "instruction": "Chọn từ phù hợp.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "Фильм был …, и я спала́ в кино́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ску́чный",
+          "correct": true,
+          "explain": "Phim chán nên ngủ: ску́чный."
+        },
+        {
+          "text": "интере́сный",
+          "correct": false,
+          "explain": "Phim hay thì không ngủ."
+        },
+        {
+          "text": "ску́чная",
+          "correct": false,
+          "explain": "фильм giống đực → ску́чный."
         }
       ],
       "reviewed": false,

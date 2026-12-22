@@ -395,6 +395,97 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "stolitsa",
+      "ru": "столи́ца",
+      "ipa": "stɐˈlʲit͡sə",
+      "vi": ["thủ đô"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "столи́цы",
+        "nomPl": "столи́цы"
+      },
+      "examples": [
+        {
+          "ru": "Хано́й — столи́ца Вьетна́ма.",
+          "vi": "Hà Nội là thủ đô của Việt Nam."
+        },
+        {
+          "ru": "Я живу́ в столи́це.",
+          "vi": "Tôi sống ở thủ đô."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "adres",
+      "ru": "а́дрес",
+      "ipa": "ˈadrʲɪs",
+      "vi": ["địa chỉ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "а́дреса",
+        "nomPl": "адреса́"
+      },
+      "note": "Số nhiều nhấn ở cuối: адреса́.",
+      "examples": [
+        {
+          "ru": "Како́й у вас а́дрес?",
+          "vi": "Địa chỉ của bạn là gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rajon",
+      "ru": "райо́н",
+      "ipa": "rɐˈjon",
+      "vi": ["khu, khu phố", "quận"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "райо́на",
+        "nomPl": "райо́ны"
+      },
+      "note": "Ở khu nào: в райо́не.",
+      "examples": [
+        {
+          "ru": "Наш райо́н о́чень краси́вый.",
+          "vi": "Khu chúng tôi ở rất đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prospekt",
+      "ru": "проспе́кт",
+      "ipa": "prɐˈspʲekt",
+      "vi": ["đại lộ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "проспе́кта",
+        "nomPl": "проспе́кты"
+      },
+      "note": "Như у́лица, dùng на: на проспе́кте. Ми́ра là cách 2 của мир: «đại lộ Hoà Bình».",
+      "examples": [
+        {
+          "ru": "Наш дом на проспе́кте Ми́ра.",
+          "vi": "Nhà chúng tôi ở đại lộ Mira."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1403,6 +1494,67 @@
           "text": "Я живёт в Хано́е.",
           "correct": false,
           "explain": "Với я dùng живу́; живёт dùng cho он, она́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p27",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "столи́ца",
+          "right": "thủ đô"
+        },
+        {
+          "left": "а́дрес",
+          "right": "địa chỉ"
+        },
+        {
+          "left": "райо́н",
+          "right": "khu, quận"
+        },
+        {
+          "left": "проспе́кт",
+          "right": "đại lộ"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-04.p28",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-04.g.v-na",
+      "difficulty": 2,
+      "text": "Мы живём [[0]] столи́це, [[1]] проспе́кте.",
+      "translation": "Chúng tôi sống ở thủ đô, trên một đại lộ.",
+      "gaps": [
+        {
+          "answers": ["в"],
+          "options": ["в", "на"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "Thành phố, thủ đô dùng в: в столи́це."
+            }
+          ]
+        },
+        {
+          "answers": ["на"],
+          "options": ["на", "в"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Đường phố, đại lộ dùng на: на проспе́кте (như на у́лице)."
+            }
+          ]
         }
       ],
       "reviewed": false,

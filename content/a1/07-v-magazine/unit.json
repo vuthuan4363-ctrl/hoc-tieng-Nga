@@ -394,6 +394,113 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "maslo",
+      "ru": "ма́сло",
+      "ipa": "ˈmaslə",
+      "vi": ["bơ", "dầu ăn"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "ма́сла"
+      },
+      "note": "Chỉ cả bơ lẫn dầu ăn.",
+      "examples": [
+        {
+          "ru": "Я хочу́ купи́ть хлеб и ма́сло.",
+          "vi": "Tôi muốn mua bánh mì và bơ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "yajtso",
+      "ru": "яйцо́",
+      "ipa": "jɪjˈt͡so",
+      "vi": ["quả trứng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "яйца́",
+        "nomPl": "я́йца",
+        "genPl": "яи́ц"
+      },
+      "note": "Số nhiều nhấn ở đầu: я́йца.",
+      "examples": [
+        {
+          "ru": "Ско́лько сто́ят я́йца?",
+          "vi": "Trứng bao nhiêu tiền?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sakhar",
+      "ru": "са́хар",
+      "ipa": "ˈsaxər",
+      "vi": ["đường (ăn)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "са́хара"
+      },
+      "examples": [
+        {
+          "ru": "Я покупа́ю молоко́ и са́хар.",
+          "vi": "Tôi mua sữa và đường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ovoshchi",
+      "ru": "о́вощи",
+      "ipa": "ˈovəɕːɪ",
+      "vi": ["rau củ"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "овоще́й"
+      },
+      "note": "Thường dùng số nhiều.",
+      "examples": [
+        {
+          "ru": "Я люблю́ о́вощи и фру́кты.",
+          "vi": "Tôi thích rau củ và hoa quả."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "butylka",
+      "ru": "буты́лка",
+      "ipa": "bʊˈtɨlkə",
+      "vi": ["cái chai"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "буты́лки",
+        "nomPl": "буты́лки",
+        "genPl": "буты́лок"
+      },
+      "examples": [
+        {
+          "ru": "Да́йте, пожа́луйста, буты́лку воды́.",
+          "vi": "Cho tôi một chai nước."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1292,6 +1399,73 @@
           "text": "сто́ить",
           "correct": false,
           "explain": "Nguyên mẫu, chưa chia."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p25",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ма́сло",
+          "right": "bơ, dầu ăn"
+        },
+        {
+          "left": "яйцо́",
+          "right": "quả trứng"
+        },
+        {
+          "left": "са́хар",
+          "right": "đường"
+        },
+        {
+          "left": "о́вощи",
+          "right": "rau củ"
+        },
+        {
+          "left": "буты́лка",
+          "right": "cái chai"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p26",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.acc-sg",
+      "difficulty": 2,
+      "text": "Я хочу́ купи́ть [[0]] и [[1]].",
+      "translation": "Tôi muốn mua một cái chai và bơ.",
+      "gaps": [
+        {
+          "base": "буты́лка",
+          "form": "cách 4",
+          "answers": ["буты́лку"],
+          "traps": [
+            {
+              "answer": "буты́лка",
+              "explain": "Tân ngữ giống cái -а → -у: буты́лку."
+            }
+          ]
+        },
+        {
+          "base": "ма́сло",
+          "form": "cách 4",
+          "answers": ["ма́сло"],
+          "traps": [
+            {
+              "answer": "ма́слу",
+              "explain": "Giống trung: cách 4 giống cách 1, giữ nguyên ма́сло."
+            }
+          ]
         }
       ],
       "reviewed": false,

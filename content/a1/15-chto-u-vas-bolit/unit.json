@@ -472,6 +472,28 @@
       "tags": [],
       "reviewed": false,
       "reviewer": null
+    },
+    {
+      "id": "serdtse",
+      "ru": "се́рдце",
+      "ipa": "ˈsʲert͡sə",
+      "vi": ["trái tim"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "се́рдца",
+        "nomPl": "сердца́"
+      },
+      "viNote": "Chữ д không đọc: [се́рцэ].",
+      "examples": [
+        {
+          "ru": "У де́душки боли́т се́рдце.",
+          "vi": "Ông bị đau tim."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
     }
   ],
   "dialogue": {
@@ -1334,6 +1356,34 @@
           "text": "У ба́бушки боля́т но́ги, она́ нельзя́ мно́го ходи́ть.",
           "correct": false,
           "explain": "Với нельзя́ dùng cách 3: ей."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p24",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Trong từ се́рдце, chữ nào viết nhưng không đọc?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "д",
+          "correct": true,
+          "explain": "се́рдце đọc [се́рцэ]: д không đọc."
+        },
+        {
+          "text": "р",
+          "correct": false,
+          "explain": "р vẫn đọc (rung)."
+        },
+        {
+          "text": "ц",
+          "correct": false,
+          "explain": "ц vẫn đọc [ц]."
         }
       ],
       "reviewed": false,
