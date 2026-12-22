@@ -21,6 +21,7 @@ import {
 } from '../../lib/store';
 import p from '../pages.module.css';
 import { ConfirmRestore } from './backupUi';
+import { ReminderSection } from './ReminderSection';
 
 /** Dung lượng tối đa của một mã QR phiên bản 40, mức sửa lỗi L, chế độ byte. */
 const QR_MAX_BYTES = 2953;
@@ -395,6 +396,7 @@ export default function SettingsPage(_: PageProps) {
           />
         </section>
       </Card>
+      <ReminderSection />
       <BackupSection />
       <DangerSection />
     </section>
