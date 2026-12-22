@@ -9,7 +9,7 @@ describe('bộ minh hoạ SVG', () => {
   });
 
   it('mỗi hình dưới 8 KB mã nguồn và không dùng ảnh ngoài', () => {
-    const parts = src.split(/\n  (?:\/\*\*[^\n]*\*\/\n  )?'?[\w-]+'?: \(id\) => \(/).slice(1);
+    const parts = src.split(/\n {2}(?:\/\*\*[^\n]*\*\/\n {2})?'?[\w-]+'?: \(id\) => \(/).slice(1);
     expect(parts.length).toBe(ART_NAMES.length);
     for (const p of parts) expect(new TextEncoder().encode(p).length).toBeLessThan(8 * 1024);
     expect(src).not.toMatch(/<image|href=["']http|xlink:href/);

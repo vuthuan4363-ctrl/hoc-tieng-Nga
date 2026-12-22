@@ -326,7 +326,16 @@ if (!c.levelHours) err('content/config/level-hours.json', '', 'thiếu hoặc sa
 /* ---------- 4c. không lọt chữ tiếng Anh ra giao diện tiếng Việt ---------- */
 {
   /** Khoá có giá trị là mã (enum), không hiện ra giao diện. */
-  const ENUM_KEYS = new Set(['kind', 'tone', 'answer', 'gender', 'aspect', 'case', 'number']);
+  const ENUM_KEYS = new Set([
+    'art',
+    'kind',
+    'tone',
+    'answer',
+    'gender',
+    'aspect',
+    'case',
+    'number',
+  ]);
   const english = englishWords();
   const files: { file: string; data: unknown }[] = [
     ...c.units,
