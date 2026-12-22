@@ -11,7 +11,10 @@ cập nhật thi thử nếu cần; tăng từ vựng A1.
       ей, нам, вам, им) với ну́жно, на́до, мо́жно, нельзя́; phát âm ж, ш luôn cứng (живо́т [ʐɨ]), жар — шар. Hội thoại ở phòng
       khám: bác sĩ nữ (xenia) và Минь (kseniya). Văn hoá: phòng khám, số cấp cứu, «Будь здоро́в!». 22 từ (ну́жно chuyển từ
       lexicon A2), 23 bài luyện, 3 bài nghe, 10 câu kiểm tra; 92 đoạn audio mới.
-- [ ] A1-16 thời tiết.
+- [x] **A1-16 «Кака́я сего́дня пого́да?»** — câu thời tiết không chủ ngữ (хо́лодно, тепло́, жа́рко), мне хо́лодно (cách 3),
+      бы́ло / бу́дет, идёт / шёл дождь (quá khứ bất quy tắc шёл, шла, шли), nhiệt độ ми́нус / плюс + гра́дус sau số; phát âm phụ
+      âm không đọc (со́лнце, здра́вствуйте, чу́вствовать). Hội thoại: Ма́ша (xenia) gọi cho Минь (kseniya) mùa đông đầu tiên.
+      19 từ (сего́дня, за́втра từ lexicon A1; хо́лодно, холо́дный từ lexicon A2), 23 bài luyện, 72 đoạn audio mới.
 - [ ] A1-17 du lịch, ga tàu.
 - [ ] Kiểm thử cuối, tài liệu, PR 2c.
 
