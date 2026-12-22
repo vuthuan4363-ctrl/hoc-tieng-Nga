@@ -4,6 +4,7 @@
  */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { PlacementItem } from '../../../content/schema';
+import type { PageProps } from '../../app/routes';
 import { href, navigate } from '../../app/router';
 import { AudioButton } from '../../components/AudioButton';
 import {
@@ -23,11 +24,15 @@ import type { PlacementQuestionRef, PlacementSession } from '../../lib/planner/p
 import {
   DEFAULT_TIME_LIMIT_SEC,
   MAX_QUESTIONS,
+  MIN_FOR_RESULT,
   MIN_QUESTIONS,
   bankLevels,
+  capToContent,
   confidenceVi,
   createPlacementEngine,
+  enoughForResult,
   explainPlacement,
+  highestContentLevel,
 } from '../../lib/planner/placement';
 import type { LearnerProfile, PlacementResult, PlacementSkill } from '../../lib/planner/types';
 import { useAsync } from '../../lib/useAsync';
@@ -47,22 +52,27 @@ function mmss(sec: number): string {
   return `${m}:${String(Math.floor(sec % 60)).padStart(2, '0')}`;
 }
 
-export default function PlacementPage() {
+export default function PlacementPage({ route }: Partial<PageProps>) {
   const st = useAsync(async () => {
     const [bank, data] = await Promise.all([loadPlacementBank(), loadPlanData()]);
     return { bank, data };
   }, []);
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
-  return <Test bank={st.data.bank} data={st.data.data} />;
+  // Đến từ bước 3 của «Bắt đầu học» (đã giới thiệu bài test ở đó) thì vào thẳng câu đầu tiên.
+  return (
+    <Test bank={st.data.bank} data={st.data.data} autoStart={route?.query.get('start') === '1'} />
+  );
 }
 
 function Test({
   bank,
   data,
+  autoStart,
 }: {
   bank: PlacementItem[];
   data: Awaited<ReturnType<typeof loadPlanData>>;
+  autoStart: boolean;
 }) {
   const refs: PlacementQuestionRef[] = useMemo(
     () => bank.map((q) => ({ id: q.id, level: q.level, skill: q.skill })),
@@ -76,17 +86,24 @@ function Test({
   const [shownAt, setShownAt] = useState(0);
   const [now, setNow] = useState(Date.now());
   const [result, setResult] = useState<PlacementResult | null>(null);
+  /** Dừng khi chưa đủ câu: không đưa ra cấp, mời làm tiếp. */
+  const [tooFew, setTooFew] = useState(false);
   const head = useRef<HTMLHeadingElement>(null);
+  const maxContent = highestContentLevel(data.catalog.levels);
 
   useEffect(() => {
     if (!session || result) return;
     const t = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(t);
   }, [session, result]);
-  useEffect(() => head.current?.focus(), [current?.id, result]);
+  useEffect(() => head.current?.focus(), [current?.id, result, tooFew]);
 
   const finish = async (sess: PlacementSession) => {
-    const r = engine.estimate(sess, Date.now());
+    if (!enoughForResult(sess.answers)) {
+      setTooFew(true);
+      return;
+    }
+    const r = capToContent(engine.estimate(sess, Date.now()), maxContent);
     setResult(r);
     setCurrent(null);
     const t = Date.now();
@@ -115,12 +132,13 @@ function Test({
     setShownAt(Date.now());
   };
 
-  const answer = () => {
-    if (!session || !current || picked === null) return;
+  /** Phiên sau khi ghi câu đang chọn (nếu có). */
+  const withPicked = (): PlacementSession | null => {
+    if (!session || !current || picked === null) return session;
     const q = byId.get(current.id)!;
     const opt = shuffledOptions(q)[picked]!;
     const t = Date.now();
-    const sess: PlacementSession = {
+    return {
       ...session,
       answers: [
         ...session.answers,
@@ -134,6 +152,12 @@ function Test({
       ],
       asked: [...session.asked, q.id],
     };
+  };
+
+  const answer = () => {
+    if (!session || !current || picked === null) return;
+    const sess = withPicked()!;
+    const t = Date.now();
     setSession(sess);
     setPicked(null);
     const next = engine.nextQuestion(sess, refs, t);
@@ -143,7 +167,75 @@ function Test({
     } else void finish(sess);
   };
 
+  // Câu đã chọn đáp án mà bấm «Dừng» vẫn được tính.
+  const stop = () => {
+    const sess = withPicked();
+    if (!sess) return;
+    if (sess !== session) {
+      setSession(sess);
+      setPicked(null);
+      const next = engine.nextQuestion(sess, refs, Date.now());
+      if (next) {
+        setCurrent(next);
+        setShownAt(Date.now());
+      }
+    }
+    void finish(sess);
+  };
+
+  useEffect(() => {
+    if (autoStart && !session) start();
+    // Chỉ một lần khi mở trang.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   if (result && session) return <Result result={result} session={session} byId={byId} />;
+
+  if (tooFew && session)
+    return (
+      <section class="stack" style={{ maxWidth: 'var(--content-w)', marginInline: 'auto' }}>
+        <PageHead title="Chưa đủ câu để xếp lớp" />
+        <Card>
+          <div class="stack" style={{ gap: 'var(--sp-3)' }}>
+            <h2 ref={head} tabIndex={-1}>
+              Bạn mới làm {session.answers.length} câu
+            </h2>
+            <p>
+              Cần ít nhất {MIN_FOR_RESULT} câu thì kết quả mới đáng tin: với vài câu, đoán trúng một
+              hai câu cũng đủ làm kết quả lệch hẳn. Làm thêm{' '}
+              {MIN_FOR_RESULT - session.answers.length} câu nữa (khoảng 2 phút), hoặc tự chọn cấp
+              bắt đầu.
+            </p>
+            <div class={s.actions}>
+              <Button
+                variant="primary"
+                big
+                onClick={() => {
+                  const t = Date.now();
+                  // Hết giờ mà chưa đủ câu: cho thêm 5 phút để làm nốt.
+                  const elapsed = (t - session.startedAt) / 1000;
+                  const sess =
+                    elapsed >= session.timeLimitSec - 30
+                      ? { ...session, timeLimitSec: Math.ceil(elapsed) + 300 }
+                      : session;
+                  setSession(sess);
+                  setTooFew(false);
+                  if (!current || sess.asked.includes(current.id)) {
+                    setCurrent(engine.nextQuestion(sess, refs, t));
+                    setShownAt(t);
+                  }
+                }}
+              >
+                Làm tiếp
+              </Button>
+              <LinkButton variant="secondary" href={href('/goal')}>
+                Tự chọn cấp
+              </LinkButton>
+            </div>
+          </div>
+        </Card>
+      </section>
+    );
 
   if (!session || !current)
     return (
@@ -160,7 +252,10 @@ function Test({
             <ul>
               <li>Không cần chuẩn bị. Chưa biết thì chọn đáp án bạn đoán là đúng nhất.</li>
               <li>Câu nghe có nút loa, nghe lại được nhiều lần. Hãy bật loa hoặc đeo tai nghe.</li>
-              <li>Hết 10 phút bài tự dừng và tính kết quả từ các câu đã làm.</li>
+              <li>
+                Hết 10 phút bài tự dừng và tính kết quả từ các câu đã làm. Dừng sớm thì cần ít nhất{' '}
+                {MIN_FOR_RESULT} câu.
+              </li>
               <li>
                 Ngân hàng câu hỏi hiện có từ A0 tới {LV(bankLevels(refs).at(-1) ?? 'a2')}; các cấp
                 cao hơn sẽ được bổ sung cùng nội dung.
@@ -244,7 +339,7 @@ function Test({
             <Button type="submit" variant="primary" big disabled={picked === null}>
               Câu tiếp theo
             </Button>
-            <Button variant="ghost" onClick={() => void finish(session)}>
+            <Button variant="ghost" onClick={stop}>
               Dừng và xem kết quả
             </Button>
           </div>
@@ -274,6 +369,13 @@ function Result({
         <div class="stack" style={{ gap: 'var(--sp-3)' }}>
           <p>Cấp gợi ý để bắt đầu</p>
           <p class={s.bigLevel}>{LV(result.overall.level)}</p>
+          {result.capped && (
+            <Note tone="gold" title="Nội dung cấp cao hơn đang được bổ sung">
+              Bạn làm tốt ở khoảng {LV(result.capped.measured)}, nhưng hiện app mới có nội dung tới{' '}
+              {LV(result.capped.maxContent)}. Hãy bắt đầu ở {LV(result.capped.maxContent)} và dùng
+              bài kiểm tra vượt cấp để đi nhanh qua các Unit bạn đã biết.
+            </Note>
+          )}
           <p>
             Độ tin cậy: <strong>{confidenceVi(result.overall.confidence)}</strong> · đúng {ok}/
             {session.answers.length} câu

@@ -24,6 +24,11 @@ export const MIN_PER_SKILL = 5;
 /** …và xác suất cấp chắc nhất của từng kỹ năng đạt ngưỡng này thì mới dừng sớm. */
 export const SKILL_STOP_CONFIDENCE = 0.6;
 export const DEFAULT_TIME_LIMIT_SEC = 600;
+/**
+ * Dưới chừng này câu thì không đưa ra cấp (dừng sớm quá: 2–3 câu đoán trúng có thể xếp nhầm lên
+ * cấp cao). Người học được mời làm tiếp hoặc tự chọn cấp.
+ */
+export const MIN_FOR_RESULT = 8;
 
 const SKILLS: readonly PlacementSkill[] = ['vocab', 'grammar', 'reading', 'listening'];
 const li = (l: Level) => LEVELS.indexOf(l);
@@ -169,9 +174,14 @@ export function explainPlacement(r: PlacementResult): string {
   const L = (l: Level) => l.toUpperCase();
   if (r.skipped)
     return `Bạn tự chọn bắt đầu ở cấp ${L(r.overall.level)}. Có thể làm bài test bất cứ lúc nào.`;
-  const parts: string[] = [
-    `Bạn nên bắt đầu ở cấp ${L(r.overall.level)} (độ tin cậy ${confidenceVi(r.overall.confidence)}).`,
-  ];
+  const parts: string[] = r.capped
+    ? [
+        `Kết quả của bạn ở khoảng ${L(r.capped.measured)}, cao hơn cấp cao nhất đang có nội dung (${L(r.capped.maxContent)}).`,
+        `Bạn nên bắt đầu ở ${L(r.capped.maxContent)}: dùng bài kiểm tra vượt cấp để bỏ qua nhanh các Unit đã biết. Nội dung ${L(LEVELS[li(r.capped.maxContent) + 1] ?? r.capped.measured)} đang được bổ sung.`,
+      ]
+    : [
+        `Bạn nên bắt đầu ở cấp ${L(r.overall.level)} (độ tin cậy ${confidenceVi(r.overall.confidence)}).`,
+      ];
   const skills = (Object.entries(r.perSkill) as [PlacementSkill, SkillEstimate][]).filter(
     ([, e]) => e.answered >= 3,
   );
@@ -195,6 +205,29 @@ export function explainPlacement(r: PlacementResult): string {
       'Kết quả chưa chắc chắn lắm — bạn có thể sửa cấp xuất phát hoặc làm lại test sau vài tuần học.',
     );
   return parts.join(' ');
+}
+
+/** Cấp cao nhất đang có Unit: kết quả xếp lớp không bao giờ vượt cấp này. */
+export function highestContentLevel(levels: readonly { id: Level; units: unknown[] }[]): Level {
+  return [...levels].reverse().find((l) => l.units.length > 0)?.id ?? 'a0';
+}
+
+/** Đủ câu để đưa ra cấp chưa. */
+export function enoughForResult(answers: readonly PlacementAnswer[]): boolean {
+  return answers.length >= MIN_FOR_RESULT;
+}
+
+/**
+ * Không gợi ý cấp chưa có nội dung: kết quả cao hơn `maxContent` thì hạ về `maxContent` và ghi lại
+ * cấp đo được. Ước lượng theo kỹ năng giữ nguyên (đó là số đo, không phải gợi ý bắt đầu).
+ */
+export function capToContent(r: PlacementResult, maxContent: Level): PlacementResult {
+  if (r.skipped || li(r.overall.level) <= li(maxContent)) return r;
+  return {
+    ...r,
+    overall: { ...r.overall, level: maxContent },
+    capped: { measured: r.overall.level, maxContent },
+  };
 }
 
 /** Kết quả khi bỏ qua test và tự chọn cấp (hoặc chưa biết chữ Kirin → A0). */
