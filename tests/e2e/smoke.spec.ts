@@ -12,6 +12,7 @@ const PAGES: [string, RegExp][] = [
   ['/demo', /Thư viện dạng bài tập/],
   ['/about', /Giới thiệu/],
   ['/more', /Thêm/],
+  ['/library', /Thư viện đọc/],
   ['/admin/review', /Duyệt nội dung/],
   ['/admin/audio', /Nghe duyệt audio/],
   ['/khong-co-trang-nay', /404/],

@@ -1,6 +1,32 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #10 đã gộp; kế hoạch Giai đoạn 3a (A2) đã được duyệt (PR #11)
+## Trạng thái: PR #2 đến #10 đã gộp; kế hoạch A2 đã duyệt (PR #11); đang làm PR 3a-1 (thư viện đọc)
+
+### PR 3a-1 — Thư viện đọc (nhánh `claude/library-3a1-1797938812`)
+
+Theo kế hoạch A2 đã duyệt (mục 5 và bảng PR): schema, validate, audio theo truyện, trang `#/library`, 2 truyện tự soạn
+A1 để chạy thử. Nhánh tạo từ nhánh của PR #11 (chưa gộp).
+
+- [x] **Dữ liệu và kiểm tra:** schema `storyFileSchema` (JSON Schema `content/schema/json/story.schema.json`);
+      `validate:content` kiểm id, `after`, thứ tự, dạng câu hỏi, nguồn hết bản quyền có trong CREDITS.md, trọng âm,
+      ё, từ có trong từ điển, và **cảnh báo từ chưa học tới `after`** (trừ từ trong chú giải).
+- [x] **Build:** `data/<cấp>/<id>.json`, danh mục có `stories` (số từ, số phút, nguồn), audio theo truyện (nhóm riêng
+      như một Unit, tải khi mở truyện), mục duyệt nội dung «Truyện đọc» trong `#/admin/review`.
+- [x] **Trang `#/library`:** truyện theo cấp, trạng thái «Đọc được» / «Đã đọc», gợi ý «Nên đọc sau khi học xong Unit
+      …» (vẫn đọc trước được). Có trong menu và trang Thêm.
+- [x] **Trang `#/library/<id>`:** đọc từng đoạn, bấm từ để tra (thêm vào ôn tập từ thẻ tra), nghe từng đoạn (thường
+      và chậm) hoặc cả truyện, ẩn/hiện bản dịch và ghi chú, chú giải, câu hỏi đọc hiểu (câu sai vào Sổ lỗi sai), ghi
+      «Đã đọc» và điểm cao nhất vào tiến độ (có trong file sao lưu), nguồn tác phẩm.
+- [x] **2 truyện tự soạn A1**, người kể nữ:
+  - «Письмо́ ма́ме» (Thư gửi mẹ) — sau A1-18, 7 đoạn, 120 từ, 5 câu hỏi;
+  - «Пиро́г на день рожде́ния» (Chiếc bánh sinh nhật) — sau A1-24, 7 đoạn, 137 từ, 5 câu hỏi, 1 mục chú giải (сама́).
+- [x] `findExercise` tìm được câu hỏi của truyện và của bài thi thử, nên «Luyện lại» trong Sổ lỗi sai chạy cho cả hai.
+- [x] Preload font Kirin cỡ thường để chữ Nga không nhảy khi font về (DECISIONS mục 38).
+- [x] Kiểm tra: `npm run check` sạch (225 unit test, thêm `library.test.ts`), e2e 168/168 (thêm `library.spec.ts`),
+      JS lần tải đầu 85,8 KB gzip, Lighthouse điện thoại hiệu năng 92–98 (trang truyện 93), ba mục còn lại 100.
+- [x] Audio: **A0 2,2 MB (387 file, không đổi); A1 19,1 → 19,6 MB (2 304 → 2 325 file)**; 2 truyện 0,47 MB.
+
+**Bước tiếp theo:** PR 3a-2 — Unit A2-01…A2-04 (cách số ít).
 
 ### Kế hoạch Giai đoạn 3a — A2 (`docs/PLAN-A2.md`, chỉ tài liệu, chưa code)
 
@@ -14,7 +40,7 @@ từ vựng ~1 300, truyện đọc song ngữ, thi thử Базовый có ch�
 - [x] Chủ dự án duyệt theo đề xuất (2026-12-22): DECISIONS mục 37; CURRICULUM.md cập nhật phạm vi tiền tố A2 / B1.
       Còn mở: nguồn văn bản truyện Толсто́й (QUESTIONS mục 13), cần trước PR 3a-7.
 
-**Bước tiếp theo:** PR 3a-1 — thư viện đọc.
+**Bước tiếp theo:** PR 3a-1 — thư viện đọc (đang làm, xem trên).
 
 ### PR từ vựng A1 — đủ ~780 từ, 3 Unit mới, sửa 2 test e2e chập chờn (nhánh `claude/a1-vocab-1797933174`, PR #10, đã gộp)
 

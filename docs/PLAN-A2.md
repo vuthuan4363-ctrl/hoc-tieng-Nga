@@ -96,7 +96,8 @@ Chưa đối chiếu với văn bản chính thức (QUESTIONS mục 3). Nhân v
 ## 5. Thư viện đọc song ngữ (tính năng mới, dùng lại cho B1 trở lên)
 
 - **Trang:**
-  - `#/library`: danh sách theo cấp; truyện chỉ mở khi đã học tới Unit có đủ từ;
+  - `#/library`: danh sách theo cấp; truyện được gợi ý mở khi đã học tới Unit có đủ từ (vẫn đọc trước được, xem
+    DECISIONS mục 38);
   - `#/library/<id>`: đọc từng đoạn Nga — Việt, ẩn hoặc hiện bản dịch; bấm từ để tra (dùng thẻ tra từ có sẵn);
     nghe từng đoạn hoặc cả bài; 3–5 câu hỏi hiểu; thêm từ vào ôn tập.
 - **Dữ liệu:**

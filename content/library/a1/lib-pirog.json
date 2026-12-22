@@ -1,0 +1,191 @@
+{
+  "$schema": "../../schema/json/story.schema.json",
+  "id": "lib-pirog",
+  "level": "a1",
+  "order": 2,
+  "titleRu": "Пиро́г на день рожде́ния",
+  "titleVi": "Chiếc bánh sinh nhật",
+  "summary": "Minh muốn tự làm quà sinh nhật cho Masha, nhưng mọi chuyện không suôn sẻ như dự tính.",
+  "after": "a1-24",
+  "minutes": 7,
+  "source": {
+    "kind": "self"
+  },
+  "voice": "xenia",
+  "paragraphs": [
+    {
+      "ru": "Ско́ро у Ма́ши день рожде́ния. Ей бу́дет два́дцать лет. Я ду́маю: како́й пода́рок ей купи́ть?",
+      "vi": "Sắp đến sinh nhật Masha. Bạn ấy sẽ tròn hai mươi tuổi. Mình nghĩ mãi: nên mua quà gì cho bạn ấy đây?"
+    },
+    {
+      "ru": "Ма́ша о́чень лю́бит шокола́д, конфе́ты и пироги́. И я ду́маю: пиро́г — э́то хоро́ший пода́рок! Я гото́влю его́ сама́, как до́ма во Вьетна́ме, но с ру́сскими я́блоками.",
+      "vi": "Masha rất thích sô-cô-la, kẹo và bánh nướng. Thế là mình nghĩ: bánh là món quà hay đấy! Mình sẽ tự làm, như ở nhà bên Việt Nam, nhưng bằng táo Nga.",
+      "note": "Câu tiếng Nga dùng thì hiện tại (гото́влю) để kể chuyện cho sinh động; tiếng Việt dịch là «sẽ tự làm»."
+    },
+    {
+      "ru": "Четвёртого ма́рта ве́чером Ма́ша в теа́тре, а я на ку́хне. У меня́ есть я́блоки, са́хар, ма́сло и я́йца. Я гото́влю два часа́.",
+      "vi": "Tối ngày bốn tháng Ba, Masha đi xem kịch, còn mình ở trong bếp. Mình có táo, đường, bơ và trứng. Mình làm bánh suốt hai tiếng."
+    },
+    {
+      "ru": "Но пиро́г совсе́м не краси́вый: он чёрный! Я смотрю́ на него́ и ду́маю: «Э́то не пода́рок!»",
+      "vi": "Nhưng chiếc bánh chẳng đẹp chút nào: nó cháy đen! Mình nhìn nó và nghĩ: «Thế này thì làm quà sao được!»",
+      "note": "Nghĩa đen: «Đây không phải là quà!»"
+    },
+    {
+      "ru": "Пя́того ма́рта у́тром я иду́ в магази́н и покупа́ю краси́вую откры́тку и конфе́ты. А пиро́г то́же стои́т на столе́.",
+      "vi": "Sáng ngày năm tháng Ba, mình ra cửa hàng mua một tấm thiệp đẹp và kẹo. Còn chiếc bánh thì vẫn nằm trên bàn.",
+      "note": "Tiếng Nga nói bánh «đứng» (стои́т) trên bàn, vì bánh đặt ở tư thế đứng (A1-21)."
+    },
+    {
+      "ru": "Ма́ша чита́ет откры́тку. Пото́м она́ ви́дит пиро́г и спра́шивает: «Э́то ты гото́вила?» Я говорю́: «Да. Но он не о́чень краси́вый…»",
+      "vi": "Masha đọc thiệp. Rồi bạn ấy nhìn thấy chiếc bánh và hỏi: «Cậu làm đấy à?» Mình đáp: «Ừ. Nhưng nó không đẹp lắm…»"
+    },
+    {
+      "ru": "А Ма́ша говори́т: «Спаси́бо! Э́то о́чень хоро́ший пода́рок!» Мы вме́сте еди́м пиро́г и пьём чай. Пиро́г чёрный, но вку́сный!",
+      "vi": "Còn Masha nói: «Cảm ơn cậu! Đây là món quà rất tuyệt!» Hai đứa cùng ăn bánh và uống trà. Bánh cháy đen nhưng ngon!"
+    }
+  ],
+  "glossary": [
+    {
+      "ru": "сама́",
+      "vi": "tự mình (khi người làm là nữ)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "lib-pirog.q01",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 1,
+      "prompt": "Ско́лько лет бу́дет Ма́ше?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Два́дцать.",
+          "correct": true,
+          "explain": "Ей бу́дет два́дцать лет."
+        },
+        {
+          "text": "Пять.",
+          "correct": false,
+          "explain": "Пя́того ма́рта là ngày sinh nhật, không phải số tuổi."
+        },
+        {
+          "text": "Четы́ре.",
+          "correct": false,
+          "explain": "Четвёртого ма́рта là ngày Minh làm bánh."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-pirog.q02",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Где Ма́ша, когда́ Минь гото́вит пиро́г?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В теа́тре.",
+          "correct": true,
+          "explain": "Ма́ша в теа́тре, а я на ку́хне."
+        },
+        {
+          "text": "На ку́хне.",
+          "correct": false,
+          "explain": "Trong bếp chỉ có Minh."
+        },
+        {
+          "text": "В магази́не.",
+          "correct": false,
+          "explain": "Minh đi cửa hàng vào sáng hôm sau."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-pirog.q03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Како́й пиро́г у Минь?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Чёрный, но вку́сный.",
+          "correct": true,
+          "explain": "Пиро́г чёрный, но вку́сный!"
+        },
+        {
+          "text": "О́чень краси́вый.",
+          "correct": false,
+          "explain": "Пиро́г совсе́м не краси́вый."
+        },
+        {
+          "text": "Бе́лый и большо́й.",
+          "correct": false,
+          "explain": "Bánh bị cháy đen."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-pirog.q04",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Что Минь покупа́ет в магази́не?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Откры́тку и конфе́ты.",
+          "correct": true,
+          "explain": "Я покупа́ю краси́вую откры́тку и конфе́ты."
+        },
+        {
+          "text": "Пиро́г и чай.",
+          "correct": false,
+          "explain": "Bánh là Minh tự làm."
+        },
+        {
+          "text": "Я́блоки и шокола́д.",
+          "correct": false,
+          "explain": "Táo Minh đã có từ tối hôm trước."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-pirog.q05",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các sự việc theo đúng thứ tự trong truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Минь гото́вит пиро́г.",
+        "Минь покупа́ет откры́тку.",
+        "Ма́ша чита́ет откры́тку.",
+        "Ма́ша и Минь едя́т пиро́г и пьют чай."
+      ],
+      "translation": [
+        "Minh làm bánh.",
+        "Minh mua thiệp.",
+        "Masha đọc thiệp.",
+        "Masha và Minh ăn bánh, uống trà."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

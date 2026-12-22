@@ -147,3 +147,19 @@ Mỗi mục: quyết định — lý do — hệ quả.
       của chủ dự án.
     - 24 Unit A2, ~520 từ mới; thư viện đọc là tính năng chung cho mọi cấp, làm trước (PR 3a-1); có trò chơi
       «Chuỗi cách».
+38. **Thư viện đọc** (PR 3a-1, theo kế hoạch A2 mục 5).
+    - Mỗi truyện một file `content/library/<cấp>/<id>.json` (schema `storyFileSchema`); id dạng `lib-<tên>`. Truyện là
+      một «nhóm audio» riêng như một Unit: dữ liệu `data/<cấp>/<id>.json`, audio tải theo truyện, không precache.
+    - Trường `after` ghi Unit mà sau đó người học biết đủ từ. `validate:content` cảnh báo từ học ở Unit sau `after`
+      (trừ từ trong `glossary`), nên truyện thật sự đọc được ngay sau Unit đó.
+    - Truyện chưa tới lượt **không bị khoá cứng**: danh sách ghi «Nên đọc sau khi học xong Unit …» nhưng vẫn mở được,
+      giống bài test vượt cấp của Unit, để người xếp lớp cao hơn hoặc tự học ngoài app không bị chặn. Đây là điều chỉnh
+      nhỏ so với kế hoạch («truyện chỉ mở khi…»).
+    - Câu hỏi đọc hiểu dùng 4 dạng chung (mcq, reading-tf, order-paragraph, translate), chạy bằng `ExerciseRunner`;
+      câu sai vào Sổ lỗi sai như mọi bài tập. Làm xong câu hỏi thì truyện thành «Đã đọc»; điểm cao nhất lưu trong meta
+      `library` của tiến độ (có trong file sao lưu).
+    - Truyện hết bản quyền (`source.kind = public-domain`) bắt buộc ghi tác giả, tác phẩm, ấn bản, năm và có tên tác
+      phẩm trong `CREDITS.md`; `validate:content` kiểm tra điều này.
+    - Preload font Montserrat Kirin cỡ thường (11 KB) trong `index.html`: trang truyện có nhiều chữ Nga ngay màn hình
+      đầu, font về muộn làm đoạn văn nhảy (CLS 0,12, Lighthouse hiệu năng 90). Sau khi preload: CLS gần 0, hiệu năng 93,
+      các trang khác không giảm.

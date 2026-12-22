@@ -27,6 +27,7 @@ const PAGES = [
   '#/dictionary',
   '#/report',
   '#/listen',
+  '#/library/lib-pismo-mame',
   '#/settings',
 ];
 

@@ -4,6 +4,7 @@ import {
   BookOpen,
   ChartNoAxesColumn,
   Headphones,
+  LibraryBig,
   Gamepad2,
   House,
   Info,
@@ -40,6 +41,7 @@ const NAV = [
 /** Các trang phụ trong menu của thanh trên. */
 export const MENU = [
   { path: '/progress', key: 'progress', icon: ChartNoAxesColumn },
+  { path: '/library', key: 'library', icon: LibraryBig },
   { path: '/listen', key: 'listen', icon: Headphones },
   { path: '/mistakes', key: 'mistakes', icon: NotebookPen },
   { path: '/reference', key: 'reference', icon: Table2 },

@@ -71,6 +71,21 @@ content/
 - Đề phải tự soạn; không chép hay phỏng theo đề thi thật hoặc sách luyện thi có bản quyền.
 - Kết quả lưu trong meta `exam:<cấp>` của tiến độ (có trong file sao lưu).
 
+## Thư viện đọc (`content/library/<cấp>/<id>.json`)
+
+- Tên file trùng id, id dạng `lib-<tên>` (chữ Latin thường, số, gạch nối); thư mục trùng `level`. `order` liên tục
+  trong mỗi cấp.
+- `after`: Unit mà sau đó người học đã biết mọi từ trong truyện. Từ học ở Unit sau `after` bị cảnh báo; nếu thật sự
+  cần, ghi vào `glossary` (từ đó không cần có trong từ điển, hiện thành bảng chú giải cuối truyện).
+- 3–40 đoạn, mỗi đoạn có `ru`, `vi` (bản dịch tự nhiên, không dịch từng chữ) và `note` tuỳ chọn (nghĩa đen, giải
+  thích ngữ pháp). Giọng đọc đặt cho cả truyện (`voice`) hoặc từng đoạn; người kể và nhân vật nói là nữ.
+- 3–10 câu hỏi đọc hiểu, chỉ dùng các dạng `mcq`, `reading-tf`, `order-paragraph`, `translate`; id dạng
+  `<id truyện>.qNN`. Giải thích cho cả đáp án sai, trích câu trong truyện khi được.
+- `source`: `{"kind": "self"}` cho truyện tự soạn. Tác phẩm hết bản quyền dùng `{"kind": "public-domain", "author",
+"work", "edition", "year", "note"}`: văn bản lấy từ ấn bản cũng đã hết bản quyền, `note` ghi đã chuyển chính tả cũ
+  sang mới, thêm trọng âm và lược bớt (nếu có); tên tác phẩm phải có trong `CREDITS.md`.
+- Audio nằm cùng thư mục audio của cấp, tải theo từng truyện.
+
 ## Âm thanh
 
 Mọi văn bản cần đọc (từ, câu ví dụ, hội thoại, bài nghe, shadowing, bài tập nghe) được thu thập tự động. Sau khi sửa

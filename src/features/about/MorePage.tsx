@@ -4,6 +4,7 @@ import {
   Headphones,
   Info,
   LayoutList,
+  LibraryBig,
   NotebookPen,
   Settings,
 } from 'lucide-preact';
@@ -16,6 +17,12 @@ const ITEMS = [
     label: 'Tiến độ',
     sub: 'Phần trăm từng cấp, từ đã thuộc, lịch học',
     icon: BarChart3,
+  },
+  {
+    path: '/library',
+    label: 'Thư viện đọc',
+    sub: 'Truyện ngắn theo cấp, đọc song ngữ, bấm từ để tra',
+    icon: LibraryBig,
   },
   {
     path: '/listen',

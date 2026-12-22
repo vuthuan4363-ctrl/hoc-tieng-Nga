@@ -142,6 +142,10 @@ và tiếng lóng phổ thông (không thô tục); chuẩn chính âm (орфо
 câu, đọc 5 văn bản/13 câu, nghe 17 câu, viết 2 bài, nói 6 nhiệm vụ), phủ nội dung A1-01…A1-24. Chỉ mô phỏng **định
 dạng**, không chép đề thi thật. Ngưỡng đạt 66% mỗi phần là ước tính (xem `docs/QUESTIONS.md`).
 
+**Thư viện đọc A1** (`content/library/a1/`, `#/library`): «Письмо́ ма́ме» (sau A1-18) và «Пиро́г на день рожде́ния»
+(sau A1-24), tự soạn, chỉ dùng từ đã học tới Unit ghi ở `after`, mỗi truyện 5 câu hỏi đọc hiểu. Thư viện A2 (7 truyện
+tự soạn, 3 truyện Толсто́й) theo `docs/PLAN-A2.md` mục 5.
+
 **Khung ngữ pháp A1** (mục 4.2) đã phủ đủ, kể cả мне нра́вится, số thứ tự và ngày tháng. **Từ vựng:** từ điển có 651 mục
 cấp A1 (cộng 131 mục A0 là 782), xấp xỉ mức ~780 của tối thiểu từ vựng ТРКИ Элементарный. Danh sách bổ sung (2026-12-22)
 dựa trên các chủ điểm của tối thiểu Элементарный: 71 từ thêm vào 20 Unit có sẵn, 70 từ trong 3 Unit mới A1-22…A1-24.
