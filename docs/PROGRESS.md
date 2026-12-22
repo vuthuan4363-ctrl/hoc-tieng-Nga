@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b (#6) đã mở, chờ duyệt; đang làm PR 2c (bổ sung A1)
+## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b (#6) và PR 2c đã mở, chờ duyệt
 
 ### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, xếp trên nhánh PR 2b)
 
@@ -22,7 +22,10 @@ cập nhật thi thử nếu cần; tăng từ vựng A1.
 - [x] Giao diện: từ tiếng Nga một, hai chữ (в, на, из, не…) được gói cùng từ phía sau trong khối không ngắt dòng
       (`bindShort` trong `src/lib/glue.ts`, có unit test), nên giới từ không đứng một mình ở cuối dòng. A1-17: bảng Где / Куда́ /
       Отку́да đổi sang 2 cột cho vừa khổ 375px. E2E toàn bộ: 130/130 qua.
-- [ ] Kiểm thử cuối, tài liệu, PR 2c.
+- [x] Kiểm thử cuối: `npm run check` sạch (198 unit test, `validate:content --strict` 0/0), build, JS lần tải đầu 82,2 KB
+      gzip, e2e toàn bộ 130/130. Audio A1 tăng lên 13,1 MB (1 526 file); tổng audio 15,7 MB; `.git` khoảng 38 MB. Từ điển: 412
+      mục A1. `docs/CURRICULUM.md` cập nhật bảng Unit và phần còn thiếu (мне нра́вится, số thứ tự, ngày tháng; từ vựng còn
+      dưới ~780).
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
 
