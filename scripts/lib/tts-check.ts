@@ -33,9 +33,13 @@ export function ttsIssues(text: string, yo: Record<string, string> = {}): TtsIss
   const out: TtsIssue[] = [];
   // Bỏ các đoạn phiên âm [ … ] (không đọc).
   const s = nfc(text).replace(/\[[^\]]*\]/g, ' ');
+  let prev = '';
   for (const m of s.matchAll(RU_WORD_RE)) {
     const w = m[0];
     const lower = w.toLowerCase();
+    // не́ был, не́ было, не́ были: trọng âm nằm ở не́, từ sau đọc lướt.
+    const afterStressedNe = prev === 'не\u0301';
+    prev = lower;
     const isAbbr = w.length > 1 && w === w.toUpperCase();
     if (isAbbr) continue;
     for (let i = 0; i < w.length; i++)
@@ -47,7 +51,7 @@ export function ttsIssues(text: string, yo: Record<string, string> = {}): TtsIss
         });
         break;
       }
-    if (missingStress(w) && !CLITICS.has(lower) && !UNSTRESSED.has(lower))
+    if (missingStress(w) && !CLITICS.has(lower) && !UNSTRESSED.has(lower) && !afterStressedNe)
       out.push({ word: w, kind: 'stress', message: `văn bản TTS thiếu dấu trọng âm: «${w}»` });
     const k = lookupKey(w);
     if (!/[ёЁ]/.test(w) && yo[k])

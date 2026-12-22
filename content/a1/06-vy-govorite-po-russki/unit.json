@@ -1,0 +1,1642 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-06",
+  "level": "a1",
+  "order": 6,
+  "titleRu": "Вы говори́те по-ру́сски?",
+  "titleVi": "Bạn có nói tiếng Nga không? · Động từ nhóm 2",
+  "minutes": 55,
+  "topics": ["ngôn ngữ", "lớp học", "động từ nhóm 2"],
+  "goals": [
+    "Chia động từ nhóm 2: говорю́, говори́шь… говоря́т; nhận ra nhóm qua dạng ты.",
+    "Nói mình biết, học, hiểu những thứ tiếng nào.",
+    "Phân biệt «говорю́ по-ру́сски» và «зна́ю ру́сский язы́к»; учи́ть và учи́ться.",
+    "Nhờ người khác nói chậm hoặc nhắc lại một cách lịch sự.",
+    "Đọc đúng о khi trọng âm chuyển: смотрю́ — смо́трят."
+  ],
+  "vocab": [
+    {
+      "id": "govorit",
+      "ru": "говори́ть",
+      "ipa": "ɡəvɐˈrʲitʲ",
+      "vi": ["nói"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "говорю́",
+        "pres2sg": "говори́шь",
+        "pres3pl": "говоря́т",
+        "pastM": "говори́л",
+        "pastF": "говори́ла",
+        "pastPl": "говори́ли"
+      },
+      "examples": [
+        {
+          "ru": "Вы говори́те по-ру́сски?",
+          "vi": "Bạn có nói tiếng Nga không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-russki",
+      "ru": "по-ру́сски",
+      "ipa": "pɐˈruskʲɪ",
+      "vi": ["(nói, viết) bằng tiếng Nga"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я немно́го говорю́ по-ру́сски.",
+          "vi": "Tôi nói được một chút tiếng Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-vjetnamski",
+      "ru": "по-вьетна́мски",
+      "ipa": "pəvʲjɪtˈnamskʲɪ",
+      "vi": ["(nói, viết) bằng tiếng Việt"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Мои́ роди́тели говоря́т по-вьетна́мски.",
+          "vi": "Bố mẹ tôi nói tiếng Việt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-anglijski",
+      "ru": "по-англи́йски",
+      "ipa": "pə ɐnˈɡlʲijskʲɪ",
+      "vi": ["(nói, viết) bằng tiếng Anh"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Мой брат хорошо́ говори́т по-англи́йски.",
+          "vi": "Anh trai tôi nói tiếng Anh giỏi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-kitajski",
+      "ru": "по-кита́йски",
+      "ipa": "pə kʲɪˈtajskʲɪ",
+      "vi": ["(nói, viết) bằng tiếng Trung"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я немно́го понима́ю по-кита́йски.",
+          "vi": "Tôi hiểu chút ít tiếng Trung."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "anglijskij",
+      "ru": "англи́йский",
+      "ipa": "ɐnˈɡlʲijskʲɪj",
+      "vi": ["thuộc về tiếng Anh, nước Anh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "англи́йская",
+        "neut": "англи́йское",
+        "plural": "англи́йские"
+      },
+      "note": "англи́йский язы́к — tiếng Anh. Viết thường.",
+      "examples": [
+        {
+          "ru": "Я зна́ю англи́йский язы́к.",
+          "vi": "Tôi biết tiếng Anh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kitajskij",
+      "ru": "кита́йский",
+      "ipa": "kʲɪˈtajskʲɪj",
+      "vi": ["thuộc về Trung Quốc, tiếng Trung"],
+      "pos": "adj",
+      "forms": {
+        "fem": "кита́йская",
+        "neut": "кита́йское",
+        "plural": "кита́йские"
+      },
+      "examples": [
+        {
+          "ru": "Э́то кита́йский чай.",
+          "vi": "Đây là trà Trung Quốc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchit",
+      "ru": "учи́ть",
+      "ipa": "ʊˈt͡ɕitʲ",
+      "vi": ["học (một môn, một ngôn ngữ); học thuộc"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "учу́",
+        "pres2sg": "у́чишь",
+        "pres3pl": "у́чат"
+      },
+      "note": "учи́ть + cái gì: учу́ ру́сский язы́к, учу́ слова́. Khác với учи́ться + ở đâu: учу́сь в университе́те.",
+      "examples": [
+        {
+          "ru": "Я учу́ ру́сский язы́к.",
+          "vi": "Tôi học tiếng Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "smotret",
+      "ru": "смотре́ть",
+      "ipa": "smɐˈtrʲetʲ",
+      "vi": ["xem, nhìn"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "смотрю́",
+        "pres2sg": "смо́тришь",
+        "pres3pl": "смо́трят"
+      },
+      "note": "Trọng âm chuyển: смотрю́ nhưng смо́тришь, смо́трят.",
+      "examples": [
+        {
+          "ru": "Ве́чером я смотрю́ фильм.",
+          "vi": "Buổi tối tôi xem phim."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "film",
+      "ru": "фильм",
+      "ipa": "fʲilʲm",
+      "vi": ["bộ phim"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "фи́льма",
+        "nomPl": "фи́льмы"
+      },
+      "examples": [
+        {
+          "ru": "Э́то ру́сский фильм.",
+          "vi": "Đây là phim Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "videt",
+      "ru": "ви́деть",
+      "ipa": "ˈvʲidʲɪtʲ",
+      "vi": ["nhìn thấy"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ви́жу",
+        "pres2sg": "ви́дишь",
+        "pres3pl": "ви́дят"
+      },
+      "examples": [
+        {
+          "ru": "Я ви́жу парк.",
+          "vi": "Tôi nhìn thấy công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Đổi д → ж chỉ ở ngôi я: ви́жу, nhưng ви́дишь, ви́дит, ви́дят."
+    },
+    {
+      "id": "pomnit",
+      "ru": "по́мнить",
+      "ipa": "ˈpomnʲɪtʲ",
+      "vi": ["nhớ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "по́мню",
+        "pres2sg": "по́мнишь",
+        "pres3pl": "по́мнят"
+      },
+      "examples": [
+        {
+          "ru": "Я по́мню э́то сло́во.",
+          "vi": "Tôi nhớ từ này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nemnogo",
+      "ru": "немно́го",
+      "ipa": "nʲɪˈmnoɡə",
+      "vi": ["một chút, hơi"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я немно́го понима́ю по-англи́йски.",
+          "vi": "Tôi hiểu chút ít tiếng Anh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plokho",
+      "ru": "пло́хо",
+      "ipa": "ˈploxə",
+      "vi": ["kém, tệ"],
+      "pos": "adv",
+      "note": "Trái nghĩa với хорошо́.",
+      "examples": [
+        {
+          "ru": "Я пло́хо понима́ю по-кита́йски.",
+          "vi": "Tôi hiểu tiếng Trung kém."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bystro",
+      "ru": "бы́стро",
+      "ipa": "ˈbɨstrə",
+      "vi": ["nhanh"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Они́ говоря́т о́чень бы́стро.",
+          "vi": "Họ nói rất nhanh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "medlenno",
+      "ru": "ме́дленно",
+      "ipa": "ˈmʲedlʲɪnnə",
+      "vi": ["chậm"],
+      "pos": "adv",
+      "note": "Viết hai chữ н.",
+      "examples": [
+        {
+          "ru": "Я говорю́ ещё ме́дленно.",
+          "vi": "Tôi còn nói chậm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pravilno",
+      "ru": "пра́вильно",
+      "ipa": "ˈpravʲɪlʲnə",
+      "vi": ["đúng"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Пра́вильно! Э́то хоро́ший отве́т.",
+          "vi": "Đúng rồi! Đây là câu trả lời hay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "raz",
+      "ru": "раз",
+      "ipa": "ras",
+      "vi": ["lần"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ра́за",
+        "nomPl": "разы́"
+      },
+      "examples": [
+        {
+          "ru": "Ещё раз, пожа́луйста.",
+          "vi": "Xin nhắc lại một lần nữa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Em biết những thứ tiếng nào?",
+    "situation": "Sau giờ học, cô Svetlana Ivanovna nói chuyện với Minh về các ngôn ngữ.",
+    "speakers": [
+      {
+        "id": "sv",
+        "name": "Светла́на Ива́новна",
+        "role": "giảng viên tiếng Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "sv",
+        "ru": "Минь, вы хорошо́ говори́те по-ру́сски!",
+        "vi": "Minh, em nói tiếng Nga tốt đấy!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Спаси́бо! Но я говорю́ ещё ме́дленно и иногда́ не понима́ю.",
+        "vi": "Em cảm ơn cô! Nhưng em còn nói chậm và đôi khi không hiểu."
+      },
+      {
+        "speaker": "sv",
+        "ru": "Каки́е языки́ вы зна́ете?",
+        "vi": "Em biết những thứ tiếng nào?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Я зна́ю вьетна́мский и англи́йский. А сейча́с я учу́ ру́сский.",
+        "vi": "Em biết tiếng Việt và tiếng Anh. Còn bây giờ em đang học tiếng Nga."
+      },
+      {
+        "speaker": "sv",
+        "ru": "А по-кита́йски вы говори́те?",
+        "vi": "Thế em có nói tiếng Trung không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Нет, но я немно́го понима́ю по-кита́йски.",
+        "vi": "Không ạ, nhưng em hiểu chút ít tiếng Trung."
+      },
+      {
+        "speaker": "sv",
+        "ru": "А ва́ши роди́тели говоря́т по-ру́сски?",
+        "vi": "Còn bố mẹ em có nói tiếng Nga không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Па́па немно́го говори́т, а ма́ма — нет.",
+        "vi": "Bố em nói được một chút, còn mẹ thì không ạ."
+      },
+      {
+        "speaker": "sv",
+        "ru": "Вы смо́трите ру́сские фи́льмы?",
+        "vi": "Em có xem phim Nga không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, ча́сто. Но там говоря́т о́чень бы́стро!",
+        "vi": "Có ạ, em xem thường xuyên. Nhưng trong phim họ nói nhanh lắm!"
+      },
+      {
+        "speaker": "sv",
+        "ru": "Э́то хорошо́. Фи́льмы — э́то то́же уро́к.",
+        "vi": "Thế là tốt. Xem phim cũng là một cách học."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Chia động từ nhóm 2 ở thì hiện tại",
+      "id": "a1-06.g.conj2",
+      "summary": "Phần lớn động từ tận cùng -ить (говори́ть) và một số động từ -еть (смотре́ть, ви́деть) thuộc nhóm 2: bỏ đuôi -ить/-еть, thêm -ю, -ишь, -ит, -им, -ите, -ят.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Nhóm 1 và nhóm 2",
+          "head": ["Ngôi", "Nhóm 1: чита́ть", "Nhóm 2: говори́ть", "Nhóm 2: смотре́ть"],
+          "rows": [
+            ["я", "чита́ю", "говорю́", "смотрю́"],
+            ["ты", "чита́ешь", "говори́шь", "смо́тришь"],
+            ["он, она́", "чита́ет", "говори́т", "смо́трит"],
+            ["мы", "чита́ем", "говори́м", "смо́трим"],
+            ["вы", "чита́ете", "говори́те", "смо́трите"],
+            ["они́", "чита́ют", "говоря́т", "смо́трят"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Dấu hiệu nhận biết",
+          "text": "Nhóm 1 có nguyên âm е/ё trong đuôi (-ешь, -ет), nhóm 2 có и (-ишь, -ит). Ngôi они́: nhóm 1 -ют/-ут, nhóm 2 -ят/-ат."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đổi phụ âm chỉ ở ngôi я",
+          "text": "ви́деть → ви́жу (д → ж), nhưng ви́дишь, ви́дит, ви́дят. Sau ж, ш, ч, щ viết -у, -ат thay cho -ю, -ят: учи́ть → учу́, у́чат."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Trọng âm có thể chuyển",
+          "text": "Nhiều động từ nhóm 2 nhấn ở đuôi khi chia ngôi я, nhưng nhấn ở gốc với các ngôi còn lại: учу́ — у́чишь, смотрю́ — смо́тришь. Hãy học ba dạng я, ты, они́ (từ điển trong app luôn ghi đủ)."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt không chia động từ; tiếng Nga có hai mẫu chia chính. Khi học một động từ mới, hãy hỏi: nó thuộc nhóm 1 hay nhóm 2? Xem dạng ты: -ешь hay -ишь."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Nói về ngôn ngữ: по-ру́сски hay ру́сский язы́к?",
+      "id": "a1-06.g.languages",
+      "summary": "Với говори́ть, понима́ть, чита́ть, писа́ть dùng trạng từ có gạch nối (по-ру́сски, по-англи́йски): говорю́ по-ру́сски. Với знать, учи́ть dùng tính từ + язы́к: зна́ю ру́сский язы́к.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai cách nói về ngôn ngữ",
+          "head": ["Động từ", "Dạng đi kèm", "Ví dụ"],
+          "rows": [
+            ["говори́ть, понима́ть", "по-ру́сски", "Я говорю́ по-ру́сски."],
+            ["чита́ть, писа́ть", "по-англи́йски", "Она́ пи́шет по-англи́йски."],
+            ["знать", "ру́сский язы́к", "Я зна́ю ру́сский язы́к."],
+            ["учи́ть", "кита́йский язы́к", "Мы у́чим кита́йский язы́к."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Viết гạch nối",
+          "text": "по-ру́сски, по-вьетна́мски, по-англи́йски luôn có gạch nối và viết thường."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "учи́ть hay учи́ться?",
+          "text": "учи́ть + môn học: Я учу́ ру́сский язы́к. учи́ться + nơi học: Я учу́сь в университе́те. Không nói «Я учу́сь ру́сский язы́к»."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ты понима́ешь по-англи́йски?",
+              "vi": "Cậu có hiểu tiếng Anh không?"
+            },
+            {
+              "ru": "Каки́е языки́ вы зна́ете?",
+              "vi": "Bạn biết những thứ tiếng nào?"
+            },
+            {
+              "ru": "Говори́те ме́дленно, пожа́луйста.",
+              "vi": "Xin hãy nói chậm thôi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt luôn nói «tiếng Nga»: nói tiếng Nga, biết tiếng Nga, học tiếng Nga. Tiếng Nga phân biệt hai dạng theo động từ: говорю́ по-ру́сски nhưng зна́ю ру́сский язы́к."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm chuyển và nguyên âm о bị giảm",
+    "id": "a1-06.pr.mobile-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi trọng âm chuyển, cách đọc nguyên âm cũng đổi theo. смо́тришь: о được nhấn nên đọc rõ [o]. смотрю́: о không nhấn nên đọc gần [ɐ] — [smɐˈtrʲu]."
+      },
+      {
+        "kind": "table",
+        "caption": "Nghe và so sánh",
+        "head": ["Nhấn ở đuôi", "Nhấn ở gốc"],
+        "rows": [
+          ["смотрю́ [smɐˈtrʲu]", "смо́трят [ˈsmotrʲɪt]"],
+          ["учу́ [ʊˈt͡ɕu]", "у́чат [ˈut͡ɕɪt]"],
+          ["говорю́ [ɡəvɐˈrʲu]", "говори́т [ɡəvɐˈrʲit]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Một chữ, hai cách đọc",
+        "text": "Người Việt quen đọc mỗi chữ cái một kiểu cố định. Trong tiếng Nga, chữ о chỉ đọc [o] khi được nhấn; ở vị trí khác nó đọc gần [a] hoặc [ə]. Vì vậy luôn học từ kèm trọng âm."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "смотрю́ — смо́тришь — смо́трят",
+        "vi": "tôi xem — bạn xem — họ xem"
+      },
+      {
+        "ru": "учу́ — у́чишь — у́чат",
+        "vi": "tôi học — bạn học — họ học"
+      },
+      {
+        "ru": "Я говорю́ по-ру́сски.",
+        "vi": "Tôi nói tiếng Nga."
+      },
+      {
+        "ru": "Ещё раз, пожа́луйста.",
+        "vi": "Xin nhắc lại một lần nữa."
+      }
+    ],
+    "exercises": ["a1-06.p10", "a1-06.p11", "a1-06.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-06.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "смотре́ть",
+          "right": "xem"
+        },
+        {
+          "left": "ви́деть",
+          "right": "nhìn thấy"
+        },
+        {
+          "left": "по́мнить",
+          "right": "nhớ"
+        },
+        {
+          "left": "учи́ть",
+          "right": "học (một môn)"
+        },
+        {
+          "left": "бы́стро",
+          "right": "nhanh"
+        },
+        {
+          "left": "ме́дленно",
+          "right": "chậm"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p02",
+      "type": "match",
+      "instruction": "Nối đại từ với dạng động từ.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "я",
+          "right": "говорю́"
+        },
+        {
+          "left": "ты",
+          "right": "говори́шь"
+        },
+        {
+          "left": "она́",
+          "right": "говори́т"
+        },
+        {
+          "left": "мы",
+          "right": "говори́м"
+        },
+        {
+          "left": "вы",
+          "right": "говори́те"
+        },
+        {
+          "left": "они́",
+          "right": "говоря́т"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-06.g.conj2",
+      "difficulty": 1,
+      "prompt": "Они́ хорошо́ … по-ру́сски.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "говоря́т",
+          "correct": true,
+          "explain": "Nhóm 2, они́ → -ят."
+        },
+        {
+          "text": "говори́т",
+          "correct": false,
+          "explain": "говори́т dùng cho он, она́."
+        },
+        {
+          "text": "говори́м",
+          "correct": false,
+          "explain": "говори́м dùng cho мы."
+        },
+        {
+          "text": "говори́те",
+          "correct": false,
+          "explain": "говори́те dùng cho вы."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-06.g.conj2",
+      "difficulty": 2,
+      "prompt": "Ты … ру́сские фи́льмы?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "смо́тришь",
+          "correct": true,
+          "explain": "Nhóm 2, ты → -ишь; trọng âm ở gốc."
+        },
+        {
+          "text": "смо́трите",
+          "correct": false,
+          "explain": "смо́трите dùng cho вы."
+        },
+        {
+          "text": "смотрю́",
+          "correct": false,
+          "explain": "смотрю́ dùng cho я."
+        },
+        {
+          "text": "смо́трит",
+          "correct": false,
+          "explain": "смо́трит dùng cho он, она́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-06.g.conj2",
+      "difficulty": 2,
+      "text": "Я [[0]] парк, а ты [[1]]?",
+      "translation": "Tôi nhìn thấy công viên, còn cậu có thấy không?",
+      "gaps": [
+        {
+          "answers": ["ви́жу"],
+          "options": ["ви́жу", "ви́дит", "ви́дишь"],
+          "traps": [
+            {
+              "answer": "ви́дит",
+              "explain": "ви́дит dùng cho он, она́."
+            },
+            {
+              "answer": "ви́дишь",
+              "explain": "ви́дишь dùng cho ты."
+            }
+          ]
+        },
+        {
+          "answers": ["ви́дишь"],
+          "options": ["ви́жу", "ви́дишь", "ви́дят"],
+          "traps": [
+            {
+              "answer": "ви́жу",
+              "explain": "ви́жу dùng cho я; chỉ ngôi я đổi д → ж."
+            },
+            {
+              "answer": "ви́дят",
+              "explain": "ви́дят dùng cho они́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p06",
+      "type": "inflect",
+      "instruction": "Chia động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-06.g.conj2",
+      "difficulty": 3,
+      "text": "Мы [[0]] ру́сский язы́к, а они́ [[1]] англи́йский.",
+      "translation": "Chúng tôi học tiếng Nga, còn họ học tiếng Anh.",
+      "gaps": [
+        {
+          "base": "учи́ть",
+          "form": "мы",
+          "answers": ["у́чим"],
+          "traps": [
+            {
+              "answer": "у́чат",
+              "explain": "у́чат dùng cho они́."
+            }
+          ]
+        },
+        {
+          "base": "учи́ть",
+          "form": "они́",
+          "answers": ["у́чат"],
+          "traps": [
+            {
+              "answer": "у́чят",
+              "explain": "Sau ч viết а: у́чат."
+            },
+            {
+              "answer": "у́чут",
+              "explain": "Nhóm 2 → -ат/-ят, không phải -ут."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p07",
+      "type": "inflect",
+      "instruction": "Chia động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a1-06.g.conj2",
+      "difficulty": 2,
+      "text": "Вы [[0]] э́то сло́во? — Да, я [[1]].",
+      "translation": "Bạn có nhớ từ này không? — Có, tôi nhớ.",
+      "gaps": [
+        {
+          "base": "по́мнить",
+          "form": "вы",
+          "answers": ["по́мните"],
+          "traps": [
+            {
+              "answer": "по́мнете",
+              "explain": "Nhóm 2 → -ите."
+            }
+          ]
+        },
+        {
+          "base": "по́мнить",
+          "form": "я",
+          "answers": ["по́мню"],
+          "traps": [
+            {
+              "answer": "по́мнью",
+              "explain": "Không có ь: по́мню."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-06.g.languages",
+      "difficulty": 1,
+      "text": "Я говорю́ [[0]], а мой брат зна́ет [[1]] язы́к.",
+      "translation": "Tôi nói tiếng Việt, còn anh tôi biết tiếng Anh.",
+      "gaps": [
+        {
+          "answers": ["по-вьетна́мски"],
+          "options": ["по-вьетна́мски", "вьетна́мский"],
+          "traps": [
+            {
+              "answer": "вьетна́мский",
+              "explain": "Sau говори́ть dùng по-вьетна́мски."
+            }
+          ]
+        },
+        {
+          "answers": ["англи́йский"],
+          "options": ["по-англи́йски", "англи́йский"],
+          "traps": [
+            {
+              "answer": "по-англи́йски",
+              "explain": "Trước язы́к và sau знать dùng tính từ: англи́йский язы́к."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p09",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-06.g.languages",
+      "difficulty": 2,
+      "prompt": "Tôi học tiếng Nga.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я учу́ ру́сский язы́к.",
+          "correct": true,
+          "explain": "учи́ть + môn học."
+        },
+        {
+          "text": "Я учу́сь ру́сский язы́к.",
+          "correct": false,
+          "explain": "учи́ться đi với nơi học (в университе́те), không đi với môn học."
+        },
+        {
+          "text": "Я учу́ по-ру́сски.",
+          "correct": false,
+          "explain": "по-ру́сски đi với говори́ть, понима́ть; với учи́ть dùng ру́сский язы́к."
+        },
+        {
+          "text": "Я у́чит ру́сский язы́к.",
+          "correct": false,
+          "explain": "Với я dùng учу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "смотрю́"
+      },
+      "prompt": "Chữ о đầu tiên trong từ bạn nghe đọc thế nào?",
+      "options": [
+        {
+          "text": "Gần [a], vì không được nhấn",
+          "correct": true,
+          "explain": "смотрю́ nhấn ở đuôi, nên о đọc giảm [ɐ]."
+        },
+        {
+          "text": "[o] rõ",
+          "correct": false,
+          "explain": "[o] rõ chỉ có khi được nhấn, như trong смо́тришь."
+        },
+        {
+          "text": "[u]",
+          "correct": false,
+          "explain": "Chữ о không đọc thành [u]."
+        },
+        {
+          "text": "Không đọc",
+          "correct": false,
+          "explain": "Nguyên âm vẫn được đọc, chỉ bị giảm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["говори́т", "говоря́т"],
+      "play": 1,
+      "explainPair": "говори́т (anh ấy nói) có [-ʲit] được nhấn; говоря́т (họ nói) có [-ʲat] được nhấn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "смотре́ть và учи́ть chuyển trọng âm về gốc ở mọi ngôi trừ я.",
+      "words": ["смотрю́", "смо́трят", "у́чишь", "говоря́т", "немно́го", "ме́дленно"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bạn có nói tiếng Nga không?",
+      "answers": ["Вы говори́те по-ру́сски?", "Ты говори́шь по-ру́сски?"],
+      "traps": [
+        {
+          "answer": "Вы говори́те ру́сский?",
+          "explain": "Sau говори́ть dùng по-ру́сски."
+        },
+        {
+          "answer": "Вы говори́ть по-ру́сски?",
+          "explain": "Phải chia động từ: говори́те."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi hiểu chút ít tiếng Anh.",
+      "answers": [
+        "Я немно́го понима́ю по-англи́йски.",
+        "Я понима́ю по-англи́йски немно́го.",
+        "Немно́го понима́ю по-англи́йски."
+      ],
+      "traps": [
+        {
+          "answer": "Я немно́го понима́ю англи́йский.",
+          "explain": "Với понима́ть thường dùng по-англи́йски."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Xin hãy nói chậm thôi.",
+      "answers": ["Говори́те ме́дленно, пожа́луйста.", "Пожа́луйста, говори́те ме́дленно."],
+      "traps": [
+        {
+          "answer": "Говори́те бы́стро, пожа́луйста.",
+          "explain": "бы́стро là «nhanh»; «chậm» là ме́дленно."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "роди́тели (они́) → говоря́т.",
+      "sentence": "Мои́ роди́тели говори́т по-вьетна́мски.",
+      "errorIndex": 2,
+      "corrections": ["говоря́т"],
+      "translation": "Bố mẹ tôi nói tiếng Việt.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 3,
+      "explain": "Với môn học dùng учи́ть: учу́.",
+      "sentence": "Я учу́сь англи́йский язы́к.",
+      "errorIndex": 1,
+      "corrections": ["учу́"],
+      "translation": "Tôi học tiếng Anh.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "она́ → смо́трит; смо́трят dùng cho они́.",
+      "sentence": "Она́ смо́трят фильм.",
+      "errorIndex": 1,
+      "corrections": ["смо́трит"],
+      "translation": "Cô ấy đang xem phim.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Я немно́го говорю́ по-ру́сски.",
+      "alternatives": ["Я говорю́ немно́го по-ру́сски.", "Я говорю́ по-ру́сски немно́го."],
+      "translation": "Tôi nói được một chút tiếng Nga.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Каки́е языки́ вы зна́ете?",
+      "alternatives": [],
+      "translation": "Bạn biết những thứ tiếng nào?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Э́то О́льга. Она́ ру́сская, но живёт в Кита́е. О́льга хорошо́ говори́т по-кита́йски. Она́ зна́ет и англи́йский язы́к. Сейча́с она́ у́чит вьетна́мский. Она́ говори́т ещё ме́дленно, но немно́го понима́ет.",
+      "translation": "Đây là Olga. Chị là người Nga nhưng sống ở Trung Quốc. Olga nói tiếng Trung giỏi. Chị cũng biết tiếng Anh. Bây giờ chị đang học tiếng Việt. Chị còn nói chậm, nhưng đã hiểu được một chút.",
+      "statements": [
+        {
+          "text": "Olga sống ở Trung Quốc.",
+          "answer": "true",
+          "explain": "Она́ … живёт в Кита́е."
+        },
+        {
+          "text": "Olga nói tiếng Việt nhanh.",
+          "answer": "false",
+          "explain": "Она́ говори́т ещё ме́дленно — còn nói chậm."
+        },
+        {
+          "text": "Olga dạy tiếng Anh.",
+          "answer": "ni",
+          "explain": "Văn bản chỉ nói Olga biết tiếng Anh, không nói chị dạy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Вы говори́те по-ру́сски?",
+        "Да, немно́го.",
+        "А по-англи́йски?",
+        "По-англи́йски я говорю́ хорошо́."
+      ],
+      "translation": [
+        "Bạn có nói tiếng Nga không?",
+        "Có, một chút.",
+        "Còn tiếng Anh?",
+        "Tiếng Anh thì tôi nói tốt."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-06.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 1,
+      "prompt": "Bạn không nghe rõ câu vừa rồi. Bạn nói gì cho lịch sự?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ещё раз, пожа́луйста.",
+          "correct": true,
+          "explain": "Câu này nghĩa là «Xin nhắc lại một lần nữa»."
+        },
+        {
+          "text": "Пра́вильно!",
+          "correct": false,
+          "explain": "Пра́вильно nghĩa là «Đúng rồi!»."
+        },
+        {
+          "text": "Говори́те бы́стро.",
+          "correct": false,
+          "explain": "Câu này nghĩa là «Hãy nói nhanh lên»."
+        },
+        {
+          "text": "Я по́мню.",
+          "correct": false,
+          "explain": "Câu này nghĩa là «Tôi nhớ»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Ira học tiếng gì?",
+    "intro": "Ira kể về các ngôn ngữ mà cô và anh trai biết.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. Я ру́сская, я живу́ в Москве́. Я учу́ вьетна́мский язы́к! Я хорошо́ понима́ю по-вьетна́мски, но говорю́ ещё ме́дленно. Мой брат зна́ет англи́йский и кита́йский. Он ча́сто смо́трит кита́йские фи́льмы.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Mình là người Nga, mình sống ở Moskva. Mình đang học tiếng Việt! Mình nghe hiểu tiếng Việt khá tốt nhưng còn nói chậm. Anh trai mình biết tiếng Anh và tiếng Trung. Anh ấy hay xem phim Trung Quốc.",
+    "exercises": [
+      {
+        "id": "a1-06.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Я ру́сская, я живу́ в Москве́. Я учу́ вьетна́мский язы́к! Я хорошо́ понима́ю по-вьетна́мски, но говорю́ ещё ме́дленно. Мой брат зна́ет англи́йский и кита́йский. Он ча́сто смо́трит кита́йские фи́льмы."
+        },
+        "prompt": "Ira đang học tiếng gì?",
+        "options": [
+          {
+            "text": "Tiếng Việt",
+            "correct": true,
+            "explain": "Я учу́ вьетна́мский язы́к!"
+          },
+          {
+            "text": "Tiếng Trung",
+            "correct": false,
+            "explain": "Tiếng Trung là anh trai Ira biết."
+          },
+          {
+            "text": "Tiếng Anh",
+            "correct": false,
+            "explain": "Tiếng Anh là anh trai Ira biết."
+          },
+          {
+            "text": "Tiếng Nga",
+            "correct": false,
+            "explain": "Ira là người Nga."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Я ру́сская, я живу́ в Москве́. Я учу́ вьетна́мский язы́к! Я хорошо́ понима́ю по-вьетна́мски, но говорю́ ещё ме́дленно. Мой брат зна́ет англи́йский и кита́йский. Он ча́сто смо́трит кита́йские фи́льмы."
+        },
+        "prompt": "Anh trai Ira hay làm gì?",
+        "options": [
+          {
+            "text": "Xem phim Trung Quốc",
+            "correct": true,
+            "explain": "Он ча́сто смо́трит кита́йские фи́льмы."
+          },
+          {
+            "text": "Học tiếng Việt",
+            "correct": false,
+            "explain": "Ira học tiếng Việt, không phải anh trai."
+          },
+          {
+            "text": "Đọc sách tiếng Anh",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          },
+          {
+            "text": "Sống ở Trung Quốc",
+            "correct": false,
+            "explain": "Bài nghe không nói anh ấy sống ở đâu."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "ме́дленно viết hai chữ н.",
+        "audio": {
+          "ru": "Я говорю́ ещё ме́дленно."
+        },
+        "answers": ["Я говорю́ ещё ме́дленно."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: các ngôn ngữ của tôi",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý о không nhấn trong говорю́, смотрю́.",
+    "lines": [
+      {
+        "ru": "Я зна́ю вьетна́мский и англи́йский.",
+        "vi": "Tôi biết tiếng Việt và tiếng Anh."
+      },
+      {
+        "ru": "Сейча́с я учу́ ру́сский язы́к.",
+        "vi": "Bây giờ tôi đang học tiếng Nga."
+      },
+      {
+        "ru": "Я немно́го говорю́ по-ру́сски.",
+        "vi": "Tôi nói được một chút tiếng Nga."
+      },
+      {
+        "ru": "Говори́те ме́дленно, пожа́луйста.",
+        "vi": "Xin hãy nói chậm thôi."
+      },
+      {
+        "ru": "Ещё раз, пожа́луйста.",
+        "vi": "Xin nhắc lại một lần nữa."
+      }
+    ],
+    "tasks": [
+      "Trả lời to: «Каки́е языки́ вы зна́ете?» và «Вы говори́те по-англи́йски?».",
+      "Ghi âm «смотрю́ — смо́трят», nghe lại: chữ о được đọc khác nhau thế nào?",
+      "Tập phản xạ: khi nghe không rõ, nói ngay «Ещё раз, пожа́луйста» hoặc «Говори́те ме́дленно, пожа́луйста»."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tôi và các ngôn ngữ",
+    "exercises": [
+      {
+        "id": "a1-06.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 4–6 câu: bạn biết những thứ tiếng nào, đang học tiếng gì, nói và hiểu tốt đến đâu; người trong gia đình bạn nói tiếng gì.",
+        "sample": "Я зна́ю вьетна́мский и англи́йский язы́к. Сейча́с я учу́ ру́сский. Я немно́го говорю́ по-ру́сски, но ещё ме́дленно. Мой брат хорошо́ говори́т по-англи́йски. Мои́ роди́тели говоря́т по-вьетна́мски.",
+        "sampleTranslation": "Tôi biết tiếng Việt và tiếng Anh. Bây giờ tôi đang học tiếng Nga. Tôi nói được một chút tiếng Nga nhưng còn chậm. Anh tôi nói tiếng Anh giỏi. Bố mẹ tôi nói tiếng Việt.",
+        "criteria": [
+          "Động từ nhóm 2 chia đúng: говорю́, говори́т, говоря́т.",
+          "по-ру́сски, по-англи́йски sau говори́ть/понима́ть; ру́сский язы́к sau знать/учи́ть.",
+          "Phân biệt учи́ть (môn học) và учи́ться (nơi học).",
+          "Có ít nhất một trạng từ: хорошо́, пло́хо, немно́го, ме́дленно."
+        ],
+        "minWords": 18,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Họ xem phim Nga, nhưng họ còn hiểu kém.",
+        "answers": [
+          "Они́ смо́трят ру́сские фи́льмы, но ещё пло́хо понима́ют.",
+          "Они́ смо́трят ру́сские фи́льмы, но они́ ещё пло́хо понима́ют."
+        ],
+        "traps": [
+          {
+            "answer": "Они́ смо́трит ру́сские фи́льмы, но ещё пло́хо понима́ют.",
+            "explain": "они́ → смо́трят."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: ты hay вы với thầy cô",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở trường đại học Nga, giảng viên thường gọi sinh viên bằng вы, kể cả khi sinh viên còn rất trẻ. Sinh viên gọi giảng viên bằng tên và phụ danh (Светла́на Ива́новна) và luôn dùng вы."
+      },
+      {
+        "kind": "p",
+        "text": "Khi người Nga khen «Вы хорошо́ говори́те по-ру́сски!», cách đáp tự nhiên nhất là «Спаси́бо!». Không cần chối như thói quen khiêm tốn của người Việt; nói «Спаси́бо, я ещё учу́ ру́сский» cũng rất lịch sự."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng ngại hỏi lại",
+        "text": "«Ещё раз, пожа́луйста» và «Говори́те ме́дленно, пожа́луйста» là hai câu hữu ích nhất cho người mới học. Người Nga thường vui lòng nói chậm lại khi được nhờ."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Nhóm 1: чита́ть", "Nhóm 2: говори́ть"],
+      "rows": [
+        ["я", "чита́ю", "говорю́"],
+        ["ты", "чита́ешь", "говори́шь"],
+        ["он, она́", "чита́ет", "говори́т"],
+        ["мы", "чита́ем", "говори́м"],
+        ["вы", "чита́ете", "говори́те"],
+        ["они́", "чита́ют", "говоря́т"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-06.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы … фильм.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "смо́трим",
+            "correct": true,
+            "explain": "Nhóm 2, мы → -им."
+          },
+          {
+            "text": "смо́трите",
+            "correct": false,
+            "explain": "Cho вы."
+          },
+          {
+            "text": "смо́трят",
+            "correct": false,
+            "explain": "Cho они́."
+          },
+          {
+            "text": "смотрю́",
+            "correct": false,
+            "explain": "Cho я."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я … по-англи́йски.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "говорю́",
+            "correct": true,
+            "explain": "я → -ю."
+          },
+          {
+            "text": "говори́т",
+            "correct": false,
+            "explain": "Cho он, она́."
+          },
+          {
+            "text": "говори́шь",
+            "correct": false,
+            "explain": "Cho ты."
+          },
+          {
+            "text": "говоря́т",
+            "correct": false,
+            "explain": "Cho они́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t03",
+        "type": "inflect",
+        "instruction": "Chia động từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я [[0]] ваш дом.",
+        "translation": "Tôi nhìn thấy nhà của bạn.",
+        "gaps": [
+          {
+            "base": "ви́деть",
+            "form": "я",
+            "answers": ["ви́жу"],
+            "traps": [
+              {
+                "answer": "ви́дю",
+                "explain": "Ngôi я đổi д → ж."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t04",
+        "type": "inflect",
+        "instruction": "Chia động từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Они́ [[0]] ру́сский язы́к.",
+        "translation": "Họ học tiếng Nga.",
+        "gaps": [
+          {
+            "base": "учи́ть",
+            "form": "они́",
+            "answers": ["у́чат"],
+            "traps": [
+              {
+                "answer": "у́чят",
+                "explain": "Sau ч viết а."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Ты понима́ешь [[0]]?",
+        "translation": "Cậu có hiểu tiếng Trung không?",
+        "gaps": [
+          {
+            "answers": ["по-кита́йски"],
+            "options": ["по-кита́йски", "кита́йский", "кита́йская"],
+            "traps": [
+              {
+                "answer": "кита́йский",
+                "explain": "Sau понима́ть dùng по-кита́йски."
+              },
+              {
+                "answer": "кита́йская",
+                "explain": "Sau понима́ть dùng по-кита́йски."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "немно́го",
+            "right": "một chút"
+          },
+          {
+            "left": "пло́хо",
+            "right": "kém"
+          },
+          {
+            "left": "пра́вильно",
+            "right": "đúng"
+          },
+          {
+            "left": "фильм",
+            "right": "bộ phim"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Говори́те ме́дленно, пожа́луйста."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Xin hãy nói chậm thôi.",
+            "correct": true,
+            "explain": "ме́дленно = chậm."
+          },
+          {
+            "text": "Xin hãy nói nhanh lên.",
+            "correct": false,
+            "explain": "«Nhanh» là бы́стро."
+          },
+          {
+            "text": "Xin nhắc lại một lần nữa.",
+            "correct": false,
+            "explain": "Câu đó là «Ещё раз, пожа́луйста»."
+          },
+          {
+            "text": "Bạn nói tiếng Nga tốt.",
+            "correct": false,
+            "explain": "Câu đó là «Вы хорошо́ говори́те по-ру́сски»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi học tiếng Nga.",
+        "answers": ["Я учу́ ру́сский язы́к.", "Я учу́ ру́сский."],
+        "traps": [
+          {
+            "answer": "Я учу́сь ру́сский язы́к.",
+            "explain": "Với môn học dùng учи́ть."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["смо́тришь", "учу́", "говоря́т"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-06.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "мы → говори́м; говори́т dùng cho он, она́.",
+        "sentence": "Мы говори́т по-ру́сски.",
+        "errorIndex": 1,
+        "corrections": ["говори́м"],
+        "translation": "Chúng tôi nói tiếng Nga.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

@@ -1,0 +1,1761 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-07",
+  "level": "a1",
+  "order": 7,
+  "titleRu": "В магази́не",
+  "titleVi": "Ở cửa hàng · Cách 4, хоте́ть, giá cả",
+  "minutes": 60,
+  "topics": ["mua sắm", "thực phẩm", "cách 4", "giá cả"],
+  "goals": [
+    "Mua hàng: nhờ người bán, hỏi giá, trả tiền.",
+    "Đổi danh từ sang cách 4 số ít: колбасу́, ры́бу, бра́та; nhận ra từ giữ nguyên.",
+    "Chia và dùng хоте́ть + danh từ hoặc + nguyên mẫu.",
+    "Nói giá với рубль / рубля́ / рубле́й.",
+    "Đọc đúng hai mức giảm nguyên âm: молоко́ [məlɐˈko]."
+  ],
+  "vocab": [
+    {
+      "id": "hotet",
+      "ru": "хоте́ть",
+      "ipa": "xɐˈtʲetʲ",
+      "vi": ["muốn"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "хочу́",
+        "pres2sg": "хо́чешь",
+        "pres3pl": "хотя́т"
+      },
+      "examples": [
+        {
+          "ru": "Я хочу́ купи́ть хлеб.",
+          "vi": "Tôi muốn mua bánh mì."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Bất quy tắc: хочу́, хо́чешь, хо́чет (giống nhóm 1) nhưng хоти́м, хоти́те, хотя́т (giống nhóm 2)."
+    },
+    {
+      "id": "kupit",
+      "ru": "купи́ть",
+      "ipa": "kʊˈpʲitʲ",
+      "vi": ["mua"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "куплю́",
+        "pres2sg": "ку́пишь",
+        "pres3pl": "ку́пят"
+      },
+      "examples": [
+        {
+          "ru": "Что ты хо́чешь купи́ть?",
+          "vi": "Cậu muốn mua gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "aspectPair": "pokupat",
+      "note": "Thể hoàn thành. Ở bài này dùng dạng nguyên mẫu sau хочу́: хочу́ купи́ть."
+    },
+    {
+      "id": "pokupat",
+      "ru": "покупа́ть",
+      "ipa": "pəkʊˈpatʲ",
+      "vi": ["mua (thường xuyên, đang mua)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "kupit",
+      "forms": {
+        "pres1sg": "покупа́ю",
+        "pres2sg": "покупа́ешь",
+        "pres3pl": "покупа́ют"
+      },
+      "note": "Cặp thể với купи́ть. Thì hiện tại chỉ dùng покупа́ть: Я покупа́ю хлеб.",
+      "examples": [
+        {
+          "ru": "Где вы покупа́ете проду́кты?",
+          "vi": "Bạn mua thực phẩm ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stoit",
+      "ru": "сто́ить",
+      "ipa": "ˈstoɪtʲ",
+      "vi": ["có giá, đáng giá"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "note": "Thường chỉ dùng сто́ит (một thứ) và сто́ят (nhiều thứ). Đừng nhầm сто́ит với сто (một trăm).",
+      "examples": [
+        {
+          "ru": "Ско́лько сто́ит хлеб?",
+          "vi": "Bánh mì giá bao nhiêu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skolko",
+      "ru": "ско́лько",
+      "ipa": "ˈskolʲkə",
+      "vi": ["bao nhiêu"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Ско́лько сто́ят я́блоки?",
+          "vi": "Táo giá bao nhiêu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rubl",
+      "ru": "рубль",
+      "ipa": "rublʲ",
+      "vi": ["rúp (đơn vị tiền Nga)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "рубля́",
+        "nomPl": "рубли́"
+      },
+      "note": "Sau số: 1 рубль, 2–4 рубля́, 5–20 рубле́й. Số tận cùng 1 → рубль, 2–4 → рубля́, còn lại → рубле́й (11–14 cũng là рубле́й).",
+      "examples": [
+        {
+          "ru": "Э́то сто́ит сто рубле́й.",
+          "vi": "Cái này giá một trăm rúp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dat",
+      "ru": "дать",
+      "ipa": "datʲ",
+      "vi": ["đưa, cho"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "дам",
+        "pres2sg": "дашь",
+        "pres3pl": "даду́т"
+      },
+      "note": "Ở cửa hàng hay nói «Да́йте, пожа́луйста, …» — Làm ơn cho tôi … (dạng mệnh lệnh lịch sự).",
+      "examples": [
+        {
+          "ru": "Да́йте, пожа́луйста, хлеб.",
+          "vi": "Làm ơn cho tôi bánh mì."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "produkt",
+      "ru": "проду́кт",
+      "ipa": "prɐˈdukt",
+      "vi": ["thực phẩm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "проду́кта",
+        "nomPl": "проду́кты"
+      },
+      "note": "Thường dùng ở số nhiều: проду́кты — đồ ăn, thực phẩm nói chung.",
+      "examples": [
+        {
+          "ru": "Ма́ма покупа́ет проду́кты на ры́нке.",
+          "vi": "Mẹ mua thực phẩm ở chợ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kolbasa",
+      "ru": "колбаса́",
+      "ipa": "kəlbɐˈsa",
+      "vi": ["xúc xích"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "колбасы́"
+      },
+      "note": "Cách 4: колбасу́ (đuôi nhấn).",
+      "examples": [
+        {
+          "ru": "Я хочу́ купи́ть колбасу́.",
+          "vi": "Tôi muốn mua xúc xích."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kartoshka",
+      "ru": "карто́шка",
+      "ipa": "kɐrˈtoʂkə",
+      "vi": ["khoai tây"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "карто́шки"
+      },
+      "note": "Danh từ chỉ khối, thường dùng số ít: карто́шка. Cách 4: карто́шку.",
+      "examples": [
+        {
+          "ru": "Да́йте, пожа́луйста, карто́шку.",
+          "vi": "Làm ơn cho tôi khoai tây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kofe",
+      "ru": "ко́фе",
+      "ipa": "ˈkofɛ",
+      "vi": ["cà phê"],
+      "pos": "noun",
+      "gender": "m",
+      "note": "Không biến đổi và là giống ĐỰC: хоро́ший ко́фе, мой ко́фе.",
+      "viNote": "Dù tận cùng -е như danh từ giống trung, ко́фе là giống đực theo chuẩn mực. Không nói «моё ко́фе».",
+      "examples": [
+        {
+          "ru": "Здесь хоро́ший ко́фе.",
+          "vi": "Ở đây cà phê ngon."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shokolad",
+      "ru": "шокола́д",
+      "ipa": "ʂəkɐˈlat",
+      "vi": ["sô-cô-la"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "шокола́да"
+      },
+      "examples": [
+        {
+          "ru": "Я люблю́ шокола́д.",
+          "vi": "Tôi thích sô-cô-la."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "frukt",
+      "ru": "фрукт",
+      "ipa": "frukt",
+      "vi": ["trái cây, hoa quả"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "фру́кта",
+        "nomPl": "фру́кты"
+      },
+      "note": "Thường dùng ở số nhiều: фру́кты.",
+      "examples": [
+        {
+          "ru": "На ры́нке хоро́шие фру́кты.",
+          "vi": "Ở chợ có trái cây ngon."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prodavets",
+      "ru": "продаве́ц",
+      "ipa": "prədɐˈvʲets",
+      "vi": ["người bán hàng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "продавца́",
+        "nomPl": "продавцы́"
+      },
+      "note": "Khi đổi dạng, -е- biến mất: продавца́. Dùng cho cả người bán nam và nữ.",
+      "examples": [
+        {
+          "ru": "Продаве́ц говори́т: «Слу́шаю вас».",
+          "vi": "Người bán hàng nói: «Tôi nghe đây (anh chị cần gì?)»."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dorogo",
+      "ru": "до́рого",
+      "ipa": "ˈdorəɡə",
+      "vi": ["đắt"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Э́то о́чень до́рого!",
+          "vi": "Cái này đắt quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "deshevo",
+      "ru": "дёшево",
+      "ipa": "ˈdʲɵʂɨvə",
+      "vi": ["rẻ"],
+      "pos": "adv",
+      "note": "Có ё ở âm tiết đầu.",
+      "examples": [
+        {
+          "ru": "На ры́нке дёшево.",
+          "vi": "Ở chợ rẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dvesti",
+      "ru": "две́сти",
+      "ipa": "ˈdvʲesʲtʲɪ",
+      "vi": ["hai trăm"],
+      "pos": "num",
+      "examples": [
+        {
+          "ru": "Сыр сто́ит две́сти рубле́й.",
+          "vi": "Phô mai giá hai trăm rúp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trista",
+      "ru": "три́ста",
+      "ipa": "ˈtrʲistə",
+      "vi": ["ba trăm"],
+      "pos": "num",
+      "examples": [
+        {
+          "ru": "Э́то сто́ит три́ста рубле́й.",
+          "vi": "Cái này giá ba trăm rúp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pyatsot",
+      "ru": "пятьсо́т",
+      "ipa": "pʲɪtʲˈsot",
+      "vi": ["năm trăm"],
+      "pos": "num",
+      "note": "Trọng âm ở cuối: пятьсо́т.",
+      "examples": [
+        {
+          "ru": "Мя́со сто́ит пятьсо́т рубле́й.",
+          "vi": "Thịt giá năm trăm rúp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở cửa hàng thực phẩm",
+    "situation": "Minh đi mua thực phẩm ở cửa hàng gần ký túc xá. Người bán hàng là một chị người Nga.",
+    "speakers": [
+      {
+        "id": "seller",
+        "name": "Продаве́ц",
+        "role": "người bán hàng (nữ)",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "seller",
+        "ru": "Здра́вствуйте! Слу́шаю вас.",
+        "vi": "Xin chào! Chị cần gì ạ?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Здра́вствуйте! Да́йте, пожа́луйста, хлеб и молоко́.",
+        "vi": "Chào chị! Làm ơn cho em bánh mì và sữa."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Вот, пожа́луйста. Что ещё?",
+        "vi": "Đây ạ. Còn gì nữa không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Я хочу́ купи́ть сыр. Ско́лько сто́ит э́тот сыр?",
+        "vi": "Em muốn mua phô mai. Loại phô mai này giá bao nhiêu ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Три́ста рубле́й.",
+        "vi": "Ba trăm rúp."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Э́то до́рого. А э́тот?",
+        "vi": "Đắt quá. Còn loại này?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Э́тот сто́ит две́сти рубле́й. Он то́же о́чень хоро́ший.",
+        "vi": "Loại này giá hai trăm rúp. Cũng ngon lắm."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Хорошо́, да́йте э́тот. И ещё колбасу́, пожа́луйста.",
+        "vi": "Vâng, chị cho em loại này. Và cả xúc xích nữa ạ."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Вот. Ещё ко́фе? У нас о́чень хоро́ший ко́фе.",
+        "vi": "Đây. Thêm cà phê không? Cà phê ở đây ngon lắm."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Нет, спаси́бо. Ско́лько э́то сто́ит?",
+        "vi": "Thôi ạ, cảm ơn chị. Tất cả bao nhiêu tiền ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Пятьсо́т рубле́й.",
+        "vi": "Năm trăm rúp."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Вот, пожа́луйста.",
+        "vi": "Em gửi chị."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Спаси́бо! До свида́ния!",
+        "vi": "Cảm ơn em! Chào em!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Cách 4 (đối cách) số ít: mua gì? xem gì?",
+      "id": "a1-07.g.acc-sg",
+      "summary": "Tân ngữ trực tiếp (trả lời «Что?», «Кого́?» sau động từ như хоте́ть, купи́ть, ви́деть) đứng ở cách 4. Danh từ giống cái -а/-я đổi thành -у/-ю; giống đực chỉ vật và giống trung giữ nguyên.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đuôi cách 4 số ít",
+          "head": ["Loại", "Cách 1", "Cách 4"],
+          "rows": [
+            ["giống cái -а", "колбаса́, кни́га", "колбасу́, кни́гу"],
+            ["giống cái -я", "семья́", "семью́"],
+            ["giống cái -ь", "тетра́дь", "тетра́дь (không đổi)"],
+            ["giống đực, chỉ vật", "хлеб, сыр, ко́фе", "хлеб, сыр, ко́фе (không đổi)"],
+            ["giống trung", "молоко́, письмо́", "молоко́, письмо́ (không đổi)"],
+            ["giống đực, chỉ người/động vật", "брат, кот", "бра́та, кота́ (giống cách 2)"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Người và vật khác nhau",
+          "text": "Giống đực chỉ người, động vật thêm -а/-я: Я ви́жу бра́та. Chỉ vật thì giữ nguyên: Я ви́жу дом. Danh từ chỉ người tận cùng -а (па́па, де́душка) vẫn đổi -а → -у: Я люблю́ па́пу."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Trọng âm có thể chuyển",
+          "text": "вода́ → во́ду, рука́ → ру́ку. Từ điển trong app sẽ ghi những dạng như vậy."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я хочу́ купи́ть колбасу́.",
+              "vi": "Tôi muốn mua xúc xích."
+            },
+            {
+              "ru": "Мы смо́трим фильм.",
+              "vi": "Chúng tôi xem phim."
+            },
+            {
+              "ru": "Ты ви́дишь Ма́шу?",
+              "vi": "Cậu có thấy Masha không?"
+            },
+            {
+              "ru": "Я люблю́ ма́му и па́пу.",
+              "vi": "Tôi yêu mẹ và bố."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «Đây là xúc xích», «Tôi mua xúc xích» — từ «xúc xích» không đổi. Tiếng Nga: Э́то колбаса́ nhưng Я покупа́ю колбасу́ — vai trò trong câu làm đổi đuôi.",
+        "Lỗi hay gặp: «Я хочу́ колбаса́». Sau động từ cần tân ngữ, hãy tự hỏi «что?» và đổi đuôi -а thành -у."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "хоте́ть: muốn gì, muốn làm gì",
+      "id": "a1-07.g.khotet",
+      "summary": "хоте́ть là động từ bất quy tắc. Sau nó dùng danh từ ở cách 4 (хочу́ ко́фе) hoặc động từ nguyên mẫu (хочу́ купи́ть).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chia хоте́ть",
+          "head": ["Ngôi", "Dạng", "Ghi chú"],
+          "rows": [
+            ["я", "хочу́", "ч, như nhóm 1"],
+            ["ты", "хо́чешь", ""],
+            ["он, она́", "хо́чет", ""],
+            ["мы", "хоти́м", "t, như nhóm 2"],
+            ["вы", "хоти́те", ""],
+            ["они́", "хотя́т", ""]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Hai cách dùng",
+          "steps": ["хочу́ + cách 4: Я хочу́ ры́бу.", "хочу́ + nguyên mẫu: Я хочу́ купи́ть ры́бу."]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Nam và nữ nói giống nhau",
+          "text": "Ở thì hiện tại «Я хочу́» không đổi theo giống người nói."
+        }
+      ],
+      "compareVi": [
+        "«muốn + động từ» trong tiếng Việt cũng giống хочу́ + nguyên mẫu: «muốn mua» → хочу́ купи́ть. Chỉ хоте́ть được chia, động từ sau giữ dạng -ть."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Hỏi giá và nói giá",
+      "id": "a1-07.g.prices",
+      "summary": "«Ско́лько сто́ит …?» cho một thứ, «Ско́лько сто́ят …?» cho nhiều thứ. Sau số, рубль đổi đuôi theo chữ số cuối.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "рубль sau số",
+          "head": ["Số tận cùng", "Dạng", "Ví dụ"],
+          "rows": [
+            ["1 (trừ 11)", "рубль", "оди́н рубль"],
+            ["2, 3, 4 (trừ 12–14)", "рубля́", "два рубля́, четы́ре рубля́"],
+            ["5–9, 0, 11–14", "рубле́й", "пять рубле́й, сто рубле́й, две́сти рубле́й"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Học như công thức",
+          "text": "Vì sao lại là рубля́, рубле́й (cách 2) sẽ được giải thích ở bài số đếm. Bây giờ chỉ cần nhìn chữ số cuối."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ско́лько сто́ит хлеб? — Сто рубле́й.",
+              "vi": "Bánh mì giá bao nhiêu? — Một trăm rúp."
+            },
+            {
+              "ru": "Ско́лько сто́ят фру́кты? — Две́сти рубле́й.",
+              "vi": "Trái cây giá bao nhiêu? — Hai trăm rúp."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «một trăm nghìn đồng», «năm nghìn đồng» — đơn vị tiền không đổi. Tiếng Nga đổi: два рубля́, пять рубле́й."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Nguyên âm trước trọng âm: hai mức giảm",
+    "id": "a1-07.pr.reduction-degrees",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "о và а không nhấn không giảm như nhau. Âm tiết NGAY TRƯỚC âm nhấn đọc [ɐ] (gần [a], ngắn). Các âm tiết xa hơn đọc [ə] rất nhẹ, gần như «ơ»."
+      },
+      {
+        "kind": "table",
+        "caption": "Nghe và đếm âm tiết",
+        "head": ["Từ", "Cách đọc"],
+        "rows": [
+          ["молоко́", "[məlɐˈko]"],
+          ["колбаса́", "[kəlbɐˈsa]"],
+          ["шокола́д", "[ʂəkɐˈlat]"],
+          ["хорошо́", "[xərɐˈʂo]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc đều từng chữ",
+        "text": "Người Việt hay đọc «mô-lô-cô» đều nhau. Hãy dồn sức vào âm tiết nhấn, đọc âm ngay trước nó ngắn [ɐ], và lướt rất nhẹ các âm còn lại."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "молоко́ — колбаса́ — шокола́д",
+        "vi": "sữa — xúc xích — sô-cô-la"
+      },
+      {
+        "ru": "колбаса́ — колбасу́",
+        "vi": "xúc xích (cách 1 — cách 4)"
+      },
+      {
+        "ru": "Ско́лько сто́ит?",
+        "vi": "Giá bao nhiêu?"
+      },
+      {
+        "ru": "Да́йте, пожа́луйста, молоко́.",
+        "vi": "Làm ơn cho tôi sữa."
+      }
+    ],
+    "exercises": ["a1-07.p10", "a1-07.p11", "a1-07.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-07.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "колбаса́",
+          "right": "xúc xích"
+        },
+        {
+          "left": "карто́шка",
+          "right": "khoai tây"
+        },
+        {
+          "left": "фру́кты",
+          "right": "trái cây"
+        },
+        {
+          "left": "проду́кты",
+          "right": "thực phẩm"
+        },
+        {
+          "left": "продаве́ц",
+          "right": "người bán hàng"
+        },
+        {
+          "left": "дёшево",
+          "right": "rẻ"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p02",
+      "type": "match",
+      "instruction": "Nối cách 1 với cách 4.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "колбаса́",
+          "right": "колбасу́"
+        },
+        {
+          "left": "семья́",
+          "right": "семью́"
+        },
+        {
+          "left": "брат",
+          "right": "бра́та"
+        },
+        {
+          "left": "сыр",
+          "right": "сыр"
+        },
+        {
+          "left": "па́па",
+          "right": "па́пу"
+        },
+        {
+          "left": "тетра́дь",
+          "right": "тетра́дь"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.acc-sg",
+      "difficulty": 1,
+      "prompt": "Я хочу́ купи́ть …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "карто́шку",
+          "correct": true,
+          "explain": "Tân ngữ giống cái -а → -у."
+        },
+        {
+          "text": "карто́шка",
+          "correct": false,
+          "explain": "Đây là cách 1; sau купи́ть cần cách 4."
+        },
+        {
+          "text": "карто́шки",
+          "correct": false,
+          "explain": "карто́шки là cách 2."
+        },
+        {
+          "text": "карто́шке",
+          "correct": false,
+          "explain": "карто́шке là cách 6 (nơi chốn)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.acc-sg",
+      "difficulty": 2,
+      "prompt": "Мы смо́трим …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "фильм",
+          "correct": true,
+          "explain": "Giống đực chỉ vật: cách 4 giữ nguyên."
+        },
+        {
+          "text": "фи́льма",
+          "correct": false,
+          "explain": "Chỉ giống đực chỉ người/động vật mới thêm -а."
+        },
+        {
+          "text": "фи́льму",
+          "correct": false,
+          "explain": "Đuôi -у chỉ dành cho giống cái -а."
+        },
+        {
+          "text": "фи́льме",
+          "correct": false,
+          "explain": "фи́льме là cách 6."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.acc-sg",
+      "difficulty": 3,
+      "prompt": "Ты ви́дишь …?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "бра́та",
+          "correct": true,
+          "explain": "брат chỉ người → cách 4 thêm -а."
+        },
+        {
+          "text": "брат",
+          "correct": false,
+          "explain": "Giống đực chỉ người không giữ nguyên ở cách 4."
+        },
+        {
+          "text": "бра́ту",
+          "correct": false,
+          "explain": "бра́ту là cách 3."
+        },
+        {
+          "text": "бра́те",
+          "correct": false,
+          "explain": "бра́те là cách 6."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p06",
+      "type": "inflect",
+      "instruction": "Viết dạng cách 4.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.acc-sg",
+      "difficulty": 2,
+      "text": "Я люблю́ [[0]] и [[1]].",
+      "translation": "Tôi yêu mẹ và bố.",
+      "gaps": [
+        {
+          "base": "ма́ма",
+          "form": "cách 4",
+          "answers": ["ма́му"],
+          "traps": [
+            {
+              "answer": "ма́ма",
+              "explain": "Tân ngữ: -а → -у."
+            }
+          ]
+        },
+        {
+          "base": "па́па",
+          "form": "cách 4",
+          "answers": ["па́пу"],
+          "traps": [
+            {
+              "answer": "па́па",
+              "explain": "па́па là nam nhưng tận cùng -а, nên vẫn đổi -а → -у."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p07",
+      "type": "inflect",
+      "instruction": "Viết dạng cách 4.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.acc-sg",
+      "difficulty": 2,
+      "text": "Да́йте, пожа́луйста, [[0]] и [[1]].",
+      "translation": "Làm ơn cho tôi xúc xích và sữa.",
+      "gaps": [
+        {
+          "base": "колбаса́",
+          "form": "cách 4",
+          "answers": ["колбасу́"],
+          "traps": [
+            {
+              "answer": "колбаса́",
+              "explain": "Tân ngữ giống cái: -а → -у."
+            }
+          ]
+        },
+        {
+          "base": "молоко́",
+          "form": "cách 4",
+          "answers": ["молоко́"],
+          "traps": [
+            {
+              "answer": "молоку́",
+              "explain": "Giống trung giữ nguyên ở cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của хоте́ть.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.khotet",
+      "difficulty": 2,
+      "text": "Ты [[0]] ко́фе? — Нет, мы [[1]] чай.",
+      "translation": "Cậu muốn cà phê không? — Không, chúng tớ muốn trà.",
+      "gaps": [
+        {
+          "answers": ["хо́чешь"],
+          "options": ["хо́чешь", "хоти́те", "хо́чет"],
+          "traps": [
+            {
+              "answer": "хоти́те",
+              "explain": "хоти́те dùng cho вы."
+            },
+            {
+              "answer": "хо́чет",
+              "explain": "хо́чет dùng cho он, она́."
+            }
+          ]
+        },
+        {
+          "answers": ["хоти́м"],
+          "options": ["хо́чем", "хоти́м", "хотя́т"],
+          "traps": [
+            {
+              "answer": "хо́чем",
+              "explain": "Ngôi мы là хоти́м (т, như nhóm 2)."
+            },
+            {
+              "answer": "хотя́т",
+              "explain": "хотя́т dùng cho они́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của рубль.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.prices",
+      "difficulty": 2,
+      "text": "Сыр сто́ит две́сти [[0]], а хлеб — сто [[1]].",
+      "translation": "Phô mai giá hai trăm rúp, còn bánh mì một trăm rúp.",
+      "gaps": [
+        {
+          "answers": ["рубле́й"],
+          "options": ["рубль", "рубля́", "рубле́й"],
+          "traps": [
+            {
+              "answer": "рубля́",
+              "explain": "две́сти tận cùng 0 → рубле́й."
+            },
+            {
+              "answer": "рубль",
+              "explain": "рубль chỉ đi với số tận cùng 1."
+            }
+          ]
+        },
+        {
+          "answers": ["рубле́й"],
+          "options": ["рубль", "рубля́", "рубле́й"],
+          "traps": [
+            {
+              "answer": "рубля́",
+              "explain": "сто tận cùng 0 → рубле́й."
+            },
+            {
+              "answer": "рубль",
+              "explain": "рубль chỉ đi với số tận cùng 1."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "молоко́"
+      },
+      "prompt": "Âm tiết nào trong từ bạn nghe được đọc rõ [o]?",
+      "options": [
+        {
+          "text": "Âm tiết cuối: -ко́",
+          "correct": true,
+          "explain": "Trọng âm ở -ко́; hai chữ о trước đó bị giảm."
+        },
+        {
+          "text": "Âm tiết đầu: мо-",
+          "correct": false,
+          "explain": "мо- cách xa trọng âm nên đọc rất nhẹ [mə]."
+        },
+        {
+          "text": "Âm tiết giữa: -ло-",
+          "correct": false,
+          "explain": "-ло- ngay trước trọng âm nên đọc [lɐ]."
+        },
+        {
+          "text": "Cả ba âm tiết đều rõ",
+          "correct": false,
+          "explain": "Trong tiếng Nga chỉ âm tiết được nhấn mới rõ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["колбаса́", "колбасу́"],
+      "play": 1,
+      "explainPair": "колбаса́ (cách 1) kết thúc bằng [-ˈsa]; колбасу́ (cách 4) kết thúc bằng [-ˈsu]. Đuôi được nhấn nên nghe rất rõ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "дёшево nhấn ở ё; trong từ có ё, ё luôn là âm nhấn.",
+      "words": ["колбаса́", "шокола́д", "карто́шка", "продаве́ц", "пятьсо́т", "дёшево"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bánh mì giá bao nhiêu?",
+      "answers": ["Ско́лько сто́ит хлеб?"],
+      "traps": [
+        {
+          "answer": "Ско́лько сто́ят хлеб?",
+          "explain": "Một thứ → сто́ит."
+        },
+        {
+          "answer": "Ско́лько сто хлеб?",
+          "explain": "сто là «một trăm»; «có giá» là сто́ит."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi muốn mua cá.",
+      "answers": ["Я хочу́ купи́ть ры́бу."],
+      "traps": [
+        {
+          "answer": "Я хочу́ купи́ть ры́ба.",
+          "explain": "Tân ngữ: ры́ба → ры́бу."
+        },
+        {
+          "answer": "Я хо́чет купи́ть ры́бу.",
+          "explain": "Với я dùng хочу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Làm ơn cho tôi cà phê.",
+      "answers": ["Да́йте, пожа́луйста, ко́фе.", "Да́йте ко́фе, пожа́луйста.", "Пожа́луйста, да́йте ко́фе."],
+      "traps": [
+        {
+          "answer": "Да́йте, пожа́луйста, ко́фу.",
+          "explain": "ко́фе không biến đổi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau хоте́ть, tân ngữ ở cách 4: колбасу́.",
+      "sentence": "Я хочу́ колбаса́.",
+      "errorIndex": 2,
+      "corrections": ["колбасу́"],
+      "translation": "Tôi muốn xúc xích.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau 5 dùng рубле́й.",
+      "sentence": "Э́то сто́ит пять рубля́.",
+      "errorIndex": 3,
+      "corrections": ["рубле́й"],
+      "translation": "Cái này giá năm rúp.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "хоте́ть: мы хоти́м.",
+      "sentence": "Мы хо́чем чай.",
+      "errorIndex": 1,
+      "corrections": ["хоти́м"],
+      "translation": "Chúng tôi muốn trà.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Ско́лько сто́ят я́блоки?",
+      "alternatives": [],
+      "translation": "Táo giá bao nhiêu?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я хочу́ купи́ть сыр и колбасу́.",
+      "alternatives": ["Я хочу́ купи́ть колбасу́ и сыр."],
+      "translation": "Tôi muốn mua phô mai và xúc xích.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ба́бушка ча́сто покупа́ет проду́кты на ры́нке. Там дёшево. Сего́дня она́ хо́чет купи́ть мя́со и карто́шку. Мя́со сто́ит пятьсо́т рубле́й, а карто́шка — сто рубле́й.",
+      "translation": "Bà thường mua thực phẩm ở chợ. Ở đó rẻ. Hôm nay bà muốn mua thịt và khoai tây. Thịt giá năm trăm rúp, còn khoai tây một trăm rúp.",
+      "statements": [
+        {
+          "text": "Bà thường mua thực phẩm ở cửa hàng.",
+          "answer": "false",
+          "explain": "Ба́бушка … покупа́ет проду́кты на ры́нке — ở chợ."
+        },
+        {
+          "text": "Hôm nay bà muốn mua thịt.",
+          "answer": "true",
+          "explain": "Она́ хо́чет купи́ть мя́со."
+        },
+        {
+          "text": "Bà thích cá.",
+          "answer": "ni",
+          "explain": "Văn bản không nhắc đến cá."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Слу́шаю вас.",
+        "Да́йте, пожа́луйста, сыр.",
+        "Вот, пожа́луйста. Что ещё?",
+        "Спаси́бо. Ско́лько э́то сто́ит?"
+      ],
+      "translation": [
+        "Chị cần gì ạ?",
+        "Làm ơn cho em phô mai.",
+        "Đây ạ. Còn gì nữa không?",
+        "Cảm ơn chị. Hết bao nhiêu tiền ạ?"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Здесь о́чень … ко́фе.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "хоро́ший",
+          "correct": true,
+          "explain": "Theo chuẩn mực, ко́фе là giống đực: хоро́ший ко́фе."
+        },
+        {
+          "text": "хоро́шее",
+          "correct": false,
+          "explain": "Đuôi -е làm nhiều người tưởng ко́фе là giống trung; chuẩn mực vẫn là giống đực."
+        },
+        {
+          "text": "хоро́шая",
+          "correct": false,
+          "explain": "хоро́шая dùng cho danh từ giống cái."
+        },
+        {
+          "text": "хоро́шие",
+          "correct": false,
+          "explain": "хоро́шие dùng cho số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-07.p24",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-07.g.prices",
+      "difficulty": 1,
+      "prompt": "Ско́лько … фру́кты?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "сто́ят",
+          "correct": true,
+          "explain": "фру́кты là số nhiều → сто́ят."
+        },
+        {
+          "text": "сто́ит",
+          "correct": false,
+          "explain": "сто́ит dùng cho một thứ."
+        },
+        {
+          "text": "сто",
+          "correct": false,
+          "explain": "сто là số «một trăm»."
+        },
+        {
+          "text": "сто́ить",
+          "correct": false,
+          "explain": "Nguyên mẫu, chưa chia."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: đi chợ ngày thứ bảy",
+    "intro": "Ira kể về buổi đi chợ.",
+    "audio": [
+      {
+        "ru": "Сего́дня суббо́та, и я на ры́нке. Я хочу́ купи́ть ры́бу, мя́со и фру́кты. Ры́ба сто́ит две́сти рубле́й. Э́то дёшево! А мя́со сто́ит пятьсо́т рубле́й. Э́то до́рого. Я покупа́ю ры́бу и я́блоки.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Hôm nay là thứ bảy, và mình đang ở chợ. Mình muốn mua cá, thịt và trái cây. Cá giá hai trăm rúp. Rẻ thật! Còn thịt giá năm trăm rúp. Đắt quá. Mình mua cá và táo.",
+    "exercises": [
+      {
+        "id": "a1-07.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Сего́дня суббо́та, и я на ры́нке. Я хочу́ купи́ть ры́бу, мя́со и фру́кты. Ры́ба сто́ит две́сти рубле́й. Э́то дёшево! А мя́со сто́ит пятьсо́т рубле́й. Э́то до́рого. Я покупа́ю ры́бу и я́блоки."
+        },
+        "prompt": "Cái gì đắt?",
+        "options": [
+          {
+            "text": "Thịt",
+            "correct": true,
+            "explain": "Мя́со … пятьсо́т рубле́й. Э́то до́рого."
+          },
+          {
+            "text": "Cá",
+            "correct": false,
+            "explain": "Cá giá hai trăm rúp — rẻ."
+          },
+          {
+            "text": "Táo",
+            "correct": false,
+            "explain": "Bài nghe không nói giá táo."
+          },
+          {
+            "text": "Khoai tây",
+            "correct": false,
+            "explain": "Bài nghe không nhắc khoai tây."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Сего́дня суббо́та, и я на ры́нке. Я хочу́ купи́ть ры́бу, мя́со и фру́кты. Ры́ба сто́ит две́сти рубле́й. Э́то дёшево! А мя́со сто́ит пятьсо́т рубле́й. Э́то до́рого. Я покупа́ю ры́бу и я́блоки."
+        },
+        "prompt": "Cuối cùng người nói mua gì?",
+        "options": [
+          {
+            "text": "Cá và táo",
+            "correct": true,
+            "explain": "Я покупа́ю ры́бу и я́блоки."
+          },
+          {
+            "text": "Thịt và cá",
+            "correct": false,
+            "explain": "Thịt đắt nên không mua."
+          },
+          {
+            "text": "Chỉ thịt",
+            "correct": false,
+            "explain": "Thịt đắt nên không mua."
+          },
+          {
+            "text": "Không mua gì",
+            "correct": false,
+            "explain": "Người nói có mua cá và táo."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Một thứ → сто́ит.",
+        "audio": {
+          "ru": "Ско́лько сто́ит ры́ба?"
+        },
+        "answers": ["Ско́лько сто́ит ры́ба?"],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: mua hàng",
+    "intro": "Nghe mẫu rồi đọc theo. Đọc nhẹ các nguyên âm không nhấn.",
+    "lines": [
+      {
+        "ru": "Да́йте, пожа́луйста, хлеб и молоко́.",
+        "vi": "Làm ơn cho tôi bánh mì và sữa."
+      },
+      {
+        "ru": "Я хочу́ купи́ть колбасу́.",
+        "vi": "Tôi muốn mua xúc xích."
+      },
+      {
+        "ru": "Ско́лько сто́ит э́тот сыр?",
+        "vi": "Loại phô mai này giá bao nhiêu?"
+      },
+      {
+        "ru": "Э́то до́рого.",
+        "vi": "Cái này đắt."
+      },
+      {
+        "ru": "Ско́лько э́то сто́ит?",
+        "vi": "Tất cả bao nhiêu tiền?"
+      }
+    ],
+    "tasks": [
+      "Đóng vai với bạn học: một người bán hàng, một người mua 3 thứ, hỏi giá và trả tiền.",
+      "Ghi âm «колбаса́ — колбасу́», nghe lại: đuôi có rõ không?",
+      "Nói to giá của 5 món đồ quanh bạn bằng рубль/рубля́/рубле́й (ví dụ: «Ру́чка сто́ит сто рубле́й»)."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: danh sách mua sắm",
+    "exercises": [
+      {
+        "id": "a1-07.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 4–6 câu: hôm nay bạn muốn mua gì, ở đâu (cửa hàng hay chợ), giá bao nhiêu, đắt hay rẻ.",
+        "sample": "Сего́дня я хочу́ купи́ть проду́кты. Я покупа́ю проду́кты в магази́не. Я хочу́ купи́ть хлеб, молоко́ и колбасу́. Хлеб сто́ит сто рубле́й. Колбаса́ сто́ит три́ста рубле́й. Э́то до́рого.",
+        "sampleTranslation": "Hôm nay tôi muốn mua thực phẩm. Tôi mua thực phẩm ở cửa hàng. Tôi muốn mua bánh mì, sữa và xúc xích. Bánh mì giá một trăm rúp. Xúc xích giá ba trăm rúp. Như vậy là đắt.",
+        "criteria": [
+          "Tân ngữ ở cách 4 (колбасу́, ры́бу, карто́шку).",
+          "хоте́ть chia đúng: хочу́, хо́чешь, хоти́м…",
+          "сто́ит (một thứ) / сто́ят (nhiều thứ).",
+          "рубль / рубля́ / рубле́й theo chữ số cuối."
+        ],
+        "minWords": 20,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Chúng tôi muốn mua trái cây, nhưng ở đây đắt.",
+        "answers": ["Мы хоти́м купи́ть фру́кты, но здесь до́рого."],
+        "traps": [
+          {
+            "answer": "Мы хо́чем купи́ть фру́кты, но здесь до́рого.",
+            "explain": "мы → хоти́м."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi chợ, đi siêu thị ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, hầu hết mọi người mua thực phẩm ở siêu thị và cửa hàng nhỏ gần nhà; nhiều cửa hàng mở cửa đến khuya. Giá đã niêm yết sẵn, không mặc cả."
+      },
+      {
+        "kind": "p",
+        "text": "Ở chợ (ры́нок) có thể hỏi giá và thử hàng, đôi khi được bớt chút ít, nhưng mặc cả không phổ biến như ở chợ Việt Nam."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Câu chào của người bán",
+        "text": "«Слу́шаю вас» (nghĩa đen: «Tôi nghe anh/chị») là cách người bán hỏi bạn cần gì. Bạn trả lời luôn: «Да́йте, пожа́луйста, …»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Loại", "Cách 1", "Cách 4"],
+      "rows": [
+        ["giống cái -а/-я", "колбаса́, семья́", "колбасу́, семью́"],
+        ["giống cái -ь", "тетра́дь", "тетра́дь"],
+        ["giống đực, vật", "сыр", "сыр"],
+        ["giống đực, người", "брат", "бра́та"],
+        ["giống trung", "молоко́", "молоко́"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-07.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я покупа́ю …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ры́бу",
+            "correct": true,
+            "explain": "Tân ngữ giống cái: -а → -у."
+          },
+          {
+            "text": "ры́ба",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "ры́бы",
+            "correct": false,
+            "explain": "Cách 2."
+          },
+          {
+            "text": "ры́бе",
+            "correct": false,
+            "explain": "Cách 6."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Они́ … купи́ть хлеб.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "хотя́т",
+            "correct": true,
+            "explain": "они́ → хотя́т."
+          },
+          {
+            "text": "хоти́м",
+            "correct": false,
+            "explain": "Cho мы."
+          },
+          {
+            "text": "хо́чет",
+            "correct": false,
+            "explain": "Cho он, она́."
+          },
+          {
+            "text": "хоти́те",
+            "correct": false,
+            "explain": "Cho вы."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t03",
+        "type": "inflect",
+        "instruction": "Viết dạng cách 4.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я ви́жу [[0]].",
+        "translation": "Tôi thấy Masha.",
+        "gaps": [
+          {
+            "base": "Ма́ша",
+            "form": "cách 4",
+            "answers": ["Ма́шу"],
+            "traps": [
+              {
+                "answer": "Ма́ша",
+                "explain": "-а → -у."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t04",
+        "type": "inflect",
+        "instruction": "Viết dạng cách 4.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Мы смо́трим [[0]].",
+        "translation": "Chúng tôi xem phim.",
+        "gaps": [
+          {
+            "base": "фильм",
+            "form": "cách 4",
+            "answers": ["фильм"],
+            "traps": [
+              {
+                "answer": "фи́льма",
+                "explain": "фильм chỉ vật → giữ nguyên."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Ко́фе сто́ит три́ста [[0]].",
+        "translation": "Cà phê giá ba trăm rúp.",
+        "gaps": [
+          {
+            "answers": ["рубле́й"],
+            "options": ["рубль", "рубля́", "рубле́й"],
+            "traps": [
+              {
+                "answer": "рубля́",
+                "explain": "три́ста tận cùng 0 → рубле́й."
+              },
+              {
+                "answer": "рубль",
+                "explain": "Chỉ số tận cùng 1."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "до́рого",
+            "right": "đắt"
+          },
+          {
+            "left": "дёшево",
+            "right": "rẻ"
+          },
+          {
+            "left": "ско́лько",
+            "right": "bao nhiêu"
+          },
+          {
+            "left": "проду́кты",
+            "right": "thực phẩm"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Да́йте, пожа́луйста, карто́шку."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Làm ơn cho tôi khoai tây.",
+            "correct": true,
+            "explain": "да́йте = cho tôi; карто́шку = khoai tây (cách 4)."
+          },
+          {
+            "text": "Khoai tây giá bao nhiêu?",
+            "correct": false,
+            "explain": "Câu hỏi giá là «Ско́лько сто́ит карто́шка?»."
+          },
+          {
+            "text": "Tôi muốn mua cà phê.",
+            "correct": false,
+            "explain": "Không có từ ко́фе."
+          },
+          {
+            "text": "Khoai tây ở đây rẻ.",
+            "correct": false,
+            "explain": "«Rẻ» là дёшево."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Táo giá bao nhiêu?",
+        "answers": ["Ско́лько сто́ят я́блоки?"],
+        "traps": [
+          {
+            "answer": "Ско́лько сто́ит я́блоки?",
+            "explain": "я́блоки số nhiều → сто́ят."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["колбасу́", "сто́ит", "пятьсо́т"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-07.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Tân ngữ: ры́ба → ры́бу.",
+        "sentence": "Я хочу́ купи́ть ры́ба.",
+        "errorIndex": 3,
+        "corrections": ["ры́бу"],
+        "translation": "Tôi muốn mua cá.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

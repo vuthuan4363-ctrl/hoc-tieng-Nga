@@ -1,4 +1,4 @@
-import { CheckCircle2, Download, Lock, PlayCircle } from 'lucide-preact';
+import { CheckCircle2, Download, GraduationCap, Lock, PlayCircle } from 'lucide-preact';
 import { useEffect, useState } from 'preact/hooks';
 import type { CatalogLevel } from '../../../content/schema';
 import { href } from '../../app/router';
@@ -11,6 +11,7 @@ import { loadPlanData } from '../../lib/plan-state';
 import { useAsync } from '../../lib/useAsync';
 import { PlanPanel } from '../plan/PlanPanel';
 import p from '../pages.module.css';
+import { noBreakHyphens } from '../../lib/nobr';
 
 function OfflineButton({ level }: { level: CatalogLevel }) {
   const [state, setState] = useState<
@@ -139,7 +140,8 @@ export default function LearnPage() {
                             </span>
                             <span class={p.listItemMain}>
                               <span class={p.title}>
-                                Unit {u.order}: <span lang="ru">{u.titleRu}</span> — {u.titleVi}
+                                Unit {u.order}: <span lang="ru">{noBreakHyphens(u.titleRu)}</span> —{' '}
+                                {u.titleVi}
                               </span>
                               <span class={p.sub}>
                                 {STATUS_TEXT[s]} · {u.minutes} phút · {u.vocabCount} từ ·{' '}
@@ -155,6 +157,23 @@ export default function LearnPage() {
                         </li>
                       );
                     })}
+                    {L.mockExam && (
+                      <li>
+                        <a class={`${p.listItem} ${p.linkItem}`} href={href(`/exam/${L.id}`)}>
+                          <span class={`${p.unitIcon} ${p.unit_open}`} aria-hidden="true">
+                            <GraduationCap size={22} />
+                          </span>
+                          <span class={p.listItemMain}>
+                            <span class={p.title}>
+                              Thi thử <span lang="ru">{L.exam}</span>
+                            </span>
+                            <span class={p.sub}>
+                              5 phần theo định dạng ТРКИ: từ vựng – ngữ pháp, đọc, nghe, viết, nói
+                            </span>
+                          </span>
+                        </a>
+                      </li>
+                    )}
                   </ul>
                   <OfflineButton level={L} />
                 </>

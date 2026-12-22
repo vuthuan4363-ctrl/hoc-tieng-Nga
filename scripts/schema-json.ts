@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { z } from 'zod';
 import {
   demoFileSchema,
+  examFileSchema,
   lexiconFileSchema,
   placementFileSchema,
   referenceFileSchema,
@@ -19,6 +20,7 @@ const all = {
   reference: referenceFileSchema,
   demo: demoFileSchema,
   placement: placementFileSchema,
+  exam: examFileSchema,
 };
 for (const [name, schema] of Object.entries(all)) {
   const json = z.toJSONSchema(schema, { io: 'input', unrepresentable: 'any', reused: 'ref' });

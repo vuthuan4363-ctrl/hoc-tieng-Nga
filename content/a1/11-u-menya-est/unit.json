@@ -1,0 +1,1645 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-11",
+  "level": "a1",
+  "order": 11,
+  "titleRu": "У меня́ есть…",
+  "titleVi": "Tôi có… · у меня́ есть, нет + cách 2",
+  "minutes": 55,
+  "topics": ["ký túc xá", "đồ đạc", "sở hữu", "cách 2"],
+  "goals": [
+    "Nói ai có gì: у меня́ / у тебя́ / у него́ … есть.",
+    "Nói không có gì: нет + cách 2 (нет бра́та, нет сестры́).",
+    "Tạo đuôi cách 2 số ít, nhớ quy tắc 7 chữ.",
+    "Dùng не́ было cho «đã không có» ở quá khứ.",
+    "Đọc đúng г [v] trong его́, него́, сего́дня."
+  ],
+  "vocab": [
+    {
+      "id": "rad",
+      "ru": "рад",
+      "ipa": "rat",
+      "vi": ["vui (vì điều gì)"],
+      "pos": "adj",
+      "note": "Tính từ ngắn, chỉ làm vị ngữ: он рад, она́ ра́да, они́ ра́ды. Người nói nữ nói «Я ра́да», nam nói «Я рад».",
+      "examples": [
+        {
+          "ru": "Я о́чень ра́да!",
+          "vi": "Tôi (nữ) rất vui!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pasport",
+      "ru": "па́спорт",
+      "ipa": "ˈpaspərt",
+      "vi": ["hộ chiếu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "па́спорта",
+        "nomPl": "паспорта́"
+      },
+      "note": "Số nhiều nhấn ở đuôi: паспорта́.",
+      "examples": [
+        {
+          "ru": "У вас есть па́спорт?",
+          "vi": "Anh/chị có hộ chiếu không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "viza",
+      "ru": "ви́за",
+      "ipa": "ˈvʲizə",
+      "vi": ["thị thực"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ви́зы",
+        "nomPl": "ви́зы"
+      },
+      "examples": [
+        {
+          "ru": "У неё есть ви́за.",
+          "vi": "Cô ấy có thị thực."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "koshelyok",
+      "ru": "кошелёк",
+      "ipa": "kəʂɨˈlʲok",
+      "vi": ["cái ví"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "кошелька́",
+        "nomPl": "кошельки́"
+      },
+      "note": "Nguyên âm ё rơi mất khi thêm đuôi: кошелёк → кошелька́.",
+      "examples": [
+        {
+          "ru": "У меня́ нет кошелька́.",
+          "vi": "Tôi không có ví."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bilet",
+      "ru": "биле́т",
+      "ipa": "bʲɪˈlʲet",
+      "vi": ["vé"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "биле́та",
+        "nomPl": "биле́ты"
+      },
+      "examples": [
+        {
+          "ru": "У тебя́ есть биле́т?",
+          "vi": "Cậu có vé không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "velosiped",
+      "ru": "велосипе́д",
+      "ipa": "vʲɪləsʲɪˈpʲet",
+      "vi": ["xe đạp"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "велосипе́да",
+        "nomPl": "велосипе́ды"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ есть велосипе́д.",
+          "vi": "Tôi có xe đạp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "krovat",
+      "ru": "крова́ть",
+      "ipa": "krɐˈvatʲ",
+      "vi": ["cái giường"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "крова́ти",
+        "nomPl": "крова́ти"
+      },
+      "note": "Giống cái, tận cùng -ь: cách 2 là крова́ти.",
+      "examples": [
+        {
+          "ru": "В ко́мнате есть крова́ть.",
+          "vi": "Trong phòng có giường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shkaf",
+      "ru": "шкаф",
+      "ipa": "ʂkaf",
+      "vi": ["tủ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "шка́фа",
+        "nomPl": "шкафы́"
+      },
+      "note": "в/на шкафу́ — đuôi riêng -у́ ở cách 6.",
+      "examples": [
+        {
+          "ru": "Э́то но́вый шкаф.",
+          "vi": "Đây là cái tủ mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kholodilnik",
+      "ru": "холоди́льник",
+      "ipa": "xəlɐˈdʲilʲnʲɪk",
+      "vi": ["tủ lạnh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "холоди́льника",
+        "nomPl": "холоди́льники"
+      },
+      "examples": [
+        {
+          "ru": "В ко́мнате нет холоди́льника.",
+          "vi": "Trong phòng không có tủ lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "internet",
+      "ru": "интерне́т",
+      "ipa": "ɪntɛrˈnɛt",
+      "vi": ["mạng internet"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "интерне́та"
+      },
+      "note": "Đọc [tɛ], [nɛ] cứng dù viết е.",
+      "examples": [
+        {
+          "ru": "Здесь есть интерне́т?",
+          "vi": "Ở đây có internet không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dush",
+      "ru": "душ",
+      "ipa": "duʂ",
+      "vi": ["vòi sen, phòng tắm vòi sen"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ду́ша",
+        "nomPl": "ду́ши"
+      },
+      "examples": [
+        {
+          "ru": "Душ ря́дом.",
+          "vi": "Phòng tắm ở ngay bên cạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "problema",
+      "ru": "пробле́ма",
+      "ipa": "prɐˈblʲemə",
+      "vi": ["vấn đề"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пробле́мы",
+        "nomPl": "пробле́мы"
+      },
+      "examples": [
+        {
+          "ru": "Э́то не пробле́ма.",
+          "vi": "Đó không phải vấn đề."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sosed",
+      "ru": "сосе́д",
+      "ipa": "sɐˈsʲet",
+      "vi": ["người hàng xóm, bạn cùng phòng (nam)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "сосе́да",
+        "nomPl": "сосе́ди"
+      },
+      "note": "Số nhiều bất quy tắc: сосе́ди.",
+      "examples": [
+        {
+          "ru": "Мой сосе́д — студе́нт.",
+          "vi": "Bạn cùng phòng của tôi là sinh viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sosedka",
+      "ru": "сосе́дка",
+      "ipa": "sɐˈsʲetkə",
+      "vi": ["người hàng xóm, bạn cùng phòng (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "сосе́дки",
+        "nomPl": "сосе́дки"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ есть сосе́дка.",
+          "vi": "Tôi có một bạn cùng phòng (nữ)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svobodnyj",
+      "ru": "свобо́дный",
+      "ipa": "svɐˈbodnɨj",
+      "vi": ["trống, rảnh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "свобо́дная",
+        "neut": "свобо́дное",
+        "plural": "свобо́дные"
+      },
+      "examples": [
+        {
+          "ru": "Э́та ко́мната свобо́дная.",
+          "vi": "Phòng này còn trống."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tolko",
+      "ru": "то́лько",
+      "ipa": "ˈtolʲkə",
+      "vi": ["chỉ"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "У меня́ то́лько оди́н брат.",
+          "vi": "Tôi chỉ có một anh trai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zontik",
+      "ru": "зо́нтик",
+      "ipa": "ˈzontʲɪk",
+      "vi": ["cái ô"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "зо́нтика",
+        "nomPl": "зо́нтики"
+      },
+      "examples": [
+        {
+          "ru": "Вчера́ был дождь, а у меня́ не́ было зо́нтика.",
+          "vi": "Hôm qua trời mưa mà tôi không có ô."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở ký túc xá",
+    "situation": "Minh đến nhận phòng ký túc xá. Cô quản lý ký túc xá kiểm tra giấy tờ và giới thiệu căn phòng.",
+    "speakers": [
+      {
+        "id": "an",
+        "name": "А́нна Никола́евна",
+        "role": "cô quản lý ký túc xá",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "an",
+        "ru": "Здра́вствуйте! Вы но́вая студе́нтка?",
+        "vi": "Chào em! Em là sinh viên mới à?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да. Меня́ зову́т Минь. Я из Вьетна́ма.",
+        "vi": "Vâng ạ. Em tên là Minh. Em đến từ Việt Nam."
+      },
+      {
+        "speaker": "an",
+        "ru": "О́чень прия́тно. Я А́нна Никола́евна. У вас есть па́спорт и ви́за?",
+        "vi": "Rất vui được gặp em. Tôi là Anna Nikolaevna. Em có hộ chiếu và thị thực chứ?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, вот они́.",
+        "vi": "Dạ có, đây ạ."
+      },
+      {
+        "speaker": "an",
+        "ru": "А фотогра́фия у вас есть?",
+        "vi": "Còn ảnh thì em có không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Есть. Вот, пожа́луйста.",
+        "vi": "Dạ có. Em gửi cô."
+      },
+      {
+        "speaker": "an",
+        "ru": "Хорошо́. Ва́ша ко́мната — два́дцать пять. Вот ключ.",
+        "vi": "Được rồi. Phòng của em là phòng 25. Chìa khoá đây."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Спаси́бо! А в ко́мнате есть холоди́льник?",
+        "vi": "Em cảm ơn! Trong phòng có tủ lạnh không ạ?"
+      },
+      {
+        "speaker": "an",
+        "ru": "Нет, холоди́льника нет. Но есть крова́ть, стол и шкаф.",
+        "vi": "Không, tủ lạnh thì không có. Nhưng có giường, bàn và tủ."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А интерне́т есть?",
+        "vi": "Còn internet thì có không ạ?"
+      },
+      {
+        "speaker": "an",
+        "ru": "Да, есть. И у вас есть сосе́дка. Её зову́т И́ра.",
+        "vi": "Có. Và em có một bạn cùng phòng. Bạn ấy tên là Ira."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Как хорошо́! Я о́чень ра́да.",
+        "vi": "Hay quá! Em vui lắm."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "«Tôi có …»: у меня́ есть",
+      "id": "a1-11.g.u-menya-est",
+      "summary": "Tiếng Nga không dùng động từ «có» như tiếng Việt. Nói «Ở chỗ tôi có …»: у + người (cách 2) + есть + vật (cách 1). У меня́ есть брат = Tôi có anh trai.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "у + đại từ ở cách 2",
+          "head": ["Đại từ", "у + …", "Nghĩa"],
+          "rows": [
+            ["я", "у меня́", "tôi có"],
+            ["ты", "у тебя́", "bạn có"],
+            ["он", "у него́", "anh ấy có"],
+            ["она́", "у неё", "cô ấy có"],
+            ["мы", "у нас", "chúng tôi có"],
+            ["вы", "у вас", "các bạn / anh chị có"],
+            ["они́", "у них", "họ có"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Thêm н sau giới từ",
+          "text": "Sau giới từ, его́, её, их đổi thành него́, неё, них: у него́, у неё, у них. Nhưng «его́ брат» (anh trai của anh ấy) thì không thêm н."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Khi nào bỏ есть?",
+          "text": "Khi nói về tính chất chứ không phải có hay không, bỏ есть: «У меня́ ма́ленькая ко́мната» (Phòng tôi nhỏ)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "У тебя́ есть велосипе́д? — Да, есть.",
+              "vi": "Cậu có xe đạp không? — Có."
+            },
+            {
+              "ru": "У неё есть сестра́.",
+              "vi": "Cô ấy có chị gái."
+            },
+            {
+              "ru": "У Ма́ши есть соба́ка.",
+              "vi": "Masha có một con chó."
+            },
+            {
+              "ru": "У нас есть интерне́т.",
+              "vi": "Chỗ chúng tôi có internet."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «Tôi có xe đạp» — «tôi» là chủ ngữ. Tiếng Nga «У меня́ есть велосипе́д» — nghĩa đen «Ở tôi có xe đạp», chủ ngữ là велосипе́д.",
+        "Đừng dịch «tôi có» bằng một động từ: trong giao tiếp hằng ngày, người Nga nói у меня́ есть."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "«Không có …»: нет + cách 2",
+      "id": "a1-11.g.net-gen",
+      "summary": "Phủ định của есть là нет, và vật không có đứng ở cách 2 (sinh cách): У меня́ нет бра́та. В ко́мнате нет холоди́льника.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đuôi cách 2 số ít",
+          "head": ["Loại", "Cách 1", "Cách 2"],
+          "rows": [
+            ["giống đực phụ âm", "брат, шкаф", "бра́та, шка́фа"],
+            ["giống đực -й, -ь", "музе́й, слова́рь", "музе́я, словаря́"],
+            ["giống trung -о, -е", "письмо́, мо́ре", "письма́, мо́ря"],
+            ["giống cái -а", "сестра́, ви́за", "сестры́, ви́зы"],
+            ["giống cái -я, -ь", "семья́, крова́ть", "семьи́, крова́ти"],
+            ["giống cái -ка, -га", "ру́чка, кни́га", "ру́чки, кни́ги"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Quy tắc 7 chữ",
+          "text": "Sau к, г, х, ж, ш, ч, щ không viết ы, mà viết и: ру́чки, кни́ги."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Quá khứ: не́ было",
+          "text": "Quá khứ của «không có» luôn là не́ было (dạng trung): Вчера́ у меня́ не́ было вре́мени."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "у + danh từ cũng dùng cách 2",
+          "text": "у Ма́ши, у бра́та, у сестры́: У бра́та есть маши́на."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ thêm «không»: «Tôi không có tủ lạnh». Tiếng Nga đổi cả cấu trúc lẫn đuôi: есть холоди́льник → нет холоди́льника."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "г đọc thành [v] trong его́, него́, сего́дня",
+    "id": "a1-11.pr.g-as-v",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong đuôi -ого, -его (và các từ его́, него́, сего́дня), chữ г đọc là [v]: его́ [jɪˈvo], него́ [nʲɪˈvo], сего́дня [sʲɪˈvodʲnʲə]."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết và đọc",
+        "head": ["Viết", "Đọc"],
+        "rows": [
+          ["его́", "[jɪˈvo]"],
+          ["у него́", "[ʊ nʲɪˈvo]"],
+          ["сего́дня", "[sʲɪˈvodʲnʲə]"],
+          ["моего́", "[məjɪˈvo]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đọc theo chữ là sai",
+        "text": "Đọc «nhe-gô» là lỗi rất dễ nhận ra. Nhớ: г giữa hai nguyên âm trong đuôi -ого/-его → [v]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "у меня́ — у тебя́ — у него́ — у неё",
+        "vi": "tôi có — bạn có — anh ấy có — cô ấy có"
+      },
+      {
+        "ru": "У него́ есть брат.",
+        "vi": "Anh ấy có anh trai."
+      },
+      {
+        "ru": "Сего́дня у меня́ нет вре́мени.",
+        "vi": "Hôm nay tôi không có thời gian."
+      },
+      {
+        "ru": "Я о́чень ра́да!",
+        "vi": "Tôi (nữ) rất vui!"
+      }
+    ],
+    "exercises": ["a1-11.p10", "a1-11.p11", "a1-11.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-11.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "па́спорт",
+          "right": "hộ chiếu"
+        },
+        {
+          "left": "крова́ть",
+          "right": "cái giường"
+        },
+        {
+          "left": "шкаф",
+          "right": "tủ"
+        },
+        {
+          "left": "холоди́льник",
+          "right": "tủ lạnh"
+        },
+        {
+          "left": "сосе́дка",
+          "right": "bạn cùng phòng (nữ)"
+        },
+        {
+          "left": "зо́нтик",
+          "right": "cái ô"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p02",
+      "type": "match",
+      "instruction": "Nối đại từ với dạng «у …».",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "я",
+          "right": "у меня́"
+        },
+        {
+          "left": "ты",
+          "right": "у тебя́"
+        },
+        {
+          "left": "он",
+          "right": "у него́"
+        },
+        {
+          "left": "она́",
+          "right": "у неё"
+        },
+        {
+          "left": "мы",
+          "right": "у нас"
+        },
+        {
+          "left": "они́",
+          "right": "у них"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.u-menya-est",
+      "difficulty": 1,
+      "prompt": "… есть сестра́?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "У тебя́",
+          "correct": true,
+          "explain": "Sở hữu: у + cách 2."
+        },
+        {
+          "text": "Ты",
+          "correct": false,
+          "explain": "Không nói «Ты есть сестра́» để hỏi «bạn có chị gái không»."
+        },
+        {
+          "text": "У ты",
+          "correct": false,
+          "explain": "Sau у dùng cách 2: тебя́."
+        },
+        {
+          "text": "Тебя́",
+          "correct": false,
+          "explain": "Thiếu giới từ у."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.u-menya-est",
+      "difficulty": 2,
+      "prompt": "У … есть маши́на.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "него́",
+          "correct": true,
+          "explain": "Sau giới từ: него́."
+        },
+        {
+          "text": "его́",
+          "correct": false,
+          "explain": "Sau giới từ phải thêm н: него́."
+        },
+        {
+          "text": "он",
+          "correct": false,
+          "explain": "Sau у dùng cách 2."
+        },
+        {
+          "text": "ему́",
+          "correct": false,
+          "explain": "ему́ là cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.net-gen",
+      "difficulty": 1,
+      "prompt": "В ко́мнате нет …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "холоди́льника",
+          "correct": true,
+          "explain": "Sau нет dùng cách 2: + а."
+        },
+        {
+          "text": "холоди́льник",
+          "correct": false,
+          "explain": "Đây là cách 1."
+        },
+        {
+          "text": "холоди́льнику",
+          "correct": false,
+          "explain": "Đây là cách 3."
+        },
+        {
+          "text": "холоди́льнике",
+          "correct": false,
+          "explain": "Đây là cách 6."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p06",
+      "type": "inflect",
+      "instruction": "Viết dạng cách 2.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.net-gen",
+      "difficulty": 2,
+      "text": "У меня́ нет [[0]], но есть брат.",
+      "translation": "Tôi không có chị gái, nhưng có anh trai.",
+      "gaps": [
+        {
+          "base": "сестра́",
+          "form": "cách 2",
+          "answers": ["сестры́"],
+          "traps": [
+            {
+              "answer": "сестра́",
+              "explain": "Sau нет dùng cách 2: -а → -ы."
+            },
+            {
+              "answer": "сестри́",
+              "explain": "Sau р viết ы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p07",
+      "type": "inflect",
+      "instruction": "Viết dạng cách 2.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.net-gen",
+      "difficulty": 2,
+      "text": "У неё нет [[0]] и нет [[1]].",
+      "translation": "Cô ấy không có hộ chiếu và không có thị thực.",
+      "gaps": [
+        {
+          "base": "па́спорт",
+          "form": "cách 2",
+          "answers": ["па́спорта"],
+          "traps": [
+            {
+              "answer": "па́спорт",
+              "explain": "Sau нет dùng cách 2."
+            }
+          ]
+        },
+        {
+          "base": "ви́за",
+          "form": "cách 2",
+          "answers": ["ви́зы"],
+          "traps": [
+            {
+              "answer": "ви́за",
+              "explain": "-а → -ы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p08",
+      "type": "inflect",
+      "instruction": "Viết dạng cách 2.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.net-gen",
+      "difficulty": 3,
+      "text": "Здесь нет [[0]] и нет [[1]].",
+      "translation": "Ở đây không có cái bút và không có cái giường.",
+      "gaps": [
+        {
+          "base": "ру́чка",
+          "form": "cách 2",
+          "answers": ["ру́чки"],
+          "traps": [
+            {
+              "answer": "ру́чкы",
+              "explain": "Sau к viết и (quy tắc 7 chữ)."
+            }
+          ]
+        },
+        {
+          "base": "крова́ть",
+          "form": "cách 2",
+          "answers": ["крова́ти"],
+          "traps": [
+            {
+              "answer": "крова́тя",
+              "explain": "Giống cái -ь → -и."
+            },
+            {
+              "answer": "крова́ть",
+              "explain": "Phải đổi đuôi sau нет."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.net-gen",
+      "difficulty": 3,
+      "text": "Вчера́ у меня́ [[0]] вре́мени.",
+      "translation": "Hôm qua tôi không có thời gian.",
+      "gaps": [
+        {
+          "answers": ["не́ было"],
+          "options": ["не́ было", "не был", "нет"],
+          "traps": [
+            {
+              "answer": "не был",
+              "explain": "Quá khứ của «không có» luôn là не́ было."
+            },
+            {
+              "answer": "нет",
+              "explain": "нет là thì hiện tại."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "него́"
+      },
+      "prompt": "Chữ г trong từ bạn nghe đọc thế nào?",
+      "options": [
+        {
+          "text": "[v]",
+          "correct": true,
+          "explain": "Trong него́, его́, г đọc [v]."
+        },
+        {
+          "text": "[g]",
+          "correct": false,
+          "explain": "Ở đây không đọc [g]."
+        },
+        {
+          "text": "[x]",
+          "correct": false,
+          "explain": "Không đọc [x]."
+        },
+        {
+          "text": "Không đọc",
+          "correct": false,
+          "explain": "г vẫn được đọc, nhưng thành [v]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["у неё", "у него́"],
+      "play": 1,
+      "explainPair": "у неё (cô ấy có) kết thúc bằng [jo]; у него́ (anh ấy có) kết thúc bằng [vo].",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "холоди́льник nhấn ở -ди́-.",
+      "words": ["сосе́дка", "холоди́льник", "крова́ть", "свобо́дный", "то́лько", "кошелёк"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi có anh trai.",
+      "answers": ["У меня́ есть брат."],
+      "traps": [
+        {
+          "answer": "Я есть брат.",
+          "explain": "«Tôi có» = У меня́ есть."
+        },
+        {
+          "answer": "У я есть брат.",
+          "explain": "Sau у dùng меня́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cô ấy không có xe đạp.",
+      "answers": ["У неё нет велосипе́да."],
+      "traps": [
+        {
+          "answer": "У неё нет велосипе́д.",
+          "explain": "Sau нет dùng cách 2: велосипе́да."
+        },
+        {
+          "answer": "У её нет велосипе́да.",
+          "explain": "Sau giới từ: неё."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi (nữ) rất vui!",
+      "answers": ["Я о́чень ра́да!"],
+      "traps": [
+        {
+          "answer": "Я о́чень рад!",
+          "explain": "Người nói là nữ → ра́да."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau нет dùng cách 2.",
+      "sentence": "У меня́ нет компью́тер.",
+      "errorIndex": 3,
+      "corrections": ["компью́тера"],
+      "translation": "Tôi không có máy tính.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau giới từ: него́.",
+      "sentence": "У его́ есть соба́ка.",
+      "errorIndex": 1,
+      "corrections": ["него́"],
+      "translation": "Anh ấy có một con chó.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Ма́ша là nữ → ра́да.",
+      "sentence": "Ма́ша говори́т: «Я о́чень рад».",
+      "errorIndex": 4,
+      "corrections": ["ра́да"],
+      "translation": "Masha nói: «Mình rất vui».",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "У вас есть па́спорт?",
+      "alternatives": [],
+      "translation": "Anh/chị có hộ chiếu không?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "В ко́мнате нет холоди́льника.",
+      "alternatives": ["Холоди́льника в ко́мнате нет.", "Холоди́льника нет в ко́мнате."],
+      "translation": "Trong phòng không có tủ lạnh.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "У О́льги больша́я семья́. У неё есть муж, сын и дочь. У них есть кварти́ра в це́нтре, но у них нет маши́ны. У сы́на есть велосипе́д.",
+      "translation": "Olga có một gia đình đông người. Chị có chồng, con trai và con gái. Họ có một căn hộ ở trung tâm, nhưng không có ô tô. Con trai họ có xe đạp.",
+      "statements": [
+        {
+          "text": "Gia đình Olga có ô tô.",
+          "answer": "false",
+          "explain": "у них нет маши́ны."
+        },
+        {
+          "text": "Con trai Olga có xe đạp.",
+          "answer": "true",
+          "explain": "У сы́на есть велосипе́д."
+        },
+        {
+          "text": "Căn hộ của họ rất lớn.",
+          "answer": "ni",
+          "explain": "Văn bản không nói căn hộ lớn hay nhỏ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "У тебя́ есть зо́нтик?",
+        "Нет. А что?",
+        "Сего́дня дождь.",
+        "Пло́хо! У меня́ нет зо́нтика."
+      ],
+      "translation": [
+        "Cậu có ô không?",
+        "Không. Sao thế?",
+        "Hôm nay trời mưa.",
+        "Tệ thật! Mình không có ô."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-11.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-11.g.u-menya-est",
+      "difficulty": 3,
+      "prompt": "Phòng tôi nhỏ.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "У меня́ ма́ленькая ко́мната.",
+          "correct": true,
+          "explain": "Nói về tính chất → bỏ есть."
+        },
+        {
+          "text": "У меня́ есть ма́ленькая ко́мната.",
+          "correct": false,
+          "explain": "Có есть thì nghĩa là «Tôi có một căn phòng nhỏ» (nhấn vào việc có)."
+        },
+        {
+          "text": "Я ма́ленькая ко́мната.",
+          "correct": false,
+          "explain": "Câu này nghĩa là «Tôi là căn phòng nhỏ»."
+        },
+        {
+          "text": "У меня́ нет ма́ленькая ко́мната.",
+          "correct": false,
+          "explain": "Câu phủ định này sai cả nghĩa lẫn cách."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: phòng của Ira",
+    "intro": "Ira kể về căn phòng ký túc xá.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. Я живу́ в общежи́тии. У меня́ ма́ленькая ко́мната. В ко́мнате есть крова́ть, стол и шкаф, но холоди́льника нет. У меня́ есть велосипе́д, но маши́ны нет. А у мое́й сосе́дки Минь есть компью́тер.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Mình sống ở ký túc xá. Phòng mình nhỏ. Trong phòng có giường, bàn và tủ, nhưng không có tủ lạnh. Mình có xe đạp nhưng không có ô tô. Còn bạn cùng phòng của mình là Minh có máy tính.",
+    "exercises": [
+      {
+        "id": "a1-11.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Я живу́ в общежи́тии. У меня́ ма́ленькая ко́мната. В ко́мнате есть крова́ть, стол и шкаф, но холоди́льника нет. У меня́ есть велосипе́д, но маши́ны нет. А у мое́й сосе́дки Минь есть компью́тер."
+        },
+        "prompt": "Trong phòng Ira không có gì?",
+        "options": [
+          {
+            "text": "Tủ lạnh",
+            "correct": true,
+            "explain": "холоди́льника нет."
+          },
+          {
+            "text": "Giường",
+            "correct": false,
+            "explain": "Có крова́ть."
+          },
+          {
+            "text": "Bàn",
+            "correct": false,
+            "explain": "Có стол."
+          },
+          {
+            "text": "Tủ",
+            "correct": false,
+            "explain": "Có шкаф."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Я живу́ в общежи́тии. У меня́ ма́ленькая ко́мната. В ко́мнате есть крова́ть, стол и шкаф, но холоди́льника нет. У меня́ есть велосипе́д, но маши́ны нет. А у мое́й сосе́дки Минь есть компью́тер."
+        },
+        "prompt": "Ai có máy tính?",
+        "options": [
+          {
+            "text": "Minh, bạn cùng phòng",
+            "correct": true,
+            "explain": "у мое́й сосе́дки Минь есть компью́тер."
+          },
+          {
+            "text": "Ira",
+            "correct": false,
+            "explain": "Ira có xe đạp."
+          },
+          {
+            "text": "Không ai",
+            "correct": false,
+            "explain": "Minh có máy tính."
+          },
+          {
+            "text": "Anh trai Ira",
+            "correct": false,
+            "explain": "Bài nghe không nhắc anh trai."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "нет + cách 2: маши́ны.",
+        "audio": {
+          "ru": "У меня́ нет маши́ны."
+        },
+        "answers": ["У меня́ нет маши́ны."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: tôi có gì, không có gì",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý г [v] trong него́.",
+    "lines": [
+      {
+        "ru": "У меня́ есть брат и сестра́.",
+        "vi": "Tôi có anh trai và chị gái."
+      },
+      {
+        "ru": "У меня́ нет маши́ны, но есть велосипе́д.",
+        "vi": "Tôi không có ô tô, nhưng có xe đạp."
+      },
+      {
+        "ru": "У тебя́ есть зо́нтик?",
+        "vi": "Cậu có ô không?"
+      },
+      {
+        "ru": "У него́ нет вре́мени.",
+        "vi": "Anh ấy không có thời gian."
+      },
+      {
+        "ru": "Я о́чень ра́да!",
+        "vi": "Tôi (nữ) rất vui!"
+      }
+    ],
+    "tasks": [
+      "Mô tả phòng của bạn: trong phòng có gì, không có gì (4–5 câu).",
+      "Hỏi bạn học 3 câu «У тебя́ есть …?» và trả lời «Да, есть» hoặc «Нет, … нет».",
+      "Ghi âm «у него́ — у неё — сего́дня», nghe lại: г có đọc thành [v] không?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: phòng của tôi",
+    "exercises": [
+      {
+        "id": "a1-11.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu: bạn sống ở đâu, phòng thế nào, trong phòng có gì và không có gì, bạn có những đồ vật gì.",
+        "sample": "Я живу́ в общежи́тии. У меня́ ма́ленькая ко́мната. В ко́мнате есть крова́ть, стол и шкаф. Холоди́льника нет. У меня́ есть компью́тер, но нет велосипе́да. У меня́ есть сосе́дка.",
+        "sampleTranslation": "Tôi sống ở ký túc xá. Phòng tôi nhỏ. Trong phòng có giường, bàn và tủ. Không có tủ lạnh. Tôi có máy tính nhưng không có xe đạp. Tôi có một bạn cùng phòng.",
+        "criteria": [
+          "у + cách 2 + есть để nói «có».",
+          "нет + cách 2 để nói «không có».",
+          "у него́, у неё, у них (có н).",
+          "Quy tắc 7 chữ: ру́чки, кни́ги."
+        ],
+        "minWords": 22,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Hôm qua tôi không có thời gian.",
+        "answers": ["Вчера́ у меня́ не́ было вре́мени.", "У меня́ вчера́ не́ было вре́мени."],
+        "traps": [
+          {
+            "answer": "Вчера́ у меня́ нет вре́мени.",
+            "explain": "Quá khứ: не́ было."
+          },
+          {
+            "answer": "Вчера́ у меня́ не́ было вре́мя.",
+            "explain": "Sau не́ было dùng cách 2: вре́мени."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: ký túc xá ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ký túc xá sinh viên (общежи́тие) ở Nga thường có phòng 2–3 người, bếp và phòng tắm dùng chung cho cả tầng hoặc cho hai phòng cạnh nhau."
+      },
+      {
+        "kind": "p",
+        "text": "Khi nhận phòng, sinh viên nước ngoài cần hộ chiếu, thị thực, ảnh thẻ và giấy tờ của trường. Người quản lý ký túc xá thường là một cô hoặc bác lớn tuổi, rất nghiêm nhưng hay giúp đỡ sinh viên mới."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Gọi người quản lý thế nào?",
+        "text": "Hãy gọi bằng tên và phụ danh (А́нна Никола́евна) và dùng вы. Không gọi «cô ơi» theo kiểu tiếng Việt."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Có", "Không có"],
+      "rows": [
+        ["tôi", "У меня́ есть брат.", "У меня́ нет бра́та."],
+        ["cô ấy", "У неё есть сестра́.", "У неё нет сестры́."],
+        ["anh ấy", "У него́ есть крова́ть.", "У него́ нет крова́ти."],
+        ["quá khứ", "У нас был биле́т.", "У нас не́ было биле́та."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-11.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "У … есть кошелёк?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "вас",
+            "correct": true,
+            "explain": "вы → у вас."
+          },
+          {
+            "text": "вы",
+            "correct": false,
+            "explain": "Sau у dùng cách 2."
+          },
+          {
+            "text": "вам",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "ва́ми",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "У меня́ нет …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "бра́та",
+            "correct": true,
+            "explain": "нет + cách 2."
+          },
+          {
+            "text": "брат",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "бра́ту",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "бра́те",
+            "correct": false,
+            "explain": "Cách 6."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t03",
+        "type": "inflect",
+        "instruction": "Viết dạng cách 2.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Здесь нет [[0]].",
+        "translation": "Ở đây không có thư viện.",
+        "gaps": [
+          {
+            "base": "библиоте́ка",
+            "form": "cách 2",
+            "answers": ["библиоте́ки"],
+            "traps": [
+              {
+                "answer": "библиоте́кы",
+                "explain": "Sau к viết и."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t04",
+        "type": "inflect",
+        "instruction": "Viết dạng cách 2.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "У сестры́ нет [[0]].",
+        "translation": "Chị tôi không có thị thực.",
+        "gaps": [
+          {
+            "base": "ви́за",
+            "form": "cách 2",
+            "answers": ["ви́зы"],
+            "traps": [
+              {
+                "answer": "ви́за",
+                "explain": "Phải đổi đuôi sau нет."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "У [[0]] есть маши́на.",
+        "translation": "Họ có ô tô.",
+        "gaps": [
+          {
+            "answers": ["них"],
+            "options": ["них", "их", "они́"],
+            "traps": [
+              {
+                "answer": "их",
+                "explain": "Sau giới từ: них."
+              },
+              {
+                "answer": "они́",
+                "explain": "Sau у dùng cách 2."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "сосе́д",
+            "right": "bạn cùng phòng (nam)"
+          },
+          {
+            "left": "кошелёк",
+            "right": "cái ví"
+          },
+          {
+            "left": "то́лько",
+            "right": "chỉ"
+          },
+          {
+            "left": "свобо́дный",
+            "right": "trống, rảnh"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "У неё нет зо́нтика."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Cô ấy không có ô.",
+            "correct": true,
+            "explain": "у неё = cô ấy; нет зо́нтика = không có ô."
+          },
+          {
+            "text": "Anh ấy không có ô.",
+            "correct": false,
+            "explain": "«Anh ấy» là у него́."
+          },
+          {
+            "text": "Cô ấy có ô.",
+            "correct": false,
+            "explain": "нет = không có."
+          },
+          {
+            "text": "Tôi không có ô.",
+            "correct": false,
+            "explain": "«Tôi» là у меня́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bạn có vé không?",
+        "answers": ["У тебя́ есть биле́т?", "У вас есть биле́т?"],
+        "traps": [
+          {
+            "answer": "Ты есть биле́т?",
+            "explain": "«Có» = у + cách 2 + есть."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["него́", "па́спорт", "сосе́д"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-11.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "нет + cách 2: шка́фа.",
+        "sentence": "В ко́мнате нет шкаф.",
+        "errorIndex": 3,
+        "corrections": ["шка́фа"],
+        "translation": "Trong phòng không có tủ.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

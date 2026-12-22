@@ -19,6 +19,7 @@ export function collectTokens() {
   for (const l of c.lexicons) visit(l.data);
   for (const r of c.references) visit(r.data);
   for (const pf of c.placements) visit(pf.data);
+  for (const e of c.exams) visit(e.data);
   if (c.demo) visit(c.demo.data);
   for (const L of c.levels) visit({ exam: L.exam, canDo: L.canDo });
   const entries = dictionaryItems(c).map(({ entry }) => ({

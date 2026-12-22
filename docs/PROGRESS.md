@@ -1,6 +1,113 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2, #3, #4 đã gộp; PR giọng nữ Silero đang chờ duyệt; PR 2b đang làm (A1-02, A1-03 xong trên nhánh riêng)
+## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b đã mở, chờ duyệt
+
+### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
+
+- [x] **A1-02 «Кто э́то? Что э́то?»** — giống của danh từ (он/она́/оно́), số nhiều cách 1 (-ы/-и, -а/-я, quy tắc
+      7 chữ), đại từ sở hữu мой/твой/наш/ваш/его́/её/их và чей; trọng âm di động ở số nhiều (пи́сьма, словари́,
+      учителя́). 22 từ (мой, оно́, они́, письмо́ chuyển từ `content/lexicon/a1.json`), 21 bài luyện tập, 3 bài nghe,
+      10 câu kiểm tra; 91 đoạn audio mới (sinh lại bằng Silero sau khi gộp #5).
+- [x] **Sửa lỗi hiển thị dấu trọng âm (ảnh hưởng mọi trang, cả A0)**: Manrope không có dấu tổ hợp U+0301 và không
+      có điểm neo dấu trên nguyên âm Kirin (kiểm tra bằng fontTools, kể cả bản đầy đủ trên google/fonts), nên «моя́»
+      bị vẽ dấu lệch. Cách sửa tạm bằng Noto Sans trên nhánh này đã được thay bằng PR font #4: chữ Kirin trong
+      nội dung dùng Montserrat 400–600 (DECISIONS mục 30).
+- [x] Bảng 4–5 cột vừa khổ 375px (thu đệm ngang của ô bảng ở màn hình ≤ 480px).
+- [x] `build_lemmas.py`: chấp nhận biến thể chuẩn khác có trong bảng dạng của pymorphy3 (учителя́ / учители).
+- [x] **A1-03 «Моя́ семья́»** — gia đình; tính từ hoà hợp ở cách 1 (-ый/-о́й/-ий, quy tắc 7 chữ), како́й,
+      э́тот/э́та/э́то/э́ти, «Э́то но́вая кни́га» ↔ «Э́та кни́га но́вая»; phát âm: đuôi tính từ không nhấn bị giảm.
+      24 từ (9 từ chuyển từ lexicon), 20 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 85 đoạn audio mới.
+- [x] Bảng 5 cột trên điện thoại: chữ nhỏ một bậc, đệm hẹp; bóng mờ ở mép khi bảng vẫn phải cuộn ngang.
+- [x] **Chất lượng phát âm** (yêu cầu bổ sung, áp dụng cho mọi giai đoạn sau):
+  - văn bản TTS thiếu trọng âm hoặc ё là lỗi trong `validate:content` và bị `build:audio` từ chối;
+  - trang ẩn `#/admin/audio`: nghe theo Unit (thường và chậm), đánh dấu lỗi (sai trọng âm / sai âm / ngữ điệu
+    lạ / khác) kèm ghi chú, xuất JSON để commit vào `content/audio/issues/`;
+  - bản thu người thật `public/audio/human/<tên file>.mp3` được ưu tiên hơn giọng máy, có trong gói offline của
+    cấp; bắt buộc ghi người thu và giấy đồng ý trong `content/audio/human.json`; `npm run audio:list -- a1-02`
+    xuất danh sách cần thu; `docs/RECORDING-GUIDE.md`;
+  - nút «Nghe chậm» 0,75× cho mỗi câu hội thoại (giữ cao độ); trò Nghe và gõ dùng chung tốc độ này;
+  - QUESTIONS mục 11: cần người bản ngữ nghe duyệt audio A0–A1.
+- [x] **A1-04 «Где вы живёте?»** — cách 6 số ít sau в/на (-е, -и, -ии; danh từ không biến đổi; nguyên âm rơi
+      ры́нок → на ры́нке; во Вьетна́ме; в саду́), chọn в hay на (на рабо́те/по́чте/заво́де/ры́нке), жить/рабо́тать/
+      учи́ться ở thì hiện tại; phát âm: giới từ đọc liền, в → [f] trước phụ âm vô thanh. Hội thoại hai người nói nữ
+      (Ма́ша — xenia, Минь — kseniya), bài nghe do А́нна kể. 19 từ (7 từ chuyển từ lexicon), 26 bài luyện tập,
+      3 bài nghe, 10 câu kiểm tra; 76 đoạn audio mới.
+- [x] **A1-05 «Что ты де́лаешь?»** — chia động từ nhóm 1 ở thì hiện tại (-ю/-ешь/-ет/-ем/-ете/-ют; đuôi nhấn -ёшь;
+      писа́ть: пишу́, пи́шешь), у́тром/днём/ве́чером, всегда́/ча́сто/иногда́; phát âm: đuôi động từ không nhấn,
+      phân biệt чита́ет/чита́ют. Hội thoại Ма́ша (xenia) và Минь (kseniya); bài nghe do И́ра kể. 21 từ (8 từ chuyển từ
+      lexicon), 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 92 đoạn audio mới.
+- [x] Ngoại lệ phát âm коне́чно → [ʂn] trong `content/audio/overrides.json`; `build:audio -- --redo <chuỗi>` sinh lại
+      các đoạn chứa chuỗi đó.
+- [x] **A1-06 «Вы говори́те по-ру́сски?»** — chia động từ nhóm 2 (-ю/-ишь/-ит/-им/-ите/-ят; ви́жу; учу́, у́чат;
+      trọng âm chuyển смотрю́ — смо́тришь), «говорю́ по-ру́сски» ↔ «зна́ю ру́сский язы́к», учи́ть ↔ учи́ться; phát âm:
+      о không nhấn khi trọng âm chuyển. Hội thoại Светла́на Ива́новна (xenia) và Минь (kseniya); bài nghe do И́ра kể.
+      18 từ (6 từ chuyển từ lexicon), 23 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 62 đoạn audio mới.
+- [x] Tiêu đề Unit có từ gạch nối (по-ру́сски) không còn bị ngắt dòng sau «по-» (`src/lib/nobr.tsx`, lớp `.nobr`; từ bấm
+      tra được trong RuText cũng vậy).
+- [x] **A1-07 «В магази́не»** — cách 4 số ít (-у/-ю; giống đực chỉ vật và giống trung giữ nguyên; giống đực chỉ người
+      -а/-я: бра́та; па́пу), хоте́ть (+ cách 4 / + nguyên mẫu), hỏi giá сто́ит/сто́ят, рубль/рубля́/рубле́й; phát âm: hai
+      mức giảm nguyên âm (молоко́ [məlɐˈko]). Hội thoại người bán hàng nữ (xenia) và Минь (kseniya). 19 từ (2 từ
+      chuyển từ lexicon), 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 72 đoạn audio mới.
+- [x] **A1-08 «Кото́рый час?»** — hỏi và nói giờ (час/часа́/часо́в, мину́та/мину́ты/мину́т; в + giờ), ngày trong tuần
+      (в + cách 4: в сре́ду, во вто́рник), số đếm 11–1000; phát âm: -дцать [t͡sː], phân biệt двена́дцать/два́дцать.
+      Hội thoại Ма́ша (xenia) và Минь (kseniya); bài nghe do И́ра kể. 22 từ (3 từ chuyển từ lexicon), 16 số đếm phụ
+      thêm vào `content/lexicon/a1.json` cho bảng tra, 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 91 đoạn audio mới.
+- [x] **A1-09 «В кафе́»** — есть/пить (bất quy tắc), các bữa ăn (за́втракать/обе́дать/у́жинать, на за́втрак), gọi món
+      «Мне, пожа́луйста, …» + cách 4, «Счёт, пожа́луйста!»; phát âm: ь phân cách (пью, пьёт), ест ↔ есть. Hội thoại ba
+      người nói nữ: cô phục vụ (baya), Ма́ша (xenia), Минь (kseniya). 21 từ, 23 bài luyện tập, 3 bài nghe, 10 câu
+      kiểm tra; 73 đoạn audio mới.
+- [x] **A1-10 «Где вы бы́ли?»** — thì quá khứ -л/-ла/-ло/-ли theo giống chủ ngữ (я был — nam, я была́ — nữ; вы бы́ли),
+      был/была́/бы́ли + nơi chốn, «Бы́ло интере́сно», trọng âm не́ был / не была́; вчера́, ле́том, зимо́й…; phát âm: л cứng,
+      был ↔ бил. Hội thoại Ма́ша (xenia) và Минь (kseniya) dùng dạng nữ; ngữ pháp dạy đủ dạng nam và nữ. 19 từ (6 từ
+      chuyển từ lexicon), 24 bài luyện tập, 3 bài nghe, 10 câu kiểm tra; 74 đoạn audio mới.
+- [x] `validate:content` và kiểm tra văn bản TTS chấp nhận từ không dấu ngay sau не́ (не́ было, не́ были) — trọng âm
+      dời sang не́ theo chuẩn chính âm; có unit test.
+- [x] **A1-11 «У меня́ есть…»** — у + đại từ cách 2 (у меня́, у него́, у неё…), есть / нет + cách 2 số ít, quy tắc 7 chữ,
+      не́ было ở quá khứ; phát âm г [v] trong его́/него́/сего́дня. Hội thoại: nhận phòng ký túc xá, А́нна Никола́евна (xenia)
+      và Минь (kseniya), Минь nói «Я о́чень ра́да». 17 từ, 23 bài luyện, 77 đoạn audio mới.
+- [x] **A1-12 «В го́роде»** — Где? (в/на + cách 6) và Куда́? (в/на + cách 4, домо́й); идти́/ходи́ть, е́хать/е́здить;
+      phương tiện на + cách 6, пешко́м; chỉ đường пря́мо/сле́ва/спра́ва; phát âm в → [f]. Hội thoại: Ма́ша (xenia) và Минь (kseniya)
+      ở bến xe. 20 từ, 24 bài luyện, 74 đoạn audio mới.
+- [x] **A1-13 «О чём э́та кни́га?»** — о/об/обо + cách 6 (о бра́те, об исто́рии, о Росси́и, о жи́зни, о любви́);
+      đại từ обо мне́, о нём, о ней…; О ком? О чём?; động từ đi với о. Hội thoại ở thư viện: И́ра (xenia) và Минь (kseniya,
+      «я ещё не чита́ла»). Văn hoá: Pushkin và Ngày tiếng Nga. 15 từ, 23 bài luyện, 59 đoạn audio mới.
+- [x] Giao diện: dấu câu dính liền (. , ) » « () được gói cùng từ tiếng Nga trong khối không ngắt dòng (`src/lib/glue.ts`,
+      có unit test), để dấu chấm hay ngoặc không rơi một mình xuống dòng dưới trên điện thoại.
+- [x] **A1-14 «Что ты лю́бишь де́лать?»** — люби́ть + nguyên thể / + cách 4, chèn л (люблю́, гото́влю), -ова-/-ева- → -у-
+      (рису́ю, танцу́ю), петь bất quy tắc; игра́ть в + cách 4 (thể thao) và на + cách 6 (nhạc cụ); phát âm л cứng / л mềm
+      (у́гол — у́голь). Hội thoại: Ма́ша (xenia) và Минь (kseniya, «я ча́сто игра́ла»). 14 từ, 23 bài luyện, 64 đoạn audio mới.
+- [x] **Thi thử Элементарный** (`#/exam/a1`, nối từ cuối danh sách A1 ở trang Lộ trình). Hạ tầng mới: schema
+      `examFileSchema` (5 phần cố định theo ТРКИ), nạp/validate/audio/review cho `content/exam/<cấp>.json`, `public/data/<cấp>/exam.json`
+      được cache theo cấp. Đề tự soạn: 30 câu từ vựng – ngữ pháp, 4 bài đọc (10 câu), 13 câu nghe (giọng kseniya, xenia, baya),
+      2 bài viết tự chấm, 4 nhiệm vụ nói có ghi âm và tiêu chí tự chấm. Ngưỡng đạt 66% mỗi phần (xem QUESTIONS mục 12),
+      giữ điểm cao nhất trong meta `exam:a1`. Logic `src/lib/exam.ts` có unit test; e2e `tests/e2e/exam.spec.ts`.
+- [x] Kiểm tra lại người nói: mọi hội thoại A1 (01–14) và bài nghe đều do nhân vật nữ nói, giọng kseniya / xenia /
+      baya, dùng dạng giống cái đúng (была́, ра́да, чита́ла, игра́ла); nhân vật nam chỉ được nhắc tới. Sửa: người kể bài nghe
+      A1-04 nói «Я учи́тельница» (trước là учи́тель); thêm từ учи́тельница vào A1-02.
+- [x] Rà soát toàn bộ nội dung A1 (trọng âm, chính tả, ngữ pháp, bản dịch). Sửa: A1-03 bài nghe «Моя́ семья́ не больша́я»
+      → «ма́ленькая» (viết rời không chuẩn; câu hỏi và giải thích sửa theo); A1-05 «Мы гуля́ем в па́рке?» → «Гуля́ем в
+      па́рке?» (lời rủ tự nhiên hơn); A1-08 «Хо́чешь смотре́ть?» → «Хо́чешь?»; A1-09 dịch «Còn hai chị uống gì ạ?» (người
+      phục vụ hỏi cả hai); A1-10 dịch «подру́га» thành «bạn (nữ)», tránh hiểu thành «bạn gái». Audio các câu sửa đã sinh lại.
+- [x] Tài liệu: bảng Unit A0–A1 và thi thử trong `docs/CURRICULUM.md`, phần còn thiếu so với khung A1.
+
+### Kiểm tra cuối PR 2b (2026-12-17)
+
+- `npm run check` sạch (ESLint, Prettier, `tsc`, `validate:content --strict` 0 lỗi 0 cảnh báo, 196 unit test).
+- `npm run build` không lỗi; JS lần tải đầu **82,2 KB gzip** / 200 KB.
+- E2E Playwright toàn bộ (375px và 1280px): **124/124 qua**, gồm chặn request ra ngoài origin, axe-core, offline,
+  smoke cho 20 Unit, thi thử.
+- Lighthouse điện thoại (11 trang, gồm `#/exam/a1`): hiệu năng 91–98, ba mục còn lại đều 100.
+- Audio MP3 32 kbps mono (Silero, giọng nữ): **A0 2,3 MB** (387 file), **A1 10,9 MB** (1 285 file), **A2 0,07 MB**
+  (21 file), **chung 0,23 MB** (31 file); tổng 13,5 MB. File theo dõi trong git khoảng 20 MB, `.git` khoảng 34 MB — rất xa
+  ngưỡng 500 MB.
+- Từ điển: 131 mục A0, 354 mục A1. 1 638 đơn vị nội dung đang `reviewed: false` chờ duyệt.
+
+### Bước tiếp theo
+
+1. Chủ dự án duyệt PR 2b; bật GitHub Pages và Yandex (xem `docs/DEPLOY.md`), trả lời `docs/QUESTIONS.md` (mục 1 giấy
+   phép Silero, mục 12 ngưỡng đạt).
+2. Bổ sung A1 cho đủ khung (sức khoẻ, thời tiết, du lịch, cách 3 cơ bản; tăng từ vựng về gần ~780).
+3. Giai đoạn 3: A2 và B1.
 
 ### Giọng nữ Silero, chuẩn phát âm văn học (PR riêng, 2026-12-17)
 
@@ -18,6 +125,7 @@
   - Các nhân vật nam vẫn được nhắc tới trong câu, ngữ pháp vẫn dạy đủ dạng nam và nữ (DECISIONS mục 33,
     CONTENT-GUIDE).
   - Đã sinh lại 38 đoạn audio liên quan.
+- [x] Đã gộp (#5) và gộp main vào nhánh 2b; hội thoại A1-02, A1-03 cũng đổi người nói sang nữ.
 - Câu hỏi (QUESTIONS mục 1): xác nhận giấy phép với Silero.
 
 ### Đổi font tiêu đề sang Montserrat (PR riêng, 2026-12-17)

@@ -1,0 +1,1608 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-13",
+  "level": "a1",
+  "order": 13,
+  "titleRu": "О чём э́та кни́га?",
+  "titleVi": "Cuốn sách này nói về gì? · о + cách 6",
+  "minutes": 55,
+  "topics": ["sách", "văn học", "sở thích đọc", "cách 6"],
+  "goals": [
+    "Nói về ai, về cái gì: о + cách 6 (о бра́те, о Москве́, о Росси́и).",
+    "Dùng đúng о / об / обо.",
+    "Dùng đại từ sau о: обо мне́, о нём, о ней, о них; hỏi О ком? О чём?",
+    "Kể về cuốn sách, bộ phim mình thích.",
+    "Đọc о nhẹ và liền với từ sau."
+  ],
+  "vocab": [
+    {
+      "id": "rasskazyvat",
+      "ru": "расска́зывать",
+      "ipa": "rɐˈskazɨvətʲ",
+      "vi": ["kể, kể lại"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "расска́зываю",
+        "pres2sg": "расска́зываешь",
+        "pres3pl": "расска́зывают"
+      },
+      "note": "расска́зывать о + cách 6: kể về ai, cái gì.",
+      "examples": [
+        {
+          "ru": "Ма́ма расска́зывает о Росси́и.",
+          "vi": "Mẹ kể về nước Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "slyshat",
+      "ru": "слы́шать",
+      "ipa": "ˈslɨʂətʲ",
+      "vi": ["nghe thấy; nghe nói"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "слы́шу",
+        "pres2sg": "слы́шишь",
+        "pres3pl": "слы́шат",
+        "pastM": "слы́шал",
+        "pastF": "слы́шала",
+        "pastPl": "слы́шали"
+      },
+      "note": "Động từ nhóm 2. слы́шать о … = nghe nói về …. Khác слу́шать (lắng nghe).",
+      "examples": [
+        {
+          "ru": "Ты слы́шала о нём?",
+          "vi": "Cậu (nữ) đã nghe nói về anh ấy chưa?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mechtat",
+      "ru": "мечта́ть",
+      "ipa": "mʲɪt͡ɕˈtatʲ",
+      "vi": ["mơ ước"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "мечта́ю",
+        "pres2sg": "мечта́ешь",
+        "pres3pl": "мечта́ют"
+      },
+      "note": "мечта́ть о + cách 6.",
+      "examples": [
+        {
+          "ru": "Я мечта́ю о Москве́.",
+          "vi": "Tôi mơ được đến Moskva."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "istoriya",
+      "ru": "исто́рия",
+      "ipa": "ɪˈstorʲɪjə",
+      "vi": ["lịch sử; câu chuyện"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "исто́рии",
+        "nomPl": "исто́рии"
+      },
+      "note": "Cách 6: об исто́рии (-ия → -ии; trước nguyên âm о → об).",
+      "examples": [
+        {
+          "ru": "Я чита́ю об исто́рии Москвы́.",
+          "vi": "Tôi đọc về lịch sử Moskva."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhizn",
+      "ru": "жизнь",
+      "ipa": "ʐɨzʲnʲ",
+      "vi": ["cuộc sống, cuộc đời"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "жи́зни",
+        "nomPl": "жи́зни"
+      },
+      "note": "Giống cái -ь: о жи́зни.",
+      "examples": [
+        {
+          "ru": "Э́то кни́га о жи́зни.",
+          "vi": "Đây là cuốn sách về cuộc sống."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lyubov",
+      "ru": "любо́вь",
+      "ipa": "lʲʊˈbofʲ",
+      "vi": ["tình yêu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "любви́"
+      },
+      "note": "Bất quy tắc: о mất đi khi biến đổi — о любви́.",
+      "examples": [
+        {
+          "ru": "Э́то ска́зка о любви́.",
+          "vi": "Đây là truyện cổ tích về tình yêu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skazka",
+      "ru": "ска́зка",
+      "ipa": "ˈskaskə",
+      "vi": ["truyện cổ tích"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ска́зки",
+        "nomPl": "ска́зки"
+      },
+      "note": "з trước к đọc [s]: [ˈskaskə].",
+      "examples": [
+        {
+          "ru": "Ба́бушка расска́зывает ска́зку.",
+          "vi": "Bà kể chuyện cổ tích."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poet",
+      "ru": "поэ́т",
+      "ipa": "pɐˈɛt",
+      "vi": ["nhà thơ"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "поэ́та",
+        "nomPl": "поэ́ты"
+      },
+      "examples": [
+        {
+          "ru": "Пу́шкин — ру́сский поэ́т.",
+          "vi": "Pushkin là nhà thơ Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pisatel",
+      "ru": "писа́тель",
+      "ipa": "pʲɪˈsatʲɪlʲ",
+      "vi": ["nhà văn"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "писа́теля",
+        "nomPl": "писа́тели"
+      },
+      "examples": [
+        {
+          "ru": "Мы говори́м о писа́теле.",
+          "vi": "Chúng tôi nói về nhà văn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pushkin",
+      "ru": "Пу́шкин",
+      "ipa": "ˈpuʂkʲɪn",
+      "vi": ["Pushkin (nhà thơ Nga, 1799–1837)"],
+      "pos": "name",
+      "forms": {
+        "genSg": "Пу́шкина"
+      },
+      "note": "Cách 6: о Пу́шкине.",
+      "examples": [
+        {
+          "ru": "Ты чита́ла Пу́шкина?",
+          "vi": "Cậu (nữ) đã đọc Pushkin chưa?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lyubimyj",
+      "ru": "люби́мый",
+      "ipa": "lʲʊˈbʲimɨj",
+      "vi": ["yêu thích, yêu quý"],
+      "pos": "adj",
+      "forms": {
+        "fem": "люби́мая",
+        "neut": "люби́мое",
+        "plural": "люби́мые"
+      },
+      "examples": [
+        {
+          "ru": "Э́то мой люби́мый фильм.",
+          "vi": "Đây là bộ phim tôi thích nhất."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "statya",
+      "ru": "статья́",
+      "ipa": "stɐˈtʲja",
+      "vi": ["bài báo"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "статьи́",
+        "nomPl": "статьи́"
+      },
+      "note": "Cách 6: о статье́, в статье́.",
+      "examples": [
+        {
+          "ru": "Я пишу́ статью́ о Вьетна́ме.",
+          "vi": "Tôi viết bài báo về Việt Nam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mnogo",
+      "ru": "мно́го",
+      "ipa": "ˈmnogə",
+      "vi": ["nhiều"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Он мно́го чита́ет.",
+          "vi": "Anh ấy đọc nhiều."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "eshchjo",
+      "ru": "ещё",
+      "ipa": "jɪˈɕːo",
+      "vi": ["còn, nữa", "vẫn còn"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я ещё не чита́ла э́ту кни́гу.",
+          "vi": "Tôi (nữ) chưa đọc cuốn sách này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "ещё не … = chưa …."
+    },
+    {
+      "id": "ljubit",
+      "ru": "люби́ть",
+      "ipa": "lʲʊˈbʲitʲ",
+      "vi": ["yêu, thích"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "люблю́",
+        "pres2sg": "лю́бишь",
+        "pres3pl": "лю́бят"
+      },
+      "examples": [
+        {
+          "ru": "Я люблю́ расска́зывать о до́ме.",
+          "vi": "Tôi thích kể về quê nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "note": "Chia nhóm 2, chèn л ở ngôi я: люблю́, лю́бишь, лю́бят. люби́ть + động từ nguyên thể hoặc + cách 4."
+    }
+  ],
+  "dialogue": {
+    "title": "Ở thư viện",
+    "situation": "Ira và Minh gặp nhau ở thư viện trường. Mỗi người đang đọc một cuốn sách.",
+    "speakers": [
+      {
+        "id": "ira",
+        "name": "И́ра",
+        "role": "bạn cùng phòng người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "ira",
+        "ru": "Минь, что ты чита́ешь?",
+        "vi": "Minh, cậu đang đọc gì thế?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Кни́гу об исто́рии Москвы́. Она́ о́чень интере́сная. А ты?",
+        "vi": "Sách về lịch sử Moskva. Hay lắm. Còn cậu?"
+      },
+      {
+        "speaker": "ira",
+        "ru": "А я чита́ю Пу́шкина. Ты слы́шала о нём?",
+        "vi": "Mình đọc Pushkin. Cậu đã nghe nói về ông ấy chưa?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, мы говори́ли о нём на уро́ке. Но я ещё не чита́ла его́ ска́зки.",
+        "vi": "Rồi, bọn mình có nói về ông ấy trên lớp. Nhưng mình chưa đọc truyện cổ tích của ông ấy."
+      },
+      {
+        "speaker": "ira",
+        "ru": "Пу́шкин — мой люби́мый поэ́т.",
+        "vi": "Pushkin là nhà thơ mình thích nhất."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А о чём его́ ска́зки?",
+        "vi": "Thế truyện của ông ấy kể về gì?"
+      },
+      {
+        "speaker": "ira",
+        "ru": "О жи́зни и о любви́.",
+        "vi": "Về cuộc sống và về tình yêu."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Как интере́сно! Я то́же хочу́ их чита́ть.",
+        "vi": "Thú vị quá! Mình cũng muốn đọc."
+      },
+      {
+        "speaker": "ira",
+        "ru": "А я мечта́ю о Вьетна́ме. Ты мно́го зна́ешь о нём?",
+        "vi": "Còn mình thì mơ được đến Việt Nam. Cậu biết nhiều về Việt Nam không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Коне́чно! Я о́чень люблю́ расска́зывать о до́ме.",
+        "vi": "Tất nhiên rồi! Mình rất thích kể về quê nhà."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "о + cách 6: nói về ai, về cái gì",
+      "id": "a1-13.g.o-prep",
+      "summary": "Để nói «về …», dùng giới từ о + cách 6 (giới cách): говори́ть о бра́те, чита́ть о Москве́. Đuôi giống như sau в/на ở câu hỏi Где?",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đuôi cách 6 số ít",
+          "head": ["Cách 1", "о + cách 6", "Quy tắc"],
+          "rows": [
+            ["брат, фильм", "о бра́те, о фи́льме", "phụ âm → +е"],
+            ["ма́ма, Москва́", "о ма́ме, о Москве́", "-а → -е"],
+            ["письмо́", "о письме́", "-о → -е"],
+            ["Росси́я, исто́рия", "о Росси́и, об исто́рии", "-ия → -ии"],
+            ["жизнь", "о жи́зни", "giống cái -ь → -и"],
+            ["любо́вь", "о любви́", "bất quy tắc"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "о, об, обо",
+          "text": "Trước nguyên âm а, о, у, э, и dùng об: об исто́рии, об э́том, об Ива́не. Với мне dùng обо: обо мне́."
+        },
+        {
+          "kind": "table",
+          "caption": "Động từ hay đi với о",
+          "head": ["Động từ", "Ví dụ"],
+          "rows": [
+            ["говори́ть о", "Мы говори́м о фи́льме."],
+            ["ду́мать о", "Я ду́маю о ма́ме."],
+            ["расска́зывать о", "Она́ расска́зывает о Вьетна́ме."],
+            ["чита́ть, писа́ть о", "Я пишу́ о семье́."],
+            ["мечта́ть о", "Он мечта́ет о Москве́."],
+            ["слы́шать о", "Ты слы́шала о нём?"]
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ thêm «về»: «nói về anh trai». Tiếng Nga thêm о và đổi đuôi: брат → о бра́те.",
+        "Đừng dùng cách 1 sau о: «о брат» là sai."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "О ком? О чём? Đại từ sau о",
+      "id": "a1-13.g.o-pron",
+      "summary": "Hỏi về người: О ком? Hỏi về vật, sự việc: О чём? Đại từ nhân xưng sau о có dạng riêng: обо мне́, о тебе́, о нём, о ней…",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đại từ ở cách 6",
+          "head": ["Cách 1", "о + cách 6"],
+          "rows": [
+            ["я", "обо мне́"],
+            ["ты", "о тебе́"],
+            ["он, оно́", "о нём"],
+            ["она́", "о ней"],
+            ["мы", "о нас"],
+            ["вы", "о вас"],
+            ["они́", "о них"],
+            ["кто?", "о ком?"],
+            ["что?", "о чём?"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "о нём cũng dùng cho đồ vật",
+          "text": "фильм, письмо́ (giống đực, giống trung) → о нём; кни́га (giống cái) → о ней; ска́зки (số nhiều) → о них."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "О чём ты ду́маешь? — О рабо́те.",
+              "vi": "Cậu đang nghĩ gì thế? — Về công việc."
+            },
+            {
+              "ru": "О ком вы говори́те? — О Пу́шкине.",
+              "vi": "Các bạn đang nói về ai? — Về Pushkin."
+            },
+            {
+              "ru": "Ма́ма ча́сто ду́мает обо мне́.",
+              "vi": "Mẹ hay nghĩ về tôi."
+            },
+            {
+              "ru": "Э́то хоро́шая кни́га. Я мно́го слы́шала о ней.",
+              "vi": "Đây là cuốn sách hay. Tôi (nữ) đã nghe nhiều về nó."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «nó» dùng cho mọi đồ vật. Tiếng Nga chọn đại từ theo giống của danh từ: кни́га → о ней, фильм → о нём."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Giới từ о đọc nhẹ, liền với từ sau",
+    "id": "a1-13.pr.o-weak",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "о không có trọng âm, nên đọc nhẹ thành [ɐ] hoặc [ə] và dính vào từ sau như một từ: о Москве́ [ɐmɐskˈvʲe], о ма́ме [ɐˈmamʲɪ]."
+      },
+      {
+        "kind": "p",
+        "text": "Trong нём, ё luôn được nhấn: о нём [ɐˈnʲom]. Còn о ней đọc [ɐˈnʲej]."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết và đọc",
+        "head": ["Viết", "Đọc"],
+        "rows": [
+          ["о ма́ме", "[ɐˈmamʲɪ]"],
+          ["о Москве́", "[ɐmɐskˈvʲe]"],
+          ["об исто́рии", "[ɐbɪˈstorʲɪɪ]"],
+          ["обо мне́", "[ɐbɐˈmnʲe]"],
+          ["о нём", "[ɐˈnʲom]"],
+          ["о ней", "[ɐˈnʲej]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc rõ từng chữ «ô»",
+        "text": "Người Việt hay đọc о như «ô» tách riêng. Hãy đọc lướt, gần như «ơ», rồi đi thẳng vào từ sau."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "о ма́ме — о бра́те — о Москве́",
+        "vi": "về mẹ — về anh trai — về Moskva"
+      },
+      {
+        "ru": "обо мне́ — о тебе́ — о нём — о ней",
+        "vi": "về tôi — về bạn — về anh ấy — về cô ấy"
+      },
+      {
+        "ru": "О чём ты ду́маешь?",
+        "vi": "Cậu đang nghĩ gì thế?"
+      },
+      {
+        "ru": "Я люблю́ расска́зывать о до́ме.",
+        "vi": "Tôi thích kể về quê nhà."
+      }
+    ],
+    "exercises": ["a1-13.p10", "a1-13.p11", "a1-13.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-13.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "расска́зывать",
+          "right": "kể"
+        },
+        {
+          "left": "мечта́ть",
+          "right": "mơ ước"
+        },
+        {
+          "left": "жизнь",
+          "right": "cuộc sống"
+        },
+        {
+          "left": "любо́вь",
+          "right": "tình yêu"
+        },
+        {
+          "left": "ска́зка",
+          "right": "truyện cổ tích"
+        },
+        {
+          "left": "писа́тель",
+          "right": "nhà văn"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p02",
+      "type": "match",
+      "instruction": "Nối đại từ với dạng sau о.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "я",
+          "right": "обо мне́"
+        },
+        {
+          "left": "ты",
+          "right": "о тебе́"
+        },
+        {
+          "left": "он",
+          "right": "о нём"
+        },
+        {
+          "left": "она́",
+          "right": "о ней"
+        },
+        {
+          "left": "мы",
+          "right": "о нас"
+        },
+        {
+          "left": "они́",
+          "right": "о них"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-prep",
+      "difficulty": 1,
+      "prompt": "Мы говори́м о …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "фи́льме",
+          "correct": true,
+          "explain": "о + cách 6: фильм → о фи́льме."
+        },
+        {
+          "text": "фильм",
+          "correct": false,
+          "explain": "Sau о không dùng cách 1."
+        },
+        {
+          "text": "фи́льма",
+          "correct": false,
+          "explain": "фи́льма là cách 2."
+        },
+        {
+          "text": "фи́льму",
+          "correct": false,
+          "explain": "фи́льму là cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p04",
+      "type": "mcq",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-prep",
+      "difficulty": 2,
+      "prompt": "Я чита́ю … исто́рии Росси́и.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "об",
+          "correct": true,
+          "explain": "Trước nguyên âm и dùng об."
+        },
+        {
+          "text": "о",
+          "correct": false,
+          "explain": "Trước nguyên âm phải dùng об."
+        },
+        {
+          "text": "обо",
+          "correct": false,
+          "explain": "обо chỉ dùng với мне (và vài từ khác)."
+        },
+        {
+          "text": "в",
+          "correct": false,
+          "explain": "Câu nói về chủ đề → о/об."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p05",
+      "type": "inflect",
+      "instruction": "Viết dạng cách 6.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-prep",
+      "difficulty": 2,
+      "text": "Она́ ча́сто ду́мает о [[0]] и о [[1]].",
+      "translation": "Cô ấy hay nghĩ về mẹ và về Moskva.",
+      "gaps": [
+        {
+          "base": "ма́ма",
+          "form": "cách 6",
+          "answers": ["ма́ме"],
+          "traps": [
+            {
+              "answer": "ма́мы",
+              "explain": "ма́мы là cách 2."
+            },
+            {
+              "answer": "ма́ма",
+              "explain": "Sau о dùng cách 6."
+            }
+          ]
+        },
+        {
+          "base": "Москва́",
+          "form": "cách 6",
+          "answers": ["Москве́"],
+          "traps": [
+            {
+              "answer": "Москву́",
+              "explain": "Москву́ là cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p06",
+      "type": "inflect",
+      "instruction": "Viết dạng cách 6.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-prep",
+      "difficulty": 3,
+      "text": "Э́то кни́га о [[0]] и о [[1]].",
+      "translation": "Đây là cuốn sách về nước Nga và về cuộc sống.",
+      "gaps": [
+        {
+          "base": "Росси́я",
+          "form": "cách 6",
+          "answers": ["Росси́и"],
+          "traps": [
+            {
+              "answer": "Росси́е",
+              "explain": "-ия → -ии."
+            }
+          ]
+        },
+        {
+          "base": "жизнь",
+          "form": "cách 6",
+          "answers": ["жи́зни"],
+          "traps": [
+            {
+              "answer": "жи́зне",
+              "explain": "Giống cái -ь → -и."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-pron",
+      "difficulty": 1,
+      "text": "— Ты зна́ешь Ива́на? — Да, я мно́го слы́шала о [[0]].",
+      "translation": "— Cậu biết Ivan không? — Có, mình đã nghe nhiều về anh ấy.",
+      "gaps": [
+        {
+          "answers": ["нём"],
+          "options": ["нём", "ней", "них", "его́"],
+          "traps": [
+            {
+              "answer": "ней",
+              "explain": "Ива́н là nam → о нём."
+            },
+            {
+              "answer": "его́",
+              "explain": "Sau о dùng нём."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-pron",
+      "difficulty": 2,
+      "text": "Э́то моя́ люби́мая кни́га. Я ча́сто ду́маю о [[0]].",
+      "translation": "Đây là cuốn sách tôi thích nhất. Tôi hay nghĩ về nó.",
+      "gaps": [
+        {
+          "answers": ["ней"],
+          "options": ["ней", "нём", "них"],
+          "traps": [
+            {
+              "answer": "нём",
+              "explain": "кни́га giống cái → о ней."
+            },
+            {
+              "answer": "них",
+              "explain": "кни́га số ít."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p09",
+      "type": "mcq",
+      "instruction": "Chọn từ để hỏi đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-pron",
+      "difficulty": 1,
+      "prompt": "… вы говори́те? — О Пу́шкине.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "О ком",
+          "correct": true,
+          "explain": "Пу́шкин là người → О ком?"
+        },
+        {
+          "text": "О чём",
+          "correct": false,
+          "explain": "О чём hỏi về vật, sự việc."
+        },
+        {
+          "text": "Кто",
+          "correct": false,
+          "explain": "Cần giới từ о và cách 6."
+        },
+        {
+          "text": "Где",
+          "correct": false,
+          "explain": "Где hỏi vị trí."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "о Москве́"
+      },
+      "prompt": "Giới từ о trong cụm bạn nghe đọc thế nào?",
+      "options": [
+        {
+          "text": "Nhẹ, gần như «ơ», dính vào từ sau",
+          "correct": true,
+          "explain": "о không có trọng âm nên đọc [ɐ]."
+        },
+        {
+          "text": "Rõ «ô», tách riêng",
+          "correct": false,
+          "explain": "о không có trọng âm, không đọc rõ «ô»."
+        },
+        {
+          "text": "Như «u»",
+          "correct": false,
+          "explain": "Không đọc thành «u»."
+        },
+        {
+          "text": "Không đọc",
+          "correct": false,
+          "explain": "о vẫn được đọc, nhưng rất nhẹ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["о нём", "о ней"],
+      "play": 0,
+      "explainPair": "о нём [ɐˈnʲom] kết thúc bằng [om]; о ней [ɐˈnʲej] kết thúc bằng [ej].",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "расска́зывать nhấn ở -ска́-.",
+      "words": ["расска́зывать", "исто́рия", "писа́тель", "люби́мый", "любо́вь", "статья́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Chúng tôi đang nói về phim.",
+      "answers": ["Мы говори́м о фи́льме."],
+      "traps": [
+        {
+          "answer": "Мы говори́м о фильм.",
+          "explain": "Sau о dùng cách 6: о фи́льме."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cậu đang nghĩ gì thế?",
+      "answers": ["О чём ты ду́маешь?", "Ты о чём ду́маешь?"],
+      "traps": [
+        {
+          "answer": "Что ты ду́маешь?",
+          "explain": "ду́мать о + cách 6 → О чём …?"
+        },
+        {
+          "answer": "О что ты ду́маешь?",
+          "explain": "что ở cách 6 là чём."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Tôi (nữ) đã nghe nói nhiều về cô ấy.",
+      "answers": ["Я мно́го слы́шала о ней.", "Я слы́шала о ней мно́го."],
+      "traps": [
+        {
+          "answer": "Я мно́го слы́шал о ней.",
+          "explain": "Người nói nữ → слы́шала."
+        },
+        {
+          "answer": "Я мно́го слы́шала о её.",
+          "explain": "Sau о dùng ней."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Với мне dùng обо: обо мне́.",
+      "sentence": "Ма́ма ду́мает о мне.",
+      "errorIndex": 2,
+      "corrections": ["обо"],
+      "translation": "Mẹ nghĩ về tôi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Trước nguyên âm dùng об.",
+      "sentence": "Я чита́ю о исто́рии.",
+      "errorIndex": 2,
+      "corrections": ["об"],
+      "translation": "Tôi đọc về lịch sử.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau о dùng cách 6: о сестре́.",
+      "sentence": "Мы говори́м о сестра́.",
+      "errorIndex": 3,
+      "corrections": ["сестре́"],
+      "translation": "Chúng tôi nói về chị gái.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "О чём э́та кни́га?",
+      "alternatives": [],
+      "translation": "Cuốn sách này nói về gì?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Ба́бушка расска́зывает о жи́зни.",
+      "alternatives": ["О жи́зни расска́зывает ба́бушка."],
+      "translation": "Bà kể về cuộc đời.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Меня́ зову́т О́льга. Я пишу́ статьи́ о Вьетна́ме. Я мно́го расска́зываю о его́ исто́рии и о жи́зни в Хано́е. Мой муж — писа́тель. Он пи́шет ска́зки. Мы ча́сто говори́м о рабо́те.",
+      "translation": "Tôi tên là Olga. Tôi viết các bài báo về Việt Nam. Tôi kể nhiều về lịch sử Việt Nam và về cuộc sống ở Hà Nội. Chồng tôi là nhà văn. Anh ấy viết truyện cổ tích. Chúng tôi hay nói chuyện về công việc.",
+      "statements": [
+        {
+          "text": "Olga viết về Việt Nam.",
+          "answer": "true",
+          "explain": "Я пишу́ статьи́ о Вьетна́ме."
+        },
+        {
+          "text": "Chồng Olga viết bài báo.",
+          "answer": "false",
+          "explain": "Anh ấy viết truyện cổ tích (ска́зки)."
+        },
+        {
+          "text": "Olga sống ở Hà Nội.",
+          "answer": "ni",
+          "explain": "Văn bản chỉ nói Olga viết về cuộc sống ở Hà Nội."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": ["Что ты чита́ешь?", "Кни́гу о Пу́шкине.", "А о чём она́?", "О его́ жи́зни."],
+      "translation": [
+        "Cậu đang đọc gì thế?",
+        "Sách về Pushkin.",
+        "Thế nó kể về gì?",
+        "Về cuộc đời ông ấy."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-13.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-13.g.o-prep",
+      "difficulty": 3,
+      "prompt": "Cậu đã nghe về bộ phim này chưa?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ты слы́шала об э́том фи́льме?",
+          "correct": true,
+          "explain": "слы́шать о + cách 6; trước э dùng об."
+        },
+        {
+          "text": "Ты слу́шала об э́том фи́льме?",
+          "correct": false,
+          "explain": "слу́шать = lắng nghe; «nghe nói» là слы́шать."
+        },
+        {
+          "text": "Ты слы́шала о э́том фи́льм?",
+          "correct": false,
+          "explain": "Cần об và cách 6."
+        },
+        {
+          "text": "Ты слы́шала э́тот фильм о?",
+          "correct": false,
+          "explain": "Giới từ о đứng trước danh từ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Anna đọc gì?",
+    "intro": "Anna kể về sở thích đọc sách.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т А́нна. Я о́чень люблю́ чита́ть. Сейча́с я чита́ю кни́гу о Пу́шкине: о его́ жи́зни и о его́ ска́зках. А мой брат лю́бит фи́льмы. Он ча́сто расска́зывает о них.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Tôi tên là Anna. Tôi rất thích đọc sách. Bây giờ tôi đang đọc cuốn sách về Pushkin: về cuộc đời ông và về truyện cổ tích của ông. Còn anh trai tôi thích phim. Anh ấy hay kể về phim.",
+    "exercises": [
+      {
+        "id": "a1-13.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. Я о́чень люблю́ чита́ть. Сейча́с я чита́ю кни́гу о Пу́шкине: о его́ жи́зни и о его́ ска́зках. А мой брат лю́бит фи́льмы. Он ча́сто расска́зывает о них."
+        },
+        "prompt": "Cuốn sách Anna đang đọc nói về ai?",
+        "options": [
+          {
+            "text": "Pushkin",
+            "correct": true,
+            "explain": "кни́гу о Пу́шкине."
+          },
+          {
+            "text": "Anh trai Anna",
+            "correct": false,
+            "explain": "Anh trai thích phim."
+          },
+          {
+            "text": "Một nhà văn Việt Nam",
+            "correct": false,
+            "explain": "Bài nghe nói về Pushkin."
+          },
+          {
+            "text": "Một diễn viên",
+            "correct": false,
+            "explain": "Không nhắc diễn viên."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т А́нна. Я о́чень люблю́ чита́ть. Сейча́с я чита́ю кни́гу о Пу́шкине: о его́ жи́зни и о его́ ска́зках. А мой брат лю́бит фи́льмы. Он ча́сто расска́зывает о них."
+        },
+        "prompt": "Anh trai Anna hay kể về gì?",
+        "options": [
+          {
+            "text": "Phim",
+            "correct": true,
+            "explain": "расска́зывает о них — о фи́льмах."
+          },
+          {
+            "text": "Sách",
+            "correct": false,
+            "explain": "Anna mới là người thích sách."
+          },
+          {
+            "text": "Pushkin",
+            "correct": false,
+            "explain": "Đó là cuốn sách của Anna."
+          },
+          {
+            "text": "Công việc",
+            "correct": false,
+            "explain": "Không nhắc công việc."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "что → о чём.",
+        "audio": {
+          "ru": "О чём ты ду́маешь?"
+        },
+        "answers": ["О чём ты ду́маешь?"],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kể về điều bạn thích",
+    "intro": "Nghe mẫu rồi đọc theo, đọc о nhẹ và liền với từ sau. Mẫu dùng dạng nữ; bạn nam đổi слы́шала thành слы́шал.",
+    "lines": [
+      {
+        "ru": "О чём ты ду́маешь?",
+        "vi": "Cậu đang nghĩ gì thế?"
+      },
+      {
+        "ru": "Я ду́маю о ма́ме и о до́ме.",
+        "vi": "Tôi đang nghĩ về mẹ và về nhà."
+      },
+      {
+        "ru": "Я мно́го слы́шала о нём.",
+        "vi": "Tôi (nữ) đã nghe nhiều về anh ấy."
+      },
+      {
+        "ru": "Я люблю́ расска́зывать о Вьетна́ме.",
+        "vi": "Tôi thích kể về Việt Nam."
+      },
+      {
+        "ru": "Я мечта́ю о Москве́.",
+        "vi": "Tôi mơ được đến Moskva."
+      }
+    ],
+    "tasks": [
+      "Kể 4–5 câu về cuốn sách hoặc bộ phim bạn thích: nó nói về ai, về cái gì.",
+      "Hỏi bạn học: «О чём ты мечта́ешь?», «О ком ты ча́сто ду́маешь?» và trả lời.",
+      "Ghi âm «обо мне́ — о тебе́ — о нём — о ней», nghe lại: о có nhẹ và liền với từ sau không?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: cuốn sách tôi thích",
+    "exercises": [
+      {
+        "id": "a1-13.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–6 câu về cuốn sách hoặc bộ phim bạn thích: tên, nó nói về ai, về cái gì, vì sao bạn thích, bạn hay kể về nó với ai.",
+        "sample": "Мой люби́мый фильм — «Ма́ма». Э́то фильм о семье́ и о любви́. Он о́чень интере́сный. Я ча́сто ду́маю о нём. Я люблю́ расска́зывать о нём подру́ге.",
+        "sampleTranslation": "Bộ phim tôi thích nhất là «Mẹ». Đó là bộ phim về gia đình và về tình yêu. Phim rất hay. Tôi hay nghĩ về nó. Tôi thích kể về nó cho bạn gái tôi nghe.",
+        "criteria": [
+          "о + cách 6 (о семье́, о фи́льме).",
+          "об trước nguyên âm, обо мне́.",
+          "Đại từ theo giống: о нём / о ней / о них.",
+          "Dùng các động từ: ду́мать, говори́ть, расска́зывать, мечта́ть о."
+        ],
+        "minWords": 22,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Mẹ hay kể về tôi.",
+        "answers": ["Ма́ма ча́сто расска́зывает обо мне́.", "Ма́ма обо мне́ ча́сто расска́зывает."],
+        "traps": [
+          {
+            "answer": "Ма́ма ча́сто расска́зывает о мне.",
+            "explain": "Với мне dùng обо."
+          },
+          {
+            "answer": "Ма́ма ча́сто расска́зывает о меня́.",
+            "explain": "Sau о dùng мне."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: Pushkin và Ngày tiếng Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Alexander Pushkin (1799–1837) được coi là người đặt nền móng cho tiếng Nga văn học hiện đại. Hầu như người Nga nào cũng thuộc lòng vài câu thơ của ông từ thời đi học."
+      },
+      {
+        "kind": "p",
+        "text": "Ngày sinh của Pushkin, 6 tháng 6, được chọn làm Ngày tiếng Nga. Truyện cổ tích bằng thơ của ông rất hợp để luyện đọc khi bạn lên trình độ cao hơn; các tác phẩm này đã hết bản quyền và sẽ có trong Thư viện đọc của ứng dụng."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Hỏi về sở thích đọc",
+        "text": "Câu «Кто твой люби́мый писа́тель?» (Nhà văn bạn thích nhất là ai?) là cách mở đầu câu chuyện rất tự nhiên với người Nga."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cách 1", "о + cách 6"],
+      "rows": [
+        ["danh từ", "брат, ма́ма, письмо́", "о бра́те, о ма́ме, о письме́"],
+        ["-ия, -ь", "Росси́я, жизнь", "о Росси́и, о жи́зни"],
+        ["đại từ", "я, он, она́", "обо мне́, о нём, о ней"],
+        ["câu hỏi", "кто? что?", "о ком? о чём?"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-13.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я ду́маю о …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "сестре́",
+            "correct": true,
+            "explain": "о + cách 6."
+          },
+          {
+            "text": "сестра́",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "сестру́",
+            "correct": false,
+            "explain": "Cách 4."
+          },
+          {
+            "text": "сестры́",
+            "correct": false,
+            "explain": "Cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Ма́ма ча́сто говори́т …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "обо мне́",
+            "correct": true,
+            "explain": "Với мне dùng обо."
+          },
+          {
+            "text": "о мне",
+            "correct": false,
+            "explain": "Phải là обо мне́."
+          },
+          {
+            "text": "о меня́",
+            "correct": false,
+            "explain": "Sau о dùng мне."
+          },
+          {
+            "text": "о я",
+            "correct": false,
+            "explain": "Sau о không dùng cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t03",
+        "type": "inflect",
+        "instruction": "Viết dạng cách 6.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Мы чита́ем о [[0]].",
+        "translation": "Chúng tôi đọc về nước Nga.",
+        "gaps": [
+          {
+            "base": "Росси́я",
+            "form": "cách 6",
+            "answers": ["Росси́и"],
+            "traps": [
+              {
+                "answer": "Росси́е",
+                "explain": "-ия → -ии."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "Э́то мой брат. Я ча́сто ду́маю о [[0]].",
+        "translation": "Đây là anh trai tôi. Tôi hay nghĩ về anh ấy.",
+        "gaps": [
+          {
+            "answers": ["нём"],
+            "options": ["нём", "ней", "них"],
+            "traps": [
+              {
+                "answer": "ней",
+                "explain": "брат là nam → о нём."
+              },
+              {
+                "answer": "них",
+                "explain": "брат số ít."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t05",
+        "type": "mcq",
+        "instruction": "Chọn từ để hỏi đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "… э́тот фильм? — О любви́.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "О чём",
+            "correct": true,
+            "explain": "Hỏi về sự việc → О чём?"
+          },
+          {
+            "text": "О ком",
+            "correct": false,
+            "explain": "О ком hỏi về người."
+          },
+          {
+            "text": "Что",
+            "correct": false,
+            "explain": "Cần о + cách 6."
+          },
+          {
+            "text": "Где",
+            "correct": false,
+            "explain": "Где hỏi vị trí."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "поэ́т",
+            "right": "nhà thơ"
+          },
+          {
+            "left": "статья́",
+            "right": "bài báo"
+          },
+          {
+            "left": "мно́го",
+            "right": "nhiều"
+          },
+          {
+            "left": "люби́мый",
+            "right": "yêu thích"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Я мно́го слы́шала о ней."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Tôi đã nghe nhiều về cô ấy.",
+            "correct": true,
+            "explain": "слы́шала о ней = đã nghe về cô ấy."
+          },
+          {
+            "text": "Tôi đã nghe nhiều về anh ấy.",
+            "correct": false,
+            "explain": "«Về anh ấy» là о нём."
+          },
+          {
+            "text": "Tôi đã nói nhiều với cô ấy.",
+            "correct": false,
+            "explain": "слы́шать = nghe thấy, nghe nói."
+          },
+          {
+            "text": "Tôi hay nghĩ về cô ấy.",
+            "correct": false,
+            "explain": "«Nghĩ» là ду́мать."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cuốn sách này nói về gì?",
+        "answers": ["О чём э́та кни́га?"],
+        "traps": [
+          {
+            "answer": "Что э́та кни́га?",
+            "explain": "Cần о чём."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["ска́зка", "Пу́шкин", "мечта́ть"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-13.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "о + cách 6: о Москве́.",
+        "sentence": "Он мечта́ет о Москва́.",
+        "errorIndex": 3,
+        "corrections": ["Москве́"],
+        "translation": "Anh ấy mơ được đến Moskva.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
