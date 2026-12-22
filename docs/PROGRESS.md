@@ -22,7 +22,10 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
 - [x] `validate:content` thêm luật: báo lỗi từ trộn chữ Kirin với chữ Latin hoặc tiếng Việt (gõ nhầm bàn phím). Luật tìm
       ra và đã sửa «Хợp» (A1-20) và «гạch» (A1-06); A0-01 «[мамơ]» viết lại thành «ma-mơ». Ký hiệu phiên âm (ə, ʲ) vẫn được
       phép, như «мəлако́» ở A0-05.
-- [ ] A1-21 nhà ở, đồ đạc.
+- [x] **A1-21 «Где что стои́т?»** — phòng, đồ đạc; стои́т / лежи́т / виси́т theo tư thế đồ vật; vị trí в / на + cách 6
+      (на ку́хне, на стене́), đuôi đặc biệt в шкафу́, на полу́; у, напро́тив + cách 2; на … этаже́; phát âm т mềm và т cứng cuối
+      từ (стоя́ть — стоя́т). Hội thoại: Хозя́йка (xenia) dẫn Минь (kseniya) xem phòng thuê. Văn hoá: nhà ở của người Nga.
+      21 từ.
 - [ ] Thi thử Элементарный: thêm câu hỏi về A1-15 trở đi.
 - [ ] Kiểm thử cuối, tài liệu, mở PR 2d.
 
