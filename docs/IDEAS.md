@@ -1,4 +1,4 @@
-# Ý tưởng tính năng (chưa làm)
+# Ý tưởng tính năng
 
 Danh sách do chủ dự án đề xuất ngày 2026-12-22. Mỗi mục ghi: **đã có gì** trong mã hiện tại, **cần làm gì**, **độ
 khó**, **rủi ro** với các ràng buộc ở CLAUDE.md (mục 2: không gọi ra ngoài, không thu dữ liệu; mục 7: không gây áp
@@ -6,6 +6,12 @@ lực), và **đề xuất giai đoạn**.
 
 Thang độ khó: **Dễ** (vài file, không phụ thuộc mới) · **Vừa** (một tính năng trọn vẹn, có thể thêm thư viện nhỏ) ·
 **Khó** (công nghệ chưa chắc chạy được, hoặc khối lượng nội dung lớn).
+
+## Trạng thái
+
+- **Đã làm** (PR tiện ích nhỏ sau PR #8): mục 4, 8, 2, 3. Chi tiết ở `docs/PROGRESS.md` và `docs/DECISIONS.md` mục 35.
+- **Đã duyệt, chưa làm:** mục 7 (chế độ «thi như thật» tuỳ chọn, mặc định tắt), làm cùng thi thử A2.
+- **Chưa làm:** mục 1, 5, 6.
 
 ## Thứ tự đề xuất
 

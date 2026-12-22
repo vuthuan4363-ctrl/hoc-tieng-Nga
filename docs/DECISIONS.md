@@ -117,3 +117,16 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - Nút «Tải cấp … để học offline» ở trang Lộ trình vẫn giữ, chỉ chạy khi người học bấm.
     - Cùng một đoạn audio dùng ở hai cấp được lưu ở cả hai thư mục cấp (hiện 31 file, 106 KB), để gói offline của
       mỗi cấp tự đủ. Giữ nguyên vì phần trùng rất nhỏ.
+35. **Báo cáo tuần, nghe liên tục, nhắc học, chuyển máy nhiều QR** (IDEAS mục 8, 2, 4, 3; chủ dự án duyệt 2026-12-22).
+    - Nhắc học bằng file `.ics` do người dùng tự mở trong ứng dụng Lịch; app không gửi thông báo đẩy (mục 7 CLAUDE.md).
+      Giờ «trôi» (không `TZID`) để lịch theo giờ máy khi đi giữa Việt Nam và Nga; `UID` cố định.
+    - Báo cáo tuần chỉ đọc dữ liệu trên máy, không gửi đi; chia sẻ bằng in/PDF của trình duyệt. Thêm hai trường **tuỳ
+      chọn** `DayActivity.skills` và `UnitProgress.passedAt`: dữ liệu cũ vẫn hợp lệ nên giữ `BACKUP_VERSION = 1`.
+      Kỹ năng suy từ dạng bài tập (`skillOfExercise`); bài viết tự chấm không tính.
+    - Nghe liên tục chỉ phát file audio đóng gói sẵn, không lùi về Web Speech khi chạy nền (giọng trình duyệt không ổn
+      định, và trên vài trình duyệt có thể gọi máy chủ).
+    - Mã chuyển máy `HTN2.` nén thẻ theo cột, làm tròn số thực FSRS tới 0,01 và thời điểm tới phút; file `.json` vẫn
+      giữ nguyên độ chính xác. Mã `HTN1.` vẫn nhập được.
+    - Chuỗi QR 800 ký tự mỗi mã: QR quá dày rất khó quét từ màn hình. Quét trong app bằng `BarcodeDetector`, không có
+      thì jsQR (Apache-2.0, giấy phép ở `public/licenses/jsQR-LICENSE.txt`), tải riêng khi bấm «Quét». Không quét
+      bằng dịch vụ ngoài.
