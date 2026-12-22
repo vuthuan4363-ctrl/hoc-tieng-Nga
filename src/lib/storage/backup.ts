@@ -4,6 +4,7 @@
  */
 import { DEFAULT_SETTINGS, type BackupData } from './types';
 import { emptyPlannerState, type PlannerState } from '../planner/types';
+import { packCards, unpackCards, type PackedCards } from './transfer-pack';
 
 export const BACKUP_FORMAT = 'hoc-tieng-nga-backup';
 /** Phiên bản định dạng sao lưu hiện tại. */
@@ -98,7 +99,12 @@ function parsePlanner(v: unknown): PlannerState {
 
 /* ---------------- Mã chuyển máy ---------------- */
 
-export const TRANSFER_PREFIX = 'HTN1.';
+/** Mã chuyển máy hiện tại: thẻ ôn nén theo cột (transfer-pack.ts). */
+export const TRANSFER_PREFIX = 'HTN2.';
+/** Mã kiểu cũ (JSON nguyên), vẫn nhập được. */
+export const TRANSFER_PREFIX_V1 = 'HTN1.';
+/** Nhận diện mã chuyển máy (mọi phiên bản) trong chuỗi bất kỳ. */
+export const TRANSFER_CODE_RE = /HTN[12]\.[A-Za-z0-9_-]+/;
 
 function toBase64Url(bytes: Uint8Array): string {
   let bin = '';
@@ -122,20 +128,23 @@ async function pipe(bytes: Uint8Array, stream: CompressionStream | Decompression
   return new Uint8Array(await new Response(out).arrayBuffer());
 }
 
-/** Nén file sao lưu thành chuỗi ngắn (deflate-raw + base64url). */
+/** Nén file sao lưu thành chuỗi ngắn: thẻ ôn nén theo cột, rồi deflate-raw + base64url. */
 export async function encodeTransfer(file: BackupFile): Promise<string> {
-  const json = new TextEncoder().encode(JSON.stringify(file));
+  const { cards, ...rest } = file.data;
+  const payload = { ...file, data: rest, cardsPacked: packCards(cards) };
+  const json = new TextEncoder().encode(JSON.stringify(payload));
   const packed = await pipe(json, new CompressionStream('deflate-raw'));
   return TRANSFER_PREFIX + toBase64Url(packed);
 }
 
 export async function decodeTransfer(code: string): Promise<BackupData> {
   const c = code.trim().replace(/\s+/g, '');
-  if (!c.startsWith(TRANSFER_PREFIX)) throw new BackupError('Mã chuyển không hợp lệ.');
+  const prefix = [TRANSFER_PREFIX, TRANSFER_PREFIX_V1].find((x) => c.startsWith(x));
+  if (!prefix) throw new BackupError('Mã chuyển không hợp lệ.');
   let json: string;
   try {
     const bytes = await pipe(
-      fromBase64Url(c.slice(TRANSFER_PREFIX.length)),
+      fromBase64Url(c.slice(prefix.length)),
       new DecompressionStream('deflate-raw'),
     );
     json = new TextDecoder().decode(bytes);
@@ -147,6 +156,13 @@ export async function decodeTransfer(code: string): Promise<BackupData> {
     raw = JSON.parse(json);
   } catch {
     throw new BackupError('Mã chuyển bị hỏng.');
+  }
+  if (prefix === TRANSFER_PREFIX && isObj(raw) && isObj(raw.data)) {
+    try {
+      raw = { ...raw, data: { ...raw.data, cards: unpackCards(raw.cardsPacked as PackedCards) } };
+    } catch {
+      throw new BackupError('Mã chuyển bị hỏng.');
+    }
   }
   return parseBackup(raw);
 }

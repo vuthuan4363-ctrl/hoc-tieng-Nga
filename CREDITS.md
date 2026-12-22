@@ -72,15 +72,16 @@ Bản thu người thật (`public/audio/human/`) được dùng thay cho giọn
 
 ## 5. Thư viện chạy trong ứng dụng (đóng gói vào bản build)
 
-| Gói                                                                           | Phiên bản | Giấy phép     |
-| ----------------------------------------------------------------------------- | --------- | ------------- |
-| preact                                                                        | 10.29.8   | MIT           |
-| idb                                                                           | 8.0.4     | ISC           |
-| ts-fsrs (thuật toán FSRS)                                                     | 5.4.2     | MIT           |
-| qrcode-generator                                                              | 2.0.4     | MIT           |
-| lucide-preact (biểu tượng)                                                    | 1.93.0    | ISC           |
-| workbox-window (qua vite-plugin-pwa)                                          | 7.4.1     | MIT           |
-| Hàm băm cyrb53 (`src/lib/hash.ts`, viết lại theo thuật toán công bố của bryc) | —         | Public domain |
+| Gói                                                                                        | Phiên bản | Giấy phép                                       |
+| ------------------------------------------------------------------------------------------ | --------- | ----------------------------------------------- |
+| preact                                                                                     | 10.29.8   | MIT                                             |
+| idb                                                                                        | 8.0.4     | ISC                                             |
+| ts-fsrs (thuật toán FSRS)                                                                  | 5.4.2     | MIT                                             |
+| qrcode-generator                                                                           | 2.0.4     | MIT                                             |
+| jsQR (giải mã QR khi trình duyệt không có BarcodeDetector; tải riêng khi bấm «Quét mã QR») | 1.4.0     | Apache-2.0 (`public/licenses/jsQR-LICENSE.txt`) |
+| lucide-preact (biểu tượng)                                                                 | 1.93.0    | ISC                                             |
+| workbox-window (qua vite-plugin-pwa)                                                       | 7.4.1     | MIT                                             |
+| Hàm băm cyrb53 (`src/lib/hash.ts`, viết lại theo thuật toán công bố của bryc)              | —         | Public domain                                   |
 
 ## 6. Công cụ phát triển (không đóng gói)
 
