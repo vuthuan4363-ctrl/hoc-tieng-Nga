@@ -1,6 +1,19 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b đã mở, chờ duyệt
+## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b (#6) đã mở, chờ duyệt; đang làm PR 2c (bổ sung A1)
+
+### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, xếp trên nhánh PR 2b)
+
+Kế hoạch: A1-15 sức khoẻ (у меня́ боли́т, мне ну́жно / мо́жно / нельзя́), A1-16 thời tiết, A1-17 du lịch, ga tàu;
+cập nhật thi thử nếu cần; tăng từ vựng A1.
+
+- [x] **A1-15 «Что у вас боли́т?»** — у + cách 2 + боли́т / боля́т, quá khứ боле́ла / боле́л; đại từ cách 3 (мне, тебе́, ему́,
+      ей, нам, вам, им) với ну́жно, на́до, мо́жно, нельзя́; phát âm ж, ш luôn cứng (живо́т [ʐɨ]), жар — шар. Hội thoại ở phòng
+      khám: bác sĩ nữ (xenia) và Минь (kseniya). Văn hoá: phòng khám, số cấp cứu, «Будь здоро́в!». 22 từ (ну́жно chuyển từ
+      lexicon A2), 23 bài luyện, 3 bài nghe, 10 câu kiểm tra; 92 đoạn audio mới.
+- [ ] A1-16 thời tiết.
+- [ ] A1-17 du lịch, ga tàu.
+- [ ] Kiểm thử cuối, tài liệu, PR 2c.
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
 

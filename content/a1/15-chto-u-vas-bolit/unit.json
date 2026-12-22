@@ -1,0 +1,1815 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a1-15",
+  "level": "a1",
+  "order": 15,
+  "titleRu": "Что у вас боли́т?",
+  "titleVi": "Bạn đau ở đâu? · у меня́ боли́т, мне ну́жно / нельзя́",
+  "minutes": 55,
+  "topics": ["sức khoẻ", "cơ thể", "phòng khám", "thuốc"],
+  "goals": [
+    "Nói mình đau ở đâu: у меня́ боли́т / боля́т.",
+    "Kể triệu chứng đơn giản: sốt, ho, cúm.",
+    "Dùng мне ну́жно, мо́жно, нельзя́ với đại từ ở cách 3.",
+    "Hiểu lời khuyên của bác sĩ và viết tin nhắn xin nghỉ học.",
+    "Đọc ж và ш luôn cứng."
+  ],
+  "vocab": [
+    {
+      "id": "bolet",
+      "ru": "боле́ть",
+      "ipa": "bɐˈlʲetʲ",
+      "vi": ["đau (bộ phận cơ thể)", "ốm, bị bệnh"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "note": "Nghĩa «đau» chỉ dùng ngôi 3: боли́т (số ít), боля́т (số nhiều): у меня́ боли́т голова́. Nghĩa «ốm» chia như чита́ть: я боле́ю.",
+      "examples": [
+        {
+          "ru": "У меня́ боли́т голова́.",
+          "vi": "Tôi đau đầu."
+        },
+        {
+          "ru": "У него́ боля́т зу́бы.",
+          "vi": "Anh ấy đau răng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhivot",
+      "ru": "живо́т",
+      "ipa": "ʐɨˈvot",
+      "vi": ["bụng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "живота́",
+        "nomPl": "животы́"
+      },
+      "note": "ж luôn cứng: [ʐɨ], không đọc [ʐi].",
+      "examples": [
+        {
+          "ru": "У меня́ боли́т живо́т.",
+          "vi": "Tôi đau bụng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gorlo",
+      "ru": "го́рло",
+      "ipa": "ˈɡorlə",
+      "vi": ["họng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "го́рла",
+        "nomPl": "го́рла"
+      },
+      "examples": [
+        {
+          "ru": "У тебя́ боли́т го́рло?",
+          "vi": "Cậu đau họng à?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spina",
+      "ru": "спина́",
+      "ipa": "spʲɪˈna",
+      "vi": ["lưng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "спины́",
+        "nomPl": "спи́ны"
+      },
+      "note": "Số nhiều đổi trọng âm: спи́ны.",
+      "examples": [
+        {
+          "ru": "У па́пы боли́т спина́.",
+          "vi": "Bố đau lưng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "noga",
+      "ru": "нога́",
+      "ipa": "nɐˈɡa",
+      "vi": ["chân"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ноги́",
+        "nomPl": "но́ги"
+      },
+      "note": "Số nhiều đổi trọng âm: но́ги.",
+      "examples": [
+        {
+          "ru": "У меня́ боли́т нога́.",
+          "vi": "Tôi đau chân."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ukho",
+      "ru": "у́хо",
+      "ipa": "ˈuxə",
+      "vi": ["tai"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "у́ха",
+        "nomPl": "у́ши"
+      },
+      "note": "Số nhiều bất quy tắc: у́ши.",
+      "examples": [
+        {
+          "ru": "У де́вочки боли́т у́хо.",
+          "vi": "Cô bé đau tai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "temperatura",
+      "ru": "температу́ра",
+      "ipa": "tʲɪmpʲɪrɐˈturə",
+      "vi": ["nhiệt độ; sốt"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "температу́ры",
+        "nomPl": "температу́ры"
+      },
+      "note": "«У меня́ температу́ра» = tôi bị sốt.",
+      "examples": [
+        {
+          "ru": "У меня́ температу́ра.",
+          "vi": "Tôi bị sốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lekarstvo",
+      "ru": "лека́рство",
+      "ipa": "lʲɪˈkarstvə",
+      "vi": ["thuốc"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "лека́рства",
+        "nomPl": "лека́рства"
+      },
+      "examples": [
+        {
+          "ru": "Вот лека́рство.",
+          "vi": "Thuốc đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tabletka",
+      "ru": "табле́тка",
+      "ipa": "tɐˈblʲetkə",
+      "vi": ["viên thuốc"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "табле́тки",
+        "nomPl": "табле́тки"
+      },
+      "examples": [
+        {
+          "ru": "Одна́ табле́тка у́тром.",
+          "vi": "Một viên vào buổi sáng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bolnoj",
+      "ru": "больно́й",
+      "ipa": "bɐlʲˈnoj",
+      "vi": ["ốm, bệnh; người bệnh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "больна́я",
+        "neut": "больно́е",
+        "plural": "больны́е"
+      },
+      "examples": [
+        {
+          "ru": "Мой брат больно́й, он до́ма.",
+          "vi": "Anh trai tôi bị ốm, anh ấy ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zdorovyj",
+      "ru": "здоро́вый",
+      "ipa": "zdɐˈrovɨj",
+      "vi": ["khoẻ mạnh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "здоро́вая",
+        "neut": "здоро́вое",
+        "plural": "здоро́вые"
+      },
+      "examples": [
+        {
+          "ru": "Ба́бушка ста́рая, но здоро́вая.",
+          "vi": "Bà đã già nhưng khoẻ mạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chuvstvovat",
+      "ru": "чу́вствовать",
+      "ipa": "ˈt͡ɕustvəvətʲ",
+      "vi": ["cảm thấy"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "чу́вствую",
+        "pres2sg": "чу́вствуешь",
+        "pres3pl": "чу́вствуют"
+      },
+      "note": "Chữ в đầu tiên không đọc: [ˈt͡ɕustvə-]. чу́вствовать себя́ = cảm thấy (trong người).",
+      "examples": [
+        {
+          "ru": "Как вы себя́ чу́вствуете?",
+          "vi": "Anh/chị thấy trong người thế nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sebya",
+      "ru": "себя́",
+      "ipa": "sʲɪˈbʲa",
+      "vi": ["bản thân, mình"],
+      "pos": "pron",
+      "note": "Không có cách 1. Thường gặp trong чу́вствовать себя́.",
+      "examples": [
+        {
+          "ru": "Я чу́вствую себя́ хорошо́.",
+          "vi": "Tôi thấy khoẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poliklinika",
+      "ru": "поликли́ника",
+      "ipa": "pəlʲɪˈklʲinʲɪkə",
+      "vi": ["phòng khám đa khoa"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "поликли́ники",
+        "nomPl": "поликли́ники"
+      },
+      "examples": [
+        {
+          "ru": "Вчера́ я была́ в поликли́нике.",
+          "vi": "Hôm qua tôi (nữ) đi phòng khám."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nuzhno",
+      "ru": "ну́жно",
+      "ipa": "ˈnuʐnə",
+      "vi": ["cần, phải"],
+      "pos": "pred",
+      "note": "Ai cần → cách 3: мне ну́жно, вам ну́жно.",
+      "examples": [
+        {
+          "ru": "Мне ну́жно рабо́тать.",
+          "vi": "Tôi phải làm việc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nado",
+      "ru": "на́до",
+      "ipa": "ˈnadə",
+      "vi": ["cần, phải (khẩu ngữ)"],
+      "pos": "adv",
+      "note": "Nghĩa như ну́жно, hay dùng khi nói.",
+      "examples": [
+        {
+          "ru": "Тебе́ на́до отдыха́ть.",
+          "vi": "Cậu cần nghỉ ngơi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nelzya",
+      "ru": "нельзя́",
+      "ipa": "nʲɪlʲˈzʲa",
+      "vi": ["không được, cấm"],
+      "pos": "adv",
+      "note": "Ngược với мо́жно: мне мо́жно — мне нельзя́.",
+      "examples": [
+        {
+          "ru": "Здесь нельзя́ кури́ть.",
+          "vi": "Ở đây cấm hút thuốc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gripp",
+      "ru": "грипп",
+      "ipa": "ɡrʲip",
+      "vi": ["cúm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "гри́ппа"
+      },
+      "note": "Hai chữ п đọc như một: [ɡrʲip].",
+      "examples": [
+        {
+          "ru": "У него́ грипп.",
+          "vi": "Anh ấy bị cúm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kashel",
+      "ru": "ка́шель",
+      "ipa": "ˈkaʂɨlʲ",
+      "vi": ["ho (bệnh ho)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ка́шля"
+      },
+      "note": "Mất е khi biến đổi: ка́шель → ка́шля.",
+      "examples": [
+        {
+          "ru": "У меня́ си́льный ка́шель.",
+          "vi": "Tôi ho nhiều."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lezhat",
+      "ru": "лежа́ть",
+      "ipa": "lʲɪˈʐatʲ",
+      "vi": ["nằm"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "лежу́",
+        "pres2sg": "лежи́шь",
+        "pres3pl": "лежа́т"
+      },
+      "note": "Nhóm 2: лежу́, лежи́шь.",
+      "examples": [
+        {
+          "ru": "Вам ну́жно лежа́ть.",
+          "vi": "Anh/chị cần nằm nghỉ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kurit",
+      "ru": "кури́ть",
+      "ipa": "kʊˈrʲitʲ",
+      "vi": ["hút thuốc"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "курю́",
+        "pres2sg": "ку́ришь",
+        "pres3pl": "ку́рят"
+      },
+      "note": "Trọng âm dời: курю́, nhưng ку́ришь.",
+      "examples": [
+        {
+          "ru": "Па́па не ку́рит.",
+          "vi": "Bố không hút thuốc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "silnyj",
+      "ru": "си́льный",
+      "ipa": "ˈsʲilʲnɨj",
+      "vi": ["mạnh; nặng (bệnh)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "си́льная",
+        "neut": "си́льное",
+        "plural": "си́льные"
+      },
+      "examples": [
+        {
+          "ru": "У неё си́льная температу́ра.",
+          "vi": "Cô ấy sốt cao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở phòng khám",
+    "situation": "Minh bị ốm và đến phòng khám của trường. Bác sĩ là một phụ nữ đứng tuổi.",
+    "speakers": [
+      {
+        "id": "doc",
+        "name": "Врач",
+        "role": "bác sĩ (nữ)",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "doc",
+        "ru": "Здра́вствуйте! Как вы себя́ чу́вствуете?",
+        "vi": "Chào em! Em thấy trong người thế nào?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Здра́вствуйте! Пло́хо. У меня́ боли́т го́рло.",
+        "vi": "Em chào bác sĩ! Em thấy mệt ạ. Em đau họng."
+      },
+      {
+        "speaker": "doc",
+        "ru": "А голова́ боли́т?",
+        "vi": "Thế có đau đầu không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, о́чень. И ещё ка́шель.",
+        "vi": "Có ạ, đau lắm. Em còn bị ho nữa."
+      },
+      {
+        "speaker": "doc",
+        "ru": "Температу́ра есть?",
+        "vi": "Em có sốt không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, вчера́ ве́чером была́ три́дцать во́семь.",
+        "vi": "Có ạ, tối qua em sốt ba mươi tám độ."
+      },
+      {
+        "speaker": "doc",
+        "ru": "Э́то грипп. Вам ну́жно лежа́ть и мно́го пить: чай, во́ду, сок.",
+        "vi": "Em bị cúm. Em cần nằm nghỉ và uống nhiều: trà, nước, nước hoa quả."
+      },
+      {
+        "speaker": "minh",
+        "ru": "А лека́рство мо́жно?",
+        "vi": "Thế em có được uống thuốc không ạ?"
+      },
+      {
+        "speaker": "doc",
+        "ru": "Мо́жно. Вот лека́рство: одна́ табле́тка у́тром и одна́ ве́чером.",
+        "vi": "Được. Thuốc đây: một viên buổi sáng và một viên buổi tối."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Мне мо́жно ходи́ть в университе́т?",
+        "vi": "Em có được đi học không ạ?"
+      },
+      {
+        "speaker": "doc",
+        "ru": "Нет, три дня нельзя́. Вам ну́жно отдыха́ть.",
+        "vi": "Không, ba ngày tới thì không được. Em cần nghỉ ngơi."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Хорошо́. Спаси́бо, до свида́ния!",
+        "vi": "Vâng ạ. Em cảm ơn bác sĩ, em chào bác sĩ!"
+      },
+      {
+        "speaker": "doc",
+        "ru": "До свида́ния! Не боле́йте!",
+        "vi": "Chào em! Mau khoẻ nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "У меня́ боли́т…",
+      "id": "a1-15.g.bolit",
+      "summary": "Muốn nói «tôi đau …», người Nga nói «ở tôi … đau»: у меня́ боли́т + bộ phận cơ thể ở cách 1. Một bộ phận → боли́т, nhiều bộ phận → боля́т.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "боли́т hay боля́т?",
+          "head": ["Số ít → боли́т", "Số nhiều → боля́т"],
+          "rows": [
+            ["голова́", "зу́бы"],
+            ["живо́т", "глаза́"],
+            ["го́рло", "но́ги"],
+            ["спина́", "у́ши"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Ai đau? у + cách 2",
+          "head": ["Ai", "Câu"],
+          "rows": [
+            ["я", "У меня́ боли́т голова́."],
+            ["ты", "У тебя́ боли́т го́рло?"],
+            ["он", "У него́ боли́т живо́т."],
+            ["она́", "У неё боля́т зу́бы."],
+            ["ма́ма", "У ма́мы боли́т спина́."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ở quá khứ",
+          "text": "боли́т → боле́л, боле́ла, боле́ло, боле́ли, hợp với bộ phận cơ thể: вчера́ боле́ла голова́, боле́л живо́т, боле́ло го́рло."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Что у вас боли́т?",
+              "vi": "Anh/chị đau ở đâu?"
+            },
+            {
+              "ru": "У меня́ боли́т у́хо.",
+              "vi": "Tôi đau tai."
+            },
+            {
+              "ru": "У ма́льчика боля́т зу́бы.",
+              "vi": "Cậu bé đau răng."
+            },
+            {
+              "ru": "У меня́ температу́ра и ка́шель.",
+              "vi": "Tôi bị sốt và ho."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «tôi đau đầu» — người đau là chủ ngữ. Tiếng Nga: голова́ (cái đầu) là chủ ngữ, động từ hợp với nó: голова́ боли́т, зу́бы боля́т.",
+        "Không nói «Я боли́т голова́». Người đau đứng sau у ở cách 2: у меня́, у неё, у бра́та."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Мне ну́жно, мо́жно, нельзя́",
+      "id": "a1-15.g.nuzhno",
+      "summary": "Ai cần, ai được phép → đại từ ở cách 3 (мне, тебе́, ему́, ей…) + ну́жно / на́до / мо́жно / нельзя́ + động từ nguyên thể.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đại từ ở cách 3",
+          "head": ["Cách 1", "Cách 3", "Ví dụ"],
+          "rows": [
+            ["я", "мне", "Мне ну́жно рабо́тать."],
+            ["ты", "тебе́", "Тебе́ на́до отдыха́ть."],
+            ["он", "ему́", "Ему́ нельзя́ кури́ть."],
+            ["она́", "ей", "Ей мо́жно гуля́ть."],
+            ["мы", "нам", "Нам ну́жно идти́."],
+            ["вы", "вам", "Вам ну́жно лежа́ть."],
+            ["они́", "им", "Им мо́жно отдыха́ть."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Bốn từ",
+          "head": ["Từ", "Nghĩa", "Ví dụ"],
+          "rows": [
+            ["ну́жно", "cần, phải", "Мне ну́жно в апте́ку."],
+            ["на́до", "cần, phải (khẩu ngữ)", "Тебе́ на́до отдыха́ть."],
+            ["мо́жно", "được phép, có thể", "Здесь мо́жно гуля́ть."],
+            ["нельзя́", "không được, cấm", "Здесь нельзя́ кури́ть."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Hỏi xin phép",
+          "text": "Câu hỏi chỉ có «Мо́жно?» kèm ngữ điệu ИК-3 là cách xin phép rất tự nhiên: «Мо́жно?» — «Coi được không?», «Tôi vào được không?»."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Мне ну́жно лека́рство.",
+              "vi": "Tôi cần thuốc."
+            },
+            {
+              "ru": "Вам нельзя́ рабо́тать.",
+              "vi": "Anh/chị không được làm việc."
+            },
+            {
+              "ru": "Ей на́до лежа́ть.",
+              "vi": "Cô ấy cần nằm nghỉ."
+            },
+            {
+              "ru": "Мне мо́жно пить ко́фе?",
+              "vi": "Tôi được uống cà phê không?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «tôi cần», «tôi không được». Tiếng Nga: không có chủ ngữ ở cách 1, người cần đứng ở cách 3: мне ну́жно, không nói «я ну́жно».",
+        "Câu không có động từ cũng được: «Мне ну́жно в апте́ку» = Tôi cần (đi) đến hiệu thuốc."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ж và ш luôn cứng",
+    "id": "a1-15.pr.zh-sh",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "ж và ш trong tiếng Nga luôn cứng, kể cả khi viết и hay е sau chúng. Vì vậy живо́т đọc [ʐɨˈvot], ка́шель đọc [ˈkaʂɨlʲ]."
+      },
+      {
+        "kind": "p",
+        "text": "Khi phát âm, đầu lưỡi cong lên phía sau, môi hơi tròn, gần giống «s», «tr» khi đọc theo giọng miền Nam nhưng lưỡi lùi sâu hơn."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết и, đọc [ы]",
+        "head": ["Viết", "Đọc"],
+        "rows": [
+          ["живо́т", "[ʐɨ]vot"],
+          ["жить", "[ʐɨ]tʲ"],
+          ["маши́на", "ma[ʂɨ]na"],
+          ["ка́шель", "ka[ʂɨ]lʲ"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc «gi», «xi»",
+        "text": "Người Việt hay đọc живо́т như «gi-vốt» và маши́на như «ma-xi-na». Hãy đọc [ʐɨ], [ʂɨ] với lưỡi cong ra sau."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "живо́т — жить",
+        "vi": "bụng — sống"
+      },
+      {
+        "ru": "У меня́ боли́т живо́т.",
+        "vi": "Tôi đau bụng."
+      },
+      {
+        "ru": "У меня́ ка́шель.",
+        "vi": "Tôi bị ho."
+      },
+      {
+        "ru": "жар — шар",
+        "vi": "cơn sốt nóng — quả bóng"
+      }
+    ],
+    "exercises": ["a1-15.p10", "a1-15.p11", "a1-15.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a1-15.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "живо́т",
+          "right": "bụng"
+        },
+        {
+          "left": "го́рло",
+          "right": "họng"
+        },
+        {
+          "left": "спина́",
+          "right": "lưng"
+        },
+        {
+          "left": "нога́",
+          "right": "chân"
+        },
+        {
+          "left": "у́хо",
+          "right": "tai"
+        },
+        {
+          "left": "лека́рство",
+          "right": "thuốc"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p02",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-15.g.bolit",
+      "difficulty": 1,
+      "prompt": "У меня́ … голова́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "боли́т",
+          "correct": true,
+          "explain": "голова́ là số ít → боли́т."
+        },
+        {
+          "text": "боля́т",
+          "correct": false,
+          "explain": "боля́т dùng cho số nhiều: зу́бы, но́ги."
+        },
+        {
+          "text": "боле́ть",
+          "correct": false,
+          "explain": "Cần động từ đã chia: боли́т."
+        },
+        {
+          "text": "боле́ю",
+          "correct": false,
+          "explain": "боле́ю = tôi ốm; đau đầu nói боли́т голова́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-15.g.bolit",
+      "difficulty": 1,
+      "prompt": "У него́ … зу́бы.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "боля́т",
+          "correct": true,
+          "explain": "зу́бы là số nhiều → боля́т."
+        },
+        {
+          "text": "боли́т",
+          "correct": false,
+          "explain": "боли́т dùng cho số ít."
+        },
+        {
+          "text": "боле́л",
+          "correct": false,
+          "explain": "Quá khứ số nhiều phải là боле́ли; câu này ở hiện tại."
+        },
+        {
+          "text": "боле́ет",
+          "correct": false,
+          "explain": "боле́ет = (anh ấy) ốm, không hợp với зу́бы."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-15.g.bolit",
+      "difficulty": 2,
+      "text": "У [[0]] боли́т спина́, а у [[1]] боли́т го́рло.",
+      "translation": "Bố đau lưng, còn cô ấy đau họng.",
+      "gaps": [
+        {
+          "answers": ["па́пы"],
+          "options": ["па́пы", "па́па", "па́пе"],
+          "traps": [
+            {
+              "answer": "па́па",
+              "explain": "Sau у dùng cách 2: па́пы."
+            },
+            {
+              "answer": "па́пе",
+              "explain": "па́пе là cách 3; sau у cần cách 2."
+            }
+          ]
+        },
+        {
+          "answers": ["неё"],
+          "options": ["неё", "она́", "ей"],
+          "traps": [
+            {
+              "answer": "она́",
+              "explain": "Sau у dùng cách 2: у неё."
+            },
+            {
+              "answer": "ей",
+              "explain": "ей là cách 3; sau у cần неё."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p05",
+      "type": "mcq",
+      "instruction": "Chọn đại từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-15.g.nuzhno",
+      "difficulty": 1,
+      "prompt": "… ну́жно отдыха́ть. (tôi)",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мне",
+          "correct": true,
+          "explain": "Ai cần → cách 3: мне."
+        },
+        {
+          "text": "Я",
+          "correct": false,
+          "explain": "Với ну́жно không dùng cách 1."
+        },
+        {
+          "text": "Меня́",
+          "correct": false,
+          "explain": "меня́ là cách 2 hoặc 4."
+        },
+        {
+          "text": "У меня́",
+          "correct": false,
+          "explain": "у меня́ dùng cho «có» hoặc «đau», không dùng với ну́жно."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p06",
+      "type": "gap",
+      "instruction": "Chọn đại từ ở cách 3.",
+      "skill": "grammar",
+      "grammarPoint": "a1-15.g.nuzhno",
+      "difficulty": 2,
+      "text": "[[0]] нельзя́ кури́ть, а [[1]] ну́жно мно́го гуля́ть.",
+      "translation": "Anh ấy không được hút thuốc, còn chúng tôi cần đi dạo nhiều.",
+      "gaps": [
+        {
+          "answers": ["Ему́"],
+          "options": ["Ему́", "Он", "Его́"],
+          "traps": [
+            {
+              "answer": "Он",
+              "explain": "Với нельзя́ dùng cách 3: ему́."
+            },
+            {
+              "answer": "Его́",
+              "explain": "его́ là cách 2 hoặc 4."
+            }
+          ]
+        },
+        {
+          "answers": ["нам"],
+          "options": ["нам", "мы", "нас"],
+          "traps": [
+            {
+              "answer": "мы",
+              "explain": "Với ну́жно dùng cách 3: нам."
+            },
+            {
+              "answer": "нас",
+              "explain": "нас là cách 2 hoặc 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p07",
+      "type": "mcq",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a1-15.g.nuzhno",
+      "difficulty": 1,
+      "prompt": "Здесь … кури́ть.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "нельзя́",
+          "correct": true,
+          "explain": "Cấm hút thuốc → нельзя́."
+        },
+        {
+          "text": "мо́жно",
+          "correct": false,
+          "explain": "мо́жно nghĩa là được phép, trái nghĩa với câu cấm."
+        },
+        {
+          "text": "ну́жно",
+          "correct": false,
+          "explain": "ну́жно = cần, phải; không ai «phải» hút thuốc."
+        },
+        {
+          "text": "боли́т",
+          "correct": false,
+          "explain": "боли́т = đau, không hợp nghĩa."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p08",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì hiện tại.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "text": "Я [[0]] себя́ хорошо́, а ты как [[1]] себя́?",
+      "translation": "Tôi thấy khoẻ, còn cậu thấy thế nào?",
+      "gaps": [
+        {
+          "base": "чу́вствовать",
+          "form": "я",
+          "answers": ["чу́вствую"],
+          "traps": [
+            {
+              "answer": "чу́вствоваю",
+              "explain": "-ова- → -у-: чу́вствую."
+            }
+          ]
+        },
+        {
+          "base": "чу́вствовать",
+          "form": "ты",
+          "answers": ["чу́вствуешь"],
+          "traps": [
+            {
+              "answer": "чу́вствоваешь",
+              "explain": "-ова- → -у-: чу́вствуешь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p09",
+      "type": "inflect",
+      "instruction": "Chia động từ ở thì hiện tại.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "text": "Ма́ма [[0]], а па́па не [[1]].",
+      "translation": "Mẹ đang nằm (nghỉ), còn bố không hút thuốc.",
+      "gaps": [
+        {
+          "base": "лежа́ть",
+          "form": "она́",
+          "answers": ["лежи́т"],
+          "traps": [
+            {
+              "answer": "лежа́ет",
+              "explain": "лежа́ть thuộc nhóm 2: лежи́т."
+            }
+          ]
+        },
+        {
+          "base": "кури́ть",
+          "form": "он",
+          "answers": ["ку́рит"],
+          "traps": [
+            {
+              "answer": "ку́рят",
+              "explain": "ку́рят là ngôi они́; ngôi он: ку́рит."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "живо́т"
+      },
+      "prompt": "Sau ж trong từ bạn nghe là âm gì?",
+      "options": [
+        {
+          "text": "[ы]",
+          "correct": true,
+          "explain": "ж luôn cứng nên и đọc thành [ы]."
+        },
+        {
+          "text": "[и]",
+          "correct": false,
+          "explain": "Sau ж không có [и] mềm."
+        },
+        {
+          "text": "[у]",
+          "correct": false,
+          "explain": "Âm sau ж không tròn môi như [у]."
+        },
+        {
+          "text": "[а]",
+          "correct": false,
+          "explain": "Âm này không mở như [а]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["жар", "шар"],
+      "play": 0,
+      "explainPair": "жар (cơn sốt nóng) bắt đầu bằng ж hữu thanh, dây thanh rung; шар (quả bóng) bắt đầu bằng ш vô thanh.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "температу́ра nhấn ở -ту́-, поликли́ника nhấn ở -кли́-.",
+      "words": ["живо́т", "спина́", "лека́рство", "табле́тка", "температу́ра", "поликли́ника"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi đau họng.",
+      "answers": ["У меня́ боли́т го́рло."],
+      "traps": [
+        {
+          "answer": "Я боли́т го́рло.",
+          "explain": "Người đau đứng sau у ở cách 2: у меня́."
+        },
+        {
+          "answer": "У меня́ боля́т го́рло.",
+          "explain": "го́рло là số ít → боли́т."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cậu cần nằm nghỉ.",
+      "answers": [
+        "Тебе́ ну́жно лежа́ть.",
+        "Тебе́ на́до лежа́ть.",
+        "Вам ну́жно лежа́ть.",
+        "Вам на́до лежа́ть."
+      ],
+      "traps": [
+        {
+          "answer": "Ты ну́жно лежа́ть.",
+          "explain": "Với ну́жно dùng cách 3: тебе́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Hôm qua tôi đau đầu.",
+      "answers": ["Вчера́ у меня́ боле́ла голова́.", "У меня́ вчера́ боле́ла голова́."],
+      "traps": [
+        {
+          "answer": "Вчера́ у меня́ боле́л голова́.",
+          "explain": "Động từ hợp với голова́ (giống cái): боле́ла."
+        },
+        {
+          "answer": "Вчера́ у меня́ боли́т голова́.",
+          "explain": "Hôm qua → quá khứ: боле́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "но́ги là số nhiều → боля́т.",
+      "sentence": "У меня́ боли́т но́ги.",
+      "errorIndex": 2,
+      "corrections": ["боля́т"],
+      "translation": "Tôi đau chân.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Với ну́жно dùng cách 3: ей.",
+      "sentence": "Она́ ну́жно лежа́ть.",
+      "errorIndex": 0,
+      "corrections": ["Ей"],
+      "translation": "Cô ấy cần nằm nghỉ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau у dùng cách 2: у неё.",
+      "sentence": "У она́ боли́т живо́т.",
+      "errorIndex": 1,
+      "corrections": ["неё"],
+      "translation": "Cô ấy đau bụng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Что у вас боли́т?",
+      "alternatives": [],
+      "translation": "Anh/chị đau ở đâu?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Вам ну́жно мно́го пить.",
+      "alternatives": ["Вам ну́жно пить мно́го.", "Мно́го пить вам ну́жно."],
+      "translation": "Anh/chị cần uống nhiều.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Мой брат больно́й. У него́ грипп: си́льная температу́ра, ка́шель, боли́т голова́. Врач говори́т: «Вам ну́жно лежа́ть». Сейча́с брат до́ма. Ему́ нельзя́ рабо́тать, но мо́жно чита́ть и смотре́ть фильм.",
+      "translation": "Anh trai tôi bị ốm. Anh ấy bị cúm: sốt cao, ho, đau đầu. Bác sĩ bảo: «Anh cần nằm nghỉ». Bây giờ anh ấy ở nhà. Anh ấy không được đi làm, nhưng được đọc sách và xem phim.",
+      "statements": [
+        {
+          "text": "Anh trai bị sốt cao.",
+          "answer": "true",
+          "explain": "си́льная температу́ра."
+        },
+        {
+          "text": "Anh trai vẫn đi làm.",
+          "answer": "false",
+          "explain": "Ему́ нельзя́ рабо́тать."
+        },
+        {
+          "text": "Anh trai uống thuốc ba lần một ngày.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về thuốc."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Как ты себя́ чу́вствуешь?",
+        "Пло́хо. У меня́ боли́т голова́.",
+        "Тебе́ ну́жно в поликли́нику.",
+        "Да, я иду́ туда́ сейча́с."
+      ],
+      "translation": [
+        "Cậu thấy trong người thế nào?",
+        "Mệt lắm. Mình đau đầu.",
+        "Cậu cần đến phòng khám.",
+        "Ừ, mình đang đi đến đó đây."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a1-15.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Bà đau chân, bà không được đi bộ nhiều.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "У ба́бушки боля́т но́ги, ей нельзя́ мно́го ходи́ть.",
+          "correct": true,
+          "explain": "у + cách 2, боля́т + số nhiều, ей + нельзя́."
+        },
+        {
+          "text": "У ба́бушка боля́т но́ги, ей нельзя́ мно́го ходи́ть.",
+          "correct": false,
+          "explain": "Sau у dùng cách 2: у ба́бушки."
+        },
+        {
+          "text": "У ба́бушки боли́т но́ги, ей нельзя́ мно́го ходи́ть.",
+          "correct": false,
+          "explain": "но́ги là số nhiều → боля́т."
+        },
+        {
+          "text": "У ба́бушки боля́т но́ги, она́ нельзя́ мно́го ходи́ть.",
+          "correct": false,
+          "explain": "Với нельзя́ dùng cách 3: ей."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Ira bị ốm",
+    "intro": "Ira kể chuyện đi phòng khám.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т И́ра. Вчера́ я была́ в поликли́нике. У меня́ боле́ло го́рло, и была́ температу́ра. Врач дала́ мне лека́рство. Сего́дня мне нельзя́ рабо́тать, мне ну́жно лежа́ть. Сейча́с я до́ма: пью чай и чита́ю.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mình tên là Ira. Hôm qua mình đi phòng khám. Mình đau họng và bị sốt. Bác sĩ cho mình thuốc. Hôm nay mình không được đi làm, mình cần nằm nghỉ. Bây giờ mình ở nhà: uống trà và đọc sách.",
+    "exercises": [
+      {
+        "id": "a1-15.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Вчера́ я была́ в поликли́нике. У меня́ боле́ло го́рло, и была́ температу́ра. Врач дала́ мне лека́рство. Сего́дня мне нельзя́ рабо́тать, мне ну́жно лежа́ть. Сейча́с я до́ма: пью чай и чита́ю."
+        },
+        "prompt": "Hôm qua Ira bị làm sao?",
+        "options": [
+          {
+            "text": "Đau họng và sốt",
+            "correct": true,
+            "explain": "боле́ло го́рло, и была́ температу́ра."
+          },
+          {
+            "text": "Đau bụng",
+            "correct": false,
+            "explain": "Bài nghe không nói về bụng."
+          },
+          {
+            "text": "Đau chân",
+            "correct": false,
+            "explain": "Bài nghe không nói về chân."
+          },
+          {
+            "text": "Bị ho",
+            "correct": false,
+            "explain": "Bài nghe không nói về ho."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т И́ра. Вчера́ я была́ в поликли́нике. У меня́ боле́ло го́рло, и была́ температу́ра. Врач дала́ мне лека́рство. Сего́дня мне нельзя́ рабо́тать, мне ну́жно лежа́ть. Сейча́с я до́ма: пью чай и чита́ю."
+        },
+        "prompt": "Hôm nay Ira cần làm gì?",
+        "options": [
+          {
+            "text": "Nằm nghỉ ở nhà",
+            "correct": true,
+            "explain": "мне ну́жно лежа́ть."
+          },
+          {
+            "text": "Đi làm",
+            "correct": false,
+            "explain": "Мне нельзя́ рабо́тать."
+          },
+          {
+            "text": "Quay lại phòng khám",
+            "correct": false,
+            "explain": "Bài nghe không nói vậy."
+          },
+          {
+            "text": "Đi hiệu thuốc",
+            "correct": false,
+            "explain": "Bác sĩ đã cho thuốc."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "живо́т viết и nhưng đọc [ʐɨ].",
+        "audio": {
+          "ru": "У меня́ боли́т живо́т."
+        },
+        "answers": ["У меня́ боли́т живо́т."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: ở phòng khám",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý ж và ш cứng.",
+    "lines": [
+      {
+        "ru": "Что у вас боли́т?",
+        "vi": "Anh/chị đau ở đâu?"
+      },
+      {
+        "ru": "У меня́ боли́т голова́ и го́рло.",
+        "vi": "Tôi đau đầu và đau họng."
+      },
+      {
+        "ru": "У меня́ температу́ра и ка́шель.",
+        "vi": "Tôi bị sốt và ho."
+      },
+      {
+        "ru": "Мне мо́жно ходи́ть в университе́т?",
+        "vi": "Tôi có được đi học không?"
+      },
+      {
+        "ru": "Вам ну́жно лежа́ть и мно́го пить.",
+        "vi": "Anh/chị cần nằm nghỉ và uống nhiều."
+      }
+    ],
+    "tasks": [
+      "Đóng vai bệnh nhân: nói 3–4 câu về chỗ đau, có sốt không, có ho không.",
+      "Đóng vai bác sĩ: khuyên bạn học dùng ну́жно, мо́жно, нельзя́ (ít nhất 3 câu).",
+      "Ghi âm «живо́т», «маши́на», «ка́шель»; nghe lại: sau ж và ш bạn đọc [ы] chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: xin nghỉ học",
+    "exercises": [
+      {
+        "id": "a1-15.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết tin nhắn 4–6 câu gửi giáo viên: bạn bị ốm, đau ở đâu, bác sĩ nói gì, bạn không được làm gì và cần làm gì.",
+        "sample": "Здра́вствуйте, Светла́на Ива́новна! Извини́те, сего́дня я не в университе́те. Я больна́: у меня́ грипп, боли́т голова́ и го́рло. Врач говори́т, что мне нельзя́ ходи́ть на ле́кции три дня. Мне ну́жно лежа́ть и пить лека́рство. Спаси́бо!",
+        "sampleTranslation": "Em chào cô Svetlana Ivanovna! Em xin lỗi, hôm nay em không đến trường. Em bị ốm: em bị cúm, đau đầu và đau họng. Bác sĩ nói em không được đi học ba ngày. Em cần nằm nghỉ và uống thuốc. Em cảm ơn cô!",
+        "criteria": [
+          "у меня́ боли́т / боля́т + cách 1.",
+          "мне ну́жно / нельзя́ + động từ nguyên thể.",
+          "Có lời chào và lời cảm ơn hợp với giáo viên (вы).",
+          "Ít nhất 4 câu."
+        ],
+        "minWords": 20,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chúng tôi cần đi đến hiệu thuốc.",
+        "answers": [
+          "Нам ну́жно в апте́ку.",
+          "Нам на́до в апте́ку.",
+          "Нам ну́жно идти́ в апте́ку.",
+          "Нам на́до идти́ в апте́ку."
+        ],
+        "traps": [
+          {
+            "answer": "Мы ну́жно в апте́ку.",
+            "explain": "Với ну́жно dùng cách 3: нам."
+          },
+          {
+            "answer": "Нам ну́жно в апте́ке.",
+            "explain": "Đi đến đâu → в + cách 4: в апте́ку."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: khi bị ốm ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, khi bị ốm nhẹ người ta thường đến поликли́ника — phòng khám đa khoa theo khu vực nơi ở. Sinh viên quốc tế thường khám ở phòng khám của trường hoặc theo bảo hiểm y tế."
+      },
+      {
+        "kind": "p",
+        "text": "Nếu sốt cao, có thể gọi bác sĩ đến nhà. Số cấp cứu chung là 112, cấp cứu y tế là 103."
+      },
+      {
+        "kind": "p",
+        "text": "Cách chữa dân gian quen thuộc: uống trà nóng với mật ong hoặc mứt mâm xôi, ngâm chân nước nóng, ăn tỏi."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Khi ai đó hắt hơi",
+        "text": "Người Nga nói «Будь здоро́в!» (với nam) hoặc «Будь здоро́ва!» (với nữ), nghĩa là «Chúc khoẻ!». Người hắt hơi đáp «Спаси́бо!»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["đau một chỗ", "у + cách 2 + боли́т + số ít", "У меня́ боли́т голова́."],
+        ["đau nhiều chỗ", "у + cách 2 + боля́т + số nhiều", "У него́ боля́т зу́бы."],
+        ["cần, phải", "cách 3 + ну́жно / на́до", "Вам ну́жно лежа́ть."],
+        ["được, không được", "cách 3 + мо́жно / нельзя́", "Ему́ нельзя́ кури́ть."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a1-15.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "У ма́мы … спина́.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "боли́т",
+            "correct": true,
+            "explain": "спина́ là số ít."
+          },
+          {
+            "text": "боля́т",
+            "correct": false,
+            "explain": "Cho số nhiều."
+          },
+          {
+            "text": "боле́ет",
+            "correct": false,
+            "explain": "боле́ет = ốm."
+          },
+          {
+            "text": "боле́ть",
+            "correct": false,
+            "explain": "Cần dạng đã chia."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t02",
+        "type": "mcq",
+        "instruction": "Chọn đại từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "… нельзя́ пить ко́фе. (cô ấy)",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Ей",
+            "correct": true,
+            "explain": "Cách 3 của она́."
+          },
+          {
+            "text": "Она́",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "Её",
+            "correct": false,
+            "explain": "Cách 2 hoặc 4."
+          },
+          {
+            "text": "У неё",
+            "correct": false,
+            "explain": "Không dùng у với нельзя́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "text": "У [[0]] боля́т глаза́.",
+        "translation": "Anh ấy đau mắt.",
+        "gaps": [
+          {
+            "answers": ["него́"],
+            "options": ["него́", "он", "ему́"],
+            "traps": [
+              {
+                "answer": "он",
+                "explain": "Sau у dùng cách 2."
+              },
+              {
+                "answer": "ему́",
+                "explain": "Cách 3; sau у cần него́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t04",
+        "type": "inflect",
+        "instruction": "Chia động từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Как вы себя́ [[0]]?",
+        "translation": "Anh/chị thấy trong người thế nào?",
+        "gaps": [
+          {
+            "base": "чу́вствовать",
+            "form": "вы",
+            "answers": ["чу́вствуете"],
+            "traps": [
+              {
+                "answer": "чу́вствоваете",
+                "explain": "-ова- → -у-."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t05",
+        "type": "inflect",
+        "instruction": "Chia động từ.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я [[0]] до́ма.",
+        "translation": "Tôi nằm ở nhà.",
+        "gaps": [
+          {
+            "base": "лежа́ть",
+            "form": "я",
+            "answers": ["лежу́"],
+            "traps": [
+              {
+                "answer": "лежа́ю",
+                "explain": "Nhóm 2: лежу́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t06",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "табле́тка",
+            "right": "viên thuốc"
+          },
+          {
+            "left": "грипп",
+            "right": "cúm"
+          },
+          {
+            "left": "ка́шель",
+            "right": "ho"
+          },
+          {
+            "left": "здоро́вый",
+            "right": "khoẻ mạnh"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t07",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вам ну́жно отдыха́ть."
+        },
+        "prompt": "Câu bạn nghe có nghĩa là gì?",
+        "options": [
+          {
+            "text": "Anh/chị cần nghỉ ngơi.",
+            "correct": true,
+            "explain": "ну́жно отдыха́ть = cần nghỉ ngơi."
+          },
+          {
+            "text": "Anh/chị không được nghỉ.",
+            "correct": false,
+            "explain": "Không có нельзя́."
+          },
+          {
+            "text": "Anh/chị đang nghỉ ngơi.",
+            "correct": false,
+            "explain": "Câu nói về việc cần làm."
+          },
+          {
+            "text": "Anh/chị bị đau.",
+            "correct": false,
+            "explain": "Không có боли́т."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi đau bụng.",
+        "answers": ["У меня́ боли́т живо́т."],
+        "traps": [
+          {
+            "answer": "Я боли́т живо́т.",
+            "explain": "Cần у меня́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t09",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["лека́рство", "нельзя́", "здоро́вый"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a1-15.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Cách 3: нам.",
+        "sentence": "Мы ну́жно в апте́ку.",
+        "errorIndex": 0,
+        "corrections": ["Нам"],
+        "translation": "Chúng tôi cần đến hiệu thuốc.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
