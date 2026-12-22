@@ -15,7 +15,10 @@ cập nhật thi thử nếu cần; tăng từ vựng A1.
       бы́ло / бу́дет, идёт / шёл дождь (quá khứ bất quy tắc шёл, шла, шли), nhiệt độ ми́нус / плюс + гра́дус sau số; phát âm phụ
       âm không đọc (со́лнце, здра́вствуйте, чу́вствовать). Hội thoại: Ма́ша (xenia) gọi cho Минь (kseniya) mùa đông đầu tiên.
       19 từ (сего́дня, за́втра từ lexicon A1; хо́лодно, холо́дный từ lexicon A2), 23 bài luyện, 72 đoạn audio mới.
-- [ ] A1-17 du lịch, ga tàu.
+- [x] **A1-17 «На вокза́ле»** — Где? Куда́? Отку́да? (в / на + cách 6, в / на + cách 4, из / с + cách 2; cặp в ↔ из, на ↔ с),
+      до + cách 2 (биле́т до Петербу́рга); е́хать на по́езде, лете́ть (лечу́, лети́шь; т → ч), по́езд идёт; phát âm ё luôn
+      có trọng âm. Hội thoại ở quầy vé: nhân viên bán vé nữ (xenia) và Минь (kseniya, «я ещё не была́ там»); bài nghe là thông
+      báo ở ga (xenia). 19 từ (самолёт từ lexicon A2), 23 bài luyện, 77 đoạn audio mới.
 - [ ] Kiểm thử cuối, tài liệu, PR 2c.
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
