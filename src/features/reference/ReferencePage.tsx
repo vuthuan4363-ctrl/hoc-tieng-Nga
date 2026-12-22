@@ -1,5 +1,5 @@
 import { Blocks } from '../../components/Blocks';
-import { Badge, Card, ErrorState, Loading } from '../../components/ui';
+import { Card, ErrorState, Loading } from '../../components/ui';
 import { loadReference } from '../../lib/data';
 import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
@@ -43,7 +43,6 @@ export default function ReferencePage() {
                 <h2 id={`ref-${s.id}`} tabIndex={-1}>
                   {s.title}
                 </h2>
-                {!s.reviewed && <Badge tone="warn">chờ duyệt</Badge>}
                 <p>{s.intro}</p>
                 <Blocks blocks={s.blocks} bucket="a1" />
               </section>

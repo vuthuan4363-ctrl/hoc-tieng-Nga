@@ -205,27 +205,6 @@
   background: var(--pri-soft);
 }
 
-.toast {
-  position: fixed;
-  left: var(--sp-3);
-  right: var(--sp-3);
-  /* Chiều cao thật của thanh đáy (đã gồm vùng an toàn), đo trong PwaPrompt.tsx; dự phòng = giá trị thiết kế. */
-  bottom: calc(
-    var(--bottom-nav-real, calc(var(--bottom-nav-h) + env(safe-area-inset-bottom))) + var(--sp-3)
-  );
-  z-index: 30;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--sp-2);
-  padding: var(--sp-3) var(--sp-4);
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: var(--r-md);
-  box-shadow: var(--shadow-pop);
-  max-width: 560px;
-  margin: 0 auto;
-}
 .updateBar {
   background: var(--pri-soft);
   border-top: 1px solid var(--line);
@@ -244,10 +223,6 @@
 .updateIn > span {
   flex: 1 1 140px;
 }
-.toast span {
-  flex: 1 1 200px;
-}
-
 @media (min-width: 860px) {
   .topNav {
     display: block;
@@ -258,8 +233,5 @@
   }
   .main {
     padding-bottom: var(--sp-8);
-  }
-  .toast {
-    bottom: var(--sp-4);
   }
 }

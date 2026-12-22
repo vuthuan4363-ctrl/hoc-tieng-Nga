@@ -48,7 +48,6 @@ export function EntryDetails({ entry, headingId }: { entry: DictEntry; headingId
           <Badge>{entry.aspect === 'pf' ? 'thể hoàn thành' : 'thể chưa hoàn thành'}</Badge>
         )}
         <Badge>{entry.level.toUpperCase()}</Badge>
-        {!entry.reviewed && <Badge tone="warn">chờ duyệt</Badge>}
       </div>
       <ul class={s.meanings}>
         {entry.vi.map((m) => (

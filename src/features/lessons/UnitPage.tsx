@@ -1,6 +1,6 @@
 /** Trang một Unit: 11 phần theo mục 4.4, mỗi phần một route #/unit/<id>/<phần>. */
 import { Check, Lock } from 'lucide-preact';
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { DictEntry, Exercise, Unit } from '../../../content/schema';
 import type { PageProps } from '../../app/routes';
 import { href, navigate } from '../../app/router';
@@ -9,7 +9,6 @@ import { Blocks } from '../../components/Blocks';
 import { RuText } from '../../components/RuText';
 import { EntryDetails } from '../../components/WordPopup';
 import {
-  Badge,
   Button,
   Card,
   ErrorState,
@@ -467,6 +466,15 @@ export default function UnitPage({ route }: PageProps) {
   useEffect(() => {
     if (titleVi) document.title = `${PART_LABELS[part]} · ${titleVi} · Học tiếng Nga`;
   }, [titleVi, part]);
+  // Thanh 11 phần trên điện thoại là một hàng vuốt ngang: đưa phần đang học vào giữa tầm nhìn.
+  const tocRef = useRef<HTMLOListElement>(null);
+  useEffect(() => {
+    const ol = tocRef.current;
+    const cur = ol?.querySelector<HTMLElement>('[aria-current="step"]');
+    if (!ol || !cur || ol.scrollWidth <= ol.clientWidth) return;
+    const li = cur.parentElement!;
+    ol.scrollLeft = li.offsetLeft - (ol.clientWidth - li.offsetWidth) / 2 - ol.offsetLeft;
+  }, [titleVi, part]);
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error')
@@ -499,11 +507,6 @@ export default function UnitPage({ route }: PageProps) {
             label={`Đã xong ${progress?.done.length ?? 0}/${UNIT_PARTS.length} phần của bài`}
           />
         )}
-        {!unit.reviewed && (
-          <p>
-            <Badge tone="warn">Nội dung đang chờ giáo viên duyệt</Badge>
-          </p>
-        )}
       </div>
       {locked && part !== 'summary' ? (
         <Card>
@@ -519,7 +522,7 @@ export default function UnitPage({ route }: PageProps) {
         <>
           {!locked && (
             <nav aria-label="Các phần của bài">
-              <ol class={p.toc}>
+              <ol class={p.toc} ref={tocRef}>
                 {UNIT_PARTS.map((x) => (
                   <li key={x}>
                     <a

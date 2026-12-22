@@ -1,4 +1,4 @@
-import { Card } from '../../components/ui';
+import { Card, Note } from '../../components/ui';
 import p from '../pages.module.css';
 
 export default function AboutPage() {
@@ -28,11 +28,13 @@ export default function AboutPage() {
       <Card>
         <h2>Nội dung</h2>
         <p>
-          Bài học, hội thoại, câu ví dụ và bài tập được soạn mới cho dự án này (có sự hỗ trợ của AI)
-          và đang ở trạng thái
-          <strong> chờ giáo viên hoặc người bản ngữ duyệt</strong>. Không sao chép giáo trình có bản
-          quyền.
+          Bài học, hội thoại, câu ví dụ và bài tập được soạn mới cho dự án này (có sự hỗ trợ của
+          AI). Không sao chép giáo trình có bản quyền.
         </p>
+        <Note tone="gold" title="Nội dung đang chờ duyệt">
+          Toàn bộ nội dung hiện đang chờ giáo viên hoặc người bản ngữ duyệt. Nếu thấy chỗ chưa
+          chuẩn, hãy báo cho nhóm phát triển; bài đã duyệt sẽ được cập nhật trong các phiên bản sau.
+        </Note>
       </Card>
       <Card>
         <h2>Nguồn dữ liệu, phông chữ, giọng đọc và thư viện</h2>

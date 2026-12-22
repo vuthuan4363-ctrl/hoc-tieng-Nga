@@ -180,7 +180,6 @@ function Story({
         <a href={href('/library')}>Thư viện đọc</a> › {story.level.toUpperCase()}
       </p>
       <PageHead title={<RuText text={story.titleRu} lang="ru" />} lead={story.titleVi} />
-      {!story.reviewed && <Badge tone="warn">Nội dung đang chờ giáo viên duyệt</Badge>}
       <p class={x.meta}>
         <span>{info.minutes} phút</span>
         <span>{info.words} từ</span>

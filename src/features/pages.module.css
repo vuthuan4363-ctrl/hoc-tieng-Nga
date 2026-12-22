@@ -209,15 +209,36 @@ textarea.input {
   border-radius: var(--r-sm) var(--r-sm) 0 0;
 }
 
+/* Thanh 11 phần của Unit. Điện thoại: một hàng vuốt ngang, ẩn thanh cuộn hệ thống, mờ dần ở mép để
+   gợi ý còn phần khác; phần đang học tự cuộn vào giữa (UnitPage). Màn hình rộng: xuống dòng như stepper. */
 .toc {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 2px;
   display: flex;
   gap: var(--sp-2);
   overflow-x: auto;
-  padding-bottom: var(--sp-2);
-  scrollbar-width: thin;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent);
+  mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent);
+}
+.toc::-webkit-scrollbar {
+  display: none;
+}
+.toc li {
+  scroll-snap-align: center;
+}
+@media (min-width: 860px) {
+  .toc {
+    flex-wrap: wrap;
+    overflow: visible;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .toc a {
+    white-space: normal;
+  }
 }
 .toc a {
   display: inline-flex;

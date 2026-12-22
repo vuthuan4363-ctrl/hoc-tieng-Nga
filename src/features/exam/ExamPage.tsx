@@ -94,7 +94,6 @@ export default function ExamPage({ route }: PageProps) {
         <a href={href('/path')}>Lộ trình</a> › {level.toUpperCase()} · Thi thử
       </p>
       <PageHead title={<RuText text={exam.titleRu} />} lead={exam.titleVi} />
-      <Badge tone="warn">Nội dung đang chờ giáo viên duyệt</Badge>
       <p>{exam.description}</p>
       <OfflineUnit level={level} group={`${level}-exam`} />
       <Note tone="info" title={`Đạt: mỗi phần từ ${exam.passPercent}% trở lên`}>

@@ -20,7 +20,7 @@ import {
 import { Logo } from '../components/Logo';
 import { StatChips } from '../components/StatChips';
 import { t } from '../lib/i18n';
-import { PwaToast, UpdateBar, useBottomNavHeight } from './PwaPrompt';
+import { OfflineReadyBar, UpdateBar, useBottomNavHeight } from './PwaPrompt';
 import { href, type Route } from './router';
 import s from './Layout.module.css';
 
@@ -161,11 +161,11 @@ export function Layout({
           </div>
         </div>
         <UpdateBar />
+        <OfflineReadyBar />
       </header>
       <main id="main" class={s.main} ref={mainRef} tabIndex={-1}>
         {children}
       </main>
-      <PwaToast />
       <nav class={s.bottomNav} aria-label={t('nav.main')} ref={bottomNav}>
         <ul>
           {NAV.map((n) => {
