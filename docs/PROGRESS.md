@@ -1,8 +1,23 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2, #3, #4, #5 đã gộp; PR 2b (#6) và PR 2c đã mở, chờ duyệt
+## Trạng thái: PR #2 đến #7 đã gộp; PR 2d đang làm
 
-### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, xếp trên nhánh PR 2b)
+### PR 2d — A1-18…A1-21 và cập nhật thi thử (nhánh `claude/a1-units-2d-1797928532`, từ main sau khi gộp #7)
+
+Chủ dự án yêu cầu (2026-12-22): không thêm Unit vào #7; sau khi #7 gộp, làm A1-18 мне нра́вится, A1-19 ngày tháng và số thứ
+tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nhánh mới, PR riêng; bổ sung câu hỏi về A1-15 trở đi vào thi thử.
+
+- [x] **A1-18 «Мне нра́вится Москва́»** — мне нра́вится / нра́вятся (người thích ở cách 3), quá khứ понра́вился / -лась /
+      -лось / -лись hợp với cái được thích; нра́виться và люби́ть; nêu ý kiến по-мо́ему, не о́чень, совсе́м не, «Как тебе́…?»;
+      phát âm -тся / -ться = [ца]. Hội thoại: И́ра (xenia) và Минь (kseniya, «я была́ там»). Văn hoá: tàu điện ngầm Moskva.
+      23 từ (нра́виться, дорого́й từ lexicon A2), 23 bài luyện.
+- [ ] A1-19 ngày tháng, số thứ tự.
+- [ ] A1-20 quần áo, màu sắc.
+- [ ] A1-21 nhà ở, đồ đạc.
+- [ ] Thi thử Элементарный: thêm câu hỏi về A1-15 trở đi.
+- [ ] Kiểm thử cuối, tài liệu, mở PR 2d.
+
+### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, PR #7, đã gộp)
 
 Kế hoạch: A1-15 sức khoẻ (у меня́ боли́т, мне ну́жно / мо́жно / нельзя́), A1-16 thời tiết, A1-17 du lịch, ga tàu;
 cập nhật thi thử nếu cần; tăng từ vựng A1.
@@ -26,16 +41,6 @@ cập nhật thi thử nếu cần; tăng từ vựng A1.
       gzip, e2e toàn bộ 130/130. Audio A1 tăng lên 13,1 MB (1 526 file); tổng audio 15,7 MB; `.git` khoảng 38 MB. Từ điển: 412
       mục A1. `docs/CURRICULUM.md` cập nhật bảng Unit và phần còn thiếu (мне нра́вится, số thứ tự, ngày tháng; từ vựng còn
       dưới ~780).
-- [x] Chủ dự án yêu cầu bổ sung thêm A1 (2026-12-22): làm tiếp trên cùng nhánh, PR #7. Kế hoạch: A1-18 мне нра́вится,
-      A1-19 ngày tháng và số thứ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc.
-- [x] **A1-18 «Мне нра́вится Москва́»** — мне нра́вится / нра́вятся (người thích ở cách 3), quá khứ понра́вился / -лась /
-      -лось / -лись hợp với cái được thích; нра́виться và люби́ть; nêu ý kiến по-мо́ему, не о́чень, совсе́м не, «Как тебе́…?»;
-      phát âm -тся / -ться = [ца]. Hội thoại: И́ра (xenia) và Минь (kseniya, «я была́ там»). Văn hoá: tàu điện ngầm Moskva.
-      23 từ (нра́виться, дорого́й từ lexicon A2), 23 bài luyện.
-- [ ] A1-19 ngày tháng, số thứ tự.
-- [ ] A1-20 quần áo, màu sắc.
-- [ ] A1-21 nhà ở, đồ đạc.
-- [ ] Kiểm thử cuối lần 2, tài liệu, cập nhật PR #7.
 
 ### PR 2b — từng Unit (nhánh `claude/a1-units-2b-1797477660`, commit + push sau mỗi Unit)
 
