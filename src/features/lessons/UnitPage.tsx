@@ -7,6 +7,7 @@ import { href, navigate } from '../../app/router';
 import { AudioButton } from '../../components/AudioButton';
 import { Blocks } from '../../components/Blocks';
 import { RuText } from '../../components/RuText';
+import { Illustration } from '../../components/Illustration';
 import { EntryDetails } from '../../components/WordPopup';
 import {
   Button,
@@ -491,10 +492,12 @@ export default function UnitPage({ route }: PageProps) {
   };
 
   return (
-    <article class={`stack ${p.narrow}`}>
-      <div class={p.pageHead}>
+    <article class={`stack ${p.narrow}`} data-level={unit.level}>
+      <div class={`${p.pageHead} ${p.unitHead}`}>
+        <Illustration name={unit.art} class={p.unitArt} />
         <p class={p.sub}>
-          <a href={href('/path')}>Lộ trình</a> › {unit.level.toUpperCase()} · Unit {unit.order}
+          <a href={href('/path')}>Lộ trình</a> ›{' '}
+          <span class={p.lvlPill}>{unit.level.toUpperCase()}</span> Unit {unit.order}
         </p>
         <h1 class={p.unitTitle}>
           <span lang="ru">{noBreakHyphens(unit.titleRu)}</span>

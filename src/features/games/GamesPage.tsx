@@ -42,6 +42,7 @@ import {
 import { addWordCards, recordGame } from '../../lib/progress';
 import { getStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
+import { Burst } from '../exercises/Burst';
 import { ListenGame, MatchGame, StressGame, type GameResult } from './games';
 import r from '../exercises/Exercise.module.css';
 import g from './Games.module.css';
@@ -300,6 +301,7 @@ function GamePlay({
               aria-hidden="true"
             >
               <Trophy size={44} />
+              {percent >= 80 && <Burst />}
             </span>
             <h2 ref={resultRef} tabIndex={-1}>
               {result.record ? 'Kỷ lục mới!' : percent >= 80 ? 'Rất tốt!' : 'Xong một lượt'}
