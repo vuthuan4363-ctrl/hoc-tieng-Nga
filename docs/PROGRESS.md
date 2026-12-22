@@ -44,6 +44,14 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       lần chạy thứ hai qua sạch), Lighthouse hiệu năng 95–97, ba mục còn lại 100. Audio A1 16,4 MB (1 885 file); tổng audio
       19,0 MB; `.git` khoảng 43 MB.
 
+**Bước tiếp theo (chủ dự án duyệt, 2026-12-22), làm sau khi gộp PR #8:**
+
+1. PR nhỏ: mục 4 (nhắc học `.ics`), 8 (báo cáo tuần), 2 (nghe kiểu podcast), 3 (QR nhiều mã, quét trong app) trong
+   `docs/IDEAS.md`. Mục 7: đồng ý chế độ «thi như thật» tuỳ chọn, mặc định tắt (làm cùng thi thử A2).
+2. Bổ sung từ vựng A1 cho đủ ~780 (ưu tiên từ thông dụng của danh sách ТРКИ Элементарный, phân vào Unit có sẵn hoặc
+   thêm Unit ôn tập); sửa 2 test e2e chập chờn (`/admin/review` ở 375px, luồng từ điển ở 1280px).
+3. Lập kế hoạch Giai đoạn 3 (A2) để chủ dự án duyệt.
+
 ### PR 2c — bổ sung A1 cho đủ khung (nhánh `claude/a1-supplement-1797926440`, PR #7, đã gộp)
 
 Kế hoạch: A1-15 sức khoẻ (у меня́ боли́т, мне ну́жно / мо́жно / нельзя́), A1-16 thời tiết, A1-17 du lịch, ga tàu;
