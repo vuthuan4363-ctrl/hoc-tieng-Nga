@@ -1,8 +1,44 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #8 đã gộp; PR tiện ích nhỏ (IDEAS mục 4, 8, 2, 3) đã mở, chờ duyệt
+## Trạng thái: PR #2 đến #9 đã gộp; PR bổ sung từ vựng A1 (A1-22…A1-24, sửa 2 test chập chờn) đã mở, chờ duyệt
 
-### PR tiện ích nhỏ — IDEAS mục 4, 8, 2, 3 (nhánh `claude/ideas-small-1797931277`, từ main sau khi gộp #8)
+### PR từ vựng A1 — đủ ~780 từ, 3 Unit mới, sửa 2 test e2e chập chờn (nhánh `claude/a1-vocab-1797933174`)
+
+Chủ dự án yêu cầu (2026-12-22): bổ sung từ vựng A1 cho đủ ~780, ưu tiên từ thông dụng trong chủ điểm ТРКИ Элементарный,
+phân vào Unit có sẵn hoặc thêm Unit; kèm sửa 2 test e2e chập chờn. Nhánh tạo từ main trước khi #9 gộp, sau đó đã gộp main
+mới vào.
+
+- [x] **Sửa 2 test chập chờn** (commit riêng):
+  - `#/admin/review` vẽ hơn 2 000 mục một lúc, trên khổ điện thoại có lúc quá 5 giây nên test smoke hết giờ (lặp 25
+    lần: 5 lần hỏng). Nay hiện 50 mục đầu, nút «Hiện thêm»; lặp 25 lần: qua cả 25.
+  - Từ điển: hiệu ứng đồng bộ `?q=` chạy lại lúc trang vừa hiện và xoá chữ người dùng vừa gõ. Nay chỉ chạy khi `?q=`
+    thật sự đổi. Thêm test hồi quy gõ ngay khi ô tìm kiếm vừa xuất hiện (trước khi sửa: hỏng 5/5).
+- [x] **71 từ thêm vào 20 Unit có sẵn** (A1-02…A1-21), mỗi từ có trọng âm, IPA, các dạng, ví dụ, audio; thêm 34 bài
+      luyện dùng từ mới. Danh từ chỉ có số nhiều (де́ньги, о́вощи, выходны́е, кани́кулы) nay tra được cả theo dạng khai
+      báo (де́нег → де́ньги): `DictIndex.byForm` khi kiểm tra và bảng hình thái khi build. Sửa phát âm ску́чно → [ску́шна]
+      bằng `content/audio/overrides.json`.
+- [x] **A1-22 «В университе́те»** — 24 từ, 23 bài luyện: учи́ть / изуча́ть / учи́ться / занима́ться, на пе́рвом ку́рсе;
+      ь và ъ phân cách; văn hoá: thang điểm 5 và mùa thi.
+- [x] **A1-23 «Кто вы по профе́ссии?»** — 22 từ, 23 bài luyện: nghề dùng chung cho nam và nữ hoặc có cặp nam — nữ
+      (хоро́ший врач cho cả nữ); дава́ть, плати́ть, помога́ть + cách 3; за́нят / занята́; е cứng trong từ mượn
+      (ме́неджер); văn hoá: tuần 40 giờ, tên và phụ danh ở chỗ làm, không hỏi lương.
+- [x] **A1-24 «Как она́ вы́глядит?»** — 24 từ, 24 bài luyện: у неё ка́рие глаза́ (không есть), челове́к — лю́ди,
+      ребёнок — де́ти, похо́ж / похо́жа на + cách 4, ка́рие / ры́жие; и đọc [ы] sau ж, ш; 4 bài ôn tập các cách của A1;
+      văn hoá: khen và nhận xét ngoại hình.
+- [x] Hội thoại của 3 Unit đều do nhân vật nữ nói (Ма́ша, Минь, И́ра, Лан), nam giới chỉ được nhắc tới.
+- [x] Thi thử Элементарный: thêm 4 câu từ vựng–ngữ pháp (44 câu) về A1-22…A1-24.
+- [x] Kết quả: từ điển 640 → 796 mục; **cấp A1 651 mục, cộng A0 là 782**. Danh sách dựa trên chủ điểm của tối thiểu
+      Элементарный, chưa đối chiếu từng từ với bản chính thức (`docs/QUESTIONS.md` mục 3). Cố ý để lại cho A2: động
+      từ chuyển động có tiền tố, phần lớn cặp thể hoàn thành.
+- [x] Kiểm tra: `npm run check` sạch (221 unit test), e2e 160/160 (375 và 1280), JS lần tải đầu 85,1 KB gzip,
+      Lighthouse điện thoại hiệu năng 93–98, ba mục còn lại 100.
+- [x] Audio (MP3 32 kbps mono, Silero, giọng nữ): **A0 2,2 MB (387 file, không đổi); A1 15,6 → 19,1 MB (1 885 → 2 304
+      file)**. Audio vẫn tải theo Unit (quyết định 34).
+
+**Bước tiếp theo:** chủ dự án duyệt PR này; sau đó lập kế hoạch Giai đoạn 3 (A2) để duyệt. Mục 7 IDEAS («thi như thật»,
+tuỳ chọn, mặc định tắt) làm cùng thi thử A2.
+
+### PR tiện ích nhỏ — IDEAS mục 4, 8, 2, 3 (nhánh `claude/ideas-small-1797931277`, PR #9, đã gộp)
 
 Chủ dự án duyệt (2026-12-22): làm các mục 4, 8, 2, 3 trong `docs/IDEAS.md` thành một PR nhỏ, theo thứ tự đó; mỗi mục
 một commit kèm ảnh chụp. Không đổi nội dung học, không thêm audio.

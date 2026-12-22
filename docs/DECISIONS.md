@@ -130,3 +130,12 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - Chuỗi QR 800 ký tự mỗi mã: QR quá dày rất khó quét từ màn hình. Quét trong app bằng `BarcodeDetector`, không có
       thì jsQR (Apache-2.0, giấy phép ở `public/licenses/jsQR-LICENSE.txt`), tải riêng khi bấm «Quét». Không quét
       bằng dịch vụ ngoài.
+
+36. **Bổ sung từ vựng A1 tới ~780** (chủ dự án yêu cầu, 2026-12-22).
+    - Ưu tiên thêm từ vào Unit có sẵn khi hợp chủ điểm (71 từ); phần còn lại thành 3 Unit mới theo chủ điểm Элементарный
+      còn thiếu (học đại học, nghề nghiệp, tả người). Không dồn vào lexicon không có bài, để mọi từ A1 đều được dạy, có
+      bài luyện và audio.
+    - Danh từ chỉ có số nhiều: pymorphy3 đưa về dạng gốc số ít (де́ньги → деньга́), nên bộ kiểm tra và bảng hình thái tra
+      thêm theo các dạng khai báo trong `forms` của mục từ (`DictIndex.byForm`).
+    - Sửa phát âm TTS bằng danh sách ngoại lệ (`ску́чн` → `ску́шн`), không sửa văn bản hiển thị.
+    - Trang `#/admin/review` hiện từng trang 50 mục: nội dung đã hơn 2 000 mục, vẽ một lần làm điện thoại chậm.
