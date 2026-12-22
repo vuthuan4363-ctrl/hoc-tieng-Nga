@@ -19,6 +19,9 @@ tự, A1-20 quần áo và màu sắc, A1-21 nhà ở và đồ đạc trên nh�
       khác giữ nguyên với đồ vật); носи́ть (ношу́, но́сишь) và наде́ть; «hợp với ai»: cách 3 + идёт / иду́т; phát âm cụm phụ âm
       đầu từ (сви́тер, пла́тье, брю́ки), không chèn nguyên âm. Hội thoại trong cửa hàng: Продавщи́ца (xenia) và Минь
       (kseniya). Văn hoá: ăn mặc ở Nga, phòng gửi áo, cỡ quần áo. 23 từ.
+- [x] `validate:content` thêm luật: báo lỗi từ trộn chữ Kirin với chữ Latin hoặc tiếng Việt (gõ nhầm bàn phím). Luật tìm
+      ra và đã sửa «Хợp» (A1-20) và «гạch» (A1-06); A0-01 «[мамơ]» viết lại thành «ma-mơ». Ký hiệu phiên âm (ə, ʲ) vẫn được
+      phép, như «мəлако́» ở A0-05.
 - [ ] A1-21 nhà ở, đồ đạc.
 - [ ] Thi thử Элементарный: thêm câu hỏi về A1-15 trở đi.
 - [ ] Kiểm thử cuối, tài liệu, mở PR 2d.

@@ -165,6 +165,12 @@ function checkRussian(obj: unknown, file: string, level: Level | null, base = ''
   walkStrings(obj, (s, path, key) => {
     if (NON_TEXT_KEYS.has(key)) return;
     const where = base ? `${base}.${path}` : path;
+    // Một từ trộn chữ Kirin và chữ Latin hay tiếng Việt (gõ nhầm bàn phím: «Хợp», «гạch») là lỗi.
+    // Ký hiệu phiên âm (ə, ʲ…) nằm ngoài các dải dưới đây nên được phép: «мəлако́».
+    for (const m of s.normalize('NFC').matchAll(/[\p{L}\p{M}]+/gu)) {
+      if (/\p{Script=Cyrillic}/u.test(m[0]) && /[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]/u.test(m[0]))
+        err(file, where, `từ trộn chữ Kirin và chữ Latin: «${m[0]}»`);
+    }
     let prev = '';
     for (const t of tokenize(s)) {
       if (!t.ru) continue;
