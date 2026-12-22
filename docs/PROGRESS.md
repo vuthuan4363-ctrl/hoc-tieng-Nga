@@ -1,8 +1,22 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #9 đã gộp; PR bổ sung từ vựng A1 (A1-22…A1-24, sửa 2 test chập chờn) đã mở, chờ duyệt
+## Trạng thái: PR #2 đến #10 đã gộp; kế hoạch Giai đoạn 3a (A2) đã viết, chờ chủ dự án duyệt
 
-### PR từ vựng A1 — đủ ~780 từ, 3 Unit mới, sửa 2 test e2e chập chờn (nhánh `claude/a1-vocab-1797933174`)
+### Kế hoạch Giai đoạn 3a — A2 (`docs/PLAN-A2.md`, chỉ tài liệu, chưa code)
+
+Chủ dự án yêu cầu (2026-12-22): lập kế hoạch A2 để duyệt, gồm danh sách Unit theo chủ điểm, phạm vi ngữ pháp, mục tiêu
+từ vựng ~1 300, truyện đọc song ngữ, thi thử Базовый có chế độ «thi như thật» tuỳ chọn, ước lượng số PR.
+
+- [x] Kế hoạch: 24 Unit trong 7 khối (cách số ít, đại từ và số nhiều, thể, chuyển động, so sánh và câu phức, thời
+      gian, -ся và ôn tập), ~520 từ mới; thư viện đọc 10 truyện (7 tự soạn, 3 truyện Толсто́й hết bản quyền); thi
+      thử Базовый và chế độ «thi như thật» dùng chung cho A1 và A2; trò chơi «Động từ chuyển động», «Hội thoại nhập
+      vai»; khoảng 9 PR.
+- [ ] Chờ chủ dự án trả lời 5 câu ở mục 9 của kế hoạch, trong đó có câu về tiền tố chuyển động: CLAUDE.md xếp vào B1,
+      chủ dự án muốn đưa vào A2.
+
+**Bước tiếp theo:** sau khi kế hoạch được duyệt, làm PR 3a-1 (hoặc theo thứ tự chủ dự án chọn).
+
+### PR từ vựng A1 — đủ ~780 từ, 3 Unit mới, sửa 2 test e2e chập chờn (nhánh `claude/a1-vocab-1797933174`, PR #10, đã gộp)
 
 Chủ dự án yêu cầu (2026-12-22): bổ sung từ vựng A1 cho đủ ~780, ưu tiên từ thông dụng trong chủ điểm ТРКИ Элементарный,
 phân vào Unit có sẵn hoặc thêm Unit; kèm sửa 2 test e2e chập chờn. Nhánh tạo từ main trước khi #9 gộp, sau đó đã gộp main
@@ -38,9 +52,6 @@ mới vào.
       Lighthouse điện thoại hiệu năng 92–98 (trang chủ 92), ba mục còn lại 100.
 - [x] Audio (MP3 32 kbps mono, Silero, giọng nữ): **A0 2,2 MB (387 file, không đổi); A1 15,6 → 19,1 MB (1 885 → 2 304
       file)**. Audio vẫn tải theo Unit (quyết định 34).
-
-**Bước tiếp theo:** chủ dự án duyệt PR này; sau đó lập kế hoạch Giai đoạn 3 (A2) để duyệt. Mục 7 IDEAS («thi như thật»,
-tuỳ chọn, mặc định tắt) làm cùng thi thử A2.
 
 ### PR tiện ích nhỏ — IDEAS mục 4, 8, 2, 3 (nhánh `claude/ideas-small-1797931277`, PR #9, đã gộp)
 

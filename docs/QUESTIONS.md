@@ -41,3 +41,6 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     chính thức hiện hành của Bộ Giáo dục Nga, nên con số này chỉ là ước lượng và có thể chỉnh trong file. Bài thi thử
     là đề tự soạn theo cấu trúc năm phần, ngắn hơn đề thật; chủ dự án có muốn bổ sung số câu cho sát thời lượng thi
     thật không?
+13. **Kế hoạch A2 (`docs/PLAN-A2.md`, mục 9).** Năm câu chờ chủ dự án: tiền tố động từ chuyển động ở A2 hay B1 (CLAUDE.md
+    mục 4.2 xếp vào B1); số Unit A2; nguồn văn bản truyện Толсто́й (mạng phiên này không mở được ru.wikisource.org hay
+    archive.org); có làm trò chơi «Chuỗi cách» không; thứ tự các PR.
