@@ -50,13 +50,23 @@ def norm_lemma(s: str) -> str:
     return LEMMA_ALIASES.get(s, s)
 
 
+def parse_lemma(p) -> str:
+    """Từ gốc để tra: OpenCorpora gộp so sánh cao nhất (лу́чший, ху́дший) vào хоро́ший, плохо́й; app coi chúng là mục riêng."""
+    if "Supr" in p.tag and p.tag.POS == "ADJF":
+        # inflect() trả «наихоро́ший»; chọn dạng giống đực cách 1 cùng gốc trong bảng dạng.
+        for f in p.lexeme:
+            if "Supr" in f.tag and {"sing", "masc", "nomn"} <= f.tag.grammemes and f.word[:3] == p.word[:3]:
+                return f.word
+    return norm_lemma(p.normal_form)
+
+
 PERSON_FORMS = {"pres1sg": {"1per", "sing"}, "pres2sg": {"2per", "sing"}, "pres3pl": {"3per", "plur"}}
 
 
 def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None):
     want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
     parses = morph.parse(lemma)
-    cands = [p for p in parses if norm_lemma(p.normal_form) == lemma]
+    cands = [p for p in parses if parse_lemma(p) == lemma]
     if not cands and pos == "noun" and gender == "pl":
         # Mục từ ghi ở số nhiều (де́ньги, о́вощи, выходны́е): pymorphy3 coi là số nhiều của деньга́, о́вощ,
         # выходно́й. Lấy đúng dạng số nhiều cách 1 đó; inflect() vẫn cho các cách số nhiều.
@@ -79,11 +89,11 @@ def main() -> int:
             if p.score < 0.0001 and lst:
                 continue
             tags = sorted(str(p.tag).replace(" ", ",").split(","))
-            sig = (norm_lemma(p.normal_form), tuple(tags))
+            sig = (parse_lemma(p), tuple(tags))
             if sig in seen:
                 continue
             seen.add(sig)
-            nf = norm_lemma(p.normal_form)
+            nf = parse_lemma(p)
             lst.append({"lemma": nf.replace("ё", "е"), "lemmaYo": nf, "tags": tags, "score": round(p.score, 4)})
         tokens[t] = lst
         words = {p.word for p in parses}
