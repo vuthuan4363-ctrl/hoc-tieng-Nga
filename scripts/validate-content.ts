@@ -712,6 +712,29 @@ if (existsSync(HUMAN)) {
   }
 }
 
+/* ---------- 7b. biến thể trọng âm (scripts/verify/verify_stress.py) ---------- */
+// Hai từ điển mở ghi trọng âm khác nhau ở cùng một từ gốc: nội dung phải dạy cả hai («cũng nói …»).
+const verifyPath = join(ROOT, 'content', '_generated', 'stress-verify.json');
+if (existsSync(verifyPath)) {
+  const sv = JSON.parse(readFileSync(verifyPath, 'utf8')) as {
+    words: Record<string, { kind: string; alt?: string[] }>;
+  };
+  const corpus = readdirSync(join(ROOT, 'content'), { recursive: true, encoding: 'utf8' })
+    .filter((f) => f.endsWith('.json') && !f.startsWith('_generated') && !f.startsWith('schema'))
+    .map((f) => readFileSync(join(ROOT, 'content', f), 'utf8').normalize('NFC'))
+    .join('\n');
+  for (const [w, r] of Object.entries(sv.words)) {
+    if (r.kind !== 'variant') continue;
+    const missing = (r.alt ?? []).filter((a) => a !== w && !corpus.includes(a.normalize('NFC')));
+    if (missing.length)
+      warn(
+        'content/_generated/stress-verify.json',
+        w,
+        `biến thể trọng âm: nguồn còn ghi ${missing.join(', ')} — thêm ghi chú «cũng nói …» để dạy cả hai`,
+      );
+  }
+}
+
 /* ---------- 8. trạng thái duyệt ---------- */
 let unreviewed = 0;
 let reviewedCount = 0;

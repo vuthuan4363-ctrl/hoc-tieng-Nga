@@ -40,8 +40,11 @@ RAW = os.path.join(CACHE, "commons")
 OUT_DIR = os.path.join(ROOT, "public", "audio", "human")
 HUMAN_JSON = os.path.join(ROOT, "content", "audio", "human.json")
 API = "https://commons.wikimedia.org/w/api.php"
-# Tên chương trình chung, không chứa thông tin cá nhân hay dự án.
-UA = "static-site-content-check/1.0 (offline build tool)"
+# User-Agent theo chính sách của Wikimedia (meta.wikimedia.org/wiki/User-Agent_policy). Mặc định chỉ có tên chương
+# trình chung, không chứa thông tin cá nhân; Wikimedia giới hạn tốc độ loại này rất gắt (chờ tới 10 phút).
+# Chủ dự án có thể tự đặt WIKIMEDIA_CONTACT (email hoặc URL liên hệ) để được giới hạn rộng hơn.
+_CONTACT = os.environ.get("WIKIMEDIA_CONTACT", "").strip()
+UA = f"static-site-content-check/1.0 ({_CONTACT or 'offline build tool'})"
 
 LICENSE_OK = re.compile(r"^(cc0( 1\.0)?|cc[ -]by([ -]sa)?[ -]\d\.\d( [a-z-]+)?)$", re.I)
 FEMALE_F0 = 165.0
@@ -194,20 +197,23 @@ def main(dry: bool, finalize: bool = False) -> None:
             continue
         akey = os.path.splitext(os.path.basename(m["file"]))[0]
         picks[akey] = {"text": m["text"], "files": good}
-    titles = sorted({f for p in picks.values() for f in p["files"]})
+    # Thứ tự xử lý: vòng 1 lấy một file cho mỗi từ theo thứ tự bài học (A0 → A2), vòng 2 file thứ hai…
+    # Wikimedia giới hạn tốc độ, nên nếu phải dừng giữa chừng thì phần đã xong vẫn dùng được ngay.
+    # Trong mỗi từ, file Lingua Libre (LL-…) trước: thu mới hơn, nhiều người thu.
+    for p in picks.values():
+        p["files"].sort(key=lambda t: (not t.startswith("LL-"), t))
+    titles, seen = [], set()
+    for rnd in range(max((len(p["files"]) for p in picks.values()), default=0)):
+        for p in picks.values():
+            if rnd < len(p["files"]) and p["files"][rnd] not in seen:
+                seen.add(p["files"][rnd])
+                titles.append(p["files"][rnd])
     print(f"{len(targets)} từ đầu mục; có file đúng trọng âm: {len(picks)} ({len(titles)} file); bỏ: {skipped}", flush=True)
     if dry:
         return
 
     meta_path = os.path.join(CACHE, "commons-meta.json")
     meta = json.load(open(meta_path)) if os.path.exists(meta_path) else {}
-    missing = [t for t in titles if t not in meta]
-    if missing and not finalize:
-        def save(part):
-            json.dump({**meta, **part}, open(meta_path, "w"), ensure_ascii=False, indent=1)
-
-        meta.update(commons_meta(missing, save))
-        save({})
 
     from faster_whisper import WhisperModel
 
@@ -219,10 +225,18 @@ def main(dry: bool, finalize: bool = False) -> None:
     os.makedirs(OUT_DIR, exist_ok=True)
     checks_path = os.path.join(CACHE, "commons-checks.json")
     checks = json.load(open(checks_path)) if os.path.exists(checks_path) else {}
-    reasons = {"license": 0, "asr": 0, "duration": 0, "download": 0}
-    for t in titles:
+    for i, t in enumerate(titles):
         if t in checks:
             continue
+        if not finalize and t not in meta:
+            # Lấy giấy phép cho 50 file kế tiếp chưa có (một lần gọi API).
+            nxt = [x for x in titles[i:] if x not in meta][:50]
+            meta.update(commons_meta(nxt))
+            json.dump(meta, open(meta_path, "w"), ensure_ascii=False, indent=1)
+            # Ghi kết quả tới đây để dừng giữa chừng vẫn dùng được.
+            json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
+            write_human(picks, checks, meta)
+            print(f"  đã kiểm {len(checks)}/{len(titles)} file", flush=True)
         if finalize and (t not in meta or not os.path.exists(os.path.join(RAW, re.sub(r"[^\w.-]", "_", t)))):
             continue  # chưa tải: để lần chạy sau
         md = meta.get(t) or {}
@@ -257,6 +271,13 @@ def main(dry: bool, finalize: bool = False) -> None:
             print(f"  đã kiểm {len(checks)}/{len(titles)}", flush=True)
     json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
 
+    json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
+    write_human(picks, checks, meta)
+
+
+def write_human(picks: dict, checks: dict, meta: dict) -> None:
+    """Chọn file tốt nhất cho mỗi từ trong số đã kiểm, chuyển MP3, ghi content/audio/human.json."""
+    reasons = {"license": 0, "asr": 0, "duration": 0, "download": 0}
     human = json.load(open(HUMAN_JSON))
     commons = {}
     for akey, p in sorted(picks.items()):

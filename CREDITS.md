@@ -25,6 +25,20 @@ Không dùng nội dung, audio, hình ảnh hay đáp án của bất kỳ giáo
 Ghi công theo yêu cầu CC BY-SA: «Dữ liệu hình thái: © OpenCorpora, CC BY-SA». Dòng này cũng xuất hiện ở trang
 «Giới thiệu & bản quyền» trong ứng dụng.
 
+### Dữ liệu và công cụ kiểm chứng nội dung (chỉ lúc build, xem `docs/VERIFY.md`)
+
+Dùng để **đối chiếu** trọng âm, bảng biến cách và phát âm của nội dung tự soạn; không đóng gói vào ứng dụng. Ở
+12 dạng từ mà nội dung đánh trọng âm sai, vị trí trọng âm đã được sửa theo hai nguồn dưới đây (danh sách trong
+`docs/VERIFY-REPORT.md` và `content/_generated/stress-fixes.json`).
+
+| Thành phần                                                                                                                                                                                                                            | Dùng cho                                                                                          | Giấy phép                                                                                  |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Dữ liệu từ điển [OpenRussian](https://en.openrussian.org) — kho [Badestrand/russian-dictionary](https://github.com/Badestrand/russian-dictionary) (bản CSV, commit `50e210c`, 2021-08-09)                                             | Đối chiếu trọng âm mọi dạng từ, đối chiếu bảng 6 cách                                             | CC BY-SA 4.0 — © OpenRussian.org và cộng đồng đóng góp                                     |
+| Dữ liệu tiếng Nga của [Wiktionary](https://en.wiktionary.org) (tiếng Anh), trích bằng [wiktextract](https://github.com/tatuylonen/wiktextract) và phát hành tại [kaikki.org](https://kaikki.org/dictionary/Russian/) (bản 2026-10-30) | Đối chiếu trọng âm và bảng biến cách; tìm liên kết tới bản thu phát âm trên Wikimedia Commons     | CC BY-SA 4.0 và GFDL (theo Wiktionary) — © các tác giả Wiktionary; trích xuất: Tatu Ylonen |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) 1.2.1, [CTranslate2](https://github.com/OpenNMT/CTranslate2) 4.9.4                                                                                                        | Chạy nhận dạng giọng nói offline để kiểm phát âm toàn bộ audio giọng máy                          | MIT                                                                                        |
+| Mô hình Whisper `small` và `medium` (OpenAI), bản chuyển đổi [Systran/faster-whisper-small](https://huggingface.co/Systran/faster-whisper-small) / `-medium`                                                                          | Như trên                                                                                          | MIT                                                                                        |
+| [Parselmouth](https://github.com/YannickJadoul/Parselmouth) 0.4.7 (giao diện Python của [Praat](https://www.fon.hum.uva.nl/praat/))                                                                                                   | Đo và chỉnh đường cao độ (F0) câu luyện ngữ điệu ИК; ước lượng giọng nam / nữ của bản thu Commons | **GPLv3** — chỉ là công cụ chạy lúc build, **không** đóng gói hay phân phối cùng ứng dụng  |
+
 ## 3. Giọng đọc và công cụ TTS (dùng lúc build)
 
 Audio trong `public/audio/` được sinh sẵn lúc build bằng **Silero TTS**, chạy offline. Ứng dụng chỉ phát file mp3 đã
@@ -54,13 +68,17 @@ Ghi chú:
 
 ### Giọng người thật
 
-Bản thu người thật (`public/audio/human/`) được dùng thay cho giọng máy khi có. Mỗi người thu phải ký giấy đồng ý và
-được ghi trong `content/audio/human.json` (xem `docs/RECORDING-GUIDE.md`). **Hiện chưa có bản thu người thật nào.**
+Bản thu người thật (`public/audio/human/`) được dùng thay cho giọng máy khi có. Có hai nguồn, cả hai ghi trong
+`content/audio/human.json`:
 
-### Giọng người thật
-
-Bản thu người thật (`public/audio/human/`) được dùng thay cho giọng máy khi có. Mỗi người thu phải ký giấy đồng ý và
-được ghi trong `content/audio/human.json` (xem `docs/RECORDING-GUIDE.md`). **Hiện chưa có bản thu người thật nào.**
+1. **Người thu của dự án**: ký giấy đồng ý, ghi ở `speakers` / `files` (xem `docs/RECORDING-GUIDE.md`). Hiện chưa có.
+2. **Wikimedia Commons / Lingua Libre** (mục `commons`): bản thu phát âm từ vựng do cộng đồng Wiktionary và
+   [Lingua Libre](https://lingualibre.org) đóng góp, tìm qua liên kết audio trong dữ liệu Wiktionary của kaikki.org.
+   Chỉ nhận file có giấy phép **CC0, CC BY hoặc CC BY-SA** (đọc từ Commons cho **từng file**). Với mỗi file, mục
+   `commons` ghi: tên file trên Commons, **tác giả**, **giấy phép** và liên kết giấy phép, liên kết trang nguồn, và
+   các thay đổi đã làm (cắt khoảng lặng hai đầu, chuẩn hoá âm lượng, chuyển MP3 32 kbps mono). Danh sách đầy đủ cũng
+   hiện ở trang «Giới thiệu & bản quyền» của ứng dụng. Các file này giữ nguyên giấy phép gốc của từng file (file CC
+   BY-SA phân phối lại theo CC BY-SA cùng phiên bản), không theo giấy phép của audio giọng máy.
 
 ## 4. Phông chữ
 

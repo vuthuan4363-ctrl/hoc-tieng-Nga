@@ -923,6 +923,15 @@ export interface AudioIndexItem {
   credit?: { author: string; license: string; source: string };
 }
 
+/** public/data/common/audio-credits.json — ghi công từng bản thu người thật lấy từ Commons. */
+export interface AudioCredit {
+  text: string;
+  file: string;
+  author: string;
+  license: string;
+  source: string;
+}
+
 /** Nhóm audio theo Unit (hoặc từ điển cấp, test xếp lớp, thư viện bài tập). */
 export interface AudioIndexGroup {
   id: string;

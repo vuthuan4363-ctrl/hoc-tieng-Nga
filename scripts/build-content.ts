@@ -28,6 +28,7 @@ import {
 } from 'node:fs';
 import { join } from 'node:path';
 import {
+  type AudioCredit,
   type AudioIndexGroup,
   type Catalog,
   type DictEntry,
@@ -400,9 +401,7 @@ const asrOf = (key: string) => {
   return r ? { ok: r.ok, score: r.score, ...(r.heard ? { heard: r.heard } : {}) } : undefined;
 };
 const commonsMeta =
-  readJson<{ commons?: Record<string, { author: string; license: string; source: string }> }>(
-    'content/audio/human.json',
-  )?.commons ?? {};
+  readJson<{ commons?: Record<string, AudioCredit> }>('content/audio/human.json')?.commons ?? {};
 const groups = new Map<string, AudioIndexGroup>();
 const unitTitle = new Map(
   c.units.map((u) => [u.file, `${u.data.id.toUpperCase()} · ${u.data.titleRu}`]),
@@ -445,6 +444,17 @@ for (const it of audioItems) {
   });
 }
 write('common/audio-index.json', [...groups.values()]);
+const credits: AudioCredit[] = Object.entries(commonsMeta)
+  .filter(([k]) => humanSet.has(k))
+  .map(([, m]) => ({
+    text: m.text,
+    file: m.file,
+    author: m.author,
+    license: m.license,
+    source: m.source,
+  }))
+  .sort((a, b) => a.text.localeCompare(b.text, 'ru'));
+write('common/audio-credits.json', credits);
 
 const hash = createHash('sha1')
   .update(JSON.stringify({ catalog, files }))
