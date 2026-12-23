@@ -63,6 +63,17 @@ def norm(s: str) -> str:
     return " ".join(s.split())
 
 
+def ref_norm(text: str) -> str:
+    """Văn bản gốc như giọng máy thật sự đọc: phần phiên âm «вода́ [вада́]» được đọc thành tiếng và nghe như chính
+    từ đứng trước (Whisper viết «вода вода»), nên thay phần trong ngoặc bằng từ đó."""
+    text = re.sub(r"([^\s\[\],]+)\s*\[[^\]]*\]", r"\1 \1", text)
+    return norm(text)
+
+
+def score_of(text: str, heard: str) -> float:
+    return round(similarity(ref_norm(text), norm(heard)), 3)
+
+
 def similarity(a: str, b: str) -> float:
     if not a and not b:
         return 1.0
@@ -116,7 +127,7 @@ def main() -> None:
         for line in open(os.path.join(CACHE, "asr-small.jsonl")):
             r = json.loads(line)
             small[r["file"]] = r
-        todo = [m for m in todo if m["file"] in small and small[m["file"]]["score"] < PASS]
+        todo = [m for m in todo if m["file"] in small and score_of(m["text"], small[m["file"]]["heard"]) < PASS]
     if args.limit:
         todo = todo[: args.limit]
     print(f"{len(manifest)} file, đã chép {len(done)}, cần chép {len(todo)} (mô hình {args.model}).", flush=True)
@@ -143,8 +154,7 @@ def main() -> None:
                 vad_filter=False,
             )
             heard = " ".join(s.text.strip() for s in segs).strip()
-            ref, hyp = norm(m["text"]), norm(heard)
-            score = round(similarity(ref, hyp), 3)
+            score = score_of(m["text"], heard)
             rec = {"file": m["file"], "heard": heard, "score": score, "md5": file_md5(os.path.join(ROOT, m["file"]))}
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
             fh.flush()
@@ -173,6 +183,7 @@ def summarize() -> None:
                 r["file"], file_md5(os.path.join(ROOT, r["file"]))
             ):
                 continue  # file đã đổi sau lần chép này
+            r = {**r, "score": score_of(manifest[r["file"]]["text"], r["heard"])}
             prev = res.get(r["file"])
             # Lượt sau chỉ thay kết quả nếu nghe khớp hơn (Whisper nhỏ hay nghe nhầm từ đơn).
             if prev is None or r["score"] > prev["score"]:
@@ -185,7 +196,7 @@ def summarize() -> None:
         entry = {"score": r["score"], "ok": ok}
         if not ok:
             entry["heard"] = r["heard"]
-            entry["diff"] = word_diff(norm(m["text"]), norm(r["heard"]))
+            entry["diff"] = word_diff(ref_norm(m["text"]), norm(r["heard"]))
             entry["text"] = m["text"]
         files[key] = entry
     total = len(files)

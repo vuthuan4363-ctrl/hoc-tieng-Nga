@@ -77,6 +77,10 @@ function ItemRow({
           {item.where} · giọng {item.human ? 'người thật' : item.voice} · tên file{' '}
           <code>{item.key}.mp3</code>
         </span>
+        {!item.human && item.asr && !item.asr.ok && (
+          <span class={p.sub}>Whisper nghe thành «{item.asr.heard ?? ''}»</span>
+        )}
+        {item.ik && !item.ik.ok && <span class={p.sub}>Ngữ điệu: {item.ik.fails.join('; ')}</span>}
         {item.credit && (
           <span class={p.sub}>
             Bản thu: {item.credit.author} · {item.credit.license} · {item.credit.source}
@@ -86,14 +90,12 @@ function ItemRow({
           {item.human && <Badge tone="ok">Người thật</Badge>}
           {!item.human && item.asr && (
             <Badge tone={item.asr.ok ? 'ok' : 'bad'}>
-              {item.asr.ok
-                ? `Whisper nghe đúng (${Math.round(item.asr.score * 100)}%)`
-                : `Whisper nghe thành «${item.asr.heard ?? ''}» (${Math.round(item.asr.score * 100)}%)`}
+              Whisper {item.asr.ok ? 'nghe đúng' : 'nghe lệch'} {Math.round(item.asr.score * 100)}%
             </Badge>
           )}
           {item.ik && (
             <Badge tone={item.ik.ok ? 'ok' : 'bad'}>
-              {item.ik.ok ? 'Ngữ điệu đạt mẫu ИК' : `Ngữ điệu: ${item.ik.fails.join('; ')}`}
+              {item.ik.ok ? 'Ngữ điệu đạt mẫu ИК' : 'Ngữ điệu chưa đạt mẫu ИК'}
             </Badge>
           )}
           {issue && (
