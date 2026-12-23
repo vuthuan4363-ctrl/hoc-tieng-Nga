@@ -1,10 +1,10 @@
 import { expect, expectNoSeriousA11y, gotoApp, markUnitsPassed, test } from './fixtures';
 
-test('chưa học bài nào: vẫn thấy đủ 3 trò, đang khoá, có cách mở', async ({ page }) => {
+test('chưa học bài nào: vẫn thấy đủ 4 trò, đang khoá, có cách mở', async ({ page }) => {
   await gotoApp(page, '/games');
   const cards = page.getByRole('list', { name: 'Các trò chơi' }).getByRole('listitem');
-  await expect(cards).toHaveCount(3);
-  for (const name of ['Ghép cặp', 'Nghe và gõ', 'Săn trọng âm']) {
+  await expect(cards).toHaveCount(4);
+  for (const name of ['Ghép cặp', 'Nghe và gõ', 'Săn trọng âm', 'Chuỗi cách']) {
     const card = cards.filter({ hasText: name });
     await expect(card.getByText('Đang khoá')).toBeVisible();
     await expect(card.getByText(/Cách mở:.*Từ mới.*Unit «Chữ quen và chữ lạ»/)).toBeVisible();
@@ -16,7 +16,7 @@ test('chưa học bài nào: vẫn thấy đủ 3 trò, đang khoá, có cách m
   await expect(page).toHaveURL(/#\/unit\/a0-01\/vocab$/);
 });
 
-test.describe('ba trò chơi với từ đã học', () => {
+test.describe('các trò chơi với từ đã học', () => {
   test.beforeEach(async ({ page }) => {
     await gotoApp(page, '/');
     await markUnitsPassed(page, [
@@ -92,5 +92,36 @@ test.describe('ba trò chơi với từ đã học', () => {
       await dlg.getByRole('button', { name: /Tiếp tục|Xem kết quả/ }).click();
     }
     await expect(dlg.getByText(/Đúng \d+\/10/)).toBeVisible();
+  });
+
+  test('Chuỗi cách (dễ): chọn dạng cho đủ 5 cách số ít của 3 danh từ', async ({ page }) => {
+    await page.getByRole('link', { name: 'Chơi Chuỗi cách' }).click();
+    const dlg = page.getByRole('dialog');
+    await expect(dlg.getByRole('list', { name: /Sáu cách số ít của/ })).toBeVisible();
+    await expectNoSeriousA11y(page, 'cases');
+    for (let i = 0; i < 15; i++) {
+      await dlg
+        .getByRole('group', { name: /chọn dạng đúng/ })
+        .getByRole('button')
+        .first()
+        .click();
+      await expect(dlg.getByRole('status').first()).toBeVisible();
+      if (i === 0) await expectNoSeriousA11y(page, 'cases-feedback');
+      await dlg.getByRole('button', { name: /Tiếp tục|Từ tiếp theo|Xem kết quả/ }).click();
+    }
+    await expect(dlg.getByText(/Đúng \d+\/15/)).toBeVisible();
+  });
+
+  test('Chuỗi cách (khó): gõ dạng số nhiều, có phản hồi cụ thể', async ({ page }) => {
+    await page.getByRole('radio', { name: 'Khó' }).click();
+    await page.getByRole('link', { name: 'Chơi Chuỗi cách' }).click();
+    await expect(page).toHaveURL(/g=cases&d=hard/);
+    const dlg = page.getByRole('dialog');
+    await expect(dlg.getByRole('list', { name: /Sáu cách số nhiều của/ })).toBeVisible();
+    await dlg.getByLabel('Cách 1 (кто? что?)').fill('кот');
+    await dlg.getByRole('button', { name: 'Kiểm tra' }).click();
+    await expect(dlg.getByText(/Cách 1 số nhiều của/)).toBeVisible();
+    await dlg.getByRole('button', { name: 'Tiếp tục' }).click();
+    await expect(dlg.getByLabel('Cách 2 (кого́? чего́?)')).toBeVisible();
   });
 });

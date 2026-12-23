@@ -96,6 +96,35 @@
   margin: 0;
   font-weight: 700;
 }
+.cases {
+  margin: 0 0 var(--sp-3);
+  font-size: var(--fs-sm);
+}
+.cases summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: var(--pri);
+}
+.cases table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.cases th,
+.cases td {
+  text-align: left;
+  padding: 4px var(--sp-2);
+  border-bottom: 1px solid var(--line);
+}
+.cases tbody th {
+  font-weight: 600;
+  color: var(--mute);
+}
+.cases td {
+  font-weight: 700;
+}
 .actions {
   display: flex;
   flex-wrap: wrap;

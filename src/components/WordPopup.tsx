@@ -3,7 +3,7 @@ import { BookOpen, Check, Plus, X } from 'lucide-preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { DictEntry } from '../../content/schema';
 import { loadLexicon, lookupWord, type WordLookup } from '../lib/data';
-import { GENDER_VI, POS_VI, describeTags } from '../lib/morph-labels';
+import { CASE_INFO, GENDER_VI, POS_VI, describeTags } from '../lib/morph-labels';
 import { addWordCards } from '../lib/progress';
 import { wordCardId } from '../lib/srs';
 import { getStore } from '../lib/store';
@@ -64,6 +64,7 @@ export function EntryDetails({ entry, headingId }: { entry: DictEntry; headingId
           ))}
         </dl>
       )}
+      {entry.cases && <CasesTable entry={entry} />}
       {entry.note && <p>{entry.note}</p>}
       {entry.viNote && (
         <p>
@@ -80,6 +81,36 @@ export function EntryDetails({ entry, headingId }: { entry: DictEntry; headingId
         </div>
       ))}
     </>
+  );
+}
+
+/** Bảng 6 cách của danh từ (thu gọn mặc định để thẻ tra từ gọn). */
+function CasesTable({ entry }: { entry: DictEntry }) {
+  const { sg, pl } = entry.cases!;
+  return (
+    <details class={s.cases}>
+      <summary>Bảng 6 cách</summary>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Cách</th>
+            {sg && <th scope="col">Số ít</th>}
+            {pl && <th scope="col">Số nhiều</th>}
+          </tr>
+        </thead>
+        <tbody>
+          {CASE_INFO.map((c, i) => (
+            <tr key={c.n}>
+              <th scope="row">
+                {c.n} <span lang="ru">{c.q}</span>
+              </th>
+              {sg && <td lang="ru">{sg[i]}</td>}
+              {pl && <td lang="ru">{pl[i]}</td>}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </details>
   );
 }
 

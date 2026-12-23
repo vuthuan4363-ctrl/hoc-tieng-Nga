@@ -1,6 +1,6 @@
 /* eslint-disable react-hooks/exhaustive-deps -- mỗi lượt chơi chọn từ đúng một lần khi mở (component được gắn lại bằng key khi chơi lại); các effect chỉ chạy khi đổi câu. */
 /**
- * Ba trò chơi đầu tiên (CLAUDE.md mục 7): Ghép cặp có tính giờ, Nghe và gõ, Săn trọng âm.
+ * Trò chơi (CLAUDE.md mục 7): Ghép cặp có tính giờ, Nghe và gõ, Săn trọng âm, Chuỗi cách.
  * Mỗi trò nhận danh sách từ người học đã học và báo kết quả cho GamePlay.
  * Tính giờ của Ghép cặp là đồng hồ bấm giờ đếm lên (không đếm ngược gây áp lực).
  */
@@ -10,18 +10,25 @@ import { Button, cls } from '../../components/ui';
 import { Snail, Volume2 } from 'lucide-preact';
 import { SLOW_RATE, play } from '../../lib/audio';
 import {
+  CASE_INFO,
   SETTINGS,
+  accusativeNote,
+  caseForms,
+  caseOptions,
+  caseSteps,
   clock,
   gradeListen,
   listenHint,
   matchRounds,
   pickWords,
+  sameForm,
   shuffle,
   type Difficulty,
   type GameWord,
 } from '../../lib/games';
-import type { Verdict } from '../../lib/grading';
+import { gradeText, type Verdict } from '../../lib/grading';
 import { isRuVowel, stressedVowelIndex, stripStress } from '../../lib/russian';
+import { AudioButton } from '../../components/AudioButton';
 import { CheckButton, ChromeContext } from '../exercises/chrome';
 import { Feedback } from '../exercises/Feedback';
 import s from '../exercises/Exercise.module.css';
@@ -349,6 +356,186 @@ export function StressGame({
             expected={w.ru}
             explain={`Trọng âm rơi vào nguyên âm thứ ${answer + 1}: «${w.ru}» (${w.vi}).`}
             bucket={w.level}
+          />
+        )}
+      </div>
+    </ChromeContext.Provider>
+  );
+}
+
+/* ------------------------------ Chuỗi cách ------------------------------ */
+
+type StepResult = { form: string; verdict: Verdict };
+
+export function CasesGame({
+  pool,
+  difficulty,
+  rand,
+  weak,
+  footer,
+  onProgress,
+  onFinish,
+}: GameProps) {
+  const cfg = SETTINGS.cases[difficulty];
+  const steps = caseSteps(cfg.number);
+  const words = useMemo(() => pickWords(pool, cfg.nouns, rand, weak), []);
+  const total = words.length * steps.length;
+  const [wi, setWi] = useState(0);
+  const [si, setSi] = useState(0);
+  const [done, setDone] = useState<Record<number, StepResult>>({});
+  const [value, setValue] = useState('');
+  const [res, setRes] = useState<{ verdict: Verdict; messages: string[]; picked?: string } | null>(
+    null,
+  );
+  const missed = useRef(new Map<string, GameWord>());
+  const hit = useRef(0);
+  const start = useRef(Date.now());
+  const w = words[wi]!;
+  const forms = caseForms(w, cfg.number)!;
+  const ci = steps[si]!;
+  const answer = forms[ci]!;
+  const options = useMemo(
+    () => (cfg.input === 'choice' ? caseOptions(forms, ci, rand) : []),
+    [wi, si],
+  );
+  const numLabel = cfg.number === 'sg' ? 'số ít' : 'số nhiều';
+
+  useEffect(() => {
+    onProgress(wi * steps.length + si, total, `Từ ${wi + 1}/${words.length} · cách ${ci + 1}`);
+    setValue('');
+    setRes(null);
+  }, [wi, si]);
+
+  const record = (verdict: Verdict, messages: string[], picked?: string) => {
+    if (verdict === 'wrong') missed.current.set(w.id, w);
+    else hit.current++;
+    setDone({ ...done, [ci]: { form: answer, verdict } });
+    setRes({ verdict, messages, picked });
+  };
+  const choose = (opt: string) => {
+    if (res) return;
+    record(sameForm(opt, answer) ? 'correct' : 'wrong', [], opt);
+  };
+  const check = () => {
+    const r = gradeText(value, [answer]);
+    record(
+      r.verdict,
+      r.feedback.map((f) => f.message).filter((m) => !m.startsWith('Chưa đúng. Đáp án')),
+    );
+  };
+  const next = () => {
+    if (si + 1 < steps.length) return setSi(si + 1);
+    if (wi + 1 < words.length) {
+      setDone({});
+      setSi(0);
+      setWi(wi + 1);
+      return;
+    }
+    const all = words.map((x) => x.id);
+    onFinish({
+      correct: hit.current,
+      total,
+      seconds: Math.round((Date.now() - start.current) / 1000),
+      missed: [...missed.current.values()],
+      hit: all.filter((id) => !missed.current.has(id)),
+    });
+  };
+  const lastStep = si + 1 === steps.length && wi + 1 === words.length;
+  const note = ci === 3 ? accusativeNote(forms, cfg.number) : null;
+  const explain = [`Cách ${ci + 1} ${numLabel} của «${w.ru}»: «${answer}».`, note]
+    .filter(Boolean)
+    .join(' ');
+
+  return (
+    <ChromeContext.Provider
+      value={{
+        footer,
+        onContinue: next,
+        continueLabel: lastStep
+          ? 'Xem kết quả'
+          : si + 1 === steps.length
+            ? 'Từ tiếp theo'
+            : 'Tiếp tục',
+      }}
+    >
+      <div class={s.ex}>
+        <p class={s.instruction}>
+          {cfg.input === 'choice' ? 'Chọn' : 'Gõ'} dạng đúng của danh từ ở từng cách ({numLabel}).
+        </p>
+        <div class={g.caseHead}>
+          <span lang="ru" class={g.caseWord}>
+            {w.ru}
+          </span>
+          <AudioButton text={w.ru} bucket={w.level} voice={w.voice} small />
+          <span class={g.caseMeaning}>{w.vi}</span>
+        </div>
+        <ol class={g.chain} aria-label={`Sáu cách ${numLabel} của ${stripStress(w.ru)}`}>
+          {CASE_INFO.map((c, i) => {
+            const given = cfg.number === 'sg' && i === 0;
+            const d = done[i];
+            const current = i === ci && !d;
+            return (
+              <li
+                key={i}
+                class={cls(
+                  g.chainRow,
+                  current && g.chainNow,
+                  d && (d.verdict === 'wrong' ? g.chainBad : g.chainOk),
+                )}
+                aria-current={current ? 'step' : undefined}
+              >
+                <span class={g.chainNum} aria-hidden="true">
+                  {c.n}
+                </span>
+                <span class={g.chainQ}>
+                  <span class="visually-hidden">Cách {c.n}: </span>
+                  <span lang="ru">{c.q}</span>
+                </span>
+                <span class={g.chainForm} lang="ru">
+                  {given ? forms[0] : d ? d.form : current ? '?' : '…'}
+                </span>
+              </li>
+            );
+          })}
+        </ol>
+        {cfg.input === 'choice' ? (
+          <div class={g.caseOpts} role="group" aria-label={`Cách ${ci + 1}: chọn dạng đúng`}>
+            {options.map((o) => (
+              <button
+                key={o}
+                type="button"
+                lang="ru"
+                class={cls(
+                  g.caseOpt,
+                  res && sameForm(o, answer) && s.optCorrect,
+                  res && res.picked === o && !sameForm(o, answer) && s.optWrong,
+                )}
+                disabled={!!res}
+                onClick={() => choose(o)}
+              >
+                {o}
+              </button>
+            ))}
+          </div>
+        ) : (
+          <>
+            <RuInput
+              key={`${wi}-${si}`}
+              label={`Cách ${ci + 1} (${CASE_INFO[ci]!.q})`}
+              value={value}
+              onInput={setValue}
+              disabled={!!res}
+              onEnter={() => !res && value.trim() && check()}
+            />
+            {!res && <CheckButton disabled={!value.trim()} onClick={check} />}
+          </>
+        )}
+        {res && (
+          <Feedback
+            verdict={res.verdict}
+            messages={res.verdict === 'correct' ? [] : res.messages}
+            expected={answer}
+            explain={explain}
           />
         )}
       </div>

@@ -60,7 +60,23 @@ def parse_lemma(p) -> str:
     return norm_lemma(p.normal_form)
 
 
+CASES = ["nomn", "gent", "datv", "accs", "ablt", "loct"]
+
 PERSON_FORMS = {"pres1sg": {"1per", "sing"}, "pres2sg": {"2per", "sing"}, "pres3pl": {"3per", "plur"}}
+
+
+def lemma_parses(morph, lemma: str, pos: str, gender: str | None = None):
+    """Mọi phân tích của từ gốc (từ đồng âm: стул «cái ghế» và стул «phân» có bảng dạng khác nhau)."""
+    first = lemma_parse(morph, lemma, pos, gender)
+    if first is None:
+        return []
+    want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
+    rest = [
+        p
+        for p in morph.parse(lemma)
+        if parse_lemma(p) == parse_lemma(first) and (not want or p.tag.POS in want)
+    ]
+    return [first] + [p for p in rest if p.methods_stack != first.methods_stack or str(p.tag) != str(first.tag)]
 
 
 def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None):
@@ -117,11 +133,31 @@ def main() -> int:
     checks = {}
     for e in data["entries"]:
         forms = e.get("forms") or {}
-        if not forms:
+        cases = e.get("cases") or {}
+        if not forms and not cases:
             continue
         lemma = plain(e["ru"])
         p = lemma_parse(morph, lemma, e["pos"], e.get("gender"))
         res = {}
+        # Bảng 6 cách (trường `cases`): sg1…sg6, pl1…pl6.
+        for num, gnum in (("sg", "sing"), ("pl", "plur")):
+            for i, value in enumerate(cases.get(num) or []):
+                gr = {CASES[i], gnum}
+                got = None
+                ok = None
+                if p is not None:
+                    f = p.inflect(gr)
+                    got = f.word if f else None
+                    variants = {
+                        key(x.word)
+                        for q in lemma_parses(morph, lemma, e["pos"], e.get("gender"))
+                        for x in q.lexeme
+                        if gr <= set(x.tag.grammemes)
+                    }
+                    if got is not None:
+                        variants.add(key(got))
+                    ok = (key(value) in variants) if variants else None
+                res[f"{num}{i + 1}"] = {"given": value, "pymorphy": got, "ok": ok}
         for field, value in forms.items():
             got = None
             if p is not None:

@@ -133,6 +133,18 @@ export const formsSchema = z
   .strict();
 export type Forms = z.infer<typeof formsSchema>;
 
+/**
+ * Bảng 6 cách của danh từ (cách 1…6, có trọng âm): số ít và số nhiều. Dùng cho trò chơi «Chuỗi cách» và thẻ tra từ.
+ * Danh từ chỉ có số nhiều (де́ти, часы́) chỉ có `pl`. Được kiểm tra chéo bằng pymorphy3 lúc build.
+ */
+export const casesSchema = z
+  .object({
+    sg: z.array(ru).length(6).optional(),
+    pl: z.array(ru).length(6).optional(),
+  })
+  .strict();
+export type Cases = z.infer<typeof casesSchema>;
+
 export const entrySchema = z
   .object({
     id,
@@ -148,6 +160,7 @@ export const entrySchema = z
     /** id của từ cặp thể (động từ). */
     aspectPair: id.optional(),
     forms: formsSchema.optional(),
+    cases: casesSchema.optional(),
     /** Ghi chú cách dùng (tiếng Việt). */
     note: z.string().optional(),
     /** Ghi chú cho người Việt: lỗi hay gặp, so sánh với tiếng Việt. */
