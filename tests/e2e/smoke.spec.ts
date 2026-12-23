@@ -93,6 +93,7 @@ const ORDER = [
   'a2-06',
   'a2-07',
   'a2-08',
+  'a2-09',
 ];
 for (const unit of ORDER.slice(1)) {
   test(`Unit ${unit}: các phần chính mở được, không lỗi a11y nghiêm trọng`, async ({ page }) => {

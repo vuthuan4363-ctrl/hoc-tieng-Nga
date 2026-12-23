@@ -1,0 +1,1988 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-09",
+  "level": "a2",
+  "order": 9,
+  "titleRu": "Что ты сде́лала вчера́?",
+  "titleVi": "Hôm qua bạn đã làm gì? · Việc nhà, thể động từ ở quá khứ",
+  "minutes": 60,
+  "art": "chores",
+  "topics": ["việc nhà", "cuối tuần", "thời gian"],
+  "goals": [
+    "Kể về việc nhà và cuối tuần vừa qua.",
+    "Hiểu hai thể của động từ: НСВ nói về quá trình, СВ nói về kết quả.",
+    "Chọn đúng thể theo ngữ cảnh: kéo dài hay đã xong, lặp lại hay một lần, cùng lúc hay nối tiếp.",
+    "Dùng 10 cặp thể thường gặp: де́лать — сде́лать, чита́ть — прочита́ть…",
+    "Đọc đúng trọng âm quá khứ: была́, начала́, поняла́."
+  ],
+  "vocab": [
+    {
+      "id": "sdelat",
+      "ru": "сде́лать",
+      "ipa": "ˈzdʲelətʲ",
+      "vi": ["làm (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "delat",
+      "forms": {
+        "pres1sg": "сде́лаю",
+        "pres2sg": "сде́лаешь",
+        "pres3pl": "сде́лают",
+        "pastM": "сде́лал",
+        "pastF": "сде́лала",
+        "pastPl": "сде́лали"
+      },
+      "note": "Cặp thể: де́лать (НСВ) — сде́лать (СВ). Что ты де́лала? = Bạn đã làm gì (cả quãng thời gian đó)? Что ты сде́лала? = Bạn đã làm được, làm xong việc gì?",
+      "viNote": "с trước д đọc [z]: [ˈzdʲelətʲ].",
+      "examples": [
+        {
+          "ru": "Я сде́лала дома́шнее зада́ние.",
+          "vi": "Tôi đã làm xong bài tập về nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prochitat",
+      "ru": "прочита́ть",
+      "ipa": "prət͡ɕɪˈtatʲ",
+      "vi": ["đọc (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "chitat",
+      "forms": {
+        "pres1sg": "прочита́ю",
+        "pres2sg": "прочита́ешь",
+        "pres3pl": "прочита́ют",
+        "pastM": "прочита́л",
+        "pastF": "прочита́ла",
+        "pastPl": "прочита́ли"
+      },
+      "note": "Cặp thể: чита́ть — прочита́ть. за неде́лю = trong vòng một tuần (thời gian cần để xong việc), luôn đi với СВ.",
+      "examples": [
+        {
+          "ru": "Я прочита́ла э́ту кни́гу за неде́лю.",
+          "vi": "Tôi đọc xong cuốn sách này trong một tuần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "posmotret",
+      "ru": "посмотре́ть",
+      "ipa": "pəsmɐˈtrʲetʲ",
+      "vi": ["xem (xong, một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "smotret",
+      "forms": {
+        "pres1sg": "посмотрю́",
+        "pres2sg": "посмо́тришь",
+        "pres3pl": "посмо́трят",
+        "pastM": "посмотре́л",
+        "pastF": "посмотре́ла",
+        "pastPl": "посмотре́ли"
+      },
+      "note": "Cặp thể: смотре́ть — посмотре́ть. Trọng âm tương lai đổi chỗ: посмотрю́, посмо́тришь.",
+      "examples": [
+        {
+          "ru": "Вчера́ мы посмотре́ли но́вый фильм.",
+          "vi": "Hôm qua chúng tôi đã xem bộ phim mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prigotovit",
+      "ru": "пригото́вить",
+      "ipa": "prʲɪɡɐˈtovʲɪtʲ",
+      "vi": ["nấu (xong)", "chuẩn bị (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "gotovit",
+      "forms": {
+        "pres1sg": "пригото́влю",
+        "pres2sg": "пригото́вишь",
+        "pres3pl": "пригото́вят",
+        "pastM": "пригото́вил",
+        "pastF": "пригото́вила",
+        "pastPl": "пригото́вили"
+      },
+      "note": "Cặp thể: гото́вить — пригото́вить. Ngôi 1 thêm л: пригото́влю.",
+      "examples": [
+        {
+          "ru": "Ба́бушка пригото́вила вку́сный обе́д.",
+          "vi": "Bà đã nấu xong một bữa trưa ngon."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ubrat",
+      "ru": "убра́ть",
+      "ipa": "ʊˈbratʲ",
+      "vi": ["dọn (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "ubirat",
+      "forms": {
+        "pres1sg": "уберу́",
+        "pres2sg": "уберёшь",
+        "pres3pl": "уберу́т",
+        "pastM": "убра́л",
+        "pastF": "убрала́",
+        "pastPl": "убра́ли"
+      },
+      "note": "Cặp thể: убира́ть — убра́ть. Giống cái nhấn đuôi: убрала́. Tương lai có thêm е: уберу́, уберёшь.",
+      "examples": [
+        {
+          "ru": "Я убрала́ ко́мнату. Тепе́рь здесь поря́док.",
+          "vi": "Tôi đã dọn xong phòng. Giờ ở đây gọn gàng rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pomyt",
+      "ru": "помы́ть",
+      "ipa": "pɐˈmɨtʲ",
+      "vi": ["rửa (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "myt",
+      "forms": {
+        "pres1sg": "помо́ю",
+        "pres2sg": "помо́ешь",
+        "pres3pl": "помо́ют",
+        "pastM": "помы́л",
+        "pastF": "помы́ла",
+        "pastPl": "помы́ли"
+      },
+      "note": "Cặp thể: мыть — помы́ть. Khi chia, ы đổi thành о: помо́ю, помо́ешь.",
+      "examples": [
+        {
+          "ru": "Ты помы́ла посу́ду?",
+          "vi": "Bạn rửa bát xong chưa?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "postirat",
+      "ru": "постира́ть",
+      "ipa": "pəsʲtʲɪˈratʲ",
+      "vi": ["giặt (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "stirat",
+      "forms": {
+        "pres1sg": "постира́ю",
+        "pres2sg": "постира́ешь",
+        "pres3pl": "постира́ют",
+        "pastM": "постира́л",
+        "pastF": "постира́ла",
+        "pastPl": "постира́ли"
+      },
+      "note": "Cặp thể: стира́ть — постира́ть.",
+      "examples": [
+        {
+          "ru": "Я постира́ла бельё.",
+          "vi": "Tôi đã giặt xong quần áo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyuchit",
+      "ru": "вы́учить",
+      "ipa": "ˈvɨʊt͡ɕɪtʲ",
+      "vi": ["học thuộc"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "uchit",
+      "forms": {
+        "pres1sg": "вы́учу",
+        "pres2sg": "вы́учишь",
+        "pres3pl": "вы́учат",
+        "pastM": "вы́учил",
+        "pastF": "вы́учила",
+        "pastPl": "вы́учили"
+      },
+      "note": "Cặp thể: учи́ть — вы́учить. Tiền tố вы́- của động từ СВ luôn mang trọng âm: вы́учу, вы́учила.",
+      "examples": [
+        {
+          "ru": "Я вы́учила все но́вые слова́.",
+          "vi": "Tôi đã thuộc hết các từ mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "reshit",
+      "ru": "реши́ть",
+      "ipa": "rʲɪˈʂɨtʲ",
+      "vi": ["giải (xong)", "quyết định"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "reshat",
+      "forms": {
+        "pres1sg": "решу́",
+        "pres2sg": "реши́шь",
+        "pres3pl": "реша́т",
+        "pastM": "реши́л",
+        "pastF": "реши́ла",
+        "pastPl": "реши́ли"
+      },
+      "note": "Cặp thể: реша́ть — реши́ть. Ngôi 3 số nhiều: реша́т (sau ш viết а).",
+      "examples": [
+        {
+          "ru": "И́ра реши́ла тру́дную зада́чу.",
+          "vi": "Ira đã giải được một bài toán khó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ponyat",
+      "ru": "поня́ть",
+      "ipa": "pɐˈnʲætʲ",
+      "vi": ["hiểu (ra)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "ponimat",
+      "forms": {
+        "pres1sg": "пойму́",
+        "pres2sg": "поймёшь",
+        "pres3pl": "пойму́т",
+        "pastM": "по́нял",
+        "pastF": "поняла́",
+        "pastPl": "по́няли"
+      },
+      "note": "Cặp thể: понима́ть — поня́ть. Quá khứ đổi trọng âm: по́нял, поняла́, по́няли.",
+      "examples": [
+        {
+          "ru": "Я наконе́ц поняла́ э́то пра́вило.",
+          "vi": "Cuối cùng tôi đã hiểu quy tắc này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nachinat",
+      "ru": "начина́ть",
+      "ipa": "nət͡ɕɪˈnatʲ",
+      "vi": ["bắt đầu"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "nachat",
+      "forms": {
+        "pres1sg": "начина́ю",
+        "pres2sg": "начина́ешь",
+        "pres3pl": "начина́ют",
+        "pastM": "начина́л",
+        "pastF": "начина́ла",
+        "pastPl": "начина́ли"
+      },
+      "note": "Sau начина́ть / нача́ть, động từ nguyên thể luôn ở НСВ: начала́ чита́ть, không nói «начала́ прочита́ть».",
+      "examples": [
+        {
+          "ru": "Я начина́ю рабо́ту в де́вять.",
+          "vi": "Tôi bắt đầu làm việc lúc chín giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nachat",
+      "ru": "нача́ть",
+      "ipa": "nɐˈt͡ɕætʲ",
+      "vi": ["bắt đầu (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "nachinat",
+      "forms": {
+        "pres1sg": "начну́",
+        "pres2sg": "начнёшь",
+        "pres3pl": "начну́т",
+        "pastM": "на́чал",
+        "pastF": "начала́",
+        "pastPl": "на́чали"
+      },
+      "note": "Quá khứ đổi trọng âm: на́чал, начала́, на́чали.",
+      "examples": [
+        {
+          "ru": "Вчера́ я начала́ чита́ть но́вую кни́гу.",
+          "vi": "Hôm qua tôi bắt đầu đọc một cuốn sách mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zakanchivat",
+      "ru": "зака́нчивать",
+      "ipa": "zɐˈkant͡ɕɪvətʲ",
+      "vi": ["kết thúc, làm xong (thường xuyên)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "zakonchit",
+      "forms": {
+        "pres1sg": "зака́нчиваю",
+        "pres2sg": "зака́нчиваешь",
+        "pres3pl": "зака́нчивают",
+        "pastM": "зака́нчивал",
+        "pastF": "зака́нчивала",
+        "pastPl": "зака́нчивали"
+      },
+      "examples": [
+        {
+          "ru": "Обы́чно я зака́нчиваю рабо́ту в шесть.",
+          "vi": "Tôi thường xong việc lúc sáu giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zakonchit",
+      "ru": "зако́нчить",
+      "ipa": "zɐˈkont͡ɕɪtʲ",
+      "vi": ["kết thúc, làm xong"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "zakanchivat",
+      "forms": {
+        "pres1sg": "зако́нчу",
+        "pres2sg": "зако́нчишь",
+        "pres3pl": "зако́нчат",
+        "pastM": "зако́нчил",
+        "pastF": "зако́нчила",
+        "pastPl": "зако́нчили"
+      },
+      "note": "Như нача́ть: зако́нчить + danh từ (зако́нчила рабо́ту) hoặc + nguyên thể НСВ (зако́нчила убира́ть).",
+      "examples": [
+        {
+          "ru": "Я зако́нчила убира́ть и пошла́ гуля́ть.",
+          "vi": "Tôi dọn xong rồi đi dạo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gladit",
+      "ru": "гла́дить",
+      "ipa": "ˈɡladʲɪtʲ",
+      "vi": ["là, ủi (quần áo)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "pogladit",
+      "forms": {
+        "pres1sg": "гла́жу",
+        "pres2sg": "гла́дишь",
+        "pres3pl": "гла́дят",
+        "pastM": "гла́дил",
+        "pastF": "гла́дила",
+        "pastPl": "гла́дили"
+      },
+      "note": "д đổi thành ж ở ngôi 1: гла́жу.",
+      "examples": [
+        {
+          "ru": "По воскресе́ньям я гла́жу руба́шки.",
+          "vi": "Chủ nhật nào tôi cũng là áo sơ mi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pogladit",
+      "ru": "погла́дить",
+      "ipa": "pɐˈɡladʲɪtʲ",
+      "vi": ["là, ủi (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "gladit",
+      "forms": {
+        "pres1sg": "погла́жу",
+        "pres2sg": "погла́дишь",
+        "pres3pl": "погла́дят",
+        "pastM": "погла́дил",
+        "pastF": "погла́дила",
+        "pastPl": "погла́дили"
+      },
+      "examples": [
+        {
+          "ru": "Я погла́дила пла́тье. Мо́жно идти́!",
+          "vi": "Tôi là xong váy rồi. Đi được rồi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polivat",
+      "ru": "полива́ть",
+      "ipa": "pəlʲɪˈvatʲ",
+      "vi": ["tưới (cây, hoa)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "polit",
+      "forms": {
+        "pres1sg": "полива́ю",
+        "pres2sg": "полива́ешь",
+        "pres3pl": "полива́ют",
+        "pastM": "полива́л",
+        "pastF": "полива́ла",
+        "pastPl": "полива́ли"
+      },
+      "examples": [
+        {
+          "ru": "Ка́ждое у́тро ба́бушка полива́ет цветы́.",
+          "vi": "Sáng nào bà cũng tưới hoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polit",
+      "ru": "поли́ть",
+      "ipa": "pɐˈlʲitʲ",
+      "vi": ["tưới (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "polivat",
+      "forms": {
+        "pres1sg": "полью́",
+        "pres2sg": "польёшь",
+        "pres3pl": "полью́т",
+        "pastM": "поли́л",
+        "pastF": "полила́",
+        "pastPl": "поли́ли"
+      },
+      "note": "Giống cái nhấn đuôi: полила́. Tương lai: полью́, польёшь.",
+      "examples": [
+        {
+          "ru": "Я уже́ полила́ цветы́.",
+          "vi": "Tôi tưới hoa rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ustat",
+      "ru": "уста́ть",
+      "ipa": "ʊˈstatʲ",
+      "vi": ["mệt"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "уста́ну",
+        "pres2sg": "уста́нешь",
+        "pres3pl": "уста́нут",
+        "pastM": "уста́л",
+        "pastF": "уста́ла",
+        "pastPl": "уста́ли"
+      },
+      "note": "Я уста́ла = Tôi mệt (rồi). Người Nga nói bằng quá khứ СВ: cái mệt là kết quả của việc đã làm.",
+      "viNote": "Muốn nói «bây giờ tôi mệt», dùng я уста́ла (nữ) / я уста́л (nam), không dùng thì hiện tại.",
+      "examples": [
+        {
+          "ru": "Я о́чень уста́ла.",
+          "vi": "Tôi mệt quá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nakonets",
+      "ru": "наконе́ц",
+      "ipa": "nəkɐˈnʲet͡s",
+      "vi": ["cuối cùng (thì), rốt cuộc"],
+      "pos": "adv",
+      "note": "Thường đi với СВ, vì nói về kết quả đã đạt được: наконе́ц поняла́, наконе́ц реши́ла.",
+      "examples": [
+        {
+          "ru": "Наконе́ц я всё сде́лала!",
+          "vi": "Cuối cùng tôi cũng làm xong hết!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tselyj",
+      "ru": "це́лый",
+      "ipa": "ˈt͡sɛlɨj",
+      "vi": ["cả, nguyên (cả ngày, cả buổi)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "це́лая",
+        "neut": "це́лое",
+        "plural": "це́лые"
+      },
+      "note": "це́лый день = весь день: cả ngày. Chỉ quãng thời gian kéo dài nên thường đi với НСВ.",
+      "viNote": "ц luôn cứng: це́лый đọc [ˈt͡sɛlɨj].",
+      "examples": [
+        {
+          "ru": "Я це́лый день гото́вила.",
+          "vi": "Tôi nấu nướng cả ngày."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pylesos",
+      "ru": "пылесо́с",
+      "ipa": "pɨlʲɪˈsos",
+      "vi": ["máy hút bụi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пылесо́са",
+        "nomPl": "пылесо́сы"
+      },
+      "examples": [
+        {
+          "ru": "У нас ста́рый пылесо́с.",
+          "vi": "Nhà tôi có cái máy hút bụi cũ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["пылесо́с", "пылесо́са", "пылесо́су", "пылесо́с", "пылесо́сом", "пылесо́се"],
+        "pl": ["пылесо́сы", "пылесо́сов", "пылесо́сам", "пылесо́сы", "пылесо́сами", "пылесо́сах"]
+      }
+    },
+    {
+      "id": "serial",
+      "ru": "сериа́л",
+      "ipa": "sʲɪrʲɪˈal",
+      "vi": ["phim bộ, phim truyền hình nhiều tập"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сериа́ла",
+        "nomPl": "сериа́лы"
+      },
+      "examples": [
+        {
+          "ru": "Ве́чером я смотре́ла сериа́л.",
+          "vi": "Buổi tối tôi xem phim bộ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["сериа́л", "сериа́ла", "сериа́лу", "сериа́л", "сериа́лом", "сериа́ле"],
+        "pl": ["сериа́лы", "сериа́лов", "сериа́лам", "сериа́лы", "сериа́лами", "сериа́лах"]
+      }
+    }
+  ],
+  "dialogue": {
+    "title": "Cuối tuần của Lan và Ira",
+    "situation": "Sáng thứ Hai ở trường. Ira hỏi Lan cuối tuần đã làm gì.",
+    "speakers": [
+      {
+        "id": "ira",
+        "name": "И́ра",
+        "role": "bạn cùng lớp người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "ira",
+        "ru": "Лан, приве́т! Что ты де́лала в выходны́е?",
+        "vi": "Chào Lan! Cuối tuần bạn làm gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Приве́т! В суббо́ту я убира́ла кварти́ру. Це́лый день!",
+        "vi": "Chào bạn! Thứ Bảy mình dọn nhà. Cả ngày luôn!"
+      },
+      {
+        "speaker": "ira",
+        "ru": "Це́лый день? Почему́ так до́лго?",
+        "vi": "Cả ngày á? Sao lâu thế?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Снача́ла я помы́ла пол и посу́ду, пото́м постира́ла бельё и погла́дила руба́шки. А пылесо́с у нас ста́рый, поэ́тому я убира́ла так до́лго.",
+        "vi": "Đầu tiên mình lau sàn và rửa bát, sau đó giặt quần áo và là áo sơ mi. Mà máy hút bụi nhà mình cũ rồi, nên mình dọn lâu thế."
+      },
+      {
+        "speaker": "ira",
+        "ru": "Молоде́ц! А дома́шнее зада́ние ты сде́лала?",
+        "vi": "Giỏi quá! Thế bài tập về nhà bạn làm xong chưa?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, в воскресе́нье. Я до́лго реша́ла зада́чи, но реши́ла не все. Одну́ зада́чу я не поняла́.",
+        "vi": "Rồi, hôm Chủ nhật. Mình giải bài tập rất lâu nhưng không giải được hết. Có một bài mình không hiểu."
+      },
+      {
+        "speaker": "ira",
+        "ru": "Я её вчера́ реши́ла. Я тебе́ помогу́!",
+        "vi": "Bài đó mình giải được hôm qua rồi. Để mình giúp bạn!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! А ты что де́лала?",
+        "vi": "Cảm ơn bạn! Còn bạn làm gì?"
+      },
+      {
+        "speaker": "ira",
+        "ru": "В суббо́ту я была́ у ба́бушки. Я полила́ её цветы́, а она́ пригото́вила вку́сный обе́д.",
+        "vi": "Thứ Bảy mình sang nhà bà. Mình tưới hoa cho bà, còn bà nấu một bữa trưa rất ngon."
+      },
+      {
+        "speaker": "ira",
+        "ru": "А вчера́ я це́лый ве́чер смотре́ла сериа́л.",
+        "vi": "Còn tối qua mình xem phim bộ cả buổi tối."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ты уже́ посмотре́ла весь сериа́л?",
+        "vi": "Bạn xem hết cả bộ rồi à?"
+      },
+      {
+        "speaker": "ira",
+        "ru": "Нет, ещё нет! Он о́чень дли́нный.",
+        "vi": "Chưa, chưa đâu! Phim dài lắm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А я ве́чером начала́ чита́ть но́вую кни́гу, но о́чень уста́ла и прочита́ла то́лько два́дцать страни́ц.",
+        "vi": "Còn mình buổi tối bắt đầu đọc một cuốn sách mới, nhưng mệt quá nên mới đọc được hai mươi trang."
+      },
+      {
+        "speaker": "ira",
+        "ru": "Ничего́! Зато́ у тебя́ наконе́ц поря́док до́ма.",
+        "vi": "Không sao! Bù lại cuối cùng nhà bạn cũng gọn gàng rồi."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Thể động từ ở quá khứ: quá trình hay kết quả",
+      "id": "a2-09.g.aspect-past",
+      "summary": "Phần lớn động từ tiếng Nga đi theo cặp: thể chưa hoàn thành (НСВ) và thể hoàn thành (СВ). Hai động từ trong cặp có cùng nghĩa, chỉ khác cách nhìn hành động: НСВ nhìn vào bản thân hành động (đang diễn ra, kéo dài, lặp lại), СВ nhìn vào kết quả (đã xong, đã đạt được).",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Hãy so sánh hai câu. Cả hai đều ở quá khứ, cả hai đều dịch được là «hôm qua tôi đã dọn phòng». Nhưng người nghe hiểu khác nhau:"
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Вчера́ я убира́ла ко́мнату.",
+              "vi": "Hôm qua tôi dọn phòng (kể việc mình làm; có thể chưa xong)."
+            },
+            {
+              "ru": "Вчера́ я убрала́ ко́мнату.",
+              "vi": "Hôm qua tôi đã dọn xong phòng (phòng giờ đã gọn)."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Các cặp thể trong bài",
+          "head": ["НСВ (quá trình)", "СВ (kết quả)", "Cách tạo СВ"],
+          "rows": [
+            ["де́лать", "сде́лать", "thêm tiền tố с-"],
+            ["чита́ть", "прочита́ть", "thêm про-"],
+            ["смотре́ть", "посмотре́ть", "thêm по-"],
+            ["мыть, стира́ть", "помы́ть, постира́ть", "thêm по-"],
+            ["гла́дить", "погла́дить", "thêm по-"],
+            ["гото́вить", "пригото́вить", "thêm при-"],
+            ["писа́ть", "написа́ть", "thêm на-"],
+            ["учи́ть", "вы́учить", "thêm вы́- (luôn nhấn)"],
+            ["реша́ть", "реши́ть", "đổi hậu tố -а- → -и-"],
+            ["понима́ть, начина́ть", "поня́ть, нача́ть", "bỏ hậu tố -има-, -ина-"],
+            ["убира́ть, полива́ть", "убра́ть, поли́ть", "bỏ hậu tố -ира-, -ива-"],
+            ["зака́нчивать", "зако́нчить", "đổi -ива- → -и-, а → о"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Dấu hiệu chọn thể",
+          "head": ["Ý người nói", "Thể", "Từ thường đi kèm", "Ví dụ"],
+          "rows": [
+            [
+              "hành động kéo dài bao lâu",
+              "НСВ",
+              "до́лго, весь день, це́лый ве́чер, два часа́",
+              "Я два часа́ гото́вила у́жин."
+            ],
+            [
+              "chỉ kể là đã làm việc gì",
+              "НСВ",
+              "Что ты де́лала?",
+              "— Что ты де́лала вчера́? — Чита́ла."
+            ],
+            ["đã xong, có kết quả", "СВ", "уже́, наконе́ц, всё", "Я уже́ пригото́вила у́жин."],
+            ["xong trong bao lâu", "СВ", "за час, за неде́лю", "Я прочита́ла кни́гу за неде́лю."],
+            ["làm mà chưa xong", "НСВ + не + СВ", "но не", "Я чита́ла, но не прочита́ла."]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Ba câu hỏi để chọn thể",
+          "steps": [
+            "Có kết quả, xong rồi? → СВ",
+            "Nhấn vào bao lâu, cả quá trình? → НСВ",
+            "Chỉ kể đã làm việc gì? → НСВ"
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Một câu, hai thể",
+          "text": "Я до́лго реша́ла зада́чу и наконе́ц реши́ла её. — Tôi giải bài toán rất lâu và cuối cùng đã giải được. Phần «rất lâu» là quá trình (реша́ла), phần «giải được» là kết quả (реши́ла)."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Что ты де́лала? hay Что ты сде́лала?",
+          "text": "Что ты де́лала вчера́? hỏi về hoạt động: hôm qua bạn làm gì (để giết thời gian, ở đâu, với ai). Что ты сде́лала? hỏi về kết quả: bạn làm được, làm xong những việc gì. Câu hỏi thường gặp nhất trong đời sống là Что ты де́лала?"
+        }
+      ],
+      "compareVi": [
+        "«Đã» trong tiếng Việt chỉ thời gian, không chọn thể. «Hôm qua tôi đã đọc sách cả buổi tối» vẫn là чита́ла (НСВ), vì «cả buổi tối» nhấn vào quá trình. Cả НСВ và СВ đều có quá khứ, nên đừng dịch «đã» thành СВ một cách máy móc.",
+        "«Xong», «rồi», «hết», «được», «ra» gần với СВ: đọc xong = прочита́ть, làm xong = сде́лать, học thuộc = вы́учить, hiểu ra = поня́ть, giải được = реши́ть. Mẹo: thêm được «xong» hoặc «được» mà câu vẫn tự nhiên thì thường dùng СВ.",
+        "«Đang» (lúc đó tôi đang nấu ăn) luôn là НСВ: Я гото́вила обе́д. СВ không diễn tả được hành động đang dở dang.",
+        "Bẫy hay gặp: «Tôi đã đọc nhưng chưa xong» = Я чита́ла, но не прочита́ла. Câu «Я прочита́ла кни́гу два часа́» là sai: прочита́ла đã có nghĩa là đọc xong, nên không đi với khoảng thời gian kéo dài. Muốn nói đọc xong trong bao lâu thì dùng за: прочита́ла за два часа́.",
+        "«Mệt», «bắt đầu», «hiểu ra» là kết quả trong tiếng Nga: Я уста́ла (tôi mệt rồi), Я поняла́ (tôi hiểu rồi). Muốn nói «bây giờ tôi mệt» thì dùng quá khứ СВ я уста́ла, không dùng thì hiện tại."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Một lần hay nhiều lần; nối tiếp hay cùng lúc",
+      "id": "a2-09.g.aspect-once-many",
+      "summary": "Việc lặp lại nhiều lần dùng НСВ, việc xảy ra một lần cụ thể và xong dùng СВ. Kể một chuỗi việc nối tiếp nhau (xong việc này mới đến việc kia) dùng СВ; hai việc diễn ra cùng lúc dùng НСВ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Một lần hay nhiều lần",
+          "head": ["", "НСВ: lặp lại", "СВ: một lần, xong"],
+          "rows": [
+            [
+              "từ đi kèm",
+              "ка́ждый день, ча́сто, обы́чно, всегда́, иногда́, по суббо́там",
+              "вчера́, в суббо́ту, сего́дня у́тром (một lần cụ thể)"
+            ],
+            ["ví dụ", "Ка́ждую суббо́ту я убира́ла ко́мнату.", "В суббо́ту я убрала́ ко́мнату."],
+            ["nghĩa", "Thứ Bảy nào tôi cũng dọn phòng.", "Thứ Bảy tôi đã dọn xong phòng."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Nối tiếp hay cùng lúc",
+          "head": ["Tình huống", "Thể", "Ví dụ"],
+          "rows": [
+            [
+              "chuỗi việc nối tiếp: xong việc 1 rồi mới việc 2",
+              "СВ + СВ",
+              "Снача́ла я помы́ла посу́ду, пото́м погла́дила руба́шку."
+            ],
+            ["hai việc cùng lúc", "НСВ + НСВ", "Когда́ я гото́вила у́жин, И́ра смотре́ла сериа́л."],
+            [
+              "đang làm việc 1 thì việc 2 xảy ra",
+              "НСВ (nền) + СВ (sự kiện)",
+              "Когда́ я смотре́ла фильм, позвони́ла ма́ма."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Sau нача́ть, зако́нчить luôn là НСВ",
+          "text": "Я начала́ чита́ть. Я зако́нчила убира́ть. Không nói «начала́ прочита́ть», vì «bắt đầu» và «kết thúc» đã nói về quá trình của hành động."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ра́ньше я ча́сто смотре́ла сериа́лы.",
+              "vi": "Trước đây tôi hay xem phim bộ."
+            },
+            {
+              "ru": "Вчера́ я посмотре́ла фильм и позвони́ла ма́ме.",
+              "vi": "Hôm qua tôi xem xong phim rồi gọi điện cho mẹ."
+            },
+            {
+              "ru": "Пока́ ба́бушка гото́вила обе́д, я полива́ла цветы́.",
+              "vi": "Trong lúc bà nấu bữa trưa, tôi tưới hoa."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nối chuỗi việc bằng «rồi», «xong… rồi mới», «sau đó»: «Tôi rửa bát rồi là áo». Tiếng Nga diễn đạt «xong rồi mới» bằng СВ ở cả hai động từ: помы́ла и погла́дила.",
+        "«Trong khi», «lúc… thì đang» ứng với НСВ: «Trong lúc tôi nấu ăn, Ira xem phim» = Когда́ я гото́вила, И́ра смотре́ла фильм.",
+        "«Hay», «thường», «… nào cũng» luôn đi với НСВ, kể cả ở quá khứ: «Hồi nhỏ ngày nào tôi cũng tưới hoa» = В де́тстве я ка́ждый день полива́ла цветы́."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm ở quá khứ: была́, начала́, поняла́",
+    "id": "a2-09.pr.past-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Phần lớn động từ giữ nguyên trọng âm ở mọi dạng quá khứ: чита́л, чита́ла, чита́ли; сде́лал, сде́лала. Nhưng một nhóm động từ ngắn rất hay gặp chuyển trọng âm xuống đuôi -а́ ở giống cái."
+      },
+      {
+        "kind": "table",
+        "caption": "Trọng âm chuyển xuống đuôi giống cái",
+        "head": ["Động từ", "Giống đực", "Giống cái", "Số nhiều"],
+        "rows": [
+          ["быть", "был", "была́", "бы́ли"],
+          ["жить", "жил", "жила́", "жи́ли"],
+          ["спать", "спал", "спала́", "спа́ли"],
+          ["взять", "взял", "взяла́", "взя́ли"],
+          ["нача́ть", "на́чал", "начала́", "на́чали"],
+          ["поня́ть", "по́нял", "поняла́", "по́няли"],
+          ["убра́ть", "убра́л", "убрала́", "убра́ли"],
+          ["поли́ть", "поли́л", "полила́", "поли́ли"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Giảm nguyên âm",
+        "text": "Khi trọng âm chuyển xuống đuôi, nguyên âm ở gốc bị giảm: на́чал [ˈnat͡ɕəl] nhưng начала́ [nət͡ɕɐˈla]; по́нял [ˈponʲəl] nhưng поняла́ [pənʲɪˈla]."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt mỗi tiếng có thanh riêng và giữ nguyên thanh. Tiếng Nga thì âm tiết nhấn thay đổi theo dạng từ, và nguyên âm không nhấn đọc ngắn, nhẹ hơn. Đừng đọc ba âm tiết của начала́ đều nhau như ba tiếng: nhấn mạnh và kéo dài -ла́ ở cuối."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Вчера́ я была́ до́ма.",
+        "vi": "Hôm qua tôi ở nhà."
+      },
+      {
+        "ru": "Она́ начала́ чита́ть.",
+        "vi": "Cô ấy bắt đầu đọc."
+      },
+      {
+        "ru": "Я всё поняла́.",
+        "vi": "Tôi hiểu hết rồi."
+      },
+      {
+        "ru": "Ма́ма убрала́ ко́мнату.",
+        "vi": "Mẹ đã dọn xong phòng."
+      }
+    ],
+    "exercises": ["a2-09.p15", "a2-09.p16", "a2-09.p17"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-09.p01",
+      "type": "match",
+      "instruction": "Nối động từ НСВ với cặp СВ của nó.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "де́лать",
+          "right": "сде́лать"
+        },
+        {
+          "left": "чита́ть",
+          "right": "прочита́ть"
+        },
+        {
+          "left": "мыть",
+          "right": "помы́ть"
+        },
+        {
+          "left": "учи́ть",
+          "right": "вы́учить"
+        },
+        {
+          "left": "реша́ть",
+          "right": "реши́ть"
+        },
+        {
+          "left": "понима́ть",
+          "right": "поня́ть"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "убра́ть",
+          "right": "dọn xong"
+        },
+        {
+          "left": "постира́ть",
+          "right": "giặt xong"
+        },
+        {
+          "left": "погла́дить",
+          "right": "là xong"
+        },
+        {
+          "left": "поли́ть",
+          "right": "tưới xong"
+        },
+        {
+          "left": "пылесо́с",
+          "right": "máy hút bụi"
+        },
+        {
+          "left": "сериа́л",
+          "right": "phim bộ"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p03",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-past",
+      "difficulty": 1,
+      "text": "Вчера́ я це́лый день [[0]] кварти́ру.",
+      "translation": "Hôm qua tôi dọn nhà cả ngày.",
+      "gaps": [
+        {
+          "ipf": "убира́ла",
+          "pf": "убрала́",
+          "answer": "ipf",
+          "explainIpf": "Đúng: це́лый день (cả ngày) nhấn vào quá trình kéo dài → НСВ убира́ла.",
+          "explainPf": "убрала́ nói về kết quả (dọn xong). Nhưng це́лый день chỉ quãng thời gian kéo dài → cần убира́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p04",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-past",
+      "difficulty": 1,
+      "text": "Я уже́ [[0]] дома́шнее зада́ние. Мо́жно гуля́ть!",
+      "translation": "Tôi làm xong bài tập rồi. Đi chơi được rồi!",
+      "gaps": [
+        {
+          "ipf": "де́лала",
+          "pf": "сде́лала",
+          "answer": "pf",
+          "explainIpf": "де́лала chỉ kể là đã làm, không nói đã xong. Ở đây уже́ và «đi chơi được rồi» cho thấy bài đã xong → сде́лала.",
+          "explainPf": "Đúng: уже́ (rồi) và kết quả có thật (giờ được đi chơi) → СВ сде́лала."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p05",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-past",
+      "difficulty": 2,
+      "text": "И́ра до́лго [[0]] зада́чу и наконе́ц [[1]] её.",
+      "translation": "Ira giải bài toán rất lâu và cuối cùng đã giải được.",
+      "gaps": [
+        {
+          "ipf": "реша́ла",
+          "pf": "реши́ла",
+          "answer": "ipf",
+          "explainIpf": "Đúng: до́лго (lâu) nhấn vào quá trình → НСВ реша́ла.",
+          "explainPf": "реши́ла là kết quả. Phần đầu câu có до́лго (lâu), nói về quá trình → реша́ла."
+        },
+        {
+          "ipf": "реша́ла",
+          "pf": "реши́ла",
+          "answer": "pf",
+          "explainIpf": "реша́ла chỉ là quá trình. наконе́ц (cuối cùng) báo kết quả đã đạt được → реши́ла.",
+          "explainPf": "Đúng: наконе́ц + kết quả → СВ реши́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p06",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-once-many",
+      "difficulty": 2,
+      "text": "Ра́ньше ба́бушка ка́ждое у́тро [[0]] цветы́. А сего́дня цветы́ [[1]] я.",
+      "translation": "Trước đây sáng nào bà cũng tưới hoa. Còn hôm nay người tưới hoa là tôi.",
+      "gaps": [
+        {
+          "ipf": "полива́ла",
+          "pf": "полила́",
+          "answer": "ipf",
+          "explainIpf": "Đúng: ка́ждое у́тро (sáng nào cũng) là việc lặp lại → НСВ полива́ла.",
+          "explainPf": "полила́ chỉ một lần cụ thể. ка́ждое у́тро là lặp lại nhiều lần → полива́ла."
+        },
+        {
+          "ipf": "полива́ла",
+          "pf": "полила́",
+          "answer": "pf",
+          "explainIpf": "полива́ла hợp với việc lặp lại. сего́дня là một lần cụ thể, hoa đã được tưới → полила́.",
+          "explainPf": "Đúng: một lần cụ thể (сего́дня) và đã xong → СВ полила́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p07",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-once-many",
+      "difficulty": 2,
+      "text": "Снача́ла я [[0]] посу́ду, пото́м [[1]] руба́шку.",
+      "translation": "Đầu tiên tôi rửa xong bát, sau đó là áo sơ mi.",
+      "gaps": [
+        {
+          "ipf": "мы́ла",
+          "pf": "помы́ла",
+          "answer": "pf",
+          "explainIpf": "Chuỗi việc nối tiếp: xong việc này mới làm việc kia → СВ помы́ла.",
+          "explainPf": "Đúng: снача́ла… пото́м (đầu tiên… sau đó) là chuỗi việc nối tiếp → СВ."
+        },
+        {
+          "ipf": "гла́дила",
+          "pf": "погла́дила",
+          "answer": "pf",
+          "explainIpf": "Trong chuỗi việc nối tiếp, cả hai động từ đều ở СВ → погла́дила.",
+          "explainPf": "Đúng: việc thứ hai trong chuỗi, cũng đã xong → СВ погла́дила."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p08",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-once-many",
+      "difficulty": 2,
+      "text": "Когда́ я [[0]] у́жин, И́ра [[1]] сериа́л.",
+      "translation": "Lúc tôi nấu bữa tối thì Ira xem phim bộ.",
+      "gaps": [
+        {
+          "ipf": "гото́вила",
+          "pf": "пригото́вила",
+          "answer": "ipf",
+          "explainIpf": "Đúng: hai việc diễn ra cùng lúc → НСВ гото́вила.",
+          "explainPf": "пригото́вила (nấu xong) sẽ làm thành chuỗi việc nối tiếp. Ở đây hai việc diễn ra cùng lúc → гото́вила."
+        },
+        {
+          "ipf": "смотре́ла",
+          "pf": "посмотре́ла",
+          "answer": "ipf",
+          "explainIpf": "Đúng: Ira xem phim trong lúc tôi nấu ăn, cùng lúc → НСВ смотре́ла.",
+          "explainPf": "посмотре́ла nghĩa là xem xong. Hai việc cùng lúc → смотре́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p09",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-once-many",
+      "difficulty": 3,
+      "text": "Когда́ я [[0]] фильм, [[1]] ма́ма.",
+      "translation": "Tôi đang xem phim thì mẹ gọi điện.",
+      "gaps": [
+        {
+          "ipf": "смотре́ла",
+          "pf": "посмотре́ла",
+          "answer": "ipf",
+          "explainIpf": "Đúng: «đang xem» là cái nền đang diễn ra → НСВ смотре́ла.",
+          "explainPf": "посмотре́ла là xem xong. Nhưng mẹ gọi khi phim đang chiếu → nền là НСВ смотре́ла."
+        },
+        {
+          "ipf": "звони́ла",
+          "pf": "позвони́ла",
+          "answer": "pf",
+          "explainIpf": "звони́ла là quá trình hoặc lặp lại. Ở đây cuộc gọi là một sự kiện xảy ra một lần, chen vào → позвони́ла.",
+          "explainPf": "Đúng: sự kiện một lần chen vào giữa việc đang làm → СВ позвони́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p10",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-past",
+      "difficulty": 2,
+      "text": "— Ты [[0]] э́тот фильм? — Да, он о́чень интере́сный.",
+      "translation": "— Bạn xem bộ phim này chưa? — Rồi, phim hay lắm.",
+      "gaps": [
+        {
+          "ipf": "смотре́ла",
+          "pf": "посмотре́ла",
+          "answer": "ipf",
+          "explainIpf": "Đúng: chỉ hỏi «đã từng xem chưa», không quan tâm xem xong lúc nào → НСВ смотре́ла.",
+          "explainPf": "посмотре́ла hợp khi hỏi về một việc đã định trước (Bạn xem phim đó xong chưa, như đã hẹn?). Hỏi về trải nghiệm chung thì dùng смотре́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p11",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-once-many",
+      "difficulty": 2,
+      "text": "В де́сять часо́в я начала́ [[0]] кварти́ру.",
+      "translation": "Lúc mười giờ tôi bắt đầu dọn nhà.",
+      "gaps": [
+        {
+          "ipf": "убира́ть",
+          "pf": "убра́ть",
+          "answer": "ipf",
+          "explainIpf": "Đúng: sau нача́ть luôn dùng nguyên thể НСВ → убира́ть.",
+          "explainPf": "Sau нача́ть, зако́нчить không bao giờ dùng СВ. Cần убира́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p12",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-past",
+      "difficulty": 2,
+      "text": "Я чита́ла кни́гу два часа́, но ещё не [[0]] её.",
+      "translation": "Tôi đọc sách hai tiếng rồi mà vẫn chưa đọc xong.",
+      "gaps": [
+        {
+          "ipf": "чита́ла",
+          "pf": "прочита́ла",
+          "answer": "pf",
+          "explainIpf": "«не чита́ла» nghĩa là hoàn toàn không đọc, mâu thuẫn với phần đầu câu. Ý ở đây là chưa đọc xong → не прочита́ла.",
+          "explainPf": "Đúng: đã đọc (quá trình) nhưng chưa xong (không có kết quả) → не прочита́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p13",
+      "type": "mcq",
+      "instruction": "Chọn câu dịch đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-past",
+      "difficulty": 2,
+      "prompt": "Hôm qua tôi đã học thuộc hai mươi từ mới.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Вчера́ я вы́учила два́дцать но́вых слов.",
+          "correct": true,
+          "explain": "«Học thuộc» là kết quả: вы́учить (СВ)."
+        },
+        {
+          "text": "Вчера́ я учи́ла два́дцать но́вых слов.",
+          "correct": false,
+          "explain": "учи́ла chỉ là quá trình học, không nói đã thuộc. Muốn nói «đã thuộc» cần вы́учила."
+        },
+        {
+          "text": "Вчера́ я вы́учу два́дцать но́вых слов.",
+          "correct": false,
+          "explain": "вы́учу là tương lai (tôi sẽ học thuộc), không hợp với вчера́."
+        },
+        {
+          "text": "Вчера́ я начала́ вы́учить два́дцать но́вых слов.",
+          "correct": false,
+          "explain": "Sau нача́ть phải dùng НСВ (начала́ учи́ть), và câu gốc không có «bắt đầu»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p14",
+      "type": "mcq",
+      "instruction": "Chọn câu hỏi phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "a2-09.g.aspect-past",
+      "difficulty": 2,
+      "prompt": "Bạn muốn hỏi một người bạn tối qua đã làm gì (đi đâu, chơi gì).",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Что ты де́лала вчера́ ве́чером?",
+          "correct": true,
+          "explain": "Hỏi về hoạt động → НСВ де́лала. Đây là câu hỏi thường gặp nhất."
+        },
+        {
+          "text": "Что ты сде́лала вчера́ ве́чером?",
+          "correct": false,
+          "explain": "сде́лала hỏi về kết quả: bạn đã làm xong được việc gì (ví dụ việc nhà, bài tập). Ở đây chỉ hỏi về hoạt động."
+        },
+        {
+          "text": "Что ты де́лаешь вчера́ ве́чером?",
+          "correct": false,
+          "explain": "де́лаешь là hiện tại, không đi được với вчера́."
+        },
+        {
+          "text": "Что ты сде́лаешь вчера́ ве́чером?",
+          "correct": false,
+          "explain": "сде́лаешь là tương lai, không đi được với вчера́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p15",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Cả sáu dạng giống cái đều nhấn đuôi -а́. So sánh: бы́ли, на́чали, по́няли.",
+      "words": ["была́", "начала́", "поняла́", "убрала́", "жила́", "спала́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p16",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["была́", "бы́ло"],
+      "play": 1,
+      "explainPair": "бы́ло nhấn âm đầu, đuôi -о đọc nhẹ [ə]. была́ nhấn âm cuối, đuôi -а́ rõ và dài.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Мы на́чали в де́вять."
+      },
+      "prompt": "Bạn nghe thấy dạng nào?",
+      "options": [
+        {
+          "text": "на́чали",
+          "correct": true,
+          "explain": "Số nhiều nhấn âm đầu: на́чали."
+        },
+        {
+          "text": "начала́",
+          "correct": false,
+          "explain": "начала́ (giống cái) nhấn âm cuối. Trong câu chủ ngữ là мы → số nhiều на́чали."
+        },
+        {
+          "text": "на́чал",
+          "correct": false,
+          "explain": "на́чал (giống đực) không có đuôi -и."
+        },
+        {
+          "text": "начина́ли",
+          "correct": false,
+          "explain": "начина́ли có thêm -ина-, nhấn ở -на́-."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p18",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Tôi đã giặt xong quần áo.",
+      "answers": [
+        "Я постира́ла бельё.",
+        "Я уже́ постира́ла бельё.",
+        "Я постира́л бельё.",
+        "Я уже́ постира́л бельё."
+      ],
+      "traps": [
+        {
+          "answer": "Я стира́ла бельё.",
+          "explain": "стира́ла chỉ là quá trình giặt. «Xong» là kết quả → постира́ла."
+        },
+        {
+          "answer": "Я постира́ю бельё.",
+          "explain": "постира́ю là tương lai (tôi sẽ giặt xong)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p19",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cả buổi sáng tôi dọn nhà.",
+      "answers": [
+        "Всё у́тро я убира́ла кварти́ру.",
+        "Я всё у́тро убира́ла кварти́ру.",
+        "Це́лое у́тро я убира́ла кварти́ру.",
+        "Я це́лое у́тро убира́ла кварти́ру.",
+        "Всё у́тро я убира́л кварти́ру.",
+        "Я всё у́тро убира́л кварти́ру."
+      ],
+      "traps": [
+        {
+          "answer": "Всё у́тро я убрала́ кварти́ру.",
+          "explain": "«Cả buổi sáng» nhấn vào quá trình kéo dài → НСВ убира́ла."
+        },
+        {
+          "answer": "Я всё у́тро убрала́ кварти́ру.",
+          "explain": "«Cả buổi sáng» nhấn vào quá trình kéo dài → НСВ убира́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p20",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "весь день (cả ngày) nhấn vào quá trình → НСВ чита́ла. Nếu muốn nói đọc xong, bỏ весь день: Вчера́ я прочита́ла кни́гу.",
+      "sentence": "Вчера́ я весь день прочита́ла кни́гу.",
+      "errorIndex": 4,
+      "corrections": ["чита́ла"],
+      "translation": "Hôm qua tôi đọc sách cả ngày.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p21",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "уже́ và «nghỉ được rồi» cho thấy đã xong → СВ сде́лала.",
+      "sentence": "Я уже́ де́лала все упражне́ния, мо́жно отдыха́ть.",
+      "errorIndex": 2,
+      "corrections": ["сде́лала"],
+      "translation": "Tôi đã làm xong hết bài tập rồi, nghỉ được rồi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "ка́ждую суббо́ту (thứ Bảy nào cũng) là việc lặp lại → НСВ гла́дила.",
+      "sentence": "Ка́ждую суббо́ту И́ра погла́дила руба́шки.",
+      "errorIndex": 3,
+      "corrections": ["гла́дила"],
+      "translation": "Thứ Bảy nào Ira cũng là áo sơ mi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p23",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Я помы́ла посу́ду и погла́дила руба́шку.",
+      "alternatives": ["Я погла́дила руба́шку и помы́ла посу́ду."],
+      "translation": "Tôi đã rửa xong bát và là xong áo sơ mi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p24",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В суббо́ту Лан убира́ла кварти́ру це́лый день. Снача́ла она́ помы́ла пол, пото́м постира́ла бельё. В воскресе́нье она́ де́лала дома́шнее зада́ние. Она́ до́лго реша́ла зада́чи, но одну́ зада́чу не поняла́. Ве́чером она́ начала́ чита́ть но́вую кни́гу.",
+      "translation": "Thứ Bảy Lan dọn nhà cả ngày. Đầu tiên cô ấy lau sàn, sau đó giặt quần áo. Chủ nhật cô ấy làm bài tập về nhà. Cô ấy giải bài tập rất lâu nhưng có một bài không hiểu. Buổi tối cô ấy bắt đầu đọc một cuốn sách mới.",
+      "statements": [
+        {
+          "text": "Lan dọn nhà cả ngày thứ Bảy.",
+          "answer": "true",
+          "explain": "убира́ла кварти́ру це́лый день."
+        },
+        {
+          "text": "Lan giải được hết các bài tập.",
+          "answer": "false",
+          "explain": "одну́ зада́чу не поняла́: có một bài cô ấy không hiểu."
+        },
+        {
+          "text": "Lan đã đọc xong cuốn sách mới.",
+          "answer": "false",
+          "explain": "начала́ чита́ть: cô ấy mới bắt đầu đọc."
+        },
+        {
+          "text": "Lan dọn nhà cùng Ira.",
+          "answer": "ni",
+          "explain": "Văn bản không nói Lan dọn nhà với ai."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-09.p25",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Что ты де́лала в выходны́е?",
+        "Я убира́ла кварти́ру и гото́вила.",
+        "А дома́шнее зада́ние ты сде́лала?",
+        "Нет, ещё не сде́лала. Сейча́с бу́ду де́лать!"
+      ],
+      "translation": [
+        "Cuối tuần bạn làm gì?",
+        "Mình dọn nhà và nấu nướng.",
+        "Thế bài tập về nhà bạn làm xong chưa?",
+        "Chưa, mình chưa làm xong. Giờ mình làm đây!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: tin nhắn thoại của Ira",
+    "intro": "Ira gửi tin nhắn thoại cho Lan.",
+    "audio": [
+      {
+        "ru": "Лан, приве́т! Э́то И́ра. Я наконе́ц реши́ла э́ту зада́чу! Я реша́ла её це́лый час, но тепе́рь всё понима́ю. За́втра я тебе́ помогу́. А ещё сего́дня я убрала́ ко́мнату и постира́ла бельё. Я о́чень уста́ла! Пока́!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Lan ơi, chào bạn! Ira đây. Cuối cùng mình đã giải được bài toán ấy! Mình giải nó cả một tiếng đồng hồ, nhưng giờ thì hiểu hết rồi. Mai mình sẽ giúp bạn. Còn nữa, hôm nay mình đã dọn xong phòng và giặt xong quần áo. Mình mệt lắm! Chào nhé!",
+    "exercises": [
+      {
+        "id": "a2-09.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Лан, приве́т! Э́то И́ра. Я наконе́ц реши́ла э́ту зада́чу! Я реша́ла её це́лый час, но тепе́рь всё понима́ю. За́втра я тебе́ помогу́. А ещё сего́дня я убрала́ ко́мнату и постира́ла бельё. Я о́чень уста́ла! Пока́!",
+          "voice": "xenia"
+        },
+        "prompt": "Ira giải bài toán mất bao lâu?",
+        "options": [
+          {
+            "text": "Cả một tiếng",
+            "correct": true,
+            "explain": "це́лый час = cả một tiếng: quá trình kéo dài nên dùng НСВ реша́ла."
+          },
+          {
+            "text": "Cả ngày",
+            "correct": false,
+            "explain": "Ira nói це́лый час (cả một tiếng), không phải це́лый день."
+          },
+          {
+            "text": "Mười phút",
+            "correct": false,
+            "explain": "Bài không nói mười phút."
+          },
+          {
+            "text": "Ira chưa giải được",
+            "correct": false,
+            "explain": "наконе́ц реши́ла: cuối cùng Ira đã giải được."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Лан, приве́т! Э́то И́ра. Я наконе́ц реши́ла э́ту зада́чу! Я реша́ла её це́лый час, но тепе́рь всё понима́ю. За́втра я тебе́ помогу́. А ещё сего́дня я убрала́ ко́мнату и постира́ла бельё. Я о́чень уста́ла! Пока́!",
+          "voice": "xenia"
+        },
+        "prompt": "Hôm nay Ira đã làm xong việc gì ở nhà?",
+        "options": [
+          {
+            "text": "Dọn phòng và giặt quần áo",
+            "correct": true,
+            "explain": "убрала́ ко́мнату и постира́ла бельё: hai động từ СВ, việc đã xong."
+          },
+          {
+            "text": "Nấu bữa tối",
+            "correct": false,
+            "explain": "Bài không nói về nấu ăn."
+          },
+          {
+            "text": "Tưới hoa",
+            "correct": false,
+            "explain": "Bài không nói về tưới hoa."
+          },
+          {
+            "text": "Là áo sơ mi",
+            "correct": false,
+            "explain": "Bài không nói về là áo."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "наконе́ц (cuối cùng) + СВ реши́ла: việc đã có kết quả.",
+        "audio": {
+          "ru": "Я наконе́ц реши́ла э́ту зада́чу."
+        },
+        "answers": ["Я наконе́ц реши́ла э́ту зада́чу."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kể về cuối tuần",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý trọng âm ở cuối была́, начала́, поняла́.",
+    "lines": [
+      {
+        "ru": "Что ты де́лала в выходны́е?",
+        "vi": "Cuối tuần bạn làm gì?"
+      },
+      {
+        "ru": "Я це́лый день убира́ла кварти́ру.",
+        "vi": "Tôi dọn nhà cả ngày."
+      },
+      {
+        "ru": "Я уже́ сде́лала дома́шнее зада́ние.",
+        "vi": "Tôi đã làm xong bài tập về nhà."
+      },
+      {
+        "ru": "Я наконе́ц поняла́ э́то пра́вило.",
+        "vi": "Cuối cùng tôi đã hiểu quy tắc này."
+      },
+      {
+        "ru": "Я о́чень уста́ла!",
+        "vi": "Tôi mệt quá!"
+      }
+    ],
+    "tasks": [
+      "Kể 6–8 câu về cuối tuần vừa rồi: việc gì bạn làm lâu, làm cả buổi (НСВ), việc gì bạn đã làm xong (СВ).",
+      "Đóng vai: hỏi bạn cùng phòng đã rửa bát, đổ rác, tưới hoa chưa. Bạn kia trả lời việc nào đã xong, việc nào đang làm dở.",
+      "Đọc to các dạng: был — была́ — бы́ли, на́чал — начала́ — на́чали, по́нял — поняла́ — по́няли."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: hôm qua bạn đã làm gì?",
+    "exercises": [
+      {
+        "id": "a2-09.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6–8 câu về ngày hôm qua của bạn. Có ít nhất một việc kéo dài (cả buổi, rất lâu), một việc lặp lại, và một chuỗi việc đã xong nối tiếp nhau.",
+        "sample": "Вчера́ была́ суббо́та. У́тром я до́лго спала́. Пото́м я помы́ла посу́ду и погла́дила пла́тье. Днём я це́лый час убира́ла ко́мнату, потому́ что у нас ста́рый пылесо́с. Ве́чером я смотре́ла сериа́л. Я ча́сто смотрю́ сериа́лы в выходны́е. Пото́м я начала́ чита́ть кни́гу, но о́чень уста́ла.",
+        "sampleTranslation": "Hôm qua là thứ Bảy. Buổi sáng tôi ngủ dậy muộn. Sau đó tôi rửa bát và là váy. Buổi chiều tôi dọn phòng cả tiếng đồng hồ vì máy hút bụi nhà tôi cũ. Buổi tối tôi xem phim bộ. Cuối tuần tôi hay xem phim bộ. Sau đó tôi bắt đầu đọc sách, nhưng mệt quá.",
+        "criteria": [
+          "Có ít nhất hai động từ НСВ chỉ quá trình kéo dài (до́лго, це́лый час, весь ве́чер).",
+          "Có ít nhất một chuỗi hai việc nối tiếp ở СВ (помы́ла и погла́дила).",
+          "Sau нача́ть / зако́нчить dùng nguyên thể НСВ.",
+          "Đuôi quá khứ đúng giống: -л (nam), -ла (nữ), -ли (số nhiều).",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi đọc sách rất lâu nhưng chưa đọc xong.",
+        "answers": [
+          "Я до́лго чита́ла кни́гу, но не прочита́ла её.",
+          "Я до́лго чита́ла кни́гу, но ещё не прочита́ла её.",
+          "Я до́лго чита́ла кни́гу, но не прочита́ла.",
+          "Я до́лго чита́л кни́гу, но не прочита́л её.",
+          "Я до́лго чита́л кни́гу, но ещё не прочита́л её."
+        ],
+        "traps": [
+          {
+            "answer": "Я до́лго прочита́ла кни́гу, но не прочита́ла её.",
+            "explain": "до́лго đi với НСВ: до́лго чита́ла."
+          },
+          {
+            "answer": "Я до́лго чита́ла кни́гу, но не чита́ла её.",
+            "explain": "«Chưa đọc xong» = не прочита́ла. не чита́ла nghĩa là hoàn toàn không đọc."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: việc nhà và «суббо́тник»",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, cuối tuần là lúc nhiều gia đình làm việc nhà: dọn dẹp, giặt giũ, nấu những món mất nhiều thời gian. Trong nhà, người Nga thường bỏ giày ngoài cửa và đi dép trong nhà."
+      },
+      {
+        "kind": "p",
+        "text": "суббо́тник là một ngày mọi người cùng nhau tự nguyện dọn dẹp sân, công viên, đường phố. Tên gọi đến từ суббо́та (thứ Bảy), vì ngày này thường rơi vào thứ Bảy. Phong tục có từ thời Xô viết và đến nay vẫn được tổ chức, thường vào mùa xuân, khi tuyết đã tan."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam cũng có những ngày tổng vệ sinh khu phố, và nhà nào cũng dọn dẹp thật kỹ trước Tết. Khi kể lại việc nhà bằng tiếng Nga, hãy nhớ: «dọn cả ngày» là убира́ла (НСВ), còn «dọn xong rồi, nhà sạch rồi» là убрала́ (СВ)."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "НСВ", "СВ"],
+      "rows": [
+        ["nhìn vào", "quá trình, hoạt động", "kết quả, đã xong"],
+        ["từ đi kèm", "до́лго, це́лый день, ка́ждый день, ча́сто", "уже́, наконе́ц, за час"],
+        ["một hay nhiều lần", "lặp lại nhiều lần", "một lần cụ thể"],
+        ["hai việc", "cùng lúc: гото́вила, а она́ смотре́ла", "nối tiếp: помы́ла и погла́дила"],
+        ["sau нача́ть, зако́нчить", "luôn НСВ: начала́ чита́ть", "—"],
+        [
+          "trọng âm quá khứ",
+          "чита́ла, де́лала (giữ nguyên)",
+          "была́, начала́, поняла́, убрала́ (giống cái nhấn đuôi)"
+        ]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-09.t01",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-09.g.aspect-past",
+        "difficulty": 1,
+        "text": "Я до́лго [[0]] э́то пра́вило.",
+        "translation": "Tôi học quy tắc này rất lâu.",
+        "gaps": [
+          {
+            "ipf": "учи́ла",
+            "pf": "вы́учила",
+            "answer": "ipf",
+            "explainIpf": "Đúng: до́лго → quá trình → НСВ учи́ла.",
+            "explainPf": "до́лго nhấn vào quá trình, không phải kết quả → учи́ла."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t02",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-09.g.aspect-past",
+        "difficulty": 1,
+        "text": "Наконе́ц я [[0]] э́то пра́вило!",
+        "translation": "Cuối cùng tôi đã hiểu quy tắc này!",
+        "gaps": [
+          {
+            "ipf": "понима́ла",
+            "pf": "поняла́",
+            "answer": "pf",
+            "explainIpf": "наконе́ц báo kết quả → СВ поняла́.",
+            "explainPf": "Đúng: наконе́ц + kết quả → поняла́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t03",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-09.g.aspect-once-many",
+        "difficulty": 2,
+        "text": "Ка́ждый ве́чер ма́ма [[0]] у́жин.",
+        "translation": "Tối nào mẹ cũng nấu bữa tối.",
+        "gaps": [
+          {
+            "ipf": "гото́вила",
+            "pf": "пригото́вила",
+            "answer": "ipf",
+            "explainIpf": "Đúng: ка́ждый ве́чер → lặp lại → НСВ.",
+            "explainPf": "Việc lặp lại nhiều lần dùng НСВ: гото́вила."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t04",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-09.g.aspect-once-many",
+        "difficulty": 2,
+        "text": "Снача́ла я [[0]] пол, а пото́м пошла́ гуля́ть.",
+        "translation": "Đầu tiên tôi lau xong sàn rồi đi dạo.",
+        "gaps": [
+          {
+            "ipf": "мы́ла",
+            "pf": "помы́ла",
+            "answer": "pf",
+            "explainIpf": "Chuỗi việc nối tiếp: xong rồi mới đi dạo → СВ помы́ла.",
+            "explainPf": "Đúng: снача́ла… пото́м, việc thứ nhất đã xong → помы́ла."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t05",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-09.g.aspect-once-many",
+        "difficulty": 2,
+        "text": "Я начала́ [[0]] руба́шки в семь.",
+        "translation": "Tôi bắt đầu là áo lúc bảy giờ.",
+        "gaps": [
+          {
+            "ipf": "гла́дить",
+            "pf": "погла́дить",
+            "answer": "ipf",
+            "explainIpf": "Đúng: sau нача́ть luôn là НСВ.",
+            "explainPf": "Sau нача́ть không dùng СВ → гла́дить."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t06",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-09.g.aspect-past",
+        "difficulty": 2,
+        "prompt": "Tôi đọc sách nhưng chưa đọc xong.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Я чита́ла кни́гу, но не прочита́ла её.",
+            "correct": true,
+            "explain": "Quá trình (чита́ла) nhưng không có kết quả (не прочита́ла)."
+          },
+          {
+            "text": "Я прочита́ла кни́гу, но не чита́ла её.",
+            "correct": false,
+            "explain": "Hai thể bị đảo ngược."
+          },
+          {
+            "text": "Я чита́ла кни́гу, но не чита́ла её.",
+            "correct": false,
+            "explain": "«chưa xong» cần СВ: не прочита́ла."
+          },
+          {
+            "text": "Я прочита́ла кни́гу, но не прочита́ла её.",
+            "correct": false,
+            "explain": "Câu tự mâu thuẫn."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t07",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["поняла́", "на́чали", "была́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi đã rửa xong bát.",
+        "answers": [
+          "Я помы́ла посу́ду.",
+          "Я уже́ помы́ла посу́ду.",
+          "Я помы́л посу́ду.",
+          "Я уже́ помы́л посу́ду."
+        ],
+        "traps": [
+          {
+            "answer": "Я мы́ла посу́ду.",
+            "explain": "«Xong» là kết quả → помы́ла."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "це́лый ве́чер → quá trình → НСВ смотре́ла.",
+        "sentence": "Вчера́ я це́лый ве́чер посмотре́ла сериа́л.",
+        "errorIndex": 4,
+        "corrections": ["смотре́ла"],
+        "translation": "Tối qua tôi xem phim bộ cả buổi tối.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-09.t10",
+        "type": "match",
+        "instruction": "Nối động từ НСВ với cặp СВ của nó.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "гото́вить",
+            "right": "пригото́вить"
+          },
+          {
+            "left": "убира́ть",
+            "right": "убра́ть"
+          },
+          {
+            "left": "гла́дить",
+            "right": "погла́дить"
+          },
+          {
+            "left": "полива́ть",
+            "right": "поли́ть"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

@@ -38,23 +38,6 @@
       "reviewer": null
     },
     {
-      "id": "prochitat",
-      "ru": "прочита́ть",
-      "ipa": "prətɕɪˈtatʲ",
-      "vi": ["đọc (xong)"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "прочита́ю",
-        "pres2sg": "прочита́ешь",
-        "pres3pl": "прочита́ют"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
       "id": "esli",
       "ru": "е́сли",
       "ipa": "ˈjeslʲɪ",
@@ -72,6 +55,7 @@
       "vi": ["gọi điện"],
       "pos": "verb",
       "aspect": "pf",
+      "aspectPair": "zvonit",
       "forms": {
         "pres1sg": "позвоню́",
         "pres2sg": "позвони́шь",
@@ -218,23 +202,6 @@
         "pres1sg": "пое́ду",
         "pres2sg": "пое́дешь",
         "pres3pl": "пое́дут"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
-      "id": "posmotret",
-      "ru": "посмотре́ть",
-      "ipa": "pəsmɐˈtrʲetʲ",
-      "vi": ["xem (một lần, xong)"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "посмотрю́",
-        "pres2sg": "посмо́тришь",
-        "pres3pl": "посмо́трят"
       },
       "examples": [],
       "tags": [],
@@ -547,23 +514,6 @@
       "reviewer": null
     },
     {
-      "id": "prigotovit",
-      "ru": "пригото́вить",
-      "ipa": "prʲɪɡɐˈtovʲɪtʲ",
-      "vi": ["nấu (xong), chuẩn bị"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "пригото́влю",
-        "pres2sg": "пригото́вишь",
-        "pres3pl": "пригото́вят"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
       "id": "inostranets",
       "ru": "иностра́нец",
       "ipa": "ɪnɐˈstranʲɪt͡s",
@@ -841,6 +791,92 @@
         "pres1sg": "приглаша́ю",
         "pres2sg": "приглаша́ешь",
         "pres3pl": "приглаша́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "molodets",
+      "ru": "молоде́ц",
+      "ipa": "məlɐˈdʲet͡s",
+      "vi": ["giỏi lắm!", "người giỏi giang"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "молодца́",
+        "nomPl": "молодцы́"
+      },
+      "note": "Dùng để khen: Молоде́ц! = Giỏi quá! Dùng được cho cả nam lẫn nữ.",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stranitsa",
+      "ru": "страни́ца",
+      "ipa": "strɐˈnʲit͡sə",
+      "vi": ["trang (sách)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "страни́цы",
+        "nomPl": "страни́цы",
+        "genPl": "страни́ц"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nichego",
+      "ru": "ничего́",
+      "ipa": "nʲɪt͡ɕɪˈvo",
+      "vi": ["không sao", "không có gì"],
+      "pos": "pron",
+      "note": "г đọc [v]: [nʲɪt͡ɕɪˈvo]. Ничего́! = Không sao đâu!",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zato",
+      "ru": "зато́",
+      "ipa": "zɐˈto",
+      "vi": ["bù lại", "được cái là"],
+      "pos": "conj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "potomu",
+      "ru": "потому́",
+      "ipa": "pətɐˈmu",
+      "vi": ["vì (trong потому́ что)"],
+      "pos": "conj",
+      "note": "Luôn đi cùng что: потому́ что = vì, bởi vì.",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "subbotnik",
+      "ru": "суббо́тник",
+      "ipa": "sʊˈbotnʲɪk",
+      "vi": ["ngày tổng vệ sinh tự nguyện"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "суббо́тника",
+        "nomPl": "суббо́тники"
       },
       "examples": [],
       "tags": [],
