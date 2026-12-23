@@ -78,9 +78,21 @@ for (const it of dict.items) {
   if (entryIds.has(it.entry.id)) err(it.file, it.path, `id mục từ "${it.entry.id}" bị trùng`);
   entryIds.add(it.entry.id);
 }
-for (const it of dict.items)
-  if (it.entry.aspectPair && !entryIds.has(it.entry.aspectPair))
-    err(it.file, it.path, `aspectPair "${it.entry.aspectPair}" không tồn tại`);
+const byId = new Map(dict.items.map((it) => [it.entry.id, it.entry]));
+for (const it of dict.items) {
+  const pairId = it.entry.aspectPair;
+  if (!pairId) continue;
+  const pair = byId.get(pairId);
+  if (!pair) {
+    err(it.file, it.path, `aspectPair "${pairId}" không tồn tại`);
+    continue;
+  }
+  // Cặp thể phải hai chiều và khác thể: де́лать (НСВ) ↔ сде́лать (СВ).
+  if (pair.aspectPair !== it.entry.id)
+    err(it.file, it.path, `cặp thể không hai chiều: «${pair.ru}» không trỏ lại «${it.entry.ru}»`);
+  if (!it.entry.aspect || !pair.aspect || it.entry.aspect === pair.aspect)
+    err(it.file, it.path, `cặp thể «${it.entry.ru}» — «${pair.ru}» phải có một НСВ và một СВ`);
+}
 // Trùng nguyên văn (cả trọng âm) giữa hai mục.
 const exact = new Map<string, string>();
 for (const it of dict.items) {
