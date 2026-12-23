@@ -179,3 +179,16 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - Nhãn «chờ duyệt» bỏ khỏi giao diện học; trường `reviewed` vẫn giữ nguyên trong dữ liệu và trang admin.
     - Minh hoạ tách thành chunk tải lười (6,6 KB nén cho 34 hình) để lần tải đầu không tăng; trong lúc tải hiện
       nền trời cùng kích thước nên bố cục không xê dịch.
+40. **PR 3a-2 — cách số ít A2** (2026-12-22).
+    - **Ngân hàng xếp lớp B1 làm trước nội dung B1.** `validate:content` yêu cầu ngân hàng tới cấp ngay trên cấp cao
+      nhất có Unit, để test biết người học đã vượt nội dung hay chưa. Có Unit A2 nên cần `content/placement/b1.json`
+      (40 câu, 10 mỗi kỹ năng, ngữ pháp B1 theo `docs/CURRICULUM.md`). Kế hoạch A2 không ghi việc này; từ mới trong
+      câu hỏi nằm ở `content/lexicon/b1.json` (29 mục) và `lexicon/a2.json` (thêm 11 mục), sẽ chuyển vào Unit khi soạn.
+      Kết quả xếp lớp vẫn không vượt A2 (`capToContent`).
+    - **Bảng dạng từ: hai chỗ OpenCorpora khác cách app tra.** OpenCorpora lấy «счастие» làm dạng từ điển của
+      «сча́стье» và gộp so sánh cao nhất (лу́чший, ближа́йший) vào хоро́ший, бли́зкий. `build_lemmas.py` thêm bảng
+      `LEMMA_ALIASES` và quy dạng so sánh cao nhất về dạng giống đực cách 1 cùng gốc, nên лу́чший, ближа́йший là mục từ
+      riêng (thẻ tra hiện đúng nghĩa «tốt nhất», «gần nhất») và bảng dạng được kiểm tra.
+    - **Bảng tra theo cấp.** Mỗi cấp một file `content/reference/<cấp>.json`; trang Bảng tra có nút chọn cấp khi có hơn
+      một file. Bảng A2 chỉ ghi phần mới (tính từ, đại từ, nhóm danh từ đặc biệt), không chép lại bảng A1.
+    - **Từ mượn «yoga»** thêm vào danh sách được phép của kiểm tra chữ tiếng Anh (tiếng Việt dùng nguyên dạng).

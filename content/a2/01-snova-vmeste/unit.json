@@ -1,0 +1,1882 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-01",
+  "level": "a2",
+  "order": 1,
+  "titleRu": "Сно́ва вме́сте",
+  "titleVi": "Lại bên nhau · gặp lại sau kỳ nghỉ, cách 2 số ít",
+  "minutes": 55,
+  "art": "suitcase",
+  "topics": ["kỳ nghỉ", "gặp lại bạn bè", "quà lưu niệm"],
+  "goals": [
+    "Kể ngắn về kỳ nghỉ: ở đâu, ở nhà ai, về từ đâu.",
+    "Dùng đúng đuôi cách 2 số ít của danh từ, tính từ và đại từ sở hữu.",
+    "Dùng giới từ без, для, по́сле, до, о́коло, кро́ме, от với cách 2.",
+    "Chọn đúng из / с / от khi nói «từ đâu về».",
+    "Đọc đúng đuôi -ого / -его thành [ава] / [ива]."
+  ],
+  "vocab": [
+    {
+      "id": "snova",
+      "ru": "сно́ва",
+      "ipa": "ˈsnovə",
+      "vi": ["lại, một lần nữa"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Мы сно́ва вме́сте!",
+          "vi": "Chúng mình lại ở bên nhau rồi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bez",
+      "ru": "без",
+      "ipa": "bʲez",
+      "vi": ["không có, thiếu"],
+      "pos": "prep",
+      "note": "без + cách 2: без са́хара, без интерне́та.",
+      "examples": [
+        {
+          "ru": "Я пью чай без са́хара.",
+          "vi": "Tôi uống trà không đường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dlya",
+      "ru": "для",
+      "ipa": "dlʲa",
+      "vi": ["cho, dành cho"],
+      "pos": "prep",
+      "note": "для + cách 2: для ма́мы, для тебя́.",
+      "examples": [
+        {
+          "ru": "Э́то пода́рок для ма́мы.",
+          "vi": "Đây là quà cho mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "posle",
+      "ru": "по́сле",
+      "ipa": "ˈposlʲɪ",
+      "vi": ["sau (về thời gian)"],
+      "pos": "prep",
+      "note": "по́сле + cách 2: по́сле обе́да, по́сле ле́кции. Chỉ dùng cho thời gian.",
+      "examples": [
+        {
+          "ru": "По́сле обе́да я гуля́ю.",
+          "vi": "Sau bữa trưa tôi đi dạo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "okolo",
+      "ru": "о́коло",
+      "ipa": "ˈokələ",
+      "vi": ["gần, cạnh", "khoảng (số lượng)"],
+      "pos": "prep",
+      "note": "о́коло + cách 2: о́коло до́ма, о́коло метро́.",
+      "examples": [
+        {
+          "ru": "Кафе́ о́коло университе́та.",
+          "vi": "Quán cà phê ở gần trường đại học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "krome",
+      "ru": "кро́ме",
+      "ipa": "ˈkromʲɪ",
+      "vi": ["ngoài, trừ"],
+      "pos": "prep",
+      "note": "кро́ме + cách 2: кро́ме меня́, кро́ме Ма́ши.",
+      "examples": [
+        {
+          "ru": "Кро́ме Ма́ши, там была́ И́ра.",
+          "vi": "Ngoài Masha, ở đó còn có Ira."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ot",
+      "ru": "от",
+      "ipa": "ot",
+      "vi": ["từ (ai đó)", "cách (khoảng cách)"],
+      "pos": "prep",
+      "note": "от + cách 2: письмо́ от ма́мы; далеко́ от Москвы́.",
+      "examples": [
+        {
+          "ru": "Я получи́ла письмо́ от ма́мы.",
+          "vi": "Tôi nhận được thư của mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vernutsya",
+      "ru": "верну́ться",
+      "ipa": "vʲɪrˈnut͡sə",
+      "vi": ["trở về, quay lại"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "верну́сь",
+        "pres2sg": "вернёшься",
+        "pres3pl": "верну́тся"
+      },
+      "note": "верну́ться из / с / от + cách 2: из дере́вни, с мо́ря, от ба́бушки. Quá khứ: верну́лся, верну́лась.",
+      "examples": [
+        {
+          "ru": "Когда́ ты верну́лась?",
+          "vi": "Bạn về khi nào thế?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otpusk",
+      "ru": "о́тпуск",
+      "ipa": "ˈotpʊsk",
+      "vi": ["kỳ nghỉ phép"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "о́тпуска",
+        "nomPl": "отпуска́"
+      },
+      "note": "Người đi làm có о́тпуск; học sinh, sinh viên có кани́кулы. Đi nghỉ: в о́тпуске.",
+      "examples": [
+        {
+          "ru": "В о́тпуске я была́ на мо́ре.",
+          "vi": "Kỳ nghỉ phép tôi ra biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "letniy",
+      "ru": "ле́тний",
+      "ipa": "ˈlʲetnʲɪj",
+      "vi": ["thuộc mùa hè"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ле́тняя",
+        "neut": "ле́тнее",
+        "plural": "ле́тние"
+      },
+      "note": "Tính từ đuôi mềm: ле́тний, ле́тнего, ле́тней.",
+      "examples": [
+        {
+          "ru": "Э́то был прекра́сный ле́тний день.",
+          "vi": "Đó là một ngày hè tuyệt đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "suvenir",
+      "ru": "сувени́р",
+      "ipa": "sʊvʲɪˈnʲir",
+      "vi": ["quà lưu niệm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сувени́ра",
+        "nomPl": "сувени́ры"
+      },
+      "examples": [
+        {
+          "ru": "Вот сувени́р для тебя́.",
+          "vi": "Đây là quà lưu niệm cho bạn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "derevnya",
+      "ru": "дере́вня",
+      "ipa": "dʲɪˈrʲevnʲə",
+      "vi": ["làng quê, nông thôn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "дере́вни",
+        "nomPl": "дере́вни"
+      },
+      "note": "Ở quê: в дере́вне; từ quê về: из дере́вни.",
+      "examples": [
+        {
+          "ru": "Ба́бушка живёт в дере́вне.",
+          "vi": "Bà sống ở quê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dacha",
+      "ru": "да́ча",
+      "ipa": "ˈdat͡ɕə",
+      "vi": ["nhà vườn ngoại ô (đa-cha)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "да́чи",
+        "nomPl": "да́чи"
+      },
+      "note": "Ở dacha: на да́че; từ dacha về: с да́чи (dùng на / с).",
+      "examples": [
+        {
+          "ru": "Ле́том мы живём на да́че.",
+          "vi": "Mùa hè chúng tôi sống ở nhà vườn ngoại ô."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "soobshchenie",
+      "ru": "сообще́ние",
+      "ipa": "səɐpˈɕːenʲɪje",
+      "vi": ["tin nhắn"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "сообще́ния",
+        "nomPl": "сообще́ния"
+      },
+      "examples": [
+        {
+          "ru": "Я получи́ла сообще́ние от Ма́ши.",
+          "vi": "Tôi nhận được tin nhắn của Masha."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poluchit",
+      "ru": "получи́ть",
+      "ipa": "pəlʊˈt͡ɕitʲ",
+      "vi": ["nhận được"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "получу́",
+        "pres2sg": "полу́чишь",
+        "pres3pl": "полу́чат"
+      },
+      "note": "Cặp thể: получа́ть (chưa hoàn thành) — получи́ть (hoàn thành). Trọng âm dời: получу́, полу́чишь.",
+      "examples": [
+        {
+          "ru": "Вчера́ я получи́ла письмо́.",
+          "vi": "Hôm qua tôi nhận được một bức thư."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otdokhnut",
+      "ru": "отдохну́ть",
+      "ipa": "ɐddɐxˈnutʲ",
+      "vi": ["nghỉ ngơi (cho đủ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "отдохну́",
+        "pres2sg": "отдохнёшь",
+        "pres3pl": "отдохну́т"
+      },
+      "note": "Cặp thể: отдыха́ть — отдохну́ть. Câu hỏi quen thuộc sau kỳ nghỉ: Как отдохну́ла?",
+      "examples": [
+        {
+          "ru": "Ле́том я хорошо́ отдохну́ла.",
+          "vi": "Mùa hè tôi đã nghỉ ngơi thoải mái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plyazh",
+      "ru": "пляж",
+      "ipa": "plʲaʂ",
+      "vi": ["bãi biển"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пля́жа",
+        "nomPl": "пля́жи"
+      },
+      "note": "Ở bãi biển: на пля́же. ж cuối từ đọc [ш].",
+      "examples": [
+        {
+          "ru": "Мы бы́ли на пля́же ка́ждый день.",
+          "vi": "Ngày nào chúng tôi cũng ra bãi biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "semestr",
+      "ru": "семе́стр",
+      "ipa": "sʲɪˈmʲestr",
+      "vi": ["học kỳ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "семе́стра",
+        "nomPl": "семе́стры"
+      },
+      "examples": [
+        {
+          "ru": "Но́вый семе́стр начина́ется в сентябре́.",
+          "vi": "Học kỳ mới bắt đầu vào tháng Chín."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nachalo",
+      "ru": "нача́ло",
+      "ipa": "nɐˈt͡ɕalə",
+      "vi": ["sự bắt đầu, đầu"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "нача́ла"
+      },
+      "note": "до нача́ла семе́стра — trước khi học kỳ bắt đầu.",
+      "examples": [
+        {
+          "ru": "До нача́ла семе́стра ещё неде́ля.",
+          "vi": "Còn một tuần nữa mới bắt đầu học kỳ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zanyatie",
+      "ru": "заня́тие",
+      "ipa": "zɐˈnʲætʲɪje",
+      "vi": ["buổi học, tiết học"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "заня́тия",
+        "nomPl": "заня́тия"
+      },
+      "note": "Danh từ -ие: cách 2 -ия, cách 6 -ии: по́сле заня́тия, на заня́тии.",
+      "examples": [
+        {
+          "ru": "По́сле заня́тия я иду́ в библиоте́ку.",
+          "vi": "Sau buổi học tôi đến thư viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vstrecha",
+      "ru": "встре́ча",
+      "ipa": "ˈfstrʲet͡ɕə",
+      "vi": ["cuộc gặp"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "встре́чи",
+        "nomPl": "встре́чи"
+      },
+      "note": "До встре́чи! — Hẹn gặp lại! (до + cách 2). Chữ в đầu từ, trước с, đọc thành [ф]: [фстре́ча].",
+      "examples": [
+        {
+          "ru": "До встре́чи по́сле ле́кции!",
+          "vi": "Hẹn gặp lại sau giờ học nhé!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "drugoy",
+      "ru": "друго́й",
+      "ipa": "drʊˈɡoj",
+      "vi": ["khác"],
+      "pos": "adj",
+      "forms": {
+        "fem": "друга́я",
+        "neut": "друго́е",
+        "plural": "други́е"
+      },
+      "examples": [
+        {
+          "ru": "Э́то друго́й университе́т.",
+          "vi": "Đây là một trường đại học khác."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Gặp lại ở ký túc xá",
+    "situation": "Ngày 1 tháng Chín. Minh và Masha gặp lại nhau ở ký túc xá sau kỳ nghỉ hè.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng phòng người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Минь, приве́т! Как я ра́да тебя́ ви́деть!",
+        "vi": "Minh ơi, chào cậu! Gặp lại cậu mình mừng quá!"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Ма́ша! Мы сно́ва вме́сте! Когда́ ты верну́лась?",
+        "vi": "Masha! Chúng mình lại ở cùng nhau rồi! Cậu về khi nào thế?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Вчера́ ве́чером. Всё ле́то я была́ у ба́бушки в дере́вне. А ты?",
+        "vi": "Tối qua. Cả mùa hè mình ở nhà bà dưới quê. Còn cậu?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "А я была́ до́ма, в Хано́е. Два ме́сяца без грамма́тики!",
+        "vi": "Mình thì ở nhà, ở Hà Nội. Hai tháng không có ngữ pháp!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Как хорошо́! А на мо́ре ты была́?",
+        "vi": "Sướng thế! Thế cậu có đi biển không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Да, неде́лю. Вот, э́то сувени́р для тебя́ — с мо́ря.",
+        "vi": "Có, một tuần. Đây, quà lưu niệm cho cậu — mang về từ biển đấy."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Како́й краси́вый! Спаси́бо! А э́то для тебя́: мёд от ба́бушки.",
+        "vi": "Đẹp quá! Cảm ơn cậu! Còn đây là cho cậu: mật ong bà mình gửi."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Мёд из дере́вни? Спаси́бо большо́е! Твоя́ ба́бушка о́чень до́брая.",
+        "vi": "Mật ong ở quê à? Cảm ơn cậu nhiều! Bà cậu tốt quá."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Слу́шай, по́сле ле́кции мы идём в кафе́ о́коло университе́та. Пойдёшь с на́ми?",
+        "vi": "Này, học xong bọn mình đi quán cà phê gần trường. Cậu đi cùng không?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Коне́чно! А кто ещё бу́дет?",
+        "vi": "Tất nhiên rồi! Còn ai nữa?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "И́ра и О́льга. А кро́ме них — Лан, но́вая студе́нтка из Хано́я.",
+        "vi": "Ira và Olga. Ngoài họ ra còn Lan, cô sinh viên mới từ Hà Nội."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Отли́чно! До встре́чи по́сле ле́кции!",
+        "vi": "Tuyệt! Hẹn gặp cậu sau giờ học nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Cách 2 số ít: danh từ, tính từ, đại từ",
+      "id": "a2-01.g.gen-endings",
+      "summary": "Ở A1 bạn đã dùng cách 2 (кого́? чего́?) sau у меня́ нет, из và số đếm. Ở A2, học đủ đuôi cách 2 cho cả cụm: tính từ, đại từ sở hữu, đại từ chỉ định và danh từ cùng đổi.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cách 1 → cách 2",
+          "head": ["Nhóm", "Cách 1", "Cách 2", "Đuôi"],
+          "rows": [
+            ["giống đực, cứng", "но́вый студе́нт", "но́вого студе́нта", "-ого, -а"],
+            ["giống đực, mềm", "ле́тний о́тпуск", "ле́тнего о́тпуска", "-его, -а"],
+            ["giống đực, -й / -ь", "мой музе́й, слова́рь", "моего́ музе́я, словаря́", "-его, -я"],
+            ["giống trung", "большо́е окно́, зда́ние", "большо́го окна́, зда́ния", "-ого, -а / -я"],
+            ["giống cái, -а", "но́вая студе́нтка", "но́вой студе́нтки", "-ой, -ы / -и"],
+            ["giống cái, -я / -ия", "моя́ дере́вня, ста́нция", "мое́й дере́вни, ста́нции", "-ей, -и"],
+            ["giống cái, -ь", "ле́тняя ночь", "ле́тней но́чи", "-ей, -и"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Viết и, không viết ы",
+          "text": "Sau г, к, х, ж, ш, щ, ч luôn viết и: студе́нтки, кни́ги, да́чи, ба́бушки."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "э́тот và мой",
+          "text": "э́тот → э́того (đực, trung), э́та → э́той; мой → моего́, моя́ → мое́й. Tương tự твой, наш, ваш: на́шего, на́шей."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Э́то кварти́ра моего́ бра́та.",
+              "vi": "Đây là căn hộ của anh trai tôi."
+            },
+            {
+              "ru": "У мое́й подру́ги нет маши́ны.",
+              "vi": "Bạn gái tôi không có ô tô."
+            },
+            {
+              "ru": "Я жду ле́тнего о́тпуска.",
+              "vi": "Tôi mong kỳ nghỉ hè."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «của» và người sở hữu đứng sau: «nhà của bà». Tiếng Nga không có từ «của»: người sở hữu đứng sau và đổi sang cách 2 — дом ба́бушки.",
+        "Cả cụm cùng đổi đuôi: «bạn gái mới của tôi» → мое́й но́вой подру́ги. Người Việt hay chỉ đổi danh từ mà quên tính từ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Giới từ đi với cách 2",
+      "id": "a2-01.g.gen-preps",
+      "summary": "Nhiều giới từ luôn đi với cách 2. Học theo cụm: без са́хара, для ма́мы, по́сле обе́да, о́коло до́ма.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Giới từ + cách 2",
+          "head": ["Giới từ", "Nghĩa", "Ví dụ"],
+          "rows": [
+            ["без", "không có", "чай без са́хара"],
+            ["для", "cho, dành cho", "сувени́р для подру́ги"],
+            ["до", "trước (thời gian); đến", "до обе́да, от до́ма до метро́"],
+            ["по́сле", "sau (thời gian)", "по́сле ле́кции"],
+            ["о́коло", "gần, cạnh", "о́коло университе́та"],
+            ["кро́ме", "ngoài, trừ", "кро́ме Ма́ши"],
+            ["от", "từ (ai đó); cách", "письмо́ от ма́мы"],
+            ["из", "từ (bên trong)", "из Хано́я, из дере́вни"],
+            ["с", "từ (bề mặt, sự kiện); từ (lúc)", "с мо́ря, с обе́да до у́жина"],
+            ["у", "ở chỗ ai; cạnh", "у ба́бушки, у окна́"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Từ đâu về: из, с hay от?",
+          "text": "Lấy giới từ của câu «ở đâu»: в дере́вне → из дере́вни; на мо́ре → с мо́ря; у ба́бушки → от ба́бушки. в ↔ из, на ↔ с, у ↔ от."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ма́ша верну́лась из дере́вни.",
+              "vi": "Masha từ quê về."
+            },
+            {
+              "ru": "Я пришла́ с рабо́ты.",
+              "vi": "Tôi đi làm về."
+            },
+            {
+              "ru": "Мы гуля́ли с обе́да до у́жина.",
+              "vi": "Chúng tôi đi dạo từ trưa đến tối."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Trước» trong tiếng Việt có hai nghĩa: trước về thời gian là до (до обе́да); trước mặt về không gian là пе́ред (học ở A2-04).",
+        "«Từ» tiếng Việt chỉ có một từ; tiếng Nga chọn из / с / от theo nơi chốn, và chỉ dùng от khi nói từ một người: пода́рок от ма́мы."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "-ого / -его đọc thành [ава] / [ива]",
+    "id": "a2-01.pr.ogo",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong đuôi -ого, -его, chữ г luôn đọc thành [в] — như ở его́, сего́дня bạn đã học ở A1. Khi đuôi không mang trọng âm, hai chữ о còn bị đọc nhẹ đi: но́вого nghe như [но́вава]."
+      },
+      {
+        "kind": "p",
+        "text": "Khi đuôi có trọng âm (моего́, твоего́, его́), chữ о cuối đọc rõ [о]: моего́ nghe như [маево́]."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết và đọc",
+        "head": ["Viết", "Đọc gần đúng", "IPA"],
+        "rows": [
+          ["но́вого", "[но́вава]", "ˈnovəvə"],
+          ["ле́тнего", "[ле́тнива]", "ˈlʲetnʲɪvə"],
+          ["большо́го", "[бальшо́ва]", "bɐlʲˈʂovə"],
+          ["моего́", "[маево́]", "məjɪˈvo"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng đọc theo chữ «g»",
+        "text": "Người Việt hay đọc но́вого thành «nô-vô-gô». Hãy đọc [в] và để hai nguyên âm cuối thật nhẹ, nhanh."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "но́вого студе́нта",
+        "vi": "(của) cậu sinh viên mới"
+      },
+      {
+        "ru": "ле́тнего о́тпуска",
+        "vi": "(của) kỳ nghỉ hè"
+      },
+      {
+        "ru": "для моего́ бра́та",
+        "vi": "cho anh trai tôi"
+      },
+      {
+        "ru": "По́сле ле́тнего о́тпуска я сно́ва в Москве́.",
+        "vi": "Sau kỳ nghỉ hè, tôi lại ở Moskva."
+      }
+    ],
+    "exercises": ["a2-01.p10", "a2-01.p11", "a2-01.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-01.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "сно́ва",
+          "right": "lại, lần nữa"
+        },
+        {
+          "left": "о́тпуск",
+          "right": "kỳ nghỉ phép"
+        },
+        {
+          "left": "дере́вня",
+          "right": "làng quê"
+        },
+        {
+          "left": "да́ча",
+          "right": "nhà vườn ngoại ô"
+        },
+        {
+          "left": "пляж",
+          "right": "bãi biển"
+        },
+        {
+          "left": "сувени́р",
+          "right": "quà lưu niệm"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "без",
+          "right": "không có"
+        },
+        {
+          "left": "для",
+          "right": "dành cho"
+        },
+        {
+          "left": "по́сле",
+          "right": "sau (thời gian)"
+        },
+        {
+          "left": "о́коло",
+          "right": "gần, cạnh"
+        },
+        {
+          "left": "кро́ме",
+          "right": "ngoài, trừ"
+        },
+        {
+          "left": "от",
+          "right": "từ (ai đó)"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-preps",
+      "difficulty": 1,
+      "prompt": "Я пью ко́фе без …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "са́хара",
+          "correct": true,
+          "explain": "без + cách 2: са́хар → са́хара."
+        },
+        {
+          "text": "са́хар",
+          "correct": false,
+          "explain": "Đây là cách 1; sau без cần cách 2."
+        },
+        {
+          "text": "са́харом",
+          "correct": false,
+          "explain": "са́харом là cách 5 (với đường): ко́фе с са́харом."
+        },
+        {
+          "text": "са́харе",
+          "correct": false,
+          "explain": "са́харе là cách 6."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-endings",
+      "difficulty": 1,
+      "prompt": "Э́то сувени́р для … подру́ги.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "мое́й",
+          "correct": true,
+          "explain": "подру́ги là cách 2 giống cái, nên моя́ → мое́й."
+        },
+        {
+          "text": "моя́",
+          "correct": false,
+          "explain": "моя́ là cách 1; đại từ phải đổi cùng danh từ."
+        },
+        {
+          "text": "мою́",
+          "correct": false,
+          "explain": "мою́ là cách 4."
+        },
+        {
+          "text": "моего́",
+          "correct": false,
+          "explain": "моего́ là cách 2 giống đực; подру́га giống cái."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-endings",
+      "difficulty": 2,
+      "prompt": "По́сле … о́тпуска я верну́лась в Москву́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ле́тнего",
+          "correct": true,
+          "explain": "о́тпуск giống đực, cách 2; tính từ đuôi mềm: ле́тний → ле́тнего."
+        },
+        {
+          "text": "ле́тний",
+          "correct": false,
+          "explain": "ле́тний là cách 1."
+        },
+        {
+          "text": "ле́тнем",
+          "correct": false,
+          "explain": "ле́тнем là cách 6 (в ле́тнем о́тпуске)."
+        },
+        {
+          "text": "ле́тней",
+          "correct": false,
+          "explain": "ле́тней là giống cái; о́тпуск giống đực."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p06",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-preps",
+      "difficulty": 2,
+      "text": "Ма́ша верну́лась [[0]] дере́вни, а я — [[1]] мо́ря.",
+      "translation": "Masha từ quê về, còn tôi từ biển về.",
+      "gaps": [
+        {
+          "answers": ["из"],
+          "options": ["из", "с", "от"],
+          "traps": [
+            {
+              "answer": "с",
+              "explain": "в дере́вне → из дере́вни."
+            },
+            {
+              "answer": "от",
+              "explain": "от dùng khi nói từ một người: от ба́бушки."
+            }
+          ]
+        },
+        {
+          "answers": ["с"],
+          "options": ["с", "из", "от"],
+          "traps": [
+            {
+              "answer": "из",
+              "explain": "на мо́ре → с мо́ря."
+            },
+            {
+              "answer": "от",
+              "explain": "мо́ре không phải là người."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-endings",
+      "difficulty": 2,
+      "text": "Мы живём о́коло [[0]] [[1]].",
+      "translation": "Chúng tôi sống gần một công viên lớn.",
+      "gaps": [
+        {
+          "base": "большо́й",
+          "form": "cách 2",
+          "answers": ["большо́го"],
+          "traps": [
+            {
+              "answer": "большо́й",
+              "explain": "о́коло + cách 2: tính từ cũng đổi đuôi."
+            },
+            {
+              "answer": "большо́м",
+              "explain": "большо́м là cách 6."
+            }
+          ]
+        },
+        {
+          "base": "парк",
+          "form": "cách 2",
+          "answers": ["па́рка"],
+          "traps": [
+            {
+              "answer": "па́рке",
+              "explain": "па́рке là cách 6; о́коло cần cách 2."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p08",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-preps",
+      "difficulty": 2,
+      "text": "До [[0]] я была́ в библиоте́ке, а по́сле [[1]] — в кафе́.",
+      "translation": "Trước bữa trưa tôi ở thư viện, còn sau giờ học thì ở quán cà phê.",
+      "gaps": [
+        {
+          "base": "обе́д",
+          "form": "cách 2",
+          "answers": ["обе́да"],
+          "traps": [
+            {
+              "answer": "обе́д",
+              "explain": "до + cách 2: обе́да."
+            }
+          ]
+        },
+        {
+          "base": "ле́кция",
+          "form": "cách 2",
+          "answers": ["ле́кции"],
+          "traps": [
+            {
+              "answer": "ле́кцию",
+              "explain": "ле́кцию là cách 4; по́сле cần cách 2."
+            },
+            {
+              "answer": "ле́кцыи",
+              "explain": "Danh từ -ия: cách 2 viết -ии."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p09",
+      "type": "mcq",
+      "instruction": "Chọn giới từ hợp nghĩa.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-preps",
+      "difficulty": 2,
+      "prompt": "Ngoài tôi ra, ở buổi gặp còn có Ira và Olga: «… меня́, на встре́че бы́ли И́ра и О́льга.»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Кро́ме",
+          "correct": true,
+          "explain": "кро́ме = ngoài… ra."
+        },
+        {
+          "text": "Без",
+          "correct": false,
+          "explain": "без меня́ = khi không có tôi, tức là tôi không đến."
+        },
+        {
+          "text": "Для",
+          "correct": false,
+          "explain": "для меня́ = dành cho tôi."
+        },
+        {
+          "text": "По́сле",
+          "correct": false,
+          "explain": "по́сле chỉ dùng cho thời gian."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p10",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["моего́", "мое́й"],
+      "play": 0,
+      "explainPair": "моего́ (giống đực) có [в] và trọng âm ở [о́] cuối; мое́й (giống cái) kết thúc bằng [эй].",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Э́то сувени́р для моего́ дру́га."
+      },
+      "prompt": "Quà lưu niệm dành cho ai?",
+      "options": [
+        {
+          "text": "bạn (nam) của tôi",
+          "correct": true,
+          "explain": "для моего́ дру́га — -его́ đọc [ево́]."
+        },
+        {
+          "text": "bạn gái của tôi",
+          "correct": false,
+          "explain": "Đó sẽ là для мое́й подру́ги."
+        },
+        {
+          "text": "anh trai tôi",
+          "correct": false,
+          "explain": "Không có бра́та trong câu."
+        },
+        {
+          "text": "mẹ tôi",
+          "correct": false,
+          "explain": "Không có ма́мы trong câu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "о́коло nhấn âm đầu; сообще́ние nhấn ở е thứ hai.",
+      "words": ["сувени́р", "дере́вня", "семе́стр", "сообще́ние", "заня́тие", "о́коло"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi uống trà không đường.",
+      "answers": ["Я пью чай без са́хара."],
+      "traps": [
+        {
+          "answer": "Я пью чай без са́хар.",
+          "explain": "без + cách 2: са́хара."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Đây là quà cho mẹ.",
+      "answers": ["Э́то пода́рок для ма́мы."],
+      "traps": [
+        {
+          "answer": "Э́то пода́рок для ма́ма.",
+          "explain": "для + cách 2: ма́мы."
+        },
+        {
+          "answer": "Э́то пода́рок ма́ме.",
+          "explain": "Câu này đúng ngữ pháp (tặng mẹ), nhưng bài này luyện для + cách 2: для ма́мы."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Ký túc xá ở gần ga tàu điện ngầm.",
+      "answers": ["Общежи́тие о́коло метро́.", "Общежи́тие ря́дом с метро́."],
+      "traps": [
+        {
+          "answer": "Общежи́тие о́коло метра́.",
+          "explain": "метро́ không biến đổi: о́коло метро́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "с + cách 2: с мо́ря.",
+      "sentence": "Я верну́лась с мо́ре.",
+      "errorIndex": 3,
+      "corrections": ["мо́ря"],
+      "translation": "Tôi từ biển về.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "от + cách 2: от мое́й ма́мы.",
+      "sentence": "Э́то пода́рок от мое́й ма́ма.",
+      "errorIndex": 4,
+      "corrections": ["ма́мы"],
+      "translation": "Đây là quà của mẹ tôi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "по́сле + cách 2; danh từ -ия → -ии.",
+      "sentence": "По́сле ле́кция мы идём в кафе́.",
+      "errorIndex": 1,
+      "corrections": ["ле́кции"],
+      "translation": "Sau giờ học chúng tôi đi quán cà phê.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Ма́ша верну́лась из дере́вни вчера́.",
+      "alternatives": ["Вчера́ Ма́ша верну́лась из дере́вни.", "Ма́ша вчера́ верну́лась из дере́вни."],
+      "translation": "Hôm qua Masha từ quê về.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "У моего́ бра́та нет маши́ны.",
+      "alternatives": ["У моего́ бра́та маши́ны нет."],
+      "translation": "Anh trai tôi không có ô tô.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ле́том я была́ на да́че у ба́бушки. Да́ча не о́чень далеко́ от Москвы́. Ка́ждое у́тро я гуля́ла в лесу́. По́сле обе́да мы с ба́бушкой рабо́тали в саду́. Там нет интерне́та, но ве́чером я чита́ла рома́ны.",
+      "translation": "Mùa hè tôi ở nhà vườn ngoại ô của bà. Nhà vườn không xa Moskva lắm. Sáng nào tôi cũng đi dạo trong rừng. Sau bữa trưa bà và tôi làm vườn. Ở đó không có Internet, nhưng buổi tối tôi đọc tiểu thuyết.",
+      "statements": [
+        {
+          "text": "Mùa hè người viết ở nhà vườn của bà.",
+          "answer": "true",
+          "explain": "Ле́том я была́ на да́че у ба́бушки."
+        },
+        {
+          "text": "Ở nhà vườn có Internet.",
+          "answer": "false",
+          "explain": "Там нет интерне́та."
+        },
+        {
+          "text": "Bà sống ở nhà vườn quanh năm.",
+          "answer": "ni",
+          "explain": "Văn bản không nói bà sống ở đó vào mùa đông."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Приве́т! Ты верну́лась из о́тпуска?",
+        "Да, вчера́. Я была́ до́ма, у ма́мы.",
+        "А что э́то?",
+        "Э́то сувени́р для тебя́ из Вьетна́ма."
+      ],
+      "translation": [
+        "Chào cậu! Cậu nghỉ phép về rồi à?",
+        "Ừ, hôm qua. Mình về nhà, ở với mẹ.",
+        "Thế đây là gì?",
+        "Quà lưu niệm từ Việt Nam cho cậu đấy."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-endings",
+      "difficulty": 3,
+      "prompt": "Hôm qua có thư của bạn gái tôi gửi đến.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Вчера́ пришло́ письмо́ от мое́й подру́ги.",
+          "correct": true,
+          "explain": "от + cách 2, cả мое́й và подру́ги đều ở cách 2."
+        },
+        {
+          "text": "Вчера́ пришло́ письмо́ из мое́й подру́ги.",
+          "correct": false,
+          "explain": "из dùng cho nơi chốn; từ một người dùng от."
+        },
+        {
+          "text": "Вчера́ пришло́ письмо́ от моя́ подру́га.",
+          "correct": false,
+          "explain": "от + cách 2: мое́й подру́ги."
+        },
+        {
+          "text": "Вчера́ пришло́ письмо́ от мое́й подру́га.",
+          "correct": false,
+          "explain": "Danh từ cũng phải ở cách 2: подру́ги."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-endings",
+      "difficulty": 3,
+      "text": "Э́то фотогра́фия [[0]] [[1]].",
+      "translation": "Đây là ảnh nhà vườn của chúng tôi.",
+      "gaps": [
+        {
+          "base": "на́ша",
+          "form": "cách 2",
+          "answers": ["на́шей"],
+          "traps": [
+            {
+              "answer": "на́ша",
+              "explain": "Vật sở hữu đứng trước, người/vật sở hữu đứng sau ở cách 2: на́шей да́чи."
+            }
+          ]
+        },
+        {
+          "base": "да́ча",
+          "form": "cách 2",
+          "answers": ["да́чи"],
+          "traps": [
+            {
+              "answer": "да́чу",
+              "explain": "да́чу là cách 4."
+            },
+            {
+              "answer": "да́чы",
+              "explain": "Sau ч viết и: да́чи."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-01.p25",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-01.g.gen-preps",
+      "difficulty": 2,
+      "text": "Мы гуля́ли в па́рке [[0]] обе́да [[1]] у́жина.",
+      "translation": "Chúng tôi đi dạo trong công viên từ bữa trưa đến bữa tối.",
+      "gaps": [
+        {
+          "answers": ["с"],
+          "options": ["с", "от", "из"],
+          "traps": [
+            {
+              "answer": "от",
+              "explain": "«Từ… đến…» về thời gian: с … до …"
+            },
+            {
+              "answer": "из",
+              "explain": "из chỉ nơi chốn."
+            }
+          ]
+        },
+        {
+          "answers": ["до"],
+          "options": ["до", "по́сле", "о́коло"],
+          "traps": [
+            {
+              "answer": "по́сле",
+              "explain": "по́сле = sau, không phải «đến»."
+            },
+            {
+              "answer": "о́коло",
+              "explain": "о́коло = gần, khoảng."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: mùa hè của Olga",
+    "intro": "Olga kể về kỳ nghỉ phép mùa hè của mình.",
+    "audio": [
+      {
+        "ru": "Приве́т! Меня́ зову́т О́льга. Ле́том у меня́ был о́тпуск. В ию́ле я была́ на мо́ре. Я жила́ в гости́нице о́коло пля́жа. По́сле за́втрака я пла́вала, а по́сле обе́да спала́. В а́вгусте я была́ у ба́бушки в дере́вне. Там нет интерне́та, но есть лес и о́зеро. Сейча́с я сно́ва в Москве́ и сно́ва на рабо́те.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chào các bạn! Mình tên là Olga. Mùa hè mình được nghỉ phép. Tháng Bảy mình ra biển. Mình ở khách sạn gần bãi biển. Ăn sáng xong mình đi bơi, còn sau bữa trưa thì ngủ. Tháng Tám mình về quê ở nhà bà. Ở đó không có Internet, nhưng có rừng và hồ. Bây giờ mình lại ở Moskva và lại đi làm.",
+    "exercises": [
+      {
+        "id": "a2-01.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Приве́т! Меня́ зову́т О́льга. Ле́том у меня́ был о́тпуск. В ию́ле я была́ на мо́ре. Я жила́ в гости́нице о́коло пля́жа. По́сле за́втрака я пла́вала, а по́сле обе́да спала́. В а́вгусте я была́ у ба́бушки в дере́вне. Там нет интерне́та, но есть лес и о́зеро. Сейча́с я сно́ва в Москве́ и сно́ва на рабо́те.",
+          "voice": "xenia"
+        },
+        "prompt": "Tháng Bảy Olga ở đâu?",
+        "options": [
+          {
+            "text": "Ở biển",
+            "correct": true,
+            "explain": "В ию́ле я была́ на мо́ре."
+          },
+          {
+            "text": "Ở quê, nhà bà",
+            "correct": false,
+            "explain": "Ở nhà bà là tháng Tám."
+          },
+          {
+            "text": "Ở Moskva",
+            "correct": false,
+            "explain": "Bây giờ Olga mới ở Moskva."
+          },
+          {
+            "text": "Ở nhà vườn ngoại ô",
+            "correct": false,
+            "explain": "Không có да́ча trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т! Меня́ зову́т О́льга. Ле́том у меня́ был о́тпуск. В ию́ле я была́ на мо́ре. Я жила́ в гости́нице о́коло пля́жа. По́сле за́втрака я пла́вала, а по́сле обе́да спала́. В а́вгусте я была́ у ба́бушки в дере́вне. Там нет интерне́та, но есть лес и о́зеро. Сейча́с я сно́ва в Москве́ и сно́ва на рабо́те.",
+          "voice": "xenia"
+        },
+        "prompt": "Khách sạn của Olga ở đâu?",
+        "options": [
+          {
+            "text": "Gần bãi biển",
+            "correct": true,
+            "explain": "в гости́нице о́коло пля́жа."
+          },
+          {
+            "text": "Gần hồ",
+            "correct": false,
+            "explain": "Hồ ở quê của bà."
+          },
+          {
+            "text": "Gần rừng",
+            "correct": false,
+            "explain": "Rừng ở quê của bà."
+          },
+          {
+            "text": "Ở trung tâm thành phố",
+            "correct": false,
+            "explain": "Không có це́нтр trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "нет + cách 2: интерне́та.",
+        "audio": {
+          "ru": "Там нет интерне́та."
+        },
+        "answers": ["Там нет интерне́та."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kỳ nghỉ của tôi",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý đọc -ого / -его thành [ава] / [ево].",
+    "lines": [
+      {
+        "ru": "Когда́ ты верну́лась?",
+        "vi": "Bạn về khi nào?"
+      },
+      {
+        "ru": "Я верну́лась из дере́вни вчера́.",
+        "vi": "Hôm qua tôi từ quê về."
+      },
+      {
+        "ru": "Всё ле́то я была́ у ба́бушки.",
+        "vi": "Cả mùa hè tôi ở nhà bà."
+      },
+      {
+        "ru": "Э́то пода́рок для тебя́.",
+        "vi": "Đây là quà cho bạn."
+      },
+      {
+        "ru": "По́сле ле́тнего о́тпуска я сно́ва в Москве́.",
+        "vi": "Sau kỳ nghỉ hè, tôi lại ở Moskva."
+      }
+    ],
+    "tasks": [
+      "Kể về kỳ nghỉ của bạn trong 5–6 câu: ở đâu, ở nhà ai (у + cách 2), về từ đâu (из / с / от).",
+      "Làm việc theo cặp: hỏi nhau «Отку́да ты верну́лась?», «Где ты была́ ле́том?» rồi kể lại cho cả lớp.",
+      "Ghi âm «но́вого, ле́тнего, моего́»; nghe lại: chữ г đã đọc thành [в] chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: thư sau kỳ nghỉ",
+    "exercises": [
+      {
+        "id": "a2-01.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết thư 5–7 câu cho một người bạn: bạn đã nghỉ hè ở đâu, ở nhà ai, làm gì, mua quà gì cho ai, bây giờ ở đâu.",
+        "sample": "Приве́т, Ма́ша! Я сно́ва в Москве́. Ле́том я была́ до́ма, в Хано́е. Я жила́ у ма́мы и па́пы. В ию́ле мы е́здили на мо́ре, и я ка́ждый день была́ на пля́же. Я купи́ла сувени́р для тебя́. До встре́чи по́сле ле́кции!",
+        "sampleTranslation": "Chào Masha! Mình lại ở Moskva rồi. Mùa hè mình ở nhà, ở Hà Nội. Mình ở với bố mẹ. Tháng Bảy cả nhà đi biển, ngày nào mình cũng ra bãi biển. Mình đã mua quà lưu niệm cho cậu. Hẹn gặp cậu sau giờ học nhé!",
+        "criteria": [
+          "Có ít nhất 3 giới từ đi với cách 2 (у, из, для, по́сле, без…).",
+          "Đuôi cách 2 đúng: -а / -я, -ы / -и, -ого, -ой.",
+          "Quá khứ đúng giống: я была́ / я был.",
+          "Có lời chào và lời kết của thư."
+        ],
+        "minWords": 30,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Ngoài Masha ra, ở quán cà phê còn có Ira.",
+        "answers": ["Кро́ме Ма́ши, в кафе́ была́ И́ра.", "В кафе́, кро́ме Ма́ши, была́ И́ра."],
+        "traps": [
+          {
+            "answer": "Кро́ме Ма́ша, в кафе́ была́ И́ра.",
+            "explain": "кро́ме + cách 2: Ма́ши."
+          },
+          {
+            "answer": "Без Ма́ши, в кафе́ была́ И́ра.",
+            "explain": "без = không có; «ngoài… ra» là кро́ме."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: mùa hè và ngày 1 tháng Chín",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga năm học bắt đầu ngày 1 tháng Chín, gọi là «Ngày Tri thức». Học sinh mặc đẹp, mang hoa tặng thầy cô; sinh viên gặp lại bạn bè sau kỳ nghỉ."
+      },
+      {
+        "kind": "p",
+        "text": "Học sinh nghỉ hè ba tháng, sinh viên khoảng hai tháng. Người đi làm có kỳ nghỉ phép (о́тпуск) khoảng bốn tuần mỗi năm, thường chia làm hai lần."
+      },
+      {
+        "kind": "p",
+        "text": "Nhiều gia đình có да́ча — nhà nhỏ có vườn ở ngoại ô. Mùa hè họ ra đó trồng rau, hái nấm, tắm sông và làm mứt cho mùa đông."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Gặp lại sau kỳ nghỉ",
+        "text": "Người Nga hay hỏi «Как ле́то?» hoặc «Как отдохну́ла?» và mang quà nhỏ: mật ong, mứt từ да́ча. Câu trả lời ngắn «Отли́чно!» là đủ; không ai chờ bạn kể dài."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["danh từ cách 2", "-а / -я, -ы / -и", "бра́та, музе́я, сестры́, дере́вни"],
+        ["tính từ cách 2", "-ого / -его, -ой / -ей", "но́вого, ле́тнего, но́вой, ле́тней"],
+        ["đại từ cách 2", "моего́ / мое́й, э́того / э́той", "для моего́ бра́та"],
+        [
+          "giới từ + cách 2",
+          "без, для, до, по́сле, о́коло, кро́ме, от, из, с, у",
+          "по́сле ле́кции, о́коло до́ма"
+        ],
+        ["từ đâu về?", "в → из, на → с, у → от", "из дере́вни, с мо́ря, от ма́мы"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-01.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Ко́фе без …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "молока́",
+            "correct": true,
+            "explain": "без + cách 2."
+          },
+          {
+            "text": "молоко́",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "молоку́",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "молоко́м",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Э́то письмо́ от … ма́мы.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "мое́й",
+            "correct": true,
+            "explain": "Cách 2 giống cái."
+          },
+          {
+            "text": "моя́",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "мою́",
+            "correct": false,
+            "explain": "Cách 4."
+          },
+          {
+            "text": "моего́",
+            "correct": false,
+            "explain": "Giống đực."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Мы живём о́коло … па́рка.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "большо́го",
+            "correct": true,
+            "explain": "Cách 2 giống đực."
+          },
+          {
+            "text": "большо́й",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "большо́м",
+            "correct": false,
+            "explain": "Cách 6."
+          },
+          {
+            "text": "большо́му",
+            "correct": false,
+            "explain": "Cách 3."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t04",
+        "type": "mcq",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Я верну́лась … мо́ря.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "с",
+            "correct": true,
+            "explain": "на мо́ре → с мо́ря."
+          },
+          {
+            "text": "из",
+            "correct": false,
+            "explain": "из đi với в: из дере́вни."
+          },
+          {
+            "text": "от",
+            "correct": false,
+            "explain": "от dùng cho người."
+          },
+          {
+            "text": "у",
+            "correct": false,
+            "explain": "у = ở chỗ ai."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "сно́ва",
+            "right": "lại, lần nữa"
+          },
+          {
+            "left": "о́коло",
+            "right": "gần"
+          },
+          {
+            "left": "кро́ме",
+            "right": "ngoài, trừ"
+          },
+          {
+            "left": "верну́ться",
+            "right": "trở về"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Ма́ша верну́лась из дере́вни."
+        },
+        "prompt": "Masha trở về từ đâu?",
+        "options": [
+          {
+            "text": "Từ quê",
+            "correct": true,
+            "explain": "из дере́вни."
+          },
+          {
+            "text": "Từ biển",
+            "correct": false,
+            "explain": "Đó sẽ là с мо́ря."
+          },
+          {
+            "text": "Từ Hà Nội",
+            "correct": false,
+            "explain": "Đó sẽ là из Хано́я."
+          },
+          {
+            "text": "Từ khách sạn",
+            "correct": false,
+            "explain": "Đó sẽ là из гости́ницы."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Sau bữa trưa tôi ở thư viện.",
+        "answers": [
+          "По́сле обе́да я в библиоте́ке.",
+          "По́сле обе́да я была́ в библиоте́ке.",
+          "По́сле обе́да я был в библиоте́ке."
+        ],
+        "traps": [
+          {
+            "answer": "По́сле обе́д я в библиоте́ке.",
+            "explain": "по́сле + cách 2: обе́да."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["о́тпуск", "дере́вня", "заня́тие"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "без + cách 2: молока́.",
+        "sentence": "Я пью чай без молоко́.",
+        "errorIndex": 4,
+        "corrections": ["молока́"],
+        "translation": "Tôi uống trà không sữa.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-01.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Э́то пода́рок для [[0]].",
+        "translation": "Đây là quà cho chị gái tôi.",
+        "gaps": [
+          {
+            "base": "сестра́",
+            "form": "cách 2",
+            "answers": ["сестры́"],
+            "traps": [
+              {
+                "answer": "сестре́",
+                "explain": "сестре́ là cách 3 hoặc 6."
+              },
+              {
+                "answer": "сестру́",
+                "explain": "сестру́ là cách 4."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

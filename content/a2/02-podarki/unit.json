@@ -1,0 +1,1922 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-02",
+  "level": "a2",
+  "order": 2,
+  "titleRu": "Пода́рки",
+  "titleVi": "Quà tặng · ngày lễ, cách 3 số ít",
+  "minutes": 55,
+  "art": "gifts",
+  "topics": ["quà tặng", "ngày lễ", "lời chúc"],
+  "goals": [
+    "Nói tặng ai cái gì, gọi điện cho ai, giúp ai.",
+    "Dùng đuôi cách 3 số ít của danh từ, tính từ và đại từ sở hữu.",
+    "Nhận ra các động từ đi với cách 3: дари́ть, звони́ть, помога́ть, сове́товать, обеща́ть, жела́ть.",
+    "Dùng к + cách 3 (đến chỗ ai) và по + cách 3 (по телефо́ну, по у́лице).",
+    "Viết lời chúc mừng ngắn; nghe được trọng âm đổi chỗ: рука́ — ру́ку."
+  ],
+  "vocab": [
+    {
+      "id": "darit",
+      "ru": "дари́ть",
+      "ipa": "dɐˈrʲitʲ",
+      "vi": ["tặng"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "podarit",
+      "forms": {
+        "pres1sg": "дарю́",
+        "pres2sg": "да́ришь",
+        "pres3pl": "да́рят"
+      },
+      "note": "дари́ть кому́ (cách 3) что (cách 4): дари́ть ма́ме цветы́. Trọng âm dời: дарю́, да́ришь.",
+      "examples": [
+        {
+          "ru": "На пра́здник мы да́рим ма́ме цветы́.",
+          "vi": "Ngày lễ chúng tôi tặng mẹ hoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podarit",
+      "ru": "подари́ть",
+      "ipa": "pədɐˈrʲitʲ",
+      "vi": ["tặng (một lần, xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "darit",
+      "forms": {
+        "pres1sg": "подарю́",
+        "pres2sg": "пода́ришь",
+        "pres3pl": "пода́рят"
+      },
+      "examples": [
+        {
+          "ru": "Что ты пода́ришь Ма́ше?",
+          "vi": "Bạn sẽ tặng Masha gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zvonit",
+      "ru": "звони́ть",
+      "ipa": "zvɐˈnʲitʲ",
+      "vi": ["gọi điện"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "звоню́",
+        "pres2sg": "звони́шь",
+        "pres3pl": "звоня́т"
+      },
+      "note": "звони́ть кому́ (cách 3), không có giới từ: звони́ть ма́ме. Trọng âm chuẩn: звони́шь, звони́т.",
+      "examples": [
+        {
+          "ru": "Я звоню́ ма́ме ка́ждый ве́чер.",
+          "vi": "Tối nào tôi cũng gọi cho mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sovetovat",
+      "ru": "сове́товать",
+      "ipa": "sɐˈvʲetəvətʲ",
+      "vi": ["khuyên"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сове́тую",
+        "pres2sg": "сове́туешь",
+        "pres3pl": "сове́туют"
+      },
+      "note": "сове́товать кому́: Я сове́тую тебе́ э́тот фильм. -ова- → -у- khi chia.",
+      "examples": [
+        {
+          "ru": "Что вы мне сове́туете?",
+          "vi": "Chị khuyên tôi nên chọn gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obeshchat",
+      "ru": "обеща́ть",
+      "ipa": "ɐbʲɪˈɕːatʲ",
+      "vi": ["hứa"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "обеща́ю",
+        "pres2sg": "обеща́ешь",
+        "pres3pl": "обеща́ют"
+      },
+      "note": "обеща́ть кому́ что: Я обеща́ла сестре́ игру́шку.",
+      "examples": [
+        {
+          "ru": "Я обеща́ю тебе́ позвони́ть.",
+          "vi": "Mình hứa sẽ gọi cho cậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhelat",
+      "ru": "жела́ть",
+      "ipa": "ʐɨˈlatʲ",
+      "vi": ["chúc"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "жела́ю",
+        "pres2sg": "жела́ешь",
+        "pres3pl": "жела́ют"
+      },
+      "note": "жела́ть кому́ (cách 3) чего́ (cách 2): Жела́ю тебе́ сча́стья!",
+      "examples": [
+        {
+          "ru": "Жела́ю вам уда́чи!",
+          "vi": "Chúc anh chị may mắn!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozdravit",
+      "ru": "поздра́вить",
+      "ipa": "pɐˈzdravʲɪtʲ",
+      "vi": ["chúc mừng (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поздра́влю",
+        "pres2sg": "поздра́вишь",
+        "pres3pl": "поздра́вят"
+      },
+      "note": "Cặp thể: поздравля́ть — поздра́вить. поздра́вить кого́ (cách 4) с чем (cách 5): поздра́вить Ма́шу с днём рожде́ния.",
+      "examples": [
+        {
+          "ru": "Я хочу́ поздра́вить Ма́шу.",
+          "vi": "Tôi muốn chúc mừng Masha."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "priglasit",
+      "ru": "пригласи́ть",
+      "ipa": "prʲɪɡlɐˈsʲitʲ",
+      "vi": ["mời"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "приглашу́",
+        "pres2sg": "пригласи́шь",
+        "pres3pl": "приглася́т"
+      },
+      "note": "пригласи́ть кого́ куда́: пригласи́ть подру́гу в кафе́. с → ш ở ngôi я: приглашу́.",
+      "examples": [
+        {
+          "ru": "Я приглашу́ тебя́ в кафе́.",
+          "vi": "Mình sẽ mời cậu đi quán cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "buket",
+      "ru": "буке́т",
+      "ipa": "bʊˈkʲet",
+      "vi": ["bó hoa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "буке́та",
+        "nomPl": "буке́ты"
+      },
+      "examples": [
+        {
+          "ru": "Па́па подари́л ма́ме буке́т.",
+          "vi": "Bố tặng mẹ một bó hoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "igrushka",
+      "ru": "игру́шка",
+      "ipa": "ɪˈɡruʂkə",
+      "vi": ["đồ chơi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "игру́шки",
+        "nomPl": "игру́шки"
+      },
+      "examples": [
+        {
+          "ru": "Э́то игру́шка для мла́дшей сестры́.",
+          "vi": "Đây là đồ chơi cho em gái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "matryoshka",
+      "ru": "матрёшка",
+      "ipa": "mɐˈtrʲoʂkə",
+      "vi": ["búp bê gỗ lồng nhau (matryoshka)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "матрёшки",
+        "nomPl": "матрёшки"
+      },
+      "note": "ё luôn nhấn: матрёшка.",
+      "examples": [
+        {
+          "ru": "Я купи́ла матрёшку в пода́рок.",
+          "vi": "Tôi mua một con matryoshka làm quà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sharf",
+      "ru": "шарф",
+      "ipa": "ʂarf",
+      "vi": ["khăn quàng cổ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ша́рфа",
+        "nomPl": "ша́рфы"
+      },
+      "examples": [
+        {
+          "ru": "Э́тот шарф о́чень тёплый.",
+          "vi": "Chiếc khăn này rất ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "koltso",
+      "ru": "кольцо́",
+      "ipa": "kɐlʲˈt͡so",
+      "vi": ["chiếc nhẫn"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "кольца́",
+        "nomPl": "ко́льца"
+      },
+      "note": "Trọng âm dời ở số nhiều: ко́льца.",
+      "examples": [
+        {
+          "ru": "Како́е краси́вое кольцо́!",
+          "vi": "Chiếc nhẫn đẹp quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "korobka",
+      "ru": "коро́бка",
+      "ipa": "kɐˈropkə",
+      "vi": ["cái hộp"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "коро́бки",
+        "nomPl": "коро́бки"
+      },
+      "note": "б trước к đọc [п]: [каро́пка].",
+      "examples": [
+        {
+          "ru": "Что в э́той коро́бке?",
+          "vi": "Trong hộp này có gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "syurpriz",
+      "ru": "сюрпри́з",
+      "ipa": "sʲʊrˈprʲis",
+      "vi": ["điều bất ngờ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сюрпри́за",
+        "nomPl": "сюрпри́зы"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ для тебя́ сюрпри́з.",
+          "vi": "Mình có một điều bất ngờ cho cậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozdravlenie",
+      "ru": "поздравле́ние",
+      "ipa": "pəzdrɐˈvlʲenʲɪje",
+      "vi": ["lời chúc mừng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "поздравле́ния",
+        "nomPl": "поздравле́ния"
+      },
+      "examples": [
+        {
+          "ru": "Спаси́бо за поздравле́ние!",
+          "vi": "Cảm ơn lời chúc mừng của bạn!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "schastye",
+      "ru": "сча́стье",
+      "ipa": "ˈɕːæsʲtʲjə",
+      "vi": ["hạnh phúc"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "сча́стья"
+      },
+      "note": "Hai chữ с và ч liền nhau đọc thành [щ]: [ща́стье]. Chúc: Жела́ю сча́стья!",
+      "examples": [
+        {
+          "ru": "Жела́ю тебе́ сча́стья!",
+          "vi": "Chúc bạn hạnh phúc!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zdorovye",
+      "ru": "здоро́вье",
+      "ipa": "zdɐˈrovʲjə",
+      "vi": ["sức khoẻ"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "здоро́вья"
+      },
+      "examples": [
+        {
+          "ru": "Ба́бушке жела́ем здоро́вья.",
+          "vi": "Chúng tôi chúc bà mạnh khoẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "udacha",
+      "ru": "уда́ча",
+      "ipa": "ʊˈdat͡ɕə",
+      "vi": ["may mắn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "уда́чи",
+        "nomPl": "уда́чи"
+      },
+      "examples": [
+        {
+          "ru": "Уда́чи на экза́мене!",
+          "vi": "Thi may mắn nhé!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gost",
+      "ru": "гость",
+      "ipa": "ɡosʲtʲ",
+      "vi": ["khách"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "го́стя",
+        "nomPl": "го́сти"
+      },
+      "note": "Đến chơi nhà ai: идти́ в го́сти; đang làm khách: быть в гостя́х.",
+      "examples": [
+        {
+          "ru": "Сего́дня у нас го́сти.",
+          "vi": "Hôm nay nhà chúng tôi có khách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhenskiy",
+      "ru": "же́нский",
+      "ipa": "ˈʐɛnskʲɪj",
+      "vi": ["thuộc phụ nữ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "же́нская",
+        "neut": "же́нское",
+        "plural": "же́нские"
+      },
+      "note": "ж luôn cứng: же́нский đọc [жэ́нский].",
+      "examples": [
+        {
+          "ru": "Восьмо́е ма́рта — же́нский пра́здник.",
+          "vi": "Mùng 8 tháng 3 là ngày lễ của phụ nữ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mladshiy",
+      "ru": "мла́дший",
+      "ipa": "ˈmladʂɨj",
+      "vi": ["nhỏ tuổi hơn, út"],
+      "pos": "adj",
+      "forms": {
+        "fem": "мла́дшая",
+        "neut": "мла́дшее",
+        "plural": "мла́дшие"
+      },
+      "note": "мла́дший брат — em trai; мла́дшая сестра́ — em gái.",
+      "examples": [
+        {
+          "ru": "У меня́ есть мла́дшая сестра́.",
+          "vi": "Tôi có một em gái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "starshiy",
+      "ru": "ста́рший",
+      "ipa": "ˈstarʂɨj",
+      "vi": ["lớn tuổi hơn, cả"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ста́ршая",
+        "neut": "ста́ршее",
+        "plural": "ста́ршие"
+      },
+      "note": "ста́рший брат — anh trai; ста́ршая сестра́ — chị gái.",
+      "examples": [
+        {
+          "ru": "Мой ста́рший брат — врач.",
+          "vi": "Anh trai tôi là bác sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Mua quà về nhà",
+    "situation": "Thứ Bảy này Minh bay về Việt Nam. Minh và Ira đi chọn quà cho gia đình Minh.",
+    "speakers": [
+      {
+        "id": "ira",
+        "name": "И́ра",
+        "role": "bạn người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "minh",
+        "name": "Минь",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "ira",
+        "ru": "Минь, что ты и́щешь?",
+        "vi": "Minh ơi, cậu tìm gì thế?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Пода́рки. В суббо́ту я лечу́ домо́й. Не зна́ю, что подари́ть ма́ме.",
+        "vi": "Quà. Thứ Bảy mình bay về nhà. Mình chưa biết tặng mẹ gì."
+      },
+      {
+        "speaker": "ira",
+        "ru": "Я сове́тую купи́ть краси́вый шарф. Вот э́тот, си́ний.",
+        "vi": "Mình khuyên cậu mua một chiếc khăn đẹp. Cái này này, màu xanh lam."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Отли́чно! Ма́ма лю́бит си́ний цвет. А па́пе я подарю́ ру́сский чай.",
+        "vi": "Tuyệt! Mẹ mình thích màu xanh lam. Còn bố thì mình sẽ tặng trà Nga."
+      },
+      {
+        "speaker": "ira",
+        "ru": "А мла́дшей сестре́?",
+        "vi": "Thế còn em gái cậu?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Сестре́ я обеща́ла матрёшку. Где их мо́жно купи́ть?",
+        "vi": "Mình đã hứa với em gái một con matryoshka. Mua ở đâu được nhỉ?"
+      },
+      {
+        "speaker": "ira",
+        "ru": "В магази́не о́коло метро́. Пойдём туда́ вме́сте?",
+        "vi": "Ở cửa hàng gần ga tàu điện ngầm. Mình đi cùng nhau nhé?"
+      },
+      {
+        "speaker": "minh",
+        "ru": "Пойдём! А ещё, И́ра, когда́ у Ма́ши день рожде́ния?",
+        "vi": "Đi thôi! À mà Ira, sinh nhật Masha là khi nào?"
+      },
+      {
+        "speaker": "ira",
+        "ru": "В пя́тницу! Мы хоти́м подари́ть ей буке́т и торт.",
+        "vi": "Thứ Sáu! Bọn mình định tặng cậu ấy một bó hoa và một chiếc bánh."
+      },
+      {
+        "speaker": "minh",
+        "ru": "Я то́же хочу́ поздра́вить Ма́шу. Я позвоню́ ей у́тром и приглашу́ её в кафе́.",
+        "vi": "Mình cũng muốn chúc mừng Masha. Sáng đó mình sẽ gọi cho cậu ấy và mời đi quán cà phê."
+      },
+      {
+        "speaker": "ira",
+        "ru": "Отли́чно! Ма́ша бу́дет о́чень ра́да.",
+        "vi": "Hay quá! Masha sẽ vui lắm đấy."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Cách 3 số ít: tặng ai, gọi cho ai",
+      "id": "a2-02.g.dat-endings",
+      "summary": "Cách 3 (кому́? чему́?) chỉ người nhận: tặng ai, gọi cho ai, giúp ai. Tính từ và đại từ đi kèm cũng đổi đuôi.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cách 1 → cách 3",
+          "head": ["Nhóm", "Cách 1", "Cách 3", "Đuôi"],
+          "rows": [
+            [
+              "giống đực, cứng",
+              "ста́рший брат, но́вый друг",
+              "ста́ршему бра́ту, но́вому дру́гу",
+              "-ему / -ому, -у"
+            ],
+            ["giống đực, -ь", "преподава́тель", "преподава́телю", "-ю"],
+            ["giống trung", "письмо́, зда́ние", "письму́, зда́нию", "-у / -ю"],
+            ["giống cái, -а / -я", "мла́дшая сестра́, тётя", "мла́дшей сестре́, тёте", "-ей / -ой, -е"],
+            ["giống cái, -ия", "Росси́я", "Росси́и", "-ии"],
+            ["giống cái, -ь", "дочь, мать", "до́чери, ма́тери", "-и"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đại từ ở cách 3",
+          "text": "я → мне, ты → тебе́, он → ему́, она́ → ей, мы → нам, вы → вам, они́ → им. мой → моему́ / мое́й, э́тот → э́тому / э́той."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đã gặp ở A1",
+          "text": "Мне нра́вится…, Тебе́ ну́жно…: người cảm thấy, người cần cũng ở cách 3."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я подарю́ ста́ршему бра́ту кни́гу.",
+              "vi": "Tôi sẽ tặng anh trai một cuốn sách."
+            },
+            {
+              "ru": "Позвони́ мла́дшей сестре́!",
+              "vi": "Gọi cho em gái đi!"
+            },
+            {
+              "ru": "Ма́ше нра́вится э́тот шарф.",
+              "vi": "Masha thích chiếc khăn này."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «tặng mẹ một chiếc khăn» — người nhận đứng sau động từ và không đổi. Tiếng Nga: người nhận ở cách 3 nên đứng đâu cũng được: Ма́ме я подарю́ шарф.",
+        "«Gọi cho mẹ» có chữ «cho», nhưng tiếng Nga không dùng giới từ: звони́ть ма́ме, không phải *звони́ть для ма́мы."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Động từ và giới từ đi với cách 3: к, по",
+      "id": "a2-02.g.dat-verbs",
+      "summary": "Một số động từ luôn cần người ở cách 3. Hai giới từ к và по cũng đi với cách 3.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Động từ + cách 3",
+          "head": ["Động từ", "Ví dụ"],
+          "rows": [
+            ["дари́ть / подари́ть кому́ что", "Я подарю́ па́пе чай."],
+            ["звони́ть / позвони́ть кому́", "Позвони́ ма́ме!"],
+            ["помога́ть кому́", "Я помога́ю мла́дшему бра́ту."],
+            ["сове́товать кому́", "Я сове́тую тебе́ э́тот шарф."],
+            ["обеща́ть кому́ что", "Я обеща́ла сестре́ игру́шку."],
+            ["отвеча́ть кому́", "Отвеча́й преподава́телю."],
+            ["жела́ть кому́ чего́", "Жела́ю тебе́ сча́стья!"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Giới từ + cách 3",
+          "head": ["Giới từ", "Nghĩa", "Ví dụ"],
+          "rows": [
+            ["к (ко)", "đến chỗ ai; hướng tới", "к врачу́, к ба́бушке, ко мне"],
+            ["по", "qua (phương tiện)", "по телефо́ну, по интерне́ту"],
+            ["по", "dọc theo, khắp", "гуля́ть по па́рку, по у́лице"],
+            ["по", "môn, lĩnh vực", "экза́мен по грамма́тике"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đến nhà ai: к + người",
+          "text": "Tiếng Nga không cần từ «nhà»: Я иду́ к ба́бушке — Tôi đến nhà bà. Đến nơi chốn thì dùng в / на + cách 4: в магази́н."
+        }
+      ],
+      "compareVi": [
+        "«Đi đến bác sĩ», «đến chỗ bạn» → к врачу́, к дру́гу. Không dùng в với người: không nói *в врача́.",
+        "Điều chúc ở cách 2, người được chúc ở cách 3: Жела́ю (кому́?) тебе́ (чего́?) здоро́вья."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm đổi chỗ khi đổi cách: рука́ — ру́ку",
+    "id": "a2-02.pr.stress-shift",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Một số danh từ giống cái nhấn ở âm cuối: рука́, голова́, стена́, зима́. Ở cách 3 và cách 6 trọng âm vẫn ở cuối (руке́), nhưng ở cách 4 nó nhảy lên âm đầu: ру́ку, го́лову, сте́ну, зи́му."
+      },
+      {
+        "kind": "p",
+        "text": "Vì о và а không nhấn bị đọc nhẹ, khi trọng âm đổi chỗ cả từ nghe khác: голова́ [галава́] — го́лову [го́лаву]."
+      },
+      {
+        "kind": "table",
+        "caption": "Trọng âm theo cách",
+        "head": ["Cách 1", "Cách 3", "Cách 4"],
+        "rows": [
+          ["рука́", "руке́", "ру́ку"],
+          ["голова́", "голове́", "го́лову"],
+          ["стена́", "стене́", "сте́ну"],
+          ["зима́", "зиме́", "зи́му"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng giữ trọng âm cũ",
+        "text": "Người Việt quen một từ chỉ có một cách đọc. Ở tiếng Nga, nhấn sai chỗ làm người nghe khó nhận ra từ. Hãy học từ theo cặp: рука́ — ру́ку."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "рука́ — ру́ку",
+        "vi": "bàn tay (cách 1 — cách 4)"
+      },
+      {
+        "ru": "голова́ — го́лову",
+        "vi": "cái đầu (cách 1 — cách 4)"
+      },
+      {
+        "ru": "Дай мне ру́ку.",
+        "vi": "Đưa tay cho tôi."
+      },
+      {
+        "ru": "Я люблю́ зи́му.",
+        "vi": "Tôi thích mùa đông."
+      }
+    ],
+    "exercises": ["a2-02.p10", "a2-02.p11", "a2-02.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-02.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "дари́ть",
+          "right": "tặng"
+        },
+        {
+          "left": "звони́ть",
+          "right": "gọi điện"
+        },
+        {
+          "left": "сове́товать",
+          "right": "khuyên"
+        },
+        {
+          "left": "обеща́ть",
+          "right": "hứa"
+        },
+        {
+          "left": "жела́ть",
+          "right": "chúc"
+        },
+        {
+          "left": "пригласи́ть",
+          "right": "mời"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "буке́т",
+          "right": "bó hoa"
+        },
+        {
+          "left": "шарф",
+          "right": "khăn quàng"
+        },
+        {
+          "left": "кольцо́",
+          "right": "chiếc nhẫn"
+        },
+        {
+          "left": "игру́шка",
+          "right": "đồ chơi"
+        },
+        {
+          "left": "коро́бка",
+          "right": "cái hộp"
+        },
+        {
+          "left": "гость",
+          "right": "khách"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-endings",
+      "difficulty": 1,
+      "prompt": "Я подарю́ … шарф.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ма́ме",
+          "correct": true,
+          "explain": "Người nhận ở cách 3: ма́ма → ма́ме."
+        },
+        {
+          "text": "ма́му",
+          "correct": false,
+          "explain": "ма́му là cách 4 — vật được tặng mới ở cách 4 (шарф)."
+        },
+        {
+          "text": "ма́мы",
+          "correct": false,
+          "explain": "ма́мы là cách 2."
+        },
+        {
+          "text": "ма́ма",
+          "correct": false,
+          "explain": "ма́ма là cách 1."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-endings",
+      "difficulty": 1,
+      "prompt": "Позвони́ … бра́ту!",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ста́ршему",
+          "correct": true,
+          "explain": "бра́ту là cách 3 giống đực → ста́ршему."
+        },
+        {
+          "text": "ста́ршего",
+          "correct": false,
+          "explain": "ста́ршего là cách 2 hoặc 4."
+        },
+        {
+          "text": "ста́рший",
+          "correct": false,
+          "explain": "ста́рший là cách 1."
+        },
+        {
+          "text": "ста́ршей",
+          "correct": false,
+          "explain": "ста́ршей là giống cái."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-endings",
+      "difficulty": 2,
+      "prompt": "Мы обеща́ли … сестре́ игру́шку.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "мла́дшей",
+          "correct": true,
+          "explain": "сестре́ là cách 3 giống cái → мла́дшей."
+        },
+        {
+          "text": "мла́дшую",
+          "correct": false,
+          "explain": "мла́дшую là cách 4."
+        },
+        {
+          "text": "мла́дшая",
+          "correct": false,
+          "explain": "мла́дшая là cách 1."
+        },
+        {
+          "text": "мла́дшему",
+          "correct": false,
+          "explain": "мла́дшему là giống đực."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p06",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-verbs",
+      "difficulty": 2,
+      "text": "Ве́чером я иду́ [[0]] ба́бушке, а у́тром говорю́ с ней [[1]] телефо́ну.",
+      "translation": "Buổi tối tôi đến nhà bà, còn buổi sáng tôi nói chuyện với bà qua điện thoại.",
+      "gaps": [
+        {
+          "answers": ["к"],
+          "options": ["к", "в", "у"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Đến chỗ một người dùng к; в dùng cho nơi chốn."
+            },
+            {
+              "answer": "у",
+              "explain": "у ба́бушки = đang ở chỗ bà (đứng yên, cách 2)."
+            }
+          ]
+        },
+        {
+          "answers": ["по"],
+          "options": ["по", "на", "в"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "«Qua điện thoại» là по телефо́ну."
+            },
+            {
+              "answer": "в",
+              "explain": "«Qua điện thoại» là по телефо́ну."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-verbs",
+      "difficulty": 2,
+      "text": "Я помога́ю [[0]] [[1]].",
+      "translation": "Tôi giúp bạn tôi.",
+      "gaps": [
+        {
+          "base": "мой",
+          "form": "cách 3",
+          "answers": ["моему́"],
+          "traps": [
+            {
+              "answer": "моего́",
+              "explain": "помога́ть + cách 3: моему́."
+            }
+          ]
+        },
+        {
+          "base": "друг",
+          "form": "cách 3",
+          "answers": ["дру́гу"],
+          "traps": [
+            {
+              "answer": "дру́га",
+              "explain": "дру́га là cách 2 hoặc 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p08",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-verbs",
+      "difficulty": 2,
+      "text": "Жела́ю [[0]] сча́стья и [[1]]!",
+      "translation": "Chúc bạn hạnh phúc và sức khoẻ!",
+      "gaps": [
+        {
+          "base": "ты",
+          "form": "cách 3",
+          "answers": ["тебе́"],
+          "traps": [
+            {
+              "answer": "тебя́",
+              "explain": "Người được chúc ở cách 3: тебе́."
+            }
+          ]
+        },
+        {
+          "base": "здоро́вье",
+          "form": "cách 2",
+          "answers": ["здоро́вья"],
+          "traps": [
+            {
+              "answer": "здоро́вье",
+              "explain": "Điều chúc ở cách 2, giống như сча́стья."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p09",
+      "type": "mcq",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-verbs",
+      "difficulty": 1,
+      "prompt": "За́втра я иду́ … врачу́.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "к",
+          "correct": true,
+          "explain": "Đến chỗ người: к + cách 3."
+        },
+        {
+          "text": "в",
+          "correct": false,
+          "explain": "в dùng cho nơi chốn: в поликли́нику."
+        },
+        {
+          "text": "у",
+          "correct": false,
+          "explain": "у + cách 2 = ở chỗ ai: у врача́."
+        },
+        {
+          "text": "на",
+          "correct": false,
+          "explain": "на không dùng với người."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p10",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "pair": ["руке́", "ру́ку"],
+      "play": 1,
+      "explainPair": "руке́ (cách 3, 6) nhấn âm cuối; ру́ку (cách 4) nhấn âm đầu.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "У меня́ боли́т голова́."
+      },
+      "prompt": "Từ cuối câu nhấn ở âm nào?",
+      "options": [
+        {
+          "text": "голова́ — âm cuối",
+          "correct": true,
+          "explain": "Cách 1: голова́, nhấn âm cuối."
+        },
+        {
+          "text": "го́лова — âm đầu",
+          "correct": false,
+          "explain": "Nhấn âm đầu là cách 4: го́лову."
+        },
+        {
+          "text": "голо́ва — âm giữa",
+          "correct": false,
+          "explain": "Từ này không bao giờ nhấn âm giữa."
+        },
+        {
+          "text": "Không có trọng âm",
+          "correct": false,
+          "explain": "Từ nhiều âm tiết nào cũng có một âm nhấn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Cách 1 nhấn cuối (рука́), cách 4 nhấn đầu (ру́ку).",
+      "words": ["рука́", "ру́ку", "голова́", "го́лову", "сте́ну", "игру́шка"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi tặng em gái một con matryoshka.",
+      "answers": [
+        "Я дарю́ мла́дшей сестре́ матрёшку.",
+        "Я подарю́ мла́дшей сестре́ матрёшку.",
+        "Я дарю́ сестре́ матрёшку.",
+        "Я подарю́ сестре́ матрёшку."
+      ],
+      "traps": [
+        {
+          "answer": "Я дарю́ мла́дшую сестру́ матрёшку.",
+          "explain": "Người nhận ở cách 3: мла́дшей сестре́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Hãy gọi cho mẹ!",
+      "answers": ["Позвони́ ма́ме!", "Позвони́те ма́ме!"],
+      "traps": [
+        {
+          "answer": "Позвони́ ма́му!",
+          "explain": "звони́ть кому́: ма́ме (cách 3)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi đi đến chỗ bác sĩ.",
+      "answers": ["Я иду́ к врачу́."],
+      "traps": [
+        {
+          "answer": "Я иду́ в врача́.",
+          "explain": "Đến chỗ người: к + cách 3."
+        },
+        {
+          "answer": "Я иду́ к врача́.",
+          "explain": "к + cách 3: врачу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "звони́ть кому́: cách 3 — ма́ме.",
+      "sentence": "Я звоню́ ма́му ка́ждый день.",
+      "errorIndex": 2,
+      "corrections": ["ма́ме"],
+      "translation": "Ngày nào tôi cũng gọi cho mẹ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "к + cách 3: ба́бушке.",
+      "sentence": "Мы пое́дем к ба́бушка в суббо́ту.",
+      "errorIndex": 3,
+      "corrections": ["ба́бушке"],
+      "translation": "Thứ Bảy chúng tôi sẽ về nhà bà.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "кольцо́ giống trung: э́то кольцо́.",
+      "sentence": "Сестре́ нра́вится э́тот кольцо́.",
+      "errorIndex": 2,
+      "corrections": ["э́то"],
+      "translation": "Em gái thích chiếc nhẫn này.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я сове́тую тебе́ э́тот шарф.",
+      "alternatives": ["Я тебе́ сове́тую э́тот шарф."],
+      "translation": "Mình khuyên cậu chọn chiếc khăn này.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Жела́ю вам сча́стья и уда́чи.",
+      "translation": "Chúc anh chị hạnh phúc và may mắn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Восьмо́го ма́рта в Росси́и же́нский пра́здник. Па́па да́рит ма́ме буке́т, а сын помога́ет ей на ку́хне. Ба́бушке звоня́т и жела́ют здоро́вья. Ве́чером семья́ у́жинает вме́сте.",
+      "translation": "Ngày 8 tháng 3 ở Nga là ngày lễ của phụ nữ. Bố tặng mẹ một bó hoa, còn con trai giúp mẹ trong bếp. Mọi người gọi điện cho bà và chúc bà mạnh khoẻ. Buổi tối cả nhà ăn tối cùng nhau.",
+      "statements": [
+        {
+          "text": "Bố tặng mẹ một bó hoa.",
+          "answer": "true",
+          "explain": "Па́па да́рит ма́ме буке́т."
+        },
+        {
+          "text": "Con trai nấu bữa tối một mình.",
+          "answer": "false",
+          "explain": "Con trai giúp mẹ: помога́ет ей на ку́хне."
+        },
+        {
+          "text": "Cả nhà ăn tối ở nhà hàng.",
+          "answer": "ni",
+          "explain": "Văn bản chỉ nói ăn tối cùng nhau, không nói ở đâu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Что ты пода́ришь Ма́ше?",
+        "Я ду́маю, буке́т и торт.",
+        "А я подарю́ ей кни́гу.",
+        "Отли́чно, она́ лю́бит чита́ть."
+      ],
+      "translation": [
+        "Cậu sẽ tặng Masha gì?",
+        "Mình nghĩ là bó hoa và bánh.",
+        "Còn mình sẽ tặng cậu ấy một cuốn sách.",
+        "Hay đấy, cậu ấy thích đọc sách."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-verbs",
+      "difficulty": 3,
+      "prompt": "Tôi khuyên em trai đọc cuốn sách này.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я сове́тую мла́дшему бра́ту прочита́ть э́ту кни́гу.",
+          "correct": true,
+          "explain": "сове́товать кому́: мла́дшему бра́ту (cách 3)."
+        },
+        {
+          "text": "Я сове́тую мла́дшего бра́та прочита́ть э́ту кни́гу.",
+          "correct": false,
+          "explain": "мла́дшего бра́та là cách 4; сове́товать cần cách 3."
+        },
+        {
+          "text": "Я сове́тую мла́дший брат прочита́ть э́ту кни́гу.",
+          "correct": false,
+          "explain": "Cần cách 3: мла́дшему бра́ту."
+        },
+        {
+          "text": "Я сове́тую для мла́дшего бра́та прочита́ть э́ту кни́гу.",
+          "correct": false,
+          "explain": "Không dùng для: сове́товать кому́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-endings",
+      "difficulty": 3,
+      "text": "Я позвони́ла [[0]] [[1]] и поздра́вила её.",
+      "translation": "Tôi đã gọi điện cho cô giáo của chúng tôi và chúc mừng cô.",
+      "gaps": [
+        {
+          "base": "на́ша",
+          "form": "cách 3",
+          "answers": ["на́шей"],
+          "traps": [
+            {
+              "answer": "на́шу",
+              "explain": "позвони́ть + cách 3: на́шей."
+            }
+          ]
+        },
+        {
+          "base": "учи́тельница",
+          "form": "cách 3",
+          "answers": ["учи́тельнице"],
+          "traps": [
+            {
+              "answer": "учи́тельницу",
+              "explain": "учи́тельницу là cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-02.p25",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-02.g.dat-verbs",
+      "difficulty": 2,
+      "text": "Мы гуля́ем [[0]] па́рку, а пото́м идём [[1]] дру́гу.",
+      "translation": "Chúng tôi đi dạo khắp công viên, rồi đến nhà một người bạn.",
+      "gaps": [
+        {
+          "answers": ["по"],
+          "options": ["по", "в", "на"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "в па́рке = trong công viên (cách 6). Ở đây là па́рку (cách 3) nên cần по."
+            },
+            {
+              "answer": "на",
+              "explain": "на không đi với па́рку."
+            }
+          ]
+        },
+        {
+          "answers": ["к"],
+          "options": ["к", "в", "у"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Đến chỗ người: к дру́гу."
+            },
+            {
+              "answer": "у",
+              "explain": "у + cách 2: у дру́га (đang ở chỗ bạn)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: tin nhắn thoại của Masha",
+    "intro": "Masha để lại một tin nhắn thoại cho Ira.",
+    "audio": [
+      {
+        "ru": "И́ра, приве́т! Э́то Ма́ша. Спаси́бо за пода́рок! Мне о́чень понра́вился шарф, я ношу́ его́ ка́ждый день. За́втра я иду́ к ба́бушке, у неё день рожде́ния. Что ты сове́туешь ей подари́ть? Позвони́ мне ве́чером, хорошо́?",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Ira ơi, chào cậu! Masha đây. Cảm ơn cậu vì món quà! Mình rất thích chiếc khăn, ngày nào mình cũng quàng. Mai mình đến nhà bà, bà sinh nhật. Cậu khuyên mình nên tặng bà gì? Tối gọi cho mình nhé, được không?",
+    "exercises": [
+      {
+        "id": "a2-02.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "И́ра, приве́т! Э́то Ма́ша. Спаси́бо за пода́рок! Мне о́чень понра́вился шарф, я ношу́ его́ ка́ждый день. За́втра я иду́ к ба́бушке, у неё день рожде́ния. Что ты сове́туешь ей подари́ть? Позвони́ мне ве́чером, хорошо́?",
+          "voice": "xenia"
+        },
+        "prompt": "Masha thích món quà nào?",
+        "options": [
+          {
+            "text": "Chiếc khăn",
+            "correct": true,
+            "explain": "Мне о́чень понра́вился шарф."
+          },
+          {
+            "text": "Bó hoa",
+            "correct": false,
+            "explain": "Không có буке́т trong bài."
+          },
+          {
+            "text": "Cuốn sách",
+            "correct": false,
+            "explain": "Không có кни́га trong bài."
+          },
+          {
+            "text": "Con matryoshka",
+            "correct": false,
+            "explain": "Không có матрёшка trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "И́ра, приве́т! Э́то Ма́ша. Спаси́бо за пода́рок! Мне о́чень понра́вился шарф, я ношу́ его́ ка́ждый день. За́втра я иду́ к ба́бушке, у неё день рожде́ния. Что ты сове́туешь ей подари́ть? Позвони́ мне ве́чером, хорошо́?",
+          "voice": "xenia"
+        },
+        "prompt": "Ngày mai Masha đi đâu?",
+        "options": [
+          {
+            "text": "Đến nhà bà",
+            "correct": true,
+            "explain": "За́втра я иду́ к ба́бушке."
+          },
+          {
+            "text": "Đến nhà Ira",
+            "correct": false,
+            "explain": "Masha nhờ Ira gọi điện, không nói đến nhà Ira."
+          },
+          {
+            "text": "Đi khám bác sĩ",
+            "correct": false,
+            "explain": "Không có к врачу́ trong bài."
+          },
+          {
+            "text": "Đi mua khăn",
+            "correct": false,
+            "explain": "Masha đã có khăn rồi."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "позвони́ть кому́: мне (cách 3).",
+        "audio": {
+          "ru": "Позвони́ мне ве́чером."
+        },
+        "answers": ["Позвони́ мне ве́чером."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: chọn quà",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý trọng âm đổi chỗ ở рука́ — ру́ку.",
+    "lines": [
+      {
+        "ru": "Что подари́ть ма́ме?",
+        "vi": "Tặng mẹ gì nhỉ?"
+      },
+      {
+        "ru": "Я сове́тую тебе́ э́тот шарф.",
+        "vi": "Mình khuyên cậu chọn chiếc khăn này."
+      },
+      {
+        "ru": "Жела́ю тебе́ сча́стья и здоро́вья!",
+        "vi": "Chúc bạn hạnh phúc và mạnh khoẻ!"
+      },
+      {
+        "ru": "Я иду́ к ба́бушке.",
+        "vi": "Tôi đến nhà bà."
+      },
+      {
+        "ru": "Дай мне ру́ку.",
+        "vi": "Đưa tay cho tôi."
+      }
+    ],
+    "tasks": [
+      "Kể 5 câu về quà bạn sẽ tặng gia đình: tặng ai (cách 3), tặng gì (cách 4).",
+      "Làm việc theo cặp: một người hỏi «Что ты сове́туешь подари́ть ма́ме?», người kia khuyên và giải thích vì sao.",
+      "Ghi âm «рука́ — ру́ку, голова́ — го́лову»; nghe lại: trọng âm đã đổi chỗ chưa?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: thiệp chúc mừng",
+    "exercises": [
+      {
+        "id": "a2-02.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết thiệp chúc mừng sinh nhật 4–6 câu cho một người bạn: lời gọi, lời chúc, món quà bạn tặng, lời mời.",
+        "sample": "Дорога́я Ма́ша! Поздравля́ю тебя́ с днём рожде́ния! Жела́ю тебе́ сча́стья, здоро́вья и уда́чи. Я дарю́ тебе́ э́ту кни́гу — я зна́ю, ты лю́бишь чита́ть. Жду тебя́ в суббо́ту в кафе́! Твоя́ Минь.",
+        "sampleTranslation": "Masha thân mến! Chúc mừng sinh nhật cậu! Chúc cậu hạnh phúc, mạnh khoẻ và may mắn. Mình tặng cậu cuốn sách này — mình biết cậu thích đọc sách. Thứ Bảy mình đợi cậu ở quán cà phê nhé! Minh của cậu.",
+        "criteria": [
+          "Có lời gọi: Дорого́й / Дорога́я …",
+          "Có Поздравля́ю + cách 4 (тебя́, вас).",
+          "Жела́ю + cách 3 (người) + cách 2 (điều chúc).",
+          "Người nhận quà ở cách 3: дарю́ тебе́ …"
+        ],
+        "minWords": 25,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Chúc bạn may mắn!",
+        "answers": ["Жела́ю тебе́ уда́чи!", "Жела́ю вам уда́чи!"],
+        "traps": [
+          {
+            "answer": "Жела́ю тебя́ уда́чи!",
+            "explain": "Người được chúc ở cách 3: тебе́."
+          },
+          {
+            "answer": "Жела́ю тебе́ уда́ча!",
+            "explain": "Điều chúc ở cách 2: уда́чи."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: tặng quà ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Hoa tặng luôn có số bông lẻ: 1, 3, 5, 7… Số chẵn chỉ dùng khi viếng người đã mất, nên đừng tặng 2 hay 4 bông."
+      },
+      {
+        "kind": "p",
+        "text": "Ngày 8 tháng 3 (Восьмо́е ма́рта) là ngày lễ lớn và là ngày nghỉ ở Nga. Nam giới tặng hoa, quà cho mẹ, vợ, đồng nghiệp nữ, cô giáo. Việt Nam cũng có ngày 8/3, nên bạn sẽ thấy rất quen."
+      },
+      {
+        "kind": "p",
+        "text": "Người Nga thường mở quà ngay trước mặt người tặng và cảm ơn. Khi được mời đến nhà, khách mang theo bánh ngọt, kẹo sô-cô-la hoặc hoa."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Một món quà nhỏ từ Việt Nam",
+        "text": "Trà, cà phê, nón lá, tranh nhỏ là những món quà người Nga rất thích. Khi tặng, có thể nói: «Э́то сувени́р из Вьетна́ма»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["danh từ cách 3", "-у / -ю, -е, -и", "бра́ту, преподава́телю, ма́ме, до́чери"],
+        ["tính từ cách 3", "-ому / -ему, -ой / -ей", "ста́ршему, мла́дшей"],
+        ["đại từ cách 3", "мне, тебе́, ему́, ей, нам, вам, им", "Я подарю́ ей шарф."],
+        [
+          "động từ + cách 3",
+          "дари́ть, звони́ть, помога́ть, сове́товать, обеща́ть, жела́ть",
+          "Позвони́ ма́ме!"
+        ],
+        ["giới từ + cách 3", "к (đến chỗ ai), по (qua, dọc theo)", "к врачу́, по телефо́ну"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-02.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я звоню́ …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ма́ме",
+            "correct": true,
+            "explain": "звони́ть + cách 3."
+          },
+          {
+            "text": "ма́му",
+            "correct": false,
+            "explain": "Cách 4."
+          },
+          {
+            "text": "ма́мы",
+            "correct": false,
+            "explain": "Cách 2."
+          },
+          {
+            "text": "ма́мой",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Подари́ … бра́ту кни́гу.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ста́ршему",
+            "correct": true,
+            "explain": "Cách 3 giống đực."
+          },
+          {
+            "text": "ста́ршего",
+            "correct": false,
+            "explain": "Cách 2 / 4."
+          },
+          {
+            "text": "ста́рший",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "ста́ршим",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t03",
+        "type": "mcq",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы идём … ба́бушке.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "к",
+            "correct": true,
+            "explain": "Đến chỗ người: к + cách 3."
+          },
+          {
+            "text": "в",
+            "correct": false,
+            "explain": "в dùng cho nơi chốn."
+          },
+          {
+            "text": "у",
+            "correct": false,
+            "explain": "у + cách 2."
+          },
+          {
+            "text": "на",
+            "correct": false,
+            "explain": "на dùng cho nơi chốn."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Жела́ю тебе́ …!",
+        "multiple": false,
+        "options": [
+          {
+            "text": "сча́стья",
+            "correct": true,
+            "explain": "Điều chúc ở cách 2."
+          },
+          {
+            "text": "сча́стье",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "сча́стью",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "сча́стьем",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "буке́т",
+            "right": "bó hoa"
+          },
+          {
+            "left": "гость",
+            "right": "khách"
+          },
+          {
+            "left": "пригласи́ть",
+            "right": "mời"
+          },
+          {
+            "left": "обеща́ть",
+            "right": "hứa"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Я подарю́ сестре́ кольцо́."
+        },
+        "prompt": "Chị / em gái sẽ nhận được gì?",
+        "options": [
+          {
+            "text": "Chiếc nhẫn",
+            "correct": true,
+            "explain": "кольцо́ = chiếc nhẫn."
+          },
+          {
+            "text": "Chiếc khăn",
+            "correct": false,
+            "explain": "Đó là шарф."
+          },
+          {
+            "text": "Đồ chơi",
+            "correct": false,
+            "explain": "Đó là игру́шка."
+          },
+          {
+            "text": "Bó hoa",
+            "correct": false,
+            "explain": "Đó là буке́т."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi giúp bạn tôi.",
+        "answers": [
+          "Я помога́ю моему́ дру́гу.",
+          "Я помога́ю дру́гу.",
+          "Я помога́ю мое́й подру́ге.",
+          "Я помога́ю подру́ге."
+        ],
+        "traps": [
+          {
+            "answer": "Я помога́ю моего́ дру́га.",
+            "explain": "помога́ть + cách 3: моему́ дру́гу."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["голова́", "го́лову", "игру́шка"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "сове́товать кому́: тебе́ (cách 3).",
+        "sentence": "Я сове́тую тебя́ э́тот фильм.",
+        "errorIndex": 2,
+        "corrections": ["тебе́"],
+        "translation": "Mình khuyên cậu xem bộ phim này.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-02.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я позвоню́ [[0]] ве́чером.",
+        "translation": "Buổi tối tôi sẽ gọi cho thầy giáo.",
+        "gaps": [
+          {
+            "base": "преподава́тель",
+            "form": "cách 3",
+            "answers": ["преподава́телю"],
+            "traps": [
+              {
+                "answer": "преподава́теля",
+                "explain": "преподава́теля là cách 2 / 4."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

@@ -24,6 +24,7 @@ export const LATIN_ALLOW = new Set([
   'online', 'offline', 'website', 'web', 'app', 'podcast', 'shadowing', 'laptop', 'wifi', 'ok',
   'sandwich', 'jazz', 'rock', 'pop', 'tennis', 'golf', 'hockey', 'ballet', 'karaoke', 'camera',
   'smartphone', 'blog', 'chat', 'sport', 'show', 'stop', 'test', 'mail', 'zoom', 'file', 'logic',
+  'yoga',
   // Thuật ngữ của app.
   'unit', 'admin', 'font', 'level', 'audio', 'micro',
   // Nguồn, thư viện, giấy phép (trang Giới thiệu).

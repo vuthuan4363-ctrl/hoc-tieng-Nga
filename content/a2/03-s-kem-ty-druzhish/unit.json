@@ -1,0 +1,1964 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-03",
+  "level": "a2",
+  "order": 3,
+  "titleRu": "С кем ты дру́жишь?",
+  "titleVi": "Bạn chơi thân với ai? · bạn bè, sở thích, cách 5 số ít",
+  "minutes": 55,
+  "art": "friends",
+  "topics": ["bạn bè", "sở thích", "nghề mơ ước"],
+  "goals": [
+    "Nói mình chơi thân, gặp gỡ, làm quen với ai.",
+    "Dùng đuôi cách 5 số ít của danh từ, tính từ và đại từ nhân xưng (со мной, с ней).",
+    "Nói về sở thích với занима́ться, увлека́ться + cách 5.",
+    "Nói về nghề nghiệp với быть, стать, рабо́тать + cách 5.",
+    "Đọc liền giới từ с với từ sau; đọc [з] trước phụ âm hữu thanh."
+  ],
+  "vocab": [
+    {
+      "id": "druzhit",
+      "ru": "дружи́ть",
+      "ipa": "drʊˈʐɨtʲ",
+      "vi": ["chơi thân, làm bạn"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "дружу́",
+        "pres2sg": "дру́жишь",
+        "pres3pl": "дру́жат"
+      },
+      "note": "дружи́ть с кем (cách 5): дружи́ть с Ма́шей. Trọng âm dời: дружу́, дру́жишь.",
+      "examples": [
+        {
+          "ru": "Я дружу́ с Ма́шей.",
+          "vi": "Tôi chơi thân với Masha."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stat",
+      "ru": "стать",
+      "ipa": "statʲ",
+      "vi": ["trở thành"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "ста́ну",
+        "pres2sg": "ста́нешь",
+        "pres3pl": "ста́нут"
+      },
+      "note": "стать кем (cách 5): стать врачо́м. Quá khứ: стал, ста́ла.",
+      "examples": [
+        {
+          "ru": "Я хочу́ стать врачо́м.",
+          "vi": "Tôi muốn trở thành bác sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poznakomitsya",
+      "ru": "познако́миться",
+      "ipa": "pəznɐˈkomʲɪt͡sə",
+      "vi": ["làm quen"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "познако́млюсь",
+        "pres2sg": "познако́мишься",
+        "pres3pl": "познако́мятся"
+      },
+      "note": "познако́миться с кем: Мы познако́мились в шко́ле.",
+      "examples": [
+        {
+          "ru": "Я хочу́ познако́миться с ва́ми.",
+          "vi": "Tôi muốn làm quen với anh chị."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvlekatsya",
+      "ru": "увлека́ться",
+      "ipa": "ʊvlʲɪˈkat͡sə",
+      "vi": ["say mê, thích (một môn)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "увлека́юсь",
+        "pres2sg": "увлека́ешься",
+        "pres3pl": "увлека́ются"
+      },
+      "note": "увлека́ться чем (cách 5): увлека́ться живопи́сью. Câu hỏi: Чем ты увлека́ешься?",
+      "examples": [
+        {
+          "ru": "Чем ты увлека́ешься?",
+          "vi": "Bạn mê gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vstrechatsya",
+      "ru": "встреча́ться",
+      "ipa": "fstrʲɪˈt͡ɕat͡sə",
+      "vi": ["gặp nhau (thường xuyên)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "встреча́юсь",
+        "pres2sg": "встреча́ешься",
+        "pres3pl": "встреча́ются"
+      },
+      "note": "Cặp thể: встреча́ться — встре́титься. встреча́ться с кем: Мы встреча́емся по пя́тницам.",
+      "examples": [
+        {
+          "ru": "Мы встреча́емся в кафе́.",
+          "vi": "Chúng tôi gặp nhau ở quán cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ssoritsya",
+      "ru": "ссо́риться",
+      "ipa": "ˈsːorʲɪt͡sə",
+      "vi": ["cãi nhau"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ссо́рюсь",
+        "pres2sg": "ссо́ришься",
+        "pres3pl": "ссо́рятся"
+      },
+      "note": "ссо́риться с кем. Hai chữ с đầu từ đọc thành một [с] dài.",
+      "examples": [
+        {
+          "ru": "Мы с бра́том иногда́ ссо́римся.",
+          "vi": "Anh tôi và tôi thỉnh thoảng cãi nhau."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gorditsya",
+      "ru": "горди́ться",
+      "ipa": "ɡɐrˈdʲit͡sə",
+      "vi": ["tự hào"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "горжу́сь",
+        "pres2sg": "горди́шься",
+        "pres3pl": "гордя́тся"
+      },
+      "note": "горди́ться кем / чем (cách 5, không có giới từ). д → ж ở ngôi я: горжу́сь.",
+      "examples": [
+        {
+          "ru": "Я горжу́сь ма́мой.",
+          "vi": "Tôi tự hào về mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "luchshiy",
+      "ru": "лу́чший",
+      "ipa": "ˈlut͡ʂɨj",
+      "vi": ["tốt nhất, thân nhất"],
+      "pos": "adj",
+      "forms": {
+        "fem": "лу́чшая",
+        "neut": "лу́чшее",
+        "plural": "лу́чшие"
+      },
+      "note": "лу́чший друг, лу́чшая подру́га — bạn thân nhất.",
+      "examples": [
+        {
+          "ru": "Лан — моя́ лу́чшая подру́га.",
+          "vi": "Lan là bạn thân nhất của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kharakter",
+      "ru": "хара́ктер",
+      "ipa": "xɐˈraktʲɪr",
+      "vi": ["tính cách"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "хара́ктера",
+        "nomPl": "хара́ктеры"
+      },
+      "examples": [
+        {
+          "ru": "У неё споко́йный хара́ктер.",
+          "vi": "Cô ấy có tính điềm đạm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhivopis",
+      "ru": "живопи́сь",
+      "ipa": "ʐɨvɐˈpʲisʲ",
+      "vi": ["hội hoạ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "живопи́си"
+      },
+      "note": "Giống cái -ь; cách 5: живопи́сью.",
+      "examples": [
+        {
+          "ru": "Она́ увлека́ется живопи́сью.",
+          "vi": "Cô ấy mê hội hoạ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tanets",
+      "ru": "та́нец",
+      "ipa": "ˈtanʲɪt͡s",
+      "vi": ["điệu nhảy, môn khiêu vũ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "та́нца",
+        "nomPl": "та́нцы"
+      },
+      "note": "Mất е khi biến đổi: та́нец → та́нца.",
+      "examples": [
+        {
+          "ru": "Э́то мой люби́мый та́нец.",
+          "vi": "Đây là điệu nhảy tôi thích nhất."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plavanie",
+      "ru": "пла́вание",
+      "ipa": "ˈplavənʲɪje",
+      "vi": ["môn bơi"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "пла́вания"
+      },
+      "examples": [
+        {
+          "ru": "Я занима́юсь пла́ванием.",
+          "vi": "Tôi tập bơi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "yoga",
+      "ru": "йо́га",
+      "ipa": "ˈjoɡə",
+      "vi": ["yoga"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "йо́ги"
+      },
+      "examples": [
+        {
+          "ru": "Ма́ма занима́ется йо́гой.",
+          "vi": "Mẹ tập yoga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "klub",
+      "ru": "клуб",
+      "ipa": "klup",
+      "vi": ["câu lạc bộ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "клу́ба",
+        "nomPl": "клу́бы"
+      },
+      "note": "б cuối từ đọc [п].",
+      "examples": [
+        {
+          "ru": "В университе́те есть клуб та́нца.",
+          "vi": "Ở trường đại học có câu lạc bộ khiêu vũ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "balerina",
+      "ru": "балери́на",
+      "ipa": "bəlʲɪˈrʲinə",
+      "vi": ["nữ diễn viên ba lê"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "балери́ны",
+        "nomPl": "балери́ны"
+      },
+      "examples": [
+        {
+          "ru": "В де́тстве я хоте́ла стать балери́ной.",
+          "vi": "Hồi nhỏ tôi muốn trở thành diễn viên ba lê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kosmonavt",
+      "ru": "космона́вт",
+      "ipa": "kəsmɐˈnaft",
+      "vi": ["nhà du hành vũ trụ"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "космона́вта",
+        "nomPl": "космона́вты"
+      },
+      "note": "Nữ cũng có thể gọi là космона́вт.",
+      "examples": [
+        {
+          "ru": "Она́ мечта́ла стать космона́втом.",
+          "vi": "Cô ấy từng mơ trở thành nhà du hành vũ trụ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mechta",
+      "ru": "мечта́",
+      "ipa": "mʲɪt͡ɕˈta",
+      "vi": ["ước mơ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "мечты́",
+        "nomPl": "мечты́"
+      },
+      "examples": [
+        {
+          "ru": "Э́то моя́ мечта́.",
+          "vi": "Đó là ước mơ của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chestnyy",
+      "ru": "че́стный",
+      "ipa": "ˈt͡ɕesnɨj",
+      "vi": ["trung thực"],
+      "pos": "adj",
+      "forms": {
+        "fem": "че́стная",
+        "neut": "че́стное",
+        "plural": "че́стные"
+      },
+      "note": "Chữ т không đọc: [че́сный].",
+      "examples": [
+        {
+          "ru": "Она́ о́чень че́стный челове́к.",
+          "vi": "Cô ấy là người rất trung thực."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "znakomyy",
+      "ru": "знако́мый",
+      "ipa": "znɐˈkomɨj",
+      "vi": ["quen, quen biết", "người quen"],
+      "pos": "adj",
+      "forms": {
+        "fem": "знако́мая",
+        "neut": "знако́мое",
+        "plural": "знако́мые"
+      },
+      "note": "Dùng như danh từ: мой знако́мый, моя́ знако́мая — người quen (chưa thân như друг).",
+      "examples": [
+        {
+          "ru": "Э́то моя́ знако́мая из клу́ба.",
+          "vi": "Đây là người quen của tôi ở câu lạc bộ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shkolnyy",
+      "ru": "шко́льный",
+      "ipa": "ˈʂkolʲnɨj",
+      "vi": ["thuộc trường học, thời đi học"],
+      "pos": "adj",
+      "forms": {
+        "fem": "шко́льная",
+        "neut": "шко́льное",
+        "plural": "шко́льные"
+      },
+      "examples": [
+        {
+          "ru": "Она́ моя́ шко́льная подру́га.",
+          "vi": "Cô ấy là bạn học cũ của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "detstvo",
+      "ru": "де́тство",
+      "ipa": "ˈdʲet͡stvə",
+      "vi": ["thời thơ ấu"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "де́тства"
+      },
+      "note": "с де́тства — từ nhỏ; в де́тстве — hồi nhỏ. Hai chữ т và с liền nhau đọc thành [ц]: [де́цтва].",
+      "examples": [
+        {
+          "ru": "Мы дру́жим с де́тства.",
+          "vi": "Chúng tôi chơi thân từ nhỏ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "druzhba",
+      "ru": "дру́жба",
+      "ipa": "ˈdruʐbə",
+      "vi": ["tình bạn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "дру́жбы"
+      },
+      "examples": [
+        {
+          "ru": "На́ша дру́жба о́чень ста́рая.",
+          "vi": "Tình bạn của chúng tôi đã rất lâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obshchiy",
+      "ru": "о́бщий",
+      "ipa": "ˈopɕːɪj",
+      "vi": ["chung"],
+      "pos": "adj",
+      "forms": {
+        "fem": "о́бщая",
+        "neut": "о́бщее",
+        "plural": "о́бщие"
+      },
+      "examples": [
+        {
+          "ru": "У нас о́бщее хо́бби.",
+          "vi": "Chúng tôi có chung một sở thích."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Bạn từ thuở nhỏ",
+    "situation": "Ở quán cà phê gần trường, Masha hỏi Lan — cô sinh viên mới — về bạn bè và sở thích.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "nữ sinh viên Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên mới từ Hà Nội",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Лан, ты давно́ зна́ешь Минь?",
+        "vi": "Lan ơi, cậu quen Minh lâu chưa?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, с де́тства! Мы учи́лись в одно́й шко́ле. Она́ моя́ лу́чшая подру́га.",
+        "vi": "Lâu rồi, từ hồi nhỏ! Bọn mình học cùng trường. Minh là bạn thân nhất của mình."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Как интере́сно! А чем вы занима́лись в шко́ле?",
+        "vi": "Hay thật! Thế hồi đi học hai cậu tập môn gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Пла́ванием. А ещё Минь мечта́ла стать космона́втом!",
+        "vi": "Bơi. Mà Minh còn mơ làm nhà du hành vũ trụ nữa đấy!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Космона́втом? Отли́чно! А ты?",
+        "vi": "Du hành vũ trụ á? Tuyệt quá! Còn cậu?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "А я хоте́ла стать балери́ной.",
+        "vi": "Còn mình muốn làm diễn viên ba lê."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А сейча́с чем ты увлека́ешься?",
+        "vi": "Thế bây giờ cậu mê gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Живопи́сью. Я рису́ю ка́ждый ве́чер. А ты?",
+        "vi": "Hội hoạ. Tối nào mình cũng vẽ. Còn cậu?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Я занима́юсь йо́гой с ма́мой и игра́ю в те́ннис с бра́том.",
+        "vi": "Mình tập yoga với mẹ và chơi quần vợt với anh trai."
+      },
+      {
+        "speaker": "lan",
+        "ru": "С бра́том? Вы не ссо́ритесь?",
+        "vi": "Với anh trai à? Hai người không cãi nhau à?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Иногда́ ссо́римся, но мы о́чень дру́жим. Я горжу́сь бра́том — он стал врачо́м.",
+        "vi": "Thỉnh thoảng cũng cãi, nhưng bọn mình rất thân. Mình tự hào về anh ấy — anh ấy đã trở thành bác sĩ."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А с кем ты дру́жишь в университе́те?",
+        "vi": "Thế ở trường cậu chơi thân với ai?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "С И́рой и с Минь. А сейча́с и с тобо́й!",
+        "vi": "Với Ira và với Minh. Và giờ thì cả với cậu nữa!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Cách 5 số ít: с кем? с чем?",
+      "id": "a2-03.g.ins-endings",
+      "summary": "Cách 5 (кем? чем?) hay đi với с — «với ai, với cái gì», và chỉ công cụ: viết bằng bút. Danh từ, tính từ, đại từ cùng đổi đuôi.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cách 1 → cách 5",
+          "head": ["Nhóm", "Cách 1", "Cách 5", "Đuôi"],
+          "rows": [
+            ["giống đực, cứng", "ста́рший брат", "ста́ршим бра́том", "-им / -ым, -ом"],
+            ["giống đực, -ь / -й", "преподава́тель, музе́й", "преподава́телем, музе́ем", "-ем"],
+            ["giống đực, nhấn đuôi", "врач", "врачо́м", "-о́м"],
+            ["giống trung", "молоко́", "молоко́м", "-ом / -ем"],
+            [
+              "giống cái, -а / -я",
+              "лу́чшая подру́га, дере́вня",
+              "лу́чшей подру́гой, дере́вней",
+              "-ей / -ой, -ой / -ей"
+            ],
+            ["giống cái, -ь", "живопи́сь, мать", "живопи́сью, ма́терью", "-ью"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đại từ ở cách 5",
+          "text": "я → мной (со мной), ты → тобо́й, он → им (с ним), она́ → ей (с ней), мы → на́ми, вы → ва́ми, они́ → и́ми (с ни́ми). Sau giới từ, đại từ ngôi 3 thêm н: с ним, с ней."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Sau ж, ш, ч, щ, ц",
+          "text": "Không nhấn thì viết -ей / -ем: с Ма́шей, с му́жем. Có nhấn thì -о́й / -о́м: врачо́м."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Tên riêng nữ tận cùng phụ âm",
+          "text": "Tên Việt như Минь, Лан không đổi đuôi: с Минь, у Лан, к Минь."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я дружу́ с лу́чшей подру́гой.",
+              "vi": "Tôi chơi thân với bạn thân nhất."
+            },
+            {
+              "ru": "Ко́фе с молоко́м, пожа́луйста.",
+              "vi": "Cho tôi cà phê sữa."
+            },
+            {
+              "ru": "Пойдёшь со мной в кино́?",
+              "vi": "Bạn đi xem phim với mình không?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Với» → с + cách 5: с бра́том. Nhưng «bằng» (công cụ) là cách 5 không có с: писа́ть ру́чкой — viết bằng bút.",
+        "«Tôi và Masha» trong tiếng Nga thường nói мы с Ма́шей (nghĩa đen: chúng tôi với Masha)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "быть, стать, рабо́тать кем; занима́ться, увлека́ться чем",
+      "id": "a2-03.g.ins-verbs",
+      "summary": "Nghề nghiệp sau стать, рабо́тать, быть (quá khứ, tương lai) và sở thích sau занима́ться, увлека́ться, горди́ться đều ở cách 5.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Động từ + cách 5",
+          "head": ["Động từ", "Ví dụ"],
+          "rows": [
+            ["быть (quá khứ, tương lai) кем", "Ма́ма была́ балери́ной. Я бу́ду врачо́м."],
+            ["стать кем", "Он стал врачо́м."],
+            ["рабо́тать кем", "Она́ рабо́тает учи́тельницей."],
+            ["занима́ться чем", "Я занима́юсь пла́ванием."],
+            ["увлека́ться чем", "Лан увлека́ется живопи́сью."],
+            ["горди́ться кем / чем", "Я горжу́сь бра́том."],
+            ["дружи́ть, встреча́ться, ссо́риться, познако́миться с кем", "Я дружу́ с Ма́шей."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Thì hiện tại: không có быть",
+          "text": "Сейча́с ма́ма врач (cách 1). Nhưng: Ра́ньше ма́ма была́ балери́ной (cách 5)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "В де́тстве я хоте́ла стать балери́ной.",
+              "vi": "Hồi nhỏ tôi muốn làm diễn viên ba lê."
+            },
+            {
+              "ru": "Мой брат рабо́тает инжене́ром.",
+              "vi": "Anh trai tôi làm kỹ sư."
+            },
+            {
+              "ru": "Чем ты увлека́ешься?",
+              "vi": "Bạn mê môn gì?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Trở thành bác sĩ», «làm giáo viên» — tiếng Việt không đổi gì. Tiếng Nga: nghề sau стать / рабо́тать ở cách 5: стать врачо́м, рабо́тать учи́тельницей.",
+        "«Tự hào về mẹ» có chữ «về», nhưng горди́ться không dùng giới từ: горжу́сь ма́мой (không phải *о ма́ме)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Giới từ с đọc liền: с бра́том [збра́там]",
+    "id": "a2-03.pr.s-assim",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Giới từ một phụ âm (с, в, к) đọc dính vào từ sau như một từ. Trước phụ âm hữu thanh б, д, г, з, ж, chữ с đọc thành [з]: с бра́том [збра́там], с дру́гом [здру́гам]."
+      },
+      {
+        "kind": "p",
+        "text": "Trước phụ âm vô thanh, trước м, н, л, р và trước nguyên âm, с giữ [с]: с ма́мой [сма́май], с И́рой [сы́рай]. Trước мной thêm о: со мной."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết và đọc",
+        "head": ["Viết", "Đọc gần đúng"],
+        "rows": [
+          ["с бра́том", "[збра́там]"],
+          ["с дру́гом", "[здру́гам]"],
+          ["с ма́мой", "[сма́май]"],
+          ["со мной", "[самно́й]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Không tách с thành âm tiết riêng",
+        "text": "Người Việt hay đọc с thành «xờ»: «xờ bra-tôm». Hãy đọc liền như một từ, không chèn nguyên âm giữa с và phụ âm sau."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "с бра́том",
+        "vi": "với anh / em trai"
+      },
+      {
+        "ru": "с дру́гом",
+        "vi": "với bạn"
+      },
+      {
+        "ru": "со мной",
+        "vi": "với tôi"
+      },
+      {
+        "ru": "Я дружу́ с бра́том.",
+        "vi": "Tôi thân với anh trai."
+      }
+    ],
+    "exercises": ["a2-03.p10", "a2-03.p11", "a2-03.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-03.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "дружи́ть",
+          "right": "chơi thân"
+        },
+        {
+          "left": "стать",
+          "right": "trở thành"
+        },
+        {
+          "left": "познако́миться",
+          "right": "làm quen"
+        },
+        {
+          "left": "увлека́ться",
+          "right": "say mê"
+        },
+        {
+          "left": "горди́ться",
+          "right": "tự hào"
+        },
+        {
+          "left": "ссо́риться",
+          "right": "cãi nhau"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "живопи́сь",
+          "right": "hội hoạ"
+        },
+        {
+          "left": "пла́вание",
+          "right": "môn bơi"
+        },
+        {
+          "left": "та́нец",
+          "right": "điệu nhảy"
+        },
+        {
+          "left": "хара́ктер",
+          "right": "tính cách"
+        },
+        {
+          "left": "мечта́",
+          "right": "ước mơ"
+        },
+        {
+          "left": "дру́жба",
+          "right": "tình bạn"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-endings",
+      "difficulty": 1,
+      "prompt": "Я гуля́ю с … подру́гой.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "лу́чшей",
+          "correct": true,
+          "explain": "подру́гой là cách 5 giống cái → лу́чшей."
+        },
+        {
+          "text": "лу́чшая",
+          "correct": false,
+          "explain": "лу́чшая là cách 1."
+        },
+        {
+          "text": "лу́чшую",
+          "correct": false,
+          "explain": "лу́чшую là cách 4."
+        },
+        {
+          "text": "лу́чшим",
+          "correct": false,
+          "explain": "лу́чшим là giống đực hoặc trung."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-endings",
+      "difficulty": 1,
+      "prompt": "Ма́ша игра́ет в те́ннис с …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "бра́том",
+          "correct": true,
+          "explain": "с + cách 5: брат → бра́том."
+        },
+        {
+          "text": "бра́та",
+          "correct": false,
+          "explain": "бра́та là cách 2 hoặc 4."
+        },
+        {
+          "text": "бра́ту",
+          "correct": false,
+          "explain": "бра́ту là cách 3."
+        },
+        {
+          "text": "бра́тем",
+          "correct": false,
+          "explain": "Sau т cứng viết -ом: бра́том."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-verbs",
+      "difficulty": 1,
+      "prompt": "Мой брат стал …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "врачо́м",
+          "correct": true,
+          "explain": "стать + cách 5; врач nhấn đuôi nên -о́м."
+        },
+        {
+          "text": "врач",
+          "correct": false,
+          "explain": "Sau стать cần cách 5."
+        },
+        {
+          "text": "врача́",
+          "correct": false,
+          "explain": "врача́ là cách 2 hoặc 4."
+        },
+        {
+          "text": "вра́чем",
+          "correct": false,
+          "explain": "Đuôi có trọng âm sau ч là -о́м: врачо́м."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-endings",
+      "difficulty": 2,
+      "text": "Я дружу́ с [[0]] [[1]].",
+      "translation": "Tôi chơi thân với người hàng xóm của chúng tôi.",
+      "gaps": [
+        {
+          "base": "наш",
+          "form": "cách 5",
+          "answers": ["на́шим"],
+          "traps": [
+            {
+              "answer": "на́шего",
+              "explain": "с + cách 5: на́шим."
+            }
+          ]
+        },
+        {
+          "base": "сосе́д",
+          "form": "cách 5",
+          "answers": ["сосе́дом"],
+          "traps": [
+            {
+              "answer": "сосе́да",
+              "explain": "сосе́да là cách 2 hoặc 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-verbs",
+      "difficulty": 2,
+      "text": "Она́ занима́ется [[0]], а её сестра́ увлека́ется [[1]].",
+      "translation": "Cô ấy tập yoga, còn em gái cô ấy mê hội hoạ.",
+      "gaps": [
+        {
+          "base": "йо́га",
+          "form": "cách 5",
+          "answers": ["йо́гой"],
+          "traps": [
+            {
+              "answer": "йо́гу",
+              "explain": "занима́ться + cách 5: йо́гой."
+            }
+          ]
+        },
+        {
+          "base": "живопи́сь",
+          "form": "cách 5",
+          "answers": ["живопи́сью"],
+          "traps": [
+            {
+              "answer": "живопи́сей",
+              "explain": "Giống cái tận cùng -ь: cách 5 là -ью."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-verbs",
+      "difficulty": 2,
+      "text": "Сейча́с ма́ма [[0]], а ра́ньше она́ была́ [[1]].",
+      "translation": "Bây giờ mẹ là bác sĩ, còn trước đây mẹ là diễn viên ba lê.",
+      "gaps": [
+        {
+          "answers": ["врач"],
+          "options": ["врач", "врачо́м", "врача́"],
+          "traps": [
+            {
+              "answer": "врачо́м",
+              "explain": "Thì hiện tại không có быть, nên dùng cách 1: ма́ма врач."
+            },
+            {
+              "answer": "врача́",
+              "explain": "врача́ là cách 2 hoặc 4."
+            }
+          ]
+        },
+        {
+          "answers": ["балери́ной"],
+          "options": ["балери́ной", "балери́на", "балери́ну"],
+          "traps": [
+            {
+              "answer": "балери́на",
+              "explain": "Sau была́ (quá khứ) cần cách 5: балери́ной."
+            },
+            {
+              "answer": "балери́ну",
+              "explain": "балери́ну là cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p09",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-endings",
+      "difficulty": 2,
+      "prompt": "Пойдёшь … в кино́?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "со мной",
+          "correct": true,
+          "explain": "я → мной ở cách 5; trước мной giới từ thành со."
+        },
+        {
+          "text": "с меня́",
+          "correct": false,
+          "explain": "меня́ là cách 2 hoặc 4."
+        },
+        {
+          "text": "с мне",
+          "correct": false,
+          "explain": "мне là cách 3 hoặc 6."
+        },
+        {
+          "text": "с я",
+          "correct": false,
+          "explain": "я là cách 1."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p10",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Я гуля́ю с дру́гом."
+      },
+      "prompt": "Chữ с trước дру́гом đọc thế nào?",
+      "options": [
+        {
+          "text": "[з], đọc liền với từ sau",
+          "correct": true,
+          "explain": "Trước д hữu thanh, с đọc thành [з]: [здру́гам]."
+        },
+        {
+          "text": "[с], đọc liền với từ sau",
+          "correct": false,
+          "explain": "Trước phụ âm hữu thanh, с bị đọc thành [з]."
+        },
+        {
+          "text": "«xờ», tách thành âm tiết riêng",
+          "correct": false,
+          "explain": "Giới từ không có nguyên âm riêng."
+        },
+        {
+          "text": "Không đọc",
+          "correct": false,
+          "explain": "с vẫn được đọc, chỉ đổi thành [з]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Ко́фе с молоко́м, пожа́луйста."
+      },
+      "prompt": "Chữ с trước молоко́м đọc thế nào?",
+      "options": [
+        {
+          "text": "[с]",
+          "correct": true,
+          "explain": "Trước м, н, л, р, chữ с giữ [с]."
+        },
+        {
+          "text": "[з]",
+          "correct": false,
+          "explain": "с chỉ thành [з] trước б, д, г, з, ж."
+        },
+        {
+          "text": "[ш]",
+          "correct": false,
+          "explain": "с chỉ thành [ш] trước ш."
+        },
+        {
+          "text": "«xờ», tách riêng",
+          "correct": false,
+          "explain": "Giới từ đọc liền với từ sau."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "хара́ктер nhấn âm giữa; живопи́сь nhấn ở и thứ hai.",
+      "words": ["хара́ктер", "живопи́сь", "балери́на", "космона́вт", "пла́вание", "о́бщий"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Tôi chơi thân với Masha.",
+      "answers": ["Я дружу́ с Ма́шей."],
+      "traps": [
+        {
+          "answer": "Я дружу́ с Ма́ша.",
+          "explain": "с + cách 5: Ма́шей."
+        },
+        {
+          "answer": "Я дружу́ с Ма́шой.",
+          "explain": "Sau ш, đuôi không nhấn viết -ей: Ма́шей."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Em gái tôi muốn trở thành bác sĩ.",
+      "answers": [
+        "Моя́ мла́дшая сестра́ хо́чет стать врачо́м.",
+        "Моя́ сестра́ хо́чет стать врачо́м.",
+        "Мла́дшая сестра́ хо́чет стать врачо́м."
+      ],
+      "traps": [
+        {
+          "answer": "Моя́ сестра́ хо́чет стать врач.",
+          "explain": "стать + cách 5: врачо́м."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi tự hào về mẹ tôi.",
+      "answers": ["Я горжу́сь ма́мой.", "Я горжу́сь мое́й ма́мой."],
+      "traps": [
+        {
+          "answer": "Я горжу́сь о ма́ме.",
+          "explain": "горди́ться + cách 5, không có giới từ: ма́мой."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "занима́ться + cách 5: пла́ванием.",
+      "sentence": "Я занима́юсь пла́вание.",
+      "errorIndex": 2,
+      "corrections": ["пла́ванием"],
+      "translation": "Tôi tập bơi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "рабо́тать кем: cách 5 — учи́тельницей.",
+      "sentence": "Она́ рабо́тает учи́тельница.",
+      "errorIndex": 2,
+      "corrections": ["учи́тельницей"],
+      "translation": "Cô ấy làm giáo viên.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "с + cách 5: И́рой.",
+      "sentence": "Я ча́сто встреча́юсь с И́ра.",
+      "errorIndex": 4,
+      "corrections": ["И́рой"],
+      "translation": "Tôi hay gặp Ira.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Мы с Ма́шей дру́жим с де́тства.",
+      "alternatives": ["С де́тства мы с Ма́шей дру́жим."],
+      "translation": "Tôi và Masha chơi thân từ nhỏ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Мой брат стал хоро́шим врачо́м.",
+      "translation": "Anh trai tôi đã trở thành một bác sĩ giỏi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Меня́ зову́т А́нна. Моя́ лу́чшая подру́га — Светла́на. Мы познако́мились в шко́ле. Она́ занима́ется йо́гой, а я пла́ванием. Мы ре́дко ссо́римся. Сейча́с Светла́на рабо́тает врачо́м, а я — журнали́стом. Мы встреча́емся ка́ждую суббо́ту.",
+      "translation": "Tôi tên là Anna. Bạn thân nhất của tôi là Svetlana. Chúng tôi quen nhau ở trường. Cô ấy tập yoga, còn tôi tập bơi. Chúng tôi ít khi cãi nhau. Bây giờ Svetlana làm bác sĩ, còn tôi làm nhà báo. Thứ Bảy nào chúng tôi cũng gặp nhau.",
+      "statements": [
+        {
+          "text": "Anna và Svetlana quen nhau ở trường.",
+          "answer": "true",
+          "explain": "Мы познако́мились в шко́ле."
+        },
+        {
+          "text": "Svetlana tập bơi.",
+          "answer": "false",
+          "explain": "Svetlana tập yoga; người tập bơi là Anna."
+        },
+        {
+          "text": "Họ gặp nhau ở quán cà phê.",
+          "answer": "ni",
+          "explain": "Văn bản chỉ nói thứ Bảy nào cũng gặp, không nói ở đâu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Чем ты увлека́ешься?",
+        "Живопи́сью. А ты?",
+        "А я занима́юсь пла́ванием.",
+        "Пойдём вме́сте в клуб в суббо́ту?"
+      ],
+      "translation": [
+        "Cậu mê môn gì?",
+        "Hội hoạ. Còn cậu?",
+        "Còn mình tập bơi.",
+        "Thứ Bảy mình cùng đến câu lạc bộ nhé?"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-endings",
+      "difficulty": 3,
+      "prompt": "Tôi muốn làm quen với cô sinh viên mới.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я хочу́ познако́миться с но́вой студе́нткой.",
+          "correct": true,
+          "explain": "познако́миться с + cách 5: с но́вой студе́нткой."
+        },
+        {
+          "text": "Я хочу́ познако́миться с но́вая студе́нтка.",
+          "correct": false,
+          "explain": "Sau с cần cách 5."
+        },
+        {
+          "text": "Я хочу́ познако́миться с но́вой студе́нтки.",
+          "correct": false,
+          "explain": "студе́нтки là cách 2; cần студе́нткой."
+        },
+        {
+          "text": "Я хочу́ познако́миться но́вую студе́нтку.",
+          "correct": false,
+          "explain": "познако́миться cần с + cách 5."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-verbs",
+      "difficulty": 3,
+      "text": "Ра́ньше он был [[0]], а пото́м стал [[1]].",
+      "translation": "Trước đây anh ấy là nhà báo, sau đó trở thành nhà văn.",
+      "gaps": [
+        {
+          "base": "журнали́ст",
+          "form": "cách 5",
+          "answers": ["журнали́стом"],
+          "traps": [
+            {
+              "answer": "журнали́ст",
+              "explain": "Sau был (quá khứ) cần cách 5."
+            }
+          ]
+        },
+        {
+          "base": "писа́тель",
+          "form": "cách 5",
+          "answers": ["писа́телем"],
+          "traps": [
+            {
+              "answer": "писа́телом",
+              "explain": "Giống đực tận cùng -ь: cách 5 là -ем."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-03.p25",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-03.g.ins-endings",
+      "difficulty": 2,
+      "text": "Я пью чай [[0]] мёдом, а пишу́ [[1]].",
+      "translation": "Tôi uống trà với mật ong, còn viết thì bằng bút.",
+      "gaps": [
+        {
+          "answers": ["с"],
+          "options": ["с", "без", "для"],
+          "traps": [
+            {
+              "answer": "без",
+              "explain": "без cần cách 2: без мёда."
+            },
+            {
+              "answer": "для",
+              "explain": "для cần cách 2 và nghĩa là «dành cho»."
+            }
+          ]
+        },
+        {
+          "answers": ["ру́чкой"],
+          "options": ["ру́чкой", "с ру́чкой", "ру́чку"],
+          "traps": [
+            {
+              "answer": "с ру́чкой",
+              "explain": "«Bằng bút» là cách 5 không có с: пишу́ ру́чкой."
+            },
+            {
+              "answer": "ру́чку",
+              "explain": "ру́чку là cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: người bạn thân",
+    "intro": "Ira kể về người bạn thân từ nhỏ của mình.",
+    "audio": [
+      {
+        "ru": "У меня́ есть лу́чшая подру́га, её зову́т О́льга. Мы дру́жим с де́тства. В шко́ле мы вме́сте занима́лись пла́ванием. О́льга всегда́ мечта́ла стать врачо́м, и сейча́с она́ рабо́тает врачо́м в больни́це. А я ста́ла журнали́стом. Мы ре́дко ссо́римся. Ка́ждую пя́тницу мы встреча́емся в кафе́ и до́лго говори́м.",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Tôi có một người bạn thân, tên là Olga. Chúng tôi chơi thân từ nhỏ. Hồi đi học chúng tôi cùng tập bơi. Olga luôn mơ làm bác sĩ, và bây giờ cô ấy làm bác sĩ ở bệnh viện. Còn tôi trở thành nhà báo. Chúng tôi ít khi cãi nhau. Thứ Sáu nào chúng tôi cũng gặp nhau ở quán cà phê và nói chuyện rất lâu.",
+    "exercises": [
+      {
+        "id": "a2-03.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "У меня́ есть лу́чшая подру́га, её зову́т О́льга. Мы дру́жим с де́тства. В шко́ле мы вме́сте занима́лись пла́ванием. О́льга всегда́ мечта́ла стать врачо́м, и сейча́с она́ рабо́тает врачо́м в больни́це. А я ста́ла журнали́стом. Мы ре́дко ссо́римся. Ка́ждую пя́тницу мы встреча́емся в кафе́ и до́лго говори́м.",
+          "voice": "baya"
+        },
+        "prompt": "Bây giờ Olga làm nghề gì?",
+        "options": [
+          {
+            "text": "Bác sĩ",
+            "correct": true,
+            "explain": "она́ рабо́тает врачо́м."
+          },
+          {
+            "text": "Nhà báo",
+            "correct": false,
+            "explain": "Người làm nhà báo là người kể."
+          },
+          {
+            "text": "Huấn luyện viên bơi",
+            "correct": false,
+            "explain": "Họ chỉ tập bơi hồi đi học."
+          },
+          {
+            "text": "Giáo viên",
+            "correct": false,
+            "explain": "Không có учи́тельницей trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "У меня́ есть лу́чшая подру́га, её зову́т О́льга. Мы дру́жим с де́тства. В шко́ле мы вме́сте занима́лись пла́ванием. О́льга всегда́ мечта́ла стать врачо́м, и сейча́с она́ рабо́тает врачо́м в больни́це. А я ста́ла журнали́стом. Мы ре́дко ссо́римся. Ка́ждую пя́тницу мы встреча́емся в кафе́ и до́лго говори́м.",
+          "voice": "baya"
+        },
+        "prompt": "Hai người bạn gặp nhau khi nào?",
+        "options": [
+          {
+            "text": "Thứ Sáu hằng tuần",
+            "correct": true,
+            "explain": "Ка́ждую пя́тницу мы встреча́емся."
+          },
+          {
+            "text": "Thứ Bảy hằng tuần",
+            "correct": false,
+            "explain": "Hãy nghe lại: пя́тницу là thứ Sáu."
+          },
+          {
+            "text": "Mỗi buổi sáng",
+            "correct": false,
+            "explain": "Không có у́тром trong bài."
+          },
+          {
+            "text": "Rất ít khi",
+            "correct": false,
+            "explain": "ре́дко nói về việc cãi nhau, không phải gặp nhau."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "с де́тства — từ nhỏ (с + cách 2 chỉ thời điểm).",
+        "audio": {
+          "ru": "Мы дру́жим с де́тства."
+        },
+        "answers": ["Мы дру́жим с де́тства."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: bạn bè và sở thích",
+    "intro": "Nghe mẫu rồi đọc theo, đọc liền giới từ с với từ sau.",
+    "lines": [
+      {
+        "ru": "С кем ты дру́жишь?",
+        "vi": "Bạn chơi thân với ai?"
+      },
+      {
+        "ru": "Я дружу́ с Ма́шей и с И́рой.",
+        "vi": "Tôi chơi thân với Masha và Ira."
+      },
+      {
+        "ru": "Чем ты увлека́ешься?",
+        "vi": "Bạn mê môn gì?"
+      },
+      {
+        "ru": "Я увлека́юсь живопи́сью.",
+        "vi": "Tôi mê hội hoạ."
+      },
+      {
+        "ru": "Я хочу́ стать врачо́м.",
+        "vi": "Tôi muốn trở thành bác sĩ."
+      }
+    ],
+    "tasks": [
+      "Kể về người bạn thân trong 5–6 câu: quen nhau khi nào, bạn ấy mê gì (cách 5), làm nghề gì hoặc muốn trở thành ai.",
+      "Làm việc theo cặp: hỏi nhau «С кем ты дру́жишь?», «Чем ты занима́ешься?», «Кем ты хо́чешь стать?».",
+      "Ghi âm «с бра́том, с дру́гом, с ма́мой»; nghe lại: с trước б, д đã thành [з] chưa, có chèn nguyên âm không?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: người bạn thân của tôi",
+    "exercises": [
+      {
+        "id": "a2-03.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu về người bạn thân: quen nhau thế nào, tính cách, sở thích, nghề nghiệp hoặc ước mơ, các bạn thường làm gì cùng nhau.",
+        "sample": "Моя́ лу́чшая подру́га — Лан. Мы дру́жим с де́тства. Лан о́чень до́брая и че́стная. Она́ увлека́ется живопи́сью и хо́чет стать худо́жником. А я занима́юсь йо́гой. Мы ча́сто встреча́емся в кафе́. Я горжу́сь мое́й подру́гой.",
+        "sampleTranslation": "Bạn thân nhất của tôi là Lan. Chúng tôi chơi thân từ nhỏ. Lan rất tốt bụng và trung thực. Bạn ấy mê hội hoạ và muốn trở thành hoạ sĩ. Còn tôi tập yoga. Chúng tôi hay gặp nhau ở quán cà phê. Tôi tự hào về bạn mình.",
+        "criteria": [
+          "с + cách 5 khi nói «với ai».",
+          "занима́ться / увлека́ться + cách 5.",
+          "стать / быть (quá khứ) + cách 5 khi nói về nghề.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 30,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi và Ira gặp nhau ở câu lạc bộ.",
+        "answers": [
+          "Мы с И́рой встре́тились в клу́бе.",
+          "Мы с И́рой встреча́емся в клу́бе.",
+          "Я и И́ра встре́тились в клу́бе."
+        ],
+        "traps": [
+          {
+            "answer": "Мы с И́ра встре́тились в клу́бе.",
+            "explain": "с + cách 5: И́рой."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: друг hay знако́мый?",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Người Nga phân biệt rõ друг / подру́га (bạn thân, thường chỉ vài người) và знако́мый / знако́мая (người quen). Gọi ai là друг nghĩa là rất tin và rất thân."
+      },
+      {
+        "kind": "p",
+        "text": "Bạn thân gọi nhau bằng tên ngắn và thân mật, và hay ngồi trong bếp, uống trà, nói chuyện đến khuya."
+      },
+      {
+        "kind": "p",
+        "text": "Từ nhỏ, trẻ em Nga đi các lớp năng khiếu sau giờ học: bơi, cờ vua, múa, vẽ, âm nhạc. Nhiều tình bạn bắt đầu từ những lớp như vậy."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Đừng vội gọi «мой друг»",
+        "text": "Ở Việt Nam «bạn» dùng rất rộng. Nếu bạn gọi một người mới quen là «мой друг», người Nga có thể ngạc nhiên. Hãy nói «мой знако́мый» hoặc «моя́ знако́мая»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        [
+          "danh từ cách 5",
+          "-ом / -ем, -ой / -ей, -ью",
+          "бра́том, преподава́телем, подру́гой, живопи́сью"
+        ],
+        ["tính từ cách 5", "-ым / -им, -ой / -ей", "ста́ршим, лу́чшей"],
+        ["đại từ cách 5", "мной, тобо́й, им, ей, на́ми, ва́ми, и́ми", "со мной, с ней"],
+        ["с + cách 5", "với ai, với cái gì", "с Ма́шей, ко́фе с молоко́м"],
+        [
+          "động từ + cách 5",
+          "быть (quá khứ), стать, рабо́тать, занима́ться, увлека́ться, горди́ться",
+          "Он стал врачо́м."
+        ]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-03.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я дружу́ с …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Ма́шей",
+            "correct": true,
+            "explain": "с + cách 5."
+          },
+          {
+            "text": "Ма́ша",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "Ма́шу",
+            "correct": false,
+            "explain": "Cách 4."
+          },
+          {
+            "text": "Ма́ши",
+            "correct": false,
+            "explain": "Cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Она́ ста́ла …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "балери́ной",
+            "correct": true,
+            "explain": "стать + cách 5."
+          },
+          {
+            "text": "балери́на",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "балери́ну",
+            "correct": false,
+            "explain": "Cách 4."
+          },
+          {
+            "text": "балери́не",
+            "correct": false,
+            "explain": "Cách 3 / 6."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я занима́юсь …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "пла́ванием",
+            "correct": true,
+            "explain": "занима́ться + cách 5."
+          },
+          {
+            "text": "пла́вание",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "пла́вания",
+            "correct": false,
+            "explain": "Cách 2."
+          },
+          {
+            "text": "пла́ванию",
+            "correct": false,
+            "explain": "Cách 3."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Пойдём … в кино́!",
+        "multiple": false,
+        "options": [
+          {
+            "text": "со мной",
+            "correct": true,
+            "explain": "Cách 5 của я."
+          },
+          {
+            "text": "с меня́",
+            "correct": false,
+            "explain": "Cách 2."
+          },
+          {
+            "text": "с мне",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "с я",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "дружи́ть",
+            "right": "chơi thân"
+          },
+          {
+            "left": "мечта́",
+            "right": "ước mơ"
+          },
+          {
+            "left": "хара́ктер",
+            "right": "tính cách"
+          },
+          {
+            "left": "горди́ться",
+            "right": "tự hào"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Лан увлека́ется живопи́сью."
+        },
+        "prompt": "Lan mê môn gì?",
+        "options": [
+          {
+            "text": "Hội hoạ",
+            "correct": true,
+            "explain": "живопи́сью = hội hoạ."
+          },
+          {
+            "text": "Bơi",
+            "correct": false,
+            "explain": "Đó là пла́ванием."
+          },
+          {
+            "text": "Yoga",
+            "correct": false,
+            "explain": "Đó là йо́гой."
+          },
+          {
+            "text": "Khiêu vũ",
+            "correct": false,
+            "explain": "Đó là та́нцем."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Anh trai tôi đã trở thành bác sĩ.",
+        "answers": [
+          "Мой брат стал врачо́м.",
+          "Мой ста́рший брат стал врачо́м.",
+          "Ста́рший брат стал врачо́м."
+        ],
+        "traps": [
+          {
+            "answer": "Мой брат стал врач.",
+            "explain": "стать + cách 5: врачо́м."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["живопи́сь", "хара́ктер", "балери́на"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "рабо́тать кем: cách 5 — врачо́м.",
+        "sentence": "Ма́ма рабо́тает врач.",
+        "errorIndex": 2,
+        "corrections": ["врачо́м"],
+        "translation": "Mẹ làm bác sĩ.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-03.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Ра́ньше она́ была́ [[0]].",
+        "translation": "Trước đây cô ấy là sinh viên.",
+        "gaps": [
+          {
+            "base": "студе́нтка",
+            "form": "cách 5",
+            "answers": ["студе́нткой"],
+            "traps": [
+              {
+                "answer": "студе́нтка",
+                "explain": "Sau была́ (quá khứ) cần cách 5."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

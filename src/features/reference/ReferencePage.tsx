@@ -1,22 +1,42 @@
+import { useState } from 'preact/hooks';
+import type { Level } from '../../../content/schema';
 import { Blocks } from '../../components/Blocks';
-import { Card, ErrorState, Loading } from '../../components/ui';
-import { loadReference } from '../../lib/data';
+import { Card, ErrorState, Loading, Segmented } from '../../components/ui';
+import { loadReference, referenceLevels } from '../../lib/data';
 import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
 
+const LEAD: Partial<Record<Level, string>> = {
+  a1: 'Đuôi 6 cách, chia động từ, động từ chuyển động, giới từ và cách đi kèm, số đếm.',
+  a2: 'Đuôi tính từ và đại từ theo cách, đại từ nhân xưng, các nhóm danh từ đặc biệt, giới từ và động từ theo cách.',
+};
+
 export default function ReferencePage() {
-  const st = useAsync(() => loadReference('a1'), []);
+  const levels = useAsync(referenceLevels, []);
+  const [picked, setPicked] = useState<Level | null>(null);
+  const list = levels.status === 'ok' ? levels.data : [];
+  const lv: Level | null = picked ?? list[0] ?? null;
+  const st = useAsync(() => (lv ? loadReference(lv) : Promise.reject(new Error('no level'))), [lv]);
   return (
     <section class="stack">
       <div class={p.pageHead}>
         <h1>Bảng tra nhanh</h1>
-        <p class={p.lead}>
-          Đuôi 6 cách, chia động từ, động từ chuyển động, giới từ và cách đi kèm, số đếm.
-        </p>
+        <p class={p.lead}>{(lv && LEAD[lv]) ?? LEAD.a1}</p>
       </div>
-      {st.status === 'loading' && <Loading />}
-      {st.status === 'error' && <ErrorState onRetry={st.reload} />}
-      {st.status === 'ok' && (
+      {list.length > 1 && lv && (
+        <Segmented
+          label="Cấp độ"
+          options={list.map((x) => ({ value: x, label: x.toUpperCase() }))}
+          value={lv}
+          onChange={setPicked}
+          columns={Math.min(list.length, 4)}
+        />
+      )}
+      {(levels.status === 'loading' || (lv && st.status === 'loading')) && <Loading />}
+      {(levels.status === 'error' || (lv && st.status === 'error')) && (
+        <ErrorState onRetry={levels.status === 'error' ? levels.reload : st.reload} />
+      )}
+      {lv && st.status === 'ok' && (
         <>
           <nav aria-label="Mục lục bảng tra">
             <ul class={p.toc}>
@@ -44,7 +64,7 @@ export default function ReferencePage() {
                   {s.title}
                 </h2>
                 <p>{s.intro}</p>
-                <Blocks blocks={s.blocks} bucket="a1" />
+                <Blocks blocks={s.blocks} bucket={lv} />
               </section>
             </Card>
           ))}

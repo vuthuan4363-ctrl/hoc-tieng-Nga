@@ -1,6 +1,39 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #10 đã gộp; PR #11 (kế hoạch A2), #12 (thư viện đọc) chờ gộp; PR «Hoàn thiện trải nghiệm» mở
+## Trạng thái: PR #2 đến #13 đã gộp; PR 3a-2 (A2-01…A2-04) mở
+
+### PR 3a-2 — Cách số ít A2 (nhánh `claude/a2-cases-1797945620`)
+
+Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR): Unit A2-01…A2-04 và bảng tra A2 phần cách. Nhánh tạo từ
+`main` sau khi gộp #11…#13.
+
+- [x] **4 Unit đủ 11 phần**, giọng nữ (kseniya, xenia, baya), `reviewed: false`:
+  - A2-01 «Сно́ва вме́сте» — cách 2 số ít, giới từ + cách 2; phát âm -ого / -его; 22 từ, 25 bài luyện;
+  - A2-02 «Пода́рки» — cách 3 số ít, động từ + cách 3, к / по; trọng âm đổi chỗ рука́ — ру́ку; 23 từ, 25 bài luyện;
+  - A2-03 «С кем ты дру́жишь?» — cách 5 số ít, быть / стать / рабо́тать кем, занима́ться чем; с đọc liền, [з] trước
+    phụ âm hữu thanh; 23 từ, 25 bài luyện;
+  - A2-04 «Где э́то нахо́дится?» — над / под / пе́ред / за / ме́жду + cách 5, cách 6 đầy đủ; ИК-3 trong câu hỏi dài;
+    23 từ, 25 bài luyện.
+  - Mỗi Unit: hội thoại 11–13 câu, 2 điểm ngữ pháp có «So với tiếng Việt», 3 bài nghe, 2 bài viết, bài kiểm tra
+    cuối 10 câu. 4 minh hoạ SVG mới (vali, hộp quà, hai cốc, bản đồ).
+- [x] **Bảng tra nhanh A2** (phần cách): đuôi tính từ, мой / наш / э́тот, đại từ nhân xưng, nhóm danh từ đặc biệt,
+      giới từ và động từ theo cách. Trang Bảng tra có nút chọn cấp A1 / A2.
+- [x] **Ngân hàng xếp lớp B1** (40 câu): validate đòi khi đã có nội dung A2 (DECISIONS mục 40). Thêm
+      `content/lexicon/b1.json` (29 mục) và 11 mục vào `lexicon/a2.json`.
+- [x] `build_lemmas.py`: sửa hai chỗ OpenCorpora khác cách tra của app (сча́стье, so sánh cao nhất như лу́чший).
+- [x] `levels.json`: A2 `unitsPlanned` = 24; trang Lộ trình ghi «Đã có 4/24 Unit; các Unit còn lại đang được bổ sung».
+- [x] e2e **184/184** (375 px và 1280 px): test xếp lớp cập nhật (nội dung tới A2, đọc thêm ngân hàng B1); test mới
+      cho bảng tra A2.
+- [x] Kiểm tra: `validate:content --strict` 0 lỗi 0 cảnh báo; 310 unit test; JS lần tải đầu **83,9 KB** gzip;
+      Lighthouse điện thoại trên `#/unit/a2-04/goals`, `#/unit/a2-01/grammar`, `#/reference`: hiệu năng 92–97, ba mục
+      còn lại 100.
+- [x] Audio: **A0 2,2 MB, A1 19,6 MB (không đổi); A2 0 → 3,3 MB** (383 file: 4 Unit 3,3 MB, mỗi Unit 0,8–0,9 MB,
+      cộng từ bổ sung và ngân hàng xếp lớp A2); B1 0,1 MB (ngân hàng xếp lớp). `.git` 57 MB.
+- [x] Ảnh 375 px và 1280 px: `reports/screens/a2/` (không commit, gửi kèm PR).
+
+**Bước tiếp theo:** PR 3a-3 — A2-05…A2-08 (đại từ, số nhiều), và trò chơi «Chuỗi cách» nếu chủ dự án duyệt.
+
+## PR đã gộp
 
 ### PR «Hoàn thiện trải nghiệm» (nhánh `claude/ux-polish-1797941759`)
 

@@ -146,6 +146,19 @@ dạng**, không chép đề thi thật. Ngưỡng đạt 66% mỗi phần là �
 (sau A1-24), tự soạn, chỉ dùng từ đã học tới Unit ghi ở `after`, mỗi truyện 5 câu hỏi đọc hiểu. Thư viện A2 (7 truyện
 tự soạn, 3 truyện Толсто́й) theo `docs/PLAN-A2.md` mục 5.
 
+**A2 đã soạn** (PR 3a-2, theo `docs/PLAN-A2.md`; đủ 11 phần, `reviewed: false`):
+
+| Unit  | Chủ điểm                               | Ngữ pháp                                                                                           | Từ  | Bài luyện |
+| ----- | -------------------------------------- | -------------------------------------------------------------------------------------------------- | --- | --------- |
+| A2-01 | Сно́ва вме́сте — gặp lại sau kỳ nghỉ     | cách 2 số ít (danh từ, tính từ, đại từ sở hữu); без, для, по́сле, до, о́коло, кро́ме, от; из / с / от | 22  | 25        |
+| A2-02 | Пода́рки — quà tặng, ngày lễ            | cách 3 số ít; дари́ть, звони́ть, помога́ть, сове́товать, обеща́ть, жела́ть; к, по + cách 3               | 23  | 25        |
+| A2-03 | С кем ты дру́жишь? — bạn bè, sở thích   | cách 5 số ít; с + cách 5; быть / стать / рабо́тать кем; занима́ться, увлека́ться, горди́ться чем       | 23  | 25        |
+| A2-04 | Где э́то нахо́дится? — hỏi đường, vị trí | над, под, пе́ред, за, ме́жду + cách 5; cách 6 đầy đủ (-ии, -и, -у́, tính từ, đại từ, о / об / обо)    | 23  | 25        |
+
+Mỗi Unit có bài kiểm tra cuối 10 câu. **Bảng tra nhanh A2** (`content/reference/a2.json`, phần cách): đuôi tính từ,
+мой / наш / э́тот, đại từ nhân xưng, nhóm danh từ đặc biệt, giới từ và động từ theo cách. Bảng số nhiều, cặp thể và
+động từ chuyển động thêm cùng các PR 3a-3…3a-5.
+
 **Khung ngữ pháp A1** (mục 4.2) đã phủ đủ, kể cả мне нра́вится, số thứ tự và ngày tháng. **Từ vựng:** từ điển có 651 mục
 cấp A1 (cộng 131 mục A0 là 782), xấp xỉ mức ~780 của tối thiểu từ vựng ТРКИ Элементарный. Danh sách bổ sung (2026-12-22)
 dựa trên các chủ điểm của tối thiểu Элементарный: 71 từ thêm vào 20 Unit có sẵn, 70 từ trong 3 Unit mới A1-22…A1-24.

@@ -72,6 +72,11 @@ export function levelOfUnit(unitId: string): Level {
   return unitId.split('-')[0] as Level;
 }
 
+/** Cấp có bảng tra nhanh (data/<cấp>/reference.json). */
+export async function referenceLevels(): Promise<Level[]> {
+  return levelsWith(await loadCatalog(), 'reference.json');
+}
+
 /** Cấp có file `name` trong danh mục. */
 function levelsWith(c: Catalog, name: string): Level[] {
   return (Object.keys(c.files) as Level[]).filter((L) => c.files[L]?.includes(`data/${L}/${name}`));
