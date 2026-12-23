@@ -6,13 +6,13 @@ duyệt thêm khi có.
 
 ## Máy kiểm gì, không kiểm gì
 
-| Bước                                                                                   | Công cụ, nguồn                                                    | Đạt khi                                                                      | Kết quả                                    |
-| -------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------ |
-| 1. Trọng âm mọi dạng từ (từ vựng, câu ví dụ, hội thoại, bài tập, giải thích, bảng tra) | OpenRussian + Wiktionary (kaikki.org)                             | dạng từ có trong ít nhất một nguồn với đúng trọng âm đó                      | `content/_generated/stress-verify.json`    |
-| 2. Bảng 6 cách                                                                         | bảng biến cách của hai nguồn                                      | từng ô khớp ô cùng cách, cùng số                                             | như trên (`caseIssues`)                    |
-| 3. Phát âm audio giọng máy                                                             | Whisper `small`, file bị báo thì nghe lại bằng `medium` (offline) | văn bản Whisper chép lại giống văn bản gốc ≥ 90% (bỏ trọng âm, dấu câu, е/ё) | `content/audio/asr.json`                   |
-| 4. Ngữ điệu ИК của câu luyện ngữ điệu                                                  | Praat (parselmouth): chỉnh rồi đo F0                              | đường cao độ đạt mọi điều kiện của mẫu ИК và Whisper vẫn nghe đúng câu       | `content/_generated/intonation.json`       |
-| 5. Bản thu người thật thay giọng máy                                                   | Wikimedia Commons / Lingua Libre                                  | giấy phép CC0 / CC BY / CC BY-SA, đúng trọng âm, Whisper nghe đúng           | `content/audio/human.json` (mục `commons`) |
+| Bước                                                                                   | Công cụ, nguồn                                                    | Đạt khi                                                                                                        | Kết quả                                    |
+| -------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
+| 1. Trọng âm mọi dạng từ (từ vựng, câu ví dụ, hội thoại, bài tập, giải thích, bảng tra) | OpenRussian + Wiktionary (kaikki.org)                             | dạng từ có trong ít nhất một nguồn với đúng trọng âm đó                                                        | `content/_generated/stress-verify.json`    |
+| 2. Bảng 6 cách                                                                         | bảng biến cách của hai nguồn                                      | từng ô khớp ô cùng cách, cùng số                                                                               | như trên (`caseIssues`)                    |
+| 3. Phát âm audio giọng máy                                                             | Whisper `small`, file bị báo thì nghe lại bằng `medium` (offline) | văn bản Whisper chép lại giống văn bản gốc ≥ 90% (bỏ trọng âm, dấu câu, е/ё, nguyên âm giảm, vô thanh cuối từ) | `content/audio/asr.json`                   |
+| 4. Ngữ điệu ИК của câu luyện ngữ điệu                                                  | Praat (parselmouth): chỉnh rồi đo F0                              | đường cao độ đạt mọi điều kiện của mẫu ИК và Whisper vẫn nghe đúng câu                                         | `content/_generated/intonation.json`       |
+| 5. Bản thu người thật thay giọng máy                                                   | Wikimedia Commons / Lingua Libre                                  | giấy phép CC0 / CC BY / CC BY-SA, đúng trọng âm, Whisper nghe đúng                                             | `content/audio/human.json` (mục `commons`) |
 
 Máy **không** kiểm được: độ tự nhiên của bản dịch tiếng Việt, độ đúng của lời giải thích ngữ pháp, sự phù hợp văn
 hoá. Các phần này vẫn dựa vào quy tắc soạn (`docs/CONTENT-GUIDE.md`) và người duyệt khi có.
@@ -47,16 +47,15 @@ ffmpeg, mạng tới `github.com`, `kaikki.org`, `huggingface.co`, `commons.wiki
 npm run verify:fetch          # tải OpenRussian, dữ liệu kaikki (~950 MB), mô hình Whisper vào .cache/
 npm run verify:stress         # đối chiếu trọng âm và bảng cách, viết VERIFY-REPORT.md
 npm run verify:stress:apply   # như trên và tự sửa các dạng «fixed»
-npx tsx scripts/verify/audio-manifest.ts > .cache/verify/audio-manifest.json
-.venv/bin/python scripts/verify/asr_check.py --model small            # ~1 s mỗi file, chạy lại chỉ chép file mới / đã đổi
-.venv/bin/python scripts/verify/asr_check.py --model medium --flagged # nghe lại file small báo lệch
-.venv/bin/python scripts/verify/asr_check.py --summary                # ghi content/audio/asr.json
+npm run verify:asr            # Whisper small cho mọi file (~1 s/file; chạy lại chỉ chép file mới/đã đổi),
+                              # medium cho file bị báo, ghi content/audio/asr.json và phần audio của báo cáo
 npm run verify:intonation     # chỉnh và đo ngữ điệu ИК
-npm run verify:commons        # bản thu Commons (chậm: Wikimedia giới hạn tốc độ; chạy lại tiếp được)
+npm run verify:commons        # bản thu Commons (Wikimedia giới hạn tốc độ; chạy lại tiếp được)
+npm run verify:report         # viết lại phần 3–5 của VERIFY-REPORT.md
 npm run build:content && npm run validate:content
 ```
 
-Sau khi thêm nội dung mới: chạy lại `verify:stress` (bắt buộc), `asr_check` cho audio mới, `verify:intonation` nếu
+Sau khi thêm nội dung mới: chạy lại `verify:stress` (bắt buộc), `verify:asr` cho audio mới, `verify:intonation` nếu
 có câu luyện ngữ điệu mới (trường `pronunciation.drill[].ik`).
 
 ## Ghi chú kỹ thuật

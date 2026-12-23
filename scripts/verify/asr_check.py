@@ -67,17 +67,57 @@ def ref_norm(text: str) -> str:
     """Văn bản gốc như giọng máy thật sự đọc: phần phiên âm «вода́ [вада́]» được đọc thành tiếng và nghe như chính
     từ đứng trước (Whisper viết «вода вода»), nên thay phần trong ngoặc bằng từ đó."""
     text = re.sub(r"([^\s\[\],]+)\s*\[[^\]]*\]", r"\1 \1", text)
+    # Ghi chú trong ngoặc tròn bằng chữ Latin hoặc chữ số («(nam nói)», «(12)») là chú thích cho người học, không có
+    # trong lời đọc.
+    text = re.sub(r"\([^)]*[0-9A-Za-zÀ-ỹ][^)]*\)", " ", text)
     return norm(text)
 
 
+# Nguyên âm không nhấn bị giảm (аканье, иканье): Whisper viết theo âm nghe được (мы́ло → «мыла», больни́це →
+# «больницы»), nên khi so thì gộp các nguyên âm hay bị giảm ở cả hai bên. Whisper không cho biết vị trí trọng âm,
+# nên phép gộp này không làm mất thông tin mà bước kiểm phát âm vốn đo được.
+_FOLD = str.maketrans("оеяыэ", "аииии")
+
+
+def _digits_as_words(ref: str, hyp: str) -> str:
+    """Whisper hay viết số thứ tự bằng chữ số («1 сентября», «10-й»): khi một chữ số nằm đúng chỗ của một từ chỉ
+    số trong văn bản gốc thì thay bằng chính từ đó."""
+    from difflib import SequenceMatcher as SM
+
+    r, h = ref.split(), hyp.split()
+    out = []
+    for op, i1, i2, j1, j2 in SM(None, r, h).get_opcodes():
+        seg = h[j1:j2]
+        # «Два́дцать пе́рвого» → «21»: một hoặc vài chữ số thay cho tối đa 4 từ số.
+        if op == "replace" and i2 - i1 <= 4 and all(re.fullmatch(r"\d+(-?[а-яё]+)?", w) for w in seg):
+            seg = r[i1:i2]
+        out += seg
+    return " ".join(out)
+
+
 def score_of(text: str, heard: str) -> float:
-    return round(similarity(ref_norm(text), norm(heard)), 3)
+    ref = ref_norm(text)
+    raw = re.sub(r"[^\w\s-]", " ", heard.lower())
+    hyp = norm(_digits_as_words(ref, " ".join(raw.split())))
+    return round(similarity(_phon(ref), _phon(hyp)), 3)
+
+
+_DEVOICE = str.maketrans("дбгвзж", "тпкфсш")
+
+
+def _phon(s: str) -> str:
+    """Gộp các khác biệt chính tả không nghe ra được: nguyên âm bị giảm, phụ âm hữu thanh cuối từ bị vô thanh hoá
+    (код và кот đều đọc [kot])."""
+    s = s.translate(_FOLD)
+    return re.sub(r"[дбгвзж](?=\s|$)", lambda m: m.group().translate(_DEVOICE), s)
 
 
 def similarity(a: str, b: str) -> float:
     if not a and not b:
         return 1.0
-    return SequenceMatcher(None, a, b).ratio()
+    # autojunk tắt: với chuỗi > 200 ký tự, SequenceMatcher coi ký tự hay gặp (khoảng trắng, nguyên âm) là rác
+    # và tỉ lệ khớp tụt về gần 0 dù hai câu gần như giống hệt.
+    return SequenceMatcher(None, a, b, autojunk=False).ratio()
 
 
 def word_diff(ref: str, hyp: str) -> list[str]:

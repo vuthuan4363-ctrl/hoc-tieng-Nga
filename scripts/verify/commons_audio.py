@@ -209,6 +209,9 @@ def main(dry: bool, finalize: bool = False) -> None:
                 seen.add(p["files"][rnd])
                 titles.append(p["files"][rnd])
     print(f"{len(targets)} từ đầu mục; có file đúng trọng âm: {len(picks)} ({len(titles)} file); bỏ: {skipped}", flush=True)
+    os.makedirs(CACHE, exist_ok=True)
+    plan = {"heads": len(targets), "words": len(picks), "files": len(titles), "skipped": skipped}
+    json.dump(plan, open(os.path.join(CACHE, "commons-plan.json"), "w"), ensure_ascii=False, indent=1)
     if dry:
         return
 

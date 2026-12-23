@@ -57,9 +57,12 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     - đặc biệt cần **ИК-4** (câu «А …?»): đây là câu duy nhất giọng máy không chỉnh được («А ру́чка?» ở A0-06).
       Sau đó `intonation.py` đo F0 từng câu; câu đạt mẫu được thêm dấu trọng âm và dùng làm mẫu nghe trong phần Phát âm
       (ghi công «Mozilla Common Voice, CC0»; không lưu mã người nói). Chủ dự án có muốn làm bước này không?
-15. **Tải bản thu Wikimedia Commons chậm.** Wikimedia giới hạn tốc độ rất gắt với chương trình không ghi thông tin
-    liên hệ (máy chủ yêu cầu chờ tới 10 phút giữa các lần tải), nên trong phiên này chỉ tải được một phần trong số
-    1 097 file ứng viên cho 930 từ (số liệu ở `docs/VERIFY-REPORT.md`). Trong phiên, agent đã định chuyển sang
+15. **Chưa tải được bản thu nào từ Wikimedia Commons.** Siêu dữ liệu (tác giả, giấy phép) của 200 file đầu đã lấy
+    được qua API của commons.wikimedia.org, nhưng máy chủ tải file upload.wikimedia.org trả lời 429 cho **mọi** lần
+    tải trong khoảng 1,5 giờ, mỗi lần yêu cầu chờ 600–630 giây. Agent đã dừng script để không gửi thêm yêu cầu.
+    Kết quả: **0 / 1 097** file ứng viên (930 từ) được tải, app vẫn dùng giọng máy cho mọi từ (số liệu ở
+    `docs/VERIFY-REPORT.md`). Phần mã đã xong và đã kiểm trên dữ liệu thử: chọn file đúng trọng âm, lọc giấy phép,
+    đo cao độ để ưu tiên giọng nữ, kiểm bằng Whisper, chuyển MP3 32 kbps, ghi tác giả và giấy phép từng file. Trong phiên, agent đã định chuyển sang
     User-Agent mặc định của curl vì thấy loại đó ít bị chặn hơn; bước này bị hệ thống chặn lại vì là lách giới hạn
     tốc độ, nên không được dùng. Script chỉ dùng User-Agent riêng và chờ đúng thời gian máy chủ yêu cầu.
     Hai cách đúng quy định để tải nhanh hơn: (a) chủ dự án chạy `npm run verify:commons` trên máy mình (chạy tiếp

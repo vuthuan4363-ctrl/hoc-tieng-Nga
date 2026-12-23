@@ -14,6 +14,7 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REPORT = os.path.join(ROOT, "docs", "VERIFY-REPORT.md")
 MARK = "<!-- verify:audio -->"
+CACHE = os.path.join(ROOT, ".cache", "verify")
 
 
 def load(rel: str):
@@ -47,7 +48,10 @@ def main() -> None:
         L += [
             "Mỗi file giọng máy được Whisper `small` chép lại; file lệch được nghe lại bằng `medium`, lấy kết quả tốt hơn. "
             f"Đạt khi văn bản chép lại giống văn bản gốc ≥ {round(asr['threshold'] * 100)} % (bỏ trọng âm, dấu câu, "
-            "hoa/thường, е/ё; số viết thành chữ).",
+            "hoa/thường, е/ё; số Whisper viết bằng chữ số được đổi lại thành từ). Những khác biệt chỉ có trên chữ viết, "
+            "không nghe ra được, cũng được bỏ qua: nguyên âm không nhấn bị giảm (мы́ло nghe như «мыла»), phụ âm hữu thanh "
+            "cuối từ (код = кот). Phần phiên âm trong ngoặc vuông («вода́ [вада́]») được giọng máy đọc thành tiếng nên so "
+            "như từ lặp lại; ghi chú tiếng Việt trong ngoặc tròn không được đọc nên bỏ khỏi văn bản gốc.",
             "",
             "| Nhóm | File | Đạt | Tỉ lệ |",
             "| --- | ---: | ---: | ---: |",
@@ -100,8 +104,19 @@ def main() -> None:
             rej["giấy phép không thuộc CC0 / CC BY / CC BY-SA" if "giấy phép" in r else "độ dài ngoài 0,3–4 s" if "độ dài" in r else "tải lỗi"] += 1
     fem = sum(1 for v in commons.values() if v.get("voice") == "female")
     lic = Counter(v["license"] for v in commons.values())
+    plan_path = os.path.join(CACHE, "commons-plan.json")
+    plan = json.load(open(plan_path)) if os.path.exists(plan_path) else {}
+    meta_n = len(json.load(open(os.path.join(CACHE, "commons-meta.json")))) if os.path.exists(os.path.join(CACHE, "commons-meta.json")) else 0
+    cand = (
+        f"Có bản thu trên Wiktionary với đúng trọng âm của nội dung: {plan['words']} từ ({plan['files']} file ứng viên); "
+        f"bỏ qua: {', '.join(f'{k} {v}' for k, v in plan['skipped'].items())} (no_sound = mục từ không có audio, stress = "
+        "audio của dạng khác trọng âm, homograph = từ đồng tự khác trọng âm). "
+        if plan
+        else ""
+    )
     L += [
-        f"Từ đầu mục một từ có audio: {heads}. File ứng viên đã kiểm: {len(checks)}. "
+        f"Từ đầu mục một từ có audio giọng máy: {heads}. {cand}Đã lấy tác giả và giấy phép của {meta_n} file; "
+        f"file đã tải và kiểm: {len(checks)}. "
         f"**Đã thay giọng máy bằng bản thu người thật: {len(commons)} từ** ({fem} giọng nữ, {len(commons) - fem} giọng nam; "
         "ưu tiên giọng nữ khi có).",
         "",
@@ -114,10 +129,11 @@ def main() -> None:
         L += ["| Giấy phép | Số file |", "| --- | ---: |"] + [f"| {k} | {v} |" for k, v in lic.most_common()] + [""]
     if rej:
         L += ["File bị loại: " + "; ".join(f"{k}: {v}" for k, v in rej.most_common()) + ".", ""]
-    remaining = 1097 - len(checks) if checks else None
-    if remaining:
+    remaining = plan.get("files", 0) - len(checks)
+    if remaining > 0:
         L += [
-            f"Còn {remaining} file ứng viên chưa tải được: Wikimedia giới hạn tốc độ tải (xem `docs/QUESTIONS.md` mục 15). "
+            f"Còn {remaining} file ứng viên chưa tải được: máy chủ upload.wikimedia.org trả lời 429 (quá giới hạn tốc độ) "
+            "cho mọi lần tải trong phiên chạy, nên app vẫn dùng giọng máy cho các từ này (xem `docs/QUESTIONS.md` mục 15). "
             "Chạy tiếp bằng `npm run verify:commons`.",
             "",
         ]
