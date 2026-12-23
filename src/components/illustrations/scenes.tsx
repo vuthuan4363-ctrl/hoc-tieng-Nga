@@ -1145,12 +1145,23 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
   chores: (id) => (
     <>
       <Sky id={id} />
-      <g transform="translate(0 -44)">
+      <g transform="translate(0 -24)">
         <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
         <rect x="40" y="170" width="120" height="92" rx="14" fill="#93A2FF" />
-        <circle cx="100" cy="216" r="30" fill="#E9EDFF" />
-        <circle cx="100" cy="216" r="18" fill="#5670F5" />
-        <rect x="54" y="182" width="24" height="8" rx="4" fill={`url(#${id}-gold)`} />
+        <circle cx="100" cy="224" r="27" fill="#E9EDFF" />
+        <circle cx="100" cy="224" r="17" fill="#5670F5" />
+        <path
+          d="M88 228 q12 8 24 0"
+          stroke="#E9EDFF"
+          stroke-width="4"
+          fill="none"
+          stroke-linecap="round"
+        />
+        <rect x="40" y="170" width="120" height="22" rx="10" fill="#5670F5" />
+        <rect x="54" y="177" width="30" height="8" rx="4" fill={`url(#${id}-gold)`} />
+        <circle cx="136" cy="181" r="5" fill="#E9EDFF" />
+        <rect x="48" y="254" width="12" height="8" fill="#22308F" />
+        <rect x="140" y="254" width="12" height="8" fill="#22308F" />
         <path d="M190 246 q10 -46 70 -46 h40 q16 0 16 16 v30z" fill={`url(#${id}-red)`} />
         <path
           d="M222 200 q0 -22 30 -22 h34"
@@ -1184,9 +1195,9 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
   summer: (id) => (
     <>
       <Sky id={id} />
-      <g transform="translate(0 -44)">
+      <g transform="translate(0 -24)">
         <circle cx="320" cy="76" r="34" fill={`url(#${id}-gold)`} />
-        <path d="M0 210 q50 -18 100 0 t100 0 t100 0 t100 0 V370 H0z" fill="#5670F5" />
+        <path d="M0 210 q50 -18 100 0 t100 0 t100 0 t100 0 V370 H0z" fill="#22308F" />
         <path d="M0 262 H400 V370 H0z" fill="#FFE59A" />
         <rect x="70" y="188" width="92" height="74" rx="12" fill={`url(#${id}-red)`} />
         <path
@@ -1206,7 +1217,7 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
   recipe: (id) => (
     <>
       <Sky id={id} />
-      <g transform="translate(0 -44)">
+      <g transform="translate(0 -24)">
         <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
         <path d="M96 170 h168 v62 a30 30 0 0 1 -30 30 h-108 a30 30 0 0 1 -30 -30z" fill="#22308F" />
         <rect x="80" y="160" width="200" height="16" rx="8" fill="#5670F5" />
@@ -1233,7 +1244,7 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
   skills: (id) => (
     <>
       <Sky id={id} />
-      <g transform="translate(0 -44)">
+      <g transform="translate(0 -24)">
         <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
         <path d="M60 252 q60 -24 120 0 v-90 q-60 -24 -120 0z" fill="#FFFFFF" />
         <path d="M180 252 q60 -24 120 0 v-90 q-60 -24 -120 0z" fill="#E9EDFF" />

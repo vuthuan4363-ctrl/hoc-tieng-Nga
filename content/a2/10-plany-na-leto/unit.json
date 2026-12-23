@@ -1,0 +1,2062 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-10",
+  "level": "a2",
+  "order": 10,
+  "titleRu": "Пла́ны на ле́то",
+  "titleVi": "Kế hoạch mùa hè · Thì tương lai, cặp thể động từ",
+  "minutes": 60,
+  "art": "summer",
+  "topics": ["du lịch", "kế hoạch", "kỳ thi"],
+  "goals": [
+    "Kể kế hoạch cho mùa hè, kỳ nghỉ, kỳ thi.",
+    "Nói về tương lai bằng hai cách: бу́ду + НСВ và động từ СВ.",
+    "Chọn đúng thể ở tương lai và tránh lỗi «бу́ду + СВ».",
+    "Nhận ra bốn cách tạo cặp thể và thuộc các cặp khác gốc: говори́ть — сказа́ть, брать — взять.",
+    "Phân biệt сдава́ть (đi thi) và сдать (thi đỗ); đọc đúng куплю́ — ку́пишь."
+  ],
+  "vocab": [
+    {
+      "id": "plan",
+      "ru": "план",
+      "ipa": "plan",
+      "vi": ["kế hoạch"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пла́на",
+        "nomPl": "пла́ны"
+      },
+      "note": "пла́ны на ле́то = kế hoạch cho mùa hè (на + cách 4).",
+      "examples": [
+        {
+          "ru": "Каки́е у тебя́ пла́ны на ле́то?",
+          "vi": "Mùa hè này bạn có kế hoạch gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["план", "пла́на", "пла́ну", "план", "пла́ном", "пла́не"],
+        "pl": ["пла́ны", "пла́нов", "пла́нам", "пла́ны", "пла́нами", "пла́нах"]
+      }
+    },
+    {
+      "id": "skazat",
+      "ru": "сказа́ть",
+      "ipa": "skɐˈzatʲ",
+      "vi": ["nói (một câu, một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "govorit",
+      "forms": {
+        "pres1sg": "скажу́",
+        "pres2sg": "ска́жешь",
+        "pres3pl": "ска́жут",
+        "pastM": "сказа́л",
+        "pastF": "сказа́ла",
+        "pastPl": "сказа́ли"
+      },
+      "note": "Cặp thể khác gốc: говори́ть (НСВ) — сказа́ть (СВ). з đổi thành ж: скажу́, ска́жешь.",
+      "examples": [
+        {
+          "ru": "Я скажу́ тебе́ за́втра.",
+          "vi": "Mai mình sẽ nói với bạn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vzjat",
+      "ru": "взять",
+      "ipa": "vzʲætʲ",
+      "vi": ["lấy, cầm, mang theo"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "brat-take",
+      "forms": {
+        "pres1sg": "возьму́",
+        "pres2sg": "возьмёшь",
+        "pres3pl": "возьму́т",
+        "pastM": "взял",
+        "pastF": "взяла́",
+        "pastPl": "взя́ли"
+      },
+      "note": "Cặp thể khác gốc: брать (НСВ) — взять (СВ). Tương lai: возьму́, возьмёшь.",
+      "examples": [
+        {
+          "ru": "Я возьму́ с собо́й рюкза́к.",
+          "vi": "Tôi sẽ mang theo ba lô."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vstat",
+      "ru": "встать",
+      "ipa": "fstatʲ",
+      "vi": ["thức dậy, đứng dậy"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vstavat",
+      "forms": {
+        "pres1sg": "вста́ну",
+        "pres2sg": "вста́нешь",
+        "pres3pl": "вста́нут",
+        "pastM": "встал",
+        "pastF": "вста́ла",
+        "pastPl": "вста́ли"
+      },
+      "note": "Cặp thể: встава́ть (НСВ) — встать (СВ): bỏ -ва-.",
+      "viNote": "в trước т đọc [f]: [fstatʲ].",
+      "examples": [
+        {
+          "ru": "За́втра я вста́ну в шесть.",
+          "vi": "Mai tôi sẽ dậy lúc sáu giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokazyvat",
+      "ru": "пока́зывать",
+      "ipa": "pɐˈkazɨvətʲ",
+      "vi": ["chỉ, cho xem"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "pokazat",
+      "forms": {
+        "pres1sg": "пока́зываю",
+        "pres2sg": "пока́зываешь",
+        "pres3pl": "пока́зывают",
+        "pastM": "пока́зывал",
+        "pastF": "пока́зывала",
+        "pastPl": "пока́зывали"
+      },
+      "note": "Cặp thể: пока́зывать (НСВ) — показа́ть (СВ): НСВ có thêm hậu tố -ыва-.",
+      "examples": [
+        {
+          "ru": "Ба́бушка всегда́ пока́зывает нам ста́рые фо́то.",
+          "vi": "Bà lúc nào cũng cho chúng tôi xem ảnh cũ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sdat",
+      "ru": "сдать",
+      "ipa": "zdatʲ",
+      "vi": ["thi đỗ, thi qua"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "sdavat",
+      "forms": {
+        "pres1sg": "сдам",
+        "pres2sg": "сдашь",
+        "pres3pl": "сдаду́т",
+        "pastM": "сдал",
+        "pastF": "сдала́",
+        "pastPl": "сда́ли"
+      },
+      "note": "сдава́ть экза́мен = đi thi (chưa biết kết quả); сдать экза́мен = thi đỗ. Chia như дать: сдам, сдашь, сдаст, сдади́м, сдади́те, сдаду́т.",
+      "viNote": "Người Việt hay nói «Я сдава́ла экза́мен» khi muốn khoe đã đỗ. Câu đó chỉ có nghĩa «tôi đã đi thi».",
+      "examples": [
+        {
+          "ru": "Я сдала́ все экза́мены!",
+          "vi": "Tôi đã thi đỗ hết các môn!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rasskazat",
+      "ru": "рассказа́ть",
+      "ipa": "rəskɐˈzatʲ",
+      "vi": ["kể (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "rasskazyvat",
+      "forms": {
+        "pres1sg": "расскажу́",
+        "pres2sg": "расска́жешь",
+        "pres3pl": "расска́жут",
+        "pastM": "рассказа́л",
+        "pastF": "рассказа́ла",
+        "pastPl": "рассказа́ли"
+      },
+      "note": "Cặp thể: расска́зывать (НСВ) — рассказа́ть (СВ).",
+      "examples": [
+        {
+          "ru": "Ты расска́жешь мне о Вьетна́ме?",
+          "vi": "Bạn sẽ kể cho mình nghe về Việt Nam chứ?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pomoch",
+      "ru": "помо́чь",
+      "ipa": "pɐˈmot͡ɕ",
+      "vi": ["giúp (được)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "pomogat",
+      "forms": {
+        "pres1sg": "помогу́",
+        "pres2sg": "помо́жешь",
+        "pres3pl": "помо́гут",
+        "pastM": "помо́г",
+        "pastF": "помогла́",
+        "pastPl": "помогли́"
+      },
+      "note": "Cặp thể: помога́ть — помо́чь (кому́: cách 3). г đổi thành ж: помогу́, помо́жешь.",
+      "examples": [
+        {
+          "ru": "Я помогу́ тебе́ подгото́виться к экза́мену.",
+          "vi": "Mình sẽ giúp bạn ôn thi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poehat",
+      "ru": "пое́хать",
+      "ipa": "pɐˈjexətʲ",
+      "vi": ["đi (bằng xe, khởi hành)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пое́ду",
+        "pres2sg": "пое́дешь",
+        "pres3pl": "пое́дут",
+        "pastM": "пое́хал",
+        "pastF": "пое́хала",
+        "pastPl": "пое́хали"
+      },
+      "note": "пое́хать nói về chuyến đi bắt đầu, rất hay dùng khi kể kế hoạch: Ле́том я пое́ду на мо́ре. Động từ chuyển động có tiền tố sẽ học ở B1.",
+      "examples": [
+        {
+          "ru": "В ию́ле я пое́ду домо́й.",
+          "vi": "Tháng Bảy tôi sẽ về nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sfotografirovat",
+      "ru": "сфотографи́ровать",
+      "ipa": "sfətəɡrɐˈfʲirəvətʲ",
+      "vi": ["chụp ảnh (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "fotografirovat",
+      "forms": {
+        "pres1sg": "сфотографи́рую",
+        "pres2sg": "сфотографи́руешь",
+        "pres3pl": "сфотографи́руют",
+        "pastM": "сфотографи́ровал",
+        "pastF": "сфотографи́ровала",
+        "pastPl": "сфотографи́ровали"
+      },
+      "note": "Cặp thể: фотографи́ровать — сфотографи́ровать: thêm tiền tố с-.",
+      "examples": [
+        {
+          "ru": "Я сфотографи́рую о́зеро.",
+          "vi": "Tôi sẽ chụp ảnh cái hồ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zabyvat",
+      "ru": "забыва́ть",
+      "ipa": "zəbɨˈvatʲ",
+      "vi": ["quên (hay quên)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "zabyt",
+      "forms": {
+        "pres1sg": "забыва́ю",
+        "pres2sg": "забыва́ешь",
+        "pres3pl": "забыва́ют",
+        "pastM": "забыва́л",
+        "pastF": "забыва́ла",
+        "pastPl": "забыва́ли"
+      },
+      "note": "Cặp thể: забыва́ть — забы́ть: НСВ có thêm -ва-. Не забу́дь! = Đừng quên nhé!",
+      "examples": [
+        {
+          "ru": "Я всегда́ забыва́ю па́спорт.",
+          "vi": "Tôi lúc nào cũng quên hộ chiếu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otpravlyat",
+      "ru": "отправля́ть",
+      "ipa": "ətprɐˈvlʲætʲ",
+      "vi": ["gửi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "otpravit",
+      "forms": {
+        "pres1sg": "отправля́ю",
+        "pres2sg": "отправля́ешь",
+        "pres3pl": "отправля́ют",
+        "pastM": "отправля́л",
+        "pastF": "отправля́ла",
+        "pastPl": "отправля́ли"
+      },
+      "note": "Cặp thể: отправля́ть — отпра́вить: đổi hậu tố -я- → -и-.",
+      "examples": [
+        {
+          "ru": "Я ча́сто отправля́ю ма́ме фо́то.",
+          "vi": "Tôi hay gửi ảnh cho mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zarabatyvat",
+      "ru": "зараба́тывать",
+      "ipa": "zərɐˈbatɨvətʲ",
+      "vi": ["kiếm (tiền)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "zarabotat",
+      "forms": {
+        "pres1sg": "зараба́тываю",
+        "pres2sg": "зараба́тываешь",
+        "pres3pl": "зараба́тывают",
+        "pastM": "зараба́тывал",
+        "pastF": "зараба́тывала",
+        "pastPl": "зараба́тывали"
+      },
+      "examples": [
+        {
+          "ru": "Ле́том студе́нты ча́сто зараба́тывают в кафе́.",
+          "vi": "Mùa hè sinh viên hay đi làm thêm ở quán cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zarabotat",
+      "ru": "зарабо́тать",
+      "ipa": "zərɐˈbotətʲ",
+      "vi": ["kiếm được (tiền)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "zarabatyvat",
+      "forms": {
+        "pres1sg": "зарабо́таю",
+        "pres2sg": "зарабо́таешь",
+        "pres3pl": "зарабо́тают",
+        "pastM": "зарабо́тал",
+        "pastF": "зарабо́тала",
+        "pastPl": "зарабо́тали"
+      },
+      "note": "Cặp thể: зараба́тывать — зарабо́тать: НСВ có -ыва- và а thay cho о.",
+      "examples": [
+        {
+          "ru": "Я хочу́ зарабо́тать де́ньги на пое́здку.",
+          "vi": "Tôi muốn kiếm đủ tiền cho chuyến đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gotovitsya",
+      "ru": "гото́виться",
+      "ipa": "ɡɐˈtovʲɪt͡sə",
+      "vi": ["chuẩn bị, ôn (thi)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "podgotovitsya",
+      "forms": {
+        "pres1sg": "гото́влюсь",
+        "pres2sg": "гото́вишься",
+        "pres3pl": "гото́вятся",
+        "pastM": "гото́вился",
+        "pastF": "гото́вилась",
+        "pastPl": "гото́вились"
+      },
+      "note": "гото́виться к чему́ (cách 3): гото́виться к экза́мену.",
+      "viNote": "-ться, -тся đọc như [t͡sə].",
+      "examples": [
+        {
+          "ru": "Весь май я бу́ду гото́виться к экза́менам.",
+          "vi": "Cả tháng Năm tôi sẽ ôn thi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podgotovitsya",
+      "ru": "подгото́виться",
+      "ipa": "pədɡɐˈtovʲɪt͡sə",
+      "vi": ["chuẩn bị xong, ôn xong"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "gotovitsya",
+      "forms": {
+        "pres1sg": "подгото́влюсь",
+        "pres2sg": "подгото́вишься",
+        "pres3pl": "подгото́вятся",
+        "pastM": "подгото́вился",
+        "pastF": "подгото́вилась",
+        "pastPl": "подгото́вились"
+      },
+      "examples": [
+        {
+          "ru": "Я хорошо́ подгото́вилась к экза́мену.",
+          "vi": "Tôi đã ôn thi kỹ rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyspatsya",
+      "ru": "вы́спаться",
+      "ipa": "ˈvɨspət͡sə",
+      "vi": ["ngủ đẫy giấc, ngủ bù"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "вы́сплюсь",
+        "pres2sg": "вы́спишься",
+        "pres3pl": "вы́спятся",
+        "pastM": "вы́спался",
+        "pastF": "вы́спалась",
+        "pastPl": "вы́спались"
+      },
+      "note": "Tiền tố вы́- luôn mang trọng âm: вы́сплюсь, вы́спалась.",
+      "examples": [
+        {
+          "ru": "Ле́том я наконе́ц вы́сплюсь!",
+          "vi": "Mùa hè cuối cùng tôi cũng sẽ được ngủ bù!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zagorat",
+      "ru": "загора́ть",
+      "ipa": "zəɡɐˈratʲ",
+      "vi": ["tắm nắng"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "загора́ю",
+        "pres2sg": "загора́ешь",
+        "pres3pl": "загора́ют",
+        "pastM": "загора́л",
+        "pastF": "загора́ла",
+        "pastPl": "загора́ли"
+      },
+      "examples": [
+        {
+          "ru": "Мы бу́дем загора́ть на пля́же.",
+          "vi": "Chúng tôi sẽ tắm nắng trên bãi biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dogovoritsya",
+      "ru": "договори́ться",
+      "ipa": "dəɡəvɐˈrʲit͡sə",
+      "vi": ["thoả thuận, hẹn với nhau"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "договорю́сь",
+        "pres2sg": "договори́шься",
+        "pres3pl": "договоря́тся",
+        "pastM": "договори́лся",
+        "pastF": "договори́лась",
+        "pastPl": "договори́лись"
+      },
+      "note": "Договори́лись! = Thống nhất thế nhé! / Chốt nhé!",
+      "examples": [
+        {
+          "ru": "Мы договори́лись встре́титься в а́вгусте.",
+          "vi": "Chúng tôi hẹn gặp nhau vào tháng Tám."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyazatelno",
+      "ru": "обяза́тельно",
+      "ipa": "ɐbʲɪˈzatʲɪlʲnə",
+      "vi": ["nhất định, chắc chắn"],
+      "pos": "adv",
+      "note": "Hay đi với СВ ở tương lai khi hứa: Я обяза́тельно позвоню́.",
+      "examples": [
+        {
+          "ru": "Ты обяза́тельно сдашь!",
+          "vi": "Bạn nhất định sẽ thi đỗ!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poezdka",
+      "ru": "пое́здка",
+      "ipa": "pɐˈjestkə",
+      "vi": ["chuyến đi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пое́здки",
+        "nomPl": "пое́здки"
+      },
+      "viNote": "з đứng trước к đọc thành [s], д gần như không nghe: [pɐˈjestkə].",
+      "examples": [
+        {
+          "ru": "Э́то была́ о́чень хоро́шая пое́здка.",
+          "vi": "Đó là một chuyến đi rất tuyệt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["пое́здка", "пое́здки", "пое́здке", "пое́здку", "пое́здкой", "пое́здке"],
+        "pl": ["пое́здки", "пое́здок", "пое́здкам", "пое́здки", "пое́здками", "пое́здках"]
+      }
+    },
+    {
+      "id": "palatka",
+      "ru": "пала́тка",
+      "ipa": "pɐˈlatkə",
+      "vi": ["cái lều"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пала́тки",
+        "nomPl": "пала́тки"
+      },
+      "examples": [
+        {
+          "ru": "Мы бу́дем жить в пала́тке.",
+          "vi": "Chúng tôi sẽ ở trong lều."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["пала́тка", "пала́тки", "пала́тке", "пала́тку", "пала́ткой", "пала́тке"],
+        "pl": ["пала́тки", "пала́ток", "пала́ткам", "пала́тки", "пала́тками", "пала́тках"]
+      }
+    },
+    {
+      "id": "ryukzak",
+      "ru": "рюкза́к",
+      "ipa": "rʲʊɡˈzak",
+      "vi": ["ba lô"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "рюкзака́",
+        "nomPl": "рюкзаки́"
+      },
+      "viNote": "к đứng trước з đọc thành [ɡ]: [rʲʊɡˈzak].",
+      "examples": [
+        {
+          "ru": "У меня́ большо́й рюкза́к.",
+          "vi": "Tôi có một cái ba lô to."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["рюкза́к", "рюкзака́", "рюкзаку́", "рюкза́к", "рюкзако́м", "рюкзаке́"],
+        "pl": ["рюкзаки́", "рюкзако́в", "рюкзака́м", "рюкзаки́", "рюкзака́ми", "рюкзака́х"]
+      }
+    }
+  ],
+  "dialogue": {
+    "title": "Kế hoạch mùa hè",
+    "situation": "Cuối tháng Năm. Katya và Lan nói chuyện về mùa hè sắp tới.",
+    "speakers": [
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn người Nga",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "katya",
+        "ru": "Лан, каки́е у тебя́ пла́ны на ле́то?",
+        "vi": "Lan ơi, mùa hè này bạn định làm gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Снача́ла экза́мены. Весь ию́нь я бу́ду сдава́ть экза́мены. Их пять!",
+        "vi": "Trước tiên là thi. Cả tháng Sáu mình sẽ đi thi. Năm môn liền!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Ничего́, ты обяза́тельно всё сдашь. А пото́м?",
+        "vi": "Không sao, bạn nhất định sẽ đỗ hết. Rồi sau đó?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Пото́м я пое́ду домо́й, во Вьетна́м. Я уже́ купи́ла биле́т!",
+        "vi": "Sau đó mình về nhà, về Việt Nam. Mình mua vé rồi!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Здо́рово! Что ты бу́дешь де́лать до́ма?",
+        "vi": "Tuyệt quá! Ở nhà bạn sẽ làm gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Бу́ду отдыха́ть, гуля́ть с друзья́ми, загора́ть на пля́же. И наконе́ц вы́сплюсь!",
+        "vi": "Mình sẽ nghỉ ngơi, đi chơi với bạn bè, tắm nắng ngoài biển. Và cuối cùng cũng được ngủ bù!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "А ты что бу́дешь де́лать?",
+        "vi": "Còn bạn sẽ làm gì?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "В ию́ле я бу́ду рабо́тать в кафе́. Я хочу́ зарабо́тать де́ньги на пое́здку.",
+        "vi": "Tháng Bảy mình sẽ làm ở quán cà phê. Mình muốn kiếm đủ tiền cho một chuyến đi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "На каку́ю пое́здку?",
+        "vi": "Chuyến đi nào thế?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "В а́вгусте мы с сестро́й пое́дем на Байка́л. Бу́дем жить в пала́тке и мно́го гуля́ть.",
+        "vi": "Tháng Tám mình với chị gái sẽ đi hồ Baikal. Bọn mình sẽ ở lều và đi bộ thật nhiều."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Как интере́сно! Ты пока́жешь мне фо́то?",
+        "vi": "Thú vị quá! Bạn sẽ cho mình xem ảnh chứ?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Коне́чно! Я сфотографи́рую всё о́зеро. А ты расска́жешь мне о Вьетна́ме.",
+        "vi": "Tất nhiên! Mình sẽ chụp cả cái hồ. Còn bạn sẽ kể cho mình nghe về Việt Nam."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Договори́лись! Я бу́ду отправля́ть тебе́ фо́то ка́ждый день.",
+        "vi": "Chốt nhé! Ngày nào mình cũng sẽ gửi ảnh cho bạn."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Thì tương lai: бу́ду + НСВ hay động từ СВ",
+      "id": "a2-10.g.future-aspect",
+      "summary": "Tiếng Nga có hai cách nói về tương lai. Với НСВ: бу́ду, бу́дешь… + nguyên thể (бу́ду чита́ть). Với СВ: chia động từ СВ theo đuôi của thì hiện tại, và nó tự mang nghĩa tương lai (прочита́ю). Cách chọn giống ở quá khứ: quá trình, lặp lại → НСВ; kết quả, một lần → СВ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "быть ở tương lai + nguyên thể НСВ",
+          "head": ["Ngôi", "бу́ду…", "Ví dụ"],
+          "rows": [
+            ["я", "бу́ду", "Я бу́ду отдыха́ть."],
+            ["ты", "бу́дешь", "Что ты бу́дешь де́лать?"],
+            ["он, она́", "бу́дет", "Она́ бу́дет рабо́тать."],
+            ["мы", "бу́дем", "Мы бу́дем загора́ть."],
+            ["вы", "бу́дете", "Вы бу́дете гото́виться?"],
+            ["они́", "бу́дут", "Они́ бу́дут жить в пала́тке."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Một cặp thể, ba thì",
+          "head": ["", "Quá khứ", "Hiện tại", "Tương lai"],
+          "rows": [
+            ["НСВ", "чита́ла", "чита́ю", "бу́ду чита́ть"],
+            ["СВ", "прочита́ла", "— (không có)", "прочита́ю"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Động từ СВ không có thì hiện tại",
+          "text": "прочита́ю, сде́лаю, куплю́ trông giống hiện tại nhưng luôn là tương lai: «tôi sẽ đọc xong, sẽ làm xong, sẽ mua». Muốn nói việc đang làm bây giờ thì chỉ dùng được НСВ: Я чита́ю."
+        },
+        {
+          "kind": "table",
+          "caption": "Chọn thể ở tương lai",
+          "head": ["Ý người nói", "Thể", "Ví dụ", "Nghĩa"],
+          "rows": [
+            [
+              "làm bao lâu, cả quá trình",
+              "НСВ",
+              "Весь ию́нь я бу́ду сдава́ть экза́мены.",
+              "Cả tháng Sáu tôi sẽ đi thi."
+            ],
+            [
+              "lặp lại",
+              "НСВ",
+              "Я бу́ду отправля́ть тебе́ фо́то ка́ждый день.",
+              "Ngày nào tôi cũng sẽ gửi ảnh cho bạn."
+            ],
+            [
+              "chỉ nói sẽ làm việc gì",
+              "НСВ",
+              "Ве́чером я бу́ду гото́вить у́жин.",
+              "Tối nay tôi sẽ nấu cơm."
+            ],
+            [
+              "kết quả, xong, được",
+              "СВ",
+              "Ты обяза́тельно всё сдашь.",
+              "Bạn nhất định sẽ thi đỗ hết."
+            ],
+            ["một lần, lời hứa", "СВ", "Я позвоню́ тебе́ за́втра.", "Mai mình sẽ gọi cho bạn."],
+            [
+              "chuỗi việc nối tiếp",
+              "СВ + СВ",
+              "Я сдам экза́мены и пое́ду домо́й.",
+              "Thi xong mình sẽ về nhà."
+            ]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Ba lỗi hay gặp",
+          "steps": [
+            "✗ Я бу́ду сде́лать → ✓ Я сде́лаю",
+            "✗ Я бу́ду сде́лаю → ✓ Я сде́лаю",
+            "✗ Сейча́с я прочита́ю (định nói «đang đọc») → ✓ Сейча́с я чита́ю"
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "бу́ду chỉ đi với НСВ",
+          "text": "бу́ду + nguyên thể СВ là sai: không nói «бу́ду сде́лать», «бу́ду купи́ть». Động từ СВ đã tự mang nghĩa tương lai."
+        }
+      ],
+      "compareVi": [
+        "«Sẽ» trong tiếng Việt chỉ báo tương lai, không chọn thể. «Mai tôi sẽ đọc sách» có thể là За́втра я бу́ду чита́ть (sẽ dành thời gian đọc) hoặc За́втра я прочита́ю кни́гу (sẽ đọc xong cuốn sách). Hãy hỏi: mình hứa kết quả hay chỉ nói về hoạt động?",
+        "«Sẽ… xong», «sẽ… được», «sẽ… đỗ» → СВ: сде́лаю, куплю́, сдам. «Sẽ… cả tháng», «sẽ… mỗi ngày» → НСВ: бу́ду сдава́ть, бу́ду отправля́ть.",
+        "Tiếng Việt hay bỏ «sẽ» khi đã có từ chỉ thời gian: «Mai tôi đi Hà Nội». Tiếng Nga thì động từ phải ở tương lai: За́втра я пое́ду в Москву́. Câu «За́втра я е́ду в Москву́» chỉ dùng khi đó là lịch đã chốt chắc chắn, giống «mai tôi đi Mát-xcơ-va (vé đã mua rồi)».",
+        "Lời hứa, lời hẹn trong đời sống («Mình sẽ gọi nhé», «Mình sẽ giúp») thường dùng СВ: Я позвоню́! Я помогу́! Câu «Я бу́ду звони́ть» lại nghe như «tôi sẽ gọi (nhiều lần, thường xuyên)»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Cặp thể được tạo thế nào; сдава́ть hay сдать",
+      "id": "a2-10.g.aspect-pairs",
+      "summary": "Ở A2-09 bạn đã gặp cặp thể tạo bằng tiền tố (де́лать — сде́лать). Nhiều cặp khác tạo bằng hậu tố: động từ НСВ dài hơn, có thêm -ыва-, -ива-, -ва- hoặc đổi -и- thành -а-, -я-. Một vài cặp rất hay gặp có hai gốc khác nhau, phải học thuộc.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bốn cách tạo cặp thể",
+          "head": ["Cách", "НСВ", "СВ"],
+          "rows": [
+            [
+              "thêm tiền tố (A2-09)",
+              "де́лать, фотографи́ровать, гото́виться",
+              "сде́лать, сфотографи́ровать, подгото́виться"
+            ],
+            [
+              "НСВ thêm -ыва-, -ива-",
+              "пока́зывать, расска́зывать, зараба́тывать",
+              "показа́ть, рассказа́ть, зарабо́тать"
+            ],
+            ["НСВ thêm -ва-", "дава́ть, встава́ть, сдава́ть, забыва́ть", "дать, встать, сдать, забы́ть"],
+            [
+              "-а-, -я- (НСВ) và -и- (СВ)",
+              "реша́ть, получа́ть, отправля́ть, приглаша́ть",
+              "реши́ть, получи́ть, отпра́вить, пригласи́ть"
+            ],
+            [
+              "khác gốc, phải thuộc",
+              "говори́ть, брать, покупа́ть, помога́ть",
+              "сказа́ть, взять, купи́ть, помо́чь"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Mẹo nhận ra thể",
+          "text": "Thường thì động từ dài hơn trong cặp (có -ыва-, -ива-, -ва-) là НСВ. Gặp động từ mới, hãy tra cặp của nó trong thẻ từ hoặc Bảng tra nhanh: thẻ từ ghi rõ НСВ hay СВ và cặp đi kèm."
+        },
+        {
+          "kind": "table",
+          "caption": "Thử và thành công",
+          "head": ["НСВ: cố làm, đang làm", "СВ: làm được, có kết quả"],
+          "rows": [
+            ["сдава́ть экза́мен: đi thi", "сдать экза́мен: thi đỗ"],
+            ["реша́ть зада́чу: giải bài", "реши́ть зада́чу: giải được"],
+            ["гото́виться к экза́мену: ôn thi", "подгото́виться: ôn xong, sẵn sàng"],
+            ["зараба́тывать: đi làm kiếm tiền", "зарабо́тать: kiếm được (đủ)"]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я сдава́ла экза́мен два часа́.",
+              "vi": "Tôi thi mất hai tiếng."
+            },
+            {
+              "ru": "Я сдала́ экза́мен!",
+              "vi": "Tôi thi đỗ rồi!"
+            },
+            {
+              "ru": "Я сдава́ла, но не сдала́.",
+              "vi": "Tôi đi thi nhưng trượt."
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "пое́хать",
+          "text": "пое́хать không phải cặp thể của е́хать theo đúng nghĩa: nó nghĩa là «lên đường, khởi hành đi». Khi kể kế hoạch đi đâu, người Nga hay dùng пое́ду: Ле́том я пое́ду на мо́ре."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt phân biệt «thử» và «được» bằng từ thêm vào: thi / thi đỗ, giải / giải được, tìm / tìm thấy, kiếm tiền / kiếm được tiền. Tiếng Nga làm việc này bằng cặp thể: сдава́ть / сдать, реша́ть / реши́ть.",
+        "Lỗi rất hay gặp của người Việt: nói «Я сдава́л экза́мен» để báo tin vui đã đỗ. Người Nga sẽ hỏi lại: «И как? Сдал?» (Thế kết quả sao? Đỗ không?). Muốn báo đỗ, nói Я сдал / сдала́!",
+        "«Thi trượt» = не сдать: Я не сдала́ экза́мен. Không cần một động từ riêng như tiếng Việt."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm di động ở tương lai: куплю́ — ку́пишь",
+    "id": "a2-10.pr.mobile-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Với một số động từ hay gặp, trọng âm nằm ở đuôi khi chia ngôi «я», rồi lùi về gốc ở mọi ngôi còn lại. Nguyên thể thì vẫn nhấn ở đuôi."
+      },
+      {
+        "kind": "table",
+        "caption": "Trọng âm lùi lại sau ngôi «я»",
+        "head": ["Nguyên thể", "я", "ты", "они́"],
+        "rows": [
+          ["купи́ть", "куплю́", "ку́пишь", "ку́пят"],
+          ["сказа́ть", "скажу́", "ска́жешь", "ска́жут"],
+          ["показа́ть", "покажу́", "пока́жешь", "пока́жут"],
+          ["помо́чь", "помогу́", "помо́жешь", "помо́гут"],
+          ["получи́ть", "получу́", "полу́чишь", "полу́чат"],
+          ["посмотре́ть", "посмотрю́", "посмо́тришь", "посмо́трят"]
+        ]
+      },
+      {
+        "kind": "table",
+        "caption": "So sánh: trọng âm không đổi",
+        "head": ["Nguyên thể", "я", "ты", "они́"],
+        "rows": [
+          ["позвони́ть", "позвоню́", "позвони́шь", "позвоня́т"],
+          ["реши́ть", "решу́", "реши́шь", "реша́т"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt mỗi tiếng giữ nguyên thanh, nên người Việt hay giữ trọng âm của nguyên thể cho mọi ngôi: «купи́шь». Hãy học mỗi động từ kèm ba dạng nguyên thể, я, ты: купи́ть, куплю́, ку́пишь. Thẻ từ trong app luôn ghi đủ ba dạng này."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Что ты ку́пишь?",
+        "vi": "Bạn sẽ mua gì?"
+      },
+      {
+        "ru": "Ты пока́жешь мне фо́то?",
+        "vi": "Bạn sẽ cho mình xem ảnh chứ?"
+      },
+      {
+        "ru": "Что ты ска́жешь ма́ме?",
+        "vi": "Bạn sẽ nói gì với mẹ?"
+      },
+      {
+        "ru": "Ты мне помо́жешь?",
+        "vi": "Bạn sẽ giúp mình chứ?"
+      }
+    ],
+    "exercises": ["a2-10.p16", "a2-10.p17", "a2-10.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-10.p01",
+      "type": "match",
+      "instruction": "Nối động từ НСВ với cặp СВ của nó.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "говори́ть",
+          "right": "сказа́ть"
+        },
+        {
+          "left": "брать",
+          "right": "взять"
+        },
+        {
+          "left": "пока́зывать",
+          "right": "показа́ть"
+        },
+        {
+          "left": "встава́ть",
+          "right": "встать"
+        },
+        {
+          "left": "сдава́ть",
+          "right": "сдать"
+        },
+        {
+          "left": "отправля́ть",
+          "right": "отпра́вить"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "пала́тка",
+          "right": "cái lều"
+        },
+        {
+          "left": "рюкза́к",
+          "right": "ba lô"
+        },
+        {
+          "left": "пое́здка",
+          "right": "chuyến đi"
+        },
+        {
+          "left": "загора́ть",
+          "right": "tắm nắng"
+        },
+        {
+          "left": "вы́спаться",
+          "right": "ngủ bù"
+        },
+        {
+          "left": "договори́ться",
+          "right": "hẹn, thoả thuận"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 1,
+      "prompt": "Что ты … де́лать ле́том?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "бу́дешь",
+          "correct": true,
+          "explain": "ты → бу́дешь; бу́дешь + nguyên thể НСВ."
+        },
+        {
+          "text": "бу́ду",
+          "correct": false,
+          "explain": "бу́ду dùng với я."
+        },
+        {
+          "text": "бу́дет",
+          "correct": false,
+          "explain": "бу́дет dùng với он, она́."
+        },
+        {
+          "text": "бу́дете",
+          "correct": false,
+          "explain": "бу́дете dùng với вы."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p04",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 1,
+      "text": "Весь ию́нь я бу́ду [[0]] к экза́менам.",
+      "translation": "Cả tháng Sáu tôi sẽ ôn thi.",
+      "gaps": [
+        {
+          "ipf": "гото́виться",
+          "pf": "подгото́виться",
+          "answer": "ipf",
+          "explainIpf": "Đúng: весь ию́нь (cả tháng Sáu) là quá trình; và sau бу́ду chỉ dùng НСВ.",
+          "explainPf": "Sau бу́ду không bao giờ dùng nguyên thể СВ. Hơn nữa, весь ию́нь nói về quá trình → гото́виться."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p05",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 1,
+      "text": "Коне́чно, я тебе́ [[0]]!",
+      "translation": "Tất nhiên rồi, mình sẽ giúp bạn!",
+      "gaps": [
+        {
+          "ipf": "бу́ду помога́ть",
+          "pf": "помогу́",
+          "answer": "pf",
+          "explainIpf": "бу́ду помога́ть nghe như «mình sẽ giúp (thường xuyên, lâu dài)». Đây là lời hứa giúp một lần → помогу́.",
+          "explainPf": "Đúng: lời hứa một lần, có kết quả → СВ помогу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p06",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 2,
+      "text": "Я [[0]] тебе́ фо́то ка́ждый день.",
+      "translation": "Ngày nào mình cũng sẽ gửi ảnh cho bạn.",
+      "gaps": [
+        {
+          "ipf": "бу́ду отправля́ть",
+          "pf": "отпра́влю",
+          "answer": "ipf",
+          "explainIpf": "Đúng: ка́ждый день (ngày nào cũng) là việc lặp lại → НСВ бу́ду отправля́ть.",
+          "explainPf": "отпра́влю là gửi một lần. ка́ждый день cần НСВ: бу́ду отправля́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p07",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 2,
+      "text": "Снача́ла я [[0]] экза́мены, а пото́м [[1]] домо́й.",
+      "translation": "Thi xong mình sẽ về nhà.",
+      "gaps": [
+        {
+          "ipf": "бу́ду сдава́ть",
+          "pf": "сдам",
+          "answer": "pf",
+          "explainIpf": "Chuỗi việc nối tiếp: xong việc thứ nhất mới đến việc thứ hai → СВ сдам.",
+          "explainPf": "Đúng: снача́ла… пото́м là chuỗi việc nối tiếp → СВ сдам."
+        },
+        {
+          "ipf": "бу́ду е́хать",
+          "pf": "пое́ду",
+          "answer": "pf",
+          "explainIpf": "бу́ду е́хать nói về lúc đang ngồi trên xe. Ở đây là bước tiếp theo của kế hoạch → пое́ду.",
+          "explainPf": "Đúng: пое́ду = sẽ lên đường đi, bước thứ hai trong chuỗi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p08",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 2,
+      "text": "За́втра я [[0]] в шесть, потому́ что у меня́ по́езд.",
+      "translation": "Mai tôi sẽ dậy lúc sáu giờ vì tôi có chuyến tàu.",
+      "gaps": [
+        {
+          "ipf": "бу́ду встава́ть",
+          "pf": "вста́ну",
+          "answer": "pf",
+          "explainIpf": "бу́ду встава́ть hợp với thói quen (ngày nào cũng dậy). Ở đây là một lần cụ thể, за́втра → вста́ну.",
+          "explainPf": "Đúng: một lần cụ thể (за́втра) → СВ вста́ну."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p09",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 2,
+      "text": "На да́че я [[0]] ра́но ка́ждый день.",
+      "translation": "Ở nhà nghỉ ngoại ô ngày nào tôi cũng sẽ dậy sớm.",
+      "gaps": [
+        {
+          "ipf": "бу́ду встава́ть",
+          "pf": "вста́ну",
+          "answer": "ipf",
+          "explainIpf": "Đúng: ка́ждый день → lặp lại → НСВ бу́ду встава́ть. So sánh câu trước: за́втра (một lần) → вста́ну.",
+          "explainPf": "вста́ну là một lần. ка́ждый день cần НСВ: бу́ду встава́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p10",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 2,
+      "text": "— Ты сего́дня [[0]] мне? — Да, ве́чером обяза́тельно [[1]].",
+      "translation": "— Hôm nay bạn gọi cho mình chứ? — Ừ, tối mình nhất định sẽ gọi.",
+      "gaps": [
+        {
+          "ipf": "бу́дешь звони́ть",
+          "pf": "позвони́шь",
+          "answer": "pf",
+          "explainIpf": "бу́дешь звони́ть nghe như hỏi «bạn sẽ gọi (nhiều lần)?». Đây là một cuộc gọi → позвони́шь.",
+          "explainPf": "Đúng: một cuộc gọi cụ thể → СВ позвони́шь."
+        },
+        {
+          "ipf": "бу́ду звони́ть",
+          "pf": "позвоню́",
+          "answer": "pf",
+          "explainIpf": "Lời hứa với обяза́тельно thường là СВ: позвоню́.",
+          "explainPf": "Đúng: lời hứa một lần → позвоню́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p11",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.aspect-pairs",
+      "difficulty": 3,
+      "text": "Я хорошо́ подгото́вилась. Я ду́маю, что за́втра я [[0]] экза́мен.",
+      "translation": "Tôi ôn kỹ rồi. Tôi nghĩ mai tôi sẽ thi đỗ.",
+      "gaps": [
+        {
+          "ipf": "бу́ду сдава́ть",
+          "pf": "сдам",
+          "answer": "pf",
+          "explainIpf": "бу́ду сдава́ть chỉ nói «mai tôi sẽ đi thi». Ý ở đây là tin mình sẽ đỗ → сдам.",
+          "explainPf": "Đúng: kết quả (thi đỗ) → СВ сдам."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p12",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.aspect-pairs",
+      "difficulty": 3,
+      "text": "Вчера́ И́ра [[0]] экза́мен три часа́, но не [[1]].",
+      "translation": "Hôm qua Ira thi ba tiếng nhưng không đỗ.",
+      "gaps": [
+        {
+          "ipf": "сдава́ла",
+          "pf": "сдала́",
+          "answer": "ipf",
+          "explainIpf": "Đúng: три часа́ → quá trình → НСВ сдава́ла (đi thi).",
+          "explainPf": "сдала́ là thi đỗ, mâu thuẫn với phần sau. Ba tiếng là quá trình → сдава́ла."
+        },
+        {
+          "ipf": "сдава́ла",
+          "pf": "сдала́",
+          "answer": "pf",
+          "explainIpf": "не сдава́ла nghĩa là không đi thi. Ý ở đây là thi trượt → не сдала́.",
+          "explainPf": "Đúng: не + СВ = không đạt kết quả, tức là trượt."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p13",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.aspect-pairs",
+      "difficulty": 2,
+      "text": "Ба́бушка всегда́ [[0]] нам ста́рые фо́то, а сего́дня она́ [[1]] своё пла́тье.",
+      "translation": "Bà lúc nào cũng cho chúng tôi xem ảnh cũ, còn hôm nay bà cho chúng tôi xem chiếc váy của bà.",
+      "gaps": [
+        {
+          "ipf": "пока́зывает",
+          "pf": "пока́жет",
+          "answer": "ipf",
+          "explainIpf": "Đúng: всегда́ (lúc nào cũng) → lặp lại → НСВ пока́зывает.",
+          "explainPf": "пока́жет là tương lai, một lần. всегда́ cần НСВ пока́зывает."
+        },
+        {
+          "ipf": "пока́зывала",
+          "pf": "показа́ла",
+          "answer": "pf",
+          "explainIpf": "пока́зывала hợp với việc kéo dài hay lặp lại. сего́дня là một lần, đã xong → показа́ла.",
+          "explainPf": "Đúng: một lần cụ thể, đã xong → СВ показа́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p14",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 2,
+      "prompt": "Tôi sẽ mua vé.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я куплю́ биле́т.",
+          "correct": true,
+          "explain": "Một lần, có kết quả → СВ куплю́; động từ СВ tự mang nghĩa tương lai."
+        },
+        {
+          "text": "Я бу́ду купи́ть биле́т.",
+          "correct": false,
+          "explain": "бу́ду không đi với nguyên thể СВ. Nói Я куплю́."
+        },
+        {
+          "text": "Я бу́ду куплю́ биле́т.",
+          "correct": false,
+          "explain": "Không ghép бу́ду với động từ đã chia. Nói Я куплю́."
+        },
+        {
+          "text": "Я покупа́ю биле́т.",
+          "correct": false,
+          "explain": "покупа́ю là hiện tại: tôi đang mua (hoặc hay mua)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p15",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.aspect-pairs",
+      "difficulty": 2,
+      "prompt": "Bạn muốn báo tin vui: hôm nay bạn thi đỗ môn tiếng Nga.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ура́! Я сдала́ экза́мен по ру́сскому!",
+          "correct": true,
+          "explain": "Thi đỗ = СВ сдать: сдала́."
+        },
+        {
+          "text": "Ура́! Я сдава́ла экза́мен по ру́сскому!",
+          "correct": false,
+          "explain": "сдава́ла chỉ có nghĩa «tôi đã đi thi», không nói là đỗ."
+        },
+        {
+          "text": "Ура́! Я сдам экза́мен по ру́сскому!",
+          "correct": false,
+          "explain": "сдам là tương lai: tôi sẽ đỗ."
+        },
+        {
+          "text": "Ура́! Я не сдала́ экза́мен по ру́сскому!",
+          "correct": false,
+          "explain": "не сдала́ = thi trượt, không phải tin vui."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p16",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Ngôi «я» nhấn đuôi: куплю́, скажу́. Các ngôi khác nhấn gốc: ку́пишь, пока́жешь, помо́жешь, полу́чишь.",
+      "words": ["ку́пишь", "куплю́", "пока́жешь", "скажу́", "помо́жешь", "полу́чишь"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Что ты ку́пишь?"
+      },
+      "prompt": "Âm tiết nào được nhấn trong động từ?",
+      "options": [
+        {
+          "text": "ку́-",
+          "correct": true,
+          "explain": "ку́пишь nhấn âm đầu; chỉ ngôi «я» (куплю́) mới nhấn đuôi."
+        },
+        {
+          "text": "-пишь",
+          "correct": false,
+          "explain": "Nhiều người Việt đọc nhầm «купи́шь» theo nguyên thể купи́ть."
+        },
+        {
+          "text": "Cả hai đều nhấn",
+          "correct": false,
+          "explain": "Mỗi từ tiếng Nga chỉ có một âm tiết nhấn."
+        },
+        {
+          "text": "Không có trọng âm",
+          "correct": false,
+          "explain": "Từ hai âm tiết luôn có một âm tiết nhấn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Ты мне помо́жешь?"
+      },
+      "prompt": "Bạn nghe thấy dạng nào?",
+      "options": [
+        {
+          "text": "помо́жешь",
+          "correct": true,
+          "explain": "Ngôi ты: помо́жешь, nhấn -мо́-."
+        },
+        {
+          "text": "помогу́",
+          "correct": false,
+          "explain": "помогу́ là ngôi я, nhấn đuôi."
+        },
+        {
+          "text": "помога́ешь",
+          "correct": false,
+          "explain": "помога́ешь là НСВ, có -а́е-."
+        },
+        {
+          "text": "помо́г",
+          "correct": false,
+          "explain": "помо́г là quá khứ, giống đực."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p19",
+      "type": "transform",
+      "instruction": "Biến đổi câu theo yêu cầu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 2,
+      "source": "Вчера́ я прочита́ла кни́гу.",
+      "task": "Đổi sang tương lai, bắt đầu bằng «За́втра я…».",
+      "answers": ["За́втра я прочита́ю кни́гу."],
+      "traps": [
+        {
+          "answer": "За́втра я бу́ду прочита́ть кни́гу.",
+          "explain": "бу́ду không đi với nguyên thể СВ. Động từ СВ chia như hiện tại là thành tương lai: прочита́ю."
+        },
+        {
+          "answer": "За́втра я бу́ду чита́ть кни́гу.",
+          "explain": "Câu này đúng ngữ pháp nhưng đổi nghĩa: «sẽ đọc» thay vì «sẽ đọc xong». Giữ thể СВ: прочита́ю."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p20",
+      "type": "transform",
+      "instruction": "Biến đổi câu theo yêu cầu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-10.g.future-aspect",
+      "difficulty": 2,
+      "source": "Вчера́ я весь ве́чер смотре́ла сериа́л.",
+      "task": "Đổi sang tương lai, bắt đầu bằng «За́втра я…».",
+      "answers": [
+        "За́втра я весь ве́чер бу́ду смотре́ть сериа́л.",
+        "За́втра я бу́ду смотре́ть сериа́л весь ве́чер.",
+        "За́втра я бу́ду весь ве́чер смотре́ть сериа́л."
+      ],
+      "traps": [
+        {
+          "answer": "За́втра я весь ве́чер посмотрю́ сериа́л.",
+          "explain": "весь ве́чер là quá trình → НСВ: бу́ду смотре́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Mùa hè tôi sẽ về nhà.",
+      "answers": ["Ле́том я пое́ду домо́й."],
+      "traps": [
+        {
+          "answer": "Ле́том я бу́ду пое́хать домо́й.",
+          "explain": "бу́ду không đi với СВ. Nói пое́ду."
+        },
+        {
+          "answer": "Ле́том я е́ду домо́й.",
+          "explain": "е́ду là hiện tại. Kể kế hoạch thì dùng пое́ду."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p22",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mình nhất định sẽ gọi cho bạn.",
+      "answers": [
+        "Я обяза́тельно тебе́ позвоню́.",
+        "Я обяза́тельно позвоню́ тебе́.",
+        "Я тебе́ обяза́тельно позвоню́."
+      ],
+      "traps": [
+        {
+          "answer": "Я обяза́тельно бу́ду тебе́ звони́ть.",
+          "explain": "Câu này nghĩa là «sẽ gọi thường xuyên». Lời hứa một lần → позвоню́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau бу́ду chỉ dùng nguyên thể НСВ. весь ию́нь (cả tháng Sáu) cũng là quá trình → бу́ду сдава́ть.",
+      "sentence": "Я бу́ду сдать экза́мены весь ию́нь.",
+      "errorIndex": 2,
+      "corrections": ["сдава́ть"],
+      "translation": "Cả tháng Sáu tôi sẽ đi thi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p24",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "напишу́ là tương lai, một lần. обы́чно (thường) là việc lặp lại ở hiện tại → НСВ пишу́.",
+      "sentence": "Обы́чно я напишу́ ма́ме письмо́ в воскресе́нье.",
+      "errorIndex": 2,
+      "corrections": ["пишу́"],
+      "translation": "Tôi thường viết thư cho mẹ vào Chủ nhật.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-10.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ле́том Лан пое́дет домо́й, во Вьетна́м. Но снача́ла она́ бу́дет сдава́ть экза́мены: их пять. Ка́тя в ию́ле бу́дет рабо́тать в кафе́, а в а́вгусте она́ пое́дет на Байка́л с сестро́й. Там они́ бу́дут жить в пала́тке.",
+      "translation": "Mùa hè Lan sẽ về nhà, về Việt Nam. Nhưng trước đó cô ấy sẽ đi thi: năm môn. Katya tháng Bảy sẽ làm ở quán cà phê, còn tháng Tám cô ấy sẽ đi hồ Baikal với chị gái. Ở đó họ sẽ ở lều.",
+      "statements": [
+        {
+          "text": "Lan về Việt Nam trước khi thi.",
+          "answer": "false",
+          "explain": "снача́ла она́ бу́дет сдава́ть экза́мены: trước tiên là thi."
+        },
+        {
+          "text": "Katya sẽ làm ở quán cà phê vào tháng Bảy.",
+          "answer": "true",
+          "explain": "в ию́ле бу́дет рабо́тать в кафе́."
+        },
+        {
+          "text": "Katya sẽ đi Baikal cùng chị gái.",
+          "answer": "true",
+          "explain": "пое́дет на Байка́л с сестро́й."
+        },
+        {
+          "text": "Katya đã đỗ hết các kỳ thi.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về kỳ thi của Katya."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Katya đã thi xong",
+    "intro": "Katya gửi tin nhắn thoại cho Lan.",
+    "audio": [
+      {
+        "ru": "Лан, приве́т, э́то Ка́тя! Я сего́дня сдала́ после́дний экза́мен! Тепе́рь у меня́ кани́кулы. За́втра я пое́ду к ба́бушке на да́чу. Я бу́ду там всю неде́лю, бу́ду помога́ть ей в саду́. А в пя́тницу я позвоню́ тебе́, и мы договори́мся о встре́че. Пока́!",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Lan ơi, chào bạn, Katya đây! Hôm nay mình thi đỗ môn cuối cùng rồi! Giờ mình được nghỉ hè. Mai mình sẽ về nhà nghỉ ở quê của bà. Mình sẽ ở đó cả tuần, sẽ giúp bà làm vườn. Còn thứ Sáu mình sẽ gọi cho bạn, rồi bọn mình hẹn gặp nhau nhé. Chào bạn!",
+    "exercises": [
+      {
+        "id": "a2-10.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Лан, приве́т, э́то Ка́тя! Я сего́дня сдала́ после́дний экза́мен! Тепе́рь у меня́ кани́кулы. За́втра я пое́ду к ба́бушке на да́чу. Я бу́ду там всю неде́лю, бу́ду помога́ть ей в саду́. А в пя́тницу я позвоню́ тебе́, и мы договори́мся о встре́че. Пока́!",
+          "voice": "baya"
+        },
+        "prompt": "Hôm nay Katya làm được việc gì?",
+        "options": [
+          {
+            "text": "Thi đỗ môn cuối cùng",
+            "correct": true,
+            "explain": "сдала́ после́дний экза́мен: СВ сдала́ = thi đỗ."
+          },
+          {
+            "text": "Đi thi nhưng chưa biết kết quả",
+            "correct": false,
+            "explain": "Katya dùng сдала́ (СВ), tức là đã đỗ. Nếu chưa biết kết quả, Katya sẽ nói сдава́ла."
+          },
+          {
+            "text": "Về quê thăm bà",
+            "correct": false,
+            "explain": "Ngày mai Katya mới đi: за́втра я пое́ду."
+          },
+          {
+            "text": "Gọi điện cho Lan",
+            "correct": false,
+            "explain": "Katya sẽ gọi vào thứ Sáu: в пя́тницу я позвоню́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Лан, приве́т, э́то Ка́тя! Я сего́дня сдала́ после́дний экза́мен! Тепе́рь у меня́ кани́кулы. За́втра я пое́ду к ба́бушке на да́чу. Я бу́ду там всю неде́лю, бу́ду помога́ть ей в саду́. А в пя́тницу я позвоню́ тебе́, и мы договори́мся о встре́че. Пока́!",
+          "voice": "baya"
+        },
+        "prompt": "Katya sẽ ở nhà bà bao lâu?",
+        "options": [
+          {
+            "text": "Cả tuần",
+            "correct": true,
+            "explain": "всю неде́лю = cả tuần; quá trình kéo dài nên dùng НСВ: бу́ду помога́ть."
+          },
+          {
+            "text": "Một ngày",
+            "correct": false,
+            "explain": "Katya nói всю неде́лю."
+          },
+          {
+            "text": "Cả mùa hè",
+            "correct": false,
+            "explain": "Không có всё ле́то trong bài."
+          },
+          {
+            "text": "Đến tháng Tám",
+            "correct": false,
+            "explain": "Bài không nhắc tháng Tám."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Một cuộc gọi, một lời hứa → СВ позвоню́.",
+        "audio": {
+          "ru": "В пя́тницу я позвоню́ тебе́."
+        },
+        "answers": ["В пя́тницу я позвоню́ тебе́."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kế hoạch mùa hè",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý trọng âm: куплю́ nhưng ку́пишь, скажу́ nhưng ска́жешь.",
+    "lines": [
+      {
+        "ru": "Каки́е у тебя́ пла́ны на ле́то?",
+        "vi": "Mùa hè này bạn có kế hoạch gì?"
+      },
+      {
+        "ru": "Снача́ла я сдам экза́мены, а пото́м пое́ду домо́й.",
+        "vi": "Thi xong mình sẽ về nhà."
+      },
+      {
+        "ru": "Весь ию́ль я бу́ду отдыха́ть.",
+        "vi": "Cả tháng Bảy mình sẽ nghỉ ngơi."
+      },
+      {
+        "ru": "Ты пока́жешь мне фо́то?",
+        "vi": "Bạn sẽ cho mình xem ảnh chứ?"
+      },
+      {
+        "ru": "Я обяза́тельно тебе́ позвоню́!",
+        "vi": "Mình nhất định sẽ gọi cho bạn!"
+      }
+    ],
+    "tasks": [
+      "Kể 6–8 câu về kế hoạch mùa hè hoặc kỳ nghỉ Tết của bạn: việc gì sẽ làm cả tháng, việc gì làm hằng ngày (бу́ду + НСВ), việc gì sẽ làm xong, làm một lần (СВ).",
+      "Đóng vai: rủ một người bạn Nga đi chơi cuối tuần. Hẹn giờ, nói ai sẽ mua vé, ai sẽ mang gì theo, rồi chốt: Договори́лись!",
+      "Đọc to ba dạng của mỗi động từ: купи́ть — куплю́ — ку́пишь; показа́ть — покажу́ — пока́жешь; помо́чь — помогу́ — помо́жешь."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: kế hoạch cho kỳ nghỉ",
+    "exercises": [
+      {
+        "id": "a2-10.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6–8 câu về kế hoạch của bạn cho mùa hè hoặc cho kỳ nghỉ sắp tới. Có ít nhất hai việc kéo dài hoặc lặp lại (бу́ду + НСВ) và ít nhất hai việc sẽ làm xong hoặc làm một lần (СВ).",
+        "sample": "Ле́том я пое́ду домо́й. Снача́ла я сдам экза́мены и куплю́ пода́рки для семьи́. До́ма я бу́ду мно́го спать и гуля́ть с друзья́ми. Ка́ждое у́тро я бу́ду пла́вать в мо́ре. В ию́ле я помогу́ роди́телям убра́ть дом. Я обяза́тельно сфотографи́рую наш го́род и покажу́ фо́то друзья́м в Росси́и.",
+        "sampleTranslation": "Mùa hè tôi sẽ về nhà. Trước tiên tôi sẽ thi xong và mua quà cho gia đình. Ở nhà tôi sẽ ngủ nhiều và đi chơi với bạn bè. Sáng nào tôi cũng sẽ bơi ở biển. Tháng Bảy tôi sẽ giúp bố mẹ dọn nhà. Tôi nhất định sẽ chụp ảnh thành phố của mình và cho các bạn ở Nga xem.",
+        "criteria": [
+          "Có ít nhất hai câu бу́ду + nguyên thể НСВ (kéo dài, lặp lại).",
+          "Có ít nhất hai động từ СВ ở tương lai (сдам, куплю́, покажу́).",
+          "Không có lỗi «бу́ду + СВ».",
+          "Có từ chỉ thời gian: ле́том, в ию́ле, снача́ла, пото́м, ка́ждый день.",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Thi xong, tôi sẽ đi biển.",
+        "answers": [
+          "Я сдам экза́мены и пое́ду на мо́ре.",
+          "Когда́ я сдам экза́мены, я пое́ду на мо́ре.",
+          "Я сдам экза́мен и пое́ду на мо́ре.",
+          "Когда́ я сдам экза́мен, я пое́ду на мо́ре."
+        ],
+        "traps": [
+          {
+            "answer": "Я бу́ду сдава́ть экза́мены и пое́ду на мо́ре.",
+            "explain": "«Thi xong» là kết quả, việc thứ nhất trong chuỗi → сдам."
+          },
+          {
+            "answer": "Я сдам экза́мены и бу́ду пое́хать на мо́ре.",
+            "explain": "бу́ду không đi với СВ: пое́ду."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: mùa hè của người Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở các trường đại học Nga, kỳ thi cuối năm (се́ссия) thường diễn ra vào tháng Sáu. Sau đó sinh viên được nghỉ hè, thường trong tháng Bảy và tháng Tám. Nhiều bạn đi làm thêm để có tiền đi du lịch."
+      },
+      {
+        "kind": "p",
+        "text": "Mùa hè là mùa của да́ча: nhiều gia đình có một ngôi nhà nhỏ có vườn ở ngoại ô. Người ta lên đó vào cuối tuần, trồng rau, hái quả, tắm sông và nấu ăn ngoài trời."
+      },
+      {
+        "kind": "p",
+        "text": "Hồ Baikal (Байка́л) ở Siberia là hồ sâu nhất thế giới. Mùa hè, nhiều bạn trẻ đến đây cắm trại, sống trong lều và đi bộ đường dài."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Sinh viên Việt Nam ở Nga thường về nước trong kỳ nghỉ hè dài. Khi kể kế hoạch với bạn Nga, câu hay dùng là: Ле́том я пое́ду домо́й. Nhớ dùng tương lai: tiếng Việt nói «hè này mình về nhà» không cần «sẽ», nhưng tiếng Nga thì cần пое́ду."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "НСВ", "СВ"],
+      "rows": [
+        ["tương lai", "бу́ду / бу́дешь… + nguyên thể: бу́ду чита́ть", "chia như hiện tại: прочита́ю"],
+        ["hiện tại", "чита́ю", "không có"],
+        [
+          "khi nào dùng",
+          "cả quá trình, lặp lại, chỉ nói sẽ làm gì",
+          "kết quả, một lần, lời hứa, chuỗi việc nối tiếp"
+        ],
+        ["tạo cặp", "dài hơn: -ыва-, -ива-, -ва-, -а-", "tiền tố, hoặc ngắn hơn: -и-"],
+        ["khác gốc", "говори́ть, брать", "сказа́ть, взять"],
+        ["thử / được", "сдава́ть экза́мен: đi thi", "сдать экза́мен: thi đỗ"],
+        ["trọng âm", "куплю́, скажу́ (ngôi я)", "ку́пишь, ска́жешь (ngôi khác)"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-10.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-10.g.future-aspect",
+        "difficulty": 1,
+        "prompt": "Мы … отдыха́ть на мо́ре.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "бу́дем",
+            "correct": true,
+            "explain": "мы → бу́дем."
+          },
+          {
+            "text": "бу́ду",
+            "correct": false,
+            "explain": "бу́ду dùng với я."
+          },
+          {
+            "text": "бу́дут",
+            "correct": false,
+            "explain": "бу́дут dùng với они́."
+          },
+          {
+            "text": "бу́дете",
+            "correct": false,
+            "explain": "бу́дете dùng với вы."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t02",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-10.g.future-aspect",
+        "difficulty": 1,
+        "text": "За́втра я [[0]] тебе́ фо́то.",
+        "translation": "Mai mình sẽ cho bạn xem ảnh.",
+        "gaps": [
+          {
+            "ipf": "бу́ду пока́зывать",
+            "pf": "покажу́",
+            "answer": "pf",
+            "explainIpf": "Một lần, ngày mai → СВ покажу́.",
+            "explainPf": "Đúng: một lần cụ thể → покажу́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t03",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-10.g.future-aspect",
+        "difficulty": 2,
+        "text": "Весь ве́чер я бу́ду [[0]] к экза́мену.",
+        "translation": "Cả buổi tối tôi sẽ ôn thi.",
+        "gaps": [
+          {
+            "ipf": "гото́виться",
+            "pf": "подгото́виться",
+            "answer": "ipf",
+            "explainIpf": "Đúng: весь ве́чер + sau бу́ду → НСВ.",
+            "explainPf": "Sau бу́ду chỉ dùng НСВ: гото́виться."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t04",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-10.g.aspect-pairs",
+        "difficulty": 2,
+        "text": "Ура́! Я [[0]] экза́мен!",
+        "translation": "Hoan hô! Tôi thi đỗ rồi!",
+        "gaps": [
+          {
+            "ipf": "сдава́ла",
+            "pf": "сдала́",
+            "answer": "pf",
+            "explainIpf": "сдава́ла chỉ là «đã đi thi». Tin vui thi đỗ → сдала́.",
+            "explainPf": "Đúng: thi đỗ = СВ сдала́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t05",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-10.g.future-aspect",
+        "difficulty": 2,
+        "prompt": "Tôi sẽ nói với mẹ.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Я скажу́ ма́ме.",
+            "correct": true,
+            "explain": "Một lần → СВ скажу́."
+          },
+          {
+            "text": "Я бу́ду сказа́ть ма́ме.",
+            "correct": false,
+            "explain": "бу́ду không đi với СВ."
+          },
+          {
+            "text": "Я бу́ду скажу́ ма́ме.",
+            "correct": false,
+            "explain": "Không ghép бу́ду với động từ đã chia."
+          },
+          {
+            "text": "Я сказа́ла ма́ме.",
+            "correct": false,
+            "explain": "сказа́ла là quá khứ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t06",
+        "type": "match",
+        "instruction": "Nối động từ НСВ với cặp СВ của nó.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "брать",
+            "right": "взять"
+          },
+          {
+            "left": "говори́ть",
+            "right": "сказа́ть"
+          },
+          {
+            "left": "дава́ть",
+            "right": "дать"
+          },
+          {
+            "left": "пока́зывать",
+            "right": "показа́ть"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t07",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["ку́пишь", "скажу́", "пока́жешь"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Mùa hè tôi sẽ về nhà.",
+        "answers": ["Ле́том я пое́ду домо́й."],
+        "traps": [
+          {
+            "answer": "Ле́том я бу́ду пое́хать домо́й.",
+            "explain": "бу́ду không đi với СВ: пое́ду."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Sau бу́ду chỉ dùng НСВ, và ка́ждый ве́чер là việc lặp lại → бу́ду звони́ть.",
+        "sentence": "Я бу́ду позвони́ть тебе́ ка́ждый ве́чер.",
+        "errorIndex": 2,
+        "corrections": ["звони́ть"],
+        "translation": "Tối nào mình cũng sẽ gọi cho bạn.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-10.t10",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Ты мне помо́жешь?"
+        },
+        "prompt": "Người nói muốn gì?",
+        "options": [
+          {
+            "text": "Nhờ giúp đỡ",
+            "correct": true,
+            "explain": "Ты мне помо́жешь? = Bạn giúp mình nhé?"
+          },
+          {
+            "text": "Hứa sẽ giúp",
+            "correct": false,
+            "explain": "Hứa sẽ giúp là Я тебе́ помогу́."
+          },
+          {
+            "text": "Cảm ơn vì đã giúp",
+            "correct": false,
+            "explain": "Lời cảm ơn sẽ là Спаси́бо!"
+          },
+          {
+            "text": "Hỏi đã giúp chưa",
+            "correct": false,
+            "explain": "Hỏi đã giúp chưa là Ты помогла́?"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

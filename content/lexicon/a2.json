@@ -10,6 +10,7 @@
       "vi": ["quên"],
       "pos": "verb",
       "aspect": "pf",
+      "aspectPair": "zabyvat",
       "forms": {
         "pres1sg": "забу́ду",
         "pres2sg": "забу́дешь",
@@ -95,23 +96,6 @@
       "reviewer": null
     },
     {
-      "id": "skazat",
-      "ru": "сказа́ть",
-      "ipa": "skɐˈzatʲ",
-      "vi": ["nói (một lần), bảo"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "скажу́",
-        "pres2sg": "ска́жешь",
-        "pres3pl": "ска́жут"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
       "id": "prijti",
       "ru": "прийти́",
       "ipa": "prʲɪjˈtʲi",
@@ -122,40 +106,6 @@
         "pres1sg": "приду́",
         "pres2sg": "придёшь",
         "pres3pl": "приду́т"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
-      "id": "pomoch",
-      "ru": "помо́чь",
-      "ipa": "pɐˈmotɕ",
-      "vi": ["giúp"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "помогу́",
-        "pres2sg": "помо́жешь",
-        "pres3pl": "помо́гут"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
-      "id": "vzjat",
-      "ru": "взять",
-      "ipa": "vzʲatʲ",
-      "vi": ["lấy, cầm, mang theo"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "возьму́",
-        "pres2sg": "возьмёшь",
-        "pres3pl": "возьму́т"
       },
       "examples": [],
       "tags": [],
@@ -186,23 +136,6 @@
       "vi": ["lớn tuổi hơn, già hơn"],
       "pos": "adv",
       "note": "Dạng so sánh hơn của ста́рый (về tuổi): Брат ста́рше, чем я.",
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
-      "id": "poehat",
-      "ru": "пое́хать",
-      "ipa": "pɐˈjexətʲ",
-      "vi": ["đi (bằng xe; bắt đầu đi, sẽ đi)"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "пое́ду",
-        "pres2sg": "пое́дешь",
-        "pres3pl": "пое́дут"
-      },
       "examples": [],
       "tags": [],
       "reviewed": false,
@@ -271,6 +204,7 @@
       "vi": ["mở"],
       "pos": "verb",
       "aspect": "ipf",
+      "aspectPair": "otkryt",
       "forms": {
         "pres1sg": "открыва́ю",
         "pres2sg": "открыва́ешь",
@@ -288,6 +222,7 @@
       "vi": ["mở (một lần, xong)"],
       "pos": "verb",
       "aspect": "pf",
+      "aspectPair": "otkryvat",
       "forms": {
         "pres1sg": "откро́ю",
         "pres2sg": "откро́ешь",
@@ -405,17 +340,6 @@
       "reviewer": null
     },
     {
-      "id": "obyazatelno",
-      "ru": "обяза́тельно",
-      "ipa": "ɐbʲɪˈzatʲɪlʲnə",
-      "vi": ["nhất định, chắc chắn"],
-      "pos": "adv",
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
       "id": "pravda",
       "ru": "пра́вда",
       "ipa": "ˈpravdə",
@@ -452,23 +376,6 @@
       "forms": {
         "genSg": "однокла́ссника",
         "nomPl": "однокла́ссники"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
-      "id": "rasskazat",
-      "ru": "рассказа́ть",
-      "ipa": "rəskɐˈzatʲ",
-      "vi": ["kể (một lần, xong)"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "расскажу́",
-        "pres2sg": "расска́жешь",
-        "pres3pl": "расска́жут"
       },
       "examples": [],
       "tags": [],
@@ -787,6 +694,7 @@
       "vi": ["mời"],
       "pos": "verb",
       "aspect": "ipf",
+      "aspectPair": "priglasit",
       "forms": {
         "pres1sg": "приглаша́ю",
         "pres2sg": "приглаша́ешь",
@@ -877,6 +785,49 @@
       "forms": {
         "genSg": "суббо́тника",
         "nomPl": "суббо́тники"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bajkal",
+      "ru": "Байка́л",
+      "ipa": "bɐjˈkal",
+      "vi": ["hồ Baikal"],
+      "pos": "name",
+      "gender": "m",
+      "forms": {
+        "genSg": "Байка́ла"
+      },
+      "note": "Hồ ở Siberia, hồ sâu nhất thế giới. Đi đến Baikal: на Байка́л.",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ura",
+      "ru": "ура́",
+      "ipa": "ʊˈra",
+      "vi": ["hoan hô!", "tuyệt!"],
+      "pos": "interj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sessiya",
+      "ru": "се́ссия",
+      "ipa": "ˈsʲesʲːɪjə",
+      "vi": ["kỳ thi (cuối học kỳ)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "се́ссии",
+        "nomPl": "се́ссии"
       },
       "examples": [],
       "tags": [],
