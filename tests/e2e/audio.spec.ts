@@ -131,7 +131,7 @@ test('#/admin/audio: hiện kết quả kiểm tự động (Whisper, ngữ đi�
   // Câu luyện ngữ điệu được đo F0: «Э́то кни́га?» đạt mẫu ИК-3.
   const ok = page.locator('main ul li', { hasText: 'Э́то кни́га?' }).first();
   await expect(ok.getByText('Ngữ điệu đạt mẫu ИК')).toBeVisible();
-  await expect(ok.getByText(/^Whisper nghe đúng \d+%$/)).toBeVisible();
+  await expect(ok.getByText(/^Whisper nghe đúng · giống \d+%$/)).toBeVisible();
   // «А ру́чка?» (ИК-4) chỉnh không đạt: được báo và nằm trong bộ lọc «Máy báo lệch».
   // Người dùng chạm vào nhãn của lựa chọn (radio nằm trong nhãn).
   await page.locator('label', { hasText: 'Máy báo lệch' }).click();

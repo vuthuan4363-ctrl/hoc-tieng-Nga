@@ -1,8 +1,49 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #15 đã gộp; PR 3a-4 (A2-09…A2-12) đang làm
+## Trạng thái: PR #2 đến #15 đã gộp; PR 3a-4 (A2-09…A2-12) chờ gộp; PR «Kiểm chứng nội dung tự động» chờ gộp
 
 ## PR đang làm
+
+### PR «Kiểm chứng nội dung tự động» (nhánh `claude/charming-archimedes-xbrk6d`, xếp trên PR 3a-4)
+
+Thay việc chờ người bản ngữ duyệt bằng đối chiếu tự động với nguồn mở (hướng dẫn: `docs/VERIFY.md`, kết quả:
+`docs/VERIFY-REPORT.md`, quyết định: DECISIONS mục 44).
+
+- [x] **Trọng âm** (`npm run verify:stress`): mọi dạng từ có dấu trong nội dung, kể cả bảng 6 cách, so với OpenRussian
+      (CC BY-SA 4.0) và Wiktionary qua kaikki.org (CC BY-SA 4.0). 4 869 cách viết: **4 743 khớp cả hai nguồn**, 101
+      từ một âm tiết, 12 từ đồng tự (khớp một trong các trọng âm), 6 phương án nhiễu cố ý sai, 4 không đánh dấu, 1 dạng
+      sai được trích để cảnh báo, **2 không có trong nguồn** (Никола́евна, и́канье). **12 dạng sai đã tự sửa** theo
+      nguồn (danh sách trong báo cáo, audio đọc lại). Bảng cách: 1 242 ô khớp. Không có cặp nguồn mâu thuẫn trong nội
+      dung hiện tại; `validate` cảnh báo biến thể chưa được dạy.
+- [x] **Ngữ điệu ИК** (`npm run verify:intonation`, Praat/parselmouth lúc build): 21 câu luyện ngữ điệu có trường
+      `ik`. 7 / 21 đạt mẫu sẵn (giữ audio gốc), 13 câu chỉnh đường cao độ rồi đo lại đạt, **1 câu không đạt** («А
+      ру́чка?», ИК-4: chỉnh xong Whisper nghe sai từ nên giữ audio gốc và báo).
+- [x] **Phát âm audio giọng máy** (`npm run verify:asr`, Whisper offline): small chép lại 3 940 file, medium nghe lại
+      288 file bị báo. **3 865 / 3 940 đạt (98,1 %)**; 75 file lệch (phần lớn từ đơn ngắn) đánh dấu ở `#/admin/audio`
+      (bộ lọc «Máy báo lệch») và liệt kê trong báo cáo.
+- [x] **Hiển thị:** đơn vị đạt đủ ba bước được gắn «đã kiểm chứng tự động» và bỏ khỏi «Chờ duyệt» ở `#/admin/review`
+      (trang vẫn giữ cho người duyệt sau này). **3 269 / 3 486 đơn vị (93,8 %)**; 217 còn lại kèm lý do máy chưa kiểm
+      được (audio 249 ghi chú, trọng âm 17, ngữ điệu 5). Trang Giới thiệu ghi số này và cách kiểm.
+- [ ] **Bản thu người thật từ Commons / Lingua Libre:** mã đã xong (chọn file đúng trọng âm, chỉ nhận CC0 / CC BY /
+      CC BY-SA, ghi tác giả và giấy phép từng file, ưu tiên giọng nữ, kiểm bằng Whisper, MP3 32 kbps mono), nhưng
+      **0 / 1 097 file tải được**: upload.wikimedia.org trả 429 cho mọi lần tải trong 1,5 giờ. App vẫn dùng giọng máy.
+      Cần chủ dự án quyết định (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
+      (`scripts/verify/cv_select.py`).
+- [x] Sửa: nhãn kiểm tự động dài làm `#/admin/audio` tràn ngang 777 px ở khổ điện thoại; xoá 15 file audio cũ không còn
+      dùng sau khi sửa trọng âm; bỏ file `.pyc` khỏi git.
+- [x] Kiểm tra: `npm run check` (lint, prettier, tsc, `validate:content --strict` 0 lỗi 0 cảnh báo, **326 unit test**);
+      e2e **228/228** (375 px và 1280 px); Lighthouse điện thoại 15 trang: hiệu năng 92–97, ba mục còn lại 100; JS lần
+      tải đầu **84,4 KB** gzip.
+- [x] Audio: **A0 2,19 MB, A1 19,56 MB, A2 11,14 MB, B1 0,10 MB** (gần như không đổi: 12 file đọc lại sau khi sửa trọng
+      âm, 13 file chỉnh ngữ điệu, xoá 15 file cũ). Bản thu người thật: 0 MB. `.git` 72 MB, thư mục làm việc (không tính
+      `node_modules`, `.cache`, `.venv`) 148 MB.
+- [x] Ảnh 375 px và 1280 px: `reports/screens/verify/` (không commit, gửi kèm PR).
+
+**Chưa làm / rủi ro:** máy không đánh giá được độ tự nhiên của bản dịch và lời giải thích — vẫn cần người duyệt; Whisper
+nghe từ rời kém nên một số file «lệch» có thể vẫn đúng, ngược lại «đạt» không chứng minh trọng âm đúng (Whisper không
+cho biết vị trí trọng âm); dữ liệu nguồn (~950 MB) và mô hình Whisper chỉ dùng lúc build, không đóng gói.
+
+**Bước tiếp theo:** chủ dự án chọn cách tải bản thu Commons (QUESTIONS 15); PR 3a-5 — A2-13…A2-17 (động từ chuyển động).
 
 ### PR 3a-4 — Thể động từ, mệnh lệnh thức, động từ khuyết thiếu (nhánh `claude/a2-aspect-1798044562`)
 

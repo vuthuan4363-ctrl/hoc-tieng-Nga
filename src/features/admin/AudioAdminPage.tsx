@@ -90,7 +90,8 @@ function ItemRow({
           {item.human && <Badge tone="ok">Người thật</Badge>}
           {!item.human && item.asr && (
             <Badge tone={item.asr.ok ? 'ok' : 'bad'}>
-              Whisper {item.asr.ok ? 'nghe đúng' : 'nghe lệch'} {Math.round(item.asr.score * 100)}%
+              Whisper {item.asr.ok ? 'nghe đúng' : 'nghe lệch'} · giống{' '}
+              {Math.round(item.asr.score * 100)}%
             </Badge>
           )}
           {item.ik && (
