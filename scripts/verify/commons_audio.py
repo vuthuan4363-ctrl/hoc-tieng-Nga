@@ -3,6 +3,8 @@ trong dữ liệu Wiktionary của kaikki.org), kiểm từng file rồi chuyể
 
   .venv/bin/python scripts/verify/commons_audio.py           # tải, kiểm, chuyển; ghi content/audio/human.json
   .venv/bin/python scripts/verify/commons_audio.py --dry-run # chỉ in thống kê
+  .venv/bin/python scripts/verify/commons_audio.py --finalize # không gọi mạng: chỉ dùng file đã tải về
+Chạy lại được nhiều lần: giấy phép, file gốc và kết quả kiểm được lưu trong .cache/verify/.
 
 Điều kiện nhận một file (mọi điều kiện đều tự động):
   1. Giấy phép (đọc từ Commons cho TỪNG file): CC0, CC BY hoặc CC BY-SA. Không nhận phạm vi công cộng
@@ -160,7 +162,7 @@ def to_mp3(src: str, dst: str) -> None:
     )
 
 
-def main(dry: bool) -> None:
+def main(dry: bool, finalize: bool = False) -> None:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     manifest = json.load(open(os.path.join(CACHE, "audio-manifest.json")))
     sounds = json.load(open(os.path.join(CACHE, "sources.json")))["sounds"]
@@ -200,7 +202,7 @@ def main(dry: bool) -> None:
     meta_path = os.path.join(CACHE, "commons-meta.json")
     meta = json.load(open(meta_path)) if os.path.exists(meta_path) else {}
     missing = [t for t in titles if t not in meta]
-    if missing:
+    if missing and not finalize:
         def save(part):
             json.dump({**meta, **part}, open(meta_path, "w"), ensure_ascii=False, indent=1)
 
@@ -221,6 +223,8 @@ def main(dry: bool) -> None:
     for t in titles:
         if t in checks:
             continue
+        if finalize and (t not in meta or not os.path.exists(os.path.join(RAW, re.sub(r"[^\w.-]", "_", t)))):
+            continue  # chưa tải: để lần chạy sau
         md = meta.get(t) or {}
         rec = {"license": md.get("license"), "author": md.get("author")}
         if not md.get("url") or not LICENSE_OK.match((md.get("license") or "").strip()):
@@ -258,7 +262,9 @@ def main(dry: bool) -> None:
     for akey, p in sorted(picks.items()):
         ok = []
         for t in p["files"]:
-            ck = checks.get(t, {})
+            if t not in checks:
+                continue  # chưa tải / chưa kiểm
+            ck = checks[t]
             if ck.get("reject"):
                 reasons["license" if "giấy phép" in ck["reject"] else "duration" if "độ dài" in ck["reject"] else "download"] += 1
                 continue
@@ -299,4 +305,4 @@ def main(dry: bool) -> None:
 
 
 if __name__ == "__main__":
-    main(dry="--dry-run" in sys.argv)
+    main(dry="--dry-run" in sys.argv, finalize="--finalize" in sys.argv)

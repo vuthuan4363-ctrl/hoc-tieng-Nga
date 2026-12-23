@@ -14,7 +14,7 @@ import p from '../pages.module.css';
 
 export const REVIEW_EXPORT_FORMAT = 'hoc-tieng-nga-review';
 
-type Filter = 'pending' | 'approved' | 'needs-fix' | 'all';
+type Filter = 'pending' | 'auto' | 'approved' | 'needs-fix' | 'all';
 
 function ItemRow({
   item,
@@ -41,6 +41,7 @@ function ItemRow({
               đã duyệt trong mã nguồn{item.reviewer ? ` (${item.reviewer})` : ''}
             </Badge>
           )}
+          {item.auto?.ok && <Badge tone="ok">đã kiểm chứng tự động</Badge>}
           {decision && (
             <Badge tone={decision.status === 'approved' ? 'ok' : 'warn'}>
               {decision.status === 'approved' ? 'duyệt' : 'cần sửa'}
@@ -54,6 +55,14 @@ function ItemRow({
           {item.id} · {item.file}
           {item.path && ` › ${item.path}`}
         </span>
+        {item.auto && !item.auto.ok && (
+          <ul class={p.sub} aria-label="Máy chưa kiểm chứng được">
+            {item.auto.notes.slice(0, 4).map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+            {item.auto.notes.length > 4 && <li>… và {item.auto.notes.length - 4} điểm nữa</li>}
+          </ul>
+        )}
         <label class={p.sub} for={nid}>
           Ghi chú
         </label>
@@ -116,7 +125,9 @@ export default function ReviewAdminPage() {
   const shown = items.filter((it) => {
     const d = decisions.get(it.id);
     if (filter === 'all') return true;
-    if (filter === 'pending') return !it.reviewed && !d;
+    // «Chờ duyệt» = máy chưa kiểm chứng được, chưa ai duyệt; «Đã kiểm tự động» = máy đã kiểm đủ.
+    if (filter === 'pending') return !it.reviewed && !d && !it.auto?.ok;
+    if (filter === 'auto') return !!it.auto?.ok;
     return d?.status === filter;
   });
 
@@ -147,10 +158,13 @@ export default function ReviewAdminPage() {
           quản lý mã nguồn để chạy <code>npm run apply:review -- review-….json</code>.
         </p>
       </div>
-      <Note tone="gold" title="Trạng thái duyệt chỉ hiện ở đây và ở trang Giới thiệu">
-        Nội dung tự soạn (có sự hỗ trợ của AI) đang ở trạng thái <code>reviewed: false</code> cho
-        tới khi có người duyệt. Để giao diện học gọn gàng, từng bài, từng Unit và thẻ tra từ không
-        còn gắn nhãn «chờ duyệt».
+      <Note tone="gold" title="Kiểm chứng tự động và duyệt bằng người">
+        Mỗi đơn vị được máy kiểm lúc build: trọng âm đối chiếu hai từ điển mở (OpenRussian,
+        Wiktionary), bảng 6 cách đối chiếu bảng biến cách, audio giọng máy được Whisper nghe lại,
+        câu ngữ điệu được đo cao độ. Đơn vị đạt đủ được gắn «đã kiểm chứng tự động» và không còn
+        tính là chờ duyệt. Máy không kiểm được độ tự nhiên của bản dịch và lời giải thích, nên người
+        duyệt vẫn có thể duyệt mọi đơn vị ở đây (trường <code>reviewed</code>, <code>reviewer</code>
+        ).
       </Note>
       <Card>
         <label class={p.fieldLabel} for="reviewer">
@@ -164,8 +178,9 @@ export default function ReviewAdminPage() {
           onBlur={() => void store.setMeta('reviewerName', name)}
         />
         <p class={p.sub}>
-          {items.length} đơn vị · {items.filter((i) => i.reviewed).length} đã duyệt trong mã nguồn ·{' '}
-          {decisions.size} đánh dấu trên máy này
+          {items.length} đơn vị · {items.filter((i) => i.auto?.ok).length} đã kiểm chứng tự động ·{' '}
+          {items.filter((i) => i.reviewed).length} đã duyệt trong mã nguồn · {decisions.size} đánh
+          dấu trên máy này
         </p>
         <div class="row">
           <Button variant="primary" disabled={decisions.size === 0} onClick={exportFile}>
@@ -179,6 +194,7 @@ export default function ReviewAdminPage() {
           {(
             [
               ['pending', 'Chờ duyệt'],
+              ['auto', 'Đã kiểm tự động'],
               ['approved', 'Đã duyệt'],
               ['needs-fix', 'Cần sửa'],
               ['all', 'Tất cả'],

@@ -1,7 +1,11 @@
 import { Card, Note } from '../../components/ui';
+import { loadCatalog } from '../../lib/data';
+import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
 
 export default function AboutPage() {
+  const cat = useAsync(() => loadCatalog(), []);
+  const auto = cat.status === 'ok' ? cat.data.autoVerified : undefined;
   return (
     <section class="stack">
       <div class={p.pageHead}>
@@ -31,9 +35,25 @@ export default function AboutPage() {
           Bài học, hội thoại, câu ví dụ và bài tập được soạn mới cho dự án này (có sự hỗ trợ của
           AI). Không sao chép giáo trình có bản quyền.
         </p>
-        <Note tone="gold" title="Nội dung đang chờ duyệt">
-          Toàn bộ nội dung hiện đang chờ giáo viên hoặc người bản ngữ duyệt. Nếu thấy chỗ chưa
-          chuẩn, hãy báo cho nhóm phát triển; bài đã duyệt sẽ được cập nhật trong các phiên bản sau.
+        <Note tone="gold" title="Kiểm chứng nội dung">
+          <p>
+            Mọi từ có dấu trọng âm được đối chiếu tự động với hai từ điển mở (OpenRussian và
+            Wiktionary); bảng 6 cách được so với bảng biến cách của từ điển; audio giọng máy được
+            phần mềm nhận dạng giọng nói (Whisper, chạy offline) nghe lại; câu luyện ngữ điệu được
+            đo cao độ so với mẫu ИК.
+            {auto && auto.total > 0 && (
+              <>
+                {' '}
+                Hiện có {auto.ok} / {auto.total} đơn vị nội dung (
+                {Math.round((auto.ok / auto.total) * 100)}%) đạt đủ các bước kiểm này; phần còn lại
+                đang chờ người duyệt.
+              </>
+            )}
+          </p>
+          <p>
+            Máy không đánh giá được độ tự nhiên của bản dịch và lời giải thích. Nếu thấy chỗ chưa
+            chuẩn, hãy báo cho nhóm phát triển.
+          </p>
         </Note>
       </Card>
       <Card>

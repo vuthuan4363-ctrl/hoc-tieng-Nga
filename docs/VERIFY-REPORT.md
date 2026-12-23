@@ -85,16 +85,15 @@ Mỗi ô so với ô cùng cách, cùng số của danh từ đó trong từng n
 
 | Kết quả                                           |     Số ô |  Tỉ lệ |
 | ------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                 |     1241 | 99.4 % |
+| Khớp cả hai nguồn                                 |     1242 | 99.5 % |
 | Khớp nguồn duy nhất có từ này                     |        6 |  0.5 % |
-| Khớp một nguồn, nguồn kia ghi khác                |        1 |  0.1 % |
+| Khớp một nguồn, nguồn kia ghi khác                |        0 |  0.0 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa) |        0 |  0.0 % |
 | Không có trong nguồn nào                          |        0 |  0.0 % |
 | **Tổng**                                          | **1248** |        |
 
 | Mục từ | Ô                | Nội dung | Kết quả | OpenRussian | Wiktionary    |
 | ------ | ---------------- | -------- | ------- | ----------- | ------------- |
-| tjotja | số nhiều, cách 4 | тётей    | variant | те́тей, тёть | тётей, тёть   |
 | lyudi  | số nhiều, cách 1 | лю́ди     | one     | —           | лю́ди          |
 | lyudi  | số nhiều, cách 2 | люде́й    | one     | —           | люде́й         |
 | lyudi  | số nhiều, cách 3 | лю́дям    | one     | —           | лю́дям, лю́дямъ |

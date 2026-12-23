@@ -23,7 +23,7 @@ test('thanh 11 phần: ẩn thanh cuộn, phần đang học trong tầm nhìn; 
   }
 });
 
-test('không còn nhãn «chờ duyệt» ở đầu Unit, bài tập, thẻ tra từ; vẫn ghi ở trang Giới thiệu', async ({
+test('không còn nhãn «chờ duyệt» ở đầu Unit, bài tập, thẻ tra từ; trang Giới thiệu ghi kết quả kiểm chứng', async ({
   page,
 }) => {
   for (const p of [
@@ -38,5 +38,7 @@ test('không còn nhãn «chờ duyệt» ở đầu Unit, bài tập, thẻ tra
     await expect(page.getByText(/chờ (giáo viên )?duyệt/)).toHaveCount(0);
   }
   await gotoApp(page, '/about');
-  await expect(page.getByText('Nội dung đang chờ duyệt')).toBeVisible();
+  await expect(page.getByText('Kiểm chứng nội dung')).toBeVisible();
+  // Số đơn vị đã kiểm chứng tự động lấy từ catalog (sinh lúc build).
+  await expect(page.getByText(/Hiện có \d+ \/ \d+ đơn vị nội dung \(\d+%\) đạt đủ/)).toBeVisible();
 });

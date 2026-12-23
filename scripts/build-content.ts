@@ -17,7 +17,15 @@
  * catalog.humanAudio và vào danh sách file offline của cấp dùng đoạn đó.
  */
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from 'node:fs';
 import { join } from 'node:path';
 import {
   type AudioIndexGroup,
@@ -45,6 +53,13 @@ import {
   walkStrings,
 } from './lib/content';
 import { DictIndex, loadMorph } from './lib/dict';
+import {
+  autoVerify,
+  type AsrResult,
+  type AutoInputs,
+  type IntonationResult,
+  type StressVerify,
+} from './lib/auto-verify';
 import pkg from '../package.json' with { type: 'json' };
 
 const c = loadContent();
@@ -261,12 +276,32 @@ const placement: PlacementItem[] = c.placements.flatMap(({ data: pf }) =>
 );
 if (placement.length) write('common/placement.json', placement);
 
-// Danh sách duyệt nội dung.
+// Danh sách duyệt nội dung, kèm kết quả kiểm chứng tự động (scripts/lib/auto-verify.ts).
+const readJson = <T>(p: string): T | null =>
+  existsSync(join(ROOT, p)) ? (JSON.parse(readFileSync(join(ROOT, p), 'utf8')) as T) : null;
+const autoInputs: AutoInputs = {
+  stress: readJson<StressVerify>('content/_generated/stress-verify.json'),
+  asr: readJson<AsrResult>('content/audio/asr.json'),
+  intonation: readJson<IntonationResult>('content/_generated/intonation.json'),
+  human: humanSet,
+};
+const audioByFile = new Map<string, { text: string; key: string }[]>();
+for (const it of allAudioUses) {
+  const f = it.source.split('#')[0]!;
+  if (!audioByFile.has(f)) audioByFile.set(f, []);
+  audioByFile.get(f)!.push({ text: it.text, key: it.key });
+}
 const review: ReviewItem[] = [];
 const R = (
-  x: Omit<ReviewItem, 'reviewed' | 'reviewer'>,
+  x: Omit<ReviewItem, 'reviewed' | 'reviewer' | 'auto'>,
   o: { reviewed: boolean; reviewer: string | null },
-) => review.push({ ...x, reviewed: o.reviewed, reviewer: o.reviewer });
+) =>
+  review.push({
+    ...x,
+    reviewed: o.reviewed,
+    reviewer: o.reviewer,
+    auto: autoVerify(o, x.file, audioByFile.get(x.file) ?? [], autoInputs),
+  });
 for (const { file, data: u } of c.units) {
   R({ id: u.id, file, path: '', kind: 'Unit', title: `${u.titleRu} — ${u.titleVi}` }, u);
   u.vocab.forEach((e, i) =>
@@ -348,6 +383,8 @@ if (c.demo)
     ),
   );
 write('common/review-index.json', review);
+const autoOk = review.filter((r) => r.auto?.ok).length;
+catalog.autoVerified = { total: review.length, ok: autoOk };
 
 // Danh sách nghe duyệt audio, nhóm theo Unit.
 function groupTitle(id: string): string {
@@ -358,6 +395,14 @@ function groupTitle(id: string): string {
   if (kind === 'demo') return 'Thư viện dạng bài tập';
   return id;
 }
+const asrOf = (key: string) => {
+  const r = autoInputs.asr?.files[key];
+  return r ? { ok: r.ok, score: r.score, ...(r.heard ? { heard: r.heard } : {}) } : undefined;
+};
+const commonsMeta =
+  readJson<{ commons?: Record<string, { author: string; license: string; source: string }> }>(
+    'content/audio/human.json',
+  )?.commons ?? {};
 const groups = new Map<string, AudioIndexGroup>();
 const unitTitle = new Map(
   c.units.map((u) => [u.file, `${u.data.id.toUpperCase()} · ${u.data.titleRu}`]),
@@ -379,6 +424,24 @@ for (const it of audioItems) {
     text: it.text,
     where,
     human: humanSet.has(it.key),
+    ...(asrOf(it.key) ? { asr: asrOf(it.key) } : {}),
+    ...(autoInputs.intonation?.items[it.key]
+      ? {
+          ik: {
+            ok: autoInputs.intonation.items[it.key]!.ok,
+            fails: autoInputs.intonation.items[it.key]!.fails,
+          },
+        }
+      : {}),
+    ...(commonsMeta[it.key]
+      ? {
+          credit: {
+            author: commonsMeta[it.key]!.author,
+            license: commonsMeta[it.key]!.license,
+            source: commonsMeta[it.key]!.source,
+          },
+        }
+      : {}),
   });
 }
 write('common/audio-index.json', [...groups.values()]);

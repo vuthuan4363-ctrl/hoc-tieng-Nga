@@ -282,8 +282,10 @@ def check(apply: bool) -> None:
                 cell = f"{num}{ci}"
                 s_or, s_wk = set(p_or.get(cell, [])), set(p_wk.get(cell, []))
                 cands = [canon(x) for x in re.split(r"\s*[,/]\s*", form)]
-                ok_or = any(x in s_or for x in cands)
-                ok_wk = any(x in s_wk for x in cands)
+                # Nguồn đôi khi viết е́ thay cho ё (OpenRussian: те́тей): cùng vị trí trọng âm, coi là khớp.
+                yo = lambda x, ss: x in ss or ("ё" in x and x.replace("ё", "е\u0301") in ss)
+                ok_or = any(yo(x, s_or) for x in cands)
+                ok_wk = any(yo(x, s_wk) for x in cands)
                 if ok_or and ok_wk:
                     kind = "verified"
                 elif ok_wk or ok_or:
