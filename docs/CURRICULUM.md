@@ -148,21 +148,25 @@ tự soạn, 3 truyện Толсто́й) theo `docs/PLAN-A2.md` mục 5.
 
 **A2 đã soạn** (PR 3a-2, 3a-3, theo `docs/PLAN-A2.md`; đủ 11 phần, `reviewed: false`):
 
-| Unit  | Chủ điểm                                | Ngữ pháp                                                                                           | Từ  | Bài luyện |
-| ----- | --------------------------------------- | -------------------------------------------------------------------------------------------------- | --- | --------- |
-| A2-01 | Сно́ва вме́сте — gặp lại sau kỳ nghỉ      | cách 2 số ít (danh từ, tính từ, đại từ sở hữu); без, для, по́сле, до, о́коло, кро́ме, от; из / с / от | 22  | 25        |
-| A2-02 | Пода́рки — quà tặng, ngày lễ             | cách 3 số ít; дари́ть, звони́ть, помога́ть, сове́товать, обеща́ть, жела́ть; к, по + cách 3               | 23  | 25        |
-| A2-03 | С кем ты дру́жишь? — bạn bè, sở thích    | cách 5 số ít; с + cách 5; быть / стать / рабо́тать кем; занима́ться, увлека́ться, горди́ться чем       | 23  | 25        |
-| A2-04 | Где э́то нахо́дится? — hỏi đường, vị trí  | над, под, пе́ред, за, ме́жду + cách 5; cách 6 đầy đủ (-ии, -и, -у́, tính từ, đại từ, о / об / обо)    | 23  | 25        |
-| A2-05 | Ты меня́ по́мнишь? — điện thoại, tin nhắn | đại từ nhân xưng ở 6 cách, н- sau giới từ, мы с + cách 5; свой, сам, себя́                          | 23  | 25        |
-| A2-06 | На ры́нке — chợ, cân đo, giá             | cách 2 số nhiều (-ов, -ев, -ей, bỏ đuôi, chèn о / е); số đếm + danh từ; đơn vị đo                  | 23  | 25        |
-| A2-07 | Сосе́ди по общежи́тию — ký túc xá         | số nhiều cách 3, 5, 6 (-ам, -ами, -ах), tính từ và đại từ; по + cách 3 số nhiều (по вечера́м)       | 23  | 25        |
-| A2-08 | Семе́йный пра́здник — Năm mới, Tết        | cách 4 số nhiều (động vật = cách 2, vật = cách 1); bảng tổng hợp 6 cách số nhiều; ИК-5             | 23  | 25        |
+| Unit  | Chủ điểm                                    | Ngữ pháp                                                                                                             | Từ  | Bài luyện |
+| ----- | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | --- | --------- |
+| A2-01 | Сно́ва вме́сте — gặp lại sau kỳ nghỉ          | cách 2 số ít (danh từ, tính từ, đại từ sở hữu); без, для, по́сле, до, о́коло, кро́ме, от; из / с / от                   | 22  | 25        |
+| A2-02 | Пода́рки — quà tặng, ngày lễ                 | cách 3 số ít; дари́ть, звони́ть, помога́ть, сове́товать, обеща́ть, жела́ть; к, по + cách 3                                 | 23  | 25        |
+| A2-03 | С кем ты дру́жишь? — bạn bè, sở thích        | cách 5 số ít; с + cách 5; быть / стать / рабо́тать кем; занима́ться, увлека́ться, горди́ться чем                         | 23  | 25        |
+| A2-04 | Где э́то нахо́дится? — hỏi đường, vị trí      | над, под, пе́ред, за, ме́жду + cách 5; cách 6 đầy đủ (-ии, -и, -у́, tính từ, đại từ, о / об / обо)                      | 23  | 25        |
+| A2-05 | Ты меня́ по́мнишь? — điện thoại, tin nhắn     | đại từ nhân xưng ở 6 cách, н- sau giới từ, мы с + cách 5; свой, сам, себя́                                            | 23  | 25        |
+| A2-06 | На ры́нке — chợ, cân đo, giá                 | cách 2 số nhiều (-ов, -ев, -ей, bỏ đuôi, chèn о / е); số đếm + danh từ; đơn vị đo                                    | 23  | 25        |
+| A2-07 | Сосе́ди по общежи́тию — ký túc xá             | số nhiều cách 3, 5, 6 (-ам, -ами, -ах), tính từ và đại từ; по + cách 3 số nhiều (по вечера́м)                         | 23  | 25        |
+| A2-08 | Семе́йный пра́здник — Năm mới, Tết            | cách 4 số nhiều (động vật = cách 2, vật = cách 1); bảng tổng hợp 6 cách số nhiều; ИК-5                               | 23  | 25        |
+| A2-09 | Что ты сде́лала вчера́? — việc nhà, cuối tuần | thể ở quá khứ: quá trình / kết quả, một lần / nhiều lần, nối tiếp / cùng lúc; So với tiếng Việt: đã, đang, xong, rồi | 23  | 25        |
+| A2-10 | Пла́ны на ле́то — kế hoạch, kỳ thi            | tương lai бу́ду + НСВ / СВ; cách tạo cặp thể, cặp khác gốc; сдава́ть / сдать                                           | 23  | 25        |
+| A2-11 | Как пригото́вить борщ? — nấu ăn, mời khách   | mệnh lệnh thức -й / -и / -ь, ngoại lệ, дава́й + мы; thể trong mệnh lệnh và mệnh lệnh phủ định; ИК-2                   | 23  | 25        |
+| A2-12 | Я научу́сь! — kỹ năng, thể thao              | уме́ть / мочь / знать; на́до, мо́жно, нельзя́ + НСВ / СВ; нача́ть, продолжа́ть + НСВ; ngắt nhịp câu dài                    | 23  | 25        |
 
 Mỗi Unit có bài kiểm tra cuối 10 câu. **Bảng tra nhanh A2** (`content/reference/a2.json`): đuôi tính từ, мой / наш /
 э́тот, đại từ nhân xưng, nhóm danh từ đặc biệt, giới từ và động từ theo cách (3a-2); danh từ số nhiều gốc mềm, cách 2
-số nhiều, số nhiều bất quy tắc, tính từ và đại từ số nhiều (3a-3). Cặp thể và động từ chuyển động thêm cùng PR 3a-4,
-3a-5. **Bảng 6 cách** (trường `cases`) có ở 91 danh từ A0–A2, dùng cho thẻ tra từ và trò chơi «Chuỗi cách».
+số nhiều, số nhiều bất quy tắc, tính từ và đại từ số nhiều (3a-3). Thể động từ (chọn thể theo kiểu câu), cặp thể A1–A2
+theo cách tạo, thì tương lai, mệnh lệnh thức, мочь / уме́ть / на́до / нельзя́ (3a-4). Động từ chuyển động thêm cùng PR 3a-5. **Bảng 6 cách** (trường `cases`) có ở 91 danh từ A0–A2, dùng cho thẻ tra từ và trò chơi «Chuỗi cách».
 
 **Khung ngữ pháp A1** (mục 4.2) đã phủ đủ, kể cả мне нра́вится, số thứ tự và ngày tháng. **Từ vựng:** từ điển có 651 mục
 cấp A1 (cộng 131 mục A0 là 782), xấp xỉ mức ~780 của tối thiểu từ vựng ТРКИ Элементарный. Danh sách bổ sung (2026-12-22)

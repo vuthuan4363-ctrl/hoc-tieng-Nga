@@ -240,4 +240,19 @@ Mỗi mục: quyết định — lý do — hệ quả.
       các phần A0-05 chạy axe (không vi phạm, không lỗi JS), axe ngay sau khi đổi phần. Đã loại trừ: thiếu audio, URL
       ngoài, hiệu ứng SVG, nội dung xáo trộn ngẫu nhiên, IndexedDB tạo trước app. Lỗi «chờ sai phần» ở trên là nguyên
       nhân khả dĩ nhất (khớp test này) nhưng chưa chứng minh được. Từ nay chạy e2e luôn lưu toàn bộ log ra file để giữ
-      thông báo lỗi.
+      thông báo lỗi. Sau khi sửa: 30 lần chạy riêng A0-05 khổ điện thoại liên tiếp và toàn bộ e2e (222 test) đều
+      qua.
+
+43. **Thể động từ trong dữ liệu và công cụ** (PR 3a-4, 2026-12-23).
+    - **Cặp thể** (`aspectPair`) nay bắt buộc hai chiều và khác thể: `validate:content` báo lỗi nếu де́лать trỏ tới
+      сде́лать mà сде́лать không trỏ lại, hoặc hai mục cùng НСВ / cùng СВ. 50 cặp A1–A2 đã gắn đủ hai chiều; thẻ tra từ
+      hiện cặp của mỗi động từ.
+    - **Phân tích hình thái theo thể.** pymorphy3 có thể chọn nhầm từ đồng tự khác thể (наре́зать СВ bị nhận là нареза́ть
+      НСВ). `build_lemmas.py` nay lọc phân tích theo thể của mục từ (`impf` / `perf`); `collect-tokens.ts` truyền thể.
+    - **Phương án nhiễu chỉ dùng dạng có thật.** Bài chọn thể và trắc nghiệm lấy dạng sai từ thể kia, thì khác hoặc ngôi
+      khác, không dùng dạng không có thật như «чита́и», «положь». Validator vốn đã chặn từ không có trong từ điển; quy tắc này ghi vào
+      `docs/CONTENT-GUIDE.md` để người soạn sau không bịa dạng sai.
+    - **Bài «sửa lỗi»** chỉ thay đúng một từ, nên lỗi «бу́ду + СВ» được soạn thành câu mà một từ sửa là đủ
+      (бу́ду сдать → сдава́ть), không dùng câu cần sửa hai từ (бу́ду купи́ть → куплю́).
+    - **Mục lục bảng tra** cuộn tới tiêu đề có `scroll-margin-top` bằng chiều cao thanh trên; trước đây trên điện
+      thoại tiêu đề bị thanh dính che (test e2e mới hỏng trên mã cũ).

@@ -22,7 +22,21 @@
 - [x] **A2-12 «Я научу́сь!»** — học trượt băng, kỹ năng; уме́ть / мочь / знать; на́до, мо́жно, нельзя́ + НСВ hay СВ
       (cấm hay không thể); нача́ть, продолжа́ть + НСВ; ngắt nhịp câu dài. 23 từ, 25 bài luyện (9 bài chọn thể),
       10 câu kiểm tra; giọng baya + kseniya, bài nghe xenia.
-- [ ] Bảng tra cặp thể, kiểm thử toàn bộ, tài liệu, PR.
+- [x] **Bảng tra nhanh A2**, 5 mục mới: chọn thể theo kiểu câu (gom quy tắc A2-09…A2-12, «So với tiếng Việt»), cặp
+      thể A1–A2 theo cách tạo (tiền tố, hậu tố, khác gốc), thì tương lai, mệnh lệnh thức, мочь / уме́ть / на́до / нельзя́.
+- [x] `validate`: cặp thể phải hai chiều và khác thể (DECISIONS mục 43); 50 cặp A1–A2 gắn đủ.
+- [x] Bảng tra: bấm mục lục, tiêu đề không còn bị thanh trên che ở khổ điện thoại (test e2e mới).
+- [x] Kiểm tra: `validate:content --strict` 0 lỗi 0 cảnh báo; 319 unit test; e2e **224/224** (375 px và 1280 px);
+      A0-05 khổ điện thoại 30/30 lần chạy liên tiếp; JS lần tải đầu **84,4 KB** gzip; Lighthouse điện thoại 15 trang:
+      hiệu năng 92–97, ba mục còn lại 100.
+- [x] Audio: **A0 2,2 MB, A1 19,6 MB (không đổi); A2 7,3 → 11,1 MB** (1 187 file; thêm 399 file: A2-09 1,08 MB,
+      A2-10 0,96 MB, A2-11 0,84 MB, A2-12 0,95 MB); B1 0,1 MB. `.git` 70 MB.
+- [x] Ảnh 375 px và 1280 px: `reports/screens/a2-aspect/` (không commit, gửi kèm PR).
+
+**Chưa làm / rủi ro:** ví dụ và giải thích về thể do máy soạn, cần giáo viên duyệt kỹ nhất phần «So với tiếng Việt» và
+các câu chọn thể (một số ngữ cảnh người bản ngữ có thể chấp nhận cả hai thể); ngữ điệu ИК-2, ИК-3 do giọng máy đọc.
+
+**Bước tiếp theo:** PR 3a-5 — A2-13…A2-17 (động từ chuyển động), trò chơi «Động từ chuyển động».
 
 ## PR đã gộp
 
