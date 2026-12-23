@@ -1,11 +1,13 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #13 đã gộp; PR 3a-2 (#14, A2-01…A2-04) và PR 3a-3 (A2-05…A2-08) đang mở
+## Trạng thái: PR #2 đến #15 đã gộp; PR 3a-4 (A2-09…A2-12) đang làm
 
-### PR 3a-3 — Đại từ và số nhiều A2, trò chơi «Chuỗi cách» (nhánh `claude/a2-plural-1798038214`)
+## PR đã gộp
 
-Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR, câu hỏi 4: có làm «Chuỗi cách»). Nhánh tạo từ nhánh của PR #14
-(chưa gộp), nên PR này chứa cả các commit của #14; gộp #14 trước thì diff chỉ còn phần 3a-3.
+### PR 3a-3 — Đại từ và số nhiều A2, trò chơi «Chuỗi cách» (nhánh `claude/a2-plural-1798038214`, PR #15, đã gộp)
+
+Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR, câu hỏi 4: có làm «Chuỗi cách»). Nhánh tạo từ nhánh của PR #14;
+#14 đã gộp (2026-12-23), nên diff chỉ còn phần 3a-3.
 
 - [x] **4 Unit đủ 11 phần**, giọng nữ (kseniya, xenia, baya), `reviewed: false`, mỗi Unit 23 từ, 25 bài luyện, bài
       kiểm tra cuối 10 câu:
@@ -38,7 +40,7 @@ duyệt xem lại; câu ИК-5 do giọng máy đọc, ngữ điệu cảm thán
 
 **Bước tiếp theo:** PR 3a-4 — A2-09…A2-12 (thể động từ, mệnh lệnh, khuyết thiếu).
 
-### PR 3a-2 — Cách số ít A2 (nhánh `claude/a2-cases-1797945620`)
+### PR 3a-2 — Cách số ít A2 (nhánh `claude/a2-cases-1797945620`, PR #14, đã gộp)
 
 Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR): Unit A2-01…A2-04 và bảng tra A2 phần cách. Nhánh tạo từ
 `main` sau khi gộp #11…#13.
@@ -68,8 +70,6 @@ Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR): Unit A2-01…A
 - [x] Ảnh 375 px và 1280 px: `reports/screens/a2/` (không commit, gửi kèm PR).
 
 **Bước tiếp theo:** PR 3a-3 — A2-05…A2-08 (đại từ, số nhiều) và trò chơi «Chuỗi cách» (đã làm, xem trên).
-
-## PR đã gộp
 
 ### PR «Hoàn thiện trải nghiệm» (nhánh `claude/ux-polish-1797941759`)
 
