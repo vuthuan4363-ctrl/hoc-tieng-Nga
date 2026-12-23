@@ -2,6 +2,21 @@
 
 ## Trạng thái: PR #2 đến #15 đã gộp; PR 3a-4 (A2-09…A2-12) đang làm
 
+## PR đang làm
+
+### PR 3a-4 — Thể động từ, mệnh lệnh thức, động từ khuyết thiếu (nhánh `claude/a2-aspect-1798044562`)
+
+- [x] Sửa ba lỗi chập chờn (DECISIONS mục 42): «Chuỗi cách» và «Nghe và gõ» xoá ô nhập sau lần vẽ đầu (main đỏ sau
+      #15); chế độ tối mất sau khi tải lại (ghi IndexedDB bị huỷ); smoke test chờ nhầm tiêu đề của phần trước.
+- [x] **A2-09 «Что ты сде́лала вчера́?»** — việc nhà, cuối tuần; thể ở quá khứ: quá trình / kết quả, một lần / nhiều
+      lần, nối tiếp / cùng lúc; «So với tiếng Việt» (đã, đang, xong, rồi, hay / thường); 10 cặp thể mới (gắn
+      `aspectPair` cho động từ НСВ ở A1-05, A1-06, A1-14, A1-22, A2-02, A2-07); trọng âm quá khứ была́, начала́,
+      поняла́. 23 từ, 25 bài luyện (10 bài chọn thể), 10 câu kiểm tra; giọng xenia + kseniya.
+- [ ] A2-10 «Пла́ны на ле́то» — tương lai НСВ / СВ, cách tạo cặp thể.
+- [ ] A2-11 «Как пригото́вить борщ?» — mệnh lệnh thức, thể trong mệnh lệnh, ИК-2.
+- [ ] A2-12 «Я научу́сь!» — мочь / уме́ть, на́до / нельзя́ + thể, начина́ть + НСВ.
+- [ ] Bảng tra cặp thể, kiểm thử toàn bộ, tài liệu, PR.
+
 ## PR đã gộp
 
 ### PR 3a-3 — Đại từ và số nhiều A2, trò chơi «Chuỗi cách» (nhánh `claude/a2-plural-1798038214`, PR #15, đã gộp)
