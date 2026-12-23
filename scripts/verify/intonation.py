@@ -324,7 +324,11 @@ def main(only_check: bool) -> int:
             ok0, fails0, nums0 = check(t, f0, plan.regions, ref)
             if not done:
                 entry["before"] = {"ok": ok0, "fails": fails0, "measure": nums0}
-            if not done and not only_check:
+            if not done and not only_check and ok0:
+                # Đã đạt mẫu ngay từ đầu: giữ nguyên audio gốc, không chỉnh.
+                ok, fails, nums = ok0, fails0, nums0
+                entry["outMd5"] = md5(mp3)
+            elif not done and not only_check:
                 from asr_check import decode, norm, similarity
 
                 # Whisper viết theo âm nghe được (э́то → «эта»): gộp nguyên âm bị giảm ở cả hai bên trước khi so.
