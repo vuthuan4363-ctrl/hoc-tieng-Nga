@@ -19,7 +19,9 @@
       mệnh lệnh (nhờ = СВ; mời, bao lâu, lặp lại = НСВ; не + НСВ; не забу́дь); ИК-2 trong câu nhờ. 23 từ, 25 bài
       luyện (8 bài chọn thể), 10 câu kiểm tra; giọng baya + kseniya, bài nghe xenia. `build_lemmas.py` chọn phân tích
       pymorphy3 cùng thể với mục từ (нареза́ть / наре́зать).
-- [ ] A2-12 «Я научу́сь!» — мочь / уме́ть, на́до / нельзя́ + thể, начина́ть + НСВ.
+- [x] **A2-12 «Я научу́сь!»** — học trượt băng, kỹ năng; уме́ть / мочь / знать; на́до, мо́жно, нельзя́ + НСВ hay СВ
+      (cấm hay không thể); нача́ть, продолжа́ть + НСВ; ngắt nhịp câu dài. 23 từ, 25 bài luyện (9 bài chọn thể),
+      10 câu kiểm tra; giọng baya + kseniya, bài nghe xenia.
 - [ ] Bảng tra cặp thể, kiểm thử toàn bộ, tài liệu, PR.
 
 ## PR đã gộp
