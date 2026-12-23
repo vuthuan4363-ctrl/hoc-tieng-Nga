@@ -1251,7 +1251,7 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
         <path d="M60 252 q60 -24 120 0 v-90 q-60 -24 -120 0z" fill="#FFFFFF" />
         <path d="M180 252 q60 -24 120 0 v-90 q-60 -24 -120 0z" fill="#E9EDFF" />
         <path d="M180 162 v90" stroke="#5670F5" stroke-width="4" />
-        <g stroke="#93A2FF" stroke-width="6" stroke-linecap="round">
+        <g stroke="#93A2FF" stroke-width="6" stroke-linecap="round" fill="none">
           <path d="M80 180 q40 -14 80 0" />
           <path d="M80 204 q40 -14 80 0" />
           <path d="M200 180 q40 -14 80 0" />
