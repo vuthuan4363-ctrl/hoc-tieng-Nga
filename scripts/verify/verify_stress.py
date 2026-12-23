@@ -164,11 +164,16 @@ def build_index() -> None:
                             if c:
                                 paradigms["wk"][wk][f"{num}{ci}"].add(c)
             if wk in wanted:
+                canonical = next(
+                    (canon(f["form"]) for f in e.get("forms", []) if "canonical" in f.get("tags", [])),
+                    canon(word),
+                )
                 for s in e.get("sounds", []):
                     if s.get("mp3_url") or s.get("ogg_url"):
                         sounds.setdefault(wk, []).append(
                             {
                                 "word": word,
+                                "canonical": canonical,
                                 "pos": e.get("pos"),
                                 "audio": s.get("audio"),
                                 "mp3": s.get("mp3_url"),

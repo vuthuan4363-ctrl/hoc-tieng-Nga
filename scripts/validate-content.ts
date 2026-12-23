@@ -35,6 +35,8 @@ import {
   countVowels,
   lookupKey,
   missingStress,
+  nfc,
+  ruWords,
   stressedVowelIndex,
   tokenize,
 } from '../src/lib/russian';
@@ -112,6 +114,35 @@ for (const { file, data: u } of c.units) {
     if (!ex.id.startsWith(`${u.id}.`)) warn(file, path, `id bài tập nên bắt đầu bằng "${u.id}."`);
   }
   const practiceIds = new Set(u.practice.map((e) => e.id));
+  // Ngữ điệu mẫu: từ tâm phải có trong câu, đúng thứ tự; ИК-5 đi theo cặp (lên giọng, hạ giọng).
+  u.pronunciation.drill.forEach((d, i) => {
+    if (!d.ik) return;
+    const ws = ruWords(d.ru).map((w) => nfc(w));
+    let from = 0;
+    d.ik.forEach((k, j) => {
+      const at = ws.indexOf(nfc(k.word), from);
+      if (at < 0)
+        err(
+          file,
+          `pronunciation.drill[${i}].ik[${j}]`,
+          `«${k.word}» không có trong câu (hoặc sai thứ tự)`,
+        );
+      else from = at + 1;
+    });
+    const fives = d.ik.map((k) => k.type === 5);
+    for (let j = 0; j < fives.length;) {
+      if (!fives[j]) j++;
+      else if (fives[j + 1]) j += 2;
+      else {
+        err(
+          file,
+          `pronunciation.drill[${i}].ik[${j}]`,
+          'ИК-5 cần hai từ liền nhau: lên giọng rồi hạ giọng',
+        );
+        j++;
+      }
+    }
+  });
   for (const id of u.pronunciation.exercises)
     if (!practiceIds.has(id))
       err(file, 'pronunciation.exercises', `"${id}" không có trong phần luyện tập`);
@@ -618,9 +649,37 @@ interface HumanSpeaker {
   consentSigned: string;
   license: string;
 }
+/** Bản thu lấy từ Wikimedia Commons / Lingua Libre (scripts/verify/commons_audio.py). */
+interface CommonsAudio {
+  text: string;
+  file: string;
+  source: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+}
 const humanMeta = JSON.parse(
   readFileSync(join(ROOT, 'content', 'audio', 'human.json'), 'utf8'),
-) as { speakers: HumanSpeaker[]; files: Record<string, string> };
+) as {
+  speakers: HumanSpeaker[];
+  files: Record<string, string>;
+  commons?: Record<string, CommonsAudio>;
+};
+// Chỉ nhận giấy phép cho phép phát tán kèm ghi công: CC0, CC BY, CC BY-SA.
+const COMMONS_LICENSE = /^(CC0( 1\.0)?|CC[ -]BY([ -]SA)?[ -]\d\.\d( [a-z-]+)?)$/i;
+for (const [k, a] of Object.entries(humanMeta.commons ?? {})) {
+  const where = `commons.${k}`;
+  if (!COMMONS_LICENSE.test(a.license ?? ''))
+    err(
+      'content/audio/human.json',
+      where,
+      `giấy phép «${a.license}» không thuộc CC0 / CC BY / CC BY-SA`,
+    );
+  if (!a.author || !a.source?.startsWith('https://commons.wikimedia.org/') || !a.file)
+    err('content/audio/human.json', where, 'thiếu tác giả, tên file hoặc liên kết nguồn Commons');
+  if (audioKey('kseniya', a.text) !== k && !audioItems.some((it) => it.text === a.text))
+    warn('content/audio/human.json', where, `văn bản «${a.text}» không còn trong nội dung`);
+}
 const humanSpeakers = new Map(humanMeta.speakers.map((sp) => [sp.id, sp]));
 humanMeta.speakers.forEach((sp, i) => {
   if (!sp.name || !/^\d{4}-\d{2}-\d{2}$/.test(sp.consentSigned ?? '') || !sp.license)
@@ -636,11 +695,12 @@ if (existsSync(HUMAN)) {
   for (const f of readdirSync(HUMAN)) {
     if (f.startsWith('.') || f === 'README.md') continue;
     const sp = humanMeta.files[f.slice(0, -4)];
-    if (f.endsWith('.mp3') && (!sp || !humanSpeakers.has(sp)))
+    const fromCommons = humanMeta.commons?.[f.slice(0, -4)];
+    if (f.endsWith('.mp3') && !fromCommons && (!sp || !humanSpeakers.has(sp)))
       err(
         `public/audio/human/${f}`,
         '',
-        'bản thu chưa ghi người thu (hoặc người thu chưa có giấy đồng ý) trong content/audio/human.json',
+        'bản thu chưa ghi người thu (có giấy đồng ý) hoặc nguồn Commons có giấy phép trong content/audio/human.json',
       );
     if (!f.endsWith('.mp3')) warn(`public/audio/human/${f}`, '', 'chỉ nhận file .mp3');
     else if (!keys.has(f.slice(0, -4)))

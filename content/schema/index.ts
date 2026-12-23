@@ -551,7 +551,23 @@ export const unitSchema = z
     pronunciation: section({
       id,
       blocks: z.array(blockSchema).min(1),
-      drill: z.array(audioTextSchema.extend({ vi: z.string().optional() })).min(3),
+      drill: z
+        .array(
+          audioTextSchema.extend({
+            vi: z.string().optional(),
+            /**
+             * Ngữ điệu mẫu: mỗi cụm ngữ điệu (синта́гма) một mục, theo thứ tự trong câu — từ mang tâm
+             * ngữ điệu (viết như trong câu, có trọng âm) và loại ИК. ИК-5 cần hai mục liền nhau: từ lên
+             * giọng rồi từ hạ giọng. Dùng lúc build để chỉnh cao độ audio giọng máy theo mẫu
+             * (scripts/verify/intonation.py) và kiểm lại bằng cách đo F0.
+             */
+            ik: z
+              .array(z.object({ word: ru, type: z.number().int().min(1).max(5) }).strict())
+              .min(1)
+              .optional(),
+          }),
+        )
+        .min(3),
       exercises: z.array(id).min(1),
     }),
     /** 6. Luyện tập: 15–40 bài, thứ tự từ dễ đến khó. */

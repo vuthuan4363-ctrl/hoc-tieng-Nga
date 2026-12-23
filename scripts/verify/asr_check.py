@@ -109,7 +109,8 @@ def main() -> None:
         for line in open(done_path):
             r = json.loads(line)
             done[r["file"]] = r
-    todo = [m for m in manifest if m["file"] not in done]
+    # Chép lại khi file đổi (sinh lại giọng máy, chỉnh ngữ điệu): so mã băm nội dung.
+    todo = [m for m in manifest if done.get(m["file"], {}).get("md5") != file_md5(os.path.join(ROOT, m["file"]))]
     if args.flagged:
         small = {}
         for line in open(os.path.join(CACHE, "asr-small.jsonl")):
@@ -144,24 +145,34 @@ def main() -> None:
             heard = " ".join(s.text.strip() for s in segs).strip()
             ref, hyp = norm(m["text"]), norm(heard)
             score = round(similarity(ref, hyp), 3)
-            fh.write(json.dumps({"file": m["file"], "heard": heard, "score": score}, ensure_ascii=False) + "\n")
+            rec = {"file": m["file"], "heard": heard, "score": score, "md5": file_md5(os.path.join(ROOT, m["file"]))}
+            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
             fh.flush()
             if i % 100 == 0:
                 print(f"  {i}/{len(todo)}", flush=True)
+
+
+def file_md5(path: str) -> str:
+    import hashlib
+
+    return hashlib.md5(open(path, "rb").read()).hexdigest()
 
 
 def summarize() -> None:
     """Gộp kết quả: lượt medium (nếu có) quyết định cho file lượt small báo lệch."""
     manifest = {m["file"]: m for m in json.load(open(os.path.join(CACHE, "audio-manifest.json")))}
     res = {}
+    md5s: dict[str, str] = {}
     for model in ("small", "medium"):
         p = os.path.join(CACHE, f"asr-{model}.jsonl")
         if not os.path.exists(p):
             continue
         for line in open(p):
             r = json.loads(line)
-            if r["file"] not in manifest:
-                continue
+            if r["file"] not in manifest or r.get("md5") != md5s.setdefault(
+                r["file"], file_md5(os.path.join(ROOT, r["file"]))
+            ):
+                continue  # file đã đổi sau lần chép này
             prev = res.get(r["file"])
             # Lượt sau chỉ thay kết quả nếu nghe khớp hơn (Whisper nhỏ hay nghe nhầm từ đơn).
             if prev is None or r["score"] > prev["score"]:
