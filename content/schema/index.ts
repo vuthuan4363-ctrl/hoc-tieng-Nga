@@ -52,9 +52,14 @@ export const ART_NAMES = [
   'gifts',
   'friends',
   'map',
+  'phone',
+  'stall',
+  'neighbors',
+  'newyear',
   'game-match',
   'game-listen',
   'game-stress',
+  'game-cases',
 ] as const;
 export type ArtName = (typeof ART_NAMES)[number];
 

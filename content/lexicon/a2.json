@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/json/lexicon.schema.json",
   "level": "a2",
-  "description": "Từ bổ sung cấp A2 dùng trong ngân hàng câu hỏi xếp lớp. Khi soạn các Unit A2, chuyển từ tương ứng vào unit.json.",
+  "description": "Từ bổ sung cấp A2: từ dùng trong ngân hàng câu hỏi xếp lớp, tên riêng, từ phụ trong hội thoại và ví dụ. Từ mới chính thức của từng Unit nằm trong file unit.json.",
   "entries": [
     {
       "id": "zabyt",
@@ -381,6 +381,238 @@
       "ru": "так",
       "ipa": "tak",
       "vi": ["như vậy, như thế", "rất, thật"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "allo",
+      "ru": "алло́",
+      "ipa": "ɐˈlo",
+      "vi": ["a lô (khi nghe, gọi điện thoại)"],
+      "pos": "interj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "srazu",
+      "ru": "сра́зу",
+      "ipa": "ˈsrazʊ",
+      "vi": ["ngay, lập tức"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zdorovo",
+      "ru": "здо́рово",
+      "ipa": "ˈzdorəvə",
+      "vi": ["hay quá, tuyệt (khẩu ngữ)"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peredat",
+      "ru": "переда́ть",
+      "ipa": "pʲɪrʲɪˈdatʲ",
+      "vi": ["chuyển, đưa", "chuyển lời (переда́ть приве́т)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "переда́м",
+        "pres2sg": "переда́шь",
+        "pres3pl": "передаду́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyazatelno",
+      "ru": "обяза́тельно",
+      "ipa": "ɐbʲɪˈzatʲɪlʲnə",
+      "vi": ["nhất định, chắc chắn"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pravda",
+      "ru": "пра́вда",
+      "ipa": "ˈpravdə",
+      "vi": ["sự thật", "thật à? (khi ngạc nhiên)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пра́вды"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "katya",
+      "ru": "Ка́тя",
+      "ipa": "ˈkatʲə",
+      "vi": ["Katya (tên nữ, tên gọi thân mật của Ekaterina)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odnoklassnik",
+      "ru": "однокла́ссник",
+      "ipa": "ədnɐˈklasʲnʲɪk",
+      "vi": ["bạn cùng lớp (nam, ở trường phổ thông)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "однокла́ссника",
+        "nomPl": "однокла́ссники"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rasskazat",
+      "ru": "рассказа́ть",
+      "ipa": "rəskɐˈzatʲ",
+      "vi": ["kể (một lần, xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "расскажу́",
+        "pres2sg": "расска́жешь",
+        "pres3pl": "расска́жут"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sveta",
+      "ru": "Све́та",
+      "ipa": "ˈsvʲetə",
+      "vi": ["Sveta (tên nữ, tên gọi thân mật của Svetlana)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ves",
+      "ru": "весь",
+      "ipa": "vʲesʲ",
+      "vi": ["tất cả, cả, toàn bộ"],
+      "pos": "pron",
+      "forms": {
+        "fem": "вся",
+        "neut": "всё",
+        "plural": "все"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "togda",
+      "ru": "тогда́",
+      "ipa": "tɐɡˈda",
+      "vi": ["khi đó, lúc ấy", "vậy thì"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prigotovit",
+      "ru": "пригото́вить",
+      "ipa": "prʲɪɡɐˈtovʲɪtʲ",
+      "vi": ["nấu (xong), chuẩn bị"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пригото́влю",
+        "pres2sg": "пригото́вишь",
+        "pres3pl": "пригото́вят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "inostranets",
+      "ru": "иностра́нец",
+      "ipa": "ɪnɐˈstranʲɪt͡s",
+      "vi": ["người nước ngoài (nam)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "иностра́нца",
+        "nomPl": "иностра́нцы"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "znakomitsya",
+      "ru": "знако́миться",
+      "ipa": "znɐˈkomʲɪt͡sə",
+      "vi": ["làm quen"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "знако́млюсь",
+        "pres2sg": "знако́мишься",
+        "pres3pl": "знако́мятся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prosto",
+      "ru": "про́сто",
+      "ipa": "ˈprostə",
+      "vi": ["đơn giản", "chỉ, cứ"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tikho",
+      "ru": "ти́хо",
+      "ipa": "ˈtʲixə",
+      "vi": ["khẽ, nhỏ tiếng", "yên tĩnh"],
       "pos": "adv",
       "examples": [],
       "tags": [],

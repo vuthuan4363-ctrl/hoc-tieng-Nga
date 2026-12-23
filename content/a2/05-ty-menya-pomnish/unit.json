@@ -1,0 +1,1986 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-05",
+  "level": "a2",
+  "order": 5,
+  "titleRu": "Ты меня́ по́мнишь?",
+  "titleVi": "Bạn còn nhớ mình không? · điện thoại, tin nhắn, đại từ",
+  "minutes": 55,
+  "art": "phone",
+  "topics": ["điện thoại", "tin nhắn", "mạng xã hội"],
+  "goals": [
+    "Gọi điện, nhắn tin và hẹn gặp một người bạn cũ.",
+    "Dùng đại từ nhân xưng ở cả 6 cách, kể cả dạng có н- sau giới từ (с ней, о нём).",
+    "Phân biệt свой với его́, её; dùng сам và себя́.",
+    "Nói «tôi với ai đó» bằng мы с + cách 5.",
+    "Đọc đúng nguyên âm sau ж, ш, ц."
+  ],
+  "vocab": [
+    {
+      "id": "otvetit",
+      "ru": "отве́тить",
+      "ipa": "ɐtˈvʲetʲɪtʲ",
+      "vi": ["trả lời (một lần, xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "otvechat",
+      "forms": {
+        "pres1sg": "отве́чу",
+        "pres2sg": "отве́тишь",
+        "pres3pl": "отве́тят"
+      },
+      "note": "Cặp thể: отвеча́ть — отве́тить. отве́тить кому́ (cách 3) на что (cách 4): Отве́ть мне на сообще́ние! Ở ngôi я, т đổi thành ч: отве́чу.",
+      "examples": [
+        {
+          "ru": "Я сейча́с отве́чу тебе́.",
+          "vi": "Mình trả lời bạn ngay đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "set",
+      "ru": "сеть",
+      "ipa": "sʲetʲ",
+      "vi": ["mạng, mạng lưới"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "се́ти",
+        "nomPl": "се́ти"
+      },
+      "note": "социа́льная сеть = mạng xã hội. Ở đâu: в сети́ (đuôi có nhấn, như в лесу́).",
+      "examples": [
+        {
+          "ru": "Я нашла́ её в социа́льной сети́.",
+          "vi": "Tôi tìm thấy cô ấy trên mạng xã hội."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sotsialnyj",
+      "ru": "социа́льный",
+      "ipa": "sət͡sɨˈalʲnɨj",
+      "vi": ["xã hội"],
+      "pos": "adj",
+      "forms": {
+        "fem": "социа́льная",
+        "neut": "социа́льное",
+        "plural": "социа́льные"
+      },
+      "note": "ц luôn cứng nên и sau ц đọc gần [ы].",
+      "examples": [
+        {
+          "ru": "У тебя́ есть социа́льные се́ти?",
+          "vi": "Bạn có dùng mạng xã hội không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svoj",
+      "ru": "свой",
+      "ipa": "svoj",
+      "vi": ["của mình (của chính chủ ngữ)"],
+      "pos": "pron",
+      "forms": {
+        "fem": "своя́",
+        "neut": "своё",
+        "plural": "свои́"
+      },
+      "note": "Chia giống мой: свое́й ма́ме, со свои́м дру́гом. Không dùng trong chủ ngữ.",
+      "examples": [
+        {
+          "ru": "Ма́ша звони́т свое́й ма́ме.",
+          "vi": "Masha gọi cho mẹ mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sam",
+      "ru": "сам",
+      "ipa": "sam",
+      "vi": ["tự mình, chính mình"],
+      "pos": "pron",
+      "forms": {
+        "fem": "сама́",
+        "neut": "само́",
+        "plural": "са́ми"
+      },
+      "note": "Nhấn mạnh chính người làm: Я сама́ позвоню́. Hoà hợp với chủ ngữ: она́ сама́, они́ са́ми.",
+      "examples": [
+        {
+          "ru": "Я сама́ тебе́ позвоню́.",
+          "vi": "Mình sẽ tự gọi cho bạn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uznat",
+      "ru": "узна́ть",
+      "ipa": "ʊzˈnatʲ",
+      "vi": ["nhận ra", "biết được, hỏi ra"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "узна́ю",
+        "pres2sg": "узна́ешь",
+        "pres3pl": "узна́ют"
+      },
+      "note": "узна́ть кого́: Я тебя́ сра́зу узна́ла. узна́ть что: узна́ть а́дрес.",
+      "examples": [
+        {
+          "ru": "Я сра́зу тебя́ узна́ла!",
+          "vi": "Mình nhận ra bạn ngay!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvidetsya",
+      "ru": "уви́деться",
+      "ipa": "ʊˈvʲidʲɪt͡sə",
+      "vi": ["gặp nhau"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "уви́жусь",
+        "pres2sg": "уви́дишься",
+        "pres3pl": "уви́дятся"
+      },
+      "note": "Hai người gặp nhau. Hay dùng: Дава́й уви́димся! = Mình gặp nhau nhé!",
+      "examples": [
+        {
+          "ru": "Дава́й уви́димся в суббо́ту.",
+          "vi": "Mình gặp nhau vào thứ Bảy nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odnoklassnitsa",
+      "ru": "однокла́ссница",
+      "ipa": "ədnɐˈklasʲnʲɪt͡sə",
+      "vi": ["bạn cùng lớp (nữ, ở trường phổ thông)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "однокла́ссницы",
+        "nomPl": "однокла́ссницы"
+      },
+      "note": "Bạn nam: однокла́ссник.",
+      "examples": [
+        {
+          "ru": "Ка́тя — моя́ однокла́ссница.",
+          "vi": "Katya là bạn cùng lớp của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skuchat",
+      "ru": "скуча́ть",
+      "ipa": "skʊˈt͡ɕatʲ",
+      "vi": ["nhớ (người, nơi ở xa)", "buồn chán"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "скуча́ю",
+        "pres2sg": "скуча́ешь",
+        "pres3pl": "скуча́ют"
+      },
+      "note": "скуча́ть по + cách 3: Я скуча́ю по тебе́ = Mình nhớ bạn. Không có по thì là «buồn chán».",
+      "examples": [
+        {
+          "ru": "Я о́чень скуча́ю по ма́ме.",
+          "vi": "Tôi rất nhớ mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekran",
+      "ru": "экра́н",
+      "ipa": "ɪˈkran",
+      "vi": ["màn hình"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "экра́на",
+        "nomPl": "экра́ны"
+      },
+      "examples": [
+        {
+          "ru": "На экра́не но́вое сообще́ние.",
+          "vi": "Trên màn hình có tin nhắn mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prilozhenie",
+      "ru": "приложе́ние",
+      "ipa": "prʲɪlɐˈʐɛnʲɪje",
+      "vi": ["ứng dụng (trên điện thoại)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "приложе́ния",
+        "nomPl": "приложе́ния"
+      },
+      "note": "Cách 6: в приложе́нии (danh từ -ие → -ии).",
+      "examples": [
+        {
+          "ru": "В э́том приложе́нии мо́жно чита́ть кни́ги.",
+          "vi": "Trong ứng dụng này có thể đọc sách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tochno",
+      "ru": "то́чно",
+      "ipa": "ˈtot͡ɕnə",
+      "vi": ["chắc chắn", "chính xác"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Ты то́чно придёшь? — То́чно!",
+          "vi": "Bạn chắc chắn sẽ đến chứ? — Chắc chắn!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ssylka",
+      "ru": "ссы́лка",
+      "ipa": "ˈsːɨlkə",
+      "vi": ["đường dẫn (trên mạng)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ссы́лки",
+        "nomPl": "ссы́лки"
+      },
+      "note": "Hai chữ с đầu từ đọc thành một [с] dài.",
+      "examples": [
+        {
+          "ru": "Я отпра́влю тебе́ ссы́лку.",
+          "vi": "Mình sẽ gửi cho bạn đường dẫn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sokhranit",
+      "ru": "сохрани́ть",
+      "ipa": "səxrɐˈnʲitʲ",
+      "vi": ["lưu", "giữ lại"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "сохраню́",
+        "pres2sg": "сохрани́шь",
+        "pres3pl": "сохраня́т"
+      },
+      "examples": [
+        {
+          "ru": "Сохрани́ мой но́мер!",
+          "vi": "Lưu số của mình nhé!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "udalit",
+      "ru": "удали́ть",
+      "ipa": "ʊdɐˈlʲitʲ",
+      "vi": ["xoá"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "удалю́",
+        "pres2sg": "удали́шь",
+        "pres3pl": "удаля́т"
+      },
+      "examples": [
+        {
+          "ru": "Я удали́ла ста́рое сообще́ние.",
+          "vi": "Tôi đã xoá tin nhắn cũ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otpravit",
+      "ru": "отпра́вить",
+      "ipa": "ɐtˈpravʲɪtʲ",
+      "vi": ["gửi"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "отпра́влю",
+        "pres2sg": "отпра́вишь",
+        "pres3pl": "отпра́вят"
+      },
+      "note": "отпра́вить кому́ что: Отпра́вь мне фо́то. Ở ngôi я thêm л: отпра́влю.",
+      "examples": [
+        {
+          "ru": "Я отпра́влю тебе́ а́дрес.",
+          "vi": "Mình sẽ gửi cho bạn địa chỉ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "smartfon",
+      "ru": "смартфо́н",
+      "ipa": "smɐrtˈfon",
+      "vi": ["điện thoại thông minh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "смартфо́на",
+        "nomPl": "смартфо́ны"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ но́вый смартфо́н.",
+          "vi": "Tôi có điện thoại thông minh mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "foto",
+      "ru": "фо́то",
+      "ipa": "ˈfotə",
+      "vi": ["ảnh"],
+      "pos": "noun",
+      "gender": "n",
+      "note": "Không biến đổi: на фо́то, без фо́то. Dạng đầy đủ: фотогра́фия.",
+      "examples": [
+        {
+          "ru": "Покажи́ фо́то!",
+          "vi": "Cho mình xem ảnh với!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vspomnit",
+      "ru": "вспо́мнить",
+      "ipa": "ˈfspomnʲɪtʲ",
+      "vi": ["nhớ ra"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "вспо́мню",
+        "pres2sg": "вспо́мнишь",
+        "pres3pl": "вспо́мнят"
+      },
+      "note": "по́мнить = vẫn nhớ; вспо́мнить = nhớ ra (sau khi quên). в trước с đọc [ф].",
+      "examples": [
+        {
+          "ru": "Я не могу́ вспо́мнить его́ и́мя.",
+          "vi": "Tôi không nhớ ra tên anh ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poteryat",
+      "ru": "потеря́ть",
+      "ipa": "pətʲɪˈrʲatʲ",
+      "vi": ["làm mất, đánh mất"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "потеря́ю",
+        "pres2sg": "потеря́ешь",
+        "pres3pl": "потеря́ют"
+      },
+      "examples": [
+        {
+          "ru": "Я потеря́ла телефо́н!",
+          "vi": "Tôi làm mất điện thoại rồi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zaryadka",
+      "ru": "заря́дка",
+      "ipa": "zɐˈrʲatkə",
+      "vi": ["cục sạc, pin (khẩu ngữ)", "thể dục buổi sáng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "заря́дки",
+        "nomPl": "заря́дки"
+      },
+      "note": "д trước к đọc [т]. У меня́ конча́ется заря́дка = điện thoại tôi sắp hết pin.",
+      "examples": [
+        {
+          "ru": "Возьми́ с собо́й заря́дку.",
+          "vi": "Mang theo cục sạc nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perepisyvatsya",
+      "ru": "перепи́сываться",
+      "ipa": "pʲɪrʲɪˈpʲisɨvət͡sə",
+      "vi": ["nhắn tin qua lại, viết thư cho nhau"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "перепи́сываюсь",
+        "pres2sg": "перепи́сываешься",
+        "pres3pl": "перепи́сываются"
+      },
+      "note": "перепи́сываться с кем (cách 5): Я перепи́сываюсь с ней.",
+      "examples": [
+        {
+          "ru": "Мы с Ка́тей ча́сто перепи́сываемся.",
+          "vi": "Tôi với Katya hay nhắn tin cho nhau."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "golosovoj",
+      "ru": "голосово́й",
+      "ipa": "ɡəlɐsɐˈvoj",
+      "vi": ["bằng giọng nói"],
+      "pos": "adj",
+      "forms": {
+        "fem": "голосова́я",
+        "neut": "голосово́е",
+        "plural": "голосовы́е"
+      },
+      "note": "голосово́е сообще́ние = tin nhắn thoại.",
+      "examples": [
+        {
+          "ru": "Я отпра́вила тебе́ голосово́е сообще́ние.",
+          "vi": "Mình đã gửi cho bạn tin nhắn thoại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Một cuộc gọi bất ngờ",
+    "situation": "Katya, bạn cùng lớp thời phổ thông của Masha, tìm thấy Masha trên mạng xã hội và gọi điện cho cô.",
+    "speakers": [
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn cùng lớp cũ của Masha",
+        "voice": "baya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "cô gái người Nga, bạn của Lan",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "katya",
+        "ru": "Алло́, Ма́ша? Приве́т! Ты меня́ по́мнишь? Э́то Ка́тя, твоя́ однокла́ссница.",
+        "vi": "A lô, Masha à? Chào cậu! Cậu còn nhớ mình không? Katya đây, bạn cùng lớp của cậu."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ка́тя?! Коне́чно, по́мню! Как ты меня́ нашла́?",
+        "vi": "Katya á?! Tất nhiên là nhớ chứ! Sao cậu tìm được mình thế?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Я уви́дела твоё фо́то в социа́льной сети́ и сра́зу тебя́ узна́ла.",
+        "vi": "Mình thấy ảnh của cậu trên mạng xã hội và nhận ra cậu ngay."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Как здо́рово! Я ча́сто ду́маю о тебе́. Где ты сейча́с живёшь?",
+        "vi": "Hay quá! Mình hay nghĩ đến cậu lắm. Bây giờ cậu sống ở đâu?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "В Москве́, как и ты. Сохрани́ мой но́мер, хорошо́?",
+        "vi": "Ở Moskva, giống cậu. Cậu lưu số của mình nhé?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Сейча́с сохраню́. А ты по́мнишь на́шу учи́тельницу, А́нну Ива́новну?",
+        "vi": "Mình lưu ngay đây. Mà cậu có nhớ cô giáo của bọn mình, cô Anna Ivanovna không?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Коне́чно! Мы с ней иногда́ перепи́сываемся.",
+        "vi": "Nhớ chứ! Mình với cô thỉnh thoảng vẫn nhắn tin cho nhau."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Пра́вда? Переда́й ей приве́т от меня́!",
+        "vi": "Thật á? Cho mình gửi lời chào cô nhé!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Обяза́тельно переда́м. Слу́шай, дава́й уви́димся в суббо́ту!",
+        "vi": "Nhất định rồi. Này, thứ Bảy mình gặp nhau đi!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Дава́й! Я сама́ тебе́ позвоню́ в пя́тницу. А сейча́с извини́: у меня́ конча́ется заря́дка.",
+        "vi": "Ừ! Thứ Sáu mình sẽ tự gọi cho cậu. Giờ xin lỗi nhé, điện thoại mình sắp hết pin rồi."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Хорошо́. Я отпра́влю тебе́ сообще́ние со свои́м а́дресом.",
+        "vi": "Được rồi. Mình sẽ nhắn cho cậu kèm địa chỉ của mình."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Отли́чно! Я так ра́да, что ты мне позвони́ла!",
+        "vi": "Tuyệt! Mình vui lắm vì cậu đã gọi cho mình!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Я то́же! До суббо́ты!",
+        "vi": "Mình cũng vậy! Hẹn thứ Bảy nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Đại từ nhân xưng ở 6 cách",
+      "id": "a2-05.g.pron-cases",
+      "summary": "Mỗi đại từ đổi dạng theo vai trò trong câu. Đại từ ngôi 3 thêm н- khi đứng sau giới từ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đại từ số ít",
+          "head": ["Cách", "я", "ты", "он, оно́", "она́"],
+          "rows": [
+            ["1", "я", "ты", "он", "она́"],
+            ["2", "меня́", "тебя́", "его́ · у него́", "её · у неё"],
+            ["3", "мне", "тебе́", "ему́ · к нему́", "ей · к ней"],
+            ["4", "меня́", "тебя́", "его́ · на него́", "её · на неё"],
+            ["5", "мной", "тобо́й", "им · с ним", "ей · с ней"],
+            ["6", "обо мне", "о тебе́", "о нём", "о ней"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Đại từ số nhiều",
+          "head": ["Cách", "мы", "вы", "они́"],
+          "rows": [
+            ["1", "мы", "вы", "они́"],
+            ["2", "нас", "вас", "их · у них"],
+            ["3", "нам", "вам", "им · к ним"],
+            ["4", "нас", "вас", "их · на них"],
+            ["5", "на́ми", "ва́ми", "и́ми · с ни́ми"],
+            ["6", "о нас", "о вас", "о них"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "н- sau giới từ",
+          "text": "он, она́, они́ thêm н- khi đứng ngay sau giới từ: у него́, к ней, с ни́ми. Cách 6 luôn có giới từ nên luôn có н-: о нём, о ней, о них."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "его́ «của anh ấy» không thêm н-",
+          "text": "Khi chỉ sở hữu, его́, её, их không đổi và không thêm н-: у его́ сестры́ (ở chỗ chị gái anh ấy) khác у него́ (ở chỗ anh ấy)."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "мы с + cách 5",
+          "text": "Мы с ней перепи́сываемся = Tôi với cô ấy nhắn tin cho nhau (hai người). Мы с Ка́тей = tôi và Katya."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "У него́ но́вый смартфо́н.",
+              "vi": "Anh ấy có điện thoại thông minh mới."
+            },
+            {
+              "ru": "Я скуча́ю по ней.",
+              "vi": "Tôi nhớ cô ấy."
+            },
+            {
+              "ru": "Мы с ни́ми уви́димся в суббо́ту.",
+              "vi": "Chúng tôi sẽ gặp họ vào thứ Bảy."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt có nhiều đại từ theo quan hệ (em, chị, bạn, cậu, mình…) nhưng mỗi từ không đổi hình thức: «em nhớ chị», «chị nhớ em». Tiếng Nga có ít đại từ hơn, nhưng mỗi đại từ đổi theo cách: я — меня́ — мне — мной.",
+        "«Tôi với cô ấy» trong tiếng Việt là hai người. Tiếng Nga nói мы с ней, nghe như «chúng tôi với cô ấy», nhưng cũng chỉ hai người."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "свой, сам, себя́",
+      "id": "a2-05.g.svoy-sam",
+      "summary": "свой = «của mình», chỉ vật thuộc về chính chủ ngữ. сам = «tự mình». себя́ = «bản thân», người làm cũng là người nhận.",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "свой chia giống мой: свое́й ма́ме, со свои́м дру́гом, о свои́х дела́х."
+        },
+        {
+          "kind": "table",
+          "caption": "свой hay его́, её?",
+          "head": ["Câu", "Nghĩa"],
+          "rows": [
+            ["Ма́ша звони́т свое́й ма́ме.", "Masha gọi cho mẹ của chính Masha."],
+            ["Ма́ша звони́т её ма́ме.", "Masha gọi cho mẹ của một cô gái khác, ví dụ Katya."],
+            ["Ма́ша и её ма́ма живу́т в Москве́.", "Trong chủ ngữ không dùng свой: её ма́ма."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "сам và себя́",
+          "head": ["Từ", "Nghĩa", "Ví dụ"],
+          "rows": [
+            ["сам, сама́, са́ми", "tự mình, chính mình", "Я сама́ позвоню́."],
+            ["себя́ (cách 2, 4)", "bản thân", "Я чу́вствую себя́ хорошо́."],
+            ["себе́ (cách 3, 6)", "cho mình, về mình", "Я купи́ла себе́ телефо́н. Расскажи́ о себе́."],
+            ["собо́й (cách 5)", "theo mình", "Возьми́ с собо́й заря́дку."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Với я, ты, мы, вы",
+          "text": "Ở ngôi 1 và 2 dùng được cả мой lẫn свой: Я звоню́ свое́й (мое́й) ма́ме. Ở ngôi 3 phải chọn đúng, vì nghĩa khác nhau."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "себя́ không có cách 1",
+          "text": "себя́ không làm chủ ngữ và không đổi theo ngôi: я купи́ла себе́, ты купи́л себе́, они́ купи́ли себе́."
+        }
+      ],
+      "compareVi": [
+        "«Của mình» gần với свой: «Masha gọi cho mẹ mình» = Ма́ша звони́т свое́й ма́ме. Tiếng Việt «mẹ cô ấy» có thể là mẹ của chính Masha; trong tiếng Nga её ма́ме thì là mẹ của người khác.",
+        "«Tự» trong «tự mua», «tự gọi» gần với сам: Я сама́ куплю́. «Cho mình» gần với себе́: купи́ть себе́."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Nguyên âm sau ж, ш, ц",
+    "id": "a2-05.pr.zh-sh-ts",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở A1 bạn đã gặp: ж và ш luôn cứng, nên и sau chúng đọc [ы] (ры́жий, хоро́шие). ц cũng luôn cứng. Bài này ôn lại và thêm các nguyên âm е, ё sau ж, ш, ц."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết và đọc",
+        "head": ["Viết", "Đọc", "Ví dụ"],
+        "rows": [
+          ["ж, ш, ц + и", "[ʐɨ], [ʂɨ], [t͡sɨ]", "жить, маши́на, социа́льный"],
+          ["ж, ш, ц + е (có nhấn)", "[ʐɛ], [ʂɛ], [t͡sɛ]", "уже́, шесть, центр"],
+          ["ж, ш + ё", "[ʐo], [ʂo]", "жёлтый, шёл"],
+          ["е không nhấn sau ж, ш, ц", "gần [ɨ]", "жена́ [ʐɨˈna], шесто́й [ʂɨsˈtoj]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "ш gần với «s» uốn lưỡi khi đọc phân biệt s và x (sông, sách). ж là âm hữu thanh tương ứng, gần với «r» uốn lưỡi của nhiều người miền Nam. Đừng đọc ш + и mềm như «xi»."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Где ты сейча́с живёшь?",
+        "vi": "Bây giờ bạn sống ở đâu?"
+      },
+      {
+        "ru": "У меня́ хоро́шая маши́на.",
+        "vi": "Tôi có một chiếc xe tốt."
+      },
+      {
+        "ru": "Я живу́ в це́нтре, на шесто́м этаже́.",
+        "vi": "Tôi sống ở trung tâm, trên tầng sáu."
+      },
+      {
+        "ru": "Мы с ней дру́жим уже́ шесть лет.",
+        "vi": "Tôi với cô ấy là bạn đã sáu năm rồi."
+      }
+    ],
+    "exercises": ["a2-05.p10", "a2-05.p11", "a2-05.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-05.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ссы́лка",
+          "right": "đường dẫn"
+        },
+        {
+          "left": "экра́н",
+          "right": "màn hình"
+        },
+        {
+          "left": "приложе́ние",
+          "right": "ứng dụng"
+        },
+        {
+          "left": "заря́дка",
+          "right": "cục sạc"
+        },
+        {
+          "left": "смартфо́н",
+          "right": "điện thoại thông minh"
+        },
+        {
+          "left": "сеть",
+          "right": "mạng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "отве́тить",
+          "right": "trả lời"
+        },
+        {
+          "left": "отпра́вить",
+          "right": "gửi"
+        },
+        {
+          "left": "сохрани́ть",
+          "right": "lưu"
+        },
+        {
+          "left": "удали́ть",
+          "right": "xoá"
+        },
+        {
+          "left": "вспо́мнить",
+          "right": "nhớ ra"
+        },
+        {
+          "left": "потеря́ть",
+          "right": "làm mất"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.pron-cases",
+      "difficulty": 1,
+      "prompt": "Я давно́ не ви́дела Ка́тю. Я скуча́ю по …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ней",
+          "correct": true,
+          "explain": "по + cách 3 của она́; sau giới từ thêm н-: по ней."
+        },
+        {
+          "text": "ей",
+          "correct": false,
+          "explain": "ей là cách 3, nhưng sau giới từ phải thêm н-: по ней."
+        },
+        {
+          "text": "неё",
+          "correct": false,
+          "explain": "неё là cách 2 hoặc 4 sau giới từ (у неё, на неё); скуча́ть по cần cách 3."
+        },
+        {
+          "text": "она́",
+          "correct": false,
+          "explain": "она́ là cách 1, chỉ dùng làm chủ ngữ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.pron-cases",
+      "difficulty": 1,
+      "prompt": "Э́то мои́ друзья́. Я ча́сто говорю́ о …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "них",
+          "correct": true,
+          "explain": "о + cách 6 của они́: о них."
+        },
+        {
+          "text": "их",
+          "correct": false,
+          "explain": "Sau giới từ thêm н-: о них."
+        },
+        {
+          "text": "ним",
+          "correct": false,
+          "explain": "ним là cách 3 hoặc 5 sau giới từ (к ним, с ним)."
+        },
+        {
+          "text": "они́",
+          "correct": false,
+          "explain": "они́ là cách 1."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.pron-cases",
+      "difficulty": 1,
+      "prompt": "Ка́тя, позвони́ … ве́чером!",
+      "multiple": false,
+      "options": [
+        {
+          "text": "мне",
+          "correct": true,
+          "explain": "звони́ть кому́ + cách 3: мне."
+        },
+        {
+          "text": "меня́",
+          "correct": false,
+          "explain": "меня́ là cách 2 hoặc 4; звони́ть cần cách 3."
+        },
+        {
+          "text": "мной",
+          "correct": false,
+          "explain": "мной là cách 5 (со мной)."
+        },
+        {
+          "text": "я",
+          "correct": false,
+          "explain": "я là cách 1."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.pron-cases",
+      "difficulty": 2,
+      "text": "Ка́тя? Мы с [[0]] ча́сто перепи́сываемся. Вчера́ я отпра́вила [[1]] фо́то.",
+      "translation": "Katya à? Tôi với cô ấy hay nhắn tin cho nhau. Hôm qua tôi gửi ảnh cho cô ấy.",
+      "gaps": [
+        {
+          "base": "она́",
+          "form": "cách 5",
+          "answers": ["ней"],
+          "traps": [
+            {
+              "answer": "ей",
+              "explain": "Sau giới từ с thêm н-: с ней."
+            },
+            {
+              "answer": "её",
+              "explain": "её là cách 2 hoặc 4; с cần cách 5."
+            }
+          ]
+        },
+        {
+          "base": "она́",
+          "form": "cách 3",
+          "answers": ["ей"],
+          "traps": [
+            {
+              "answer": "ней",
+              "explain": "Không có giới từ thì không thêm н-: ей."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.pron-cases",
+      "difficulty": 2,
+      "text": "Где мой телефо́н? Я не ви́жу [[0]]. — Он у [[1]] в су́мке.",
+      "translation": "Điện thoại của mình đâu? Mình không thấy nó. — Nó ở trong túi của bạn ấy.",
+      "gaps": [
+        {
+          "base": "он",
+          "form": "cách 4",
+          "answers": ["его́"],
+          "traps": [
+            {
+              "answer": "него́",
+              "explain": "Không có giới từ: его́."
+            },
+            {
+              "answer": "ему́",
+              "explain": "ему́ là cách 3."
+            }
+          ]
+        },
+        {
+          "base": "ты",
+          "form": "cách 2",
+          "answers": ["тебя́"],
+          "traps": [
+            {
+              "answer": "тебе́",
+              "explain": "у + cách 2: у тебя́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.svoy-sam",
+      "difficulty": 2,
+      "text": "Ма́ша звони́т [[0]] ма́ме ка́ждый день.",
+      "translation": "Ngày nào Masha cũng gọi cho mẹ mình.",
+      "gaps": [
+        {
+          "answers": ["свое́й"],
+          "options": ["свое́й", "её", "своя́"],
+          "traps": [
+            {
+              "answer": "её",
+              "explain": "её ма́ме = mẹ của một cô gái khác. Mẹ của chính Masha (chủ ngữ): свое́й ма́ме."
+            },
+            {
+              "answer": "своя́",
+              "explain": "Cần cách 3 như ма́ме: свое́й."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p09",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.svoy-sam",
+      "difficulty": 2,
+      "prompt": "Возьми́ с … заря́дку!",
+      "multiple": false,
+      "options": [
+        {
+          "text": "собо́й",
+          "correct": true,
+          "explain": "Người cầm theo cũng là chủ ngữ (ты): с собо́й."
+        },
+        {
+          "text": "тобо́й",
+          "correct": false,
+          "explain": "Chủ ngữ là ты, nên «theo mình» là с собо́й, không phải с тобо́й."
+        },
+        {
+          "text": "себя́",
+          "correct": false,
+          "explain": "с + cách 5: собо́й."
+        },
+        {
+          "text": "сам",
+          "correct": false,
+          "explain": "сам = tự mình, không đi sau giới từ с ở đây."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p10",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Trong từ маши́на, âm tiết thứ hai (ш + и) đọc thế nào?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Như [ʂɨ]: ш luôn cứng nên и đọc gần [ы]",
+          "correct": true,
+          "explain": "ш không bao giờ mềm, nên ш + и đọc [ʂɨ]."
+        },
+        {
+          "text": "Như «xi» mềm trong tiếng Việt",
+          "correct": false,
+          "explain": "Đọc như «xi» là làm ш mềm đi; tiếng Nga không có ш mềm."
+        },
+        {
+          "text": "Như [ʂa]",
+          "correct": false,
+          "explain": "Nguyên âm vẫn là [ɨ], không đổi thành [a]."
+        },
+        {
+          "text": "Như [ɕːi], tức là đọc thành щ",
+          "correct": false,
+          "explain": "щ là phụ âm mềm khác hẳn ш."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "жена́"
+      },
+      "prompt": "Nghe từ жена́. Nguyên âm sau ж (không nhấn) nghe như thế nào?",
+      "options": [
+        {
+          "text": "Gần [ɨ]",
+          "correct": true,
+          "explain": "е không nhấn sau ж đọc gần [ɨ]: [ʐɨˈna]."
+        },
+        {
+          "text": "[e] rõ như «ê» tiếng Việt",
+          "correct": false,
+          "explain": "е không nhấn sau ж không đọc rõ [e]."
+        },
+        {
+          "text": "[o]",
+          "correct": false,
+          "explain": "Chỉ ё (luôn nhấn) mới đọc [o]."
+        },
+        {
+          "text": "[a]",
+          "correct": false,
+          "explain": "Âm nhấn [a] nằm ở âm tiết thứ hai: на́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "перепи́сываться nhấn ở âm tiết thứ ba; голосово́й nhấn ở âm cuối.",
+      "words": [
+        "социа́льный",
+        "приложе́ние",
+        "перепи́сываться",
+        "однокла́ссница",
+        "голосово́й",
+        "заря́дка"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mình nhớ bạn lắm.",
+      "answers": ["Я о́чень скуча́ю по тебе́.", "Я так скуча́ю по тебе́.", "Я скуча́ю по тебе́."],
+      "traps": [
+        {
+          "answer": "Я о́чень скуча́ю по ты.",
+          "explain": "по + cách 3: по тебе́."
+        },
+        {
+          "answer": "Я о́чень по́мню тебя́.",
+          "explain": "по́мнить = vẫn ghi nhớ; «nhớ ai vì xa cách» là скуча́ть по + cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Masha đang nói chuyện điện thoại với mẹ mình.",
+      "answers": [
+        "Ма́ша говори́т по телефо́ну со свое́й ма́мой.",
+        "Ма́ша говори́т со свое́й ма́мой по телефо́ну."
+      ],
+      "traps": [
+        {
+          "answer": "Ма́ша говори́т по телефо́ну с её ма́мой.",
+          "explain": "с её ма́мой = với mẹ của người khác. Mẹ của chính Masha: со свое́й ма́мой."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mình sẽ tự gọi cho bạn.",
+      "answers": [
+        "Я сама́ тебе́ позвоню́.",
+        "Я сам тебе́ позвоню́.",
+        "Я сама́ позвоню́ тебе́.",
+        "Я сам позвоню́ тебе́."
+      ],
+      "traps": [
+        {
+          "answer": "Я себя́ тебе́ позвоню́.",
+          "explain": "себя́ là «bản thân» (tân ngữ); «tự mình làm» là сам / сама́."
+        },
+        {
+          "answer": "Я сама́ тебя́ позвоню́.",
+          "explain": "звони́ть кому́ + cách 3: тебе́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau giới từ, đại từ ngôi 3 thêm н-: с ним.",
+      "sentence": "Вчера́ я ходи́ла в кино́ с им.",
+      "errorIndex": 6,
+      "corrections": ["ним"],
+      "translation": "Hôm qua tôi đi xem phim với anh ấy.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Mẹ của chính Ira (chủ ngữ): свое́й ма́ме. её ма́ме là mẹ của một người phụ nữ khác.",
+      "sentence": "И́ра звони́т её ма́ме ка́ждый день.",
+      "errorIndex": 2,
+      "corrections": ["свое́й"],
+      "translation": "Ngày nào Ira cũng gọi cho mẹ mình.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Người cầm theo là chủ ngữ ты: с собо́й.",
+      "sentence": "Возьми́ с тобо́й заря́дку.",
+      "errorIndex": 2,
+      "corrections": ["собо́й"],
+      "translation": "Mang theo cục sạc nhé.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я сохрани́ла твой но́мер в телефо́не.",
+      "alternatives": ["Твой но́мер я сохрани́ла в телефо́не.", "В телефо́не я сохрани́ла твой но́мер."],
+      "translation": "Mình đã lưu số của bạn trong điện thoại.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Мы с ней ча́сто перепи́сываемся.",
+      "alternatives": ["Мы с ней перепи́сываемся ча́сто.", "Мы ча́сто с ней перепи́сываемся."],
+      "translation": "Tôi với cô ấy hay nhắn tin cho nhau.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ка́тя — однокла́ссница Ма́ши. По́сле шко́лы Ка́тя до́лго не зна́ла, где живёт Ма́ша. Вчера́ она́ нашла́ Ма́шу в социа́льной сети́ и позвони́ла ей. Тепе́рь они́ ча́сто перепи́сываются. В суббо́ту они́ уви́дятся в кафе́.",
+      "translation": "Katya là bạn cùng lớp của Masha. Sau khi ra trường, Katya lâu không biết Masha sống ở đâu. Hôm qua Katya tìm thấy Masha trên mạng xã hội và gọi cho cô. Bây giờ họ hay nhắn tin cho nhau. Thứ Bảy họ sẽ gặp nhau ở quán cà phê.",
+      "statements": [
+        {
+          "text": "Katya và Masha học cùng lớp ở trường phổ thông.",
+          "answer": "true",
+          "explain": "Ка́тя — однокла́ссница Ма́ши."
+        },
+        {
+          "text": "Masha tìm thấy Katya trên mạng xã hội.",
+          "answer": "false",
+          "explain": "Ngược lại: Katya tìm thấy Masha (она́ нашла́ Ма́шу)."
+        },
+        {
+          "text": "Hai người sẽ gặp nhau ở nhà Katya.",
+          "answer": "false",
+          "explain": "Họ gặp ở quán cà phê: в кафе́."
+        },
+        {
+          "text": "Katya làm việc ở ngân hàng.",
+          "answer": "ni",
+          "explain": "Văn bản không nói Katya làm nghề gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Алло́! Ты меня́ слы́шишь?",
+        "Слы́шу, но пло́хо.",
+        "А сейча́с?",
+        "Сейча́с хорошо́. Говори́!"
+      ],
+      "translation": [
+        "A lô! Cậu có nghe thấy mình không?",
+        "Nghe được, nhưng không rõ.",
+        "Thế bây giờ thì sao?",
+        "Bây giờ rõ rồi. Cậu nói đi!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.svoy-sam",
+      "difficulty": 3,
+      "prompt": "Lan kể cho tôi nghe về gia đình mình.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Лан расска́зывает мне о свое́й семье́.",
+          "correct": true,
+          "explain": "расска́зывать кому́ (мне) о чём (о свое́й семье́): gia đình của chính Lan."
+        },
+        {
+          "text": "Лан расска́зывает меня́ о свое́й семье́.",
+          "correct": false,
+          "explain": "расска́зывать кому́ + cách 3: мне."
+        },
+        {
+          "text": "Лан расска́зывает мне о её семье́.",
+          "correct": false,
+          "explain": "о её семье́ = về gia đình của một người khác. Gia đình của chính Lan: о свое́й семье́."
+        },
+        {
+          "text": "Лан расска́зывает мне о своя́ семья́.",
+          "correct": false,
+          "explain": "о + cách 6: о свое́й семье́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.pron-cases",
+      "difficulty": 3,
+      "text": "Я давно́ не ви́дела [[0]], но ча́сто ду́маю о [[1]] и пишу́ [[2]].",
+      "translation": "Đã lâu tôi không gặp họ, nhưng tôi hay nghĩ về họ và viết thư cho họ.",
+      "gaps": [
+        {
+          "base": "они́",
+          "form": "cách 4",
+          "answers": ["их"],
+          "traps": [
+            {
+              "answer": "них",
+              "explain": "Không có giới từ: их."
+            }
+          ]
+        },
+        {
+          "base": "они́",
+          "form": "cách 6",
+          "answers": ["них"],
+          "traps": [
+            {
+              "answer": "их",
+              "explain": "Sau giới từ о thêm н-: о них."
+            }
+          ]
+        },
+        {
+          "base": "они́",
+          "form": "cách 3",
+          "answers": ["им"],
+          "traps": [
+            {
+              "answer": "ним",
+              "explain": "Không có giới từ: им."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-05.p25",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-05.g.svoy-sam",
+      "difficulty": 2,
+      "text": "Я [[0]] купи́ла [[1]] но́вый смартфо́н.",
+      "translation": "Tôi tự mua cho mình một chiếc điện thoại thông minh mới.",
+      "gaps": [
+        {
+          "answers": ["сама́"],
+          "options": ["сама́", "себя́", "свой"],
+          "traps": [
+            {
+              "answer": "себя́",
+              "explain": "себя́ là «bản thân» (tân ngữ); «tự mình» là сама́."
+            },
+            {
+              "answer": "свой",
+              "explain": "свой = của mình, đứng trước danh từ."
+            }
+          ]
+        },
+        {
+          "answers": ["себе́"],
+          "options": ["себе́", "себя́", "собо́й"],
+          "traps": [
+            {
+              "answer": "себя́",
+              "explain": "купи́ть кому́ → cách 3: себе́."
+            },
+            {
+              "answer": "собо́й",
+              "explain": "собо́й là cách 5."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: tin nhắn thoại của Ira",
+    "intro": "Ira làm mất điện thoại và để lại tin nhắn thoại cho Lan.",
+    "audio": [
+      {
+        "ru": "Лан, приве́т! Э́то И́ра. Я потеря́ла свой телефо́н, поэ́тому звоню́ тебе́ с компью́тера. Ты не зна́ешь но́мер Ка́ти? Мне ну́жно ей позвони́ть. И ещё: ты ви́дела мою́ заря́дку? Я ду́маю, она́ у тебя́ в ко́мнате. Отве́ть мне, пожа́луйста, когда́ бу́дет вре́мя.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Lan ơi, chào cậu! Ira đây. Mình làm mất điện thoại rồi, nên gọi cho cậu từ máy tính. Cậu có biết số của Katya không? Mình cần gọi cho cô ấy. Còn nữa: cậu có thấy cục sạc của mình không? Mình nghĩ nó ở phòng cậu. Khi nào rảnh thì trả lời mình nhé.",
+    "exercises": [
+      {
+        "id": "a2-05.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Лан, приве́т! Э́то И́ра. Я потеря́ла свой телефо́н, поэ́тому звоню́ тебе́ с компью́тера. Ты не зна́ешь но́мер Ка́ти? Мне ну́жно ей позвони́ть. И ещё: ты ви́дела мою́ заря́дку? Я ду́маю, она́ у тебя́ в ко́мнате. Отве́ть мне, пожа́луйста, когда́ бу́дет вре́мя.",
+          "voice": "kseniya"
+        },
+        "prompt": "Vì sao Ira gọi từ máy tính?",
+        "options": [
+          {
+            "text": "Ira làm mất điện thoại",
+            "correct": true,
+            "explain": "Я потеря́ла свой телефо́н."
+          },
+          {
+            "text": "Điện thoại của Ira hết pin",
+            "correct": false,
+            "explain": "Ira có hỏi về cục sạc, nhưng lý do là đã làm mất điện thoại."
+          },
+          {
+            "text": "Ira không có số của Lan",
+            "correct": false,
+            "explain": "Ira đang gọi cho Lan; Ira hỏi số của Katya."
+          },
+          {
+            "text": "Máy tính của Ira mới",
+            "correct": false,
+            "explain": "Bài nghe không nói về máy tính mới."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Лан, приве́т! Э́то И́ра. Я потеря́ла свой телефо́н, поэ́тому звоню́ тебе́ с компью́тера. Ты не зна́ешь но́мер Ка́ти? Мне ну́жно ей позвони́ть. И ещё: ты ви́дела мою́ заря́дку? Я ду́маю, она́ у тебя́ в ко́мнате. Отве́ть мне, пожа́луйста, когда́ бу́дет вре́мя.",
+          "voice": "kseniya"
+        },
+        "prompt": "Ira nghĩ cục sạc ở đâu?",
+        "options": [
+          {
+            "text": "Ở phòng của Lan",
+            "correct": true,
+            "explain": "она́ у тебя́ в ко́мнате."
+          },
+          {
+            "text": "Ở phòng của Katya",
+            "correct": false,
+            "explain": "Ira chỉ hỏi số điện thoại của Katya."
+          },
+          {
+            "text": "Trong túi của Ira",
+            "correct": false,
+            "explain": "Không có су́мка trong bài."
+          },
+          {
+            "text": "Ở quán cà phê",
+            "correct": false,
+            "explain": "Không có кафе́ trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "свой: điện thoại của chính người nói.",
+        "audio": {
+          "ru": "Я потеря́ла свой телефо́н."
+        },
+        "answers": ["Я потеря́ла свой телефо́н."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: gọi cho bạn cũ",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý ж, ш, ц cứng và đại từ sau giới từ.",
+    "lines": [
+      {
+        "ru": "Алло́! Ты меня́ по́мнишь?",
+        "vi": "A lô! Cậu còn nhớ mình không?"
+      },
+      {
+        "ru": "Я сра́зу тебя́ узна́ла.",
+        "vi": "Mình nhận ra cậu ngay."
+      },
+      {
+        "ru": "Я о́чень скуча́ю по тебе́.",
+        "vi": "Mình nhớ cậu lắm."
+      },
+      {
+        "ru": "Переда́й ей приве́т от меня́!",
+        "vi": "Cho mình gửi lời chào cô ấy nhé!"
+      },
+      {
+        "ru": "Дава́й уви́димся в суббо́ту.",
+        "vi": "Thứ Bảy mình gặp nhau nhé."
+      }
+    ],
+    "tasks": [
+      "Đóng vai với bạn học: gọi cho một người bạn cũ, chào, hỏi bạn ấy có nhớ mình không, rồi hẹn gặp. Dùng ít nhất năm đại từ ở các cách khác nhau.",
+      "Kể về một người bạn bạn hay nhắn tin, 4–5 câu: Мы с ней… Я ча́сто пишу́ ей… Я скуча́ю по ней…",
+      "Ghi âm năm từ жить, маши́на, социа́льный, шесть, жена́; nghe lại xem ж, ш, ц có cứng không."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: nhắn tin cho bạn cũ",
+    "exercises": [
+      {
+        "id": "a2-05.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết một tin nhắn 5–7 câu cho một người bạn cũ: bạn nhớ người đó, bây giờ bạn sống ở đâu, với ai, và hẹn gặp.",
+        "sample": "Приве́т, Ка́тя! Ты меня́ по́мнишь? Э́то Лан, мы вме́сте учи́лись в университе́те. Я ча́сто ду́маю о тебе́ и скуча́ю по на́шей гру́ппе. Сейча́с я живу́ в Москве́ вме́сте со свое́й сестро́й. Я нашла́ тебя́ в социа́льной сети́ и сра́зу узна́ла. Дава́й уви́димся в суббо́ту! Сохрани́ мой но́мер и отве́ть мне, когда́ бу́дет вре́мя.",
+        "sampleTranslation": "Chào Katya! Cậu còn nhớ mình không? Lan đây, bọn mình từng học cùng trường đại học. Mình hay nghĩ đến cậu và nhớ lớp mình lắm. Bây giờ mình sống ở Moskva cùng chị gái. Mình tìm thấy cậu trên mạng xã hội và nhận ra ngay. Thứ Bảy mình gặp nhau nhé! Cậu lưu số của mình và trả lời khi nào rảnh nhé.",
+        "criteria": [
+          "Ít nhất 4 đại từ nhân xưng ở các cách khác nhau (тебя́, тебе́, о тебе́, мне…).",
+          "Dùng свой đúng ít nhất một lần.",
+          "Có lời hẹn gặp: Дава́й уви́димся…",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 35,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi với chị gái hay nhắn tin cho nhau.",
+        "answers": [
+          "Мы с сестро́й ча́сто перепи́сываемся.",
+          "Мы с сестро́й перепи́сываемся ча́сто.",
+          "Я с сестро́й ча́сто перепи́сываюсь."
+        ],
+        "traps": [
+          {
+            "answer": "Я с сестро́й ча́сто перепи́сываемся.",
+            "explain": "Chủ ngữ я thì động từ chia theo я: перепи́сываюсь; hoặc nói мы с сестро́й перепи́сываемся."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: điện thoại và tin nhắn ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Người Nga nhấc máy bằng «Алло́!» hoặc chỉ «Да!». Khi gọi cho người không quen, hãy chào và nói tên mình trước: «Здра́вствуйте, э́то Лан.»"
+      },
+      {
+        "kind": "p",
+        "text": "Tin nhắn thoại (голосово́е сообще́ние) rất phổ biến giữa bạn bè, nhưng trong công việc nhiều người thích tin nhắn chữ hơn. Gọi điện quá muộn buổi tối cho người không thân bị coi là bất lịch sự."
+      },
+      {
+        "kind": "p",
+        "text": "Muốn gửi lời chào ai, người Nga nói «Переда́й приве́т…» kèm cách 3: Переда́й приве́т ма́ме."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Xưng hô qua điện thoại",
+        "text": "Tiếng Việt đổi đại từ theo quan hệ: em, chị, cô, cháu. Tiếng Nga chỉ chọn giữa ты và вы, rồi đổi cách của đại từ theo vai trò trong câu: тебя́, тебе́, с тобо́й."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["đại từ sau giới từ", "он, она́, они́ thêm н-", "у него́, к ней, с ни́ми, о нём"],
+        ["cách 3 và cách 5", "мне, тебе́, ему́ · мной, тобо́й, им", "позвони́ мне, с тобо́й"],
+        ["свой", "của chính chủ ngữ", "Ма́ша звони́т свое́й ма́ме."],
+        ["сам, себя́", "tự mình, bản thân", "Я сама́ купи́ла себе́ телефо́н."],
+        ["мы с + cách 5", "tôi với ai đó", "мы с ней, мы с Ка́тей"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-05.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Позвони́ … за́втра!",
+        "multiple": false,
+        "options": [
+          {
+            "text": "мне",
+            "correct": true,
+            "explain": "звони́ть кому́ + cách 3."
+          },
+          {
+            "text": "меня́",
+            "correct": false,
+            "explain": "Cách 2 hoặc 4."
+          },
+          {
+            "text": "мной",
+            "correct": false,
+            "explain": "Cách 5."
+          },
+          {
+            "text": "я",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы ча́сто ду́маем о …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "нём",
+            "correct": true,
+            "explain": "о + cách 6 của он: о нём."
+          },
+          {
+            "text": "его́",
+            "correct": false,
+            "explain": "Cách 2 hoặc 4, và sau giới từ cần н-."
+          },
+          {
+            "text": "ним",
+            "correct": false,
+            "explain": "Cách 3 hoặc 5 sau giới từ."
+          },
+          {
+            "text": "он",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Я хожу́ в кино́ с …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "ней",
+            "correct": true,
+            "explain": "с + cách 5, có н-: с ней."
+          },
+          {
+            "text": "ей",
+            "correct": false,
+            "explain": "Sau giới từ thêm н-."
+          },
+          {
+            "text": "неё",
+            "correct": false,
+            "explain": "Cách 2 hoặc 4 sau giới từ."
+          },
+          {
+            "text": "она́",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "И́ра пи́шет письмо́ … ба́бушке.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "свое́й",
+            "correct": true,
+            "explain": "Bà của chính Ira, cách 3: свое́й."
+          },
+          {
+            "text": "её",
+            "correct": false,
+            "explain": "её ба́бушке = bà của một người khác."
+          },
+          {
+            "text": "своя́",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "свою́",
+            "correct": false,
+            "explain": "Cách 4."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "сохрани́ть",
+            "right": "lưu"
+          },
+          {
+            "left": "удали́ть",
+            "right": "xoá"
+          },
+          {
+            "left": "отпра́вить",
+            "right": "gửi"
+          },
+          {
+            "left": "потеря́ть",
+            "right": "làm mất"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Я скуча́ю по тебе́."
+        },
+        "prompt": "Người nói muốn nói gì?",
+        "options": [
+          {
+            "text": "Tôi nhớ bạn",
+            "correct": true,
+            "explain": "скуча́ть по + cách 3 = nhớ người ở xa."
+          },
+          {
+            "text": "Tôi chán bạn",
+            "correct": false,
+            "explain": "Có по + cách 3 thì nghĩa là «nhớ»."
+          },
+          {
+            "text": "Tôi nghĩ về bạn",
+            "correct": false,
+            "explain": "«Nghĩ về bạn» là ду́маю о тебе́."
+          },
+          {
+            "text": "Tôi gọi cho bạn",
+            "correct": false,
+            "explain": "«Gọi cho bạn» là звоню́ тебе́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Mang theo cục sạc nhé.",
+        "answers": [
+          "Возьми́ с собо́й заря́дку.",
+          "Возьми́ заря́дку с собо́й.",
+          "Возьми́те с собо́й заря́дку.",
+          "Возьми́те заря́дку с собо́й."
+        ],
+        "traps": [
+          {
+            "answer": "Возьми́ с тобо́й заря́дку.",
+            "explain": "Người cầm theo là chủ ngữ: с собо́й."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["приложе́ние", "однокла́ссница", "перепи́сываться"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "о + cách 6 của она́: о ней.",
+        "sentence": "Мы говори́ли о её.",
+        "errorIndex": 3,
+        "corrections": ["ней"],
+        "translation": "Chúng tôi đã nói về cô ấy.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-05.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Ты меня́ по́мнишь? Я ча́сто ду́маю о [[0]].",
+        "translation": "Bạn có nhớ mình không? Mình hay nghĩ về bạn.",
+        "gaps": [
+          {
+            "base": "ты",
+            "form": "cách 6",
+            "answers": ["тебе́"],
+            "traps": [
+              {
+                "answer": "тебя́",
+                "explain": "о + cách 6: о тебе́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

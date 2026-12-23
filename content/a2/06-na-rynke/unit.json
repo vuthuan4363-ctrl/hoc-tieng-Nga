@@ -1,0 +1,1928 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-06",
+  "level": "a2",
+  "order": 6,
+  "titleRu": "На ры́нке",
+  "titleVi": "Ở chợ · số lượng, giá cả, cách 2 số nhiều",
+  "minutes": 55,
+  "art": "stall",
+  "topics": ["chợ", "mua sắm", "số lượng"],
+  "goals": [
+    "Mua rau quả ở chợ: hỏi giá, nói số lượng, trả tiền.",
+    "Lập cách 2 số nhiều: -ов, -ев, -ей, bỏ đuôi, -ий.",
+    "Dùng đúng dạng danh từ sau số 1, 2–4 và từ 5 trở lên.",
+    "Nói số lượng với мно́го, ма́ло, ско́лько, не́сколько và đơn vị đo.",
+    "Đọc đúng trọng âm ở cách 2 số nhiều: часо́в, рубле́й, огурцо́в."
+  ],
+  "vocab": [
+    {
+      "id": "pomidor",
+      "ru": "помидо́р",
+      "ipa": "pəmʲɪˈdor",
+      "vi": ["cà chua"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "помидо́ра",
+        "nomPl": "помидо́ры"
+      },
+      "note": "Cách 2 số nhiều: помидо́ров.",
+      "examples": [
+        {
+          "ru": "Э́ти помидо́ры о́чень сла́дкие.",
+          "vi": "Mấy quả cà chua này rất ngọt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ogurets",
+      "ru": "огуре́ц",
+      "ipa": "ɐɡʊˈrʲet͡s",
+      "vi": ["dưa chuột"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "огурца́",
+        "nomPl": "огурцы́"
+      },
+      "note": "Mất е khi biến đổi: огурца́, огурцы́; cách 2 số nhiều: огурцо́в.",
+      "examples": [
+        {
+          "ru": "Да́йте, пожа́луйста, килогра́мм огурцо́в.",
+          "vi": "Cho tôi một cân dưa chuột."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "apelsin",
+      "ru": "апельси́н",
+      "ipa": "ɐpʲɪlʲˈsʲin",
+      "vi": ["quả cam"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "апельси́на",
+        "nomPl": "апельси́ны"
+      },
+      "examples": [
+        {
+          "ru": "Я люблю́ апельси́ны.",
+          "vi": "Tôi thích cam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "banan",
+      "ru": "бана́н",
+      "ipa": "bɐˈnan",
+      "vi": ["quả chuối"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бана́на",
+        "nomPl": "бана́ны"
+      },
+      "examples": [
+        {
+          "ru": "Пять бана́нов — сто рубле́й.",
+          "vi": "Năm quả chuối một trăm rúp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "grusha",
+      "ru": "гру́ша",
+      "ipa": "ˈɡruʂə",
+      "vi": ["quả lê"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "гру́ши",
+        "nomPl": "гру́ши"
+      },
+      "note": "Cách 2 số nhiều không có đuôi: пять груш.",
+      "examples": [
+        {
+          "ru": "Гру́ши сего́дня дешёвые.",
+          "vi": "Hôm nay lê rẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kilogramm",
+      "ru": "килогра́мм",
+      "ipa": "kʲɪlɐˈɡram",
+      "vi": ["ki-lô-gam, cân"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "килогра́мма",
+        "nomPl": "килогра́ммы"
+      },
+      "note": "два килогра́мма, пять килогра́ммов. Sau килогра́мм danh từ ở cách 2: килогра́мм помидо́ров.",
+      "examples": [
+        {
+          "ru": "Два килогра́мма карто́шки, пожа́луйста.",
+          "vi": "Cho tôi hai cân khoai tây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gramm",
+      "ru": "грамм",
+      "ipa": "ɡram",
+      "vi": ["gam"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "гра́мма",
+        "nomPl": "гра́ммы"
+      },
+      "note": "Cách 2 số nhiều: гра́ммов; văn nói hay rút gọn: сто грамм.",
+      "examples": [
+        {
+          "ru": "Да́йте две́сти гра́ммов сы́ра.",
+          "vi": "Cho tôi hai trăm gam pho mát."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "desyatok",
+      "ru": "деся́ток",
+      "ipa": "dʲɪˈsʲatək",
+      "vi": ["chục (mười cái)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "деся́тка",
+        "nomPl": "деся́тки"
+      },
+      "note": "деся́ток яи́ц = một chục trứng. Mất о khi biến đổi: деся́тка.",
+      "examples": [
+        {
+          "ru": "Да́йте деся́ток яи́ц.",
+          "vi": "Cho tôi một chục trứng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sdacha",
+      "ru": "сда́ча",
+      "ipa": "ˈzdat͡ɕə",
+      "vi": ["tiền thừa (trả lại)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "сда́чи"
+      },
+      "note": "с trước д đọc [з]. Сда́чи не на́до = Không cần trả lại tiền thừa.",
+      "examples": [
+        {
+          "ru": "Вот ва́ша сда́ча.",
+          "vi": "Tiền thừa của chị đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokupka",
+      "ru": "поку́пка",
+      "ipa": "pɐˈkupkə",
+      "vi": ["món đồ mua, việc mua sắm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "поку́пки",
+        "nomPl": "поку́пки"
+      },
+      "note": "Cách 2 số nhiều: поку́пок. Спаси́бо за поку́пку! = Cảm ơn quý khách đã mua hàng!",
+      "examples": [
+        {
+          "ru": "Спаси́бо за поку́пку!",
+          "vi": "Cảm ơn chị đã mua hàng!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svezhij",
+      "ru": "све́жий",
+      "ipa": "ˈsvʲeʐɨj",
+      "vi": ["tươi"],
+      "pos": "adj",
+      "forms": {
+        "fem": "све́жая",
+        "neut": "све́жее",
+        "plural": "све́жие"
+      },
+      "note": "Sau ж viết и, không viết ы: све́жие, све́жих.",
+      "examples": [
+        {
+          "ru": "Здесь всё све́жее.",
+          "vi": "Ở đây cái gì cũng tươi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sladkij",
+      "ru": "сла́дкий",
+      "ipa": "ˈslatkʲɪj",
+      "vi": ["ngọt"],
+      "pos": "adj",
+      "forms": {
+        "fem": "сла́дкая",
+        "neut": "сла́дкое",
+        "plural": "сла́дкие"
+      },
+      "note": "д trước к đọc [т].",
+      "examples": [
+        {
+          "ru": "Я не люблю́ сла́дкий чай.",
+          "vi": "Tôi không thích trà ngọt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vesit",
+      "ru": "ве́сить",
+      "ipa": "ˈvʲesʲɪtʲ",
+      "vi": ["nặng (bao nhiêu)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ве́шу",
+        "pres2sg": "ве́сишь",
+        "pres3pl": "ве́сят"
+      },
+      "note": "Ở ngôi я, с đổi thành ш: ве́шу. Ско́лько ве́сит? = Nặng bao nhiêu?",
+      "examples": [
+        {
+          "ru": "Ско́лько ве́сит э́та ры́ба?",
+          "vi": "Con cá này nặng bao nhiêu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vzvesit",
+      "ru": "взве́сить",
+      "ipa": "ˈvzvʲesʲɪtʲ",
+      "vi": ["cân (hàng)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "взве́шу",
+        "pres2sg": "взве́сишь",
+        "pres3pl": "взве́сят"
+      },
+      "note": "Взве́сьте, пожа́луйста… = Cân giúp tôi…",
+      "examples": [
+        {
+          "ru": "Взве́сьте, пожа́луйста, э́ти я́блоки.",
+          "vi": "Chị cân giúp tôi mấy quả táo này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "paket",
+      "ru": "паке́т",
+      "ipa": "pɐˈkʲet",
+      "vi": ["túi (ni lông, giấy)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "паке́та",
+        "nomPl": "паке́ты"
+      },
+      "examples": [
+        {
+          "ru": "Вам паке́т?",
+          "vi": "Anh chị có lấy túi không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "neskolko",
+      "ru": "не́сколько",
+      "ipa": "ˈnʲeskəlʲkə",
+      "vi": ["vài, một số"],
+      "pos": "num",
+      "note": "+ cách 2 số nhiều: не́сколько я́блок.",
+      "examples": [
+        {
+          "ru": "Я купи́ла не́сколько груш.",
+          "vi": "Tôi đã mua vài quả lê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "malo",
+      "ru": "ма́ло",
+      "ipa": "ˈmalə",
+      "vi": ["ít"],
+      "pos": "adv",
+      "note": "Ngược với мно́го. + cách 2: ма́ло вре́мени, ма́ло я́блок.",
+      "examples": [
+        {
+          "ru": "У меня́ ма́ло вре́мени.",
+          "vi": "Tôi có ít thời gian."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tsena",
+      "ru": "цена́",
+      "ipa": "t͡sɨˈna",
+      "vi": ["giá"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "цены́",
+        "nomPl": "це́ны"
+      },
+      "note": "Trọng âm đổi chỗ ở số nhiều: цена́ — це́ны.",
+      "examples": [
+        {
+          "ru": "Каки́е здесь це́ны?",
+          "vi": "Ở đây giá cả thế nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "banka",
+      "ru": "ба́нка",
+      "ipa": "ˈbankə",
+      "vi": ["lọ, hộp"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ба́нки",
+        "nomPl": "ба́нки"
+      },
+      "note": "ба́нка мёда = một lọ mật ong. Cách 2 số nhiều: ба́нок.",
+      "examples": [
+        {
+          "ru": "Я купи́ла ба́нку мёда.",
+          "vi": "Tôi đã mua một lọ mật ong."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "litr",
+      "ru": "литр",
+      "ipa": "lʲitr",
+      "vi": ["lít"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ли́тра",
+        "nomPl": "ли́тры"
+      },
+      "note": "литр молока́, два ли́тра, пять ли́тров.",
+      "examples": [
+        {
+          "ru": "Литр молока́ сто́ит сто рубле́й.",
+          "vi": "Một lít sữa giá một trăm rúp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shtuka",
+      "ru": "шту́ка",
+      "ipa": "ˈʂtukə",
+      "vi": ["cái, quả (đơn vị đếm)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "шту́ки",
+        "nomPl": "шту́ки"
+      },
+      "note": "Hay dùng ở chợ, cửa hàng: пять штук = năm cái, năm quả.",
+      "examples": [
+        {
+          "ru": "Я возьму́ пять штук.",
+          "vi": "Tôi lấy năm quả."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "klubnika",
+      "ru": "клубни́ка",
+      "ipa": "klʊbˈnʲikə",
+      "vi": ["dâu tây"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "клубни́ки"
+      },
+      "note": "Không đếm được, chỉ dùng số ít: килогра́мм клубни́ки.",
+      "examples": [
+        {
+          "ru": "Ле́том клубни́ка о́чень сла́дкая.",
+          "vi": "Mùa hè dâu tây rất ngọt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "morkov",
+      "ru": "морко́вь",
+      "ipa": "mɐrˈkofʲ",
+      "vi": ["cà rốt"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "морко́ви"
+      },
+      "note": "Giống cái, không đếm được: килогра́мм морко́ви.",
+      "examples": [
+        {
+          "ru": "Я купи́ла килогра́мм морко́ви.",
+          "vi": "Tôi đã mua một cân cà rốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Đi chợ mua đồ cho bữa tiệc",
+    "situation": "Ngày mai ký túc xá có tiệc. Lan đi chợ mua rau quả.",
+    "speakers": [
+      {
+        "id": "seller",
+        "name": "Продавщи́ца",
+        "role": "người bán hàng ở chợ",
+        "voice": "xenia"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "seller",
+        "ru": "Здра́вствуйте, де́вушка! Что вам? Здесь всё све́жее.",
+        "vi": "Chào cháu! Cháu cần gì nào? Ở đây cái gì cũng tươi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Здра́вствуйте! Ско́лько сто́ят помидо́ры?",
+        "vi": "Cháu chào cô! Cà chua bao nhiêu tiền ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Две́сти рубле́й килогра́мм. Они́ о́чень сла́дкие.",
+        "vi": "Hai trăm rúp một cân. Ngọt lắm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да́йте, пожа́луйста, два килогра́мма помидо́ров и пятьсо́т гра́ммов огурцо́в.",
+        "vi": "Cô cho cháu hai cân cà chua và năm trăm gam dưa chuột ạ."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Пожа́луйста. Что ещё? Есть хоро́шие я́блоки, гру́ши, бана́ны.",
+        "vi": "Đây cháu. Còn gì nữa không? Có táo, lê, chuối ngon lắm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "За́втра у нас пра́здник в общежи́тии, мне ну́жно мно́го я́блок. Взве́сьте, пожа́луйста, три килогра́мма.",
+        "vi": "Mai ký túc xá bọn cháu có tiệc, cháu cần nhiều táo. Cô cân cho cháu ba cân ạ."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Вот, три килогра́мма. А бана́ны хоти́те? Пять штук — сто рубле́й.",
+        "vi": "Đây, ba cân. Thế cháu có lấy chuối không? Năm quả một trăm rúp."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Нет, спаси́бо. Ещё деся́ток яи́ц, пожа́луйста.",
+        "vi": "Dạ thôi ạ. Cho cháu thêm một chục trứng."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Яи́ц сего́дня нет, извини́те. Мо́жет быть, возьмёте клубни́ку? Она́ о́чень сла́дкая.",
+        "vi": "Hôm nay hết trứng rồi, cháu thông cảm. Hay cháu lấy dâu tây nhé? Ngọt lắm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Нет, спаси́бо, у меня́ ма́ло де́нег. Ско́лько с меня́?",
+        "vi": "Dạ thôi, cháu không còn nhiều tiền. Của cháu hết bao nhiêu ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Девятьсо́т три́дцать рубле́й. Вам паке́т?",
+        "vi": "Chín trăm ba mươi rúp. Cháu có lấy túi không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, пожа́луйста. Вот ты́сяча.",
+        "vi": "Dạ có ạ. Cháu gửi một nghìn."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Ва́ша сда́ча — се́мьдесят рубле́й. Спаси́бо за поку́пку!",
+        "vi": "Tiền thừa của cháu bảy mươi rúp. Cảm ơn cháu đã mua hàng!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! До свида́ния!",
+        "vi": "Cháu cảm ơn! Cháu chào cô ạ!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Cách 2 số nhiều",
+      "id": "a2-06.g.gen-pl",
+      "summary": "Cách 2 số nhiều dùng sau нет, мно́го, ма́ло, ско́лько, не́сколько và sau số từ 5 trở lên. Đuôi phụ thuộc vào cách kết thúc của từ ở cách 1 số ít.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Danh từ ở cách 2 số nhiều",
+          "head": ["Cách 1 số ít", "Đuôi", "Cách 2 số nhiều"],
+          "rows": [
+            ["phụ âm cứng: помидо́р, бана́н", "-ов", "помидо́ров, бана́нов"],
+            ["-й; ме́сяц", "-ев", "музе́ев, ме́сяцев"],
+            ["-ь; ж, ш, ч, щ", "-ей", "рубле́й, ноже́й, враче́й"],
+            ["-а, -я, -о", "bỏ đuôi", "груш, я́блок, мест"],
+            ["-ия, -ие", "-ий", "ле́кций, зда́ний"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Chèn о hoặc е khi bỏ đuôi",
+          "text": "Nếu bỏ đuôi làm hai phụ âm đứng ở cuối từ, thường chèn о hoặc е: ба́нка → ба́нок, поку́пка → поку́пок, де́вушка → де́вушек, яйцо́ → яи́ц."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Tính từ và đại từ",
+          "text": "Tính từ: -ых, -их (све́жих, хоро́ших). Đại từ: мои́х, на́ших, э́тих."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Сего́дня нет яи́ц.",
+              "vi": "Hôm nay không có trứng."
+            },
+            {
+              "ru": "У нас мно́го све́жих овоще́й.",
+              "vi": "Chúng tôi có nhiều rau củ tươi."
+            },
+            {
+              "ru": "Я купи́ла не́сколько груш.",
+              "vi": "Tôi đã mua vài quả lê."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ thêm «nhiều», «năm», «vài» trước danh từ, danh từ giữ nguyên: «năm quả chuối». Tiếng Nga đổi danh từ sang cách 2 số nhiều: пять бана́нов.",
+        "Đuôi rỗng là chỗ người Việt hay sót: я́блоко → я́блок, гру́ша → груш. Hãy học dạng cách 2 số nhiều cùng với từ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Số đếm, đơn vị đo và danh từ",
+      "id": "a2-06.g.num-noun",
+      "summary": "Danh từ sau số đếm có ba dạng, tuỳ chữ số cuối. Sau đơn vị đo (килогра́мм, литр, ба́нка) danh từ ở cách 2.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Số đếm và danh từ",
+          "head": ["Số tận cùng", "Danh từ", "Ví dụ"],
+          "rows": [
+            ["1 (trừ 11)", "cách 1 số ít", "оди́н килогра́мм, одна́ гру́ша, два́дцать оди́н рубль"],
+            ["2, 3, 4 (trừ 12–14)", "cách 2 số ít", "два килогра́мма, три гру́ши, две ба́нки"],
+            ["5–9, 0, 11–14", "cách 2 số nhiều", "пять килогра́ммов, де́сять груш, сто рубле́й"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Giống như рубль",
+          "text": "Quy tắc рубль — рубля́ — рубле́й ở A1 đúng cho mọi danh từ: một → cách 1, hai đến bốn → cách 2 số ít, từ năm → cách 2 số nhiều."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đơn vị đo + cách 2",
+          "text": "килогра́мм помидо́ров, литр молока́, ба́нка мёда, деся́ток яи́ц. Danh từ đếm được dùng số nhiều (помидо́ров), không đếm được dùng số ít (молока́)."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ско́лько?",
+          "text": "Ско́лько я́блок? (đếm được, số nhiều) — Ско́лько молока́? (không đếm được, số ít)."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng loại từ: «hai quả táo», «một lọ mật». Tiếng Nga không có loại từ, nhưng có đơn vị đo + cách 2: ба́нка мёда.",
+        "Trong tiếng Việt «hai» và «năm» đi với cùng một dạng danh từ. Tiếng Nga có ba dạng: оди́н бана́н, два бана́на, пять бана́нов."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm ở cách 2 số nhiều",
+    "id": "a2-06.pr.gen-pl-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở A1 bạn đã thấy trọng âm đổi chỗ ở số nhiều (стол — столы́). Cách 2 số nhiều cũng có trọng âm riêng, nhiều từ nhấn vào đuôi."
+      },
+      {
+        "kind": "table",
+        "caption": "Học từng cặp",
+        "head": ["Cách 1 số ít", "Cách 2 số nhiều"],
+        "rows": [
+          ["час", "часо́в"],
+          ["рубль", "рубле́й"],
+          ["го́род", "городо́в"],
+          ["огуре́ц", "огурцо́в"],
+          ["яйцо́", "яи́ц"],
+          ["я́блоко", "я́блок"],
+          ["гру́ша", "груш"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Đuôi có nhấn và không nhấn",
+        "text": "Đuôi có nhấn đọc rõ: часо́в [t͡ɕɪˈsof], рубле́й [rʊˈblʲej]. Đuôi không nhấn đọc nhẹ: помидо́ров [pəmʲɪˈdorəf]. в ở cuối từ đọc [ф]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Сейча́с пять часо́в.",
+        "vi": "Bây giờ là năm giờ."
+      },
+      {
+        "ru": "Э́то сто́ит сто рубле́й.",
+        "vi": "Cái này giá một trăm rúp."
+      },
+      {
+        "ru": "Два килогра́мма помидо́ров, пожа́луйста.",
+        "vi": "Cho tôi hai cân cà chua."
+      },
+      {
+        "ru": "Деся́ток яи́ц и пять огурцо́в.",
+        "vi": "Một chục trứng và năm quả dưa chuột."
+      }
+    ],
+    "exercises": ["a2-06.p10", "a2-06.p11", "a2-06.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-06.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "помидо́р",
+          "right": "cà chua"
+        },
+        {
+          "left": "огуре́ц",
+          "right": "dưa chuột"
+        },
+        {
+          "left": "гру́ша",
+          "right": "quả lê"
+        },
+        {
+          "left": "апельси́н",
+          "right": "quả cam"
+        },
+        {
+          "left": "клубни́ка",
+          "right": "dâu tây"
+        },
+        {
+          "left": "морко́вь",
+          "right": "cà rốt"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "сда́ча",
+          "right": "tiền thừa"
+        },
+        {
+          "left": "паке́т",
+          "right": "túi"
+        },
+        {
+          "left": "цена́",
+          "right": "giá"
+        },
+        {
+          "left": "поку́пка",
+          "right": "món đồ mua"
+        },
+        {
+          "left": "ба́нка",
+          "right": "lọ, hộp"
+        },
+        {
+          "left": "шту́ка",
+          "right": "cái, quả (đếm)"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.gen-pl",
+      "difficulty": 1,
+      "prompt": "Сего́дня нет …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "яи́ц",
+          "correct": true,
+          "explain": "нет + cách 2 số nhiều: яйцо́ → яи́ц (bỏ đuôi, chèn и)."
+        },
+        {
+          "text": "я́йца",
+          "correct": false,
+          "explain": "я́йца là cách 1 số nhiều."
+        },
+        {
+          "text": "яйцо́",
+          "correct": false,
+          "explain": "яйцо́ là cách 1 số ít."
+        },
+        {
+          "text": "яйца́ми",
+          "correct": false,
+          "explain": "яйца́ми là cách 5 số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.num-noun",
+      "difficulty": 1,
+      "prompt": "Да́йте, пожа́луйста, три …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "килогра́мма",
+          "correct": true,
+          "explain": "Sau 2, 3, 4: cách 2 số ít — килогра́мма."
+        },
+        {
+          "text": "килогра́ммов",
+          "correct": false,
+          "explain": "килогра́ммов dùng sau 5 trở lên."
+        },
+        {
+          "text": "килогра́мм",
+          "correct": false,
+          "explain": "Cách 1 chỉ dùng sau 1: оди́н килогра́мм."
+        },
+        {
+          "text": "килогра́ммы",
+          "correct": false,
+          "explain": "килогра́ммы là cách 1 số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.gen-pl",
+      "difficulty": 1,
+      "prompt": "У нас мно́го све́жих …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "помидо́ров",
+          "correct": true,
+          "explain": "мно́го + cách 2 số nhiều: помидо́ров."
+        },
+        {
+          "text": "помидо́ры",
+          "correct": false,
+          "explain": "помидо́ры là cách 1 số nhiều."
+        },
+        {
+          "text": "помидо́ра",
+          "correct": false,
+          "explain": "помидо́ра là cách 2 số ít, dùng sau 2, 3, 4."
+        },
+        {
+          "text": "помидо́рам",
+          "correct": false,
+          "explain": "помидо́рам là cách 3 số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.gen-pl",
+      "difficulty": 2,
+      "text": "Я купи́ла пять [[0]] и не́сколько [[1]].",
+      "translation": "Tôi đã mua năm quả chuối và vài quả lê.",
+      "gaps": [
+        {
+          "base": "бана́н",
+          "form": "cách 2 số nhiều",
+          "answers": ["бана́нов"],
+          "traps": [
+            {
+              "answer": "бана́на",
+              "explain": "Cách 2 số ít dùng sau 2, 3, 4. Sau пять: бана́нов."
+            }
+          ]
+        },
+        {
+          "base": "гру́ша",
+          "form": "cách 2 số nhiều",
+          "answers": ["груш"],
+          "traps": [
+            {
+              "answer": "гру́шов",
+              "explain": "Danh từ giống cái -а không thêm -ов, chỉ bỏ đuôi: груш."
+            },
+            {
+              "answer": "гру́шей",
+              "explain": "гру́шей là cách 5 số ít."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.gen-pl",
+      "difficulty": 2,
+      "text": "В на́шем го́роде мно́го [[0]] и [[1]].",
+      "translation": "Thành phố chúng tôi có nhiều bảo tàng và quảng trường.",
+      "gaps": [
+        {
+          "base": "музе́й",
+          "form": "cách 2 số nhiều",
+          "answers": ["музе́ев"],
+          "traps": [
+            {
+              "answer": "музе́ов",
+              "explain": "Danh từ tận cùng -й: đuôi -ев."
+            }
+          ]
+        },
+        {
+          "base": "пло́щадь",
+          "form": "cách 2 số nhiều",
+          "answers": ["площаде́й"],
+          "traps": [
+            {
+              "answer": "пло́щадов",
+              "explain": "Danh từ tận cùng -ь: đuôi -ей."
+            },
+            {
+              "answer": "пло́щади",
+              "explain": "пло́щади là cách 1 số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.num-noun",
+      "difficulty": 2,
+      "text": "Э́то сто́ит два́дцать [[0]], а э́то — два́дцать два [[1]].",
+      "translation": "Cái này giá hai mươi rúp, còn cái này hai mươi hai rúp.",
+      "gaps": [
+        {
+          "answers": ["рубле́й"],
+          "options": ["рубле́й", "рубля́", "рубль"],
+          "traps": [
+            {
+              "answer": "рубля́",
+              "explain": "два́дцать tận cùng bằng 0: cách 2 số nhiều — рубле́й."
+            },
+            {
+              "answer": "рубль",
+              "explain": "рубль chỉ dùng sau số tận cùng bằng 1."
+            }
+          ]
+        },
+        {
+          "answers": ["рубля́"],
+          "options": ["рубля́", "рубле́й", "рубль"],
+          "traps": [
+            {
+              "answer": "рубле́й",
+              "explain": "Chữ số cuối là два: cách 2 số ít — рубля́."
+            },
+            {
+              "answer": "рубль",
+              "explain": "рубль chỉ dùng sau số tận cùng bằng 1."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p09",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.num-noun",
+      "difficulty": 2,
+      "prompt": "Ско́лько … вам ну́жно?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "молока́",
+          "correct": true,
+          "explain": "Ско́лько + cách 2; молоко́ không đếm được nên dùng số ít: молока́."
+        },
+        {
+          "text": "молоко́",
+          "correct": false,
+          "explain": "молоко́ là cách 1."
+        },
+        {
+          "text": "молоку́",
+          "correct": false,
+          "explain": "молоку́ là cách 3."
+        },
+        {
+          "text": "молоко́м",
+          "correct": false,
+          "explain": "молоко́м là cách 5."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p10",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Từ nào ở cách 2 số nhiều được nhấn vào đuôi?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "рубле́й",
+          "correct": true,
+          "explain": "рубль — рубле́й: trọng âm rơi vào đuôi -е́й."
+        },
+        {
+          "text": "помидо́ров",
+          "correct": false,
+          "explain": "помидо́ров giữ trọng âm như số ít: до́."
+        },
+        {
+          "text": "я́блок",
+          "correct": false,
+          "explain": "я́блок nhấn âm đầu như я́блоко."
+        },
+        {
+          "text": "бана́нов",
+          "correct": false,
+          "explain": "бана́нов giữ trọng âm như số ít: на́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "pair": ["городо́в", "города́"],
+      "play": 0,
+      "explainPair": "городо́в: cách 2 số nhiều (мно́го городо́в). города́: cách 1 số nhiều. Cả hai nhấn vào âm cuối nhưng đuôi khác nhau.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "огурцо́в và рубле́й nhấn vào đuôi; помидо́ров và килогра́ммов giữ trọng âm của số ít.",
+      "words": ["помидо́ров", "огурцо́в", "рубле́й", "килогра́ммов", "деся́ток", "клубни́ка"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cho tôi hai cân khoai tây.",
+      "answers": [
+        "Да́йте, пожа́луйста, два килогра́мма карто́шки.",
+        "Да́йте два килогра́мма карто́шки.",
+        "Два килогра́мма карто́шки, пожа́луйста.",
+        "Да́йте мне два килогра́мма карто́шки."
+      ],
+      "traps": [
+        {
+          "answer": "Да́йте два килогра́мм карто́шки.",
+          "explain": "Sau два: cách 2 số ít — килогра́мма."
+        },
+        {
+          "answer": "Да́йте два килогра́мма карто́шка.",
+          "explain": "Sau đơn vị đo, danh từ ở cách 2: карто́шки."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hôm nay không có trứng.",
+      "answers": ["Сего́дня нет яи́ц.", "Яи́ц сего́дня нет."],
+      "traps": [
+        {
+          "answer": "Сего́дня нет я́йца.",
+          "explain": "нет + cách 2 số nhiều: яи́ц."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Ở đây có nhiều trái cây tươi.",
+      "answers": [
+        "Здесь мно́го све́жих фру́ктов.",
+        "Тут мно́го све́жих фру́ктов.",
+        "Здесь есть мно́го све́жих фру́ктов."
+      ],
+      "traps": [
+        {
+          "answer": "Здесь мно́го све́жие фру́кты.",
+          "explain": "мно́го + cách 2 số nhiều: све́жих фру́ктов."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau пять cần cách 2 số nhiều; я́блоко là danh từ giống trung -о nên bỏ đuôi: я́блок.",
+      "sentence": "Я купи́ла пять я́блока.",
+      "errorIndex": 3,
+      "corrections": ["я́блок"],
+      "translation": "Tôi đã mua năm quả táo.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "нет + cách 2: де́ньги → де́нег.",
+      "sentence": "У меня́ нет де́ньги.",
+      "errorIndex": 3,
+      "corrections": ["де́нег"],
+      "translation": "Tôi không có tiền.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau четы́ре: cách 2 số ít — бана́на.",
+      "sentence": "Да́йте, пожа́луйста, четы́ре бана́нов.",
+      "errorIndex": 3,
+      "corrections": ["бана́на"],
+      "translation": "Cho tôi bốn quả chuối.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "Ско́лько сто́ит килогра́мм помидо́ров?",
+      "translation": "Một cân cà chua giá bao nhiêu?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "На ры́нке мно́го све́жих овоще́й.",
+      "alternatives": ["Мно́го све́жих овоще́й на ры́нке."],
+      "translation": "Ở chợ có nhiều rau củ tươi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ка́ждую суббо́ту И́ра хо́дит на ры́нок. Там всё све́жее, а це́ны не о́чень высо́кие. Обы́чно она́ покупа́ет килогра́мм помидо́ров, не́сколько огурцо́в и деся́ток яи́ц. Сего́дня она́ купи́ла ещё ба́нку мёда для ба́бушки.",
+      "translation": "Thứ Bảy nào Ira cũng đi chợ. Ở đó cái gì cũng tươi, còn giá không cao lắm. Thường cô mua một cân cà chua, vài quả dưa chuột và một chục trứng. Hôm nay cô mua thêm một lọ mật ong cho bà.",
+      "statements": [
+        {
+          "text": "Ira đi chợ vào mỗi thứ Bảy.",
+          "answer": "true",
+          "explain": "Ка́ждую суббо́ту И́ра хо́дит на ры́нок."
+        },
+        {
+          "text": "Ở chợ giá rất cao.",
+          "answer": "false",
+          "explain": "це́ны не о́чень высо́кие = giá không cao lắm."
+        },
+        {
+          "text": "Hôm nay Ira mua mật ong cho bà.",
+          "answer": "true",
+          "explain": "ба́нку мёда для ба́бушки."
+        },
+        {
+          "text": "Ira hay mua cá ở chợ.",
+          "answer": "ni",
+          "explain": "Văn bản không nói đến cá."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Ско́лько сто́ят гру́ши?",
+        "Сто пятьдеся́т рубле́й килогра́мм.",
+        "Взве́сьте, пожа́луйста, два килогра́мма.",
+        "Пожа́луйста. Три́ста рубле́й."
+      ],
+      "translation": [
+        "Lê bao nhiêu tiền ạ?",
+        "Một trăm năm mươi rúp một cân.",
+        "Cô cân cho cháu hai cân ạ.",
+        "Đây cháu. Ba trăm rúp."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.num-noun",
+      "difficulty": 3,
+      "prompt": "Tôi đã mua hai lọ mật ong và năm quả cam.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я купи́ла две ба́нки мёда и пять апельси́нов.",
+          "correct": true,
+          "explain": "две ба́нки (cách 2 số ít), мёда (sau đơn vị đo), пять апельси́нов (cách 2 số nhiều)."
+        },
+        {
+          "text": "Я купи́ла два ба́нки мёда и пять апельси́нов.",
+          "correct": false,
+          "explain": "ба́нка giống cái: две ба́нки."
+        },
+        {
+          "text": "Я купи́ла две ба́нки мёд и пять апельси́нов.",
+          "correct": false,
+          "explain": "Sau đơn vị đo: cách 2 — мёда."
+        },
+        {
+          "text": "Я купи́ла две ба́нки мёда и пять апельси́на.",
+          "correct": false,
+          "explain": "Sau пять: cách 2 số nhiều — апельси́нов."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.gen-pl",
+      "difficulty": 3,
+      "text": "В э́том магази́не нет [[0]] [[1]], но есть мно́го [[2]].",
+      "translation": "Cửa hàng này không có dưa chuột tươi, nhưng có nhiều cà chua.",
+      "gaps": [
+        {
+          "base": "све́жий",
+          "form": "cách 2 số nhiều",
+          "answers": ["све́жих"],
+          "traps": [
+            {
+              "answer": "све́жие",
+              "explain": "све́жие là cách 1 số nhiều."
+            }
+          ]
+        },
+        {
+          "base": "огуре́ц",
+          "form": "cách 2 số nhiều",
+          "answers": ["огурцо́в"],
+          "traps": [
+            {
+              "answer": "огуре́цов",
+              "explain": "огуре́ц mất е khi biến đổi: огурцо́в."
+            }
+          ]
+        },
+        {
+          "base": "помидо́р",
+          "form": "cách 2 số nhiều",
+          "answers": ["помидо́ров"],
+          "traps": [
+            {
+              "answer": "помидо́ры",
+              "explain": "мно́го + cách 2 số nhiều: помидо́ров."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-06.p25",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-06.g.num-noun",
+      "difficulty": 2,
+      "text": "У меня́ три [[0]] и пять [[1]].",
+      "translation": "Tôi có ba quả lê và năm quả táo.",
+      "gaps": [
+        {
+          "answers": ["гру́ши"],
+          "options": ["гру́ши", "груш", "гру́ша"],
+          "traps": [
+            {
+              "answer": "груш",
+              "explain": "груш dùng sau 5 trở lên. Sau три: cách 2 số ít — гру́ши."
+            },
+            {
+              "answer": "гру́ша",
+              "explain": "гру́ша là cách 1, chỉ dùng sau 1."
+            }
+          ]
+        },
+        {
+          "answers": ["я́блок"],
+          "options": ["я́блок", "я́блока", "я́блоки"],
+          "traps": [
+            {
+              "answer": "я́блока",
+              "explain": "я́блока dùng sau 2, 3, 4. Sau пять: я́блок."
+            },
+            {
+              "answer": "я́блоки",
+              "explain": "я́блоки là cách 1 số nhiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: danh sách đi chợ",
+    "intro": "Masha gửi tin nhắn thoại nhờ Lan mua đồ ở chợ cho bữa tiệc.",
+    "audio": [
+      {
+        "ru": "Лан, приве́т! Э́то Ма́ша. Ты сего́дня идёшь на ры́нок? Купи́, пожа́луйста, для пра́здника три килогра́мма карто́шки, килогра́мм помидо́ров и пять огурцо́в. Ещё купи́ деся́ток яи́ц и две буты́лки молока́. Хлеб не покупа́й, у нас мно́го хле́ба. Спаси́бо!",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Lan ơi, chào cậu! Masha đây. Hôm nay cậu đi chợ à? Mua giúp mình cho bữa tiệc ba cân khoai tây, một cân cà chua và năm quả dưa chuột nhé. Mua thêm một chục trứng và hai chai sữa. Đừng mua bánh mì, nhà mình còn nhiều bánh mì lắm. Cảm ơn cậu!",
+    "exercises": [
+      {
+        "id": "a2-06.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Лан, приве́т! Э́то Ма́ша. Ты сего́дня идёшь на ры́нок? Купи́, пожа́луйста, для пра́здника три килогра́мма карто́шки, килогра́мм помидо́ров и пять огурцо́в. Ещё купи́ деся́ток яи́ц и две буты́лки молока́. Хлеб не покупа́й, у нас мно́го хле́ба. Спаси́бо!",
+          "voice": "baya"
+        },
+        "prompt": "Masha nhờ mua bao nhiêu khoai tây?",
+        "options": [
+          {
+            "text": "Ba cân",
+            "correct": true,
+            "explain": "три килогра́мма карто́шки."
+          },
+          {
+            "text": "Một cân",
+            "correct": false,
+            "explain": "Một cân là cà chua: килогра́мм помидо́ров."
+          },
+          {
+            "text": "Năm cân",
+            "correct": false,
+            "explain": "Số năm là dưa chuột: пять огурцо́в."
+          },
+          {
+            "text": "Hai cân",
+            "correct": false,
+            "explain": "Số hai là sữa: две буты́лки молока́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Лан, приве́т! Э́то Ма́ша. Ты сего́дня идёшь на ры́нок? Купи́, пожа́луйста, для пра́здника три килогра́мма карто́шки, килогра́мм помидо́ров и пять огурцо́в. Ещё купи́ деся́ток яи́ц и две буты́лки молока́. Хлеб не покупа́й, у нас мно́го хле́ба. Спаси́бо!",
+          "voice": "baya"
+        },
+        "prompt": "Vì sao không cần mua bánh mì?",
+        "options": [
+          {
+            "text": "Ở nhà còn nhiều bánh mì",
+            "correct": true,
+            "explain": "у нас мно́го хле́ба."
+          },
+          {
+            "text": "Bánh mì ở chợ đắt",
+            "correct": false,
+            "explain": "Không nói về giá bánh mì."
+          },
+          {
+            "text": "Masha không thích bánh mì",
+            "correct": false,
+            "explain": "Masha chỉ nói ở nhà còn nhiều."
+          },
+          {
+            "text": "Chợ không bán bánh mì",
+            "correct": false,
+            "explain": "Bài nghe không nói chợ có bán bánh mì hay không."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "яи́ц: cách 2 số nhiều của яйцо́, sau деся́ток.",
+        "audio": {
+          "ru": "Купи́ деся́ток яи́ц."
+        },
+        "answers": ["Купи́ деся́ток яи́ц."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: mua hàng ở chợ",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý trọng âm ở cách 2 số nhiều.",
+    "lines": [
+      {
+        "ru": "Ско́лько сто́ят помидо́ры?",
+        "vi": "Cà chua bao nhiêu tiền?"
+      },
+      {
+        "ru": "Да́йте, пожа́луйста, два килогра́мма я́блок.",
+        "vi": "Cho tôi hai cân táo."
+      },
+      {
+        "ru": "Взве́сьте, пожа́луйста, пятьсо́т гра́ммов сы́ра.",
+        "vi": "Cân giúp tôi năm trăm gam pho mát."
+      },
+      {
+        "ru": "Ско́лько с меня́?",
+        "vi": "Của tôi hết bao nhiêu?"
+      },
+      {
+        "ru": "Спаси́бо, сда́чи не на́до.",
+        "vi": "Cảm ơn, không cần trả lại tiền thừa."
+      }
+    ],
+    "tasks": [
+      "Đóng vai người mua và người bán ở chợ: hỏi giá, mua ít nhất ba thứ với số lượng khác nhau (2, 5, 500 gam), hỏi tổng tiền.",
+      "Kể trong tủ lạnh nhà bạn có gì và không có gì: У меня́ есть… / У меня́ нет… (dùng cách 2 số nhiều).",
+      "Đọc to các cặp час — часо́в, рубль — рубле́й, яйцо́ — яи́ц; ghi âm và nghe lại trọng âm."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: danh sách mua sắm",
+    "exercises": [
+      {
+        "id": "a2-06.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu về việc mua đồ cho một bữa tiệc: mua gì, bao nhiêu, ở đâu, hết khoảng bao nhiêu tiền.",
+        "sample": "В суббо́ту у нас пра́здник. На ры́нке всё све́жее, поэ́тому я пойду́ туда́. Я куплю́ три килогра́мма карто́шки, два килогра́мма помидо́ров и пять огурцо́в. Ещё нам ну́жно мно́го фру́ктов: я́блок, груш и бана́нов. Я возьму́ деся́ток яи́ц и две буты́лки молока́. Ду́маю, всё бу́дет сто́ить ты́сячу рубле́й.",
+        "sampleTranslation": "Thứ Bảy này chúng tôi có tiệc. Ở chợ cái gì cũng tươi, nên tôi sẽ đi chợ. Tôi sẽ mua ba cân khoai tây, hai cân cà chua và năm quả dưa chuột. Chúng tôi còn cần nhiều trái cây: táo, lê và chuối. Tôi sẽ lấy một chục trứng và hai chai sữa. Tôi nghĩ tất cả sẽ hết khoảng một nghìn rúp.",
+        "criteria": [
+          "Ít nhất ba số đếm khác nhau với danh từ đúng dạng (2–4 và từ 5 trở lên).",
+          "Dùng мно́го, ма́ло hoặc не́сколько + cách 2 số nhiều.",
+          "Dùng ít nhất một đơn vị đo: килогра́мм, буты́лка, деся́ток…",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 35,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Một cân cà chua giá hai trăm rúp.",
+        "answers": [
+          "Килогра́мм помидо́ров сто́ит две́сти рубле́й.",
+          "Оди́н килогра́мм помидо́ров сто́ит две́сти рубле́й."
+        ],
+        "traps": [
+          {
+            "answer": "Килогра́мм помидо́ры сто́ит две́сти рубле́й.",
+            "explain": "Sau килогра́мм: cách 2 số nhiều — помидо́ров."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi chợ ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở các thành phố Nga có chợ (ры́нок), nhiều chợ có mái che, bán rau quả, thịt, cá, mật ong, sữa. Nhiều người đi chợ vào cuối tuần vì hàng tươi và có thể nếm thử trước khi mua."
+      },
+      {
+        "kind": "p",
+        "text": "Người bán hay gọi khách «Де́вушка!» hoặc «Молодо́й челове́к!». Đó là cách gọi lịch sự quen thuộc, không chỉ dành cho người trẻ."
+      },
+      {
+        "kind": "p",
+        "text": "Rau quả ở chợ thường tính giá theo cân (килогра́мм), trứng bán theo chục (деся́ток). Ở chợ đôi khi có thể xin bớt một chút, còn trong siêu thị thì không."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với chợ Việt Nam",
+        "text": "Ở Việt Nam người ta hay mua theo cân, lạng hoặc theo mớ. Ở Nga đơn vị chính là килогра́мм và грамм: «Да́йте три́ста гра́ммов» ≈ «cho ba lạng»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Cấu trúc", "Ví dụ"],
+      "rows": [
+        ["cách 2 số nhiều", "-ов, -ев, -ей, bỏ đuôi, -ий", "бана́нов, рубле́й, груш, зда́ний"],
+        ["số + danh từ", "1 · 2–4 · từ 5", "оди́н рубль, два рубля́, пять рубле́й"],
+        ["đơn vị đo + cách 2", "килогра́мм, литр, ба́нка, деся́ток", "литр молока́, деся́ток яи́ц"],
+        ["số lượng", "мно́го, ма́ло, ско́лько, не́сколько", "мно́го я́блок, ма́ло вре́мени"],
+        ["ở chợ", "Ско́лько с меня́? Взве́сьте, пожа́луйста…", "Ско́лько сто́ят гру́ши?"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-06.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Пять …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "бана́нов",
+            "correct": true,
+            "explain": "Sau 5: cách 2 số nhiều."
+          },
+          {
+            "text": "бана́на",
+            "correct": false,
+            "explain": "Dùng sau 2, 3, 4."
+          },
+          {
+            "text": "бана́ны",
+            "correct": false,
+            "explain": "Cách 1 số nhiều."
+          },
+          {
+            "text": "бана́н",
+            "correct": false,
+            "explain": "Cách 1 số ít."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Два …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "килогра́мма",
+            "correct": true,
+            "explain": "Sau 2: cách 2 số ít."
+          },
+          {
+            "text": "килогра́ммов",
+            "correct": false,
+            "explain": "Dùng sau 5 trở lên."
+          },
+          {
+            "text": "килогра́мм",
+            "correct": false,
+            "explain": "Dùng sau 1."
+          },
+          {
+            "text": "килогра́ммы",
+            "correct": false,
+            "explain": "Cách 1 số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "В Москве́ мно́го …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "музе́ев",
+            "correct": true,
+            "explain": "мно́го + cách 2 số nhiều; danh từ -й: музе́ев."
+          },
+          {
+            "text": "музе́и",
+            "correct": false,
+            "explain": "Cách 1 số nhiều."
+          },
+          {
+            "text": "музе́я",
+            "correct": false,
+            "explain": "Cách 2 số ít."
+          },
+          {
+            "text": "музе́ям",
+            "correct": false,
+            "explain": "Cách 3 số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Ско́лько у вас …?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "я́блок",
+            "correct": true,
+            "explain": "Ско́лько + cách 2 số nhiều; я́блоко bỏ đuôi: я́блок."
+          },
+          {
+            "text": "я́блоки",
+            "correct": false,
+            "explain": "Cách 1 số nhiều."
+          },
+          {
+            "text": "я́блока",
+            "correct": false,
+            "explain": "Cách 2 số ít, dùng sau 2, 3, 4."
+          },
+          {
+            "text": "я́блоко",
+            "correct": false,
+            "explain": "Cách 1 số ít."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "огуре́ц",
+            "right": "dưa chuột"
+          },
+          {
+            "left": "гру́ша",
+            "right": "quả lê"
+          },
+          {
+            "left": "сда́ча",
+            "right": "tiền thừa"
+          },
+          {
+            "left": "паке́т",
+            "right": "túi"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Деся́ток яи́ц и литр молока́, пожа́луйста."
+        },
+        "prompt": "Người nói mua gì?",
+        "options": [
+          {
+            "text": "Mười quả trứng và một lít sữa",
+            "correct": true,
+            "explain": "деся́ток яи́ц и литр молока́."
+          },
+          {
+            "text": "Mười quả trứng và mười lít sữa",
+            "correct": false,
+            "explain": "литр молока́ = một lít."
+          },
+          {
+            "text": "Một quả trứng và một lít sữa",
+            "correct": false,
+            "explain": "деся́ток = mười cái."
+          },
+          {
+            "text": "Mười quả táo và một lít sữa",
+            "correct": false,
+            "explain": "яи́ц = trứng, không phải táo."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi có ít thời gian.",
+        "answers": ["У меня́ ма́ло вре́мени."],
+        "traps": [
+          {
+            "answer": "У меня́ ма́ло вре́мя.",
+            "explain": "ма́ло + cách 2: вре́мени."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["часо́в", "рубле́й", "помидо́ров"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Sau три: cách 2 số ít — килогра́мма.",
+        "sentence": "Я купи́ла три килогра́ммов карто́шки.",
+        "errorIndex": 3,
+        "corrections": ["килогра́мма"],
+        "translation": "Tôi đã mua ba cân khoai tây.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-06.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "В на́шем райо́не мно́го [[0]].",
+        "translation": "Khu chúng tôi có nhiều cửa hàng.",
+        "gaps": [
+          {
+            "base": "магази́н",
+            "form": "cách 2 số nhiều",
+            "answers": ["магази́нов"],
+            "traps": [
+              {
+                "answer": "магази́ны",
+                "explain": "мно́го + cách 2 số nhiều: магази́нов."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

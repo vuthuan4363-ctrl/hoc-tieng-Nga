@@ -256,6 +256,8 @@ function checkRussian(
           err(file, where, `từ «${w}» chưa có trong từ điển (thêm vào Unit hoặc content/lexicon)`);
         }
       } else if (level && LEVELS.indexOf(lvl) > LEVELS.indexOf(level)) {
+        // Từ đã chú giải ngay trong bài (glossary của truyện) thì không cần thuộc cấp của bài.
+        if (allow?.has(k)) continue;
         warn(
           file,
           where,
