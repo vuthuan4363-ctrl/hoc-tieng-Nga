@@ -12,7 +12,9 @@
       lần, nối tiếp / cùng lúc; «So với tiếng Việt» (đã, đang, xong, rồi, hay / thường); 10 cặp thể mới (gắn
       `aspectPair` cho động từ НСВ ở A1-05, A1-06, A1-14, A1-22, A2-02, A2-07); trọng âm quá khứ была́, начала́,
       поняла́. 23 từ, 25 bài luyện (10 bài chọn thể), 10 câu kiểm tra; giọng xenia + kseniya.
-- [ ] A2-10 «Пла́ны на ле́то» — tương lai НСВ / СВ, cách tạo cặp thể.
+- [x] **A2-10 «Пла́ны на ле́то»** — kế hoạch mùa hè, kỳ thi; tương lai бу́ду + НСВ hay СВ (lỗi «бу́ду + СВ», СВ không
+      có hiện tại); bốn cách tạo cặp thể, cặp khác gốc; сдава́ть / сдать (đi thi / thi đỗ); trọng âm куплю́ — ку́пишь.
+      23 từ, 25 bài luyện (10 bài chọn thể, 2 bài biến đổi câu), 10 câu kiểm tra; giọng baya + kseniya.
 - [ ] A2-11 «Как пригото́вить борщ?» — mệnh lệnh thức, thể trong mệnh lệnh, ИК-2.
 - [ ] A2-12 «Я научу́сь!» — мочь / уме́ть, на́до / нельзя́ + thể, начина́ть + НСВ.
 - [ ] Bảng tra cặp thể, kiểm thử toàn bộ, tài liệu, PR.
