@@ -51,7 +51,7 @@ export function App() {
   useEffect(() => {
     initStore()
       .then(async (s) => {
-        await loadSettings();
+        await loadSettings({ startup: true });
         setStore(s);
       })
       .catch(() => setFailed(true));

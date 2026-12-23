@@ -217,3 +217,27 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Lexicon A2** đổi mô tả: chứa từ của ngân hàng xếp lớp, tên riêng và từ phụ trong hội thoại, ví dụ; từ mới chính
       thức nằm trong `unit.json`.
     - **Trang Trò chơi** có 4 thẻ: lưới 2 cột từ 720 px, 4 cột từ 1 100 px, không để lẻ một thẻ.
+42. **Sửa tận gốc các test e2e chập chờn** (PR 3a-4, 2026-12-23). Mỗi lỗi đều tái hiện được trước khi sửa và có test hồi
+    quy hỏng trên mã cũ, qua trên mã mới.
+    - **Trò chơi xoá câu trả lời vừa nhập** (CI của `main` đỏ sau khi gộp #15: «Chuỗi cách (khó)», khổ điện thoại, hỏng
+      cả lần chạy lại). «Chuỗi cách», «Nghe và gõ», «Săn trọng âm» xoá ô gõ hoặc lựa chọn trong `useEffect` chạy sau
+      lần vẽ đầu. Preact chạy effect ở khung hình kế tiếp, hoặc sau tối đa 100 ms nếu không có khung hình, nên chữ gõ
+      ngay khi trò vừa mở bị xoá và nút «Kiểm tra» khoá mãi. Người học gõ nhanh cũng gặp. Nay việc xoá nằm trong hàm
+      chuyển câu (`next`); effect chỉ báo tiến độ và phát âm. Test hồi quy làm chậm `requestAnimationFrame` để cửa sổ
+      đó luôn mở (mã cũ: hỏng «Chuỗi cách» và «Nghe và gõ» ở cả hai khổ).
+    - **Đổi giao diện rồi tải lại ngay thì mất lựa chọn** (`flows.spec`, «đổi chế độ tối được lưu», chập chờn trên CI).
+      `updateSettings` ghi bản sao giao diện vào `localStorage` ngay, nhưng ghi IndexedDB bất đồng bộ; tải lại trước
+      khi giao dịch xong thì lần mở sau đọc giá trị cũ từ IndexedDB và ghi đè cả bản sao mới. Nay cài đặt mới được giữ
+      trong `localStorage` («htn-settings-pending», chỉ trên máy, không gửi đi đâu) tới khi IndexedDB ghi xong; lúc khởi
+      động còn bản này thì dùng nó và ghi lại. Sau «Xoá toàn bộ dữ liệu» hoặc nhập sao lưu, IndexedDB vẫn là nguồn đúng.
+      Hàm gộp `recoverPendingSettings` có unit test; test e2e giả lập đúng trạng thái giao dịch bị huỷ (mã cũ: hỏng).
+    - **Smoke test chờ sai phần.** Đổi phần của Unit chỉ đổi hash, trang không tải lại nên `networkidle` trả về ngay
+      và «main h2» đầu tiên có thể là tiêu đề của phần trước; axe khi đó chạy lúc phần mới đang hiện. Thêm
+      `gotoUnitPart`: chờ vùng mang đúng tên phần và chờ hết «Đang tải…».
+    - **Smoke A0-05 (điện thoại):** chỉ hỏng một lần trong phiên này, không có trong log CI 18 lần chạy gần nhất. Thông
+      báo lỗi bị lần chạy sau ghi đè nên không biết nó hỏng ở bước nào. Không tái hiện được qua: 3 lần chạy toàn bộ khổ
+      điện thoại (318 test), 40 lần chạy riêng, 30 lần làm chậm CPU 6×, 48 lần chạy song song làm chậm 4×, 150 lần tải
+      các phần A0-05 chạy axe (không vi phạm, không lỗi JS), axe ngay sau khi đổi phần. Đã loại trừ: thiếu audio, URL
+      ngoài, hiệu ứng SVG, nội dung xáo trộn ngẫu nhiên, IndexedDB tạo trước app. Lỗi «chờ sai phần» ở trên là nguyên
+      nhân khả dĩ nhất (khớp test này) nhưng chưa chứng minh được. Từ nay chạy e2e luôn lưu toàn bộ log ra file để giữ
+      thông báo lỗi.

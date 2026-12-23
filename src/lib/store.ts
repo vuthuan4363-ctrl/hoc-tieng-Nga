@@ -53,18 +53,72 @@ export function applySettingsToDocument(s: Settings): void {
   }
 }
 
-export async function loadSettings(): Promise<Settings> {
-  settings = await getStore().getSettings();
+/**
+ * Cài đặt đang chờ ghi vào IndexedDB. Ghi IndexedDB là bất đồng bộ: đóng hoặc tải lại trang ngay sau khi đổi cài đặt
+ * có thể huỷ giao dịch, và lần mở sau sẽ đọc giá trị cũ rồi ghi đè cả bản sao «htn-theme» mới (DECISIONS mục 42).
+ * Vì vậy giữ bản cài đặt mới trong localStorage tới khi IndexedDB ghi xong; lúc khởi động, còn bản này thì dùng nó.
+ */
+const PENDING_KEY = 'htn-settings-pending';
+
+/** Gộp cài đặt đọc từ kho với bản đang chờ ghi (chuỗi JSON từ localStorage); bản chờ hỏng thì bỏ qua. */
+export function recoverPendingSettings(stored: Settings, pending: string | null): Settings | null {
+  if (!pending) return null;
+  try {
+    const p: unknown = JSON.parse(pending);
+    if (!p || typeof p !== 'object' || Array.isArray(p)) return null;
+    const out = { ...stored };
+    for (const k of Object.keys(stored) as (keyof Settings)[])
+      if (k in p && typeof (p as Settings)[k] === typeof stored[k])
+        (out as Record<string, unknown>)[k] = (p as Settings)[k];
+    return out;
+  } catch {
+    return null;
+  }
+}
+
+function pendingStorage(): Storage | null {
+  try {
+    return typeof localStorage === 'undefined' ? null : localStorage;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Đọc cài đặt từ kho và áp dụng. `startup`: lần mở app — khôi phục cài đặt chưa kịp ghi ở lần trước. Các lần gọi khác
+ * (sau khi xoá dữ liệu, nhập sao lưu) coi kho là nguồn đúng và bỏ bản chờ cũ.
+ */
+export async function loadSettings(opts: { startup?: boolean } = {}): Promise<Settings> {
+  const ls = pendingStorage();
+  let s = await getStore().getSettings();
+  if (opts.startup) {
+    const recovered = recoverPendingSettings(s, ls?.getItem(PENDING_KEY) ?? null);
+    if (recovered) {
+      s = recovered;
+      await getStore().saveSettings(s);
+    }
+  }
+  ls?.removeItem(PENDING_KEY);
+  settings = s;
   applySettingsToDocument(settings);
   listeners.forEach((l) => l(settings));
   return settings;
 }
 
 export async function updateSettings(patch: Partial<Settings>): Promise<void> {
-  settings = { ...settings, ...patch };
+  const next = { ...settings, ...patch };
+  settings = next;
   applySettingsToDocument(settings);
   listeners.forEach((l) => l(settings));
-  await getStore().saveSettings(settings);
+  const ls = pendingStorage();
+  try {
+    ls?.setItem(PENDING_KEY, JSON.stringify(next));
+  } catch {
+    /* bộ nhớ đầy hoặc bị chặn: vẫn ghi IndexedDB như cũ */
+  }
+  await getStore().saveSettings(next);
+  // Chỉ xoá khi không có lần đổi nào mới hơn đang chờ ghi.
+  if (settings === next) ls?.removeItem(PENDING_KEY);
 }
 
 export function useSettings(): Settings {
