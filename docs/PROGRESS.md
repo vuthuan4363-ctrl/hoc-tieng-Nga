@@ -15,7 +15,10 @@
 - [x] **A2-10 «Пла́ны на ле́то»** — kế hoạch mùa hè, kỳ thi; tương lai бу́ду + НСВ hay СВ (lỗi «бу́ду + СВ», СВ không
       có hiện tại); bốn cách tạo cặp thể, cặp khác gốc; сдава́ть / сдать (đi thi / thi đỗ); trọng âm куплю́ — ку́пишь.
       23 từ, 25 bài luyện (10 bài chọn thể, 2 bài biến đổi câu), 10 câu kiểm tra; giọng baya + kseniya.
-- [ ] A2-11 «Как пригото́вить борщ?» — mệnh lệnh thức, thể trong mệnh lệnh, ИК-2.
+- [x] **A2-11 «Как пригото́вить борщ?»** — nấu borscht, mời khách; mệnh lệnh thức -й / -и / -ь và ngoại lệ; thể trong
+      mệnh lệnh (nhờ = СВ; mời, bao lâu, lặp lại = НСВ; не + НСВ; не забу́дь); ИК-2 trong câu nhờ. 23 từ, 25 bài
+      luyện (8 bài chọn thể), 10 câu kiểm tra; giọng baya + kseniya, bài nghe xenia. `build_lemmas.py` chọn phân tích
+      pymorphy3 cùng thể với mục từ (нареза́ть / наре́зать).
 - [ ] A2-12 «Я научу́сь!» — мочь / уме́ть, на́до / нельзя́ + thể, начина́ть + НСВ.
 - [ ] Bảng tra cặp thể, kiểm thử toàn bộ, tài liệu, PR.
 
