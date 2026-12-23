@@ -1,0 +1,2014 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-11",
+  "level": "a2",
+  "order": 11,
+  "titleRu": "Как пригото́вить борщ?",
+  "titleVi": "Nấu borscht thế nào? · Mệnh lệnh thức, thể trong mệnh lệnh",
+  "minutes": 55,
+  "art": "recipe",
+  "topics": ["ẩm thực", "nấu ăn", "mời khách"],
+  "goals": [
+    "Đọc và nói một công thức nấu ăn đơn giản.",
+    "Tạo mệnh lệnh thức với -й, -и, -ь và thuộc các ngoại lệ дай, ешь, пей, будь.",
+    "Chọn thể trong mệnh lệnh: nhờ một việc (СВ), mời và chỉ dẫn (НСВ), «đừng…» (не + НСВ), «coi chừng kẻo…» (не забу́дь).",
+    "Mời khách lịch sự như người Nga: Проходи́те, сади́тесь, бери́те!",
+    "Nói câu nhờ với ngữ điệu ИК-2 và пожа́луйста."
+  ],
+  "vocab": [
+    {
+      "id": "retsept",
+      "ru": "реце́пт",
+      "ipa": "rʲɪˈt͡sɛpt",
+      "vi": ["công thức (nấu ăn)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "реце́пта",
+        "nomPl": "реце́пты"
+      },
+      "examples": [
+        {
+          "ru": "Да́йте, пожа́луйста, реце́пт!",
+          "vi": "Cho tôi xin công thức với!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["реце́пт", "реце́пта", "реце́пту", "реце́пт", "реце́птом", "реце́пте"],
+        "pl": ["реце́пты", "реце́птов", "реце́птам", "реце́пты", "реце́птами", "реце́птах"]
+      }
+    },
+    {
+      "id": "svyokla",
+      "ru": "свёкла",
+      "ipa": "ˈsvʲɵklə",
+      "vi": ["củ dền"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "свёклы"
+      },
+      "note": "Củ dền làm cho борщ có màu đỏ.",
+      "examples": [
+        {
+          "ru": "Без свёклы нет борща́.",
+          "vi": "Không có củ dền thì không có borscht."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["свёкла", "свёклы", "свёкле", "свёклу", "свёклой", "свёкле"]
+      }
+    },
+    {
+      "id": "kapusta",
+      "ru": "капу́ста",
+      "ipa": "kɐˈpustə",
+      "vi": ["bắp cải"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "капу́сты"
+      },
+      "examples": [
+        {
+          "ru": "Наре́жь капу́сту.",
+          "vi": "Thái bắp cải đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["капу́ста", "капу́сты", "капу́сте", "капу́сту", "капу́стой", "капу́сте"]
+      }
+    },
+    {
+      "id": "smetana",
+      "ru": "смета́на",
+      "ipa": "smʲɪˈtanə",
+      "vi": ["kem chua"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "смета́ны"
+      },
+      "note": "Người Nga ăn борщ với một thìa смета́на.",
+      "examples": [
+        {
+          "ru": "Борщ едя́т со смета́ной.",
+          "vi": "Người ta ăn borscht với kem chua."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["смета́на", "смета́ны", "смета́не", "смета́ну", "смета́ной", "смета́не"]
+      }
+    },
+    {
+      "id": "chesnok",
+      "ru": "чесно́к",
+      "ipa": "t͡ɕɪˈsnok",
+      "vi": ["tỏi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "чеснока́"
+      },
+      "examples": [
+        {
+          "ru": "Не клади́ мно́го чеснока́!",
+          "vi": "Đừng cho nhiều tỏi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["чесно́к", "чеснока́", "чесноку́", "чесно́к", "чесноко́м", "чесноке́"]
+      }
+    },
+    {
+      "id": "kastryulya",
+      "ru": "кастрю́ля",
+      "ipa": "kɐˈstrʲulʲə",
+      "vi": ["cái nồi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "кастрю́ли",
+        "nomPl": "кастрю́ли"
+      },
+      "examples": [
+        {
+          "ru": "Положи́ карто́шку в кастрю́лю.",
+          "vi": "Cho khoai tây vào nồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["кастрю́ля", "кастрю́ли", "кастрю́ле", "кастрю́лю", "кастрю́лей", "кастрю́ле"],
+        "pl": ["кастрю́ли", "кастрю́ль", "кастрю́лям", "кастрю́ли", "кастрю́лями", "кастрю́лях"]
+      }
+    },
+    {
+      "id": "ogon",
+      "ru": "ого́нь",
+      "ipa": "ɐˈɡonʲ",
+      "vi": ["lửa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "огня́",
+        "nomPl": "огни́"
+      },
+      "note": "о́ rơi mất khi chia: ого́нь — огня́, на огне́. на ма́леньком огне́ = để lửa nhỏ.",
+      "examples": [
+        {
+          "ru": "Вари́ суп на ма́леньком огне́.",
+          "vi": "Nấu súp ở lửa nhỏ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["ого́нь", "огня́", "огню́", "ого́нь", "огнём", "огне́"],
+        "pl": ["огни́", "огне́й", "огня́м", "огни́", "огня́ми", "огня́х"]
+      }
+    },
+    {
+      "id": "rezat",
+      "ru": "ре́зать",
+      "ipa": "ˈrʲezətʲ",
+      "vi": ["cắt, thái"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "narezat",
+      "forms": {
+        "pres1sg": "ре́жу",
+        "pres2sg": "ре́жешь",
+        "pres3pl": "ре́жут",
+        "pastM": "ре́зал",
+        "pastF": "ре́зала",
+        "pastPl": "ре́зали"
+      },
+      "note": "Mệnh lệnh: режь, ре́жьте. з đổi thành ж: ре́жу.",
+      "examples": [
+        {
+          "ru": "Я ре́жу лук, а ма́ма жа́рит мя́со.",
+          "vi": "Tôi thái hành, còn mẹ rán thịt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "narezat",
+      "ru": "наре́зать",
+      "ipa": "nɐˈrʲezətʲ",
+      "vi": ["thái (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "rezat",
+      "forms": {
+        "pres1sg": "наре́жу",
+        "pres2sg": "наре́жешь",
+        "pres3pl": "наре́жут",
+        "pastM": "наре́зал",
+        "pastF": "наре́зала",
+        "pastPl": "наре́зали"
+      },
+      "note": "Mệnh lệnh: наре́жь, наре́жьте.",
+      "examples": [
+        {
+          "ru": "Наре́жь, пожа́луйста, хлеб.",
+          "vi": "Thái giúp mình bánh mì nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "klast",
+      "ru": "класть",
+      "ipa": "klastʲ",
+      "vi": ["đặt, để, cho vào"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "polozhit",
+      "forms": {
+        "pres1sg": "кладу́",
+        "pres2sg": "кладёшь",
+        "pres3pl": "кладу́т",
+        "pastM": "клал",
+        "pastF": "кла́ла",
+        "pastPl": "кла́ли"
+      },
+      "note": "Cặp thể khác gốc: класть (НСВ) — положи́ть (СВ). Mệnh lệnh: клади́.",
+      "examples": [
+        {
+          "ru": "Я всегда́ кладу́ в борщ чесно́к.",
+          "vi": "Tôi lúc nào cũng cho tỏi vào borscht."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polozhit",
+      "ru": "положи́ть",
+      "ipa": "pəlɐˈʐɨtʲ",
+      "vi": ["đặt, để, cho vào (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "klast",
+      "forms": {
+        "pres1sg": "положу́",
+        "pres2sg": "поло́жишь",
+        "pres3pl": "поло́жат",
+        "pastM": "положи́л",
+        "pastF": "положи́ла",
+        "pastPl": "положи́ли"
+      },
+      "note": "Trọng âm di động: положу́, поло́жишь. Mệnh lệnh: положи́.",
+      "examples": [
+        {
+          "ru": "Положи́ смета́ну в таре́лку.",
+          "vi": "Cho kem chua vào đĩa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "varit",
+      "ru": "вари́ть",
+      "ipa": "vɐˈrʲitʲ",
+      "vi": ["nấu, luộc"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "svarit",
+      "forms": {
+        "pres1sg": "варю́",
+        "pres2sg": "ва́ришь",
+        "pres3pl": "ва́рят",
+        "pastM": "вари́л",
+        "pastF": "вари́ла",
+        "pastPl": "вари́ли"
+      },
+      "note": "вари́ть = nấu trong nước (súp, luộc). Nấu ăn nói chung là гото́вить. Trọng âm di động: варю́, ва́ришь.",
+      "examples": [
+        {
+          "ru": "Вари́ карто́шку два́дцать мину́т.",
+          "vi": "Luộc khoai tây hai mươi phút."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svarit",
+      "ru": "свари́ть",
+      "ipa": "svɐˈrʲitʲ",
+      "vi": ["nấu, luộc (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "varit",
+      "forms": {
+        "pres1sg": "сварю́",
+        "pres2sg": "сва́ришь",
+        "pres3pl": "сва́рят",
+        "pastM": "свари́л",
+        "pastF": "свари́ла",
+        "pastPl": "свари́ли"
+      },
+      "examples": [
+        {
+          "ru": "Ба́бушка свари́ла борщ.",
+          "vi": "Bà đã nấu xong nồi borscht."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chistit",
+      "ru": "чи́стить",
+      "ipa": "ˈt͡ɕisʲtʲɪtʲ",
+      "vi": ["gọt, làm sạch"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "pochistit",
+      "forms": {
+        "pres1sg": "чи́щу",
+        "pres2sg": "чи́стишь",
+        "pres3pl": "чи́стят",
+        "pastM": "чи́стил",
+        "pastF": "чи́стила",
+        "pastPl": "чи́стили"
+      },
+      "note": "Ngôi я đổi phụ âm: чи́щу. Mệnh lệnh: чи́сти.",
+      "examples": [
+        {
+          "ru": "Я чи́щу карто́шку.",
+          "vi": "Tôi gọt khoai tây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pochistit",
+      "ru": "почи́стить",
+      "ipa": "pɐˈt͡ɕisʲtʲɪtʲ",
+      "vi": ["gọt, làm sạch (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "chistit",
+      "forms": {
+        "pres1sg": "почи́щу",
+        "pres2sg": "почи́стишь",
+        "pres3pl": "почи́стят",
+        "pastM": "почи́стил",
+        "pastF": "почи́стила",
+        "pastPl": "почи́стили"
+      },
+      "examples": [
+        {
+          "ru": "Почи́сти, пожа́луйста, морко́вь.",
+          "vi": "Gọt giúp mình củ cà rốt nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dobavlyat",
+      "ru": "добавля́ть",
+      "ipa": "dəbɐˈvlʲætʲ",
+      "vi": ["thêm, cho thêm"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "dobavit",
+      "forms": {
+        "pres1sg": "добавля́ю",
+        "pres2sg": "добавля́ешь",
+        "pres3pl": "добавля́ют",
+        "pastM": "добавля́л",
+        "pastF": "добавля́ла",
+        "pastPl": "добавля́ли"
+      },
+      "examples": [
+        {
+          "ru": "Я всегда́ добавля́ю в чай са́хар.",
+          "vi": "Tôi lúc nào cũng cho thêm đường vào trà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dobavit",
+      "ru": "доба́вить",
+      "ipa": "dɐˈbavʲɪtʲ",
+      "vi": ["thêm (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "dobavlyat",
+      "forms": {
+        "pres1sg": "доба́влю",
+        "pres2sg": "доба́вишь",
+        "pres3pl": "доба́вят",
+        "pastM": "доба́вил",
+        "pastF": "доба́вила",
+        "pastPl": "доба́вили"
+      },
+      "note": "Mệnh lệnh: доба́вь, доба́вьте.",
+      "examples": [
+        {
+          "ru": "Доба́вь соль.",
+          "vi": "Cho thêm muối đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zharit",
+      "ru": "жа́рить",
+      "ipa": "ˈʐarʲɪtʲ",
+      "vi": ["rán, chiên, xào"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "pozharit",
+      "forms": {
+        "pres1sg": "жа́рю",
+        "pres2sg": "жа́ришь",
+        "pres3pl": "жа́рят",
+        "pastM": "жа́рил",
+        "pastF": "жа́рила",
+        "pastPl": "жа́рили"
+      },
+      "note": "Mệnh lệnh: жарь. Не жарь до́лго! = Đừng rán lâu!",
+      "examples": [
+        {
+          "ru": "Ма́ма жа́рит ры́бу.",
+          "vi": "Mẹ đang rán cá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozharit",
+      "ru": "пожа́рить",
+      "ipa": "pɐˈʐarʲɪtʲ",
+      "vi": ["rán, xào (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "zharit",
+      "forms": {
+        "pres1sg": "пожа́рю",
+        "pres2sg": "пожа́ришь",
+        "pres3pl": "пожа́рят",
+        "pastM": "пожа́рил",
+        "pastF": "пожа́рила",
+        "pastPl": "пожа́рили"
+      },
+      "examples": [
+        {
+          "ru": "Пожа́рь лук на ма́сле.",
+          "vi": "Phi hành với dầu đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "probovat",
+      "ru": "про́бовать",
+      "ipa": "ˈprobəvətʲ",
+      "vi": ["nếm, thử"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "poprobovat",
+      "forms": {
+        "pres1sg": "про́бую",
+        "pres2sg": "про́буешь",
+        "pres3pl": "про́буют",
+        "pastM": "про́бовал",
+        "pastF": "про́бовала",
+        "pastPl": "про́бовали"
+      },
+      "note": "-ова- đổi thành -у- khi chia: про́бую. Mệnh lệnh: про́буй.",
+      "examples": [
+        {
+          "ru": "Я про́бую суп. О́чень вку́сно!",
+          "vi": "Tôi nếm súp. Ngon lắm!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poprobovat",
+      "ru": "попро́бовать",
+      "ipa": "pɐˈprobəvətʲ",
+      "vi": ["nếm, thử (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "probovat",
+      "forms": {
+        "pres1sg": "попро́бую",
+        "pres2sg": "попро́буешь",
+        "pres3pl": "попро́буют",
+        "pastM": "попро́бовал",
+        "pastF": "попро́бовала",
+        "pastPl": "попро́бовали"
+      },
+      "note": "Попро́буй! = Nếm thử đi! Lời mời ăn thử một miếng.",
+      "examples": [
+        {
+          "ru": "Попро́буй мой борщ!",
+          "vi": "Nếm thử món borscht của mình đi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "saditsya",
+      "ru": "сади́ться",
+      "ipa": "sɐˈdʲit͡sə",
+      "vi": ["ngồi xuống"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "sest",
+      "forms": {
+        "pres1sg": "сажу́сь",
+        "pres2sg": "сади́шься",
+        "pres3pl": "садя́тся",
+        "pastM": "сади́лся",
+        "pastF": "сади́лась",
+        "pastPl": "сади́лись"
+      },
+      "note": "Сади́тесь! = Mời ngồi! Lời mời luôn dùng НСВ.",
+      "examples": [
+        {
+          "ru": "Сади́тесь, пожа́луйста!",
+          "vi": "Mời anh chị ngồi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sest",
+      "ru": "сесть",
+      "ipa": "sʲesʲtʲ",
+      "vi": ["ngồi xuống (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "saditsya",
+      "forms": {
+        "pres1sg": "ся́ду",
+        "pres2sg": "ся́дешь",
+        "pres3pl": "ся́дут",
+        "pastM": "сел",
+        "pastF": "се́ла",
+        "pastPl": "се́ли"
+      },
+      "note": "Mệnh lệnh: сядь, ся́дьте. Сядь! nghe như ra lệnh, không phải lời mời.",
+      "examples": [
+        {
+          "ru": "Я се́ла у окна́.",
+          "vi": "Tôi ngồi xuống cạnh cửa sổ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Nấu borscht với Nina Petrovna",
+    "situation": "Bà Nina Petrovna, hàng xóm của Lan, mời Lan sang nhà và dạy cô nấu món borscht.",
+    "speakers": [
+      {
+        "id": "nina",
+        "name": "Ни́на Петро́вна",
+        "role": "bà hàng xóm",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "nina",
+        "ru": "Лан, проходи́, сади́сь! Сего́дня мы бу́дем гото́вить борщ.",
+        "vi": "Lan, vào đi cháu, ngồi đi! Hôm nay bà cháu mình nấu borscht."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ура́! Я давно́ мечта́ла об э́том. Да́йте, пожа́луйста, реце́пт!",
+        "vi": "Tuyệt quá! Cháu mong mãi. Bà cho cháu xin công thức với ạ!"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Вот он. Снача́ла помо́й и почи́сти о́вощи: свёклу, морко́вь, карто́шку и лук.",
+        "vi": "Đây. Trước tiên cháu rửa và gọt rau củ: củ dền, cà rốt, khoai tây và hành."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Гото́во! А что пото́м?",
+        "vi": "Xong rồi ạ! Rồi làm gì nữa ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Тепе́рь наре́жь свёклу и морко́вь и пожа́рь их на ма́сле. То́лько не жарь до́лго, мину́т пять.",
+        "vi": "Giờ cháu thái củ dền và cà rốt rồi xào với dầu. Nhưng đừng xào lâu, chừng năm phút thôi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́. А капу́сту когда́ класть?",
+        "vi": "Vâng ạ. Thế bao giờ thì cho bắp cải ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Пото́м. Снача́ла положи́ карто́шку в кастрю́лю и вари́ её два́дцать мину́т.",
+        "vi": "Lát nữa. Trước tiên cho khoai tây vào nồi và luộc hai mươi phút."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А соль?",
+        "vi": "Còn muối ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Соль доба́вь пото́м. И не клади́ мно́го!",
+        "vi": "Muối thì cho sau. Mà đừng cho nhiều nhé!"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Тепе́рь положи́ капу́сту и о́вощи и вари́ ещё де́сять мину́т на ма́леньком огне́.",
+        "vi": "Bây giờ cho bắp cải và rau củ vào, nấu thêm mười phút ở lửa nhỏ."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Всё, борщ гото́в! Попро́буй. И не забу́дь смета́ну!",
+        "vi": "Xong, borscht chín rồi! Nếm thử đi. Đừng quên kem chua nhé!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "О́чень вку́сно! Спаси́бо, Ни́на Петро́вна!",
+        "vi": "Ngon quá ạ! Cháu cảm ơn bà Nina Petrovna!"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Ешь, ешь! Бери́ ещё хлеб.",
+        "vi": "Ăn đi, ăn đi cháu! Lấy thêm bánh mì đi."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Mệnh lệnh thức: cách tạo",
+      "id": "a2-11.g.imperative",
+      "summary": "Mệnh lệnh thức dùng để yêu cầu, khuyên, mời, chỉ dẫn. Tạo từ gốc của động từ ở ngôi они́ (bỏ đuôi -ют, -ут, -ят, -ат), rồi thêm -й, -и hoặc -ь. Nói với вы (hoặc nhiều người) thì thêm -те.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba đuôi của mệnh lệnh thức",
+          "head": ["Gốc của ngôi они́", "Ví dụ (они́ / я)", "Đuôi", "ты", "вы"],
+          "rows": [
+            [
+              "tận cùng là nguyên âm (bỏ -ют còn lại …а, …у, …я)",
+              "чита́ют, про́буют, добавля́ют",
+              "-й",
+              "чита́й, про́буй, добавля́й",
+              "чита́йте, про́буйте"
+            ],
+            [
+              "tận cùng là phụ âm, ngôi я nhấn ở đuôi",
+              "пи́шут / пишу́, кладу́т / кладу́, поло́жат / положу́",
+              "-и́",
+              "пиши́, клади́, положи́",
+              "пиши́те, положи́те"
+            ],
+            [
+              "tận cùng là một phụ âm, ngôi я nhấn ở gốc",
+              "ре́жут / ре́жу, жа́рят / жа́рю, доба́вят / доба́влю",
+              "-ь",
+              "режь, жарь, доба́вь",
+              "ре́жьте, доба́вьте"
+            ],
+            [
+              "tận cùng là hai phụ âm, ngôi я nhấn ở gốc",
+              "чи́стят / чи́щу",
+              "-и",
+              "чи́сти, почи́сти",
+              "чи́стите"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Động từ có -ся",
+          "text": "Sau nguyên âm, -ся đổi thành -сь: сади́ться → сади́сь, сади́тесь."
+        },
+        {
+          "kind": "table",
+          "caption": "Ngoại lệ cần thuộc",
+          "head": ["Nguyên thể", "ты", "вы"],
+          "rows": [
+            ["дать, дава́ть", "дай, дава́й", "да́йте, дава́йте"],
+            ["встава́ть", "встава́й", "встава́йте"],
+            ["есть (ăn)", "ешь", "е́шьте"],
+            ["пить", "пей", "пе́йте"],
+            ["быть", "будь", "бу́дьте"],
+            ["сесть", "сядь", "ся́дьте"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Дава́й + мы: «mình cùng… nhé»",
+          "text": "Дава́й (дава́йте) + động từ СВ ngôi мы = rủ cùng làm: Дава́й пригото́вим борщ! = Mình cùng nấu borscht nhé! Với НСВ thì dùng nguyên thể: Дава́й гото́вить вме́сте!"
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Почи́сти, пожа́луйста, карто́шку.",
+              "vi": "Gọt giúp mình khoai tây nhé."
+            },
+            {
+              "ru": "Да́йте, пожа́луйста, реце́пт.",
+              "vi": "Cho tôi xin công thức."
+            },
+            {
+              "ru": "Дава́й пригото́вим борщ!",
+              "vi": "Mình cùng nấu borscht nhé!"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt tạo câu mệnh lệnh bằng từ thêm vào: «hãy», «đi», «nhé», «đừng», «mời». Tiếng Nga đổi đuôi động từ: чита́й, пиши́, режь.",
+        "Lịch sự trong tiếng Việt nằm ở «ạ», «nhé», cách xưng hô. Trong tiếng Nga: dùng dạng вы (-те) với người lớn tuổi và người lạ, thêm пожа́луйста. Lan nói với bà Nina: Да́йте, пожа́луйста; bà nói với Lan: проходи́, сади́сь.",
+        "«Mình cùng… nhé» = Дава́й + động từ ngôi мы: Дава́й пригото́вим. Đừng dịch từng chữ «Дава́й мы гото́вим»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Thể động từ trong mệnh lệnh",
+      "id": "a2-11.g.imperative-aspect",
+      "summary": "Khi yêu cầu một việc cụ thể, một lần, cần kết quả thì dùng СВ: Наре́жь лук. Khi mời, khi chỉ dẫn việc lặp lại hay cách làm, khi giục bắt đầu thì dùng НСВ: Сади́тесь! Режь ме́дленно. Câu phủ định thường dùng НСВ: Не клади́ мно́го со́ли. Riêng lời cảnh báo «coi chừng kẻo…» dùng не + СВ: Не забу́дь!",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chọn thể trong mệnh lệnh",
+          "head": ["Tình huống", "Thể", "Ví dụ", "Nghĩa"],
+          "rows": [
+            [
+              "nhờ một việc cụ thể, cần kết quả",
+              "СВ",
+              "Наре́жь, пожа́луйста, хлеб.",
+              "Thái giúp mình bánh mì nhé."
+            ],
+            [
+              "các bước nối tiếp trong công thức",
+              "СВ",
+              "Почи́сти о́вощи, пото́м наре́жь их.",
+              "Gọt rau củ, rồi thái."
+            ],
+            [
+              "làm trong bao lâu",
+              "НСВ",
+              "Вари́ карто́шку два́дцать мину́т.",
+              "Luộc khoai hai mươi phút."
+            ],
+            [
+              "lời mời (khách, chủ nhà)",
+              "НСВ",
+              "Проходи́те! Сади́тесь! Бери́те!",
+              "Mời vào! Mời ngồi! Mời dùng!"
+            ],
+            [
+              "việc lặp lại, lời khuyên chung",
+              "НСВ",
+              "Всегда́ мой ру́ки, когда́ гото́вишь.",
+              "Luôn rửa tay khi nấu ăn."
+            ],
+            [
+              "giục làm việc đã được nhờ",
+              "НСВ",
+              "— Наре́жь лук. — Сейча́с… — Режь, режь!",
+              "— Thái hành đi. — Ngay đây… — Thái đi, thái đi!"
+            ],
+            [
+              "khuyên đừng làm",
+              "не + НСВ",
+              "Не клади́ мно́го со́ли. Не жарь до́лго.",
+              "Đừng cho nhiều muối. Đừng xào lâu."
+            ],
+            ["cảnh báo kẻo lỡ", "не + СВ", "Не забу́дь смета́ну!", "Đừng quên kem chua nhé!"]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Sai một thể, đổi cả sắc thái",
+          "steps": [
+            "Сади́тесь! (НСВ) = Mời ngồi! — lịch sự",
+            "Ся́дьте! (СВ) = Ngồi xuống! — ra lệnh",
+            "Не клади́ соль! (НСВ) = Đừng cho muối!",
+            "Не положи́ соль! (СВ) — câu sai trong tình huống này"
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Nhớ nhanh",
+          "text": "Lời mời của chủ nhà gần như luôn là НСВ: Проходи́те, сади́тесь, бери́те, е́шьте. Dùng СВ cho lời mời (Ся́дьте!) sẽ nghe như mệnh lệnh của cảnh sát."
+        }
+      ],
+      "compareVi": [
+        "«Mời ngồi», «mời vào», «ăn đi», «cứ tự nhiên» → НСВ: Сади́тесь, проходи́те, е́шьте, бери́те. Tiếng Việt lịch sự nhờ «mời»; tiếng Nga lịch sự nhờ НСВ và пожа́луйста.",
+        "«Thái giúp mình…», «cho … vào đi» (một việc, cần xong) → СВ: Наре́жь, положи́.",
+        "«Đừng…» có hai nghĩa trong tiếng Việt. «Đừng cho nhiều muối» (khuyên không làm) → не + НСВ: Не клади́. «Đừng quên nhé» (coi chừng kẻo lỡ) → не + СВ: Не забу́дь.",
+        "«Nấu thêm mười phút», «luộc hai mươi phút» có khoảng thời gian → НСВ: Вари́ ещё де́сять мину́т."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu ИК-2 trong câu mệnh lệnh",
+    "id": "a2-11.pr.ik2-imperative",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu yêu cầu, mệnh lệnh dùng ИК-2, giống câu hỏi có từ để hỏi: âm nhấn của từ quan trọng nhất đọc mạnh hơn và giọng đi xuống. Thường đó là chính động từ mệnh lệnh."
+      },
+      {
+        "kind": "table",
+        "caption": "ИК-2 trong lời nhờ và lời mời",
+        "head": ["Câu", "Từ nhấn", "Sắc thái"],
+        "rows": [
+          ["Положи́ соль!", "положи́", "nhờ, chỉ dẫn"],
+          ["Наре́жь, пожа́луйста, хлеб.", "наре́жь", "nhờ lịch sự: пожа́луйста làm câu mềm hơn"],
+          ["Сади́тесь, пожа́луйста!", "сади́тесь", "lời mời"],
+          ["Не клади́ мно́го!", "мно́го", "nhấn vào điều cần tránh"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt làm câu nhờ mềm hơn bằng «nhé», «với», «giúp mình». Tiếng Nga dùng пожа́луйста và giọng không quá mạnh. Nếu đọc ИК-2 quá gắt mà không có пожа́луйста, câu nghe như ra lệnh."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Положи́ соль!",
+        "vi": "Cho muối vào đi!"
+      },
+      {
+        "ru": "Наре́жь, пожа́луйста, хлеб.",
+        "vi": "Thái giúp mình bánh mì nhé."
+      },
+      {
+        "ru": "Сади́тесь, пожа́луйста!",
+        "vi": "Mời ngồi!"
+      },
+      {
+        "ru": "Не забу́дь смета́ну!",
+        "vi": "Đừng quên kem chua nhé!"
+      }
+    ],
+    "exercises": ["a2-11.p17", "a2-11.p18", "a2-11.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-11.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "свёкла",
+          "right": "củ dền"
+        },
+        {
+          "left": "капу́ста",
+          "right": "bắp cải"
+        },
+        {
+          "left": "смета́на",
+          "right": "kem chua"
+        },
+        {
+          "left": "чесно́к",
+          "right": "tỏi"
+        },
+        {
+          "left": "кастрю́ля",
+          "right": "cái nồi"
+        },
+        {
+          "left": "реце́пт",
+          "right": "công thức"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p02",
+      "type": "match",
+      "instruction": "Nối động từ НСВ với cặp СВ của nó.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ре́зать",
+          "right": "наре́зать"
+        },
+        {
+          "left": "класть",
+          "right": "положи́ть"
+        },
+        {
+          "left": "вари́ть",
+          "right": "свари́ть"
+        },
+        {
+          "left": "жа́рить",
+          "right": "пожа́рить"
+        },
+        {
+          "left": "сади́ться",
+          "right": "сесть"
+        },
+        {
+          "left": "про́бовать",
+          "right": "попро́бовать"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng mệnh lệnh đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative",
+      "difficulty": 1,
+      "prompt": "чита́ть → (ты) …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "чита́й",
+          "correct": true,
+          "explain": "Gốc чита́- tận cùng là nguyên âm → thêm -й."
+        },
+        {
+          "text": "чита́ешь",
+          "correct": false,
+          "explain": "чита́ешь là thì hiện tại, ngôi ты: «bạn đọc»."
+        },
+        {
+          "text": "чита́ла",
+          "correct": false,
+          "explain": "чита́ла là quá khứ."
+        },
+        {
+          "text": "чита́ть",
+          "correct": false,
+          "explain": "чита́ть là nguyên thể. Mệnh lệnh: gốc чита́- + -й."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng mệnh lệnh đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative",
+      "difficulty": 2,
+      "prompt": "положи́ть → (ты) …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "положи́",
+          "correct": true,
+          "explain": "Ngôi я положу́ nhấn ở đuôi → thêm -и́: положи́."
+        },
+        {
+          "text": "поло́жишь",
+          "correct": false,
+          "explain": "поло́жишь là tương lai: «bạn sẽ đặt». Mệnh lệnh giữ trọng âm của ngôi я: положу́ → положи́."
+        },
+        {
+          "text": "положу́",
+          "correct": false,
+          "explain": "положу́ là tương lai, ngôi я."
+        },
+        {
+          "text": "клади́",
+          "correct": false,
+          "explain": "клади́ là mệnh lệnh của động từ НСВ класть, không phải của положи́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng mệnh lệnh đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative",
+      "difficulty": 2,
+      "prompt": "ре́зать → (ты) …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "режь",
+          "correct": true,
+          "explain": "Ngôi я ре́жу nhấn ở gốc, gốc tận cùng là một phụ âm → thêm -ь: режь."
+        },
+        {
+          "text": "ре́жешь",
+          "correct": false,
+          "explain": "ре́жешь là hiện tại: «bạn cắt»."
+        },
+        {
+          "text": "ре́жу",
+          "correct": false,
+          "explain": "ре́жу là hiện tại, ngôi я."
+        },
+        {
+          "text": "ре́зала",
+          "correct": false,
+          "explain": "ре́зала là quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p06",
+      "type": "mcq",
+      "instruction": "Chọn dạng mệnh lệnh đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative",
+      "difficulty": 2,
+      "prompt": "дать → (вы) …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "да́йте",
+          "correct": true,
+          "explain": "дать là ngoại lệ: дай, да́йте."
+        },
+        {
+          "text": "дади́те",
+          "correct": false,
+          "explain": "дади́те là tương lai ngôi вы: các anh chị sẽ đưa."
+        },
+        {
+          "text": "дава́йте",
+          "correct": false,
+          "explain": "дава́йте là mệnh lệnh của дава́ть (НСВ), hay dùng để rủ: Дава́йте пригото́вим!"
+        },
+        {
+          "text": "да́ли",
+          "correct": false,
+          "explain": "да́ли là quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p07",
+      "type": "inflect",
+      "instruction": "Viết dạng mệnh lệnh (ты) của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative",
+      "difficulty": 2,
+      "text": "[[0]] о́вощи, пото́м [[1]] их и [[2]] на ма́сле.",
+      "translation": "Gọt rau củ, sau đó thái và xào với dầu.",
+      "gaps": [
+        {
+          "base": "почи́стить",
+          "form": "mệnh lệnh, ты",
+          "answers": ["Почи́сти", "почи́сти"],
+          "traps": [
+            {
+              "answer": "Почи́стишь",
+              "explain": "Đây là tương lai. Gốc tận cùng là hai phụ âm (с và т) → thêm -и: почи́сти."
+            }
+          ]
+        },
+        {
+          "base": "наре́зать",
+          "form": "mệnh lệnh, ты",
+          "answers": ["наре́жь"],
+          "traps": [
+            {
+              "answer": "наре́жешь",
+              "explain": "Đây là tương lai. Gốc наре́ж- (ngôi я nhấn gốc) → -ь: наре́жь."
+            }
+          ]
+        },
+        {
+          "base": "пожа́рить",
+          "form": "mệnh lệnh, ты",
+          "answers": ["пожа́рь"],
+          "traps": [
+            {
+              "answer": "пожа́ришь",
+              "explain": "Đây là tương lai. пожа́рю nhấn gốc → -ь: пожа́рь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p08",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 1,
+      "text": "Здра́вствуйте! Проходи́те, [[0]], пожа́луйста!",
+      "translation": "Xin chào! Mời vào, mời ngồi!",
+      "gaps": [
+        {
+          "ipf": "сади́тесь",
+          "pf": "ся́дьте",
+          "answer": "ipf",
+          "explainIpf": "Đúng: lời mời của chủ nhà → НСВ сади́тесь.",
+          "explainPf": "ся́дьте (СВ) nghe như ra lệnh «Ngồi xuống!». Lời mời dùng НСВ: сади́тесь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p09",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 1,
+      "text": "[[0]], пожа́луйста, хлеб.",
+      "translation": "Thái giúp mình bánh mì nhé.",
+      "gaps": [
+        {
+          "ipf": "Режь",
+          "pf": "Наре́жь",
+          "answer": "pf",
+          "explainIpf": "Режь hợp khi giục hoặc chỉ cách thái. Ở đây là nhờ một việc cụ thể, cần kết quả → Наре́жь.",
+          "explainPf": "Đúng: nhờ một việc cụ thể → СВ наре́жь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p10",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 2,
+      "text": "Не [[0]] мно́го со́ли!",
+      "translation": "Đừng cho nhiều muối!",
+      "gaps": [
+        {
+          "ipf": "клади́",
+          "pf": "положи́",
+          "answer": "ipf",
+          "explainIpf": "Đúng: khuyên đừng làm → не + НСВ: не клади́.",
+          "explainPf": "не + СВ chỉ dùng cho lời cảnh báo kẻo lỡ (не забу́дь). Khuyên đừng làm thì dùng не + НСВ: не клади́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p11",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 2,
+      "text": "Не [[0]] купи́ть смета́ну!",
+      "translation": "Đừng quên mua kem chua nhé!",
+      "gaps": [
+        {
+          "ipf": "забыва́й",
+          "pf": "забу́дь",
+          "answer": "pf",
+          "explainIpf": "Đây là lời nhắc «coi chừng kẻo quên» → не + СВ: не забу́дь.",
+          "explainPf": "Đúng: cảnh báo kẻo lỡ → не + СВ: не забу́дь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p12",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 2,
+      "text": "Положи́ карто́шку в кастрю́лю и [[0]] её два́дцать мину́т.",
+      "translation": "Cho khoai tây vào nồi và luộc hai mươi phút.",
+      "gaps": [
+        {
+          "ipf": "вари́",
+          "pf": "свари́",
+          "answer": "ipf",
+          "explainIpf": "Đúng: два́дцать мину́т (hai mươi phút) là quá trình → НСВ вари́.",
+          "explainPf": "свари́ là «nấu cho chín, xong». Có khoảng thời gian thì dùng НСВ: вари́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p13",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 2,
+      "text": "Снача́ла [[0]] лук, а пото́м [[1]] его́.",
+      "translation": "Trước tiên thái hành, sau đó phi lên.",
+      "gaps": [
+        {
+          "ipf": "режь",
+          "pf": "наре́жь",
+          "answer": "pf",
+          "explainIpf": "Các bước nối tiếp trong công thức → СВ наре́жь.",
+          "explainPf": "Đúng: bước thứ nhất, cần xong mới sang bước sau → наре́жь."
+        },
+        {
+          "ipf": "жарь",
+          "pf": "пожа́рь",
+          "answer": "pf",
+          "explainIpf": "Bước tiếp theo, cần kết quả → СВ пожа́рь.",
+          "explainPf": "Đúng: bước thứ hai trong chuỗi → пожа́рь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p14",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 2,
+      "text": "Всегда́ [[0]] ру́ки, когда́ гото́вишь.",
+      "translation": "Luôn rửa tay khi nấu ăn.",
+      "gaps": [
+        {
+          "ipf": "мой",
+          "pf": "помо́й",
+          "answer": "ipf",
+          "explainIpf": "Đúng: всегда́ (luôn luôn) → lời khuyên chung, lặp lại → НСВ мой.",
+          "explainPf": "помо́й là rửa một lần. всегда́ cần НСВ: мой."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p15",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 3,
+      "text": "— Попро́буй борщ! — Мо́жно? — Коне́чно, [[0]]!",
+      "translation": "— Nếm thử borscht đi! — Được ạ? — Tất nhiên, cứ nếm đi!",
+      "gaps": [
+        {
+          "ipf": "про́буй",
+          "pf": "попро́буй",
+          "answer": "ipf",
+          "explainIpf": "Đúng: người nghe đã được mời rồi; giờ chỉ giục «cứ làm đi» → НСВ про́буй.",
+          "explainPf": "Lời mời lần đầu là Попро́буй (СВ). Khi người kia hỏi lại «Мо́жно?», ta giục «cứ làm đi» → НСВ про́буй."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p16",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "a2-11.g.imperative-aspect",
+      "difficulty": 2,
+      "prompt": "Bạn là chủ nhà. Khách vừa đến. Bạn mời khách vào nhà.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Проходи́те, пожа́луйста!",
+          "correct": true,
+          "explain": "Lời mời → НСВ, dạng вы, có пожа́луйста."
+        },
+        {
+          "text": "Проходи́ть!",
+          "correct": false,
+          "explain": "Nguyên thể dùng như mệnh lệnh nghe cứng, kiểu biển báo hay lệnh của quân đội. Mời khách dùng Проходи́те."
+        },
+        {
+          "text": "Вы прохо́дите.",
+          "correct": false,
+          "explain": "Đây là câu kể ở thì hiện tại: «Anh chị đi qua»."
+        },
+        {
+          "text": "Проходи́!",
+          "correct": false,
+          "explain": "Dạng ты với khách lạ thì không lịch sự. Dùng dạng вы: Проходи́те."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p17",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Trong câu «Положи́ соль!», từ nào được nhấn theo ИК-2?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "положи́",
+          "correct": true,
+          "explain": "ИК-2 nhấn vào từ quan trọng nhất, ở đây là động từ mệnh lệnh."
+        },
+        {
+          "text": "соль",
+          "correct": false,
+          "explain": "Có thể nhấn соль nếu muốn đối lập (muối chứ không phải đường), nhưng câu bình thường nhấn động từ."
+        },
+        {
+          "text": "Không từ nào",
+          "correct": false,
+          "explain": "Câu mệnh lệnh luôn có một từ nhấn."
+        },
+        {
+          "text": "Cả hai như nhau",
+          "correct": false,
+          "explain": "ИК-2 có một trung tâm ngữ điệu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Сади́тесь, пожа́луйста!"
+      },
+      "prompt": "Người nói muốn gì?",
+      "options": [
+        {
+          "text": "Mời bạn ngồi",
+          "correct": true,
+          "explain": "Сади́тесь (НСВ) + пожа́луйста = lời mời lịch sự."
+        },
+        {
+          "text": "Ra lệnh cho bạn ngồi xuống",
+          "correct": false,
+          "explain": "Lệnh cứng sẽ là Ся́дьте! (СВ), không có пожа́луйста."
+        },
+        {
+          "text": "Hỏi bạn có muốn ngồi không",
+          "correct": false,
+          "explain": "Câu hỏi sẽ là Хоти́те сесть?"
+        },
+        {
+          "text": "Bảo bạn đứng dậy",
+          "correct": false,
+          "explain": "Đứng dậy là Вста́ньте."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "Mệnh lệnh giữ trọng âm của ngôi я: положу́ → положи́, доба́влю → доба́вь.",
+      "words": ["положи́", "клади́", "вари́", "доба́вь", "почи́сти", "попро́буй"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Cho tôi xin công thức với!",
+      "answers": [
+        "Да́йте, пожа́луйста, реце́пт!",
+        "Да́йте реце́пт, пожа́луйста!",
+        "Дай, пожа́луйста, реце́пт!",
+        "Дай реце́пт, пожа́луйста!"
+      ],
+      "traps": [
+        {
+          "answer": "Дади́те, пожа́луйста, реце́пт!",
+          "explain": "дать có mệnh lệnh ngoại lệ: дай, да́йте."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Đừng xào hành lâu!",
+      "answers": ["Не жарь лук до́лго!", "Не жарь до́лго лук!"],
+      "traps": [
+        {
+          "answer": "Не пожа́рь лук до́лго!",
+          "explain": "Khuyên đừng làm → не + НСВ: не жарь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Khuyên đừng làm → не + НСВ: не клади́.",
+      "sentence": "Не положи́ мно́го чеснока́!",
+      "errorIndex": 1,
+      "corrections": ["клади́"],
+      "translation": "Đừng cho nhiều tỏi!",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "дать что: cách 4 → ло́жку.",
+      "sentence": "Ни́на Петро́вна, да́йте мне, пожа́луйста, ло́жка.",
+      "errorIndex": 5,
+      "corrections": ["ло́жку"],
+      "translation": "Bà Nina Petrovna, bà đưa cho cháu cái thìa với ạ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Снача́ла почи́сти карто́шку, пото́м наре́жь её.",
+      "translation": "Trước tiên gọt khoai tây, sau đó thái.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-11.p25",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Проходи́, сади́сь!",
+        "Спаси́бо! Како́й краси́вый стол!",
+        "Э́то борщ. Попро́буй!",
+        "О́чень вку́сно! Да́йте, пожа́луйста, реце́пт."
+      ],
+      "translation": [
+        "Vào đi, ngồi đi!",
+        "Cảm ơn ạ! Bàn ăn đẹp quá!",
+        "Đây là borscht. Nếm thử đi!",
+        "Ngon quá! Cho cháu xin công thức với ạ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Ira nhờ Lan chuẩn bị bữa tối",
+    "intro": "Ira gửi tin nhắn thoại cho bạn cùng phòng.",
+    "audio": [
+      {
+        "ru": "Лан, приве́т! Сего́дня ве́чером у нас го́сти. Помоги́ мне, пожа́луйста. Купи́ хлеб и смета́ну. Пото́м почи́сти карто́шку и положи́ её в кастрю́лю. Не забу́дь купи́ть чесно́к! А мя́со не покупа́й, у нас есть. Я бу́ду до́ма в шесть. Спаси́бо!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Lan ơi, chào cậu! Tối nay nhà mình có khách. Giúp mình với nhé. Cậu mua bánh mì và kem chua. Sau đó gọt khoai tây rồi cho vào nồi. Đừng quên mua tỏi nhé! Còn thịt thì đừng mua, nhà mình có rồi. Sáu giờ mình về. Cảm ơn cậu!",
+    "exercises": [
+      {
+        "id": "a2-11.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Лан, приве́т! Сего́дня ве́чером у нас го́сти. Помоги́ мне, пожа́луйста. Купи́ хлеб и смета́ну. Пото́м почи́сти карто́шку и положи́ её в кастрю́лю. Не забу́дь купи́ть чесно́к! А мя́со не покупа́й, у нас есть. Я бу́ду до́ма в шесть. Спаси́бо!",
+          "voice": "xenia"
+        },
+        "prompt": "Ira nhờ Lan mua những gì?",
+        "options": [
+          {
+            "text": "Bánh mì, kem chua và tỏi",
+            "correct": true,
+            "explain": "Купи́ хлеб и смета́ну… Не забу́дь купи́ть чесно́к!"
+          },
+          {
+            "text": "Bánh mì, kem chua và thịt",
+            "correct": false,
+            "explain": "мя́со не покупа́й: đừng mua thịt, nhà có rồi."
+          },
+          {
+            "text": "Khoai tây và bắp cải",
+            "correct": false,
+            "explain": "Khoai tây đã có, Lan chỉ cần gọt."
+          },
+          {
+            "text": "Chỉ mua tỏi",
+            "correct": false,
+            "explain": "Ira còn nhờ mua хлеб и смета́ну."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 3,
+        "audio": {
+          "ru": "Лан, приве́т! Сего́дня ве́чером у нас го́сти. Помоги́ мне, пожа́луйста. Купи́ хлеб и смета́ну. Пото́м почи́сти карто́шку и положи́ её в кастрю́лю. Не забу́дь купи́ть чесно́к! А мя́со не покупа́й, у нас есть. Я бу́ду до́ма в шесть. Спаси́бо!",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao Ira nói «мя́со не покупа́й» (НСВ)?",
+        "options": [
+          {
+            "text": "Vì đó là lời bảo đừng làm: не + НСВ",
+            "correct": true,
+            "explain": "Khuyên, bảo đừng làm → не + НСВ."
+          },
+          {
+            "text": "Vì Ira nói về việc lặp lại",
+            "correct": false,
+            "explain": "Không phải lặp lại; đó là lời bảo đừng làm."
+          },
+          {
+            "text": "Vì Ira nhờ một việc cụ thể",
+            "correct": false,
+            "explain": "Nhờ việc cụ thể thì dùng СВ (купи́ хлеб)."
+          },
+          {
+            "text": "Vì đó là lời cảnh báo kẻo quên",
+            "correct": false,
+            "explain": "Lời cảnh báo kẻo quên là не забу́дь (СВ)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "Cảnh báo kẻo lỡ → не + СВ: не забу́дь.",
+        "audio": {
+          "ru": "Не забу́дь купи́ть чесно́к!"
+        },
+        "answers": ["Не забу́дь купи́ть чесно́к!"],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: chỉ cách nấu một món ăn",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý ИК-2: nhấn vào động từ mệnh lệnh, giọng đi xuống.",
+    "lines": [
+      {
+        "ru": "Проходи́те, сади́тесь, пожа́луйста!",
+        "vi": "Mời vào, mời ngồi!"
+      },
+      {
+        "ru": "Снача́ла почи́сти и наре́жь о́вощи.",
+        "vi": "Trước tiên gọt và thái rau củ."
+      },
+      {
+        "ru": "Вари́ суп два́дцать мину́т.",
+        "vi": "Nấu súp hai mươi phút."
+      },
+      {
+        "ru": "Не клади́ мно́го со́ли!",
+        "vi": "Đừng cho nhiều muối!"
+      },
+      {
+        "ru": "Попро́буй! Не забу́дь смета́ну!",
+        "vi": "Nếm thử đi! Đừng quên kem chua nhé!"
+      }
+    ],
+    "tasks": [
+      "Chỉ cho một người bạn Nga cách nấu một món Việt đơn giản (canh, phở, nem…) trong 6–8 câu mệnh lệnh. Dùng СВ cho từng bước, НСВ cho «trong bao lâu» và «đừng…».",
+      "Đóng vai: bạn mời khách đến nhà. Mời vào, mời ngồi, mời ăn, mời nếm thử (Проходи́те, сади́тесь, бери́те, попро́буйте).",
+      "Đọc to các câu nhờ có và không có пожа́луйста, nghe xem câu nào lịch sự hơn."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: công thức món ăn",
+    "exercises": [
+      {
+        "id": "a2-11.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết công thức một món ăn bạn biết nấu, 6–8 câu, dùng mệnh lệnh thức dạng ты. Có ít nhất một câu «đừng…» và một câu có khoảng thời gian.",
+        "sample": "Сего́дня мы пригото́вим суп с овоща́ми. Снача́ла помо́й и почи́сти о́вощи: карто́шку, морко́вь и лук. Пото́м наре́жь их. Пожа́рь лук на ма́сле. Положи́ все о́вощи в кастрю́лю и вари́ их два́дцать мину́т на ма́леньком огне́. Не клади́ мно́го со́ли! Пото́м доба́вь чесно́к. Попро́буй, о́чень вку́сно!",
+        "sampleTranslation": "Hôm nay chúng ta nấu món súp rau củ. Trước tiên rửa và gọt rau củ: khoai tây, cà rốt và hành. Sau đó thái nhỏ. Phi hành với dầu. Cho tất cả rau củ vào nồi và nấu hai mươi phút ở lửa nhỏ. Đừng cho nhiều muối! Sau đó thêm tỏi. Nếm thử đi, ngon lắm!",
+        "criteria": [
+          "Các bước nối tiếp dùng mệnh lệnh СВ (почи́сти, наре́жь, положи́).",
+          "Câu có khoảng thời gian dùng НСВ (вари́ два́дцать мину́т).",
+          "Câu «đừng…» dùng не + НСВ (не клади́).",
+          "Đuôi mệnh lệnh đúng: -й, -и, -ь.",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Mời ngồi! Nếm thử borscht đi ạ.",
+        "answers": [
+          "Сади́тесь, пожа́луйста! Попро́буйте борщ.",
+          "Сади́тесь! Попро́буйте борщ.",
+          "Сади́тесь, пожа́луйста! Попро́буйте, пожа́луйста, борщ."
+        ],
+        "traps": [
+          {
+            "answer": "Ся́дьте, пожа́луйста! Попро́буйте борщ.",
+            "explain": "Lời mời ngồi dùng НСВ: сади́тесь. Ся́дьте nghe như ra lệnh."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: món borscht và lời mời của chủ nhà",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Борщ là món súp củ dền có màu đỏ, phổ biến ở Nga, Ukraina và nhiều nước Đông Âu. Mỗi gia đình có công thức riêng: có nhà nấu với thịt bò, có nhà nấu chay, nhưng gần như ai cũng ăn kèm смета́на và bánh mì đen."
+      },
+      {
+        "kind": "p",
+        "text": "Khi có khách, chủ nhà Nga hay mời nhiều lần: Проходи́те! Сади́тесь! Бери́те ещё! Е́шьте, е́шьте! Từ chối một lần là bình thường, chủ nhà vẫn sẽ mời tiếp. Muốn từ chối lịch sự, nói: Спаси́бо, я уже́ сыт (nam) / сыта́ (nữ)."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Người Việt mời cơm bằng «mời», «ăn đi», gắp thức ăn cho khách. Người Nga mời bằng câu mệnh lệnh НСВ: Е́шьте! Бери́те! Đây không phải ra lệnh mà là lời mời thân mật. Khi nhận lời, đáp: Спаси́бо, о́чень вку́сно!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Quy tắc", "Ví dụ"],
+      "rows": [
+        ["gốc + nguyên âm", "-й (-йте)", "чита́й, попро́буй, добавля́йте"],
+        ["gốc + phụ âm, я nhấn đuôi", "-и́ (-и́те)", "положи́, клади́, вари́те"],
+        ["gốc + một phụ âm, я nhấn gốc", "-ь (-ьте)", "режь, доба́вь, пожа́рьте"],
+        ["ngoại lệ", "дай, ешь, пей, будь, сядь", "да́йте, пожа́луйста…"],
+        ["nhờ một việc, các bước", "СВ", "Наре́жь хлеб. Почи́сти, пото́м наре́жь."],
+        ["mời, bao lâu, lặp lại", "НСВ", "Сади́тесь! Вари́ два́дцать мину́т."],
+        ["đừng làm / coi chừng kẻo", "не + НСВ / не + СВ", "Не клади́ мно́го! / Не забу́дь!"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-11.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng mệnh lệnh đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-11.g.imperative",
+        "difficulty": 1,
+        "prompt": "писа́ть → (ты) …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "пиши́",
+            "correct": true,
+            "explain": "Ngôi я пишу́ nhấn ở đuôi → -и́."
+          },
+          {
+            "text": "пи́шешь",
+            "correct": false,
+            "explain": "пи́шешь là hiện tại."
+          },
+          {
+            "text": "пишу́",
+            "correct": false,
+            "explain": "пишу́ là hiện tại, ngôi я."
+          },
+          {
+            "text": "писа́ла",
+            "correct": false,
+            "explain": "писа́ла là quá khứ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng mệnh lệnh đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-11.g.imperative",
+        "difficulty": 2,
+        "prompt": "доба́вить → (вы) …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "доба́вьте",
+            "correct": true,
+            "explain": "доба́влю nhấn gốc → -ь, thêm -те."
+          },
+          {
+            "text": "доба́вите",
+            "correct": false,
+            "explain": "доба́вите là tương lai: các anh chị sẽ thêm."
+          },
+          {
+            "text": "доба́вили",
+            "correct": false,
+            "explain": "доба́вили là quá khứ."
+          },
+          {
+            "text": "доба́влю",
+            "correct": false,
+            "explain": "доба́влю là tương lai, ngôi я."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t03",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-11.g.imperative-aspect",
+        "difficulty": 1,
+        "text": "Здра́вствуйте! [[0]], пожа́луйста!",
+        "translation": "Xin chào! Mời ngồi!",
+        "gaps": [
+          {
+            "ipf": "Сади́тесь",
+            "pf": "Ся́дьте",
+            "answer": "ipf",
+            "explainIpf": "Lời mời → НСВ.",
+            "explainPf": "Ся́дьте nghe như ra lệnh; lời mời dùng Сади́тесь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t04",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-11.g.imperative-aspect",
+        "difficulty": 2,
+        "text": "[[0]], пожа́луйста, карто́шку.",
+        "translation": "Gọt giúp mình khoai tây nhé.",
+        "gaps": [
+          {
+            "ipf": "Чи́сти",
+            "pf": "Почи́сти",
+            "answer": "pf",
+            "explainIpf": "Nhờ một việc cụ thể → СВ.",
+            "explainPf": "Đúng: nhờ một việc, cần kết quả → почи́сти."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t05",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-11.g.imperative-aspect",
+        "difficulty": 2,
+        "text": "Не [[0]] лук до́лго!",
+        "translation": "Đừng xào hành lâu!",
+        "gaps": [
+          {
+            "ipf": "жарь",
+            "pf": "пожа́рь",
+            "answer": "ipf",
+            "explainIpf": "Khuyên đừng làm → не + НСВ.",
+            "explainPf": "не + СВ chỉ dùng cho cảnh báo kẻo lỡ. Ở đây: не жарь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t06",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-11.g.imperative-aspect",
+        "difficulty": 2,
+        "text": "Не [[0]] взять па́спорт!",
+        "translation": "Đừng quên mang hộ chiếu nhé!",
+        "gaps": [
+          {
+            "ipf": "забыва́й",
+            "pf": "забу́дь",
+            "answer": "pf",
+            "explainIpf": "Cảnh báo kẻo lỡ → не + СВ.",
+            "explainPf": "Đúng: не забу́дь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cho muối vào đi!",
+        "answers": ["Положи́ соль!", "Доба́вь соль!", "Положи́ со́ли!", "Доба́вь со́ли!"],
+        "traps": [
+          {
+            "answer": "Клади́ соль!",
+            "explain": "Nhờ một việc cụ thể → СВ: положи́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["положи́", "доба́вь", "попро́буй"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Khuyên đừng làm → не + НСВ: не клади́.",
+        "sentence": "Не положи́ мно́го са́хара!",
+        "errorIndex": 1,
+        "corrections": ["клади́"],
+        "translation": "Đừng cho nhiều đường!",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-11.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "вари́ть",
+            "right": "nấu, luộc"
+          },
+          {
+            "left": "жа́рить",
+            "right": "rán, xào"
+          },
+          {
+            "left": "ре́зать",
+            "right": "cắt, thái"
+          },
+          {
+            "left": "чи́стить",
+            "right": "gọt"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

@@ -1220,7 +1220,9 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       <g transform="translate(0 -24)">
         <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
         <path d="M96 170 h168 v62 a30 30 0 0 1 -30 30 h-108 a30 30 0 0 1 -30 -30z" fill="#22308F" />
-        <rect x="80" y="160" width="200" height="16" rx="8" fill="#5670F5" />
+        <rect x="80" y="160" width="200" height="16" rx="8" fill="#E9EDFF" />
+        <rect x="64" y="186" width="34" height="12" rx="6" fill="#22308F" />
+        <rect x="262" y="186" width="34" height="12" rx="6" fill="#22308F" />
         <ellipse cx="180" cy="168" rx="84" ry="10" fill={`url(#${id}-red)`} />
         <path
           d="M150 140 q-10 -20 0 -40 M180 140 q-10 -20 0 -40 M210 140 q-10 -20 0 -40"
