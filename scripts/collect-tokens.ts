@@ -28,6 +28,7 @@ export function collectTokens() {
     ru: entry.ru,
     pos: entry.pos,
     forms: entry.forms ?? {},
+    cases: entry.cases ?? {},
     gender: entry.gender,
   }));
   mkdirSync(GENERATED, { recursive: true });

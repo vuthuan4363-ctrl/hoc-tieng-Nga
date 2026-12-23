@@ -7,7 +7,7 @@
  *  3. tiếng Nga có dấu trọng âm (trừ từ một âm tiết), có ё khi cần;
  *  4. mọi từ đều có trong từ điển; từ ngoài cấp độ bị cảnh báo;
  *  5. bài tập có đáp án hợp lệ (đúng số đáp án đúng, chỗ trống khớp, bẫy khác đáp án…);
- *  6. bảng dạng từ trong từ điển khớp với pymorphy3;
+ *  6. bảng dạng từ và bảng 6 cách (`cases`) của mục từ khớp với pymorphy3 và với dạng từ điển;
  *  7. mọi văn bản cần audio đều đã có file audio; văn bản TTS có đủ trọng âm và ё;
  *     bản thu người thật (public/audio/human) khớp tên với một đoạn đang dùng;
  *  8. trạng thái duyệt (reviewed/reviewer) nhất quán;
@@ -256,6 +256,8 @@ function checkRussian(
           err(file, where, `từ «${w}» chưa có trong từ điển (thêm vào Unit hoặc content/lexicon)`);
         }
       } else if (level && LEVELS.indexOf(lvl) > LEVELS.indexOf(level)) {
+        // Từ đã chú giải ngay trong bài (glossary của truyện) thì không cần thuộc cấp của bài.
+        if (allow?.has(k)) continue;
         warn(
           file,
           where,
@@ -465,7 +467,7 @@ for (const st of c.stories)
 /* ---------- 6. bảng dạng từ ---------- */
 if (morph)
   for (const it of dict.items) {
-    if (!it.entry.forms) continue;
+    if (!it.entry.forms && !it.entry.cases) continue;
     const fc = morph.formChecks[it.entry.id];
     if (!fc) {
       err(
@@ -484,12 +486,39 @@ if (morph)
       continue;
     }
     for (const [field, r] of Object.entries(fc.forms)) {
-      if (r.ok === false)
-        err(it.file, `${it.path}.forms.${field}`, `«${r.given}» khác pymorphy3 («${r.pymorphy}»)`);
-      else if (r.ok === null)
-        warn(it.file, `${it.path}.forms.${field}`, `pymorphy3 không sinh được dạng ${field}`);
+      const cm = /^(sg|pl)([1-6])$/.exec(field);
+      const where = cm
+        ? `${it.path}.cases.${cm[1]}[${Number(cm[2]) - 1}]`
+        : `${it.path}.forms.${field}`;
+      if (r.ok === false) err(it.file, where, `«${r.given}» khác pymorphy3 («${r.pymorphy}»)`);
+      else if (r.ok === null) warn(it.file, where, `pymorphy3 không sinh được dạng ${field}`);
     }
   }
+
+/* ---------- 6c. bảng 6 cách (trường `cases`) khớp với mục từ ---------- */
+for (const it of dict.items) {
+  const cs = it.entry.cases;
+  if (!cs) continue;
+  const e = it.entry;
+  const where = `${it.path}.cases`;
+  if (e.pos !== 'noun') err(it.file, where, `chỉ danh từ mới có bảng cách («${e.ru}» là ${e.pos})`);
+  if (!cs.sg && !cs.pl) err(it.file, where, 'bảng cách trống');
+  const first = cs.sg?.[0] ?? cs.pl?.[0];
+  if (first !== undefined && first !== e.ru)
+    err(it.file, where, `cách 1 «${first}» khác dạng từ điển «${e.ru}»`);
+  if (e.gender === 'pl' && cs.sg)
+    err(it.file, where, 'danh từ chỉ có số nhiều không có bảng số ít');
+  const same = (a: string | undefined, b: string | undefined, label: string) => {
+    if (a !== undefined && b !== undefined && a !== b)
+      err(it.file, where, `${label}: forms ghi «${a}», bảng cách ghi «${b}»`);
+  };
+  same(e.forms?.genSg, cs.sg?.[1], 'cách 2 số ít');
+  same(e.forms?.nomPl, cs.pl?.[0], 'cách 1 số nhiều');
+  same(e.forms?.genPl, cs.pl?.[1], 'cách 2 số nhiều');
+  for (const f of [...(cs.sg ?? []), ...(cs.pl ?? [])])
+    if ((f.match(/\u0301/g) ?? []).length > 1)
+      err(it.file, where, `«${f}» có hơn một dấu trọng âm`);
+}
 
 /* ---------- 7. audio ---------- */
 let audioMissing = 0;

@@ -1,6 +1,42 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #13 đã gộp; PR 3a-2 (A2-01…A2-04) mở
+## Trạng thái: PR #2 đến #13 đã gộp; PR 3a-2 (#14, A2-01…A2-04) và PR 3a-3 (A2-05…A2-08) đang mở
+
+### PR 3a-3 — Đại từ và số nhiều A2, trò chơi «Chuỗi cách» (nhánh `claude/a2-plural-1798038214`)
+
+Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR, câu hỏi 4: có làm «Chuỗi cách»). Nhánh tạo từ nhánh của PR #14
+(chưa gộp), nên PR này chứa cả các commit của #14; gộp #14 trước thì diff chỉ còn phần 3a-3.
+
+- [x] **4 Unit đủ 11 phần**, giọng nữ (kseniya, xenia, baya), `reviewed: false`, mỗi Unit 23 từ, 25 bài luyện, bài
+      kiểm tra cuối 10 câu:
+  - A2-05 «Ты меня́ по́мнишь?» — đại từ nhân xưng ở 6 cách, н- sau giới từ, свой / сам / себя́; nguyên âm sau ж, ш, ц;
+  - A2-06 «На ры́нке» — cách 2 số nhiều, số đếm + danh từ, đơn vị đo; trọng âm cách 2 số nhiều;
+  - A2-07 «Сосе́ди по общежи́тию» — số nhiều cách 3, 5, 6, по + cách 3 số nhiều; ь phân cách trong -ья;
+  - A2-08 «Семе́йный пра́здник» — cách 4 số nhiều, bảng tổng hợp 6 cách số nhiều; ИК-5; văn hoá: Năm mới ở Nga và Tết.
+  - 5 minh hoạ SVG mới (điện thoại, sạp chợ, ký túc xá, Năm mới, trò chơi «Chuỗi cách»).
+- [x] **Trò chơi «Chuỗi cách»** (`#/games?g=cases`): dễ = số ít, chọn; vừa = số ít, gõ; khó = số nhiều, gõ đủ 6 cách.
+      Dùng danh từ của các Unit đã học có bảng cách; phản hồi nêu dạng đúng và quy tắc cách 4.
+- [x] **Bảng 6 cách** (trường `cases`) cho 91 danh từ A0–A2, kiểm từng dạng bằng pymorphy3; thẻ tra từ và từ điển có
+      mục «Bảng 6 cách» thu gọn được.
+- [x] **Bảng tra nhanh A2**, phần số nhiều: danh từ gốc mềm, cách 2 số nhiều (chọn đuôi, chèn о / е), số nhiều bất quy
+      tắc, tính từ và đại từ số nhiều.
+- [x] `build_lemmas.py`: danh từ chỉ có số nhiều (роди́тели, выходны́е) tra được ở mọi cách; so khớp từ gốc không phân
+      biệt е / ё; bảng cách xét mọi từ đồng âm (стул). `validate`: từ đã chú giải trong truyện không bị cảnh báo cấp độ;
+      kiểm bảng cách khớp mục từ (DECISIONS mục 41).
+- [x] Lexicon A2 thêm 33 mục (tên riêng, từ phụ của hội thoại và ví dụ); đổi mô tả file.
+- [x] Test: unit test cho logic «Chuỗi cách»; e2e cho hai mức của trò chơi, bảng cách trong từ điển, 4 thẻ trò chơi;
+      smoke test nay chạy cả 8 Unit A2.
+- [x] Kiểm tra: `validate:content --strict` 0 lỗi 0 cảnh báo; 316 unit test; e2e **206/206** (375 px và 1280 px);
+      JS lần tải đầu **84,2 KB** gzip; Lighthouse điện thoại trên `#/games`, `#/unit/a2-08/grammar`,
+      `#/unit/a2-07/practice`, `#/reference`: hiệu năng 93–96, ba mục còn lại 100.
+- [x] Audio: **A0 2,2 MB, A1 19,6 MB (không đổi); A2 3,3 → 7,3 MB** (788 file; thêm 405 file: A2-05 0,92 MB,
+      A2-06 0,95 MB, A2-07 1,0 MB, A2-08 0,98 MB, cộng từ bổ sung); B1 0,1 MB. `.git` 63 MB.
+- [x] Ảnh 375 px và 1280 px: `reports/screens/a2-plural/` (không commit, gửi kèm PR).
+
+**Chưa làm / rủi ro:** trọng âm của bảng cách không kiểm được bằng pymorphy3 (OpenCorpora không có trọng âm), cần người
+duyệt xem lại; câu ИК-5 do giọng máy đọc, ngữ điệu cảm thán có thể chưa rõ (nên thu giọng người thật, `#/admin/audio`).
+
+**Bước tiếp theo:** PR 3a-4 — A2-09…A2-12 (thể động từ, mệnh lệnh, khuyết thiếu).
 
 ### PR 3a-2 — Cách số ít A2 (nhánh `claude/a2-cases-1797945620`)
 
@@ -31,7 +67,7 @@ Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR): Unit A2-01…A
       cộng từ bổ sung và ngân hàng xếp lớp A2); B1 0,1 MB (ngân hàng xếp lớp). `.git` 57 MB.
 - [x] Ảnh 375 px và 1280 px: `reports/screens/a2/` (không commit, gửi kèm PR).
 
-**Bước tiếp theo:** PR 3a-3 — A2-05…A2-08 (đại từ, số nhiều), và trò chơi «Chuỗi cách» nếu chủ dự án duyệt.
+**Bước tiếp theo:** PR 3a-3 — A2-05…A2-08 (đại từ, số nhiều) và trò chơi «Chuỗi cách» (đã làm, xem trên).
 
 ## PR đã gộp
 

@@ -1,0 +1,1940 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-07",
+  "level": "a2",
+  "order": 7,
+  "titleRu": "Сосе́ди по общежи́тию",
+  "titleVi": "Hàng xóm ký túc xá · sinh hoạt chung, số nhiều cách 3, 5, 6",
+  "minutes": 55,
+  "art": "neighbors",
+  "topics": ["ký túc xá", "hàng xóm", "việc nhà"],
+  "goals": [
+    "Nói về cuộc sống trong ký túc xá: bếp chung, dọn dẹp, giặt đồ, nội quy.",
+    "Dùng danh từ số nhiều ở cách 3, 5, 6 (-ам, -ами, -ах) cùng tính từ và đại từ.",
+    "Nói thói quen với по + cách 3 số nhiều: по утра́м, по суббо́там.",
+    "Nhớ các dạng ngoại lệ: людьми́, детьми́, с сосе́дями.",
+    "Đọc đúng ь phân cách trong số nhiều: друзья́, бра́тья, сту́лья."
+  ],
+  "vocab": [
+    {
+      "id": "polotentse",
+      "ru": "полоте́нце",
+      "ipa": "pəlɐˈtʲent͡sə",
+      "vi": ["khăn tắm, khăn mặt"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "полоте́нца",
+        "nomPl": "полоте́нца"
+      },
+      "note": "Cách 2 số nhiều: полоте́нец (chèn е).",
+      "examples": [
+        {
+          "ru": "Не забу́дь своё полоте́нце!",
+          "vi": "Đừng quên khăn tắm của bạn nhé!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pravilo",
+      "ru": "пра́вило",
+      "ipa": "ˈpravʲɪlə",
+      "vi": ["quy tắc, nội quy"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "пра́вила",
+        "nomPl": "пра́вила"
+      },
+      "cases": {
+        "sg": ["пра́вило", "пра́вила", "пра́вилу", "пра́вило", "пра́вилом", "пра́виле"],
+        "pl": ["пра́вила", "пра́вил", "пра́вилам", "пра́вила", "пра́вилами", "пра́вилах"]
+      },
+      "examples": [
+        {
+          "ru": "В общежи́тии есть пра́вила.",
+          "vi": "Ký túc xá có nội quy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shumet",
+      "ru": "шуме́ть",
+      "ipa": "ʂʊˈmʲetʲ",
+      "vi": ["làm ồn"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "шумлю́",
+        "pres2sg": "шуми́шь",
+        "pres3pl": "шумя́т"
+      },
+      "note": "Ở ngôi я thêm л: шумлю́.",
+      "examples": [
+        {
+          "ru": "Не шуми́, пожа́луйста, сосе́ди спят.",
+          "vi": "Đừng làm ồn nhé, hàng xóm đang ngủ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tishina",
+      "ru": "тишина́",
+      "ipa": "tʲɪʂɨˈna",
+      "vi": ["sự yên tĩnh"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "тишины́"
+      },
+      "examples": [
+        {
+          "ru": "Но́чью в общежи́тии тишина́.",
+          "vi": "Ban đêm ký túc xá yên tĩnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "meshat",
+      "ru": "меша́ть",
+      "ipa": "mʲɪˈʂatʲ",
+      "vi": ["làm phiền, cản trở"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "меша́ю",
+        "pres2sg": "меша́ешь",
+        "pres3pl": "меша́ют"
+      },
+      "note": "меша́ть кому́ (cách 3): Я тебе́ не меша́ю?",
+      "examples": [
+        {
+          "ru": "Я тебе́ не меша́ю?",
+          "vi": "Mình có làm phiền bạn không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ubirat",
+      "ru": "убира́ть",
+      "ipa": "ʊbʲɪˈratʲ",
+      "vi": ["dọn dẹp"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "убира́ю",
+        "pres2sg": "убира́ешь",
+        "pres3pl": "убира́ют"
+      },
+      "examples": [
+        {
+          "ru": "По суббо́там мы убира́ем ко́мнату.",
+          "vi": "Thứ Bảy nào chúng tôi cũng dọn phòng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "myt",
+      "ru": "мыть",
+      "ipa": "mɨtʲ",
+      "vi": ["rửa"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "мо́ю",
+        "pres2sg": "мо́ешь",
+        "pres3pl": "мо́ют"
+      },
+      "note": "Chia không theo quy tắc: мо́ю, мо́ешь, мо́ют.",
+      "examples": [
+        {
+          "ru": "Я мо́ю посу́ду по́сле у́жина.",
+          "vi": "Tôi rửa bát sau bữa tối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "posuda",
+      "ru": "посу́да",
+      "ipa": "pɐˈsudə",
+      "vi": ["bát đĩa, chén bát"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "посу́ды"
+      },
+      "note": "Không đếm được, chỉ dùng số ít: мыть посу́ду.",
+      "examples": [
+        {
+          "ru": "Чья э́то посу́да?",
+          "vi": "Bát đĩa này của ai?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stirat",
+      "ru": "стира́ть",
+      "ipa": "stʲɪˈratʲ",
+      "vi": ["giặt"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "стира́ю",
+        "pres2sg": "стира́ешь",
+        "pres3pl": "стира́ют"
+      },
+      "examples": [
+        {
+          "ru": "Где мо́жно стира́ть?",
+          "vi": "Có thể giặt đồ ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "belyo",
+      "ru": "бельё",
+      "ipa": "bʲɪˈlʲjo",
+      "vi": ["đồ giặt (quần áo, ga gối)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "белья́"
+      },
+      "note": "ь phân cách: [lʲj]. Chỉ dùng số ít.",
+      "examples": [
+        {
+          "ru": "Я стира́ю бельё в суббо́ту.",
+          "vi": "Tôi giặt đồ vào thứ Bảy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "musor",
+      "ru": "му́сор",
+      "ipa": "ˈmusər",
+      "vi": ["rác"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "му́сора"
+      },
+      "note": "выноси́ть му́сор = đổ rác.",
+      "examples": [
+        {
+          "ru": "Сего́дня я выношу́ му́сор.",
+          "vi": "Hôm nay tôi đi đổ rác."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chajnik",
+      "ru": "ча́йник",
+      "ipa": "ˈt͡ɕajnʲɪk",
+      "vi": ["ấm đun nước"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ча́йника",
+        "nomPl": "ча́йники"
+      },
+      "examples": [
+        {
+          "ru": "Ча́йник на ку́хне.",
+          "vi": "Ấm đun nước ở trong bếp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gromko",
+      "ru": "гро́мко",
+      "ipa": "ˈɡromkə",
+      "vi": ["to (tiếng), ồn"],
+      "pos": "adv",
+      "note": "Ngược nghĩa: ти́хо (khẽ, nhỏ tiếng).",
+      "examples": [
+        {
+          "ru": "Не говори́ так гро́мко!",
+          "vi": "Đừng nói to thế!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "koridor",
+      "ru": "коридо́р",
+      "ipa": "kərʲɪˈdor",
+      "vi": ["hành lang"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "коридо́ра",
+        "nomPl": "коридо́ры"
+      },
+      "examples": [
+        {
+          "ru": "Наш коридо́р о́чень дли́нный.",
+          "vi": "Hành lang của chúng tôi rất dài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poryadok",
+      "ru": "поря́док",
+      "ipa": "pɐˈrʲadək",
+      "vi": ["trật tự, sự ngăn nắp"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "поря́дка"
+      },
+      "note": "Всё в поря́дке = Mọi thứ ổn cả. Mất о khi biến đổi: поря́дка.",
+      "examples": [
+        {
+          "ru": "У нас на ку́хне всегда́ поря́док.",
+          "vi": "Bếp của chúng tôi lúc nào cũng ngăn nắp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "inostranka",
+      "ru": "иностра́нка",
+      "ipa": "ɪnɐˈstrankə",
+      "vi": ["người nước ngoài (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "иностра́нки",
+        "nomPl": "иностра́нки"
+      },
+      "note": "Nam: иностра́нец.",
+      "examples": [
+        {
+          "ru": "В на́шей гру́ппе три иностра́нки.",
+          "vi": "Lớp chúng tôi có ba bạn nữ người nước ngoài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vakhtyor",
+      "ru": "вахтёр",
+      "ipa": "vɐxˈtʲor",
+      "vi": ["người trực cửa (ký túc xá, cơ quan)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "вахтёра",
+        "nomPl": "вахтёры"
+      },
+      "note": "ё luôn nhấn. Dùng cho cả nam lẫn nữ.",
+      "examples": [
+        {
+          "ru": "Ключ мо́жно взять у вахтёра.",
+          "vi": "Có thể lấy chìa khoá ở chỗ người trực cửa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "propusk",
+      "ru": "про́пуск",
+      "ipa": "ˈpropʊsk",
+      "vi": ["thẻ ra vào"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "про́пуска",
+        "nomPl": "пропуска́"
+      },
+      "note": "Số nhiều nhấn vào đuôi: пропуска́.",
+      "examples": [
+        {
+          "ru": "Покажи́те, пожа́луйста, про́пуск.",
+          "vi": "Xin cho xem thẻ ra vào."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dezhurit",
+      "ru": "дежу́рить",
+      "ipa": "dʲɪˈʐurʲɪtʲ",
+      "vi": ["trực (nhật), làm phiên trực"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "дежу́рю",
+        "pres2sg": "дежу́ришь",
+        "pres3pl": "дежу́рят"
+      },
+      "examples": [
+        {
+          "ru": "Сего́дня дежу́рю я.",
+          "vi": "Hôm nay đến lượt tôi trực."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vecherinka",
+      "ru": "вечери́нка",
+      "ipa": "vʲɪt͡ɕɪˈrʲinkə",
+      "vi": ["buổi tiệc (bạn bè, buổi tối)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "вечери́нки",
+        "nomPl": "вечери́нки"
+      },
+      "note": "Cách 2 số nhiều: вечери́нок.",
+      "examples": [
+        {
+          "ru": "В пя́тницу у нас вечери́нка.",
+          "vi": "Thứ Sáu chúng tôi có tiệc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvazhat",
+      "ru": "уважа́ть",
+      "ipa": "ʊvɐˈʐatʲ",
+      "vi": ["tôn trọng"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "уважа́ю",
+        "pres2sg": "уважа́ешь",
+        "pres3pl": "уважа́ют"
+      },
+      "examples": [
+        {
+          "ru": "Мы уважа́ем на́ших сосе́дей.",
+          "vi": "Chúng tôi tôn trọng hàng xóm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vynosit",
+      "ru": "выноси́ть",
+      "ipa": "vɨnɐˈsʲitʲ",
+      "vi": ["mang ra (ngoài)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "выношу́",
+        "pres2sg": "выно́сишь",
+        "pres3pl": "выно́сят"
+      },
+      "note": "выноси́ть му́сор = đổ rác. Ở ngôi я, с đổi thành ш: выношу́.",
+      "examples": [
+        {
+          "ru": "Кто сего́дня выно́сит му́сор?",
+          "vi": "Hôm nay ai đi đổ rác?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ochered",
+      "ru": "о́чередь",
+      "ipa": "ˈot͡ɕɪrʲɪtʲ",
+      "vi": ["hàng (người xếp hàng)", "lượt"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "о́череди",
+        "nomPl": "о́череди"
+      },
+      "note": "по о́череди = lần lượt, thay phiên nhau.",
+      "examples": [
+        {
+          "ru": "Мы убира́ем ку́хню по о́череди.",
+          "vi": "Chúng tôi thay phiên nhau dọn bếp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Hàng xóm mới",
+    "situation": "Lan chuyển sang một phòng mới ở tầng năm của ký túc xá. Hàng xóm Svetlana kể cho Lan về sinh hoạt trên tầng.",
+    "speakers": [
+      {
+        "id": "sveta",
+        "name": "Светла́на",
+        "role": "nữ sinh viên Nga, hàng xóm của Lan",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "sveta",
+        "ru": "Приве́т! Ты на́ша но́вая сосе́дка? Я Светла́на, мо́жно про́сто Све́та.",
+        "vi": "Chào bạn! Bạn là hàng xóm mới của bọn mình à? Mình là Svetlana, cứ gọi là Sveta."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Приве́т! Да, я Лан, из Вьетна́ма. Тепе́рь я живу́ на ва́шем этаже́.",
+        "vi": "Chào bạn! Đúng rồi, mình là Lan, người Việt Nam. Giờ mình sống ở tầng của các bạn."
+      },
+      {
+        "speaker": "sveta",
+        "ru": "О́чень прия́тно! Хо́чешь, я расскажу́ тебе́ о на́ших пра́вилах?",
+        "vi": "Rất vui được biết bạn! Bạn có muốn mình kể về nội quy ở đây không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, коне́чно. Где здесь ку́хня?",
+        "vi": "Có chứ. Bếp ở đâu thế?"
+      },
+      {
+        "speaker": "sveta",
+        "ru": "О́бщая ку́хня в коридо́ре, ря́дом с ли́фтом. Мы ча́сто гото́вим вме́сте, но ка́ждый мо́ет свою́ посу́ду.",
+        "vi": "Bếp chung ở ngoài hành lang, cạnh thang máy. Bọn mình hay nấu ăn cùng nhau, nhưng ai cũng tự rửa bát của mình."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А кто убира́ет ку́хню?",
+        "vi": "Thế ai dọn bếp?"
+      },
+      {
+        "speaker": "sveta",
+        "ru": "Мы дежу́рим по о́череди. Расписа́ние виси́т на двери́. А по суббо́там мы выно́сим му́сор. У нас всегда́ поря́док!",
+        "vi": "Bọn mình thay phiên nhau trực. Lịch dán ở trên cửa. Còn thứ Bảy nào bọn mình cũng đi đổ rác. Ở đây lúc nào cũng ngăn nắp!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Поня́тно. А где мо́жно стира́ть бельё?",
+        "vi": "Mình hiểu rồi. Thế giặt đồ ở đâu?"
+      },
+      {
+        "speaker": "sveta",
+        "ru": "Внизу́, на пе́рвом этаже́. Но там всегда́ о́чередь, поэ́тому я стира́ю по утра́м.",
+        "vi": "Ở dưới, tầng một. Nhưng ở đó lúc nào cũng phải xếp hàng, nên mình giặt vào buổi sáng."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А сосе́ди здесь ти́хие? Я ра́но встаю́.",
+        "vi": "Hàng xóm ở đây có yên tĩnh không? Mình dậy sớm."
+      },
+      {
+        "speaker": "sveta",
+        "ru": "Да, по вечера́м у нас тишина́: по́сле оди́ннадцати часо́в нельзя́ шуме́ть. На на́шем этаже́ живу́т студе́нтки из Кита́я, Росси́и и Вьетна́ма.",
+        "vi": "Có, tối nào ở đây cũng yên tĩnh: sau mười một giờ không được làm ồn. Tầng mình có các bạn nữ sinh viên từ Trung Quốc, Nga và Việt Nam."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Здо́рово! Я люблю́ знако́миться с людьми́ из други́х стран.",
+        "vi": "Hay quá! Mình thích làm quen với mọi người từ các nước khác."
+      },
+      {
+        "speaker": "sveta",
+        "ru": "Тогда́ приходи́ в пя́тницу на вечери́нку. Я приглашу́ всех на́ших сосе́дей.",
+        "vi": "Vậy thứ Sáu bạn đến dự tiệc nhé. Mình sẽ mời tất cả hàng xóm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! Я обяза́тельно приду́.",
+        "vi": "Cảm ơn bạn! Nhất định mình sẽ đến."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Số nhiều cách 3, 5, 6",
+      "id": "a2-07.g.pl-dat-ins-prep",
+      "summary": "Ở cách 3, 5, 6 số nhiều, mọi danh từ (đực, cái, trung) có chung một bộ đuôi. Chỉ cần biết gốc từ cứng hay mềm.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Danh từ số nhiều",
+          "head": ["Cách", "Gốc cứng", "Gốc mềm", "Ví dụ"],
+          "rows": [
+            ["3 (кому́? чему́?)", "-ам", "-ям", "студе́нткам, учителя́м"],
+            ["5 (кем? чем?)", "-ами", "-ями", "с подру́гами, с учителя́ми"],
+            ["6 (о ком? где?)", "-ах", "-ях", "в ко́мнатах, об учителя́х"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Tính từ và đại từ số nhiều",
+          "head": ["Cách", "Tính từ", "Đại từ"],
+          "rows": [
+            ["3", "но́вым, ти́хим", "мои́м, на́шим, э́тим"],
+            ["5", "но́выми, ти́хими", "мои́ми, на́шими, э́тими"],
+            ["6", "о но́вых, о ти́хих", "о мои́х, о на́ших, об э́тих"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ngoại lệ hay gặp",
+          "text": "лю́ди → лю́дям, людьми́, о лю́дях; де́ти → де́тям, детьми́, о де́тях. сосе́д có số nhiều mềm: сосе́ди, сосе́дям, с сосе́дями."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Sau ж, ш, ч, щ",
+          "text": "Vẫn viết -ам, -ами, -ах: врача́м, с врача́ми, о врача́х."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я пишу́ сообще́ния подру́гам.",
+              "vi": "Tôi nhắn tin cho các bạn gái."
+            },
+            {
+              "ru": "Мы живём с ти́хими сосе́дями.",
+              "vi": "Chúng tôi sống cạnh những người hàng xóm yên tĩnh."
+            },
+            {
+              "ru": "В на́ших ко́мнатах тепло́.",
+              "vi": "Các phòng của chúng tôi ấm áp."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ số nhiều bằng «các», «những»: «với những người hàng xóm». Tiếng Nga đổi đuôi cả danh từ lẫn tính từ: с ти́хими сосе́дями.",
+        "Tin vui: ở ba cách này đuôi giống nhau cho cả ba giống. Chỉ cần nhớ -ам, -ами, -ах (hoặc -ям, -ями, -ях)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "по + cách 3 số nhiều: по вечера́м, по магази́нам",
+      "id": "a2-07.g.po-pl",
+      "summary": "по + cách 3 số nhiều nói về việc lặp lại theo thời gian (по суббо́там) hoặc đi qua nhiều nơi (по магази́нам).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "по + cách 3 số nhiều",
+          "head": ["Ý nghĩa", "Ví dụ", "Nghĩa"],
+          "rows": [
+            [
+              "lặp lại",
+              "по утра́м, по вечера́м, по суббо́там, по выходны́м",
+              "sáng nào, tối nào, thứ Bảy nào, cuối tuần nào cũng"
+            ],
+            [
+              "đi qua nhiều nơi",
+              "ходи́ть по магази́нам, по музе́ям",
+              "đi các cửa hàng, đi thăm các bảo tàng"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "ве́чером hay по вечера́м?",
+          "text": "ве́чером = vào buổi tối (hôm nay, hôm qua…). по вечера́м = tối nào cũng, như một thói quen."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ôn по + cách 3 số ít",
+          "text": "Ở A2-02 bạn đã gặp по у́лице, по телефо́ну. сосе́ди по общежи́тию = hàng xóm cùng ký túc xá."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Hỏi thế nào?",
+          "text": "Когда́? — По вечера́м. С кем? — С друзья́ми. О ком? — О сосе́дях. Где? — В ко́мнатах."
+        }
+      ],
+      "compareVi": [
+        "«Tối nào cũng», «thứ Bảy nào cũng» → по вечера́м, по суббо́там. Một cụm giới từ thay cho cả cấu trúc «… nào cũng» của tiếng Việt.",
+        "«Đi một vòng các cửa hàng» → ходи́ть по магази́нам: по + cách 3 số nhiều, không dùng в + cách 4."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ь phân cách trong số nhiều: друзья́, бра́тья, сту́лья",
+    "id": "a2-07.pr.soft-sign-pl",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Một số danh từ có số nhiều tận cùng -ья. Như ở семья́, пла́тье (A1), chữ ь đứng trước я báo hiệu âm [j] tách riêng."
+      },
+      {
+        "kind": "table",
+        "caption": "Số nhiều -ья",
+        "head": ["Số ít", "Số nhiều", "Cách 2 số nhiều"],
+        "rows": [
+          ["друг", "друзья́ [drʊˈzʲja]", "друзе́й"],
+          ["брат", "бра́тья [ˈbratʲjə]", "бра́тьев"],
+          ["стул", "сту́лья [ˈstulʲjə]", "сту́льев"],
+          ["де́рево", "дере́вья [dʲɪˈrʲevʲjə]", "дере́вьев"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Đọc [j] rõ ràng",
+        "text": "Đừng nuốt [j]: друзья́ đọc [drʊˈzʲja], không phải [drʊˈzʲa]. Ở các cách khác [j] vẫn còn: друзья́м, с друзья́ми, о друзья́х."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Мои́ друзья́ живу́т в общежи́тии.",
+        "vi": "Các bạn tôi sống ở ký túc xá."
+      },
+      {
+        "ru": "У меня́ два бра́та. Мои́ бра́тья студе́нты.",
+        "vi": "Tôi có hai anh trai. Các anh tôi là sinh viên."
+      },
+      {
+        "ru": "Я стира́ю бельё по суббо́там.",
+        "vi": "Thứ Bảy nào tôi cũng giặt đồ."
+      },
+      {
+        "ru": "Мы ча́сто гуля́ем с друзья́ми.",
+        "vi": "Chúng tôi hay đi dạo với bạn bè."
+      }
+    ],
+    "exercises": ["a2-07.p10", "a2-07.p11", "a2-07.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-07.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "посу́да",
+          "right": "bát đĩa"
+        },
+        {
+          "left": "бельё",
+          "right": "đồ giặt"
+        },
+        {
+          "left": "му́сор",
+          "right": "rác"
+        },
+        {
+          "left": "ча́йник",
+          "right": "ấm đun nước"
+        },
+        {
+          "left": "полоте́нце",
+          "right": "khăn tắm"
+        },
+        {
+          "left": "вечери́нка",
+          "right": "buổi tiệc"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "мыть",
+          "right": "rửa"
+        },
+        {
+          "left": "стира́ть",
+          "right": "giặt"
+        },
+        {
+          "left": "убира́ть",
+          "right": "dọn dẹp"
+        },
+        {
+          "left": "шуме́ть",
+          "right": "làm ồn"
+        },
+        {
+          "left": "меша́ть",
+          "right": "làm phiền"
+        },
+        {
+          "left": "пригласи́ть",
+          "right": "mời"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+      "difficulty": 1,
+      "prompt": "Я ча́сто пишу́ …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "подру́гам",
+          "correct": true,
+          "explain": "писа́ть кому́ + cách 3 số nhiều: подру́гам."
+        },
+        {
+          "text": "подру́гами",
+          "correct": false,
+          "explain": "подру́гами là cách 5 (с подру́гами)."
+        },
+        {
+          "text": "подру́гах",
+          "correct": false,
+          "explain": "подру́гах là cách 6 (о подру́гах)."
+        },
+        {
+          "text": "подру́ги",
+          "correct": false,
+          "explain": "подру́ги là cách 1 số nhiều."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+      "difficulty": 1,
+      "prompt": "Мы гото́вим у́жин вме́сте с …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "сосе́дями",
+          "correct": true,
+          "explain": "с + cách 5 số nhiều: сосе́дями."
+        },
+        {
+          "text": "сосе́дям",
+          "correct": false,
+          "explain": "сосе́дям là cách 3."
+        },
+        {
+          "text": "сосе́дях",
+          "correct": false,
+          "explain": "сосе́дях là cách 6."
+        },
+        {
+          "text": "сосе́ди",
+          "correct": false,
+          "explain": "сосе́ди là cách 1."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+      "difficulty": 1,
+      "prompt": "Студе́нтки живу́т в ма́леньких …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ко́мнатах",
+          "correct": true,
+          "explain": "в + cách 6 số nhiều: ко́мнатах."
+        },
+        {
+          "text": "ко́мнатам",
+          "correct": false,
+          "explain": "ко́мнатам là cách 3."
+        },
+        {
+          "text": "ко́мнатами",
+          "correct": false,
+          "explain": "ко́мнатами là cách 5."
+        },
+        {
+          "text": "ко́мнаты",
+          "correct": false,
+          "explain": "ко́мнаты là cách 1 số nhiều hoặc cách 2 số ít."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+      "difficulty": 2,
+      "text": "Мы говори́ли о [[0]] [[1]].",
+      "translation": "Chúng tôi nói về những người hàng xóm mới.",
+      "gaps": [
+        {
+          "base": "но́вый",
+          "form": "cách 6 số nhiều",
+          "answers": ["но́вых"],
+          "traps": [
+            {
+              "answer": "но́вые",
+              "explain": "но́вые là cách 1 số nhiều."
+            }
+          ]
+        },
+        {
+          "base": "сосе́дка",
+          "form": "cách 6 số nhiều",
+          "answers": ["сосе́дках"],
+          "traps": [
+            {
+              "answer": "сосе́дкам",
+              "explain": "сосе́дкам là cách 3; о + cách 6: сосе́дках."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+      "difficulty": 2,
+      "text": "Учи́тельница помога́ет [[0]], а пото́м гуля́ет с [[1]].",
+      "translation": "Cô giáo giúp các em nhỏ, rồi đi dạo với các em.",
+      "gaps": [
+        {
+          "base": "де́ти",
+          "form": "cách 3",
+          "answers": ["де́тям"],
+          "traps": [
+            {
+              "answer": "де́тях",
+              "explain": "де́тях là cách 6; помога́ть + cách 3: де́тям."
+            }
+          ]
+        },
+        {
+          "base": "де́ти",
+          "form": "cách 5",
+          "answers": ["детьми́"],
+          "traps": [
+            {
+              "answer": "де́тями",
+              "explain": "Ngoại lệ: с детьми́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.po-pl",
+      "difficulty": 2,
+      "text": "По [[0]] я бе́гаю в па́рке, а по [[1]] хожу́ по магази́нам.",
+      "translation": "Sáng nào tôi cũng chạy bộ trong công viên, còn cuối tuần nào tôi cũng đi các cửa hàng.",
+      "gaps": [
+        {
+          "answers": ["утра́м"],
+          "options": ["утра́м", "у́тром", "утра́х"],
+          "traps": [
+            {
+              "answer": "у́тром",
+              "explain": "у́тром đứng một mình, không đi sau по. по + cách 3 số nhiều: по утра́м."
+            },
+            {
+              "answer": "утра́х",
+              "explain": "утра́х là cách 6."
+            }
+          ]
+        },
+        {
+          "answers": ["выходны́м"],
+          "options": ["выходны́м", "выходны́е", "выходны́х"],
+          "traps": [
+            {
+              "answer": "выходны́е",
+              "explain": "выходны́е là cách 1."
+            },
+            {
+              "answer": "выходны́х",
+              "explain": "выходны́х là cách 2 hoặc 6."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p09",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.po-pl",
+      "difficulty": 2,
+      "prompt": "Tối nào tôi cũng đọc sách.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "По вечера́м я чита́ю.",
+          "correct": true,
+          "explain": "по вечера́м = tối nào cũng."
+        },
+        {
+          "text": "Ве́чером я чита́ла.",
+          "correct": false,
+          "explain": "Câu này nói về một lần: buổi tối hôm đó tôi đã đọc."
+        },
+        {
+          "text": "В ве́чер я чита́ю.",
+          "correct": false,
+          "explain": "Tiếng Nga không nói в ве́чер."
+        },
+        {
+          "text": "По ве́чер я чита́ю.",
+          "correct": false,
+          "explain": "по + cách 3 số nhiều: по вечера́м."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p10",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Trong từ друзья́, chữ ь báo hiệu điều gì?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Có âm [j] trước nguyên âm: [drʊˈzʲja]",
+          "correct": true,
+          "explain": "ь phân cách: sau з mềm còn âm [j], rồi mới đến [a]."
+        },
+        {
+          "text": "з đọc mềm, không có [j]",
+          "correct": false,
+          "explain": "Ở đây ь là ь phân cách, nên vẫn có [j]."
+        },
+        {
+          "text": "Chữ ь đọc thành một nguyên âm riêng",
+          "correct": false,
+          "explain": "ь không có âm riêng, nó chỉ làm xuất hiện [j] trước я."
+        },
+        {
+          "text": "Từ này nhấn âm đầu",
+          "correct": false,
+          "explain": "друзья́ nhấn âm cuối."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p11",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "pair": ["сту́лья", "сту́ла"],
+      "play": 0,
+      "explainPair": "сту́лья [ˈstulʲjə]: nhiều cái ghế, có [j]. сту́ла: cách 2 số ít (два сту́ла), không có [j].",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "друзья́ nhấn âm cuối; бра́тья và сту́лья nhấn âm đầu.",
+      "words": ["друзья́", "бра́тья", "сту́лья", "вечери́нка", "тишина́", "пригласи́ть"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi hay gọi điện cho bố mẹ.",
+      "answers": [
+        "Я ча́сто звоню́ роди́телям.",
+        "Я ча́сто звоню́ свои́м роди́телям.",
+        "Я ча́сто звоню́ мои́м роди́телям."
+      ],
+      "traps": [
+        {
+          "answer": "Я ча́сто звоню́ роди́тели.",
+          "explain": "звони́ть кому́ + cách 3 số nhiều: роди́телям."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Chúng tôi thay phiên nhau dọn bếp.",
+      "answers": ["Мы убира́ем ку́хню по о́череди.", "Мы по о́череди убира́ем ку́хню."],
+      "traps": [
+        {
+          "answer": "Мы убира́ем ку́хня по о́череди.",
+          "explain": "убира́ть что + cách 4: ку́хню."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Cuối tuần nào tôi cũng đi xem phim với bạn bè.",
+      "answers": [
+        "По выходны́м я хожу́ в кино́ с друзья́ми.",
+        "По выходны́м я с друзья́ми хожу́ в кино́.",
+        "Я хожу́ в кино́ с друзья́ми по выходны́м."
+      ],
+      "traps": [
+        {
+          "answer": "По выходны́м я хожу́ в кино́ с друзья́м.",
+          "explain": "с + cách 5 số nhiều: с друзья́ми."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "с + cách 5 số nhiều: -ами.",
+      "sentence": "Я люблю́ гуля́ть с подру́гам.",
+      "errorIndex": 4,
+      "corrections": ["подру́гами"],
+      "translation": "Tôi thích đi dạo với các bạn gái.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "о + cách 6 số nhiều: на́ших пра́вилах.",
+      "sentence": "Мы ча́сто говори́м о на́ши пра́вилах.",
+      "errorIndex": 4,
+      "corrections": ["на́ших"],
+      "translation": "Chúng tôi hay nói về nội quy của mình.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "помога́ть кому́ + cách 3: де́тям.",
+      "sentence": "Ве́чером я помога́ю де́тях.",
+      "errorIndex": 3,
+      "corrections": ["де́тям"],
+      "translation": "Buổi tối tôi giúp bọn trẻ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "По утра́м я стира́ю бельё.",
+      "alternatives": ["Я стира́ю бельё по утра́м."],
+      "translation": "Sáng nào tôi cũng giặt đồ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я хочу́ познако́миться с но́выми сосе́дями.",
+      "alternatives": ["С но́выми сосе́дями я хочу́ познако́миться."],
+      "translation": "Tôi muốn làm quen với những người hàng xóm mới.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В на́шем общежи́тии пять этаже́й. На ка́ждом этаже́ есть о́бщая ку́хня. По суббо́там студе́нты убира́ют ку́хню по о́череди. По́сле оди́ннадцати часо́в нельзя́ шуме́ть. Гостя́м мо́жно приходи́ть до десяти́ часо́в. Вахтёр всегда́ смо́трит про́пуск.",
+      "translation": "Ký túc xá của chúng tôi có năm tầng. Tầng nào cũng có bếp chung. Thứ Bảy nào sinh viên cũng thay phiên nhau dọn bếp. Sau mười một giờ không được làm ồn. Khách được đến chơi đến mười giờ. Người trực cửa luôn kiểm tra thẻ ra vào.",
+      "statements": [
+        {
+          "text": "Tầng nào cũng có bếp chung.",
+          "answer": "true",
+          "explain": "На ка́ждом этаже́ есть о́бщая ку́хня."
+        },
+        {
+          "text": "Sinh viên dọn bếp vào Chủ nhật.",
+          "answer": "false",
+          "explain": "по суббо́там = thứ Bảy nào cũng."
+        },
+        {
+          "text": "Sau 11 giờ được làm ồn.",
+          "answer": "false",
+          "explain": "нельзя́ шуме́ть = không được làm ồn."
+        },
+        {
+          "text": "Ký túc xá có phòng giặt.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về chỗ giặt đồ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Я тебе́ не меша́ю?",
+        "Нет, совсе́м нет. А что?",
+        "Мо́жно взять твой ча́йник?",
+        "Коне́чно, бери́!"
+      ],
+      "translation": [
+        "Mình có làm phiền bạn không?",
+        "Không hề. Sao thế?",
+        "Mình mượn cái ấm đun nước của bạn được không?",
+        "Tất nhiên rồi, cứ lấy đi!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+      "difficulty": 3,
+      "prompt": "Chúng tôi hay kể với bố mẹ về những người bạn mới.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мы ча́сто расска́зываем роди́телям о но́вых друзья́х.",
+          "correct": true,
+          "explain": "роди́телям (cách 3 số nhiều), о но́вых друзья́х (cách 6 số nhiều)."
+        },
+        {
+          "text": "Мы ча́сто расска́зываем роди́телей о но́вых друзья́х.",
+          "correct": false,
+          "explain": "расска́зывать кому́ + cách 3: роди́телям."
+        },
+        {
+          "text": "Мы ча́сто расска́зываем роди́телям о но́вые друзья́.",
+          "correct": false,
+          "explain": "о + cách 6 số nhiều: о но́вых друзья́х."
+        },
+        {
+          "text": "Мы ча́сто расска́зываем роди́телям о но́вых друзья́м.",
+          "correct": false,
+          "explain": "друзья́м là cách 3; о + cách 6: друзья́х."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+      "difficulty": 3,
+      "text": "Све́та живёт с [[0]] [[1]] и ча́сто пи́шет [[2]].",
+      "translation": "Sveta sống cạnh những cô hàng xóm yên tĩnh và hay viết thư cho bố mẹ.",
+      "gaps": [
+        {
+          "base": "ти́хий",
+          "form": "cách 5 số nhiều",
+          "answers": ["ти́хими"],
+          "traps": [
+            {
+              "answer": "ти́хыми",
+              "explain": "Sau х viết и: ти́хими."
+            }
+          ]
+        },
+        {
+          "base": "сосе́дка",
+          "form": "cách 5 số nhiều",
+          "answers": ["сосе́дками"],
+          "traps": [
+            {
+              "answer": "сосе́дкам",
+              "explain": "с + cách 5: сосе́дками."
+            }
+          ]
+        },
+        {
+          "base": "роди́тели",
+          "form": "cách 3",
+          "answers": ["роди́телям"],
+          "traps": [
+            {
+              "answer": "роди́телями",
+              "explain": "писа́ть кому́ + cách 3: роди́телям."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-07.p25",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-07.g.po-pl",
+      "difficulty": 2,
+      "text": "Мы ча́сто хо́дим по [[0]] и по [[1]].",
+      "translation": "Chúng tôi hay đi các cửa hàng và các bảo tàng.",
+      "gaps": [
+        {
+          "answers": ["магази́нам"],
+          "options": ["магази́нам", "магази́нах", "магази́ны"],
+          "traps": [
+            {
+              "answer": "магази́нах",
+              "explain": "магази́нах là cách 6; по + cách 3: магази́нам."
+            },
+            {
+              "answer": "магази́ны",
+              "explain": "магази́ны là cách 1."
+            }
+          ]
+        },
+        {
+          "answers": ["музе́ям"],
+          "options": ["музе́ям", "музе́ях", "музе́и"],
+          "traps": [
+            {
+              "answer": "музе́ях",
+              "explain": "музе́ях là cách 6; по + cách 3: музе́ям."
+            },
+            {
+              "answer": "музе́и",
+              "explain": "музе́и là cách 1."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: lời mời dự tiệc",
+    "intro": "Sveta gửi tin nhắn thoại vào nhóm chat của tầng.",
+    "audio": [
+      {
+        "ru": "Приве́т, сосе́дки! Э́то Све́та. В пя́тницу в семь часо́в у нас вечери́нка на о́бщей ку́хне. Мы познако́мимся с но́выми студе́нтками. Возьми́те, пожа́луйста, с собо́й ча́шки и таре́лки: на ку́хне ма́ло посу́ды. По́сле вечери́нки мы все вме́сте мо́ем посу́ду. И не забу́дьте: по́сле оди́ннадцати часо́в нельзя́ шуме́ть!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chào các bạn hàng xóm! Sveta đây. Thứ Sáu lúc bảy giờ chúng mình có tiệc ở bếp chung. Chúng mình sẽ làm quen với các bạn sinh viên mới. Các bạn nhớ mang theo cốc và đĩa nhé: trong bếp ít bát đĩa lắm. Tiệc xong tất cả cùng rửa bát. Và đừng quên: sau mười một giờ không được làm ồn!",
+    "exercises": [
+      {
+        "id": "a2-07.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Приве́т, сосе́дки! Э́то Све́та. В пя́тницу в семь часо́в у нас вечери́нка на о́бщей ку́хне. Мы познако́мимся с но́выми студе́нтками. Возьми́те, пожа́луйста, с собо́й ча́шки и таре́лки: на ку́хне ма́ло посу́ды. По́сле вечери́нки мы все вме́сте мо́ем посу́ду. И не забу́дьте: по́сле оди́ннадцати часо́в нельзя́ шуме́ть!",
+          "voice": "xenia"
+        },
+        "prompt": "Buổi tiệc ở đâu?",
+        "options": [
+          {
+            "text": "Ở bếp chung",
+            "correct": true,
+            "explain": "на о́бщей ку́хне."
+          },
+          {
+            "text": "Ở phòng của Sveta",
+            "correct": false,
+            "explain": "Không có ко́мната trong bài."
+          },
+          {
+            "text": "Ở quán cà phê",
+            "correct": false,
+            "explain": "Không có кафе́ trong bài."
+          },
+          {
+            "text": "Ở tầng một",
+            "correct": false,
+            "explain": "Bài nghe không nói tầng nào."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т, сосе́дки! Э́то Све́та. В пя́тницу в семь часо́в у нас вечери́нка на о́бщей ку́хне. Мы познако́мимся с но́выми студе́нтками. Возьми́те, пожа́луйста, с собо́й ча́шки и таре́лки: на ку́хне ма́ло посу́ды. По́сле вечери́нки мы все вме́сте мо́ем посу́ду. И не забу́дьте: по́сле оди́ннадцати часо́в нельзя́ шуме́ть!",
+          "voice": "xenia"
+        },
+        "prompt": "Sveta nhờ mọi người mang gì?",
+        "options": [
+          {
+            "text": "Cốc và đĩa",
+            "correct": true,
+            "explain": "ча́шки и таре́лки."
+          },
+          {
+            "text": "Ấm đun nước",
+            "correct": false,
+            "explain": "Không có ча́йник trong bài."
+          },
+          {
+            "text": "Đồ ăn",
+            "correct": false,
+            "explain": "Sveta chỉ nhờ mang cốc và đĩa."
+          },
+          {
+            "text": "Ghế",
+            "correct": false,
+            "explain": "Không có сту́лья trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "с + cách 5 số nhiều: но́выми студе́нтками.",
+        "audio": {
+          "ru": "Мы познако́мимся с но́выми студе́нтками."
+        },
+        "answers": ["Мы познако́мимся с но́выми студе́нтками."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: sinh hoạt ở ký túc xá",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý đuôi số nhiều và âm [j] sau ь.",
+    "lines": [
+      {
+        "ru": "Не говори́ так гро́мко, сосе́ди спят.",
+        "vi": "Đừng nói to thế, hàng xóm đang ngủ."
+      },
+      {
+        "ru": "Мы дежу́рим по о́череди.",
+        "vi": "Chúng mình thay phiên nhau trực."
+      },
+      {
+        "ru": "По вечера́м у нас тишина́.",
+        "vi": "Tối nào ở đây cũng yên tĩnh."
+      },
+      {
+        "ru": "Я люблю́ знако́миться с людьми́ из други́х стран.",
+        "vi": "Mình thích làm quen với mọi người từ các nước khác."
+      },
+      {
+        "ru": "Приходи́ в пя́тницу на вечери́нку!",
+        "vi": "Thứ Sáu đến dự tiệc nhé!"
+      }
+    ],
+    "tasks": [
+      "Kể về ký túc xá hoặc nhà bạn, 5–6 câu: có những phòng nào, ai làm việc gì, thói quen theo ngày (по утра́м, по суббо́там).",
+      "Đóng vai: bạn là hàng xóm mới, hỏi người kia về nội quy (bếp, giặt đồ, đổ rác, giờ yên tĩnh).",
+      "Đọc to друзья́, бра́тья, сту́лья, бельё; chú ý âm [j] sau ь."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: sinh hoạt trên tầng của bạn",
+    "exercises": [
+      {
+        "id": "a2-07.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu về nội quy và sinh hoạt ở tầng ký túc xá (hoặc căn hộ) của bạn: ai sống ở đó, mọi người làm việc nhà thế nào, thói quen theo ngày.",
+        "sample": "Я живу́ в общежи́тии на пя́том этаже́. На на́шем этаже́ живу́т студе́нтки из Кита́я, Росси́и и Вьетна́ма. Мы гото́вим на о́бщей ку́хне и мо́ем посу́ду по о́череди. По суббо́там мы убира́ем ку́хню и выно́сим му́сор. По вечера́м мы не шуми́м и не меша́ем сосе́дям. Мне нра́вится жить с мои́ми сосе́дками.",
+        "sampleTranslation": "Tôi sống ở ký túc xá, tầng năm. Tầng chúng tôi có các bạn nữ sinh viên từ Trung Quốc, Nga và Việt Nam. Chúng tôi nấu ăn ở bếp chung và thay phiên nhau rửa bát. Thứ Bảy nào chúng tôi cũng dọn bếp và đổ rác. Buổi tối chúng tôi không làm ồn và không làm phiền hàng xóm. Tôi thích sống cùng các bạn hàng xóm của mình.",
+        "criteria": [
+          "Ít nhất ba danh từ số nhiều ở cách 3, 5 hoặc 6 (сосе́дям, с подру́гами, в ко́мнатах).",
+          "Dùng по + cách 3 số nhiều chỉ thói quen (по утра́м, по суббо́там).",
+          "Có ít nhất một tính từ hoặc đại từ số nhiều đúng đuôi (с мои́ми сосе́дками).",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 35,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi hay giúp các bạn nữ người nước ngoài.",
+        "answers": ["Я ча́сто помога́ю иностра́нкам."],
+        "traps": [
+          {
+            "answer": "Я ча́сто помога́ю иностра́нок.",
+            "explain": "помога́ть кому́ + cách 3 số nhiều: иностра́нкам."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: sống trong ký túc xá Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ký túc xá (общежи́тие) của các trường đại học Nga thường có bếp chung trên mỗi tầng, phòng giặt và phòng tắm chung."
+      },
+      {
+        "kind": "p",
+        "text": "Ở cửa có người trực (вахтёр) kiểm tra thẻ ra vào (про́пуск). Khách thường phải để lại giấy tờ và chỉ được ở lại đến giờ quy định."
+      },
+      {
+        "kind": "p",
+        "text": "Sinh viên thường thay phiên nhau (по о́череди) dọn bếp và đổ rác. Buổi tối có giờ yên tĩnh, thường bắt đầu lúc 22 hoặc 23 giờ."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với ký túc xá ở Việt Nam",
+        "text": "Ở nhiều ký túc xá Việt Nam, sinh viên nấu ăn ngay trong phòng. Ở Nga nấu trong phòng thường không được phép, nên mọi người gặp nhau ở bếp chung. Đó cũng là nơi dễ làm quen nhất."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Đuôi", "Ví dụ"],
+      "rows": [
+        ["cách 3 số nhiều", "-ам / -ям; tính từ -ым / -им", "сосе́дкам, но́вым друзья́м"],
+        ["cách 5 số nhiều", "-ами / -ями; tính từ -ыми / -ими", "с подру́гами, с но́выми сосе́дями"],
+        ["cách 6 số nhiều", "-ах / -ях; tính từ -ых / -их", "в ко́мнатах, о на́ших пра́вилах"],
+        ["ngoại lệ", "лю́ди, де́ти", "с людьми́, с детьми́"],
+        ["по + cách 3 số nhiều", "thói quen, đi qua nhiều nơi", "по вечера́м, по магази́нам"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-07.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я звоню́ …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "роди́телям",
+            "correct": true,
+            "explain": "звони́ть кому́ + cách 3."
+          },
+          {
+            "text": "роди́телями",
+            "correct": false,
+            "explain": "Cách 5."
+          },
+          {
+            "text": "роди́телях",
+            "correct": false,
+            "explain": "Cách 6."
+          },
+          {
+            "text": "роди́тели",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы гуля́ем с …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "друзья́ми",
+            "correct": true,
+            "explain": "с + cách 5 số nhiều."
+          },
+          {
+            "text": "друзья́м",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "друзья́х",
+            "correct": false,
+            "explain": "Cách 6."
+          },
+          {
+            "text": "друзья́",
+            "correct": false,
+            "explain": "Cách 1."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Студе́нты живу́т в …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "общежи́тиях",
+            "correct": true,
+            "explain": "в + cách 6 số nhiều."
+          },
+          {
+            "text": "общежи́тиям",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "общежи́тиями",
+            "correct": false,
+            "explain": "Cách 5."
+          },
+          {
+            "text": "общежи́тия",
+            "correct": false,
+            "explain": "Cách 1 số nhiều."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t04",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Tối nào tôi cũng đọc sách: … я чита́ю.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "По вечера́м",
+            "correct": true,
+            "explain": "по + cách 3 số nhiều = tối nào cũng."
+          },
+          {
+            "text": "По ве́чер",
+            "correct": false,
+            "explain": "Cần cách 3 số nhiều: по вечера́м."
+          },
+          {
+            "text": "В вечера́х",
+            "correct": false,
+            "explain": "Tiếng Nga không nói в вечера́х."
+          },
+          {
+            "text": "С вечера́ми",
+            "correct": false,
+            "explain": "с + cách 5 nghĩa là «cùng với»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "мыть",
+            "right": "rửa"
+          },
+          {
+            "left": "стира́ть",
+            "right": "giặt"
+          },
+          {
+            "left": "убира́ть",
+            "right": "dọn dẹp"
+          },
+          {
+            "left": "пригласи́ть",
+            "right": "mời"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "По суббо́там мы убира́ем ку́хню."
+        },
+        "prompt": "Khi nào họ dọn bếp?",
+        "options": [
+          {
+            "text": "Thứ Bảy nào cũng dọn",
+            "correct": true,
+            "explain": "по суббо́там = thứ Bảy nào cũng."
+          },
+          {
+            "text": "Chỉ thứ Bảy này",
+            "correct": false,
+            "explain": "Thứ Bảy này là в э́ту суббо́ту."
+          },
+          {
+            "text": "Tối nào cũng dọn",
+            "correct": false,
+            "explain": "Tối nào cũng là по вечера́м."
+          },
+          {
+            "text": "Chủ nhật",
+            "correct": false,
+            "explain": "Chủ nhật là воскресе́нье."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi muốn làm quen với hàng xóm.",
+        "answers": [
+          "Я хочу́ познако́миться с сосе́дями.",
+          "Я хочу́ познако́миться с сосе́дом.",
+          "Я хочу́ познако́миться с сосе́дкой.",
+          "Я хочу́ познако́миться с сосе́дками."
+        ],
+        "traps": [
+          {
+            "answer": "Я хочу́ познако́миться сосе́дей.",
+            "explain": "познако́миться с + cách 5: с сосе́дями."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["друзья́", "вечери́нка", "тишина́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "в + cách 6 số nhiều: ко́мнатах.",
+        "sentence": "Мы живём в больши́х ко́мнатам.",
+        "errorIndex": 4,
+        "corrections": ["ко́мнатах"],
+        "translation": "Chúng tôi sống trong những căn phòng lớn.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-07.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "Я ча́сто ду́маю о [[0]].",
+        "translation": "Tôi hay nghĩ về bố mẹ.",
+        "gaps": [
+          {
+            "base": "роди́тели",
+            "form": "cách 6",
+            "answers": ["роди́телях"],
+            "traps": [
+              {
+                "answer": "роди́телям",
+                "explain": "о + cách 6: роди́телях."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

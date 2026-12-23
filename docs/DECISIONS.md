@@ -192,3 +192,28 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Bảng tra theo cấp.** Mỗi cấp một file `content/reference/<cấp>.json`; trang Bảng tra có nút chọn cấp khi có hơn
       một file. Bảng A2 chỉ ghi phần mới (tính từ, đại từ, nhóm danh từ đặc biệt), không chép lại bảng A1.
     - **Từ mượn «yoga»** thêm vào danh sách được phép của kiểm tra chữ tiếng Anh (tiếng Việt dùng nguyên dạng).
+41. **PR 3a-3 — đại từ và số nhiều A2, trò chơi «Chuỗi cách»** (2026-12-23).
+    - **Bảng 6 cách nằm trong mục từ** (trường `cases` của danh từ: `sg`, `pl`, mỗi bảng 6 dạng có trọng âm), không
+      tách thành file riêng. Lý do: trò chơi lấy luôn từ các Unit đã tải, thẻ tra từ và từ điển hiện được bảng mà không
+      tải thêm gì, và validate kiểm tra các dạng như mọi chữ tiếng Nga khác (trọng âm, ё, có trong từ điển). Có 91 danh từ
+      A0–A2 có bảng; danh từ chỉ có số nhiều (де́ти, лю́ди) chỉ có `pl`.
+    - **Kiểm tra bảng cách.** `build_lemmas.py` so từng dạng (đã bỏ trọng âm) với pymorphy3, xét mọi từ đồng âm của từ
+      gốc: OpenCorpora có hai «стул» (cái ghế: сту́лья; phân: стулы), lấy phân tích đầu tiên thì báo sai. Validate kiểm
+      thêm: cách 1 trùng dạng từ điển, khớp `forms.genSg / nomPl / genPl`, mỗi dạng tối đa một dấu trọng âm. Trọng âm
+      không kiểm được bằng pymorphy3 (OpenCorpora không có trọng âm); đã so với các chỗ cùng dạng xuất hiện trong nội
+      dung (chỉ khác ở hai từ đồng tự hợp lệ), phần còn lại chờ người duyệt (`reviewed: false`).
+    - **Danh từ chỉ có số nhiều** (роди́тели, выходны́е): pymorphy3 quy роди́телям về роди́тель, выходны́м về
+      выходно́й, không có trong từ điển. `build_lemmas.py` thêm một phân tích trỏ về mục số nhiều, nên mọi cách số nhiều
+      của các từ này tra được. Cùng lúc, so khớp từ gốc không phân biệt е / ё (OpenCorpora ghi «вахтер»).
+    - **Trò «Chuỗi cách».** Dễ: số ít, chọn 1 trong 3 dạng, lựa chọn sai lấy từ chính bảng của từ đó (không bịa dạng
+      không có thật). Vừa: số ít, gõ. Khó: số nhiều, gõ đủ 6 cách. Số ít không hỏi cách 1 (đó là dạng từ điển đang hiện).
+      Lời nhắc hiện câu hỏi của cách (кого́? чего́?), không dùng khung giới từ (к, с, о), để tránh phải dạy ко / со / об
+      trong trò chơi. Phản hồi ở cách 4 nhắc quy tắc động vật / bất động vật. Đồng hồ chỉ đếm lên, như các trò khác.
+    - **Từ đã chú giải trong truyện không bị cảnh báo cấp độ.** Truyện A1 «Пиро́г на день рожде́ния» chú giải «сама́»,
+      nay là từ mới của A2-05; validate không còn coi đó là từ vượt cấp.
+    - **Phát âm không trùng A1.** A2-05 ôn ж, ш (A1 đã dạy) và thêm ц, е, ё sau ba âm này; A2-06 dạy trọng âm cách 2 số
+      nhiều thay cho «trọng âm số nhiều» (A1-02 đã có); A2-07 dạy ь phân cách trong số nhiều -ья (друзья́, бра́тья)
+      thay cho «ь giữa từ» (A1-09, A1-22 đã có).
+    - **Lexicon A2** đổi mô tả: chứa từ của ngân hàng xếp lớp, tên riêng và từ phụ trong hội thoại, ví dụ; từ mới chính
+      thức nằm trong `unit.json`.
+    - **Trang Trò chơi** có 4 thẻ: lưới 2 cột từ 720 px, 4 cột từ 1 100 px, không để lẻ một thẻ.

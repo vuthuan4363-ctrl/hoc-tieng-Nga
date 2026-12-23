@@ -1,0 +1,1981 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-08",
+  "level": "a2",
+  "order": 8,
+  "titleRu": "Семе́йный пра́здник",
+  "titleVi": "Ngày lễ gia đình · Năm mới và Tết, cách 4 số nhiều",
+  "minutes": 55,
+  "art": "newyear",
+  "topics": ["ngày lễ", "gia đình", "phong tục"],
+  "goals": [
+    "Chúc mừng Năm mới và kể về ngày lễ của gia đình bạn.",
+    "Dùng cách 4 số nhiều: vật giống cách 1, người và con vật giống cách 2.",
+    "Tra nhanh đủ 6 cách số nhiều của danh từ và tính từ.",
+    "Nói câu cảm thán với ngữ điệu ИК-5: Кака́я краси́вая ёлка!",
+    "So sánh Tết ở Việt Nam với Năm mới ở Nga."
+  ],
+  "vocab": [
+    {
+      "id": "s-nastupayushchim",
+      "ru": "с наступа́ющим",
+      "ipa": "s nəstʊˈpajʊɕːɪm",
+      "vi": ["chúc mừng năm mới sắp đến"],
+      "pos": "phrase",
+      "note": "Nói trong những ngày trước Năm mới. Từ đêm giao thừa trở đi nói: С Но́вым го́дом!",
+      "examples": [
+        {
+          "ru": "С наступа́ющим! — И тебя́!",
+          "vi": "Chúc mừng năm mới sắp đến! — Bạn cũng vậy nhé!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prazdnovat",
+      "ru": "пра́здновать",
+      "ipa": "ˈpraznəvətʲ",
+      "vi": ["ăn mừng, mừng (ngày lễ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "пра́здную",
+        "pres2sg": "пра́зднуешь",
+        "pres3pl": "пра́зднуют"
+      },
+      "note": "-ова- đổi thành -у- khi chia: пра́здную. Chữ д không đọc: [ˈpraznəvətʲ], như trong пра́здник.",
+      "examples": [
+        {
+          "ru": "Как вы пра́зднуете Но́вый год?",
+          "vi": "Nhà bạn đón Năm mới thế nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otmechat",
+      "ru": "отмеча́ть",
+      "ipa": "ɐtmʲɪˈt͡ɕætʲ",
+      "vi": ["đón, tổ chức (ngày lễ)", "đánh dấu"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отмеча́ю",
+        "pres2sg": "отмеча́ешь",
+        "pres3pl": "отмеча́ют"
+      },
+      "examples": [
+        {
+          "ru": "Мы отмеча́ем день рожде́ния до́ма.",
+          "vi": "Chúng tôi tổ chức sinh nhật ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vstrechat",
+      "ru": "встреча́ть",
+      "ipa": "fstrʲɪˈt͡ɕætʲ",
+      "vi": ["đón (khách, năm mới)", "gặp"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "встреча́ю",
+        "pres2sg": "встреча́ешь",
+        "pres3pl": "встреча́ют"
+      },
+      "note": "встреча́ть Но́вый год = đón Năm mới. в trước с đọc [f].",
+      "examples": [
+        {
+          "ru": "Мы встреча́ем госте́й.",
+          "vi": "Chúng tôi đón khách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ukrashat",
+      "ru": "украша́ть",
+      "ipa": "ʊkrɐˈʂatʲ",
+      "vi": ["trang trí"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "украша́ю",
+        "pres2sg": "украша́ешь",
+        "pres3pl": "украша́ют"
+      },
+      "examples": [
+        {
+          "ru": "Де́ти украша́ют ёлку.",
+          "vi": "Bọn trẻ trang trí cây thông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sobiratsya",
+      "ru": "собира́ться",
+      "ipa": "səbʲɪˈrat͡sə",
+      "vi": ["tụ họp", "định (làm gì)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "собира́юсь",
+        "pres2sg": "собира́ешься",
+        "pres3pl": "собира́ются"
+      },
+      "examples": [
+        {
+          "ru": "На пра́здник вся семья́ собира́ется вме́сте.",
+          "vi": "Ngày lễ cả nhà quây quần bên nhau."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nakryvat",
+      "ru": "накрыва́ть",
+      "ipa": "nəkrɨˈvatʲ",
+      "vi": ["phủ, đậy"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "накрыва́ю",
+        "pres2sg": "накрыва́ешь",
+        "pres3pl": "накрыва́ют"
+      },
+      "note": "накрыва́ть на стол = bày bàn ăn.",
+      "examples": [
+        {
+          "ru": "Ма́ма накрыва́ет на стол.",
+          "vi": "Mẹ bày bàn ăn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zagadat",
+      "ru": "загада́ть",
+      "ipa": "zəɡɐˈdatʲ",
+      "vi": ["nghĩ ra (điều ước, câu đố)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "загада́ю",
+        "pres2sg": "загада́ешь",
+        "pres3pl": "загада́ют"
+      },
+      "note": "загада́ть жела́ние = ước một điều.",
+      "examples": [
+        {
+          "ru": "В по́лночь я загада́ю жела́ние.",
+          "vi": "Lúc nửa đêm tôi sẽ ước một điều."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhelanie",
+      "ru": "жела́ние",
+      "ipa": "ʐɨˈlanʲɪje",
+      "vi": ["điều ước", "mong muốn"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "жела́ния",
+        "nomPl": "жела́ния"
+      },
+      "examples": [
+        {
+          "ru": "Како́е у тебя́ жела́ние?",
+          "vi": "Bạn ước điều gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rodstvennik",
+      "ru": "ро́дственник",
+      "ipa": "ˈrot͡stvʲɪnʲɪk",
+      "vi": ["họ hàng, người thân"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "ро́дственника",
+        "nomPl": "ро́дственники"
+      },
+      "cases": {
+        "sg": [
+          "ро́дственник",
+          "ро́дственника",
+          "ро́дственнику",
+          "ро́дственника",
+          "ро́дственником",
+          "ро́дственнике"
+        ],
+        "pl": [
+          "ро́дственники",
+          "ро́дственников",
+          "ро́дственникам",
+          "ро́дственников",
+          "ро́дственниками",
+          "ро́дственниках"
+        ]
+      },
+      "note": "Nữ: ро́дственница. Đọc [ˈrot͡stvʲɪnʲɪk]: д trước с đọc [t].",
+      "examples": [
+        {
+          "ru": "У нас мно́го ро́дственников.",
+          "vi": "Nhà tôi có nhiều họ hàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dvoyurodnyj",
+      "ru": "двою́родный",
+      "ipa": "dvɐˈjurədnɨj",
+      "vi": ["(anh, chị, em) họ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "двою́родная",
+        "neut": "двою́родное",
+        "plural": "двою́родные"
+      },
+      "note": "двою́родный брат = anh (em) họ, двою́родная сестра́ = chị (em) họ.",
+      "examples": [
+        {
+          "ru": "Э́то моя́ двою́родная сестра́.",
+          "vi": "Đây là chị họ của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plemyannik",
+      "ru": "племя́нник",
+      "ipa": "plʲɪˈmʲanʲɪk",
+      "vi": ["cháu trai (con của anh, chị, em)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "племя́нника",
+        "nomPl": "племя́нники"
+      },
+      "note": "Nữ: племя́нница. Khác внук (cháu nội, ngoại).",
+      "examples": [
+        {
+          "ru": "Я люблю́ свои́х племя́нников.",
+          "vi": "Tôi yêu các cháu của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "novogodnij",
+      "ru": "нового́дний",
+      "ipa": "nəvɐˈɡodʲnʲɪj",
+      "vi": ["(thuộc) Năm mới"],
+      "pos": "adj",
+      "forms": {
+        "fem": "нового́дняя",
+        "neut": "нового́днее",
+        "plural": "нового́дние"
+      },
+      "note": "Tính từ gốc mềm: нового́дний, нового́дняя, нового́дние.",
+      "examples": [
+        {
+          "ru": "Нового́дний стол о́чень большо́й.",
+          "vi": "Bàn tiệc Năm mới rất lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rozhdestvo",
+      "ru": "Рождество́",
+      "ipa": "rəʐdʲɪstˈvo",
+      "vi": ["lễ Giáng sinh"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "Рождества́"
+      },
+      "note": "Ở Nga, lễ Giáng sinh Chính thống giáo là ngày 7 tháng 1.",
+      "examples": [
+        {
+          "ru": "Рождество́ в Росси́и седьмо́го января́.",
+          "vi": "Ở Nga, lễ Giáng sinh là ngày 7 tháng 1."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mandarin",
+      "ru": "мандари́н",
+      "ipa": "məndɐˈrʲin",
+      "vi": ["quả quýt"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "мандари́на",
+        "nomPl": "мандари́ны"
+      },
+      "cases": {
+        "sg": ["мандари́н", "мандари́на", "мандари́ну", "мандари́н", "мандари́ном", "мандари́не"],
+        "pl": ["мандари́ны", "мандари́нов", "мандари́нам", "мандари́ны", "мандари́нами", "мандари́нах"]
+      },
+      "examples": [
+        {
+          "ru": "На столе́ лежа́т мандари́ны.",
+          "vi": "Trên bàn có quýt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "salyut",
+      "ru": "салю́т",
+      "ipa": "sɐˈlʲut",
+      "vi": ["pháo hoa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "салю́та",
+        "nomPl": "салю́ты"
+      },
+      "examples": [
+        {
+          "ru": "В по́лночь мы смотре́ли салю́т.",
+          "vi": "Lúc nửa đêm chúng tôi xem pháo hoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polnoch",
+      "ru": "по́лночь",
+      "ipa": "ˈpolnət͡ɕ",
+      "vi": ["nửa đêm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "по́лночи"
+      },
+      "note": "в по́лночь = lúc nửa đêm.",
+      "examples": [
+        {
+          "ru": "Пра́здник начина́ется в по́лночь.",
+          "vi": "Lễ bắt đầu lúc nửa đêm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "traditsiya",
+      "ru": "тради́ция",
+      "ipa": "trɐˈdʲit͡sɨjə",
+      "vi": ["truyền thống, phong tục"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "тради́ции",
+        "nomPl": "тради́ции"
+      },
+      "cases": {
+        "sg": ["тради́ция", "тради́ции", "тради́ции", "тради́цию", "тради́цией", "тради́ции"],
+        "pl": ["тради́ции", "тради́ций", "тради́циям", "тради́ции", "тради́циями", "тради́циях"]
+      },
+      "examples": [
+        {
+          "ru": "Э́то на́ша семе́йная тради́ция.",
+          "vi": "Đây là truyền thống của gia đình chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "moroz",
+      "ru": "моро́з",
+      "ipa": "mɐˈros",
+      "vi": ["giá rét"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "моро́за",
+        "nomPl": "моро́зы"
+      },
+      "note": "Дед Моро́з = Ông già Băng giá, người tặng quà Năm mới cho trẻ em Nga.",
+      "examples": [
+        {
+          "ru": "Сего́дня на у́лице моро́з.",
+          "vi": "Hôm nay ngoài trời giá rét."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "konvert",
+      "ru": "конве́рт",
+      "ipa": "kɐnˈvʲert",
+      "vi": ["phong bì"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "конве́рта",
+        "nomPl": "конве́рты"
+      },
+      "examples": [
+        {
+          "ru": "Я дарю́ де́ньги в кра́сном конве́рте.",
+          "vi": "Tôi tặng tiền trong phong bì đỏ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vetka",
+      "ru": "ве́тка",
+      "ipa": "ˈvʲetkə",
+      "vi": ["cành cây"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ве́тки",
+        "nomPl": "ве́тки"
+      },
+      "note": "Cách 2 số nhiều: ве́ток (chèn о).",
+      "examples": [
+        {
+          "ru": "На столе́ ва́за с ве́тками.",
+          "vi": "Trên bàn có bình cắm cành cây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pirozhok",
+      "ru": "пирожо́к",
+      "ipa": "pʲɪrɐˈʐok",
+      "vi": ["bánh nướng nhỏ có nhân"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пирожка́",
+        "nomPl": "пирожки́"
+      },
+      "cases": {
+        "sg": ["пирожо́к", "пирожка́", "пирожку́", "пирожо́к", "пирожко́м", "пирожке́"],
+        "pl": ["пирожки́", "пирожко́в", "пирожка́м", "пирожки́", "пирожка́ми", "пирожка́х"]
+      },
+      "note": "Mất о khi biến đổi: пирожо́к, пирожка́, пирожки́. Bánh lớn là пиро́г.",
+      "examples": [
+        {
+          "ru": "Ба́бушка печёт пирожки́.",
+          "vi": "Bà nướng bánh nhân."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kalendar",
+      "ru": "календа́рь",
+      "ipa": "kəlʲɪnˈdarʲ",
+      "vi": ["lịch"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "календаря́",
+        "nomPl": "календари́"
+      },
+      "note": "Trọng âm chuyển xuống đuôi: календаря́, календари́. по лу́нному календарю́ = theo âm lịch.",
+      "examples": [
+        {
+          "ru": "Я смотрю́ на календа́рь.",
+          "vi": "Tôi nhìn lịch."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Đêm giao thừa ở nhà Masha",
+    "situation": "Ngày 31 tháng 12. Masha mời Lan về nhà đón Năm mới cùng gia đình. Mẹ Masha là cô Nina Petrovna.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "nữ sinh viên Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "nina",
+        "name": "Ни́на Петро́вна",
+        "role": "mẹ của Masha",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Лан, приве́т! С наступа́ющим! Проходи́, пожа́луйста.",
+        "vi": "Chào Lan! Chúc mừng năm mới sắp đến! Vào nhà đi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! И тебя́ с наступа́ющим! Ой, кака́я краси́вая ёлка!",
+        "vi": "Cảm ơn bạn! Chúc bạn năm mới vui vẻ! Ôi, cây thông đẹp quá!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Мы украша́ли её всей семьёй. Познако́мься, э́то моя́ ма́ма, Ни́на Петро́вна.",
+        "vi": "Cả nhà mình cùng trang trí đấy. Đây là mẹ mình, cô Nina Petrovna."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Здра́вствуйте, Ни́на Петро́вна! Спаси́бо, что пригласи́ли меня́.",
+        "vi": "Cháu chào cô Nina Petrovna! Cảm ơn cô đã mời cháu."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Здра́вствуй, Лан! Мы о́чень ра́ды. Сего́дня мы ждём госте́й: ро́дственников и друзе́й.",
+        "vi": "Chào cháu! Cả nhà rất vui. Hôm nay nhà cô đón khách: họ hàng và bạn bè."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ты уви́дишь всех мои́х ро́дственников! Придёт ба́бушка, тётя и мои́ двою́родные сёстры.",
+        "vi": "Bạn sẽ gặp hết họ hàng nhà mình! Bà, dì và các chị em họ của mình sẽ đến."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Как здо́рово! А ма́ленькие де́ти бу́дут?",
+        "vi": "Hay quá! Thế có trẻ con không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Да, сестра́ придёт со свои́ми детьми́. Я о́чень люблю́ свои́х племя́нников.",
+        "vi": "Có, chị mình sẽ dẫn các con đến. Mình rất quý mấy đứa cháu."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Лан, а как во Вьетна́ме пра́зднуют Но́вый год?",
+        "vi": "Lan này, ở Việt Nam người ta đón năm mới thế nào?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "У нас гла́вный пра́здник — вьетна́мский Но́вый год. Мы отмеча́ем его́ по лу́нному календарю́, в январе́ и́ли в феврале́.",
+        "vi": "Ở chỗ cháu, ngày lễ lớn nhất là Tết. Chúng cháu đón Tết theo âm lịch, vào tháng Một hoặc tháng Hai."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Вся семья́ собира́ется вме́сте. Мы украша́ем дом ве́тками с цвета́ми, а де́тям да́рим де́ньги в кра́сных конве́ртах.",
+        "vi": "Cả nhà sum họp. Chúng cháu trang trí nhà bằng những cành hoa, còn trẻ con thì được lì xì trong phong bao đỏ."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Каки́е хоро́шие тради́ции! А у нас на нового́днем столе́ всегда́ сала́т, пирожки́ и мандари́ны.",
+        "vi": "Phong tục hay quá! Còn ở đây, bàn tiệc Năm mới lúc nào cũng có salad, bánh nhân và quýt."
+      },
+      {
+        "speaker": "masha",
+        "ru": "В по́лночь ка́ждый загада́ет жела́ние, а пото́м мы пойдём на у́лицу смотре́ть салю́т!",
+        "vi": "Đúng nửa đêm ai cũng ước một điều, rồi cả nhà ra đường xem pháo hoa!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Как интере́сно! Э́то мой пе́рвый Но́вый год в Росси́и.",
+        "vi": "Thú vị quá! Đây là lần đầu mình đón Năm mới ở Nga."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Cách 4 số nhiều: động vật và bất động vật",
+      "id": "a2-08.g.acc-pl",
+      "summary": "Ở cách 4 số nhiều, danh từ chỉ vật giữ nguyên dạng cách 1. Danh từ chỉ người và con vật lấy dạng cách 2, ở cả ba giống.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cách 4 số nhiều",
+          "head": ["", "Bất động vật (= cách 1)", "Động vật (= cách 2)"],
+          "rows": [
+            ["danh từ giống đực", "пода́рки, мандари́ны", "бра́тьев, госте́й, ро́дственников"],
+            ["danh từ giống cái", "ёлки, ве́тки", "сестёр, подру́г, студе́нток"],
+            ["tính từ", "но́вые, краси́вые", "но́вых, краси́вых"],
+            ["đại từ", "мои́, на́ши, свои́, все", "мои́х, на́ших, свои́х, всех"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "So với số ít",
+          "text": "Ở số ít chỉ danh từ giống đực chỉ người, con vật mới mượn dạng cách 2 (ви́жу бра́та), còn giống cái thì không (ви́жу сестру́). Ở số nhiều thì cả ba giống: ви́жу бра́тьев, ви́жу сестёр."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ngoại lệ hay gặp",
+          "text": "лю́ди → люде́й, де́ти → дете́й, друзья́ → друзе́й, сыно́вья → сынове́й. Đây cũng là dạng cách 2 số nhiều của các từ này."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Мы ждём госте́й.",
+              "vi": "Chúng tôi đang chờ khách."
+            },
+            {
+              "ru": "Я люблю́ свои́х племя́нников.",
+              "vi": "Tôi yêu các cháu của mình."
+            },
+            {
+              "ru": "Ма́ша купи́ла но́вые игру́шки.",
+              "vi": "Masha đã mua đồ chơi mới."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt không đổi «khách» dù là chủ ngữ hay tân ngữ: «Khách đến», «Tôi chờ khách». Tiếng Nga đổi: го́сти пришли́, но я жду госте́й.",
+        "Mẹo: trước khi chọn đuôi cách 4 số nhiều, hỏi «đây là người, con vật hay đồ vật?». Người, con vật thì lấy dạng cách 2."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Bảng tổng hợp 6 cách số nhiều",
+      "id": "a2-08.g.six-cases-pl",
+      "summary": "Gộp lại những gì bạn đã học ở A2-06, A2-07 và Unit này: một bảng đuôi số nhiều cho danh từ và tính từ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "6 cách số nhiều",
+          "head": ["Cách", "Câu hỏi", "Người", "Vật", "Tính từ"],
+          "rows": [
+            ["1", "кто? что?", "студе́нты", "ко́мнаты", "но́вые"],
+            ["2", "кого́? чего́?", "студе́нтов", "ко́мнат", "но́вых"],
+            ["3", "кому́? чему́?", "студе́нтам", "ко́мнатам", "но́вым"],
+            ["4", "кого́? что?", "студе́нтов", "ко́мнаты", "но́вых / но́вые"],
+            ["5", "кем? чем?", "студе́нтами", "ко́мнатами", "но́выми"],
+            ["6", "о ком? о чём?", "о студе́нтах", "о ко́мнатах", "о но́вых"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Ba từ cần thuộc lòng",
+          "head": ["Cách", "лю́ди", "де́ти", "друзья́"],
+          "rows": [
+            ["2, 4", "люде́й", "дете́й", "друзе́й"],
+            ["3", "лю́дям", "де́тям", "друзья́м"],
+            ["5", "людьми́", "детьми́", "друзья́ми"],
+            ["6", "о лю́дях", "о де́тях", "о друзья́х"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Mẹo nhớ",
+          "text": "Cách 3, 5, 6 có cùng một bộ đuôi cho mọi giống: -ам, -ами, -ах. Khó nhất là cách 2 (A2-06), và cách 4 chỉ cần biết danh từ là người hay vật."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng giới từ và trật tự từ: «với các bạn», «về các bạn», «cho các bạn». Tiếng Nga vẫn có giới từ, nhưng đuôi từ cũng đổi theo: с друзья́ми, о друзья́х, друзья́м."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu ИК-5 trong câu cảm thán",
+    "id": "a2-08.pr.ik5",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu cảm thán có кака́я, како́й, каки́е, как, ско́лько dùng ИК-5. Giọng lên cao ở âm nhấn của từ cảm thán, giữ cao, rồi hạ xuống sau âm nhấn của từ cuối câu."
+      },
+      {
+        "kind": "table",
+        "caption": "Cùng chữ, khác ngữ điệu",
+        "head": ["Câu", "Ngữ điệu", "Nghĩa"],
+        "rows": [
+          ["Кака́я ёлка?", "ИК-2: câu hỏi có từ để hỏi", "Cây thông nào?"],
+          ["Кака́я ёлка!", "ИК-5: cảm thán", "Cây thông đẹp quá!"],
+          ["Как краси́во!", "ИК-5", "Đẹp quá!"],
+          ["Ско́лько госте́й!", "ИК-5", "Đông khách quá!"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt cảm thán bằng từ: «quá», «thật», «ghê». Tiếng Nga dùng кака́я, как cùng với ngữ điệu ИК-5. Đọc giọng đều thì câu nghe như câu hỏi hoặc như lời nhận xét lạnh nhạt."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Кака́я краси́вая ёлка!",
+        "vi": "Cây thông đẹp quá!"
+      },
+      {
+        "ru": "Как здо́рово!",
+        "vi": "Hay quá!"
+      },
+      {
+        "ru": "Ско́лько госте́й!",
+        "vi": "Đông khách quá!"
+      },
+      {
+        "ru": "Каки́е хоро́шие тради́ции!",
+        "vi": "Phong tục hay quá!"
+      }
+    ],
+    "exercises": ["a2-08.p10", "a2-08.p11", "a2-08.p12"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-08.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "мандари́н",
+          "right": "quả quýt"
+        },
+        {
+          "left": "салю́т",
+          "right": "pháo hoa"
+        },
+        {
+          "left": "конве́рт",
+          "right": "phong bì"
+        },
+        {
+          "left": "ве́тка",
+          "right": "cành cây"
+        },
+        {
+          "left": "пирожо́к",
+          "right": "bánh nướng có nhân"
+        },
+        {
+          "left": "по́лночь",
+          "right": "nửa đêm"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "пра́здновать",
+          "right": "ăn mừng"
+        },
+        {
+          "left": "украша́ть",
+          "right": "trang trí"
+        },
+        {
+          "left": "собира́ться",
+          "right": "tụ họp"
+        },
+        {
+          "left": "накрыва́ть на стол",
+          "right": "bày bàn ăn"
+        },
+        {
+          "left": "загада́ть жела́ние",
+          "right": "ước một điều"
+        },
+        {
+          "left": "встреча́ть",
+          "right": "đón"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p03",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.acc-pl",
+      "difficulty": 1,
+      "prompt": "Сего́дня мы ждём …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "госте́й",
+          "correct": true,
+          "explain": "го́сти là người: cách 4 số nhiều = cách 2, госте́й."
+        },
+        {
+          "text": "го́сти",
+          "correct": false,
+          "explain": "го́сти là cách 1. Với người, cách 4 số nhiều lấy dạng cách 2."
+        },
+        {
+          "text": "гостя́м",
+          "correct": false,
+          "explain": "гостя́м là cách 3."
+        },
+        {
+          "text": "гостя́х",
+          "correct": false,
+          "explain": "гостя́х là cách 6 (в гостя́х)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p04",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.acc-pl",
+      "difficulty": 1,
+      "prompt": "Я покупа́ю …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "пода́рки",
+          "correct": true,
+          "explain": "Quà là đồ vật: cách 4 số nhiều giống cách 1, пода́рки."
+        },
+        {
+          "text": "пода́рков",
+          "correct": false,
+          "explain": "Chỉ danh từ chỉ người, con vật mới lấy dạng cách 2. пода́рков dùng sau мно́го."
+        },
+        {
+          "text": "пода́ркам",
+          "correct": false,
+          "explain": "пода́ркам là cách 3."
+        },
+        {
+          "text": "пода́рках",
+          "correct": false,
+          "explain": "пода́рках là cách 6."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p05",
+      "type": "mcq",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.acc-pl",
+      "difficulty": 2,
+      "prompt": "Ма́ша лю́бит свои́х …",
+      "multiple": false,
+      "options": [
+        {
+          "text": "племя́нников",
+          "correct": true,
+          "explain": "Người: cách 4 số nhiều = cách 2, племя́нников."
+        },
+        {
+          "text": "племя́нники",
+          "correct": false,
+          "explain": "племя́нники là cách 1. свои́х báo hiệu danh từ cũng ở dạng cách 2."
+        },
+        {
+          "text": "племя́нникам",
+          "correct": false,
+          "explain": "племя́нникам là cách 3."
+        },
+        {
+          "text": "племя́нниками",
+          "correct": false,
+          "explain": "племя́нниками là cách 5."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.acc-pl",
+      "difficulty": 2,
+      "text": "Я пригласи́ла [[0]] [[1]].",
+      "translation": "Tôi đã mời những người hàng xóm của tôi.",
+      "gaps": [
+        {
+          "base": "мой",
+          "form": "cách 4 số nhiều",
+          "answers": ["мои́х"],
+          "traps": [
+            {
+              "answer": "мои́",
+              "explain": "мои́ là cách 1; hàng xóm là người nên cần мои́х."
+            }
+          ]
+        },
+        {
+          "base": "сосе́д",
+          "form": "cách 4 số nhiều",
+          "answers": ["сосе́дей"],
+          "traps": [
+            {
+              "answer": "сосе́ди",
+              "explain": "сосе́ди là cách 1; với người dùng dạng cách 2: сосе́дей."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.acc-pl",
+      "difficulty": 2,
+      "text": "На пра́здник мы ждём [[0]] и [[1]].",
+      "translation": "Ngày lễ chúng tôi chờ họ hàng và bạn bè.",
+      "gaps": [
+        {
+          "base": "ро́дственник",
+          "form": "cách 4 số nhiều",
+          "answers": ["ро́дственников"],
+          "traps": [
+            {
+              "answer": "ро́дственники",
+              "explain": "Người: cách 4 số nhiều = cách 2."
+            }
+          ]
+        },
+        {
+          "base": "друг",
+          "form": "cách 4 số nhiều",
+          "answers": ["друзе́й"],
+          "traps": [
+            {
+              "answer": "друзья́",
+              "explain": "друзья́ là cách 1; cách 4 là друзе́й."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.acc-pl",
+      "difficulty": 2,
+      "text": "В по́лночь мы поздравля́ем [[0]] [[1]].",
+      "translation": "Lúc nửa đêm chúng tôi chúc mừng tất cả hàng xóm.",
+      "gaps": [
+        {
+          "answers": ["всех"],
+          "options": ["всех", "все", "всем"],
+          "traps": [
+            {
+              "answer": "все",
+              "explain": "все là cách 1; hàng xóm là người nên dùng всех."
+            },
+            {
+              "answer": "всем",
+              "explain": "всем là cách 3; поздравля́ть кого́ cần cách 4."
+            }
+          ]
+        },
+        {
+          "answers": ["сосе́дей"],
+          "options": ["сосе́дей", "сосе́ди", "сосе́дям"],
+          "traps": [
+            {
+              "answer": "сосе́ди",
+              "explain": "сосе́ди là cách 1."
+            },
+            {
+              "answer": "сосе́дям",
+              "explain": "сосе́дям là cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p09",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.six-cases-pl",
+      "difficulty": 2,
+      "prompt": "Tôi kể cho các bạn nghe về những phong tục Việt Nam.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я расска́зываю друзья́м о вьетна́мских тради́циях.",
+          "correct": true,
+          "explain": "расска́зывать кому́ (cách 3): друзья́м; о + cách 6: о вьетна́мских тради́циях."
+        },
+        {
+          "text": "Я расска́зываю друзе́й о вьетна́мских тради́циях.",
+          "correct": false,
+          "explain": "расска́зывать кому́ + cách 3: друзья́м."
+        },
+        {
+          "text": "Я расска́зываю друзья́м о вьетна́мские тради́ции.",
+          "correct": false,
+          "explain": "о + cách 6 số nhiều: о вьетна́мских тради́циях."
+        },
+        {
+          "text": "Я расска́зываю друзья́ми о вьетна́мских тради́циях.",
+          "correct": false,
+          "explain": "друзья́ми là cách 5."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p10",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "prompt": "Bạn muốn khen cây thông. Câu nào đúng?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Кака́я ёлка! (ИК-5)",
+          "correct": true,
+          "explain": "ИК-5 cho câu cảm thán: giọng lên ở кака́я, giữ cao, hạ ở ёлка."
+        },
+        {
+          "text": "Кака́я ёлка? (ИК-2)",
+          "correct": false,
+          "explain": "ИК-2 với кака́я là câu hỏi «Cây thông nào?»."
+        },
+        {
+          "text": "Ёлка. (ИК-1)",
+          "correct": false,
+          "explain": "ИК-1 chỉ là câu kể bình thường."
+        },
+        {
+          "text": "Ёлка? (ИК-3)",
+          "correct": false,
+          "explain": "ИК-3 là câu hỏi có / không: «Cây thông à?»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p11",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Как здо́рово!"
+      },
+      "prompt": "Người nói muốn diễn đạt điều gì?",
+      "options": [
+        {
+          "text": "Vui mừng, khen ngợi",
+          "correct": true,
+          "explain": "Как здо́рово! với ИК-5 = Hay quá!"
+        },
+        {
+          "text": "Hỏi «thế nào?»",
+          "correct": false,
+          "explain": "Câu hỏi как sẽ có ИК-2 và một động từ: Как дела́?"
+        },
+        {
+          "text": "Không đồng ý",
+          "correct": false,
+          "explain": "здо́рово mang nghĩa tích cực."
+        },
+        {
+          "text": "Chào hỏi",
+          "correct": false,
+          "explain": "Đây không phải lời chào."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p12",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "по́лночь nhấn âm đầu; Рождество́ nhấn âm cuối.",
+      "words": ["пра́здновать", "тради́ция", "по́лночь", "мандари́н", "двою́родный", "Рождество́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Chúng tôi đón khách.",
+      "answers": ["Мы встреча́ем госте́й."],
+      "traps": [
+        {
+          "answer": "Мы встреча́ем го́сти.",
+          "explain": "Khách là người: cách 4 số nhiều = cách 2, госте́й."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi yêu các chị em của mình.",
+      "answers": ["Я люблю́ свои́х сестёр.", "Я люблю́ мои́х сестёр."],
+      "traps": [
+        {
+          "answer": "Я люблю́ свои́ сёстры.",
+          "explain": "сёстры là cách 1; cách 4 số nhiều chỉ người: свои́х сестёр."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Cả nhà quây quần và bày bàn ăn.",
+      "answers": [
+        "Вся семья́ собира́ется и накрыва́ет на стол.",
+        "Вся семья́ собира́ется вме́сте и накрыва́ет на стол."
+      ],
+      "traps": [
+        {
+          "answer": "Вся семья́ собира́ются и накрыва́ют на стол.",
+          "explain": "семья́ là danh từ số ít: собира́ется, накрыва́ет."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Tính từ đi với danh từ chỉ người ở cách 4 số nhiều: но́вых студе́нтов.",
+      "sentence": "Мы пригласи́ли но́вые студе́нтов.",
+      "errorIndex": 2,
+      "corrections": ["но́вых"],
+      "translation": "Chúng tôi đã mời các sinh viên mới.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p17",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "ждать кого́: người ở cách 4 số nhiều = cách 2, госте́й.",
+      "sentence": "На пра́здник мы ждём го́сти.",
+      "errorIndex": 4,
+      "corrections": ["госте́й"],
+      "translation": "Ngày lễ chúng tôi chờ khách.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p18",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Đại từ cũng lấy dạng cách 2: свои́х племя́нников.",
+      "sentence": "Я люблю́ свои́ племя́нников.",
+      "errorIndex": 2,
+      "corrections": ["свои́х"],
+      "translation": "Tôi yêu các cháu của mình.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p19",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "sentence": "В по́лночь ка́ждый загада́ет жела́ние.",
+      "alternatives": ["Ка́ждый загада́ет жела́ние в по́лночь."],
+      "translation": "Đúng nửa đêm ai cũng sẽ ước một điều.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p20",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Мы украша́ем ёлку всей семьёй.",
+      "alternatives": ["Всей семьёй мы украша́ем ёлку."],
+      "translation": "Cả nhà chúng tôi cùng trang trí cây thông.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В Росси́и гла́вный пра́здник — Но́вый год. Его́ встреча́ют но́чью, в по́лночь все поздравля́ют друг дру́га. Де́ти ждут Де́да Моро́за и Снегу́рочку. На столе́ всегда́ сала́т и мандари́ны. Рождество́ в Росси́и пра́зднуют седьмо́го января́.",
+      "translation": "Ở Nga, ngày lễ lớn nhất là Năm mới. Người ta đón Năm mới vào ban đêm, đúng nửa đêm mọi người chúc mừng nhau. Trẻ em chờ Ông già Băng giá và Snegurochka. Trên bàn luôn có salad và quýt. Ở Nga, lễ Giáng sinh là ngày 7 tháng 1.",
+      "statements": [
+        {
+          "text": "Năm mới là ngày lễ lớn nhất ở Nga.",
+          "answer": "true",
+          "explain": "гла́вный пра́здник — Но́вый год."
+        },
+        {
+          "text": "Mọi người chúc mừng nhau vào buổi sáng.",
+          "answer": "false",
+          "explain": "в по́лночь = lúc nửa đêm."
+        },
+        {
+          "text": "Ở Nga, lễ Giáng sinh là ngày 25 tháng 12.",
+          "answer": "false",
+          "explain": "седьмо́го января́ = ngày 7 tháng 1."
+        },
+        {
+          "text": "Người lớn tặng quà cho nhau.",
+          "answer": "ni",
+          "explain": "Văn bản không nói về quà của người lớn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "С наступа́ющим!",
+        "Спаси́бо, и тебя́! Где ты встреча́ешь Но́вый год?",
+        "До́ма, с роди́телями. А ты?",
+        "У дру́га, а пото́м пойдём смотре́ть салю́т."
+      ],
+      "translation": [
+        "Chúc mừng năm mới sắp đến!",
+        "Cảm ơn, bạn cũng vậy nhé! Bạn đón Năm mới ở đâu?",
+        "Ở nhà, với bố mẹ. Còn bạn?",
+        "Ở nhà một người bạn, rồi bọn mình đi xem pháo hoa."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.six-cases-pl",
+      "difficulty": 3,
+      "prompt": "Chúng tôi chờ các bạn gái và tặng quà cho họ.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мы ждём подру́г и да́рим им пода́рки.",
+          "correct": true,
+          "explain": "ждать кого́: подру́г (cách 4 = cách 2); да́рить кому́: им; что: пода́рки (vật, = cách 1)."
+        },
+        {
+          "text": "Мы ждём подру́ги и да́рим им пода́рки.",
+          "correct": false,
+          "explain": "Với người, cách 4 số nhiều = cách 2: подру́г."
+        },
+        {
+          "text": "Мы ждём подру́г и да́рим их пода́рки.",
+          "correct": false,
+          "explain": "да́рить кому́ + cách 3: им, không phải их."
+        },
+        {
+          "text": "Мы ждём подру́г и да́рим им пода́рков.",
+          "correct": false,
+          "explain": "Quà là vật: cách 4 = cách 1, пода́рки."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p24",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.six-cases-pl",
+      "difficulty": 3,
+      "text": "Ба́бушка печёт пирожки́ для [[0]] и ждёт [[1]] [[2]].",
+      "translation": "Bà nướng bánh cho các cháu và chờ các con trai của mình.",
+      "gaps": [
+        {
+          "base": "вну́ки",
+          "form": "cách 2",
+          "answers": ["вну́ков"],
+          "traps": [
+            {
+              "answer": "вну́ки",
+              "explain": "для + cách 2: вну́ков."
+            }
+          ]
+        },
+        {
+          "base": "свой",
+          "form": "cách 4 số nhiều",
+          "answers": ["свои́х"],
+          "traps": [
+            {
+              "answer": "свои́",
+              "explain": "Đi với danh từ chỉ người: свои́х."
+            }
+          ]
+        },
+        {
+          "base": "сыно́вья",
+          "form": "cách 4",
+          "answers": ["сынове́й"],
+          "traps": [
+            {
+              "answer": "сыно́вья",
+              "explain": "Người: cách 4 số nhiều = cách 2, сынове́й."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-08.p25",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-08.g.six-cases-pl",
+      "difficulty": 2,
+      "text": "Я покупа́ю [[0]] для [[1]].",
+      "translation": "Tôi mua quýt cho bọn trẻ.",
+      "gaps": [
+        {
+          "answers": ["мандари́ны"],
+          "options": ["мандари́ны", "мандари́нов", "мандари́нам"],
+          "traps": [
+            {
+              "answer": "мандари́нов",
+              "explain": "Quýt là vật: cách 4 = cách 1, мандари́ны."
+            },
+            {
+              "answer": "мандари́нам",
+              "explain": "мандари́нам là cách 3."
+            }
+          ]
+        },
+        {
+          "answers": ["дете́й"],
+          "options": ["дете́й", "де́ти", "де́тям"],
+          "traps": [
+            {
+              "answer": "де́ти",
+              "explain": "для + cách 2: дете́й."
+            },
+            {
+              "answer": "де́тям",
+              "explain": "де́тям là cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Lan kể về Năm mới",
+    "intro": "Lan gửi tin nhắn thoại cho mẹ ở Việt Nam.",
+    "audio": [
+      {
+        "ru": "Ма́ма, приве́т! Я встреча́ла Но́вый год у Ма́ши. У них о́чень больша́я семья́, я познако́милась со все́ми ро́дственниками. Мы е́ли сала́т и пирожки́, а в по́лночь загада́ли жела́ния. Пото́м мы смотре́ли салю́т на у́лице. Бы́ло о́чень хо́лодно, но ве́село! Я купи́ла пода́рки для вас и для мои́х племя́нников.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Mẹ ơi, con chào mẹ! Con đón Năm mới ở nhà Masha. Nhà bạn ấy đông người lắm, con đã làm quen với tất cả họ hàng. Mọi người ăn salad và bánh nhân, đúng nửa đêm thì ai cũng ước. Sau đó cả nhà ra đường xem pháo hoa. Trời rất lạnh nhưng vui lắm! Con đã mua quà cho cả nhà và cho các cháu.",
+    "exercises": [
+      {
+        "id": "a2-08.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Ма́ма, приве́т! Я встреча́ла Но́вый год у Ма́ши. У них о́чень больша́я семья́, я познако́милась со все́ми ро́дственниками. Мы е́ли сала́т и пирожки́, а в по́лночь загада́ли жела́ния. Пото́м мы смотре́ли салю́т на у́лице. Бы́ло о́чень хо́лодно, но ве́село! Я купи́ла пода́рки для вас и для мои́х племя́нников.",
+          "voice": "kseniya"
+        },
+        "prompt": "Lan đón Năm mới ở đâu?",
+        "options": [
+          {
+            "text": "Ở nhà Masha",
+            "correct": true,
+            "explain": "у Ма́ши = ở nhà Masha."
+          },
+          {
+            "text": "Ở ký túc xá",
+            "correct": false,
+            "explain": "Không có общежи́тие trong bài."
+          },
+          {
+            "text": "Ở Việt Nam",
+            "correct": false,
+            "explain": "Lan đang ở Nga và gửi tin nhắn cho mẹ."
+          },
+          {
+            "text": "Ở quán cà phê",
+            "correct": false,
+            "explain": "Không có кафе́ trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Ма́ма, приве́т! Я встреча́ла Но́вый год у Ма́ши. У них о́чень больша́я семья́, я познако́милась со все́ми ро́дственниками. Мы е́ли сала́т и пирожки́, а в по́лночь загада́ли жела́ния. Пото́м мы смотре́ли салю́т на у́лице. Бы́ло о́чень хо́лодно, но ве́село! Я купи́ла пода́рки для вас и для мои́х племя́нников.",
+          "voice": "kseniya"
+        },
+        "prompt": "Lan mua quà cho ai?",
+        "options": [
+          {
+            "text": "Cho gia đình và các cháu",
+            "correct": true,
+            "explain": "для вас и для мои́х племя́нников."
+          },
+          {
+            "text": "Cho Masha",
+            "correct": false,
+            "explain": "Bài không nói Lan mua quà cho Masha."
+          },
+          {
+            "text": "Cho họ hàng của Masha",
+            "correct": false,
+            "explain": "Lan làm quen với họ hàng của Masha, nhưng mua quà cho gia đình mình."
+          },
+          {
+            "text": "Cho bạn cùng phòng",
+            "correct": false,
+            "explain": "Không có bạn cùng phòng trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "с + cách 5 số nhiều: со все́ми ро́дственниками. Trước hai phụ âm в, с dùng со.",
+        "audio": {
+          "ru": "Я познако́милась со все́ми ро́дственниками."
+        },
+        "answers": ["Я познако́милась со все́ми ро́дственниками."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: chúc mừng và kể về ngày lễ",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý ngữ điệu ИК-5 ở câu cảm thán.",
+    "lines": [
+      {
+        "ru": "С наступа́ющим!",
+        "vi": "Chúc mừng năm mới sắp đến!"
+      },
+      {
+        "ru": "Кака́я краси́вая ёлка!",
+        "vi": "Cây thông đẹp quá!"
+      },
+      {
+        "ru": "Сего́дня мы ждём госте́й.",
+        "vi": "Hôm nay chúng tôi chờ khách."
+      },
+      {
+        "ru": "Вся семья́ собира́ется вме́сте.",
+        "vi": "Cả nhà quây quần bên nhau."
+      },
+      {
+        "ru": "Каки́е хоро́шие тради́ции!",
+        "vi": "Phong tục hay quá!"
+      }
+    ],
+    "tasks": [
+      "Kể về Tết của gia đình bạn, 5–6 câu: ai đến chơi, nhà bạn trang trí thế nào, ăn món gì, tặng gì cho ai.",
+      "Đóng vai: bạn đến nhà một người bạn Nga dự đêm giao thừa. Chào hỏi, khen cây thông và bàn ăn, hỏi về phong tục.",
+      "Đọc to bốn câu cảm thán trong phần Phát âm, giữ giọng cao từ кака́я, как đến âm nhấn cuối."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: Tết và Năm mới",
+    "exercises": [
+      {
+        "id": "a2-08.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 5–7 câu so sánh cách gia đình bạn đón Tết với cách người Nga đón Năm mới.",
+        "sample": "Во Вьетна́ме гла́вный пра́здник — вьетна́мский Но́вый год. Мы отмеча́ем его́ по лу́нному календарю́. Вся семья́ собира́ется вме́сте, мы ждём ро́дственников и друзе́й. Мы украша́ем дом ве́тками с цвета́ми и да́рим де́тям де́ньги в кра́сных конве́ртах. В Росси́и Но́вый год встреча́ют в по́лночь. Де́ти ждут Де́да Моро́за, а на столе́ всегда́ мандари́ны.",
+        "sampleTranslation": "Ở Việt Nam, ngày lễ lớn nhất là Tết. Chúng tôi đón Tết theo âm lịch. Cả nhà sum họp, chúng tôi chờ họ hàng và bạn bè đến. Chúng tôi trang trí nhà bằng những cành hoa và lì xì cho trẻ con trong phong bao đỏ. Ở Nga, người ta đón Năm mới lúc nửa đêm. Trẻ em chờ Ông già Băng giá, còn trên bàn lúc nào cũng có quýt.",
+        "criteria": [
+          "Có ít nhất hai danh từ chỉ người ở cách 4 số nhiều (ждём госте́й, люблю́ сестёр).",
+          "Có ít nhất một danh từ chỉ vật ở cách 4 số nhiều (покупа́ем пода́рки).",
+          "Dùng đúng ít nhất hai cách số nhiều khác (с друзья́ми, о тради́циях, де́тям).",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 40,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chúng tôi mời tất cả họ hàng.",
+        "answers": [
+          "Мы приглаша́ем всех ро́дственников.",
+          "Мы пригласи́ли всех ро́дственников.",
+          "Мы приглаша́ем всех на́ших ро́дственников."
+        ],
+        "traps": [
+          {
+            "answer": "Мы приглаша́ем все ро́дственники.",
+            "explain": "Người: cách 4 số nhiều = cách 2, всех ро́дственников."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: Năm mới ở Nga và Tết ở Việt Nam",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, Năm mới (Но́вый год) là ngày lễ lớn nhất trong năm. Đêm 31 tháng 12, cả gia đình quây quần bên bàn tiệc. Đúng nửa đêm mọi người chúc mừng nhau và ước một điều."
+      },
+      {
+        "kind": "p",
+        "text": "Trẻ em nhận quà từ Ông già Băng giá (Дед Моро́з) và cháu gái của ông là Snegurochka (Снегу́рочка). Cây thông (ёлка) được trang trí từ cuối tháng 12. Trên bàn thường có salad, bánh nhân và quýt."
+      },
+      {
+        "kind": "p",
+        "text": "Lễ Giáng sinh Chính thống giáo (Рождество́) ở Nga là ngày 7 tháng 1. Kỳ nghỉ đầu năm thường kéo dài từ ngày 1 đến khoảng ngày 8 tháng 1."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Tết",
+        "text": "Tết tính theo âm lịch, thường rơi vào cuối tháng 1 hoặc tháng 2. Giống Năm mới ở Nga, Tết là dịp cả nhà sum họp. Khác ở chỗ: trẻ em Việt Nam được lì xì trong phong bao đỏ và nhà trang trí cành đào, cành mai, còn trẻ em Nga nhận quà dưới gốc thông. Trước Năm mới người Nga chúc «С наступа́ющим!», còn từ đêm giao thừa thì chúc «С Но́вым го́дом!»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Quy tắc", "Ví dụ"],
+      "rows": [
+        ["cách 4 số nhiều, vật", "giống cách 1", "покупа́ю пода́рки, но́вые игру́шки"],
+        ["cách 4 số nhiều, người và con vật", "giống cách 2", "жду госте́й, люблю́ свои́х сестёр"],
+        ["cách 3, 5, 6 số nhiều", "-ам, -ами, -ах (mọi giống)", "друзья́м, с друзья́ми, о друзья́х"],
+        ["ngoại lệ", "лю́ди, де́ти, друзья́", "люде́й, дете́й, друзе́й"],
+        ["ИК-5", "cảm thán với кака́я, как, ско́лько", "Кака́я краси́вая ёлка!"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-08.t01",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Мы ждём …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "друзе́й",
+            "correct": true,
+            "explain": "Người: cách 4 số nhiều = cách 2."
+          },
+          {
+            "text": "друзья́",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "друзья́м",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "друзья́х",
+            "correct": false,
+            "explain": "Cách 6."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Я купи́ла …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "мандари́ны",
+            "correct": true,
+            "explain": "Vật: cách 4 số nhiều = cách 1."
+          },
+          {
+            "text": "мандари́нов",
+            "correct": false,
+            "explain": "Vật không lấy dạng cách 2 ở cách 4."
+          },
+          {
+            "text": "мандари́нам",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "мандари́нами",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t03",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Ма́ма лю́бит свои́х …",
+        "multiple": false,
+        "options": [
+          {
+            "text": "дете́й",
+            "correct": true,
+            "explain": "Người: cách 4 = cách 2, дете́й."
+          },
+          {
+            "text": "де́ти",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "де́тям",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "детьми́",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t04",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-08.g.six-cases-pl",
+        "difficulty": 2,
+        "prompt": "Мы говори́м о … тради́циях.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "вьетна́мских",
+            "correct": true,
+            "explain": "о + cách 6 số nhiều: -их."
+          },
+          {
+            "text": "вьетна́мские",
+            "correct": false,
+            "explain": "Cách 1."
+          },
+          {
+            "text": "вьетна́мским",
+            "correct": false,
+            "explain": "Cách 3."
+          },
+          {
+            "text": "вьетна́мскими",
+            "correct": false,
+            "explain": "Cách 5."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t05",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "пра́здновать",
+            "right": "ăn mừng"
+          },
+          {
+            "left": "украша́ть",
+            "right": "trang trí"
+          },
+          {
+            "left": "загада́ть жела́ние",
+            "right": "ước một điều"
+          },
+          {
+            "left": "встреча́ть",
+            "right": "đón"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t06",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Кака́я краси́вая ёлка!"
+        },
+        "prompt": "Người nói muốn diễn đạt điều gì?",
+        "options": [
+          {
+            "text": "Khen cây thông đẹp",
+            "correct": true,
+            "explain": "ИК-5: câu cảm thán."
+          },
+          {
+            "text": "Hỏi cây thông nào",
+            "correct": false,
+            "explain": "Câu hỏi sẽ dùng ИК-2 và thường không có краси́вая."
+          },
+          {
+            "text": "Muốn mua cây thông",
+            "correct": false,
+            "explain": "Không có động từ «mua»."
+          },
+          {
+            "text": "Chê cây thông",
+            "correct": false,
+            "explain": "краси́вая = đẹp."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t07",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chúng tôi mời tất cả hàng xóm.",
+        "answers": [
+          "Мы приглаша́ем всех сосе́дей.",
+          "Мы пригласи́ли всех сосе́дей.",
+          "Мы приглаша́ем всех на́ших сосе́дей."
+        ],
+        "traps": [
+          {
+            "answer": "Мы приглаша́ем все сосе́ди.",
+            "explain": "Người: cách 4 số nhiều = cách 2, всех сосе́дей."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["пра́здновать", "тради́ция", "по́лночь"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Tính từ đi với danh từ chỉ người ở cách 4 số nhiều: но́вых студе́нток.",
+        "sentence": "Я ви́жу но́вые студе́нток.",
+        "errorIndex": 2,
+        "corrections": ["но́вых"],
+        "translation": "Tôi thấy các nữ sinh viên mới.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-08.t10",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng của từ trong ngoặc.",
+        "skill": "grammar",
+        "difficulty": 2,
+        "text": "В пра́здник мы поздравля́ем [[0]].",
+        "translation": "Ngày lễ chúng tôi chúc mừng họ hàng.",
+        "gaps": [
+          {
+            "base": "ро́дственники",
+            "form": "cách 4",
+            "answers": ["ро́дственников"],
+            "traps": [
+              {
+                "answer": "ро́дственники",
+                "explain": "Người: cách 4 số nhiều = cách 2."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

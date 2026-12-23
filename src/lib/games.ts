@@ -2,15 +2,15 @@
  * Logic thuần cho trò chơi (CLAUDE.md mục 7): chỉ dùng từ của những bài người học đã học,
  * có ba mức độ khó. Không phụ thuộc giao diện để có unit test.
  */
-import type { Entry, Level, Unit } from '../../content/schema';
+import type { Cases, Entry, Level, Unit } from '../../content/schema';
 import { gradeText, type TextGrade } from './grading';
 import { countVowels, stressedVowelIndex, stripStress } from './russian';
 import type { UnitProgress } from './storage/types';
 
-export type GameId = 'match' | 'listen' | 'stress';
+export type GameId = 'match' | 'listen' | 'stress' | 'cases';
 export type Difficulty = 'easy' | 'medium' | 'hard';
 
-export const GAME_IDS: GameId[] = ['match', 'listen', 'stress'];
+export const GAME_IDS: GameId[] = ['match', 'listen', 'stress', 'cases'];
 
 export interface GameWord {
   id: string;
@@ -19,10 +19,12 @@ export interface GameWord {
   unitId: string;
   level: Level;
   voice?: string;
+  /** Bảng 6 cách (chỉ danh từ có bảng) — cho «Chuỗi cách». */
+  cases?: Cases;
 }
 
 /** Số từ tối thiểu để chơi được từng trò. */
-export const MIN_WORDS: Record<GameId, number> = { match: 4, listen: 4, stress: 4 };
+export const MIN_WORDS: Record<GameId, number> = { match: 4, listen: 4, stress: 4, cases: 3 };
 
 /** Cấu hình theo độ khó. */
 export const SETTINGS = {
@@ -33,6 +35,12 @@ export const SETTINGS = {
   },
   listen: { easy: { rounds: 6 }, medium: { rounds: 8 }, hard: { rounds: 10 } },
   stress: { easy: { rounds: 8 }, medium: { rounds: 10 }, hard: { rounds: 12 } },
+  /** Chuỗi cách: dễ = số ít, chọn đáp án; vừa = số ít, gõ; khó = số nhiều, gõ. */
+  cases: {
+    easy: { nouns: 3, number: 'sg', input: 'choice' },
+    medium: { nouns: 3, number: 'sg', input: 'type' },
+    hard: { nouns: 3, number: 'pl', input: 'type' },
+  },
 } as const;
 
 /** Một Unit được tính là «đã học từ» khi đã xong phần Từ mới hoặc đã qua bài kiểm tra. */
@@ -58,7 +66,10 @@ export function learnedWords(units: Unit[], progress: UnitProgress[]): GameWord[
 }
 
 function toGameWord(e: Entry, u: Unit): GameWord {
-  return { id: e.id, ru: e.ru, vi: e.vi[0]!, unitId: u.id, level: u.level, voice: e.voice };
+  const w: GameWord = { id: e.id, ru: e.ru, vi: e.vi[0]!, unitId: u.id, level: u.level };
+  if (e.voice) w.voice = e.voice;
+  if (e.cases) w.cases = e.cases;
+  return w;
 }
 
 const isSingle = (w: GameWord) => !/[\s-]/.test(stripStress(w.ru));
@@ -69,6 +80,7 @@ const isSingle = (w: GameWord) => !/[\s-]/.test(stripStress(w.ru));
  * - Nghe và gõ: dễ = từ ngắn (≤ 5 chữ), vừa = từ đơn, khó = cả cụm từ.
  * - Săn trọng âm: từ đơn ≥ 2 âm tiết, không có ё (ё luôn nhấn — quá dễ);
  *   dễ = 2 âm tiết, vừa = 2–3, khó = ≥ 3.
+ * - Chuỗi cách: danh từ có bảng cách số ít (dễ, vừa) hoặc số nhiều (khó).
  */
 export function eligible(words: GameWord[], game: GameId, d: Difficulty): GameWord[] {
   switch (game) {
@@ -94,7 +106,69 @@ export function eligible(words: GameWord[], game: GameId, d: Difficulty): GameWo
       if (d === 'medium') return ok.filter((w) => countVowels(w.ru) <= 3);
       return ok.filter((w) => countVowels(w.ru) >= 3);
     }
+    case 'cases':
+      return words.filter((w) => !!caseForms(w, SETTINGS.cases[d].number));
   }
+}
+
+/* ------------------------------ Chuỗi cách ------------------------------ */
+
+export type CaseNumber = 'sg' | 'pl';
+
+export { CASE_INFO } from './morph-labels';
+
+/** Sáu dạng của từ ở số đã chọn, hoặc null nếu từ không có bảng đó. */
+export function caseForms(w: GameWord, number: CaseNumber): readonly string[] | null {
+  const f = w.cases?.[number];
+  return f && f.length === 6 ? f : null;
+}
+
+/** Các cách cần hỏi: số ít bỏ cách 1 (đã là dạng từ điển), số nhiều hỏi đủ 6. */
+export function caseSteps(number: CaseNumber): number[] {
+  return number === 'sg' ? [1, 2, 3, 4, 5] : [0, 1, 2, 3, 4, 5];
+}
+
+const plainKey = (s: string) => stripStress(s).toLowerCase().replace(/ё/g, 'е');
+
+/**
+ * Lựa chọn cho mức dễ: đáp án đúng và tối đa `n − 1` dạng khác của chính từ đó
+ * (khác nhau khi bỏ trọng âm, khác đáp án), xáo trộn.
+ */
+export function caseOptions(
+  forms: readonly string[],
+  i: number,
+  rand: () => number,
+  n = 3,
+): string[] {
+  const answer = forms[i]!;
+  const seen = new Set([plainKey(answer)]);
+  const others: string[] = [];
+  for (const f of shuffle(forms, rand)) {
+    const k = plainKey(f);
+    if (seen.has(k)) continue;
+    seen.add(k);
+    others.push(f);
+  }
+  return shuffle([answer, ...others.slice(0, n - 1)], rand);
+}
+
+/** Đáp án chọn có đúng không (bỏ qua trọng âm, е/ё, hoa/thường). */
+export function sameForm(a: string, b: string): boolean {
+  return plainKey(a) === plainKey(b);
+}
+
+/** Ghi chú khi cách 4 trùng với cách 1 hoặc cách 2 — quy tắc động vật / bất động vật. */
+export function accusativeNote(forms: readonly string[], number: CaseNumber): string | null {
+  const acc = forms[3]!;
+  if (sameForm(acc, forms[0]!))
+    return number === 'pl'
+      ? 'Cách 4 số nhiều giống cách 1: danh từ chỉ vật.'
+      : 'Ở từ này cách 4 giống cách 1.';
+  if (sameForm(acc, forms[1]!))
+    return number === 'pl'
+      ? 'Cách 4 số nhiều giống cách 2: danh từ chỉ người hoặc con vật.'
+      : 'Cách 4 giống cách 2: danh từ giống đực chỉ người hoặc con vật.';
+  return null;
 }
 
 /** Bộ sinh số giả ngẫu nhiên có hạt giống (mulberry32) để test được. */

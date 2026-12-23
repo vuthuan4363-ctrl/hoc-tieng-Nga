@@ -60,13 +60,30 @@ def parse_lemma(p) -> str:
     return norm_lemma(p.normal_form)
 
 
+CASES = ["nomn", "gent", "datv", "accs", "ablt", "loct"]
+
 PERSON_FORMS = {"pres1sg": {"1per", "sing"}, "pres2sg": {"2per", "sing"}, "pres3pl": {"3per", "plur"}}
+
+
+def lemma_parses(morph, lemma: str, pos: str, gender: str | None = None):
+    """Mọi phân tích của từ gốc (từ đồng âm: стул «cái ghế» và стул «phân» có bảng dạng khác nhau)."""
+    first = lemma_parse(morph, lemma, pos, gender)
+    if first is None:
+        return []
+    want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
+    rest = [
+        p
+        for p in morph.parse(lemma)
+        if parse_lemma(p) == parse_lemma(first) and (not want or p.tag.POS in want)
+    ]
+    return [first] + [p for p in rest if p.methods_stack != first.methods_stack or str(p.tag) != str(first.tag)]
 
 
 def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None):
     want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
     parses = morph.parse(lemma)
-    cands = [p for p in parses if parse_lemma(p) == lemma]
+    # So sánh không phân biệt е / ё: OpenCorpora đôi khi ghi е (вахтер) ở từ viết ё.
+    cands = [p for p in parses if parse_lemma(p).replace("ё", "е") == lemma.replace("ё", "е")]
     if not cands and pos == "noun" and gender == "pl":
         # Mục từ ghi ở số nhiều (де́ньги, о́вощи, выходны́е): pymorphy3 coi là số nhiều của деньга́, о́вощ,
         # выходно́й. Lấy đúng dạng số nhiều cách 1 đó; inflect() vẫn cho các cách số nhiều.
@@ -81,6 +98,15 @@ def main() -> int:
     morph = pymorphy3.MorphAnalyzer()
     tokens = {}
     yo = {}
+    # Danh từ chỉ ghi ở số nhiều (роди́тели, выходны́е): pymorphy3 quy các dạng số nhiều về số ít (роди́тель,
+    # выходно́й), không có trong từ điển. Thêm một phân tích trỏ về mục số nhiều để tra được роди́телям, по выходны́м.
+    pl_alias = {}
+    for e in data["entries"]:
+        if e.get("pos") == "noun" and e.get("gender") == "pl":
+            lemma = plain(e["ru"])
+            p = lemma_parse(morph, lemma, "noun", "pl")
+            if p is not None and parse_lemma(p) != lemma:
+                pl_alias[parse_lemma(p)] = lemma
     for t in data["tokens"]:
         parses = morph.parse(t)
         seen = set()
@@ -95,6 +121,10 @@ def main() -> int:
             seen.add(sig)
             nf = parse_lemma(p)
             lst.append({"lemma": nf.replace("ё", "е"), "lemmaYo": nf, "tags": tags, "score": round(p.score, 4)})
+            alias = pl_alias.get(nf) if "plur" in p.tag.grammemes else None
+            if alias and (alias, tuple(tags)) not in seen:
+                seen.add((alias, tuple(tags)))
+                lst.append({"lemma": alias.replace("ё", "е"), "lemmaYo": alias, "tags": tags, "score": round(p.score, 4)})
         tokens[t] = lst
         words = {p.word for p in parses}
         if words and all("ё" in w for w in words) and "ё" not in t:
@@ -103,11 +133,31 @@ def main() -> int:
     checks = {}
     for e in data["entries"]:
         forms = e.get("forms") or {}
-        if not forms:
+        cases = e.get("cases") or {}
+        if not forms and not cases:
             continue
         lemma = plain(e["ru"])
         p = lemma_parse(morph, lemma, e["pos"], e.get("gender"))
         res = {}
+        # Bảng 6 cách (trường `cases`): sg1…sg6, pl1…pl6.
+        for num, gnum in (("sg", "sing"), ("pl", "plur")):
+            for i, value in enumerate(cases.get(num) or []):
+                gr = {CASES[i], gnum}
+                got = None
+                ok = None
+                if p is not None:
+                    f = p.inflect(gr)
+                    got = f.word if f else None
+                    variants = {
+                        key(x.word)
+                        for q in lemma_parses(morph, lemma, e["pos"], e.get("gender"))
+                        for x in q.lexeme
+                        if gr <= set(x.tag.grammemes)
+                    }
+                    if got is not None:
+                        variants.add(key(got))
+                    ok = (key(value) in variants) if variants else None
+                res[f"{num}{i + 1}"] = {"given": value, "pymorphy": got, "ok": ok}
         for field, value in forms.items():
             got = None
             if p is not None:

@@ -3,6 +3,11 @@ import type { Unit } from '../../content/schema';
 import a001 from '../../content/a0/01-alfavit/unit.json';
 import a002 from '../../content/a0/02-syr-mir-mjod/unit.json';
 import {
+  CASE_INFO,
+  accusativeNote,
+  caseForms,
+  caseOptions,
+  caseSteps,
   clock,
   eligible,
   gameScore,
@@ -11,10 +16,11 @@ import {
   matchRounds,
   pickWords,
   rng,
+  sameForm,
   updateWeak,
   type GameWord,
 } from '../../src/lib/games';
-import { countVowels } from '../../src/lib/russian';
+import { countVowels, stripStress } from '../../src/lib/russian';
 import { emptyUnitProgress } from '../../src/lib/progress';
 
 const units = [a001, a002] as unknown as Unit[];
@@ -100,4 +106,64 @@ describe('điểm và kỷ lục', () => {
     expect(updateWeak(['a', 'b'], ['c'], ['a'])).toEqual(['c', 'b']);
   });
   it('clock', () => expect(clock(75)).toBe('1:15'));
+});
+
+describe('Chuỗi cách', () => {
+  const words = learnedWords(units, [done('a0-01'), done('a0-02')]);
+  const kot = words.find((w) => w.ru === 'кот')!;
+  const mama = words.find((w) => w.ru === 'ма́ма')!;
+
+  it('từ đã học mang theo bảng cách của mục từ', () => {
+    expect(caseForms(kot, 'sg')).toEqual(['кот', 'кота́', 'коту́', 'кота́', 'кото́м', 'коте́']);
+    expect(caseForms(mama, 'pl')![1]).toBe('мам');
+  });
+
+  it('eligible: chỉ danh từ có bảng cách; mức khó cần số nhiều', () => {
+    const easy = eligible(words, 'cases', 'easy');
+    expect(easy.length).toBeGreaterThanOrEqual(3);
+    expect(easy.every((w) => caseForms(w, 'sg'))).toBe(true);
+    const hard = eligible(words, 'cases', 'hard');
+    expect(hard.every((w) => caseForms(w, 'pl'))).toBe(true);
+    const noTable: GameWord = {
+      id: 'x',
+      ru: 'метро́',
+      vi: 'tàu điện ngầm',
+      unitId: 'a0-01',
+      level: 'a0',
+    };
+    expect(eligible([noTable], 'cases', 'easy')).toEqual([]);
+  });
+
+  it('caseSteps: số ít bỏ cách 1, số nhiều hỏi đủ 6', () => {
+    expect(caseSteps('sg')).toEqual([1, 2, 3, 4, 5]);
+    expect(caseSteps('pl')).toEqual([0, 1, 2, 3, 4, 5]);
+    expect(CASE_INFO.map((c) => c.n)).toEqual([1, 2, 3, 4, 5, 6]);
+  });
+
+  it('caseOptions: có đáp án, các lựa chọn khác nhau khi bỏ trọng âm', () => {
+    const forms = caseForms(kot, 'sg')!;
+    for (let i = 1; i < 6; i++) {
+      const opts = caseOptions(forms, i, rng(i));
+      expect(opts.some((o) => sameForm(o, forms[i]!))).toBe(true);
+      expect(new Set(opts.map((o) => stripStress(o))).size).toBe(opts.length);
+      expect(opts.length).toBe(3);
+    }
+    // Từ chỉ có hai dạng khác nhau: không bịa thêm lựa chọn.
+    const two = ['ночь', 'но́чи', 'но́чи', 'ночь', 'ночь', 'но́чи'];
+    expect(caseOptions(two, 1, rng(1))).toHaveLength(2);
+  });
+
+  it('sameForm bỏ qua trọng âm, е/ё và hoa/thường', () => {
+    expect(sameForm('кота́', 'КОТА')).toBe(true);
+    expect(sameForm('сёстры', 'сестры')).toBe(true);
+    expect(sameForm('кота́', 'коту́')).toBe(false);
+  });
+
+  it('accusativeNote: quy tắc động vật / bất động vật', () => {
+    expect(accusativeNote(caseForms(kot, 'sg')!, 'sg')).toMatch(/giống cách 2/);
+    expect(accusativeNote(caseForms(mama, 'pl')!, 'pl')).toMatch(/chỉ người/);
+    expect(accusativeNote(caseForms(mama, 'sg')!, 'sg')).toBeNull();
+    const dom = words.find((w) => w.ru === 'дом')!;
+    expect(accusativeNote(caseForms(dom, 'pl')!, 'pl')).toMatch(/chỉ vật/);
+  });
 });

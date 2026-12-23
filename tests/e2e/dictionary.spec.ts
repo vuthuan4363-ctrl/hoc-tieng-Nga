@@ -29,3 +29,15 @@ test('từ điển chưa gõ: duyệt theo cấp và chủ điểm; máy tính x
   await page.getByRole('button', { name: /Tất cả chủ điểm A0/ }).click();
   await expect(topics).toBeVisible();
 });
+
+test('từ điển: danh từ có bảng 6 cách, mở ra xem được', async ({ page }) => {
+  await gotoApp(page, '/dictionary');
+  await page.getByLabel('Từ cần tìm').fill('сестра');
+  const item = page.getByRole('listitem').filter({ hasText: 'сестра́' }).first();
+  await item.getByRole('button').first().click();
+  const table = item.getByRole('group').or(item.locator('details'));
+  await item.getByText('Bảng 6 cách').click();
+  await expect(table.getByRole('cell', { name: 'сестёр' }).first()).toBeVisible();
+  await expect(table.getByRole('columnheader', { name: 'Số nhiều' })).toBeVisible();
+  await expectNoSeriousA11y(page, 'dictionary-cases');
+});

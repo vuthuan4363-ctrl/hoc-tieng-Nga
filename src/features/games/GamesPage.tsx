@@ -1,6 +1,6 @@
 /**
- * Trang Trò chơi (CLAUDE.md mục 7): ba trò đầu tiên, chỉ dùng từ của các bài đã học, có chọn độ khó.
- * Mở trò: #/games?g=match|listen|stress&d=easy|medium|hard. Kỷ lục và từ hay sai lưu trong meta.
+ * Trang Trò chơi (CLAUDE.md mục 7): bốn trò, chỉ dùng từ của các bài đã học, có chọn độ khó.
+ * Mở trò: #/games?g=match|listen|stress|cases&d=easy|medium|hard. Kỷ lục và từ hay sai lưu trong meta.
  */
 import { Lock, RotateCcw, Trophy } from 'lucide-preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
@@ -43,11 +43,11 @@ import { addWordCards, recordGame } from '../../lib/progress';
 import { getStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
 import { Burst } from '../exercises/Burst';
-import { ListenGame, MatchGame, StressGame, type GameResult } from './games';
+import { CasesGame, ListenGame, MatchGame, StressGame, type GameResult } from './games';
 import r from '../exercises/Exercise.module.css';
 import g from './Games.module.css';
 
-const INFO: Record<GameId, { title: string; lead: string; art: ArtName }> = {
+const INFO: Record<GameId, { title: string; lead: string; art: ArtName; unit?: string }> = {
   match: {
     title: 'Ghép cặp',
     lead: 'Ghép từ tiếng Nga với nghĩa tiếng Việt càng nhanh càng tốt. Đồng hồ chỉ đếm lên để bạn tự phá kỷ lục.',
@@ -63,7 +63,15 @@ const INFO: Record<GameId, { title: string; lead: string; art: ArtName }> = {
     lead: 'Bấm vào nguyên âm được nhấn của từ — luyện thói quen nghe và đọc đúng trọng âm.',
     art: 'game-stress',
   },
+  cases: {
+    title: 'Chuỗi cách',
+    lead: 'Chia một danh từ đã học qua đủ 6 cách, từng cách một. Mức khó luyện số nhiều.',
+    art: 'game-cases',
+    unit: 'danh từ',
+  },
 };
+
+const GAME = { match: MatchGame, listen: ListenGame, stress: StressGame, cases: CasesGame };
 
 const DIFF: { value: Difficulty; label: string }[] = [
   { value: 'easy', label: 'Dễ' },
@@ -179,8 +187,9 @@ export default function GamesPage({ route }: PageProps) {
                     ) : (
                       <div class={g.unlock}>
                         <p>
-                          <strong>Cách mở:</strong> mức {level} cần ít nhất {MIN_WORDS[id]} từ phù
-                          hợp, bạn đang có {pool.length}. Chọn mức dễ hơn hoặc học thêm một Unit.
+                          <strong>Cách mở:</strong> mức {level} cần ít nhất {MIN_WORDS[id]}{' '}
+                          {INFO[id].unit ?? 'từ'} phù hợp, bạn đang có {pool.length}. Chọn mức dễ
+                          hơn hoặc học thêm một Unit.
                         </p>
                       </div>
                     )}
@@ -269,7 +278,7 @@ function GamePlay({
     setRun((x) => x + 1);
   };
 
-  const Game = game === 'match' ? MatchGame : game === 'listen' ? ListenGame : StressGame;
+  const Game = GAME[game];
   const percent = result ? gameScore(result.correct, result.total).percent : 0;
   const missedUnits = result ? [...new Set(result.missed.map((w) => w.unitId))] : [];
 

@@ -103,3 +103,13 @@ export const GENDER_VI: Record<string, string> = {
   n: 'giống trung',
   pl: 'chỉ số nhiều',
 };
+
+/** Sáu cách và câu hỏi đi kèm (cách 1…6) — cho bảng cách của mục từ và trò chơi «Chuỗi cách». */
+export const CASE_INFO = [
+  { n: 1, q: 'кто? что?' },
+  { n: 2, q: 'кого́? чего́?' },
+  { n: 3, q: 'кому́? чему́?' },
+  { n: 4, q: 'кого́? что?' },
+  { n: 5, q: 'кем? чем?' },
+  { n: 6, q: 'о ком? о чём?' },
+] as const;
