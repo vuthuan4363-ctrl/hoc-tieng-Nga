@@ -1,20 +1,20 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #17 đã gộp; chờ chủ dự án chạy `npm run verify:commons:local` (bản thu Commons)
+## Trạng thái: PR #2 đến #17 đã gộp; PR #18 (tải bản thu Commons) và PR 3a-5a (A2-13…A2-15 + trò «Động từ chuyển động») đang mở
 
 ## PR đang làm
 
-### Lệnh một bước tải bản thu Commons (nhánh `claude/charming-archimedes-xbrk6d`, khởi động lại từ `main` sau #17)
+### Tải bản thu Commons (nhánh `claude/charming-archimedes-xbrk6d`, PR #18)
 
 - [x] `npm run verify:commons:local`: tự tạo `.venv`, cài `scripts/requirements-verify.txt`, tải dữ liệu nguồn và
       Whisper small, chạy `commons_audio.py`, rồi viết lại `human.json`, VERIFY-REPORT và chạy `validate --strict`.
-      Đã thử `--dry-run`: 930 từ, 1 097 file ứng viên. Commit này đã nằm trên nhánh #17 nhưng #17 được gộp ở commit
-      trước đó, nên đưa sang PR riêng.
-- [ ] Chủ dự án chạy lệnh trên máy mình và đẩy bản thu lên (QUESTIONS mục 15); agent kiểm giấy phép, tác giả từng
-      file, dung lượng, trang Giới thiệu và e2e.
+      Đã thử `--dry-run`: 930 từ, 1 097 file ứng viên.
+- [x] Theo lựa chọn (b) của chủ dự án: `WIKIMEDIA_CONTACT` (URL repo) trong User-Agent, tối đa 1 yêu cầu/giây, tôn
+      trọng `Retry-After`, dừng đợt sau 5 lần 429 liên tiếp, lưu trạng thái, `--max-files=N` (QUESTIONS mục 15).
+- [ ] **Đợt 1 (24/12/2026, `--max-files=3`): 0 file** — upload.wikimedia.org trả 429 (`Retry-After: 600`) cả 5 lần,
+      script tự dừng. Thử lại từng đợt nhỏ sau vài giờ với cùng quy tắc; nếu vẫn 429 thì chủ dự án dùng cách (a).
 
-**Bước tiếp theo:** bản thu Commons như trên; PR 3a-5 — A2-13…A2-17 (động từ chuyển động), trò chơi «Động từ chuyển
-động».
+**Bước tiếp theo:** đợt Commons tiếp theo; sau đó 3a-5b — A2-16, A2-17 (động từ chuyển động có tiền tố).
 
 ## PR đã gộp
 
@@ -41,7 +41,7 @@ Thay việc chờ người bản ngữ duyệt bằng đối chiếu tự độn
 - [ ] **Bản thu người thật từ Commons / Lingua Libre:** mã đã xong (chọn file đúng trọng âm, chỉ nhận CC0 / CC BY /
       CC BY-SA, ghi tác giả và giấy phép từng file, ưu tiên giọng nữ, kiểm bằng Whisper, MP3 32 kbps mono), nhưng
       **0 / 1 097 file tải được**: upload.wikimedia.org trả 429 cho mọi lần tải trong 1,5 giờ. App vẫn dùng giọng máy.
-      Chủ dự án chọn tự chạy trên máy mình: `npm run verify:commons:local` (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
+      Tiếp tục ở PR #18 (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
       (`scripts/verify/cv_select.py`).
 - [x] Sửa: nhãn kiểm tự động dài làm `#/admin/audio` tràn ngang 777 px ở khổ điện thoại; xoá 15 file audio cũ không còn
       dùng sau khi sửa trọng âm; bỏ file `.pyc` khỏi git.

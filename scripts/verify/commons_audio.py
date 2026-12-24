@@ -4,6 +4,7 @@ trong dữ liệu Wiktionary của kaikki.org), kiểm từng file rồi chuyể
   .venv/bin/python scripts/verify/commons_audio.py           # tải, kiểm, chuyển; ghi content/audio/human.json
   .venv/bin/python scripts/verify/commons_audio.py --dry-run # chỉ in thống kê
   .venv/bin/python scripts/verify/commons_audio.py --finalize # không gọi mạng: chỉ dùng file đã tải về
+  .venv/bin/python scripts/verify/commons_audio.py --max-files=200 # chia nhiều đợt: mỗi đợt tối đa 200 file
 Chạy lại được nhiều lần: giấy phép, file gốc và kết quả kiểm được lưu trong .cache/verify/.
 
 Điều kiện nhận một file (mọi điều kiện đều tự động):
@@ -40,36 +41,65 @@ RAW = os.path.join(CACHE, "commons")
 OUT_DIR = os.path.join(ROOT, "public", "audio", "human")
 HUMAN_JSON = os.path.join(ROOT, "content", "audio", "human.json")
 API = "https://commons.wikimedia.org/w/api.php"
-# User-Agent theo chính sách của Wikimedia (meta.wikimedia.org/wiki/User-Agent_policy). Mặc định chỉ có tên chương
-# trình chung, không chứa thông tin cá nhân; Wikimedia giới hạn tốc độ loại này rất gắt (chờ tới 10 phút).
-# Chủ dự án có thể tự đặt WIKIMEDIA_CONTACT (email hoặc URL liên hệ) để được giới hạn rộng hơn.
+# User-Agent theo chính sách của Wikimedia (meta.wikimedia.org/wiki/User-Agent_policy): tên chương trình, thông tin liên
+# hệ, thư viện. Thông tin liên hệ lấy từ biến môi trường WIKIMEDIA_CONTACT do chủ dự án tự đặt (URL kho mã); không
+# có thì chỉ ghi tên chương trình chung — Wikimedia giới hạn loại này rất gắt.
 _CONTACT = os.environ.get("WIKIMEDIA_CONTACT", "").strip()
-UA = f"static-site-content-check/1.0 ({_CONTACT or 'offline build tool'})"
+UA = (
+    f"hoc-tieng-nga-content-check/1.0 ({_CONTACT or 'offline build tool'}) "
+    f"Python-urllib/{sys.version_info.major}.{sys.version_info.minor}"
+)
 
 LICENSE_OK = re.compile(r"^(cc0( 1\.0)?|cc[ -]by([ -]sa)?[ -]\d\.\d( [a-z-]+)?)$", re.I)
 FEMALE_F0 = 165.0
 
+# Tải chậm và lịch sự: mọi yêu cầu (API lẫn tải file) cách nhau ít nhất MIN_INTERVAL giây, tức tối đa 1 yêu cầu/giây.
+MIN_INTERVAL = 1.0
+# Gặp 429 liên tiếp quá số lần này thì dừng đợt chạy (lưu kết quả), chạy lại sau sẽ tiếp tục từ chỗ dừng.
+MAX_429_IN_ROW = 5
+_last_request = 0.0
+
+
+class RateLimited(Exception):
+    """Máy chủ liên tục trả 429: dừng đợt này, chạy lại sau."""
+
+
+def _throttle() -> None:
+    global _last_request
+    wait = _last_request + MIN_INTERVAL - time.monotonic()
+    if wait > 0:
+        time.sleep(wait)
+    _last_request = time.monotonic()
+
 
 def fetch(url: str) -> bytes:
-    """GET có tôn trọng giới hạn tốc độ của Wikimedia: gặp 429/503 thì chờ đúng Retry-After rồi thử lại."""
+    """GET tối đa 1 yêu cầu/giây; gặp 429/503 thì chờ ít nhất đúng Retry-After (không có header thì lùi dần) rồi thử
+    lại; 429 liên tiếp MAX_429_IN_ROW lần thì dừng đợt (RateLimited)."""
     import urllib.error
 
-    import random
-
-    for attempt in range(40):
+    in_row = 0
+    for attempt in range(20):
+        _throttle()
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 503) or attempt == 39:
+            if e.code not in (429, 503):
                 raise
-            # Đường ra mạng dùng chung nên giới hạn ẩn danh hay bị chạm: chờ lâu hơn Retry-After.
-            wait = min(max(int(e.headers.get("Retry-After") or 20), 30), 900) + random.randint(0, 30)
-            print(f"  máy chủ yêu cầu chờ {wait} s ({e.code})", flush=True)
+            in_row = in_row + 1 if e.code == 429 else 0
+            if in_row >= MAX_429_IN_ROW:
+                raise RateLimited(f"{in_row} lần 429 liên tiếp") from e
+            ra = e.headers.get("Retry-After")
+            try:
+                wait = max(float(ra), 1.0) if ra else min(30 * 2**attempt, 900)
+            except ValueError:  # Retry-After dạng ngày giờ: chờ mức an toàn
+                wait = 120
+            print(f"  máy chủ trả {e.code}, chờ {wait:.0f} s theo Retry-After" if ra else
+                  f"  máy chủ trả {e.code}, chờ {wait:.0f} s", flush=True)
             time.sleep(wait)
         except OSError:
-            if attempt == 39:
+            if attempt == 19:
                 raise
             time.sleep(10)
     raise RuntimeError("không tải được")
@@ -86,7 +116,6 @@ def download(url: str, path: str) -> None:
     with open(path + ".part", "wb") as fh:
         fh.write(data)
     os.replace(path + ".part", path)
-    time.sleep(3.0)  # giãn cách giữa các lần tải file
 
 
 def strip_html(s: str) -> str:
@@ -126,7 +155,6 @@ def commons_meta(titles: list[str], save=None) -> dict[str, dict]:
             }
         if save:
             save(out)
-        time.sleep(5)
     return out
 
 
@@ -165,7 +193,7 @@ def to_mp3(src: str, dst: str) -> None:
     )
 
 
-def main(dry: bool, finalize: bool = False) -> None:
+def main(dry: bool, finalize: bool = False, max_files: int | None = None) -> None:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     manifest = json.load(open(os.path.join(CACHE, "audio-manifest.json")))
     sounds = json.load(open(os.path.join(CACHE, "sources.json")))["sounds"]
@@ -228,54 +256,70 @@ def main(dry: bool, finalize: bool = False) -> None:
     os.makedirs(OUT_DIR, exist_ok=True)
     checks_path = os.path.join(CACHE, "commons-checks.json")
     checks = json.load(open(checks_path)) if os.path.exists(checks_path) else {}
-    for i, t in enumerate(titles):
-        if t in checks:
-            continue
-        if not finalize and t not in meta:
-            # Lấy giấy phép cho 50 file kế tiếp chưa có (một lần gọi API).
-            nxt = [x for x in titles[i:] if x not in meta][:50]
-            meta.update(commons_meta(nxt))
-            json.dump(meta, open(meta_path, "w"), ensure_ascii=False, indent=1)
-            # Ghi kết quả tới đây để dừng giữa chừng vẫn dùng được.
-            json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
-            write_human(picks, checks, meta)
-            print(f"  đã kiểm {len(checks)}/{len(titles)} file", flush=True)
-        if finalize and (t not in meta or not os.path.exists(os.path.join(RAW, re.sub(r"[^\w.-]", "_", t)))):
-            continue  # chưa tải: để lần chạy sau
-        md = meta.get(t) or {}
-        rec = {"license": md.get("license"), "author": md.get("author")}
-        if not md.get("url") or not LICENSE_OK.match((md.get("license") or "").strip()):
-            rec["reject"] = f"giấy phép «{md.get('license')}»"
-            checks[t] = rec
-            continue
-        raw = os.path.join(RAW, re.sub(r"[^\w.-]", "_", t))
-        try:
-            download(md["url"], raw)
-        except Exception as e:
-            rec["reject"] = f"tải lỗi: {e}"
-            checks[t] = rec
-            continue
-        d = duration(raw)
-        rec["duration"] = round(d, 2)
-        if not 0.3 <= d <= 4.0:
-            rec["reject"] = f"độ dài {d:.1f} s"
-            checks[t] = rec
-            continue
-        wav = raw + ".wav"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ac", "1", "-ar", "16000", wav], check=True)
-        rec["f0"] = f0_median(wav)
-        audio = np.concatenate([np.zeros(8000, np.float32), decode(wav), np.zeros(8000, np.float32)])
-        segs, _ = model.transcribe(audio, language="ru", beam_size=5, without_timestamps=True,
-                                   condition_on_previous_text=False)
-        rec["heard"] = " ".join(s.text.strip() for s in segs).strip()
-        checks[t] = rec
-        if len(checks) % 50 == 0:
-            json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
-            print(f"  đã kiểm {len(checks)}/{len(titles)}", flush=True)
-    json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
-
+    done_now = 0
+    try:
+        for i, t in enumerate(titles):
+            if t in checks:
+                continue
+            if max_files is not None and done_now >= max_files:
+                print(f"  đủ {max_files} file cho đợt này; chạy lại để tải tiếp", flush=True)
+                break
+            done_now += 1
+            _check_one(i, t, titles, picks, meta, meta_path, checks, checks_path, finalize, model, np)
+    except RateLimited as e:
+        print(f"  dừng đợt: {e}. Đã lưu; chạy lại sau để tiếp tục.", flush=True)
     json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
     write_human(picks, checks, meta)
+    left = sum(1 for t in titles if t not in checks)
+    print(f"Đã kiểm {len(checks)}/{len(titles)} file; còn {left}.", flush=True)
+
+
+def _check_one(i, t, titles, picks, meta, meta_path, checks, checks_path, finalize, model, np) -> None:
+    """Lấy giấy phép (theo lô 50), tải, đo và nghe lại một file; ghi kết quả vào checks[t]."""
+    if not finalize and t not in meta:
+        # Lấy giấy phép cho 50 file kế tiếp chưa có (một lần gọi API).
+        nxt = [x for x in titles[i:] if x not in meta][:50]
+        meta.update(commons_meta(nxt))
+        json.dump(meta, open(meta_path, "w"), ensure_ascii=False, indent=1)
+        # Ghi kết quả tới đây để dừng giữa chừng vẫn dùng được.
+        json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
+        write_human(picks, checks, meta)
+        print(f"  đã kiểm {len(checks)}/{len(titles)} file", flush=True)
+    raw = os.path.join(RAW, re.sub(r"[^\w.-]", "_", t))
+    if finalize and (t not in meta or not os.path.exists(raw)):
+        return  # chưa tải: để lần chạy sau
+    md = meta.get(t) or {}
+    rec = {"license": md.get("license"), "author": md.get("author")}
+    if not md.get("url") or not LICENSE_OK.match((md.get("license") or "").strip()):
+        rec["reject"] = f"giấy phép «{md.get('license')}»"
+        checks[t] = rec
+        return
+    try:
+        download(md["url"], raw)
+    except RateLimited:
+        raise  # dừng cả đợt, không ghi file này là lỗi
+    except Exception as e:
+        rec["reject"] = f"tải lỗi: {e}"
+        checks[t] = rec
+        return
+    d = duration(raw)
+    rec["duration"] = round(d, 2)
+    if not 0.3 <= d <= 4.0:
+        rec["reject"] = f"độ dài {d:.1f} s"
+        checks[t] = rec
+        return
+    wav = raw + ".wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ac", "1", "-ar", "16000", wav], check=True)
+    rec["f0"] = f0_median(wav)
+    audio = np.concatenate([np.zeros(8000, np.float32), decode(wav), np.zeros(8000, np.float32)])
+    segs, _ = model.transcribe(
+        audio, language="ru", beam_size=5, without_timestamps=True, condition_on_previous_text=False
+    )
+    rec["heard"] = " ".join(seg.text.strip() for seg in segs).strip()
+    checks[t] = rec
+    if len(checks) % 50 == 0:
+        json.dump(checks, open(checks_path, "w"), ensure_ascii=False, indent=1)
+        print(f"  đã kiểm {len(checks)}/{len(titles)}", flush=True)
 
 
 def write_human(picks: dict, checks: dict, meta: dict) -> None:
@@ -329,4 +373,5 @@ def write_human(picks: dict, checks: dict, meta: dict) -> None:
 
 
 if __name__ == "__main__":
-    main(dry="--dry-run" in sys.argv, finalize="--finalize" in sys.argv)
+    mf = next((int(a.split("=", 1)[1]) for a in sys.argv if a.startswith("--max-files=")), None)
+    main(dry="--dry-run" in sys.argv, finalize="--finalize" in sys.argv, max_files=mf)
