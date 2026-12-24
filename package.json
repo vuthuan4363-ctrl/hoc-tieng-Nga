@@ -36,7 +36,8 @@
     "verify:asr": "npx tsx scripts/verify/audio-manifest.ts > .cache/verify/audio-manifest.json && .venv/bin/python scripts/verify/asr_check.py --model small && .venv/bin/python scripts/verify/asr_check.py --model medium --flagged && .venv/bin/python scripts/verify/asr_check.py --summary && prettier --write content/audio/asr.json && npm run verify:report",
     "verify:report": ".venv/bin/python scripts/verify/report_audio.py && prettier --write docs/VERIFY-REPORT.md",
     "verify:intonation": ".venv/bin/python scripts/verify/intonation.py",
-    "verify:commons": ".venv/bin/python scripts/verify/commons_audio.py"
+    "verify:commons": ".venv/bin/python scripts/verify/commons_audio.py",
+    "verify:commons:local": "bash scripts/verify/commons-local.sh"
   },
   "dependencies": {
     "idb": "^8.0.4",

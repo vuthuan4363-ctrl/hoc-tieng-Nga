@@ -1,10 +1,24 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #15 đã gộp; PR 3a-4 (A2-09…A2-12) chờ gộp; PR «Kiểm chứng nội dung tự động» chờ gộp
+## Trạng thái: PR #2 đến #17 đã gộp; chờ chủ dự án chạy `npm run verify:commons:local` (bản thu Commons)
 
 ## PR đang làm
 
-### PR «Kiểm chứng nội dung tự động» (nhánh `claude/charming-archimedes-xbrk6d`, xếp trên PR 3a-4)
+### Lệnh một bước tải bản thu Commons (nhánh `claude/charming-archimedes-xbrk6d`, khởi động lại từ `main` sau #17)
+
+- [x] `npm run verify:commons:local`: tự tạo `.venv`, cài `scripts/requirements-verify.txt`, tải dữ liệu nguồn và
+      Whisper small, chạy `commons_audio.py`, rồi viết lại `human.json`, VERIFY-REPORT và chạy `validate --strict`.
+      Đã thử `--dry-run`: 930 từ, 1 097 file ứng viên. Commit này đã nằm trên nhánh #17 nhưng #17 được gộp ở commit
+      trước đó, nên đưa sang PR riêng.
+- [ ] Chủ dự án chạy lệnh trên máy mình và đẩy bản thu lên (QUESTIONS mục 15); agent kiểm giấy phép, tác giả từng
+      file, dung lượng, trang Giới thiệu và e2e.
+
+**Bước tiếp theo:** bản thu Commons như trên; PR 3a-5 — A2-13…A2-17 (động từ chuyển động), trò chơi «Động từ chuyển
+động».
+
+## PR đã gộp
+
+### PR «Kiểm chứng nội dung tự động» (nhánh `claude/charming-archimedes-xbrk6d`, PR #17, đã gộp)
 
 Thay việc chờ người bản ngữ duyệt bằng đối chiếu tự động với nguồn mở (hướng dẫn: `docs/VERIFY.md`, kết quả:
 `docs/VERIFY-REPORT.md`, quyết định: DECISIONS mục 44).
@@ -27,7 +41,7 @@ Thay việc chờ người bản ngữ duyệt bằng đối chiếu tự độn
 - [ ] **Bản thu người thật từ Commons / Lingua Libre:** mã đã xong (chọn file đúng trọng âm, chỉ nhận CC0 / CC BY /
       CC BY-SA, ghi tác giả và giấy phép từng file, ưu tiên giọng nữ, kiểm bằng Whisper, MP3 32 kbps mono), nhưng
       **0 / 1 097 file tải được**: upload.wikimedia.org trả 429 cho mọi lần tải trong 1,5 giờ. App vẫn dùng giọng máy.
-      Cần chủ dự án quyết định (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
+      Chủ dự án chọn tự chạy trên máy mình: `npm run verify:commons:local` (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
       (`scripts/verify/cv_select.py`).
 - [x] Sửa: nhãn kiểm tự động dài làm `#/admin/audio` tràn ngang 777 px ở khổ điện thoại; xoá 15 file audio cũ không còn
       dùng sau khi sửa trọng âm; bỏ file `.pyc` khỏi git.
@@ -43,9 +57,9 @@ Thay việc chờ người bản ngữ duyệt bằng đối chiếu tự độn
 nghe từ rời kém nên một số file «lệch» có thể vẫn đúng, ngược lại «đạt» không chứng minh trọng âm đúng (Whisper không
 cho biết vị trí trọng âm); dữ liệu nguồn (~950 MB) và mô hình Whisper chỉ dùng lúc build, không đóng gói.
 
-**Bước tiếp theo:** chủ dự án chọn cách tải bản thu Commons (QUESTIONS 15); PR 3a-5 — A2-13…A2-17 (động từ chuyển động).
+**Bước tiếp theo:** chủ dự án chạy `npm run verify:commons:local` và đẩy bản thu lên nhánh PR #17, agent kiểm lại; PR 3a-5 — A2-13…A2-17 (động từ chuyển động).
 
-### PR 3a-4 — Thể động từ, mệnh lệnh thức, động từ khuyết thiếu (nhánh `claude/a2-aspect-1798044562`)
+### PR 3a-4 — Thể động từ, mệnh lệnh thức, động từ khuyết thiếu (nhánh `claude/a2-aspect-1798044562`, PR #16, đã gộp)
 
 - [x] Sửa ba lỗi chập chờn (DECISIONS mục 42): «Chuỗi cách» và «Nghe và gõ» xoá ô nhập sau lần vẽ đầu (main đỏ sau
       #15); chế độ tối mất sau khi tải lại (ghi IndexedDB bị huỷ); smoke test chờ nhầm tiêu đề của phần trước.
@@ -78,8 +92,6 @@ cho biết vị trí trọng âm); dữ liệu nguồn (~950 MB) và mô hình W
 các câu chọn thể (một số ngữ cảnh người bản ngữ có thể chấp nhận cả hai thể); ngữ điệu ИК-2, ИК-3 do giọng máy đọc.
 
 **Bước tiếp theo:** PR 3a-5 — A2-13…A2-17 (động từ chuyển động), trò chơi «Động từ chuyển động».
-
-## PR đã gộp
 
 ### PR 3a-3 — Đại từ và số nhiều A2, trò chơi «Chuỗi cách» (nhánh `claude/a2-plural-1798038214`, PR #15, đã gộp)
 
