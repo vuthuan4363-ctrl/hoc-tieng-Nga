@@ -1289,10 +1289,11 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
     <>
       <Sky id={id} />
       <g transform="translate(0 -24)">
-        <circle cx="330" cy="90" r="28" fill={`url(#${id}-gold)`} />
-        <path d="M40 120 q20 -26 48 -10 q20 -22 44 0 q24 2 18 20 H40z" fill="#E9EDFF" />
-        <path d="M250 160 q16 -20 38 -8 q16 -16 34 0 q18 2 14 16 H250z" fill="#E9EDFF" />
+        <circle cx="340" cy="130" r="24" fill={`url(#${id}-gold)`} />
+        <path d="M30 150 q20 -26 48 -10 q20 -22 44 0 q24 2 18 20 H40z" fill="#E9EDFF" />
+        <path d="M250 176 q16 -20 38 -8 q16 -16 34 0 q18 2 14 16 H250z" fill="#E9EDFF" />
         <path
+          transform="translate(30 76)"
           d="M120 70 l70 -12 26 -22 h10 l-12 28 40 -4 8 8 -40 12 10 6 -8 4 -18 -8 -50 10z"
           fill="#FFFFFF"
         />
