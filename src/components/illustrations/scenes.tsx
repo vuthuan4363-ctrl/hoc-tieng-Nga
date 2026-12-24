@@ -1243,6 +1243,48 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
     </>
   ),
   /** A2-12: học kỹ năng mới — cây đàn và cuốn sách mở. */
+  commute: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <path
+          d="M0 150 h60 v-70 h50 v70 h30 v-100 h56 v100 h40 v-60 h48 v60 h116 v200 H0z"
+          fill="#93A2FF"
+        />
+        <path d="M0 262 H400 V344 H0z" fill="#22308F" />
+        <g stroke="#FFFFFF" stroke-width="6" stroke-dasharray="26 18">
+          <path d="M0 304 H400" />
+        </g>
+        <path d="M0 252 H400 v10 H0z" fill="#E9EDFF" />
+        <rect x="190" y="196" width="170" height="76" rx="16" fill={`url(#${id}-gold)`} />
+        <rect x="204" y="208" width="34" height="26" rx="5" fill="#E9EDFF" />
+        <rect x="246" y="208" width="34" height="26" rx="5" fill="#E9EDFF" />
+        <rect x="288" y="208" width="34" height="26" rx="5" fill="#E9EDFF" />
+        <rect x="330" y="208" width="22" height="40" rx="5" fill="#E9EDFF" />
+        <circle cx="226" cy="274" r="14" fill="#1A1F4D" />
+        <circle cx="322" cy="274" r="14" fill="#1A1F4D" />
+        <circle cx="226" cy="274" r="5" fill="#E9EDFF" />
+        <circle cx="322" cy="274" r="5" fill="#E9EDFF" />
+        <circle cx="96" cy="176" r="14" fill="#FFD2B0" />
+        <path d="M84 196 h24 l6 44 h-36z" fill={`url(#${id}-red)`} />
+        <path
+          d="M88 240 l-10 22 M104 240 l12 22"
+          stroke="#1A1F4D"
+          stroke-width="7"
+          stroke-linecap="round"
+        />
+        <path
+          d="M60 140 q36 -40 80 -20"
+          stroke="#FFFFFF"
+          stroke-width="5"
+          fill="none"
+          stroke-linecap="round"
+          stroke-dasharray="10 9"
+        />
+        <path d="M134 112 l12 10 -15 6z" fill="#FFFFFF" />
+      </g>
+    </>
+  ),
   skills: (id) => (
     <>
       <Sky id={id} />
