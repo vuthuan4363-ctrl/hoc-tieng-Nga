@@ -27,7 +27,7 @@ Thay việc chờ người bản ngữ duyệt bằng đối chiếu tự độn
 - [ ] **Bản thu người thật từ Commons / Lingua Libre:** mã đã xong (chọn file đúng trọng âm, chỉ nhận CC0 / CC BY /
       CC BY-SA, ghi tác giả và giấy phép từng file, ưu tiên giọng nữ, kiểm bằng Whisper, MP3 32 kbps mono), nhưng
       **0 / 1 097 file tải được**: upload.wikimedia.org trả 429 cho mọi lần tải trong 1,5 giờ. App vẫn dùng giọng máy.
-      Cần chủ dự án quyết định (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
+      Chủ dự án chọn tự chạy trên máy mình: `npm run verify:commons:local` (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
       (`scripts/verify/cv_select.py`).
 - [x] Sửa: nhãn kiểm tự động dài làm `#/admin/audio` tràn ngang 777 px ở khổ điện thoại; xoá 15 file audio cũ không còn
       dùng sau khi sửa trọng âm; bỏ file `.pyc` khỏi git.
@@ -43,7 +43,7 @@ Thay việc chờ người bản ngữ duyệt bằng đối chiếu tự độn
 nghe từ rời kém nên một số file «lệch» có thể vẫn đúng, ngược lại «đạt» không chứng minh trọng âm đúng (Whisper không
 cho biết vị trí trọng âm); dữ liệu nguồn (~950 MB) và mô hình Whisper chỉ dùng lúc build, không đóng gói.
 
-**Bước tiếp theo:** chủ dự án chọn cách tải bản thu Commons (QUESTIONS 15); PR 3a-5 — A2-13…A2-17 (động từ chuyển động).
+**Bước tiếp theo:** chủ dự án chạy `npm run verify:commons:local` và đẩy bản thu lên nhánh PR #17, agent kiểm lại; PR 3a-5 — A2-13…A2-17 (động từ chuyển động).
 
 ### PR 3a-4 — Thể động từ, mệnh lệnh thức, động từ khuyết thiếu (nhánh `claude/a2-aspect-1798044562`)
 

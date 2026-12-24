@@ -51,6 +51,7 @@ npm run verify:asr            # Whisper small cho mọi file (~1 s/file; chạy 
                               # medium cho file bị báo, ghi content/audio/asr.json và phần audio của báo cáo
 npm run verify:intonation     # chỉnh và đo ngữ điệu ИК
 npm run verify:commons        # bản thu Commons (Wikimedia giới hạn tốc độ; chạy lại tiếp được)
+npm run verify:commons:local  # như trên nhưng tự chuẩn bị .venv, dữ liệu nguồn, mô hình (chạy trên máy cá nhân)
 npm run verify:report         # viết lại phần 3–5 của VERIFY-REPORT.md
 npm run build:content && npm run validate:content
 ```
