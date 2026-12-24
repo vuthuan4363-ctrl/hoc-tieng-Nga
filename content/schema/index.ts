@@ -62,6 +62,7 @@ export const ART_NAMES = [
   'skills',
   'commute',
   'voyage',
+  'moving',
   'game-match',
   'game-listen',
   'game-stress',

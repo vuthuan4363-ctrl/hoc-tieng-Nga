@@ -1318,6 +1318,34 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       </g>
     </>
   ),
+  moving: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <rect x="40" y="100" width="130" height="146" rx="6" fill="#E9EDFF" />
+        <g fill="#93A2FF">
+          <rect x="58" y="126" width="36" height="30" rx="4" />
+          <rect x="116" y="126" width="36" height="30" rx="4" />
+          <rect x="58" y="176" width="36" height="30" rx="4" />
+          <rect x="116" y="176" width="36" height="30" rx="4" />
+        </g>
+        <rect x="88" y="204" width="34" height="42" rx="4" fill="#5670F5" />
+        <path d="M0 246 H400 V344 H0z" fill="#22308F" />
+        <g transform="translate(0 -24)">
+          <rect x="200" y="176" width="120" height="86" rx="8" fill={`url(#${id}-red)`} />
+          <path d="M320 200 h40 l26 30 v32 h-66z" fill={`url(#${id}-red)`} />
+          <path d="M330 208 h26 l18 22 h-44z" fill="#E9EDFF" />
+          <circle cx="236" cy="266" r="15" fill="#1A1F4D" />
+          <circle cx="350" cy="266" r="15" fill="#1A1F4D" />
+          <circle cx="236" cy="266" r="5" fill="#E9EDFF" />
+          <circle cx="350" cy="266" r="5" fill="#E9EDFF" />
+          <rect x="222" y="140" width="40" height="36" rx="3" fill={`url(#${id}-gold)`} />
+          <rect x="266" y="150" width="34" height="26" rx="3" fill={`url(#${id}-gold)`} />
+          <path d="M222 156 h40 M283 150 v26" stroke="#B57A00" stroke-width="3" />
+        </g>
+      </g>
+    </>
+  ),
   skills: (id) => (
     <>
       <Sky id={id} />
