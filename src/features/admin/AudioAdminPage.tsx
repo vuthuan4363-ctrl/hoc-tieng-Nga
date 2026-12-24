@@ -38,7 +38,7 @@ export interface AudioIssue {
 }
 
 type Issues = Record<string, AudioIssue>;
-type Filter = 'all' | 'flagged' | 'human';
+type Filter = 'all' | 'flagged' | 'auto' | 'human';
 const META = 'audioIssues';
 
 const kindLabel = (k: IssueKind) => ISSUE_KINDS.find(([v]) => v === k)?.[1] ?? k;
@@ -77,8 +77,28 @@ function ItemRow({
           {item.where} · giọng {item.human ? 'người thật' : item.voice} · tên file{' '}
           <code>{item.key}.mp3</code>
         </span>
+        {!item.human && item.asr && !item.asr.ok && (
+          <span class={p.sub}>Whisper nghe thành «{item.asr.heard ?? ''}»</span>
+        )}
+        {item.ik && !item.ik.ok && <span class={p.sub}>Ngữ điệu: {item.ik.fails.join('; ')}</span>}
+        {item.credit && (
+          <span class={p.sub}>
+            Bản thu: {item.credit.author} · {item.credit.license} · {item.credit.source}
+          </span>
+        )}
         <div class="row">
           {item.human && <Badge tone="ok">Người thật</Badge>}
+          {!item.human && item.asr && (
+            <Badge tone={item.asr.ok ? 'ok' : 'bad'}>
+              Whisper {item.asr.ok ? 'nghe đúng' : 'nghe lệch'} · giống{' '}
+              {Math.round(item.asr.score * 100)}%
+            </Badge>
+          )}
+          {item.ik && (
+            <Badge tone={item.ik.ok ? 'ok' : 'bad'}>
+              {item.ik.ok ? 'Ngữ điệu đạt mẫu ИК' : 'Ngữ điệu chưa đạt mẫu ИК'}
+            </Badge>
+          )}
           {issue && (
             <Badge tone="bad">
               {kindLabel(issue.kind)}
@@ -185,8 +205,16 @@ export default function AudioAdminPage() {
   const name = reviewer ?? st.data.reviewer;
   const group = groups.find((g) => g.id === groupId) ?? groups[0];
   if (!group) return <p>Chưa có audio.</p>;
+  const machineFlag = (it: AudioIndexItem) =>
+    (!it.human && it.asr?.ok === false) || it.ik?.ok === false;
   const shown = group.items.filter((it) =>
-    filter === 'flagged' ? !!all[it.key] : filter === 'human' ? it.human : true,
+    filter === 'flagged'
+      ? !!all[it.key]
+      : filter === 'auto'
+        ? machineFlag(it)
+        : filter === 'human'
+          ? it.human
+          : true,
   );
   const count = Object.keys(all).length;
   const flaggedIn = (g: AudioIndexGroup) => g.items.filter((it) => all[it.key]).length;
@@ -260,6 +288,7 @@ export default function AudioAdminPage() {
             <option key={g.id} value={g.id}>
               {g.title} — {g.items.length} đoạn
               {flaggedIn(g) ? ` · ${flaggedIn(g)} lỗi` : ''}
+              {g.items.some(machineFlag) ? ` · máy báo ${g.items.filter(machineFlag).length}` : ''}
             </option>
           ))}
         </select>
@@ -293,6 +322,7 @@ export default function AudioAdminPage() {
             [
               ['all', 'Tất cả'],
               ['flagged', 'Đã đánh dấu lỗi'],
+              ['auto', 'Máy báo lệch'],
               ['human', 'Người thật'],
             ] as const
           ).map(([v, l]) => (

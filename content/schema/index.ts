@@ -551,7 +551,23 @@ export const unitSchema = z
     pronunciation: section({
       id,
       blocks: z.array(blockSchema).min(1),
-      drill: z.array(audioTextSchema.extend({ vi: z.string().optional() })).min(3),
+      drill: z
+        .array(
+          audioTextSchema.extend({
+            vi: z.string().optional(),
+            /**
+             * Ngữ điệu mẫu: mỗi cụm ngữ điệu (синта́гма) một mục, theo thứ tự trong câu — từ mang tâm
+             * ngữ điệu (viết như trong câu, có trọng âm) và loại ИК. ИК-5 cần hai mục liền nhau: từ lên
+             * giọng rồi từ hạ giọng. Dùng lúc build để chỉnh cao độ audio giọng máy theo mẫu
+             * (scripts/verify/intonation.py) và kiểm lại bằng cách đo F0.
+             */
+            ik: z
+              .array(z.object({ word: ru, type: z.number().int().min(1).max(5) }).strict())
+              .min(1)
+              .optional(),
+          }),
+        )
+        .min(3),
       exercises: z.array(id).min(1),
     }),
     /** 6. Luyện tập: 15–40 bài, thứ tự từ dễ đến khó. */
@@ -886,6 +902,8 @@ export interface Catalog {
    * Trình phát ưu tiên các file này thay cho giọng máy.
    */
   humanAudio: string[];
+  /** Số đơn vị nội dung đã kiểm chứng tự động / tổng số (catalog cũ không có). */
+  autoVerified?: { total: number; ok: number };
 }
 
 /** Một đoạn audio trong danh sách nghe duyệt (#/admin/audio). */
@@ -897,6 +915,21 @@ export interface AudioIndexItem {
   /** Nơi dùng đoạn này, ví dụ "vocab.moj", "dialogue", "a1-02.p11". */
   where: string;
   human: boolean;
+  /** Kiểm phát âm bằng Whisper: điểm giống văn bản (0..1), đạt hay không, câu máy nghe được. */
+  asr?: { ok: boolean; score: number; heard?: string };
+  /** Câu luyện ngữ điệu: đạt mẫu ИК khi đo F0 không, lý do không đạt. */
+  ik?: { ok: boolean; fails: string[] };
+  /** Bản thu người thật lấy từ Wikimedia Commons / Lingua Libre: tác giả, giấy phép, nguồn. */
+  credit?: { author: string; license: string; source: string };
+}
+
+/** public/data/common/audio-credits.json — ghi công từng bản thu người thật lấy từ Commons. */
+export interface AudioCredit {
+  text: string;
+  file: string;
+  author: string;
+  license: string;
+  source: string;
 }
 
 /** Nhóm audio theo Unit (hoặc từ điển cấp, test xếp lớp, thư viện bài tập). */
@@ -937,4 +970,6 @@ export interface ReviewItem {
   title: string;
   reviewed: boolean;
   reviewer: string | null;
+  /** Kiểm chứng tự động (trọng âm đối chiếu từ điển mở, audio Whisper, ngữ điệu F0); xem docs/VERIFY.md. */
+  auto?: { ok: boolean; notes: string[] };
 }

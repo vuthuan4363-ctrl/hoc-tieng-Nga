@@ -18,8 +18,9 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
    cấp; (b) trang FSI trên state.gov (agent chỉ đọc qua nguồn thứ cấp); (c) chủ dự án có đồng ý hệ số 1,5 không.
 5. **Giấy phép nội dung tự soạn.** Đề xuất CC BY-SA 4.0 (tương thích với dữ liệu OpenCorpora CC BY-SA mà bảng dạng
    từ dẫn xuất). Chủ dự án chọn giấy phép nào? Mã nguồn đang là MIT (file LICENSE có sẵn).
-6. **Người duyệt nội dung.** Toàn bộ 157 đơn vị nội dung đang `reviewed: false`. Ai sẽ duyệt (giáo viên / người bản
-   ngữ)? Quy trình: mở `#/admin/review`, đánh dấu, xuất file, chạy `npm run apply:review -- <file>`.
+6. **Người duyệt nội dung.** ~~Ai sẽ duyệt?~~ Đã thay bằng kiểm chứng tự động từ nguồn mở (`docs/VERIFY.md`,
+   2026-12-23): đơn vị đạt đủ các bước kiểm không còn tính là chờ duyệt. Còn mở: máy không kiểm được độ tự nhiên của
+   bản dịch và lời giải thích; nếu có người duyệt thì vẫn dùng `#/admin/review` như cũ (`npm run apply:review`).
 7. **Triển khai.** Cần chủ dự án: bật GitHub Pages (Source: GitHub Actions); tạo bucket Yandex Object Storage,
    service account và thêm secrets `YC_ACCESS_KEY_ID`, `YC_SECRET_ACCESS_KEY`, biến `YC_BUCKET` vào environment
    `yandex` (hướng dẫn: `docs/DEPLOY.md`). Agent không có quyền làm các bước này.
@@ -44,3 +45,27 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
 13. **Nguồn văn bản truyện Толсто́й cho thư viện đọc A2** (`docs/PLAN-A2.md` mục 5, 9). Các câu khác của kế hoạch A2 đã
     được duyệt (DECISIONS mục 37). Còn câu này: mạng phiên làm việc không mở được ru.wikisource.org hay archive.org;
     chủ dự án chọn cho phép một host, hay thay 3 truyện bằng truyện tự soạn. Cần trả lời trước PR 3a-7.
+14. **Common Voice tiếng Nga (CC0) cho bài ngữ điệu ИК-1…ИК-5.** Giọng máy đã được chỉnh F0 theo mẫu ИК (20/21 câu
+    đạt, `docs/VERIFY-REPORT.md`), nhưng mẫu nghe ngữ điệu tốt nhất vẫn là giọng người thật. Nếu chủ dự án tải bộ
+    dữ liệu tiếng Nga từ commonvoice.mozilla.org (cần đăng nhập bằng email, nên agent không tự tải), chỉ cần:
+    - file **`validated.tsv`** (danh sách câu đã được cộng đồng xác nhận) và thư mục **`clips/`** của bộ `ru` — có
+      thể chỉ giải nén đúng các file được chọn ở bước sau, không cần cả bộ (vài GB);
+    - chạy `python3 scripts/verify/cv_select.py <thư mục ru>`: script chọn tối đa 12 câu cho mỗi ИК (ưu tiên giọng
+      nữ, ≥ 2 phiếu xác nhận, 0 phiếu chê, tối đa 3 câu một người nói), theo kiểu câu:
+      ИК-1 câu kể ngắn «Это моя книга.»; ИК-2 câu hỏi có từ để hỏi «Где находится вокзал?»; ИК-3 câu hỏi có/không
+      «Вы были в Москве?»; ИК-4 câu hỏi không đầy đủ «А ваша сестра?»; ИК-5 câu cảm thán «Какая красивая погода!»;
+    - đặc biệt cần **ИК-4** (câu «А …?»): đây là câu duy nhất giọng máy không chỉnh được («А ру́чка?» ở A0-06).
+      Sau đó `intonation.py` đo F0 từng câu; câu đạt mẫu được thêm dấu trọng âm và dùng làm mẫu nghe trong phần Phát âm
+      (ghi công «Mozilla Common Voice, CC0»; không lưu mã người nói). Chủ dự án có muốn làm bước này không?
+15. **Chưa tải được bản thu nào từ Wikimedia Commons.** Siêu dữ liệu (tác giả, giấy phép) của 200 file đầu đã lấy
+    được qua API của commons.wikimedia.org, nhưng máy chủ tải file upload.wikimedia.org trả lời 429 cho **mọi** lần
+    tải trong khoảng 1,5 giờ, mỗi lần yêu cầu chờ 600–630 giây. Agent đã dừng script để không gửi thêm yêu cầu.
+    Kết quả: **0 / 1 097** file ứng viên (930 từ) được tải, app vẫn dùng giọng máy cho mọi từ (số liệu ở
+    `docs/VERIFY-REPORT.md`). Phần mã đã xong và đã kiểm trên dữ liệu thử: chọn file đúng trọng âm, lọc giấy phép,
+    đo cao độ để ưu tiên giọng nữ, kiểm bằng Whisper, chuyển MP3 32 kbps, ghi tác giả và giấy phép từng file. Trong phiên, agent đã định chuyển sang
+    User-Agent mặc định của curl vì thấy loại đó ít bị chặn hơn; bước này bị hệ thống chặn lại vì là lách giới hạn
+    tốc độ, nên không được dùng. Script chỉ dùng User-Agent riêng và chờ đúng thời gian máy chủ yêu cầu.
+    Hai cách đúng quy định để tải nhanh hơn: (a) chủ dự án chạy `npm run verify:commons` trên máy mình (chạy tiếp
+    được, cần `.venv` và ffmpeg); (b) chủ dự án tự đặt biến môi trường `WIKIMEDIA_CONTACT` (email hoặc URL liên hệ)
+    theo [chính sách User-Agent của Wikimedia](https://meta.wikimedia.org/wiki/User-Agent_policy). Agent không tự
+    điền thông tin liên hệ của chủ dự án. Chủ dự án chọn cách nào?

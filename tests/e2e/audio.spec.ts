@@ -122,3 +122,48 @@ test('#/admin/audio: nghe theo Unit, đánh dấu lỗi và xuất JSON', async 
   });
   expect(data.issues[0]!.humanFile).toMatch(/^public\/audio\/human\/[a-z0-9]+\.mp3$/);
 });
+
+test('#/admin/audio: hiện kết quả kiểm tự động (Whisper, ngữ điệu ИК) và lọc «Máy báo lệch»', async ({
+  page,
+}) => {
+  await gotoApp(page, '/admin/audio');
+  await page.getByLabel('Nhóm audio').selectOption('a0-06');
+  // Câu luyện ngữ điệu được đo F0: «Э́то кни́га?» đạt mẫu ИК-3.
+  const ok = page.locator('main ul li', { hasText: 'Э́то кни́га?' }).first();
+  await expect(ok.getByText('Ngữ điệu đạt mẫu ИК')).toBeVisible();
+  await expect(ok.getByText(/^Whisper nghe đúng · giống \d+%$/)).toBeVisible();
+  // «А ру́чка?» (ИК-4) chỉnh không đạt: được báo và nằm trong bộ lọc «Máy báo lệch».
+  // Người dùng chạm vào nhãn của lựa chọn (radio nằm trong nhãn).
+  await page.locator('label', { hasText: 'Máy báo lệch' }).click();
+  await expect(page.getByLabel('Máy báo lệch')).toBeChecked();
+  await expect(page.locator('main ul li', { hasText: 'А ру́чка?' }).first()).toBeVisible();
+  await expect(page.getByText('Ngữ điệu chưa đạt mẫu ИК').first()).toBeVisible();
+  await expect(page.getByText(/^Ngữ điệu: ИК-4/).first()).toBeVisible();
+  // Không tràn ngang ở khổ điện thoại dù lý do dài.
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+    await page.evaluate(() => document.documentElement.clientWidth),
+  );
+  await expectNoSeriousA11y(page, 'admin-audio-auto');
+});
+
+test('#/admin/review: đơn vị đã kiểm chứng tự động không còn trong «Chờ duyệt»', async ({
+  page,
+}) => {
+  await gotoApp(page, '/admin/review');
+  // Người dùng chạm vào nhãn của lựa chọn (radio nằm trong nhãn).
+  await page.locator('label', { hasText: 'Đã kiểm tự động' }).click();
+  await expect(page.getByLabel('Đã kiểm tự động')).toBeChecked();
+  const first = page.locator('main ul li').first();
+  await expect(first.getByText('đã kiểm chứng tự động')).toBeVisible();
+  const id = (await first
+    .locator('span')
+    .filter({ hasText: ' · content/' })
+    .first()
+    .textContent())!.split(' · ')[0]!;
+  // Người dùng chạm vào nhãn của lựa chọn (radio nằm trong nhãn).
+  await page.locator('label', { hasText: 'Chờ duyệt' }).click();
+  await expect(page.getByLabel('Chờ duyệt')).toBeChecked();
+  await expect(page.getByText(`${id} · content/`, { exact: false })).toHaveCount(0);
+  // Đơn vị máy chưa kiểm được ghi rõ lý do.
+  await expect(page.getByRole('list', { name: 'Máy chưa kiểm chứng được' }).first()).toBeVisible();
+});

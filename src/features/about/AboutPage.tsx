@@ -1,7 +1,57 @@
 import { Card, Note } from '../../components/ui';
+import { useState } from 'preact/hooks';
+import { loadAudioCredits, loadCatalog } from '../../lib/data';
+import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
 
+/** Ghi công từng bản thu người thật (CC BY / CC BY-SA yêu cầu ghi tác giả, giấy phép, nguồn). */
+function HumanAudioCredits() {
+  const [open, setOpen] = useState(false);
+  const st = useAsync(() => (open ? loadAudioCredits() : Promise.resolve(null)), [open]);
+  return (
+    <Card>
+      <h2>Bản thu người thật</h2>
+      <p>
+        Một số từ vựng dùng bản thu phát âm của cộng đồng Wiktionary và Lingua Libre trên Wikimedia
+        Commons thay cho giọng máy. Mỗi file giữ giấy phép gốc; đã cắt khoảng lặng, chuẩn hoá âm
+        lượng và chuyển sang MP3 32 kbps.
+      </p>
+      <details onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
+        <summary>Danh sách tác giả và giấy phép từng file</summary>
+        {st.status === 'ok' && st.data && (
+          <div class="table-wrap" tabIndex={0} role="region" aria-label="Ghi công bản thu">
+            <table class="data-table">
+              <caption>{st.data.length} bản thu</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Từ</th>
+                  <th scope="col">Tác giả</th>
+                  <th scope="col">Giấy phép</th>
+                  <th scope="col">File gốc</th>
+                </tr>
+              </thead>
+              <tbody>
+                {st.data.map((c) => (
+                  <tr key={c.file}>
+                    <td lang="ru">{c.text}</td>
+                    <td>{c.author}</td>
+                    <td>{c.license}</td>
+                    <td>{c.file.replace(/^File:/, '')}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+        {st.status === 'error' && <p>Không tải được danh sách.</p>}
+      </details>
+    </Card>
+  );
+}
+
 export default function AboutPage() {
+  const cat = useAsync(() => loadCatalog(), []);
+  const auto = cat.status === 'ok' ? cat.data.autoVerified : undefined;
   return (
     <section class="stack">
       <div class={p.pageHead}>
@@ -31,9 +81,25 @@ export default function AboutPage() {
           Bài học, hội thoại, câu ví dụ và bài tập được soạn mới cho dự án này (có sự hỗ trợ của
           AI). Không sao chép giáo trình có bản quyền.
         </p>
-        <Note tone="gold" title="Nội dung đang chờ duyệt">
-          Toàn bộ nội dung hiện đang chờ giáo viên hoặc người bản ngữ duyệt. Nếu thấy chỗ chưa
-          chuẩn, hãy báo cho nhóm phát triển; bài đã duyệt sẽ được cập nhật trong các phiên bản sau.
+        <Note tone="gold" title="Kiểm chứng nội dung">
+          <p>
+            Mọi từ có dấu trọng âm được đối chiếu tự động với hai từ điển mở (OpenRussian và
+            Wiktionary); bảng 6 cách được so với bảng biến cách của từ điển; audio giọng máy được
+            phần mềm nhận dạng giọng nói (Whisper, chạy offline) nghe lại; câu luyện ngữ điệu được
+            đo cao độ so với mẫu ИК.
+            {auto && auto.total > 0 && (
+              <>
+                {' '}
+                Hiện có {auto.ok} / {auto.total} đơn vị nội dung (
+                {Math.round((auto.ok / auto.total) * 100)}%) đạt đủ các bước kiểm này; phần còn lại
+                đang chờ người duyệt.
+              </>
+            )}
+          </p>
+          <p>
+            Máy không đánh giá được độ tự nhiên của bản dịch và lời giải thích. Nếu thấy chỗ chưa
+            chuẩn, hãy báo cho nhóm phát triển.
+          </p>
         </Note>
       </Card>
       <Card>
@@ -68,6 +134,16 @@ export default function AboutPage() {
                 <td>Từ điển OpenCorpora: CC BY-SA; pymorphy3: MIT</td>
               </tr>
               <tr>
+                <td>OpenRussian, Wiktionary (qua kaikki.org)</td>
+                <td>Đối chiếu trọng âm và bảng 6 cách lúc đóng gói (không đóng gói vào app)</td>
+                <td>CC BY-SA 4.0 (Wiktionary: CC BY-SA 4.0 và GFDL)</td>
+              </tr>
+              <tr>
+                <td>Bản thu phát âm trên Wikimedia Commons / Lingua Libre</td>
+                <td>Audio người thật cho từ vựng (danh sách từng file bên dưới)</td>
+                <td>CC0 / CC BY / CC BY-SA, ghi theo từng file</td>
+              </tr>
+              <tr>
                 <td>ts-fsrs</td>
                 <td>Lịch ôn tập ngắt quãng</td>
                 <td>MIT</td>
@@ -81,6 +157,7 @@ export default function AboutPage() {
           </table>
         </div>
       </Card>
+      <HumanAudioCredits />
       <Card>
         <h2>Giấy phép</h2>
         <p>Mã nguồn: MIT. Nội dung tự soạn: CC BY-SA 4.0 (đề xuất, chờ chủ dự án xác nhận).</p>

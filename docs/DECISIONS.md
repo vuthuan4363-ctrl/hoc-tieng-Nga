@@ -256,3 +256,24 @@ Mỗi mục: quyết định — lý do — hệ quả.
       (бу́ду сдать → сдава́ть), không dùng câu cần sửa hai từ (бу́ду купи́ть → куплю́).
     - **Mục lục bảng tra** cuộn tới tiêu đề có `scroll-margin-top` bằng chiều cao thanh trên; trước đây trên điện
       thoại tiêu đề bị thanh dính che (test e2e mới hỏng trên mã cũ).
+
+44. **Kiểm chứng nội dung tự động thay cho người bản ngữ duyệt** (PR «Kiểm chứng nội dung tự động», 2026-12-23;
+    chi tiết `docs/VERIFY.md`).
+    - **Hai nguồn trọng âm mở**: OpenRussian (CC BY-SA 4.0) và Wiktionary qua kaikki.org (CC BY-SA 4.0). Chỉ dùng để
+      đối chiếu; dữ liệu không đóng gói vào app. 12 dạng sai đã sửa theo nguồn (ghi công trong `CREDITS.md`).
+    - **Không chọn từ gốc «có khả năng nhất»** khi một cách viết thuộc nhiều từ gốc: so với hợp mọi trọng âm. Lọc theo
+      từ gốc đã từng đề xuất sửa sai (дорого́й → доро́гой, е́ду → еду́); bỏ hướng đó.
+    - **Biến thể** chỉ khi hai nguồn khác nhau ở cùng một từ gốc. Khi có, `validate:content` cảnh báo nếu nội dung
+      chưa nhắc dạng còn lại («cũng nói …») để dạy cả hai. Hiện chưa có biến thể nào.
+    - **Audio giọng máy** kiểm bằng Whisper offline; ngưỡng 90% độ giống sau chuẩn hoá. Whisper nhỏ hay nghe nhầm từ
+      đơn, nên file bị báo được nghe lại bằng mô hình `medium`; file còn bị báo hiện ở `#/admin/audio`.
+    - **Ngữ điệu ИК**: chỉnh F0 bằng Praat/PSOLA theo mẫu, đo lại, kiểm Whisper còn nghe đúng; không đạt thì giữ audio
+      gốc và báo (không phát hành audio bị méo). Trường `pronunciation.drill[].ik` mô tả từ tâm và loại ИК.
+    - **Bản thu Commons / Lingua Libre** thay giọng máy cho từ đơn khi: giấy phép từng file là CC0 / CC BY / CC BY-SA,
+      mục Wiktionary chứa file có đúng trọng âm của nội dung (không nhận file của từ đồng tự khác trọng âm), Whisper
+      nghe đúng. Ưu tiên giọng nữ (cao độ trung vị > 165 Hz); không có thì nhận giọng nam (yêu cầu «chỉ giọng nữ»
+      trước đây áp dụng cho hội thoại giọng máy).
+    - **Nhãn chờ duyệt**: đơn vị đạt đủ các bước không còn tính là chờ duyệt (trang Giới thiệu ghi tỉ lệ);
+      `#/admin/review` giữ nguyên để người duyệt dùng khi có, kèm lý do máy chưa kiểm được.
+    - **Parselmouth (GPLv3)** chỉ là công cụ build, không phân phối cùng app, nên không ảnh hưởng giấy phép MIT của mã
+      nguồn.

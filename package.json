@@ -29,7 +29,14 @@
     "apply:review": "tsx scripts/apply-review.ts",
     "check": "npm run lint && npm run format:check && npm run typecheck && npm run validate:content && npm test",
     "build:fonts": "tsx scripts/copy-fonts.ts && prettier --write src/styles/fonts.css",
-    "audio:list": "tsx scripts/recording-list.ts"
+    "audio:list": "tsx scripts/recording-list.ts",
+    "verify:fetch": "bash scripts/verify/fetch-sources.sh",
+    "verify:stress": "tsx scripts/verify/collect-stressed.ts && python3 scripts/verify/verify_stress.py index && python3 scripts/verify/verify_stress.py check && prettier --write docs/VERIFY-REPORT.md content/_generated/stress-verify.json content/_generated/stress-fixes.json --log-level warn",
+    "verify:stress:apply": "tsx scripts/verify/collect-stressed.ts && python3 scripts/verify/verify_stress.py check --apply && prettier --write docs/VERIFY-REPORT.md content/_generated/stress-verify.json content/_generated/stress-fixes.json --log-level warn",
+    "verify:asr": "npx tsx scripts/verify/audio-manifest.ts > .cache/verify/audio-manifest.json && .venv/bin/python scripts/verify/asr_check.py --model small && .venv/bin/python scripts/verify/asr_check.py --model medium --flagged && .venv/bin/python scripts/verify/asr_check.py --summary && prettier --write content/audio/asr.json && npm run verify:report",
+    "verify:report": ".venv/bin/python scripts/verify/report_audio.py && prettier --write docs/VERIFY-REPORT.md",
+    "verify:intonation": ".venv/bin/python scripts/verify/intonation.py",
+    "verify:commons": ".venv/bin/python scripts/verify/commons_audio.py"
   },
   "dependencies": {
     "idb": "^8.0.4",

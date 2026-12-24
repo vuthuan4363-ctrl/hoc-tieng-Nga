@@ -1,0 +1,1812 @@
+{
+ "items": {
+  "1h2shzhqvvz": {
+   "unit": "a0-06",
+   "text": "Э́то кни́га.",
+   "ik": [
+    {
+     "word": "кни́га",
+     "type": 1
+    }
+   ],
+   "file": "public/audio/a0/1h2shzhqvvz.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-1: âm nhấn cao hơn phần trước 9.5 nửa cung (nghe như ИК-3)"
+    ],
+    "measure": {
+     "ИК-1": [
+      {
+       "pre": 5.4,
+       "center": 5.3,
+       "centerMax": 14.9,
+       "post": -2.2,
+       "end": -3.3
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-1": [
+       {
+        "pre": 0.6,
+        "center": -1.2,
+        "centerMax": 0.4,
+        "post": -3.5,
+        "end": -4.2
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "a05953da373bee64566487a8ebbdf9a3",
+   "refHz": 210.4,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-1": [
+     {
+      "pre": 0.6,
+      "center": -1.2,
+      "centerMax": 0.4,
+      "post": -3.5,
+      "end": -4.2
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Э́то",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "кни́га",
+     "start": 0.26,
+     "end": 0.76
+    }
+   ]
+  },
+  "17ejqqiq7am": {
+   "unit": "a0-06",
+   "text": "Э́то кни́га?",
+   "ik": [
+    {
+     "word": "кни́га",
+     "type": 3
+    }
+   ],
+   "file": "public/audio/common/17ejqqiq7am.mp3",
+   "before": {
+    "ok": true,
+    "fails": [],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": -0.2,
+       "center": 2.1,
+       "centerMax": 3.8,
+       "post": -0.4,
+       "end": -6.2
+      }
+     ]
+    }
+   },
+   "outMd5": "72ea4f5f981ace9169f55194f3e19424",
+   "refHz": 255.7,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -0.2,
+      "center": 2.1,
+      "centerMax": 3.8,
+      "post": -0.4,
+      "end": -6.2
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Э́то",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "кни́га",
+     "start": 0.28,
+     "end": 0.74
+    }
+   ]
+  },
+  "1rux0e27xua": {
+   "unit": "a0-06",
+   "text": "Что э́то?",
+   "ik": [
+    {
+     "word": "Что",
+     "type": 2
+    }
+   ],
+   "file": "public/audio/a0/1rux0e27xua.mp3",
+   "before": {
+    "ok": true,
+    "fails": [],
+    "measure": {
+     "ИК-2": [
+      {
+       "pre": null,
+       "center": 7.6,
+       "centerMax": 7.9,
+       "post": 2.2,
+       "end": -0.9
+      }
+     ]
+    }
+   },
+   "outMd5": "0fb631e76a1c72969d1c3ce7cf8a9525",
+   "refHz": 241.8,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-2": [
+     {
+      "pre": null,
+      "center": 7.6,
+      "centerMax": 7.9,
+      "post": 2.2,
+      "end": -0.9
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Что",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "э́то",
+     "start": 0.24,
+     "end": 0.44
+    }
+   ]
+  },
+  "2dgfbgvo9j5": {
+   "unit": "a0-06",
+   "text": "Где ру́чка?",
+   "ik": [
+    {
+     "word": "Где",
+     "type": 2
+    }
+   ],
+   "file": "public/audio/a0/2dgfbgvo9j5.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-2: sau tâm chỉ hạ -2.1 nửa cung (cần ≥ 3.0)"
+    ],
+    "measure": {
+     "ИК-2": [
+      {
+       "pre": null,
+       "center": -1.2,
+       "centerMax": 4.5,
+       "post": 0.9,
+       "end": -1.5
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-2": [
+       {
+        "pre": 1.5,
+        "center": 0.2,
+        "centerMax": 1.6,
+        "post": -4.2,
+        "end": -5.4
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "290b87e9bcfdb73c58a49063b621ad81",
+   "refHz": 277.5,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-2": [
+     {
+      "pre": 1.5,
+      "center": 0.2,
+      "centerMax": 1.6,
+      "post": -4.2,
+      "end": -5.4
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Где",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": "ру́чка",
+     "start": 0.32,
+     "end": 0.8
+    }
+   ]
+  },
+  "25dbeihknat": {
+   "unit": "a0-06",
+   "text": "А ру́чка?",
+   "ik": [
+    {
+     "word": "ру́чка",
+     "type": 4
+    }
+   ],
+   "file": "public/audio/a0/25dbeihknat.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-4: cuối câu không đi lên đủ (cần ≥ 3 nửa cung so với âm nhấn)"
+    ],
+    "measure": {
+     "ИК-4": [
+      {
+       "pre": -3.2,
+       "center": 2.0,
+       "centerMax": 3.9,
+       "post": -0.1,
+       "end": -10.8
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": false,
+     "fails": [
+      "sau khi chỉnh, Whisper nghe thành «Орочка!»"
+     ],
+     "measure": {
+      "ИК-4": [
+       {
+        "pre": -0.8,
+        "center": -1.2,
+        "centerMax": -1.0,
+        "post": 2.3,
+        "end": 4.3
+       }
+      ]
+     },
+     "asr": 0.769
+    },
+    {
+     "scale": 0.8,
+     "ok": false,
+     "fails": [
+      "sau khi chỉnh, Whisper nghe thành «Орочка!»"
+     ],
+     "measure": {
+      "ИК-4": [
+       {
+        "pre": -0.6,
+        "center": -1.0,
+        "centerMax": -0.8,
+        "post": 2.1,
+        "end": 3.1
+       }
+      ]
+     },
+     "asr": 0.769
+    },
+    {
+     "scale": 0.65,
+     "ok": false,
+     "fails": [
+      "sau khi chỉnh, Whisper nghe thành «Орочка!»"
+     ],
+     "measure": {
+      "ИК-4": [
+       {
+        "pre": -0.5,
+        "center": -0.8,
+        "centerMax": -0.6,
+        "post": 1.8,
+        "end": 2.6
+       }
+      ]
+     },
+     "asr": 0.769
+    }
+   ],
+   "outMd5": "093a8b2e5b9c5c5da331081abbe3608c",
+   "refHz": 296.6,
+   "ok": false,
+   "fails": [
+    "ИК-4: cuối câu không đi lên đủ (cần ≥ 3 nửa cung so với âm nhấn)",
+    "chỉnh không đạt, giữ audio gốc"
+   ],
+   "measure": {
+    "ИК-4": [
+     {
+      "pre": -3.2,
+      "center": 2.0,
+      "centerMax": 3.9,
+      "post": -0.1,
+      "end": -10.8
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "А",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": "ру́чка",
+     "start": 0.2,
+     "end": 0.58
+    }
+   ]
+  },
+  "18tume3tv4x": {
+   "unit": "a0-06",
+   "text": "Ма́ма до́ма?",
+   "ik": [
+    {
+     "word": "до́ма",
+     "type": 3
+    }
+   ],
+   "file": "public/audio/a0/18tume3tv4x.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-3: âm nhấn chỉ lên -0.4 nửa cung (cần ≥ 4)",
+     "ИК-3: sau tâm không hạ đủ (-0.6 nửa cung, cần ≥ 3)"
+    ],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": 0.8,
+       "center": -2.0,
+       "centerMax": 0.4,
+       "post": 0.9,
+       "end": 1.0
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-3": [
+       {
+        "pre": -0.8,
+        "center": 4.1,
+        "centerMax": 6.4,
+        "post": 0.8,
+        "end": -2.1
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "0c5b7547b168f2d2d38f21b566f48bdb",
+   "refHz": 257.0,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -0.8,
+      "center": 4.1,
+      "centerMax": 6.4,
+      "post": 0.8,
+      "end": -2.1
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Ма́ма",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": "до́ма",
+     "start": 0.42,
+     "end": 0.62
+    }
+   ]
+  },
+  "esy90o2pfw": {
+   "unit": "a2-04",
+   "text": "Вы не зна́ете, где нахо́дится вход?",
+   "ik": [
+    {
+     "word": "зна́ете",
+     "type": 3
+    }
+   ],
+   "file": "public/audio/a2/esy90o2pfw.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-3: âm nhấn chỉ lên 0.5 nửa cung (cần ≥ 4)",
+     "ИК-3: sau tâm không hạ đủ (1.9 nửa cung, cần ≥ 3)"
+    ],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": 1.4,
+       "center": -0.1,
+       "centerMax": 1.9,
+       "post": -0.0,
+       "end": -0.3
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-3": [
+       {
+        "pre": -0.8,
+        "center": 4.1,
+        "centerMax": 6.6,
+        "post": -0.7,
+        "end": -2.0
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "02ccc0aeaa104c923c4e5c0f104a94c6",
+   "refHz": 252.4,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -0.8,
+      "center": 4.1,
+      "centerMax": 6.6,
+      "post": -0.7,
+      "end": -2.0
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Вы",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "не",
+     "start": 0.22,
+     "end": 0.36
+    },
+    {
+     "word": "зна́ете",
+     "start": 0.36,
+     "end": 0.7
+    },
+    {
+     "word": "где",
+     "start": 0.84,
+     "end": 0.98
+    },
+    {
+     "word": "нахо́дится",
+     "start": 0.98,
+     "end": 1.44
+    },
+    {
+     "word": "вход",
+     "start": 1.44,
+     "end": 1.74
+    }
+   ]
+  },
+  "w4dymw60i0": {
+   "unit": "a2-04",
+   "text": "Апте́ка на сосе́дней у́лице?",
+   "ik": [
+    {
+     "word": "у́лице",
+     "type": 3
+    }
+   ],
+   "file": "public/audio/a2/w4dymw60i0.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-3: âm nhấn chỉ lên -0.9 nửa cung (cần ≥ 4)"
+    ],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": 1.4,
+       "center": -0.3,
+       "centerMax": 0.6,
+       "post": -4.5,
+       "end": -4.3
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-3": [
+       {
+        "pre": -0.6,
+        "center": 4.2,
+        "centerMax": 6.5,
+        "post": 1.4,
+        "end": -2.6
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "46c5e14e4db5175f49c604a4753b9830",
+   "refHz": 272.4,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -0.6,
+      "center": 4.2,
+      "centerMax": 6.5,
+      "post": 1.4,
+      "end": -2.6
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Апте́ка",
+     "start": 0.0,
+     "end": 0.5
+    },
+    {
+     "word": "на",
+     "start": 0.5,
+     "end": 0.64
+    },
+    {
+     "word": "сосе́дней",
+     "start": 0.64,
+     "end": 1.24
+    },
+    {
+     "word": "у́лице",
+     "start": 1.24,
+     "end": 1.72
+    }
+   ]
+  },
+  "piyd22nqeh": {
+   "unit": "a2-04",
+   "text": "Музе́й нахо́дится за мосто́м?",
+   "ik": [
+    {
+     "word": "мосто́м",
+     "type": 3
+    }
+   ],
+   "file": "public/audio/a2/piyd22nqeh.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-3: âm nhấn chỉ lên 0.4 nửa cung (cần ≥ 4)"
+    ],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": 1.8,
+       "center": -3.1,
+       "centerMax": 2.2,
+       "post": null,
+       "end": null
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-3": [
+       {
+        "pre": -0.8,
+        "center": 5.9,
+        "centerMax": 6.4,
+        "post": null,
+        "end": null
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "f2a31d1ff9b15857155bb3b3ba065cde",
+   "refHz": 257.7,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -0.8,
+      "center": 5.9,
+      "centerMax": 6.4,
+      "post": null,
+      "end": null
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Музе́й",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "word": "нахо́дится",
+     "start": 0.48,
+     "end": 0.96
+    },
+    {
+     "word": "за",
+     "start": 0.96,
+     "end": 1.18
+    },
+    {
+     "word": "мосто́м",
+     "start": 1.18,
+     "end": 1.64
+    }
+   ]
+  },
+  "27o5lovx16q": {
+   "unit": "a2-04",
+   "text": "Вы мо́жете показа́ть на ка́рте?",
+   "ik": [
+    {
+     "word": "мо́жете",
+     "type": 3
+    }
+   ],
+   "file": "public/audio/a2/27o5lovx16q.mp3",
+   "before": {
+    "ok": true,
+    "fails": [],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": -1.8,
+       "center": 1.4,
+       "centerMax": 5.1,
+       "post": 0.4,
+       "end": -3.3
+      }
+     ]
+    }
+   },
+   "outMd5": "a839e1f9b86e643abc0daf1378e7f27a",
+   "refHz": 284.3,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -1.8,
+      "center": 1.4,
+      "centerMax": 5.1,
+      "post": 0.4,
+      "end": -3.3
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Вы",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "мо́жете",
+     "start": 0.24,
+     "end": 0.56
+    },
+    {
+     "word": "показа́ть",
+     "start": 0.56,
+     "end": 1.1
+    },
+    {
+     "word": "на",
+     "start": 1.1,
+     "end": 1.22
+    },
+    {
+     "word": "ка́рте",
+     "start": 1.22,
+     "end": 1.68
+    }
+   ]
+  },
+  "1mka8hxgq28": {
+   "unit": "a2-08",
+   "text": "Кака́я краси́вая ёлка!",
+   "ik": [
+    {
+     "word": "Кака́я",
+     "type": 5
+    },
+    {
+     "word": "ёлка",
+     "type": 5
+    }
+   ],
+   "file": "public/audio/a2/1mka8hxgq28.mp3",
+   "before": {
+    "ok": true,
+    "fails": [],
+    "measure": {
+     "ИК-5": [
+      {
+       "pre": 0.6,
+       "center": 6.5,
+       "centerMax": 7.2,
+       "post": -5.9,
+       "end": -6.7,
+       "between": 2.1
+      }
+     ]
+    }
+   },
+   "outMd5": "9a598a2464176c68385cf46855b38813",
+   "refHz": 256.4,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-5": [
+     {
+      "pre": 0.6,
+      "center": 6.5,
+      "centerMax": 7.2,
+      "post": -5.9,
+      "end": -6.7,
+      "between": 2.1
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Кака́я",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": "краси́вая",
+     "start": 0.42,
+     "end": 1.1
+    },
+    {
+     "word": "ёлка",
+     "start": 1.1,
+     "end": 1.6
+    }
+   ]
+  },
+  "1xf4jr4q3ud": {
+   "unit": "a2-08",
+   "text": "Как здо́рово!",
+   "ik": [
+    {
+     "word": "Как",
+     "type": 5
+    },
+    {
+     "word": "здо́рово",
+     "type": 5
+    }
+   ],
+   "file": "public/audio/a2/1xf4jr4q3ud.mp3",
+   "before": {
+    "ok": true,
+    "fails": [],
+    "measure": {
+     "ИК-5": [
+      {
+       "pre": null,
+       "center": 5.8,
+       "centerMax": 7.1,
+       "post": -3.1,
+       "end": -5.8,
+       "between": 7.1
+      }
+     ]
+    }
+   },
+   "outMd5": "708085247584ec01212b2e42c49ea40c",
+   "refHz": 231.0,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-5": [
+     {
+      "pre": null,
+      "center": 5.8,
+      "centerMax": 7.1,
+      "post": -3.1,
+      "end": -5.8,
+      "between": 7.1
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Как",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": "здо́рово",
+     "start": 0.2,
+     "end": 0.8
+    }
+   ]
+  },
+  "1oxqz0d5e0t": {
+   "unit": "a2-08",
+   "text": "Ско́лько госте́й!",
+   "ik": [
+    {
+     "word": "Ско́лько",
+     "type": 5
+    },
+    {
+     "word": "госте́й",
+     "type": 5
+    }
+   ],
+   "file": "public/audio/a2/1oxqz0d5e0t.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-5: giữa hai tâm không giữ được giọng cao (1.4 nửa cung, cần ≥ 2)"
+    ],
+    "measure": {
+     "ИК-5": [
+      {
+       "pre": null,
+       "center": 4.2,
+       "centerMax": 5.6,
+       "post": null,
+       "end": null,
+       "between": 1.4
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-5": [
+       {
+        "pre": null,
+        "center": 3.5,
+        "centerMax": 5.9,
+        "post": -1.2,
+        "end": -1.2,
+        "between": 5.6
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "dd7529896b847347ee203c3cec03b23d",
+   "refHz": 276.0,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-5": [
+     {
+      "pre": null,
+      "center": 3.5,
+      "centerMax": 5.9,
+      "post": -1.2,
+      "end": -1.2,
+      "between": 5.6
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Ско́лько",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "word": "госте́й",
+     "start": 0.36,
+     "end": 0.96
+    }
+   ]
+  },
+  "1zj38p6e4jm": {
+   "unit": "a2-08",
+   "text": "Каки́е хоро́шие тради́ции!",
+   "ik": [
+    {
+     "word": "Каки́е",
+     "type": 5
+    },
+    {
+     "word": "тради́ции",
+     "type": 5
+    }
+   ],
+   "file": "public/audio/a2/1zj38p6e4jm.mp3",
+   "before": {
+    "ok": true,
+    "fails": [],
+    "measure": {
+     "ИК-5": [
+      {
+       "pre": 0.2,
+       "center": 5.9,
+       "centerMax": 6.0,
+       "post": -6.4,
+       "end": -8.4,
+       "between": 2.9
+      }
+     ]
+    }
+   },
+   "outMd5": "f915e297f361bcf39445ceafa2237967",
+   "refHz": 254.9,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-5": [
+     {
+      "pre": 0.2,
+      "center": 5.9,
+      "centerMax": 6.0,
+      "post": -6.4,
+      "end": -8.4,
+      "between": 2.9
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Каки́е",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "хоро́шие",
+     "start": 0.4,
+     "end": 0.94
+    },
+    {
+     "word": "тради́ции",
+     "start": 0.94,
+     "end": 1.62
+    }
+   ]
+  },
+  "elhcbubngt": {
+   "unit": "a2-11",
+   "text": "Положи́ соль!",
+   "ik": [
+    {
+     "word": "Положи́",
+     "type": 2
+    }
+   ],
+   "file": "public/audio/a2/elhcbubngt.mp3",
+   "before": {
+    "ok": true,
+    "fails": [],
+    "measure": {
+     "ИК-2": [
+      {
+       "pre": 1.1,
+       "center": 2.7,
+       "centerMax": 3.5,
+       "post": -7.0,
+       "end": -10.5
+      }
+     ]
+    }
+   },
+   "outMd5": "33095f5732e5aee27d6bb5b93c94570d",
+   "refHz": 292.6,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-2": [
+     {
+      "pre": 1.1,
+      "center": 2.7,
+      "centerMax": 3.5,
+      "post": -7.0,
+      "end": -10.5
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Положи́",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "word": "соль",
+     "start": 0.48,
+     "end": 0.84
+    }
+   ]
+  },
+  "255xj6ecm20": {
+   "unit": "a2-11",
+   "text": "Наре́жь, пожа́луйста, хлеб.",
+   "ik": [
+    {
+     "word": "Наре́жь",
+     "type": 2
+    }
+   ],
+   "file": "public/audio/a2/255xj6ecm20.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-2: âm nhấn cao hơn phần trước 10.5 nửa cung (nghe như ИК-3)"
+    ],
+    "measure": {
+     "ИК-2": [
+      {
+       "pre": 1.8,
+       "center": 6.7,
+       "centerMax": 12.3,
+       "post": -1.5,
+       "end": -2.9
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-2": [
+       {
+        "pre": 1.2,
+        "center": 1.2,
+        "centerMax": 1.5,
+        "post": -4.4,
+        "end": -5.4
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "728c455dfd67074d48071c07276e24ed",
+   "refHz": 237.4,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-2": [
+     {
+      "pre": 1.2,
+      "center": 1.2,
+      "centerMax": 1.5,
+      "post": -4.4,
+      "end": -5.4
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Наре́жь",
+     "start": 0.0,
+     "end": 0.56
+    },
+    {
+     "word": "пожа́луйста",
+     "start": 0.56,
+     "end": 0.84
+    },
+    {
+     "word": "хлеб",
+     "start": 1.28,
+     "end": 1.56
+    }
+   ]
+  },
+  "et99jl5juh": {
+   "unit": "a2-11",
+   "text": "Сади́тесь, пожа́луйста!",
+   "ik": [
+    {
+     "word": "Сади́тесь",
+     "type": 2
+    }
+   ],
+   "file": "public/audio/a2/et99jl5juh.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-2: âm nhấn cao hơn phần trước 6.5 nửa cung (nghe như ИК-3)"
+    ],
+    "measure": {
+     "ИК-2": [
+      {
+       "pre": 1.1,
+       "center": 5.0,
+       "centerMax": 7.6,
+       "post": 0.8,
+       "end": -0.7
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-2": [
+       {
+        "pre": 1.3,
+        "center": 0.3,
+        "centerMax": 1.5,
+        "post": -4.7,
+        "end": -5.7
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "a0d2fd178d3df1b76fd48b7ccb5e7e43",
+   "refHz": 265.2,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-2": [
+     {
+      "pre": 1.3,
+      "center": 0.3,
+      "centerMax": 1.5,
+      "post": -4.7,
+      "end": -5.7
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Сади́тесь",
+     "start": 0.0,
+     "end": 0.58
+    },
+    {
+     "word": "пожа́луйста",
+     "start": 0.66,
+     "end": 0.96
+    }
+   ]
+  },
+  "1iicow6u0dt": {
+   "unit": "a2-11",
+   "text": "Не забу́дь смета́ну!",
+   "ik": [
+    {
+     "word": "забу́дь",
+     "type": 2
+    }
+   ],
+   "file": "public/audio/a2/1iicow6u0dt.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-2: âm nhấn cao hơn phần trước 10.3 nửa cung (nghe như ИК-3)"
+    ],
+    "measure": {
+     "ИК-2": [
+      {
+       "pre": 0.1,
+       "center": 3.6,
+       "centerMax": 10.4,
+       "post": -3.4,
+       "end": -8.0
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-2": [
+       {
+        "pre": 1.1,
+        "center": 1.0,
+        "centerMax": 1.5,
+        "post": -4.8,
+        "end": -5.6
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "58674f7879606912ab8044e2e6e03723",
+   "refHz": 266.4,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-2": [
+     {
+      "pre": 1.1,
+      "center": 1.0,
+      "centerMax": 1.5,
+      "post": -4.8,
+      "end": -5.6
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Не",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "забу́дь",
+     "start": 0.22,
+     "end": 0.56
+    },
+    {
+     "word": "смета́ну",
+     "start": 0.56,
+     "end": 1.2
+    }
+   ]
+  },
+  "1qf8leiiihw": {
+   "unit": "a2-12",
+   "text": "Когда́ я была́ ма́ленькой, я не уме́ла пла́вать.",
+   "ik": [
+    {
+     "word": "ма́ленькой",
+     "type": 3
+    },
+    {
+     "word": "пла́вать",
+     "type": 1
+    }
+   ],
+   "file": "public/audio/a2/1qf8leiiihw.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-3: âm nhấn chỉ lên 0.6 nửa cung (cần ≥ 4)"
+    ],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": 1.9,
+       "center": 1.1,
+       "centerMax": 2.5,
+       "post": -1.8,
+       "end": -4.7
+      }
+     ],
+     "ИК-1": [
+      {
+       "pre": 0.2,
+       "center": -3.1,
+       "centerMax": -1.1,
+       "post": -6.8,
+       "end": -7.5
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-3": [
+       {
+        "pre": -0.8,
+        "center": 4.2,
+        "centerMax": 6.5,
+        "post": 1.4,
+        "end": 0.8
+       }
+      ],
+      "ИК-1": [
+       {
+        "pre": 0.6,
+        "center": -0.9,
+        "centerMax": 0.5,
+        "post": -3.4,
+        "end": -4.0
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "088f43685a63132b351bf0226615ba1e",
+   "refHz": 245.0,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -0.8,
+      "center": 4.2,
+      "centerMax": 6.5,
+      "post": 1.4,
+      "end": 0.8
+     }
+    ],
+    "ИК-1": [
+     {
+      "pre": 0.6,
+      "center": -0.9,
+      "centerMax": 0.5,
+      "post": -3.4,
+      "end": -4.0
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Когда́",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "я",
+     "start": 0.3,
+     "end": 0.52
+    },
+    {
+     "word": "была́",
+     "start": 0.52,
+     "end": 0.7
+    },
+    {
+     "word": "ма́ленькой",
+     "start": 0.7,
+     "end": 1.4
+    },
+    {
+     "word": "я",
+     "start": 1.9,
+     "end": 2.12
+    },
+    {
+     "word": "не",
+     "start": 2.12,
+     "end": 2.28
+    },
+    {
+     "word": "уме́ла",
+     "start": 2.28,
+     "end": 2.6
+    },
+    {
+     "word": "пла́вать",
+     "start": 2.6,
+     "end": 3.06
+    }
+   ]
+  },
+  "19xdjkopx8c": {
+   "unit": "a2-12",
+   "text": "Е́сли ты бу́дешь ката́ться ка́ждую неде́лю, ты бы́стро нау́чишься.",
+   "ik": [
+    {
+     "word": "ката́ться",
+     "type": 3
+    },
+    {
+     "word": "неде́лю",
+     "type": 3
+    },
+    {
+     "word": "нау́чишься",
+     "type": 1
+    }
+   ],
+   "file": "public/audio/a2/19xdjkopx8c.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-3: âm nhấn chỉ lên 0.9 nửa cung (cần ≥ 4)",
+     "ИК-3: sau tâm không hạ đủ (2.8 nửa cung, cần ≥ 3)",
+     "ИК-3: âm nhấn chỉ lên 2.4 nửa cung (cần ≥ 4)"
+    ],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": 2.6,
+       "center": 2.8,
+       "centerMax": 3.5,
+       "post": 0.7,
+       "end": -0.8
+      },
+      {
+       "pre": -1.2,
+       "center": -1.4,
+       "centerMax": 1.2,
+       "post": -2.1,
+       "end": -5.4
+      }
+     ],
+     "ИК-1": [
+      {
+       "pre": -0.3,
+       "center": -3.6,
+       "centerMax": -2.2,
+       "post": -8.0,
+       "end": -13.3
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-3": [
+       {
+        "pre": -0.7,
+        "center": 5.9,
+        "centerMax": 6.5,
+        "post": 1.0,
+        "end": 0.8
+       },
+       {
+        "pre": 0.0,
+        "center": 4.3,
+        "centerMax": 6.4,
+        "post": 1.8,
+        "end": 0.7
+       }
+      ],
+      "ИК-1": [
+       {
+        "pre": 0.7,
+        "center": -0.9,
+        "centerMax": 0.4,
+        "post": -3.4,
+        "end": -4.2
+       }
+      ]
+     },
+     "asr": 1.0
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 1.0,
+   "outMd5": "e9822d16aa726ec7467d0859a74dd93e",
+   "refHz": 254.2,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -0.7,
+      "center": 5.9,
+      "centerMax": 6.5,
+      "post": 1.0,
+      "end": 0.8
+     },
+     {
+      "pre": 0.0,
+      "center": 4.3,
+      "centerMax": 6.4,
+      "post": 1.8,
+      "end": 0.7
+     }
+    ],
+    "ИК-1": [
+     {
+      "pre": 0.7,
+      "center": -0.9,
+      "centerMax": 0.4,
+      "post": -3.4,
+      "end": -4.2
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "Е́сли",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": "ты",
+     "start": 0.32,
+     "end": 0.5
+    },
+    {
+     "word": "бу́дешь",
+     "start": 0.5,
+     "end": 0.82
+    },
+    {
+     "word": "ката́ться",
+     "start": 0.82,
+     "end": 1.26
+    },
+    {
+     "word": "ка́ждую",
+     "start": 1.26,
+     "end": 1.74
+    },
+    {
+     "word": "неде́лю",
+     "start": 1.74,
+     "end": 2.26
+    },
+    {
+     "word": "ты",
+     "start": 2.46,
+     "end": 2.58
+    },
+    {
+     "word": "бы́стро",
+     "start": 2.58,
+     "end": 2.88
+    },
+    {
+     "word": "нау́чишься",
+     "start": 2.88,
+     "end": 3.68
+    }
+   ]
+  },
+  "l3hahjc309": {
+   "unit": "a2-12",
+   "text": "В суббо́ту я не могу́, мне на́до гото́виться к экза́мену.",
+   "ik": [
+    {
+     "word": "могу́",
+     "type": 3
+    },
+    {
+     "word": "экза́мену",
+     "type": 1
+    }
+   ],
+   "file": "public/audio/a2/l3hahjc309.mp3",
+   "before": {
+    "ok": false,
+    "fails": [
+     "ИК-3: âm nhấn chỉ lên -2.0 nửa cung (cần ≥ 4)"
+    ],
+    "measure": {
+     "ИК-3": [
+      {
+       "pre": 2.3,
+       "center": -1.4,
+       "centerMax": 0.3,
+       "post": null,
+       "end": null
+      }
+     ],
+     "ИК-1": [
+      {
+       "pre": -0.1,
+       "center": -3.7,
+       "centerMax": -2.9,
+       "post": -7.1,
+       "end": -7.8
+      }
+     ]
+    }
+   },
+   "tries": [
+    {
+     "scale": 1.0,
+     "ok": true,
+     "fails": [],
+     "measure": {
+      "ИК-3": [
+       {
+        "pre": -0.8,
+        "center": 4.2,
+        "centerMax": 6.5,
+        "post": null,
+        "end": null
+       }
+      ],
+      "ИК-1": [
+       {
+        "pre": 0.8,
+        "center": -1.0,
+        "centerMax": 0.6,
+        "post": -3.4,
+        "end": -4.0
+       }
+      ]
+     },
+     "asr": 0.98
+    }
+   ],
+   "scale": 1.0,
+   "asrAfter": 0.98,
+   "outMd5": "fc652bb9dbb0be6697a80a5131ddce48",
+   "refHz": 243.0,
+   "ok": true,
+   "fails": [],
+   "measure": {
+    "ИК-3": [
+     {
+      "pre": -0.8,
+      "center": 4.2,
+      "centerMax": 6.5,
+      "post": null,
+      "end": null
+     }
+    ],
+    "ИК-1": [
+     {
+      "pre": 0.8,
+      "center": -1.0,
+      "centerMax": 0.6,
+      "post": -3.4,
+      "end": -4.0
+     }
+    ]
+   },
+   "words": [
+    {
+     "word": "В",
+     "start": 0.0,
+     "end": 0.0
+    },
+    {
+     "word": "суббо́ту",
+     "start": 0.0,
+     "end": 0.6
+    },
+    {
+     "word": "я",
+     "start": 0.6,
+     "end": 0.78
+    },
+    {
+     "word": "не",
+     "start": 0.78,
+     "end": 0.9
+    },
+    {
+     "word": "могу́",
+     "start": 0.9,
+     "end": 1.22
+    },
+    {
+     "word": "мне",
+     "start": 1.42,
+     "end": 1.56
+    },
+    {
+     "word": "на́до",
+     "start": 1.56,
+     "end": 1.78
+    },
+    {
+     "word": "гото́виться",
+     "start": 1.78,
+     "end": 2.36
+    },
+    {
+     "word": "к",
+     "start": 2.36,
+     "end": 2.5
+    },
+    {
+     "word": "экза́мену",
+     "start": 2.5,
+     "end": 3.12
+    }
+   ]
+  }
+ },
+ "stats": {
+  "sentences": 21,
+  "passBefore": 7,
+  "passAfter": 20
+ }
+}
