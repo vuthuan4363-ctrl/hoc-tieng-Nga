@@ -69,3 +69,8 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     được, cần `.venv` và ffmpeg); (b) chủ dự án tự đặt biến môi trường `WIKIMEDIA_CONTACT` (email hoặc URL liên hệ)
     theo [chính sách User-Agent của Wikimedia](https://meta.wikimedia.org/wiki/User-Agent_policy). Agent không tự
     điền thông tin liên hệ của chủ dự án. Chủ dự án chọn cách nào?
+
+    **Trả lời (24/12/2026): chủ dự án chọn (a) — tự chạy trên máy mình.** Lệnh một bước:
+    `npm run verify:commons:local` (tự tạo `.venv`, cài `scripts/requirements-verify.txt`, tải dữ liệu nguồn và mô hình
+    Whisper small, chạy tải bản thu rồi viết lại báo cáo và kiểm `validate`). Cần Node, Python 3.10+, ffmpeg, bash
+    (Windows: WSL hoặc Git Bash).
