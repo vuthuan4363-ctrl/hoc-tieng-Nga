@@ -1285,6 +1285,38 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       </g>
     </>
   ),
+  voyage: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <circle cx="330" cy="90" r="28" fill={`url(#${id}-gold)`} />
+        <path d="M40 120 q20 -26 48 -10 q20 -22 44 0 q24 2 18 20 H40z" fill="#E9EDFF" />
+        <path d="M250 160 q16 -20 38 -8 q16 -16 34 0 q18 2 14 16 H250z" fill="#E9EDFF" />
+        <path
+          d="M120 70 l70 -12 26 -22 h10 l-12 28 40 -4 8 8 -40 12 10 6 -8 4 -18 -8 -50 10z"
+          fill="#FFFFFF"
+        />
+        <path d="M0 236 H400 V344 H0z" fill="#22308F" />
+        <path
+          d="M0 236 q25 -10 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 v10 H0z"
+          fill="#5670F5"
+        />
+        <path d="M100 236 h200 l-26 40 H126z" fill={`url(#${id}-red)`} />
+        <rect x="140" y="204" width="110" height="32" rx="6" fill="#FFFFFF" />
+        <circle cx="162" cy="220" r="6" fill="#5670F5" />
+        <circle cx="186" cy="220" r="6" fill="#5670F5" />
+        <circle cx="210" cy="220" r="6" fill="#5670F5" />
+        <rect x="226" y="178" width="16" height="28" rx="3" fill={`url(#${id}-gold)`} />
+        <path
+          d="M20 300 q20 -8 40 0 M300 310 q20 -8 40 0"
+          stroke="#93A2FF"
+          stroke-width="5"
+          fill="none"
+          stroke-linecap="round"
+        />
+      </g>
+    </>
+  ),
   skills: (id) => (
     <>
       <Sky id={id} />

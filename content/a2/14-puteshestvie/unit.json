@@ -1,0 +1,2000 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-14",
+  "level": "a2",
+  "order": 14,
+  "titleRu": "Путеше́ствие",
+  "titleVi": "Chuyến du lịch · лете́ть / лета́ть, плыть / пла́вать, бежа́ть / бе́гать",
+  "minutes": 55,
+  "art": "voyage",
+  "topics": ["du lịch", "phương tiện", "thể thao"],
+  "goals": [
+    "Nói về chuyến bay, chuyến đi tàu thuỷ và chạy bộ bằng ba cặp động từ mới.",
+    "Chia đúng лечу́, плыву́, бегу́ / бежи́шь.",
+    "Dùng động từ nhiều hướng cho khả năng, đặc điểm và việc đi qua lại (бе́гать по па́рку).",
+    "Tiễn bạn ở sân bay: Когда́ твой рейс? Счастли́вого полёта!",
+    "Đọc đúng ё luôn nhấn: лётчик, полёт, плывёшь."
+  ],
+  "vocab": [
+    {
+      "id": "letat",
+      "ru": "лета́ть",
+      "ipa": "lʲɪˈtatʲ",
+      "vi": ["bay (nhiều lần, nhiều hướng; biết bay)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "лета́ю",
+        "pres2sg": "лета́ешь",
+        "pres3pl": "лета́ют",
+        "pastM": "лета́л",
+        "pastF": "лета́ла",
+        "pastPl": "лета́ли"
+      },
+      "note": "Cặp chuyển động: лете́ть (một hướng) — лета́ть (nhiều hướng). Chia như чита́ть.",
+      "examples": [
+        {
+          "ru": "Я лета́ю домо́й раз в год.",
+          "vi": "Mỗi năm tôi bay về nhà một lần."
+        },
+        {
+          "ru": "Пти́цы лета́ют над мо́рем.",
+          "vi": "Chim bay lượn trên biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plyt",
+      "ru": "плыть",
+      "ipa": "plɨtʲ",
+      "vi": ["bơi, đi thuyền (một hướng, đang đi)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "плыву́",
+        "pres2sg": "плывёшь",
+        "pres3pl": "плыву́т",
+        "pastM": "плыл",
+        "pastF": "плыла́",
+        "pastPl": "плы́ли"
+      },
+      "note": "Cặp chuyển động: плыть (một hướng) — пла́вать (nhiều hướng). Gốc thêm в trước đuôi: плыву́, плывёшь.",
+      "viNote": "ы: miệng hơi bẹt, lưỡi lùi về sau, khác и.",
+      "examples": [
+        {
+          "ru": "Смотри́, ло́дка плывёт к бе́регу.",
+          "vi": "Nhìn kìa, chiếc thuyền đang chạy vào bờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bezhat",
+      "ru": "бежа́ть",
+      "ipa": "bʲɪˈʐatʲ",
+      "vi": ["chạy (một hướng, đang chạy)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "бегу́",
+        "pres2sg": "бежи́шь",
+        "pres3pl": "бегу́т",
+        "pastM": "бежа́л",
+        "pastF": "бежа́ла",
+        "pastPl": "бежа́ли"
+      },
+      "note": "Cặp chuyển động: бежа́ть (một hướng) — бе́гать (nhiều hướng). Chia hỗn hợp: бегу́, бежи́шь, бежи́т, бежи́м, бежи́те, бегу́т.",
+      "examples": [
+        {
+          "ru": "Извини́, я бегу́ на уро́к!",
+          "vi": "Xin lỗi, mình đang chạy đến lớp!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lyotchik",
+      "ru": "лётчик",
+      "ipa": "ˈlʲotʲt͡ɕɪk",
+      "vi": ["phi công"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "лётчика",
+        "nomPl": "лётчики"
+      },
+      "note": "Cùng gốc với лете́ть.",
+      "viNote": "ё luôn nhấn: [ˈlʲotʲt͡ɕɪk]; т rồi ч đọc liền thành một [ч] dài.",
+      "examples": [
+        {
+          "ru": "Мой брат — лётчик.",
+          "vi": "Anh trai tôi là phi công."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["лётчик", "лётчика", "лётчику", "лётчика", "лётчиком", "лётчике"],
+        "pl": ["лётчики", "лётчиков", "лётчикам", "лётчиков", "лётчиками", "лётчиках"]
+      }
+    },
+    {
+      "id": "polyot",
+      "ru": "полёт",
+      "ipa": "pɐˈlʲot",
+      "vi": ["chuyến bay (việc bay)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "полёта",
+        "nomPl": "полёты"
+      },
+      "note": "Счастли́вого полёта! = Chúc bay vui vẻ! (nói khi tiễn ai đi máy bay).",
+      "examples": [
+        {
+          "ru": "Полёт из Москвы́ в Хано́й — де́вять часо́в.",
+          "vi": "Chuyến bay từ Moskva đến Hà Nội mất chín tiếng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["полёт", "полёта", "полёту", "полёт", "полётом", "полёте"],
+        "pl": ["полёты", "полётов", "полётам", "полёты", "полётами", "полётах"]
+      }
+    },
+    {
+      "id": "korabl",
+      "ru": "кора́бль",
+      "ipa": "kɐˈrablʲ",
+      "vi": ["con tàu (lớn)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "корабля́",
+        "nomPl": "корабли́"
+      },
+      "note": "Trọng âm chuyển xuống đuôi ở các dạng khác: корабля́, кораблём.",
+      "examples": [
+        {
+          "ru": "У бе́рега стоя́т больши́е корабли́.",
+          "vi": "Gần bờ có những con tàu lớn đang đậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["кора́бль", "корабля́", "кораблю́", "кора́бль", "кораблём", "корабле́"],
+        "pl": ["корабли́", "корабле́й", "корабля́м", "корабли́", "корабля́ми", "корабля́х"]
+      }
+    },
+    {
+      "id": "teplokhod",
+      "ru": "теплохо́д",
+      "ipa": "tʲɪpləˈxot",
+      "vi": ["tàu thuỷ chở khách"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "теплохо́да",
+        "nomPl": "теплохо́ды"
+      },
+      "note": "плыть / пла́вать на теплохо́де (на + cách 6).",
+      "viNote": "Cuối từ д đọc [t]: [tʲɪpləˈxot].",
+      "examples": [
+        {
+          "ru": "Ле́том мы пла́вали на теплохо́де по Во́лге.",
+          "vi": "Mùa hè chúng tôi đi tàu thuỷ trên sông Volga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["теплохо́д", "теплохо́да", "теплохо́ду", "теплохо́д", "теплохо́дом", "теплохо́де"],
+        "pl": ["теплохо́ды", "теплохо́дов", "теплохо́дам", "теплохо́ды", "теплохо́дами", "теплохо́дах"]
+      }
+    },
+    {
+      "id": "lodka",
+      "ru": "ло́дка",
+      "ipa": "ˈlotkə",
+      "vi": ["thuyền nhỏ, xuồng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ло́дки",
+        "nomPl": "ло́дки"
+      },
+      "viNote": "д trước к đọc [t]: [ˈlotkə].",
+      "examples": [
+        {
+          "ru": "Мы пла́вали на ло́дке по о́зеру.",
+          "vi": "Chúng tôi đi thuyền trên hồ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["ло́дка", "ло́дки", "ло́дке", "ло́дку", "ло́дкой", "ло́дке"],
+        "pl": ["ло́дки", "ло́док", "ло́дкам", "ло́дки", "ло́дками", "ло́дках"]
+      }
+    },
+    {
+      "id": "bereg",
+      "ru": "бе́рег",
+      "ipa": "ˈbʲerʲɪk",
+      "vi": ["bờ (biển, sông, hồ)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бе́рега",
+        "nomPl": "берега́"
+      },
+      "note": "Chỉ vị trí dùng dạng riêng: на берегу́ (trên bờ). Nói về: о бе́реге. Số nhiều nhấn đuôi: берега́.",
+      "viNote": "Cuối từ г đọc [k]: [ˈbʲerʲɪk].",
+      "examples": [
+        {
+          "ru": "Мы до́лго гуля́ли по бе́регу.",
+          "vi": "Chúng tôi đi dạo dọc bờ rất lâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["бе́рег", "бе́рега", "бе́регу", "бе́рег", "бе́регом", "бе́реге"],
+        "pl": ["берега́", "берего́в", "берега́м", "берега́", "берега́ми", "берега́х"]
+      }
+    },
+    {
+      "id": "ostrov",
+      "ru": "о́стров",
+      "ipa": "ˈostrəf",
+      "vi": ["hòn đảo"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "о́строва",
+        "nomPl": "острова́"
+      },
+      "note": "на о́строве (trên đảo), на о́стров (ra đảo). Số nhiều nhấn đuôi: острова́.",
+      "viNote": "Cuối từ в đọc [f]: [ˈostrəf].",
+      "examples": [
+        {
+          "ru": "Ле́том мы лета́ли на о́стров.",
+          "vi": "Mùa hè chúng tôi bay ra đảo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["о́стров", "о́строва", "о́строву", "о́стров", "о́стровом", "о́строве"],
+        "pl": ["острова́", "острово́в", "острова́м", "острова́", "острова́ми", "острова́х"]
+      }
+    },
+    {
+      "id": "okean",
+      "ru": "океа́н",
+      "ipa": "ɐkʲɪˈan",
+      "vi": ["đại dương"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "океа́на",
+        "nomPl": "океа́ны"
+      },
+      "examples": [
+        {
+          "ru": "Самолёт лете́л над океа́ном.",
+          "vi": "Máy bay bay trên đại dương."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["океа́н", "океа́на", "океа́ну", "океа́н", "океа́ном", "океа́не"],
+        "pl": ["океа́ны", "океа́нов", "океа́нам", "океа́ны", "океа́нами", "океа́нах"]
+      }
+    },
+    {
+      "id": "oblako",
+      "ru": "о́блако",
+      "ipa": "ˈobləkə",
+      "vi": ["đám mây"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "о́блака",
+        "nomPl": "облака́"
+      },
+      "note": "Số nhiều nhấn đuôi: облака́, над облака́ми.",
+      "examples": [
+        {
+          "ru": "Мы лети́м над облака́ми.",
+          "vi": "Chúng ta đang bay trên những đám mây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["о́блако", "о́блака", "о́блаку", "о́блако", "о́блаком", "о́блаке"],
+        "pl": ["облака́", "облако́в", "облака́м", "облака́", "облака́ми", "облака́х"]
+      }
+    },
+    {
+      "id": "turist",
+      "ru": "тури́ст",
+      "ipa": "tʊˈrʲist",
+      "vi": ["khách du lịch (nam)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "тури́ста",
+        "nomPl": "тури́сты"
+      },
+      "note": "Mùa hè ở các thành phố lớn của Nga có rất nhiều тури́сты.",
+      "examples": [
+        {
+          "ru": "Ле́том здесь мно́го тури́стов.",
+          "vi": "Mùa hè ở đây có nhiều khách du lịch."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["тури́ст", "тури́ста", "тури́сту", "тури́ста", "тури́стом", "тури́сте"],
+        "pl": ["тури́сты", "тури́стов", "тури́стам", "тури́стов", "тури́стами", "тури́стах"]
+      }
+    },
+    {
+      "id": "ekskursiya",
+      "ru": "экску́рсия",
+      "ipa": "ɪkˈskursʲɪjə",
+      "vi": ["chuyến tham quan có hướng dẫn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "экску́рсии",
+        "nomPl": "экску́рсии"
+      },
+      "note": "е́хать, идти́ на экску́рсию (на + cách 4).",
+      "examples": [
+        {
+          "ru": "За́втра мы е́дем на экску́рсию.",
+          "vi": "Ngày mai chúng tôi đi tham quan."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["экску́рсия", "экску́рсии", "экску́рсии", "экску́рсию", "экску́рсией", "экску́рсии"],
+        "pl": ["экску́рсии", "экску́рсий", "экску́рсиям", "экску́рсии", "экску́рсиями", "экску́рсиях"]
+      }
+    },
+    {
+      "id": "rejs",
+      "ru": "рейс",
+      "ipa": "rʲejs",
+      "vi": ["chuyến bay, chuyến tàu (theo lịch)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ре́йса",
+        "nomPl": "ре́йсы"
+      },
+      "note": "Khác với полёт: рейс là chuyến theo lịch, có số hiệu (рейс два́дцать пять).",
+      "examples": [
+        {
+          "ru": "Наш рейс в семь часо́в.",
+          "vi": "Chuyến bay của chúng tôi lúc bảy giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["рейс", "ре́йса", "ре́йсу", "рейс", "ре́йсом", "ре́йсе"],
+        "pl": ["ре́йсы", "ре́йсов", "ре́йсам", "ре́йсы", "ре́йсами", "ре́йсах"]
+      }
+    },
+    {
+      "id": "bagazh",
+      "ru": "бага́ж",
+      "ipa": "bɐˈɡaʂ",
+      "vi": ["hành lý (ký gửi)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "багажа́"
+      },
+      "note": "Chỉ dùng số ít, nghĩa chung cho mọi hành lý. Trọng âm chuyển xuống đuôi: багажа́.",
+      "viNote": "Cuối từ ж đọc [ш]: [bɐˈɡaʂ].",
+      "examples": [
+        {
+          "ru": "Где мой бага́ж?",
+          "vi": "Hành lý của tôi đâu rồi?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["бага́ж", "багажа́", "багажу́", "бага́ж", "багажо́м", "багаже́"]
+      }
+    },
+    {
+      "id": "granitsa",
+      "ru": "грани́ца",
+      "ipa": "ɡrɐˈnʲit͡sə",
+      "vi": ["biên giới"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "грани́цы",
+        "nomPl": "грани́цы"
+      },
+      "note": "за грани́цу = ra nước ngoài (куда́?); за грани́цей = ở nước ngoài (где?).",
+      "examples": [
+        {
+          "ru": "Ле́том мы е́здили за грани́цу.",
+          "vi": "Mùa hè chúng tôi đi nước ngoài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["грани́ца", "грани́цы", "грани́це", "грани́цу", "грани́цей", "грани́це"],
+        "pl": ["грани́цы", "грани́ц", "грани́цам", "грани́цы", "грани́цами", "грани́цах"]
+      }
+    },
+    {
+      "id": "probezhka",
+      "ru": "пробе́жка",
+      "ipa": "prɐˈbʲeʂkə",
+      "vi": ["buổi chạy bộ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пробе́жки",
+        "nomPl": "пробе́жки"
+      },
+      "note": "Cùng gốc với бе́гать. ж trước к đọc [ш].",
+      "viNote": "[prɐˈbʲeʂkə]: ж trước к vô thanh hoá thành [ш].",
+      "examples": [
+        {
+          "ru": "Ка́ждое у́тро у меня́ пробе́жка в па́рке.",
+          "vi": "Sáng nào tôi cũng chạy bộ trong công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["пробе́жка", "пробе́жки", "пробе́жке", "пробе́жку", "пробе́жкой", "пробе́жке"],
+        "pl": ["пробе́жки", "пробе́жек", "пробе́жкам", "пробе́жки", "пробе́жками", "пробе́жках"]
+      }
+    },
+    {
+      "id": "vperyod",
+      "ru": "вперёд",
+      "ipa": "fpʲɪˈrʲot",
+      "vi": ["về phía trước"],
+      "pos": "adv",
+      "viNote": "в đầu từ trước п đọc [f]; ё luôn nhấn; д cuối đọc [t]: [fpʲɪˈrʲot].",
+      "examples": [
+        {
+          "ru": "Иди́ вперёд, пото́м напра́во.",
+          "vi": "Đi thẳng về phía trước, rồi rẽ phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vysoko",
+      "ru": "высоко́",
+      "ipa": "vɨsɐˈko",
+      "vi": ["cao, ở trên cao"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Самолёт лети́т высоко́.",
+          "vi": "Máy bay bay trên cao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dalyokij",
+      "ru": "далёкий",
+      "ipa": "dɐˈlʲokʲɪj",
+      "vi": ["xa xôi"],
+      "pos": "adj",
+      "note": "Trạng từ: далеко́ (ở xa). Ở далёкий có ё vì trọng âm rơi vào đó.",
+      "examples": [
+        {
+          "ru": "Вьетна́м — далёкая страна́.",
+          "vi": "Việt Nam là một đất nước xa xôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở sân bay",
+    "situation": "Lan bay về Việt Nam nghỉ hè. Masha ra sân bay tiễn bạn.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng nhóm",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Лан, когда́ твой рейс?",
+        "vi": "Lan ơi, chuyến bay của bạn lúc mấy giờ?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "В семь. Я лечу́ в Хано́й че́рез Москву́.",
+        "vi": "Lúc bảy giờ. Mình bay về Hà Nội, quá cảnh ở Moskva."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ты ча́сто лета́ешь домо́й?",
+        "vi": "Bạn có hay bay về nhà không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Раз в год, ле́том. А ты?",
+        "vi": "Mỗi năm một lần, vào mùa hè. Còn bạn?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "А я никогда́ не лета́ла на самолёте. Я бою́сь лета́ть!",
+        "vi": "Mình thì chưa đi máy bay bao giờ. Mình sợ bay lắm!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Пра́вда? А как ты путеше́ствуешь?",
+        "vi": "Thật à? Thế bạn đi du lịch bằng gì?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ка́ждое ле́то мы с роди́телями пла́ваем на теплохо́де по Во́лге.",
+        "vi": "Mùa hè nào mình cũng đi tàu thuỷ trên sông Volga với bố mẹ."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Как интере́сно! А я люблю́ мо́ре. До́ма я ка́ждое у́тро пла́ваю.",
+        "vi": "Hay quá! Còn mình thì thích biển. Ở nhà sáng nào mình cũng đi bơi."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Смотри́, лётчики иду́т к самолёту. Э́то твой рейс?",
+        "vi": "Nhìn kìa, các phi công đang đi ra máy bay. Chuyến của bạn đấy à?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ой, наве́рное! Уже́ шесть часо́в!",
+        "vi": "Ôi, chắc là thế! Đã sáu giờ rồi!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Беги́! А бага́ж?",
+        "vi": "Chạy đi! Thế còn hành lý?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Бага́ж уже́ в самолёте. Пока́, Ма́ша, я тебе́ напишу́!",
+        "vi": "Hành lý đã lên máy bay rồi. Tạm biệt Masha, mình sẽ nhắn cho bạn!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Счастли́вого полёта!",
+        "vi": "Chúc bạn bay vui vẻ!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! Всё, я бегу́!",
+        "vi": "Cảm ơn! Thôi, mình chạy đây!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Ba cặp mới: лете́ть / лета́ть, плыть / пла́вать, бежа́ть / бе́гать",
+      "id": "a2-14.g.verbs",
+      "summary": "Giống идти́ / ходи́ть, mỗi cặp có một động từ một hướng (лете́ть, плыть, бежа́ть) và một động từ nhiều hướng (лета́ть, пла́вать, бе́гать). Động từ nhiều hướng chia đều đặn như чита́ть; động từ một hướng có cách chia riêng phải học thuộc.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Động từ một hướng: chia ở hiện tại",
+          "head": ["Ngôi", "лете́ть", "плыть", "бежа́ть"],
+          "rows": [
+            ["я", "лечу́", "плыву́", "бегу́"],
+            ["ты", "лети́шь", "плывёшь", "бежи́шь"],
+            ["он, она́", "лети́т", "плывёт", "бежи́т"],
+            ["мы", "лети́м", "плывём", "бежи́м"],
+            ["вы", "лети́те", "плывёте", "бежи́те"],
+            ["они́", "летя́т", "плыву́т", "бегу́т"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Ba chỗ dễ sai",
+          "text": "лете́ть: т đổi thành ч chỉ ở ngôi я (лечу́). плыть: thêm в vào gốc (плыву́, плывёшь). бежа́ть: я và они́ dùng г (бегу́, бегу́т), các ngôi khác dùng ж (бежи́шь, бежи́т)."
+        },
+        {
+          "kind": "table",
+          "caption": "Động từ nhiều hướng: chia đều như чита́ть",
+          "head": ["", "я", "ты", "они́", "quá khứ"],
+          "rows": [
+            ["лета́ть", "лета́ю", "лета́ешь", "лета́ют", "лета́л, лета́ла"],
+            ["пла́вать", "пла́ваю", "пла́ваешь", "пла́вают", "пла́вал, пла́вала"],
+            ["бе́гать", "бе́гаю", "бе́гаешь", "бе́гают", "бе́гал, бе́гала"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Quá khứ của động từ một hướng",
+          "head": ["", "он", "она́", "они́"],
+          "rows": [
+            ["лете́ть", "лете́л", "лете́ла", "лете́ли"],
+            ["плыть", "плыл", "плыла́", "плы́ли"],
+            ["бежа́ть", "бежа́л", "бежа́ла", "бежа́ли"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Phương tiện",
+          "text": "лете́ть, лета́ть на самолёте; плыть, пла́вать на теплохо́де, на ло́дке (на + cách 6). Đi đường biển bằng tàu thuỷ dùng плыть, пла́вать, không dùng е́хать."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Сейча́с мы лети́м над океа́ном.",
+              "vi": "Bây giờ chúng tôi đang bay trên đại dương."
+            },
+            {
+              "ru": "Я ча́сто лета́ю в Москву́.",
+              "vi": "Tôi hay bay đi Moskva."
+            },
+            {
+              "ru": "Смотри́, ло́дка плывёт к бе́регу.",
+              "vi": "Nhìn kìa, chiếc thuyền đang chạy vào bờ."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «đi máy bay», «đi tàu thuỷ», «đi bộ», luôn là «đi». Tiếng Nga chọn động từ theo cách di chuyển: bay лете́ть, đi đường thuỷ плыть, chạy бежа́ть.",
+        "«Bơi» trong tiếng Việt dùng cho người; tiếng Nga dùng пла́вать, плыть cho cả người bơi lẫn tàu, thuyền chạy trên nước.",
+        "«Tôi chạy đến lớp» (đang vội) = Я бегу́ на уро́к. «Sáng nào tôi cũng chạy bộ» = Я бе́гаю ка́ждое у́тро."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Động từ nhiều hướng còn nói về khả năng và việc đi lại không có đích",
+      "id": "a2-14.g.multi",
+      "summary": "Ngoài thói quen và chuyến đi khứ hồi (đã học ở A2-13), động từ nhiều hướng còn dùng khi nói về khả năng, đặc điểm (Пти́цы лета́ют. Я уме́ю пла́вать) và khi di chuyển qua lại, không có đích cụ thể (бе́гать по па́рку, пла́вать в бассе́йне).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bốn nghĩa của động từ nhiều hướng",
+          "head": ["Nghĩa", "Ví dụ"],
+          "rows": [
+            ["thói quen, số lần", "Я лета́ю домо́й раз в год."],
+            [
+              "chuyến đi khứ hồi đã xong (= был)",
+              "Ле́том я лета́ла в Хано́й. = Ле́том я была́ в Хано́е."
+            ],
+            ["khả năng, đặc điểm nói chung", "Пти́цы лета́ют, ры́бы пла́вают. Ма́ша не уме́ет пла́вать."],
+            ["đi qua lại, không có đích", "Де́ти бе́гают по па́рку. Я пла́ваю в бассе́йне."]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Một hướng hay nhiều hướng?",
+          "steps": [
+            "Có một đích, đang trên đường (куда́?) → лете́ть, плыть, бежа́ть",
+            "Thói quen, đi rồi về, khả năng → лета́ть, пла́вать, бе́гать",
+            "Qua lại trong một nơi (по + cách 3, в + cách 6) → лета́ть, пла́вать, бе́гать"
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "по + cách 3: đi khắp, đi dọc",
+          "text": "бе́гать по па́рку (chạy quanh công viên), гуля́ть по бе́регу (đi dạo dọc bờ), пла́вать по Во́лге (đi tàu trên sông Volga). Cấu trúc này đi với động từ nhiều hướng và гуля́ть."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Пти́ца лети́т к о́зеру.",
+              "vi": "Con chim đang bay về phía hồ. (một đích)"
+            },
+            {
+              "ru": "Пти́цы лета́ют над о́зером.",
+              "vi": "Chim bay lượn trên hồ. (không có đích)"
+            },
+            {
+              "ru": "Я бегу́ в парк. — Я бе́гаю в па́рке.",
+              "vi": "Tôi đang chạy đến công viên. — Tôi chạy bộ trong công viên."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Tôi biết bơi» = Я уме́ю пла́вать, luôn dùng động từ nhiều hướng sau уме́ть, люби́ть, учи́ться.",
+        "«Chim bay» (nói chung, đặc điểm) = Пти́цы лета́ют, không dùng летя́т.",
+        "Tiếng Việt «chạy trong công viên» và «chạy đến công viên» chỉ khác giới từ; tiếng Nga khác cả động từ lẫn cách: бе́гать в па́рке (cách 6) và бежа́ть в парк (cách 4)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ё luôn mang trọng âm: лётчик, полёт, плывёшь",
+    "id": "a2-14.pr.yo",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Chữ ё luôn được nhấn, nên từ có ё không cần thêm dấu trọng âm: лётчик, полёт, самолёт, вперёд. Khi cùng gốc mà trọng âm rơi chỗ khác, ё trở thành е và đọc yếu, gần [и]: лёт- trong лётчик nhưng лет- trong лете́ть [lʲɪˈtʲetʲ]."
+      },
+      {
+        "kind": "table",
+        "caption": "Cùng gốc, khác trọng âm",
+        "head": ["Có ё (nhấn)", "Không nhấn (е → [и])"],
+        "rows": [
+          ["лётчик, полёт", "лете́ть [lʲɪˈtʲetʲ], лета́ть [lʲɪˈtatʲ]"],
+          ["далёкий", "далеко́ [dəlʲɪˈko]"],
+          ["плывёшь, плывёт", "плыву́ (không có е)"],
+          ["вперёд", "пе́ред [ˈpʲerʲɪt] (е nhấn, không thành ё)"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "warn",
+        "title": "Sách báo thường bỏ hai chấm",
+        "text": "Trong sách báo Nga, ё thường được in thành е. Ứng dụng này luôn viết ё để bạn đọc đúng. Khi gõ đáp án, viết е thay ё vẫn được chấm đúng, nhưng sẽ có nhắc nhở."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "ё đọc [jo]: gần «yô» trong tiếng Việt, môi tròn, rõ và dài hơn các nguyên âm không nhấn quanh nó. Đừng đọc лётчик thành «lét-chik»."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Мой брат — лётчик.",
+        "vi": "Anh trai tôi là phi công."
+      },
+      {
+        "ru": "Счастли́вого полёта!",
+        "vi": "Chúc bay vui vẻ!"
+      },
+      {
+        "ru": "Куда́ ты плывёшь?",
+        "vi": "Bạn đang bơi đi đâu đấy?"
+      },
+      {
+        "ru": "Самолёт лети́т вперёд.",
+        "vi": "Máy bay đang bay về phía trước."
+      }
+    ],
+    "exercises": ["a2-14.p17", "a2-14.p18", "a2-14.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-14.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "лётчик",
+          "right": "phi công"
+        },
+        {
+          "left": "теплохо́д",
+          "right": "tàu thuỷ chở khách"
+        },
+        {
+          "left": "бе́рег",
+          "right": "bờ"
+        },
+        {
+          "left": "о́стров",
+          "right": "hòn đảo"
+        },
+        {
+          "left": "бага́ж",
+          "right": "hành lý"
+        },
+        {
+          "left": "о́блако",
+          "right": "đám mây"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p02",
+      "type": "match",
+      "instruction": "Nối động từ một hướng với động từ nhiều hướng cùng cặp.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.verbs",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "лете́ть",
+          "right": "лета́ть"
+        },
+        {
+          "left": "плыть",
+          "right": "пла́вать"
+        },
+        {
+          "left": "бежа́ть",
+          "right": "бе́гать"
+        },
+        {
+          "left": "идти́",
+          "right": "ходи́ть"
+        },
+        {
+          "left": "е́хать",
+          "right": "е́здить"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p03",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng hiện tại của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.verbs",
+      "difficulty": 2,
+      "text": "Сейча́с я [[0]] в Хано́й, а Ма́ша [[1]] на теплохо́де по Во́лге.",
+      "translation": "Bây giờ tôi đang bay về Hà Nội, còn Masha đang đi tàu thuỷ trên sông Volga.",
+      "gaps": [
+        {
+          "base": "лете́ть",
+          "form": "ngôi я",
+          "answers": ["лечу́"],
+          "traps": [
+            {
+              "answer": "лечю́",
+              "explain": "Sau ч viết у, không viết ю: лечу́."
+            },
+            {
+              "answer": "лете́ю",
+              "explain": "лете́ть thuộc nhóm 2: лечу́, лети́шь."
+            }
+          ]
+        },
+        {
+          "base": "плыть",
+          "form": "ngôi она́",
+          "answers": ["плывёт"],
+          "traps": [
+            {
+              "answer": "плыт",
+              "explain": "Gốc của плыть thêm в trước đuôi: плывёт."
+            },
+            {
+              "answer": "плыви́т",
+              "explain": "плыть thuộc nhóm 1, đuôi -ёт: плывёт."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p04",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng hiện tại của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.verbs",
+      "difficulty": 2,
+      "text": "Ты куда́ [[0]]? — Я [[1]] на авто́бус, он уже́ стои́т!",
+      "translation": "Bạn chạy đi đâu thế? — Mình chạy ra xe buýt, xe đến rồi!",
+      "gaps": [
+        {
+          "base": "бежа́ть",
+          "form": "ngôi ты",
+          "answers": ["бежи́шь"],
+          "traps": [
+            {
+              "answer": "бегёшь",
+              "explain": "Ngôi ты dùng ж: бежи́шь. Chỉ я và они́ dùng г."
+            }
+          ]
+        },
+        {
+          "base": "бежа́ть",
+          "form": "ngôi я",
+          "answers": ["бегу́"],
+          "traps": [
+            {
+              "answer": "бежу́",
+              "explain": "Ngôi я dùng г: бегу́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.verbs",
+      "difficulty": 1,
+      "text": "Смотри́, самолёт [[0]] над на́шим до́мом!",
+      "translation": "Nhìn kìa, máy bay đang bay qua trên nhà mình!",
+      "gaps": [
+        {
+          "answers": ["лети́т"],
+          "options": ["лети́т", "лета́ет"],
+          "traps": [
+            {
+              "answer": "лета́ет",
+              "explain": "Đang bay lúc này, một hướng (Смотри́! = nhìn kìa) → лети́т."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p06",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.multi",
+      "difficulty": 1,
+      "text": "Мой брат — лётчик, он [[0]] ка́ждую неде́лю.",
+      "translation": "Anh tôi là phi công, tuần nào anh ấy cũng bay.",
+      "gaps": [
+        {
+          "answers": ["лета́ет"],
+          "options": ["лета́ет", "лети́т"],
+          "traps": [
+            {
+              "answer": "лети́т",
+              "explain": "Thói quen (ка́ждую неде́лю) → лета́ет."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p07",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.multi",
+      "difficulty": 1,
+      "text": "Ма́ша не уме́ет [[0]].",
+      "translation": "Masha không biết bơi.",
+      "gaps": [
+        {
+          "answers": ["пла́вать"],
+          "options": ["пла́вать", "плыть"],
+          "traps": [
+            {
+              "answer": "плыть",
+              "explain": "Sau уме́ть (khả năng) luôn dùng động từ nhiều hướng: пла́вать."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p08",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.multi",
+      "difficulty": 2,
+      "text": "Де́ти [[0]] по па́рку.",
+      "translation": "Bọn trẻ chạy nhảy khắp công viên.",
+      "gaps": [
+        {
+          "answers": ["бе́гают"],
+          "options": ["бе́гают", "бегу́т"],
+          "traps": [
+            {
+              "answer": "бегу́т",
+              "explain": "по па́рку = qua lại khắp công viên, không có đích → бе́гают."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p09",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.multi",
+      "difficulty": 2,
+      "text": "Пти́ца [[0]] к о́зеру.",
+      "translation": "Con chim đang bay về phía hồ.",
+      "gaps": [
+        {
+          "answers": ["лети́т"],
+          "options": ["лети́т", "лета́ет"],
+          "traps": [
+            {
+              "answer": "лета́ет",
+              "explain": "к о́зеру chỉ một đích cụ thể → động từ một hướng: лети́т."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p10",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.multi",
+      "difficulty": 2,
+      "text": "Ле́том мы [[0]] на о́стров.",
+      "translation": "Mùa hè chúng tôi đã bay ra đảo (rồi về).",
+      "gaps": [
+        {
+          "answers": ["лета́ли"],
+          "options": ["лета́ли", "лете́ли"],
+          "traps": [
+            {
+              "answer": "лете́ли",
+              "explain": "лете́ли là lúc đang bay. Chuyến đi đã xong, đi rồi về → лета́ли."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p11",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.multi",
+      "difficulty": 2,
+      "prompt": "Chọn câu đúng: «Rùa (черепа́хи) bơi chậm.»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Черепа́хи пла́вают ме́дленно.",
+          "correct": true,
+          "explain": "Đặc điểm nói chung → động từ nhiều hướng: пла́вают."
+        },
+        {
+          "text": "Черепа́хи плыву́т ме́дленно.",
+          "correct": false,
+          "explain": "плыву́т là lúc này, một hướng. Nói về đặc điểm → пла́вают."
+        },
+        {
+          "text": "Черепа́хи пла́вает ме́дленно.",
+          "correct": false,
+          "explain": "Chủ ngữ số nhiều → пла́вают."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p12",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.verbs",
+      "difficulty": 3,
+      "prompt": "Hôm qua lúc tôi (nữ) đang bay về Hà Nội, tôi đã ngủ suốt.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Вчера́, когда́ я лете́ла в Хано́й, я всё вре́мя спала́.",
+          "correct": true,
+          "explain": "Đang trên đường bay → лете́ла."
+        },
+        {
+          "text": "Вчера́, когда́ я лета́ла в Хано́й, я всё вре́мя спала́.",
+          "correct": false,
+          "explain": "лета́ла là chuyến đi đã xong; ở đây là lúc đang bay."
+        },
+        {
+          "text": "Вчера́, когда́ я лете́л в Хано́й, я всё вре́мя спала́.",
+          "correct": false,
+          "explain": "Chủ ngữ nữ → лете́ла."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.multi",
+      "difficulty": 2,
+      "source": "Ле́том я была́ на мо́ре. (đi máy bay)",
+      "task": "Nói lại cùng ý bằng động từ chuyển động.",
+      "answers": ["Ле́том я лета́ла на мо́ре.", "Я лета́ла на мо́ре ле́том."],
+      "traps": [
+        {
+          "answer": "Ле́том я лете́ла на мо́ре.",
+          "explain": "лете́ла là lúc đang bay. Đã ở đó rồi về → лета́ла."
+        },
+        {
+          "answer": "Ле́том я е́здила на мо́ре.",
+          "explain": "Đề nói đi máy bay → лета́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p14",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.verbs",
+      "difficulty": 2,
+      "prompt": "Masha đi du lịch bằng tàu thuỷ. Chọn câu đúng.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ма́ша пла́вает на теплохо́де.",
+          "correct": true,
+          "explain": "Tàu thuỷ → пла́вать; phương tiện на + cách 6."
+        },
+        {
+          "text": "Ма́ша е́здит на теплохо́де.",
+          "correct": false,
+          "explain": "Trên nước dùng пла́вать, плыть, không dùng е́здить."
+        },
+        {
+          "text": "Ма́ша пла́вает на теплохо́д.",
+          "correct": false,
+          "explain": "Phương tiện dùng cách 6: на теплохо́де."
+        },
+        {
+          "text": "Ма́ша лета́ет на теплохо́де.",
+          "correct": false,
+          "explain": "лета́ть là bay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p15",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng quá khứ của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-14.g.verbs",
+      "difficulty": 2,
+      "text": "Вчера́ Ма́ша [[0]] на ло́дке, а её брат [[1]] по бе́регу.",
+      "translation": "Hôm qua Masha đi thuyền, còn anh trai cô ấy chạy dọc bờ.",
+      "gaps": [
+        {
+          "base": "плыть",
+          "form": "quá khứ, она́ (lúc đang đi)",
+          "answers": ["плыла́"],
+          "traps": [
+            {
+              "answer": "плыло́",
+              "explain": "плыло́ là giống trung. Masha là nữ → плыла́."
+            },
+            {
+              "answer": "плыл",
+              "explain": "Chủ ngữ nữ → плыла́."
+            }
+          ]
+        },
+        {
+          "base": "бежа́ть",
+          "form": "quá khứ, он (lúc đang chạy)",
+          "answers": ["бежа́л"],
+          "traps": [
+            {
+              "answer": "бегал",
+              "explain": "Đề yêu cầu dạng của бежа́ть: бежа́л."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p16",
+      "type": "mcq",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Где мой … ? Я не ви́жу чемода́н!",
+      "multiple": false,
+      "options": [
+        {
+          "text": "бага́ж",
+          "correct": true,
+          "explain": "бага́ж = hành lý ký gửi."
+        },
+        {
+          "text": "рейс",
+          "correct": false,
+          "explain": "рейс là chuyến bay theo lịch."
+        },
+        {
+          "text": "полёт",
+          "correct": false,
+          "explain": "полёт là việc bay, chuyến bay."
+        },
+        {
+          "text": "бе́рег",
+          "correct": false,
+          "explain": "бе́рег là bờ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Мой брат — лётчик."
+      },
+      "prompt": "Trong «лётчик», nguyên âm nhấn đọc thế nào?",
+      "options": [
+        {
+          "text": "[jo], như «yô», rõ và dài",
+          "correct": true,
+          "explain": "ё luôn nhấn và đọc [jo]."
+        },
+        {
+          "text": "[e], như «e» tiếng Việt",
+          "correct": false,
+          "explain": "Đây là ё, không phải е."
+        },
+        {
+          "text": "[i], rất nhẹ",
+          "correct": false,
+          "explain": "Nguyên âm nhẹ [i] là е không nhấn, như trong лете́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "Số nhiều облака́, берега́ nhấn ở đuôi, khác số ít о́блако, бе́рег. Từ có ё không cần đánh trọng âm.",
+      "words": ["лете́ть", "лета́ть", "плыла́", "бежи́шь", "о́блако", "облака́", "бе́рег", "берега́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong từ nào, chữ е ở gốc đọc nhẹ gần [и]?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "лете́ть",
+          "correct": true,
+          "explain": "е đứng trước âm tiết nhấn nên đọc nhẹ: [lʲɪˈtʲetʲ]."
+        },
+        {
+          "text": "лётчик",
+          "correct": false,
+          "explain": "Gốc mang trọng âm nên viết ё và đọc rõ [jo]."
+        },
+        {
+          "text": "полёт",
+          "correct": false,
+          "explain": "ё ở gốc mang trọng âm, đọc [jo]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi biết bơi, nhưng tôi sợ bay.",
+      "answers": ["Я уме́ю пла́вать, но бою́сь лета́ть.", "Я уме́ю пла́вать, но я бою́сь лета́ть."],
+      "traps": [
+        {
+          "answer": "Я уме́ю плыть, но бою́сь лете́ть.",
+          "explain": "Sau уме́ть, боя́ться (khả năng, nói chung) dùng động từ nhiều hướng: пла́вать, лета́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Sáng nào tôi cũng chạy bộ trong công viên.",
+      "answers": [
+        "Ка́ждое у́тро я бе́гаю в па́рке.",
+        "Я бе́гаю в па́рке ка́ждое у́тро.",
+        "Ка́ждое у́тро я бе́гаю по па́рку.",
+        "Я бе́гаю по па́рку ка́ждое у́тро."
+      ],
+      "traps": [
+        {
+          "answer": "Ка́ждое у́тро я бегу́ в па́рке.",
+          "explain": "Thói quen → бе́гаю, không phải бегу́."
+        },
+        {
+          "answer": "Ка́ждое у́тро я бе́гаю в парк.",
+          "explain": "Chạy trong công viên (ở đâu) → в па́рке (cách 6)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-14.g.multi",
+      "difficulty": 2,
+      "explain": "Có một đích (к о́строву), đang đi lúc này → плывёт.",
+      "sentence": "Смотри́, наш теплохо́д пла́вает к о́строву.",
+      "errorIndex": 3,
+      "corrections": ["плывёт"],
+      "translation": "Nhìn kìa, tàu của chúng ta đang chạy về phía đảo.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-14.g.verbs",
+      "difficulty": 2,
+      "explain": "Đi bằng tàu thuỷ dùng пла́вать: пла́вали на теплохо́де.",
+      "sentence": "Ле́том мы е́здили на теплохо́де по Во́лге.",
+      "errorIndex": 2,
+      "corrections": ["пла́вали"],
+      "translation": "Mùa hè chúng tôi đi tàu thuỷ trên sông Volga.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Пти́цы лета́ют высоко́ над мо́рем.",
+      "alternatives": ["Над мо́рем высоко́ лета́ют пти́цы."],
+      "translation": "Chim bay lượn trên cao, phía trên biển.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ма́ша никогда́ не лета́ла на самолёте: она́ бои́тся лета́ть. Ка́ждое ле́то она́ с роди́телями пла́вает на теплохо́де по Во́лге. А Лан лета́ет домо́й во Вьетна́м раз в год. Сего́дня её рейс в семь часо́в. Ма́ша е́дет в аэропо́рт с подру́гой.",
+      "translation": "Masha chưa đi máy bay bao giờ: cô ấy sợ bay. Mùa hè nào cô ấy cũng đi tàu thuỷ trên sông Volga với bố mẹ. Còn Lan mỗi năm bay về Việt Nam một lần. Hôm nay chuyến bay của Lan lúc bảy giờ. Masha cùng bạn ra sân bay.",
+      "statements": [
+        {
+          "text": "Masha đã bay nhiều lần.",
+          "answer": "false",
+          "explain": "никогда́ не лета́ла: chưa bay lần nào."
+        },
+        {
+          "text": "Masha đi tàu thuỷ trên sông Volga mỗi mùa hè.",
+          "answer": "true",
+          "explain": "Ка́ждое ле́то… пла́вает на теплохо́де по Во́лге."
+        },
+        {
+          "text": "Lan bay về Việt Nam mỗi năm hai lần.",
+          "answer": "false",
+          "explain": "раз в год: mỗi năm một lần."
+        },
+        {
+          "text": "Chuyến bay của Lan bị hoãn.",
+          "answer": "ni",
+          "explain": "Bài không nói chuyến bay bị hoãn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: anh trai tôi là phi công",
+    "intro": "Một cô gái kể về anh trai mình.",
+    "audio": [
+      {
+        "ru": "Мой ста́рший брат — лётчик. Он лета́ет ка́ждую неде́лю: в Москву́, в Петербу́рг, на Байка́л. Он говори́т, что над облака́ми всегда́ све́тит со́лнце. А в о́тпуске брат никогда́ не лета́ет! Он е́здит на о́зеро, пла́вает на ло́дке и ка́ждое у́тро бе́гает по бе́регу. Сейча́с он лети́т домо́й, и ве́чером мы бу́дем у́жинать вме́сте.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Anh trai tôi là phi công. Tuần nào anh ấy cũng bay: đi Moskva, đi Petersburg, đến hồ Baikal. Anh ấy bảo trên những đám mây lúc nào cũng có nắng. Thế mà khi nghỉ phép anh ấy không bao giờ đi máy bay! Anh ấy đến hồ, chèo thuyền và sáng nào cũng chạy bộ dọc bờ. Bây giờ anh ấy đang bay về nhà, và tối nay chúng tôi sẽ ăn tối cùng nhau.",
+    "exercises": [
+      {
+        "id": "a2-14.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Мой ста́рший брат — лётчик. Он лета́ет ка́ждую неде́лю: в Москву́, в Петербу́рг, на Байка́л. Он говори́т, что над облака́ми всегда́ све́тит со́лнце. А в о́тпуске брат никогда́ не лета́ет! Он е́здит на о́зеро, пла́вает на ло́дке и ка́ждое у́тро бе́гает по бе́регу. Сейча́с он лети́т домо́й, и ве́чером мы бу́дем у́жинать вме́сте.",
+          "voice": "xenia"
+        },
+        "prompt": "Anh trai bay bao lâu một lần?",
+        "options": [
+          {
+            "text": "Mỗi tuần",
+            "correct": true,
+            "explain": "Он лета́ет ка́ждую неде́лю."
+          },
+          {
+            "text": "Mỗi ngày",
+            "correct": false,
+            "explain": "Bài nói ка́ждую неде́лю: mỗi tuần."
+          },
+          {
+            "text": "Mỗi tháng một lần",
+            "correct": false,
+            "explain": "Bài nói ка́ждую неде́лю."
+          },
+          {
+            "text": "Chỉ khi nghỉ phép",
+            "correct": false,
+            "explain": "Khi nghỉ phép anh ấy lại không bay."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Мой ста́рший брат — лётчик. Он лета́ет ка́ждую неде́лю: в Москву́, в Петербу́рг, на Байка́л. Он говори́т, что над облака́ми всегда́ све́тит со́лнце. А в о́тпуске брат никогда́ не лета́ет! Он е́здит на о́зеро, пла́вает на ло́дке и ка́ждое у́тро бе́гает по бе́регу. Сейча́с он лети́т домо́й, и ве́чером мы бу́дем у́жинать вме́сте.",
+          "voice": "xenia"
+        },
+        "prompt": "Khi nghỉ phép anh ấy làm gì?",
+        "options": [
+          {
+            "text": "Đến hồ, chèo thuyền và chạy bộ",
+            "correct": true,
+            "explain": "е́здит на о́зеро, пла́вает на ло́дке и ка́ждое у́тро бе́гает."
+          },
+          {
+            "text": "Bay ra biển",
+            "correct": false,
+            "explain": "в о́тпуске брат никогда́ не лета́ет."
+          },
+          {
+            "text": "Ở nhà ngủ",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          },
+          {
+            "text": "Đi tàu thuỷ trên sông Volga",
+            "correct": false,
+            "explain": "Bài nói о́зеро và ло́дка, không nói Volga."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 3,
+        "audio": {
+          "ru": "Мой ста́рший брат — лётчик. Он лета́ет ка́ждую неде́лю: в Москву́, в Петербу́рг, на Байка́л. Он говори́т, что над облака́ми всегда́ све́тит со́лнце. А в о́тпуске брат никогда́ не лета́ет! Он е́здит на о́зеро, пла́вает на ло́дке и ка́ждое у́тро бе́гает по бе́регу. Сейча́с он лети́т домо́й, и ве́чером мы бу́дем у́жинать вме́сте.",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao cô gái nói «сейча́с он лети́т», không phải «лета́ет»?",
+        "options": [
+          {
+            "text": "Vì anh ấy đang trên đường bay về nhà lúc này",
+            "correct": true,
+            "explain": "Một hướng, đang bay → лети́т."
+          },
+          {
+            "text": "Vì đó là thói quen",
+            "correct": false,
+            "explain": "Thói quen dùng лета́ет."
+          },
+          {
+            "text": "Vì anh ấy biết bay",
+            "correct": false,
+            "explain": "Khả năng dùng лета́ет."
+          },
+          {
+            "text": "Vì anh ấy bay rồi về",
+            "correct": false,
+            "explain": "Chuyến đi khứ hồi dùng лета́л."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: bạn đi du lịch thế nào",
+    "intro": "Nghe mẫu rồi đọc theo. Đọc rõ ё: лётчик, полёт, плывёшь.",
+    "lines": [
+      {
+        "ru": "Я лета́ю домо́й раз в год.",
+        "vi": "Mỗi năm tôi bay về nhà một lần."
+      },
+      {
+        "ru": "Сейча́с мы лети́м над облака́ми.",
+        "vi": "Bây giờ chúng tôi đang bay trên những đám mây."
+      },
+      {
+        "ru": "Я уме́ю пла́вать, но бою́сь лета́ть.",
+        "vi": "Tôi biết bơi, nhưng tôi sợ bay."
+      },
+      {
+        "ru": "Ка́ждое у́тро я бе́гаю в па́рке.",
+        "vi": "Sáng nào tôi cũng chạy bộ trong công viên."
+      },
+      {
+        "ru": "Счастли́вого полёта!",
+        "vi": "Chúc bay vui vẻ!"
+      }
+    ],
+    "tasks": [
+      "Kể 6–8 câu: bạn thích đi du lịch bằng gì (лета́ть на самолёте, пла́вать на теплохо́де, е́здить на по́езде), vì sao.",
+      "Kể về một chuyến đi đã qua (лета́ла, пла́вала, е́здила) và một việc xảy ra lúc đang đi (Когда́ мы лете́ли…).",
+      "Đóng vai: tiễn bạn ở sân bay. Hỏi giờ bay (Когда́ твой рейс?), hỏi về hành lý, chúc bạn bay vui vẻ."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: chuyến du lịch của tôi",
+    "exercises": [
+      {
+        "id": "a2-14.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6–8 câu: bạn thường đi du lịch thế nào, bạn biết làm gì (bơi, chạy), rồi kể một chuyến đi mùa hè vừa qua.",
+        "sample": "Я о́чень люблю́ путеше́ствовать. Обы́чно я лета́ю на самолёте, но иногда́ е́зжу на по́езде. Я хорошо́ пла́ваю и ка́ждое у́тро бе́гаю в па́рке. Ле́том мы с подру́гой лета́ли на о́стров. Когда́ мы лете́ли туда́, мы ви́дели облака́ и мо́ре. На о́строве мы пла́вали на ло́дке и гуля́ли по бе́регу. Тепе́рь я хочу́ пла́вать на теплохо́де по Во́лге.",
+        "sampleTranslation": "Tôi rất thích đi du lịch. Tôi thường đi máy bay, nhưng thỉnh thoảng đi tàu hoả. Tôi bơi giỏi và sáng nào cũng chạy bộ trong công viên. Mùa hè tôi và bạn bay ra đảo. Lúc bay đến đó, chúng tôi nhìn thấy mây và biển. Trên đảo chúng tôi đi thuyền và dạo dọc bờ. Giờ tôi muốn đi tàu thuỷ trên sông Volga.",
+        "criteria": [
+          "Chọn đúng động từ theo cách di chuyển: bay лета́ть, лете́ть; đường thuỷ пла́вать, плыть; chạy бе́гать, бежа́ть.",
+          "Thói quen, khả năng và chuyến đi đã xong dùng động từ nhiều hướng.",
+          "Lúc đang đi (Когда́ мы лете́ли…) dùng động từ một hướng.",
+          "Dùng đúng на + cách 6 cho phương tiện và по + cách 3 cho «khắp, dọc».",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bây giờ chúng tôi đang bay trên đại dương.",
+        "answers": ["Сейча́с мы лети́м над океа́ном.", "Мы сейча́с лети́м над океа́ном."],
+        "traps": [
+          {
+            "answer": "Сейча́с мы лета́ем над океа́ном.",
+            "explain": "Đang bay lúc này, một hướng → лети́м."
+          },
+          {
+            "answer": "Сейча́с мы лети́м над океа́н.",
+            "explain": "над + cách 5: над океа́ном."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: nước Nga rộng lớn",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nga trải dài qua 11 múi giờ. Từ Moskva ra các thành phố ở Viễn Đông, người ta thường đi máy bay, vì tàu hoả chạy mất nhiều ngày. Khi lên máy bay, người Nga hay chúc nhau: «Счастли́вого полёта!»; khi tiễn người đi tàu hay đi xe: «Счастли́вого пути́!»."
+      },
+      {
+        "kind": "p",
+        "text": "Mùa hè, nhiều gia đình đi du lịch bằng tàu thuỷ trên sông Volga: tàu dừng ở các thành phố ven sông, khách lên bờ đi tham quan (экску́рсия) rồi lại tiếp tục hành trình."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Khi kể với bạn Nga về chuyến đi Hà Nội – Thành phố Hồ Chí Minh, bạn có thể nói: Я лете́ла на самолёте два часа́. Đi tàu hoả thì: Я е́хала на по́езде це́лый день и всю ночь. Nhớ chọn động từ theo phương tiện."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Một hướng", "Nhiều hướng", "Ví dụ"],
+      "rows": [
+        [
+          "лете́ть: лечу́, лети́шь",
+          "лета́ть: лета́ю",
+          "Сейча́с я лечу́ в Хано́й. — Я лета́ю домо́й раз в год."
+        ],
+        [
+          "плыть: плыву́, плывёшь",
+          "пла́вать: пла́ваю",
+          "Ло́дка плывёт к бе́регу. — Я пла́ваю ка́ждое у́тро."
+        ],
+        ["бежа́ть: бегу́, бежи́шь, бегу́т", "бе́гать: бе́гаю", "Я бегу́ на уро́к. — Де́ти бе́гают по па́рку."],
+        [
+          "có một đích, đang đi",
+          "thói quen, khứ hồi, khả năng, qua lại",
+          "уме́ть, люби́ть + nhiều hướng"
+        ],
+        ["ё luôn nhấn", "е không nhấn đọc nhẹ", "лётчик — лете́ть"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-14.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-14.g.verbs",
+        "difficulty": 1,
+        "text": "Сейча́с я [[0]] в Москву́.",
+        "translation": "Bây giờ tôi đang bay đi Moskva.",
+        "gaps": [
+          {
+            "answers": ["лечу́"],
+            "options": ["лечу́", "лета́ю"],
+            "traps": [
+              {
+                "answer": "лета́ю",
+                "explain": "Đang bay lúc này → лечу́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-14.g.multi",
+        "difficulty": 1,
+        "text": "Пти́цы [[0]], а ры́бы пла́вают.",
+        "translation": "Chim thì bay, còn cá thì bơi.",
+        "gaps": [
+          {
+            "answers": ["лета́ют"],
+            "options": ["лета́ют", "летя́т"],
+            "traps": [
+              {
+                "answer": "летя́т",
+                "explain": "Đặc điểm nói chung → лета́ют."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t03",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-14.g.multi",
+        "difficulty": 1,
+        "text": "Я не уме́ю [[0]].",
+        "translation": "Tôi không biết bơi.",
+        "gaps": [
+          {
+            "answers": ["пла́вать"],
+            "options": ["пла́вать", "плыть"],
+            "traps": [
+              {
+                "answer": "плыть",
+                "explain": "Sau уме́ть → động từ nhiều hướng: пла́вать."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t04",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng hiện tại của động từ trong ngoặc.",
+        "skill": "grammar",
+        "grammarPoint": "a2-14.g.verbs",
+        "difficulty": 2,
+        "text": "Куда́ ты [[0]]? — Я [[1]] на по́езд!",
+        "translation": "Bạn chạy đi đâu thế? — Mình chạy ra tàu!",
+        "gaps": [
+          {
+            "base": "бежа́ть",
+            "form": "ngôi ты",
+            "answers": ["бежи́шь"],
+            "traps": [
+              {
+                "answer": "бегёшь",
+                "explain": "Ngôi ты: бежи́шь."
+              }
+            ]
+          },
+          {
+            "base": "бежа́ть",
+            "form": "ngôi я",
+            "answers": ["бегу́"],
+            "traps": [
+              {
+                "answer": "бежу́",
+                "explain": "Ngôi я: бегу́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t05",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-14.g.verbs",
+        "difficulty": 2,
+        "text": "Ле́том мы [[0]] на теплохо́де по Во́лге.",
+        "translation": "Mùa hè chúng tôi đi tàu thuỷ trên sông Volga.",
+        "gaps": [
+          {
+            "answers": ["пла́вали"],
+            "options": ["пла́вали", "е́здили", "лета́ли"],
+            "traps": [
+              {
+                "answer": "е́здили",
+                "explain": "Tàu thuỷ → пла́вали."
+              },
+              {
+                "answer": "лета́ли",
+                "explain": "лета́ть là bay."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t06",
+        "type": "mcq",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-14.g.multi",
+        "difficulty": 2,
+        "prompt": "Де́ти … по па́рку.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "бе́гают",
+            "correct": true,
+            "explain": "Qua lại khắp công viên → бе́гают."
+          },
+          {
+            "text": "бегу́т",
+            "correct": false,
+            "explain": "бегу́т cần một đích: бегу́т в парк."
+          },
+          {
+            "text": "бежа́т",
+            "correct": false,
+            "explain": "Không có dạng này; они́ бегу́т."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t07",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "a2-14.g.multi",
+        "difficulty": 2,
+        "source": "В ма́е я была́ в Хано́е. (đi máy bay)",
+        "task": "Nói lại cùng ý bằng động từ chuyển động.",
+        "answers": ["В ма́е я лета́ла в Хано́й.", "Я лета́ла в Хано́й в ма́е."],
+        "traps": [
+          {
+            "answer": "В ма́е я лете́ла в Хано́й.",
+            "explain": "Chuyến đi đã xong → лета́ла."
+          },
+          {
+            "answer": "В ма́е я лета́ла в Хано́е.",
+            "explain": "Hướng đi: в + cách 4 (в Хано́й)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "бе́рег, о́стров nhấn đầu ở số ít nhưng nhấn đuôi ở số nhiều; бага́ж chuyển trọng âm xuống đuôi: багажа́.",
+        "words": ["бе́рег", "берега́", "о́стров", "острова́", "бага́ж", "багажа́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Tôi sợ bay.",
+        "answers": ["Я бою́сь лета́ть."],
+        "traps": [
+          {
+            "answer": "Я бою́сь лете́ть.",
+            "explain": "Nói chung, không có chuyến cụ thể → лета́ть."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-14.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "рейс",
+            "right": "chuyến bay theo lịch"
+          },
+          {
+            "left": "полёт",
+            "right": "việc bay"
+          },
+          {
+            "left": "лётчик",
+            "right": "phi công"
+          },
+          {
+            "left": "грани́ца",
+            "right": "biên giới"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
