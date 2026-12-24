@@ -621,6 +621,12 @@ export function MotionGame({
             {picked ? answer : '…'}
           </span>
           {after}
+          {picked && (
+            <>
+              {' '}
+              <AudioButton text={w.ru} bucket={w.level} voice={w.voice} small />
+            </>
+          )}
         </p>
         {(difficulty !== 'hard' || picked) && <p class="muted">{m.translation}</p>}
         <div class={g.caseOpts} role="group" aria-label="Chọn động từ">

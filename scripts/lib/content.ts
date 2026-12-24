@@ -398,6 +398,14 @@ export function collectAudio(c: ContentSet, { dedupe = true } = {}): AudioItem[]
       u.speaking.lines.map((a) => ({ text: a.ru, voice: a.voice })),
     );
     add(L, `${file}#culture`, blocksAudio(u.culture.blocks));
+    // Trò «Động từ chuyển động»: câu đã điền đáp án, nghe được sau khi trả lời.
+    add(
+      L,
+      `${file}#motion`,
+      (u.motion ?? []).map((m) => ({
+        text: fillGaps(m.text, [m.options.find((o) => o.correct)!.text]),
+      })),
+    );
     for (const { ex } of unitExercises(u)) add(L, `${file}#${ex.id}`, exerciseAudio(ex));
   }
   for (const { data: l, file } of c.lexicons)
