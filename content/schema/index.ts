@@ -936,7 +936,10 @@ export interface Catalog {
   levels: CatalogLevel[];
   /** Số giờ học ước tính cho mỗi cấp (content/config/level-hours.json). */
   levelHours: LevelHours;
-  /** Danh sách file của từng cấp — dùng để tải trước cho học offline. */
+  /**
+   * File dữ liệu (`data/…`) của từng cấp — để biết cấp nào có từ điển, bảng tra, thi thử… Danh sách đầy đủ
+   * kèm audio, dùng để tải trước cho học offline, nằm ở `data/<cấp>/files.json`.
+   */
   files: Partial<Record<Level, string[]>>;
   /**
    * Khoá audio (tên file không đuôi) có bản thu người thật trong public/audio/human/.

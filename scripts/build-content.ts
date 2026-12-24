@@ -224,7 +224,14 @@ for (const info of c.levels) {
   }
   if (Object.keys(manifest).length) list.push(write(`${L}/audio.json`, manifest));
 
-  if (list.length) files[L] = list;
+  // Danh sách đầy đủ (cả audio) chỉ cần khi tải cả cấp để học offline: để riêng ở data/<cấp>/files.json,
+  // không nằm trong catalog.json mà trang nào cũng tải khi mở app (danh sách này lớn dần theo số file audio).
+  // Catalog chỉ giữ file dữ liệu để biết cấp nào có từ điển, bảng tra…
+  if (list.length) {
+    const all = [...list, `data/${L}/files.json`];
+    write(`${L}/files.json`, all);
+    files[L] = all.filter((f) => f.startsWith('data/'));
+  }
   catalog.levels.push({
     id: L,
     title: info.title,

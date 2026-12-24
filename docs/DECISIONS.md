@@ -291,3 +291,8 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Làm sai thì thêm động từ đúng vào ôn tập** (`verb` trỏ về mục từ), không thêm câu: thẻ ôn là thẻ từ.
     - **Trò khác không nhận tình huống làm «từ»**: `eligible` lọc riêng, có unit test.
     - **Quá khứ «đi rồi về»** dạy bằng động từ nhiều chiều (ходи́ла = была́), «lúc đang đi thì…» bằng một chiều (шла).
+    - **Danh sách file để tải offline tách khỏi `catalog.json`** (sửa CI của PR này): catalog được mọi trang tải lúc
+      mở app, mà danh sách file audio trong đó lớn dần theo từng Unit (130 KB, trong đó 118 KB là danh sách file).
+      Thêm 298 file audio làm trang thi thử tụt Lighthouse performance xuống 89 trên CI. Nay danh sách đầy đủ nằm ở
+      `data/<cấp>/files.json`, chỉ tải khi bấm «Tải cấp … để học offline» hoặc khi trang Lộ trình kiểm tra cấp đã tải
+      chưa; catalog còn 18 KB và chỉ giữ file dữ liệu. Test e2e giữ catalog dưới 40 KB, không chứa đường dẫn audio.
