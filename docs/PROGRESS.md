@@ -11,7 +11,9 @@
 - [x] Theo lựa chọn (b) của chủ dự án: `WIKIMEDIA_CONTACT` (URL repo) trong User-Agent, tối đa 1 yêu cầu/giây, tôn
       trọng `Retry-After`, dừng đợt sau 5 lần 429 liên tiếp, lưu trạng thái, `--max-files=N` (QUESTIONS mục 15).
 - [ ] **Đợt 1 (24/12/2026, `--max-files=3`): 0 file** — upload.wikimedia.org trả 429 (`Retry-After: 600`) cả 5 lần,
-      script tự dừng. Thử lại từng đợt nhỏ sau vài giờ với cùng quy tắc; nếu vẫn 429 thì chủ dự án dùng cách (a).
+      script tự dừng.
+- [ ] **Đợt 2 (24/12/2026 23:10 UTC, `--max-files=20`): 0 file** — 429 cả 5 lần ngay từ yêu cầu đầu. Đợt 3 sau khoảng
+      12 giờ; nếu vẫn 429 thì cách (a) (`npm run verify:commons:local` trên máy của chủ dự án) là đường chắc chắn nhất.
 
 **Bước tiếp theo:** đợt Commons tiếp theo; sau đó 3a-5b — A2-16, A2-17 (động từ chuyển động có tiền tố).
 

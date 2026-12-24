@@ -82,5 +82,5 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     yêu cầu, chờ đúng `Retry-After` khi gặp 429/503, dừng đợt sau 5 lần 429 liên tiếp và lưu trạng thái để đợt sau
     chạy tiếp, `--max-files=N` để chia đợt. **Đợt thử đầu tiên (`--max-files=3`, 24/12/2026):
     upload.wikimedia.org vẫn trả 429 (`Retry-After: 600`) cho cả 5 lần thử, script tự dừng; 0 file tải được.**
-    Agent sẽ thử lại từng đợt nhỏ sau vài giờ với cùng quy tắc. Nếu máy chủ vẫn từ chối, cách (a) (chạy trên máy của chủ
+    **Đợt 2 (`--max-files=20`, 24/12/2026, bắt đầu 23:10 UTC): cũng 429 cả 5 lần ngay từ yêu cầu đầu tiên, 0 file.** Có vẻ giới hạn gắn với địa chỉ mạng của máy chạy agent (máy đám mây dùng chung), không phải với nhịp gửi. Agent sẽ thử thêm một đợt nhỏ sau khoảng 12 giờ với cùng quy tắc. Nếu máy chủ vẫn từ chối, cách (a) (chạy trên máy của chủ
     dự án) vẫn dùng được và không cần đổi gì.
