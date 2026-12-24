@@ -1,14 +1,13 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #17 đã gộp; PR #18 (tải bản thu Commons) và PR 3a-5a (A2-13…A2-15 + trò «Động từ chuyển động») đang mở
+## Trạng thái: PR #2 đến #18 đã gộp; PR «Commons: tải chậm» và PR 3a-5a (A2-13…A2-15 + trò «Động từ chuyển động») đang mở
 
 ## PR đang làm
 
-### Tải bản thu Commons (nhánh `claude/charming-archimedes-xbrk6d`, PR #18)
+### Commons: tải chậm theo `WIKIMEDIA_CONTACT` (nhánh `claude/charming-archimedes-xbrk6d`, khởi động lại từ `main` sau #18)
 
-- [x] `npm run verify:commons:local`: tự tạo `.venv`, cài `scripts/requirements-verify.txt`, tải dữ liệu nguồn và
-      Whisper small, chạy `commons_audio.py`, rồi viết lại `human.json`, VERIFY-REPORT và chạy `validate --strict`.
-      Đã thử `--dry-run`: 930 từ, 1 097 file ứng viên.
+- [x] (đã gộp ở #18) `npm run verify:commons:local` — lệnh một bước cho máy của chủ dự án; `--dry-run`: 930 từ,
+      1 097 file ứng viên.
 - [x] Theo lựa chọn (b) của chủ dự án: `WIKIMEDIA_CONTACT` (URL repo) trong User-Agent, tối đa 1 yêu cầu/giây, tôn
       trọng `Retry-After`, dừng đợt sau 5 lần 429 liên tiếp, lưu trạng thái, `--max-files=N` (QUESTIONS mục 15).
 - [ ] **Đợt 1 (24/12/2026, `--max-files=3`): 0 file** — upload.wikimedia.org trả 429 (`Retry-After: 600`) cả 5 lần,
