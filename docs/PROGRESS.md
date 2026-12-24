@@ -1,20 +1,25 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #17 đã gộp; chờ chủ dự án chạy `npm run verify:commons:local` (bản thu Commons)
+## Trạng thái: PR #2 đến #18 đã gộp; PR 3a-5a (A2-13…A2-15 + trò «Động từ chuyển động») đang mở
 
 ## PR đang làm
 
-### Lệnh một bước tải bản thu Commons (nhánh `claude/charming-archimedes-xbrk6d`, khởi động lại từ `main` sau #17)
+### PR 3a-5a: động từ chuyển động không tiền tố (nhánh `claude/a2-motion-1798136195`)
 
-- [x] `npm run verify:commons:local`: tự tạo `.venv`, cài `scripts/requirements-verify.txt`, tải dữ liệu nguồn và
-      Whisper small, chạy `commons_audio.py`, rồi viết lại `human.json`, VERIFY-REPORT và chạy `validate --strict`.
-      Đã thử `--dry-run`: 930 từ, 1 097 file ứng viên. Commit này đã nằm trên nhánh #17 nhưng #17 được gộp ở commit
-      trước đó, nên đưa sang PR riêng.
-- [ ] Chủ dự án chạy lệnh trên máy mình và đẩy bản thu lên (QUESTIONS mục 15); agent kiểm giấy phép, tác giả từng
-      file, dung lượng, trang Giới thiệu và e2e.
+- [x] **A2-13 «Куда́ ты идёшь?»**: идти́/ходи́ть, е́хать/е́здить ở quá khứ (шла ↔ ходи́ла = была́), thói quen;
+      21 từ, hội thoại, 2 điểm ngữ pháp, phát âm -тся/-ться, 25 bài luyện, nghe, 10 câu kiểm tra; 96 đoạn audio.
+- [x] **A2-14 «Путеше́ствие»**: лете́ть/лета́ть, плыть/пла́вать, бежа́ть/бе́гать; 21 từ; phát âm ё; 98 đoạn audio.
+- [x] **A2-15 «Перее́зд»**: нести́/носи́ть, вести́/води́ть, везти́/вози́ть; 18 từ; phát âm е/ё; 87 đoạn audio.
+- [x] **Trò «Động từ chuyển động»**: 31 tình huống (A2-13: 10, A2-14: 11, A2-15: 10), hình đường đi SVG tự vẽ kèm
+      chú thích bằng lời; dễ / vừa / khó = 6 / 8 / 10 câu; làm sai thì thêm động từ đúng vào ôn tập; câu có audio
+      (17 đoạn mới). DECISIONS mục 45.
+- [x] **Bảng tra A2**: 8 cặp động từ chuyển động với dạng chính, bảng chọn theo đường đi.
+- [x] Minh hoạ `commute`, `voyage`, `moving`, `game-motion`; đã chỉnh để không bị cắt trên điện thoại.
+- [x] Whisper kiểm 298 đoạn audio mới: 293 đạt (98,3 %); 5 bị báo (4 từ đơn hoặc cụm ngắn: е́зжу, путь, вниз,
+      по доро́ге; 1 câu có tên Лан), hiện ở `#/admin/audio`.
 
-**Bước tiếp theo:** bản thu Commons như trên; PR 3a-5 — A2-13…A2-17 (động từ chuyển động), trò chơi «Động từ chuyển
-động».
+**Bước tiếp theo:** 3a-5b — A2-16 «Ко мне пришли́ го́сти» (по-, при-, у-; к, от), A2-17 «В метро́ и на вокза́ле»
+(в-, вы-, за-, до-, пере-; из, с; ъ sau tiền tố). Commons: tiếp ở PR riêng «Commons: tải chậm».
 
 ## PR đã gộp
 

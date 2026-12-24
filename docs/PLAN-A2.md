@@ -169,6 +169,8 @@ báo dung lượng audio từng cấp.
 | 3a-9 | Trò chơi «Hội thoại nhập vai», rà ngân hàng xếp lớp A2, kiểm tra cuối giai đoạn                       | Định nghĩa hoàn thành (mục 13) |
 
 - **Tổng:** khoảng **9 PR**, có thể thành 10–11 nếu tách đôi 3a-5 hoặc 3a-6.
+- **3a-5 đã tách đôi (2026-12-24):** 3a-5a = A2-13…A2-15 (không tiền tố) + trò «Động từ chuyển động»;
+  3a-5b = A2-16, A2-17 (có tiền tố).
 - **Audio:** A1 hiện 19,1 MB cho 24 Unit. Dự kiến A2 khoảng 22–28 MB (câu dài hơn), thư viện đọc A2 khoảng 3–5 MB.
 - **Repo:** hiện khoảng 77 MB (gồm `.git`), dự kiến khoảng 130 MB sau A2, vẫn dưới mức 500 MB.
 
