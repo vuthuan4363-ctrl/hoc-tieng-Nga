@@ -1851,6 +1851,288 @@
     "reviewed": false,
     "reviewer": null
   },
+  "motion": [
+    {
+      "id": "a2-15.m01",
+      "route": "one",
+      "mode": "carry",
+      "text": "Что ты [[0]]? — Коро́бку.",
+      "translation": "Bạn đang bê gì thế? — Cái thùng.",
+      "verb": "nesti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "несёшь",
+          "correct": true,
+          "explain": "Đang mang đồ, đi bộ, một hướng → несёшь."
+        },
+        {
+          "text": "но́сишь",
+          "correct": false,
+          "explain": "но́сишь là thói quen."
+        },
+        {
+          "text": "ведёшь",
+          "correct": false,
+          "explain": "ведёшь là dẫn người, dắt con vật."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m02",
+      "route": "one",
+      "mode": "lead",
+      "text": "Сосе́дка [[0]] соба́ку в парк.",
+      "translation": "Bà hàng xóm đang dắt chó ra công viên.",
+      "verb": "vesti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "ведёт",
+          "correct": true,
+          "explain": "Đang dắt con vật tới một đích → ведёт."
+        },
+        {
+          "text": "во́дит",
+          "correct": false,
+          "explain": "во́дит là thói quen."
+        },
+        {
+          "text": "несёт",
+          "correct": false,
+          "explain": "несёт là mang trên tay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m03",
+      "route": "one",
+      "mode": "cargo",
+      "text": "Грузови́к [[0]] наш дива́н.",
+      "translation": "Xe tải đang chở chiếc ghế sô-pha của chúng tôi.",
+      "verb": "vezti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "везёт",
+          "correct": true,
+          "explain": "Đang chở bằng xe, một hướng → везёт."
+        },
+        {
+          "text": "во́зит",
+          "correct": false,
+          "explain": "во́зит là thói quen."
+        },
+        {
+          "text": "несёт",
+          "correct": false,
+          "explain": "несёт là mang khi đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m04",
+      "route": "habit",
+      "mode": "lead",
+      "text": "Ка́ждое у́тро ма́ма [[0]] сы́на в де́тский сад.",
+      "translation": "Sáng nào mẹ cũng dắt con trai đến nhà trẻ.",
+      "verb": "vodit",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "во́дит",
+          "correct": true,
+          "explain": "Thói quen, dẫn người đi bộ → во́дит."
+        },
+        {
+          "text": "ведёт",
+          "correct": false,
+          "explain": "ведёт là một lần, đang dẫn."
+        },
+        {
+          "text": "во́зит",
+          "correct": false,
+          "explain": "во́зит là chở bằng xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m05",
+      "route": "habit",
+      "mode": "cargo",
+      "text": "Брат ча́сто [[0]] друзе́й на маши́не.",
+      "translation": "Anh tôi hay chở bạn bè bằng ô tô.",
+      "verb": "vozit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "во́зит",
+          "correct": true,
+          "explain": "Thói quen, chở bằng xe → во́зит."
+        },
+        {
+          "text": "везёт",
+          "correct": false,
+          "explain": "везёт là một lần, đang chở."
+        },
+        {
+          "text": "во́дит",
+          "correct": false,
+          "explain": "во́дит là dẫn đi bộ hoặc lái xe; chở người là во́зит."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m06",
+      "route": "habit",
+      "mode": "carry",
+      "text": "Я всегда́ [[0]] с собо́й зонт.",
+      "translation": "Tôi lúc nào cũng mang theo ô.",
+      "verb": "nosit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "ношу́",
+          "correct": true,
+          "explain": "Thói quen mang theo → ношу́."
+        },
+        {
+          "text": "несу́",
+          "correct": false,
+          "explain": "несу́ là đang mang một lần."
+        },
+        {
+          "text": "вожу́",
+          "correct": false,
+          "explain": "вожу́ là dẫn hoặc chở; ô thì mang trên tay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m07",
+      "route": "one",
+      "mode": "carry",
+      "text": "Когда́ я [[0]] посы́лку на по́чту, я встре́тила Ка́тю.",
+      "translation": "Lúc tôi đang mang bưu kiện ra bưu điện thì gặp Katya.",
+      "verb": "nesti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "несла́",
+          "correct": true,
+          "explain": "Lúc đang mang (nền cho việc khác) → несла́."
+        },
+        {
+          "text": "носи́ла",
+          "correct": false,
+          "explain": "носи́ла là chuyến đi đã xong; ở đây là lúc đang mang."
+        },
+        {
+          "text": "везла́",
+          "correct": false,
+          "explain": "везла́ là chở bằng xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m08",
+      "route": "round",
+      "mode": "carry",
+      "text": "Вчера́ я [[0]] посы́лку на по́чту.",
+      "translation": "Hôm qua tôi đã mang bưu kiện ra bưu điện (rồi về).",
+      "verb": "nosit",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "носи́ла",
+          "correct": true,
+          "explain": "Đi tới rồi về, chuyến đi đã xong → носи́ла."
+        },
+        {
+          "text": "несла́",
+          "correct": false,
+          "explain": "несла́ là lúc đang mang; hình vẽ là đi rồi về."
+        },
+        {
+          "text": "вози́ла",
+          "correct": false,
+          "explain": "вози́ла là chở bằng xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m09",
+      "route": "one",
+      "mode": "lead",
+      "text": "Когда́ па́па [[0]] сы́на в шко́лу, начался́ дождь.",
+      "translation": "Lúc bố đang dắt con trai đến trường thì trời đổ mưa.",
+      "verb": "vesti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "вёл",
+          "correct": true,
+          "explain": "Lúc đang dẫn → вёл (quá khứ của вести́)."
+        },
+        {
+          "text": "води́л",
+          "correct": false,
+          "explain": "води́л là chuyến đi đã xong hoặc thói quen."
+        },
+        {
+          "text": "вёз",
+          "correct": false,
+          "explain": "вёз là chở bằng xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m10",
+      "route": "one",
+      "mode": "cargo",
+      "text": "Когда́ брат [[0]] мои́ кни́ги, была́ про́бка.",
+      "translation": "Lúc anh tôi đang chở sách của tôi thì bị tắc đường.",
+      "verb": "vezti",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "вёз",
+          "correct": true,
+          "explain": "Lúc đang chở bằng xe → вёз."
+        },
+        {
+          "text": "вози́л",
+          "correct": false,
+          "explain": "вози́л là chuyến đi đã xong hoặc thói quen."
+        },
+        {
+          "text": "нёс",
+          "correct": false,
+          "explain": "нёс là mang khi đi bộ; tắc đường thì đang đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
   "reviewed": false,
   "reviewer": null
 }

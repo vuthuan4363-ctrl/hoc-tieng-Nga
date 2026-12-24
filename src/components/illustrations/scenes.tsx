@@ -1491,6 +1491,40 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       <path d="M0 270 H400 V320 H0z" fill="#1F36B8" />
     </>
   ),
+  /** Trò chơi «Động từ chuyển động»: đường đi khứ hồi giữa nhà và lá cờ, người đi bộ, xe buýt, máy bay. */
+  'game-motion': (id) => (
+    <>
+      <Sky id={id} top="#2D4BE0" bottom="#8193FF" />
+      <path d="M70 196 l34 -34 l34 34 v40 h-68z" fill="#E9EDFF" />
+      <rect x="94" y="206" width="20" height="30" rx="3" fill="#2D4BE0" opacity=".55" />
+      <path d="M318 236 V140" stroke="#E9EDFF" stroke-width="8" stroke-linecap="round" />
+      <path d="M318 140 l48 18 l-48 18z" fill={`url(#${id}-red)`} />
+      <g
+        stroke="#E9EDFF"
+        stroke-width="7"
+        fill="none"
+        stroke-linecap="round"
+        stroke-dasharray="4 14"
+      >
+        <path d="M150 178 Q228 120 300 168" />
+        <path d="M300 220 Q228 262 150 226" />
+      </g>
+      <path d="M290 156 l14 14 l-20 4z" fill="#E9EDFF" />
+      <path d="M160 238 l-14 -10 l18 -8z" fill="#E9EDFF" />
+      <g transform="translate(262 100) scale(-1 1)" fill={`url(#${id}-gold)`}>
+        <path d="M0 34 l26 -4 l16 -26 h8 l-8 26 l20 -2 l6 -10 h6 l-4 14 l4 14 h-6 l-6 -10 l-20 -2 l8 26 h-8 l-16 -26 l-26 -4z" />
+      </g>
+      <g transform="translate(176 186)">
+        <rect x="0" y="0" width="70" height="38" rx="10" fill={`url(#${id}-gold)`} />
+        <rect x="8" y="7" width="16" height="13" rx="3" fill="#E9EDFF" />
+        <rect x="30" y="7" width="16" height="13" rx="3" fill="#E9EDFF" />
+        <rect x="52" y="7" width="11" height="20" rx="3" fill="#E9EDFF" />
+        <circle cx="18" cy="40" r="7" fill="#1F36B8" />
+        <circle cx="52" cy="40" r="7" fill="#1F36B8" />
+      </g>
+      <path d="M0 262 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
 };
 
 export default ART;

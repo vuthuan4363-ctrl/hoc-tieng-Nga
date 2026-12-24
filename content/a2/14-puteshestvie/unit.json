@@ -1995,6 +1995,316 @@
     "reviewed": false,
     "reviewer": null
   },
+  "motion": [
+    {
+      "id": "a2-14.m01",
+      "route": "one",
+      "mode": "air",
+      "text": "Смотри́, самолёт [[0]] над на́шим до́мом!",
+      "translation": "Nhìn kìa, máy bay đang bay qua trên nhà mình!",
+      "verb": "letet",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "лети́т",
+          "correct": true,
+          "explain": "Đang bay lúc này, một hướng → лети́т."
+        },
+        {
+          "text": "лета́ет",
+          "correct": false,
+          "explain": "лета́ет là thói quen hoặc bay lượn không đích."
+        },
+        {
+          "text": "плывёт",
+          "correct": false,
+          "explain": "плывёт là đi trên nước."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m02",
+      "route": "habit",
+      "mode": "air",
+      "text": "Лан [[0]] домо́й раз в год.",
+      "translation": "Mỗi năm Lan bay về nhà một lần.",
+      "verb": "letat",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "лета́ет",
+          "correct": true,
+          "explain": "Thói quen (раз в год), bay → лета́ет."
+        },
+        {
+          "text": "лети́т",
+          "correct": false,
+          "explain": "лети́т là một lần, đang bay."
+        },
+        {
+          "text": "е́здит",
+          "correct": false,
+          "explain": "е́здит là đi xe; hình vẽ là máy bay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m03",
+      "route": "around",
+      "mode": "air",
+      "text": "Пти́цы [[0]] над мо́рем.",
+      "translation": "Chim bay lượn trên biển.",
+      "verb": "letat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "лета́ют",
+          "correct": true,
+          "explain": "Bay qua lại, không có đích → лета́ют."
+        },
+        {
+          "text": "летя́т",
+          "correct": false,
+          "explain": "летя́т cần một đích cụ thể (летя́т на юг)."
+        },
+        {
+          "text": "пла́вают",
+          "correct": false,
+          "explain": "пла́вают là bơi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m04",
+      "route": "one",
+      "mode": "water",
+      "text": "Ло́дка [[0]] к бе́регу.",
+      "translation": "Chiếc thuyền đang chạy vào bờ.",
+      "verb": "plyt",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "плывёт",
+          "correct": true,
+          "explain": "Một đích (к бе́регу), đang đi trên nước → плывёт."
+        },
+        {
+          "text": "пла́вает",
+          "correct": false,
+          "explain": "пла́вает là thói quen hoặc đi lại không đích."
+        },
+        {
+          "text": "лети́т",
+          "correct": false,
+          "explain": "лети́т là bay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m05",
+      "route": "habit",
+      "mode": "water",
+      "text": "Ка́ждое у́тро я [[0]] в мо́ре.",
+      "translation": "Sáng nào tôi cũng bơi ở biển.",
+      "verb": "plavat",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "пла́ваю",
+          "correct": true,
+          "explain": "Thói quen, bơi → пла́ваю."
+        },
+        {
+          "text": "плыву́",
+          "correct": false,
+          "explain": "плыву́ là một lần, đang bơi về một đích."
+        },
+        {
+          "text": "бе́гаю",
+          "correct": false,
+          "explain": "бе́гаю là chạy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m06",
+      "route": "around",
+      "mode": "water",
+      "text": "Ле́том мы [[0]] на теплохо́де по Во́лге.",
+      "translation": "Mùa hè chúng tôi đi tàu thuỷ trên sông Volga.",
+      "verb": "plavat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "пла́вали",
+          "correct": true,
+          "explain": "Đi khắp sông (по Во́лге), chuyến đi đã xong → пла́вали."
+        },
+        {
+          "text": "плы́ли",
+          "correct": false,
+          "explain": "плы́ли là lúc đang đi về một đích."
+        },
+        {
+          "text": "е́здили",
+          "correct": false,
+          "explain": "Tàu thuỷ trên nước dùng пла́вать, không dùng е́здить."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m07",
+      "route": "one",
+      "mode": "run",
+      "text": "Извини́, я [[0]] на уро́к!",
+      "translation": "Xin lỗi, mình đang chạy đến lớp!",
+      "verb": "bezhat",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "бегу́",
+          "correct": true,
+          "explain": "Đang chạy tới một đích → бегу́."
+        },
+        {
+          "text": "бе́гаю",
+          "correct": false,
+          "explain": "бе́гаю là thói quen chạy bộ."
+        },
+        {
+          "text": "иду́",
+          "correct": false,
+          "explain": "иду́ là đi bộ; hình vẽ là đang chạy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m08",
+      "route": "around",
+      "mode": "run",
+      "text": "Де́ти [[0]] по па́рку.",
+      "translation": "Bọn trẻ chạy nhảy khắp công viên.",
+      "verb": "begat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "бе́гают",
+          "correct": true,
+          "explain": "Chạy qua lại, không có đích (по па́рку) → бе́гают."
+        },
+        {
+          "text": "бегу́т",
+          "correct": false,
+          "explain": "бегу́т cần một đích: бегу́т в парк."
+        },
+        {
+          "text": "хо́дят",
+          "correct": false,
+          "explain": "хо́дят là đi bộ; hình vẽ là chạy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m09",
+      "route": "habit",
+      "mode": "run",
+      "text": "Мой брат [[0]] ка́ждое у́тро.",
+      "translation": "Sáng nào anh tôi cũng chạy bộ.",
+      "verb": "begat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "бе́гает",
+          "correct": true,
+          "explain": "Thói quen chạy bộ → бе́гает."
+        },
+        {
+          "text": "бежи́т",
+          "correct": false,
+          "explain": "бежи́т là đang chạy về một đích."
+        },
+        {
+          "text": "лета́ет",
+          "correct": false,
+          "explain": "лета́ет là bay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m10",
+      "route": "round",
+      "mode": "air",
+      "text": "В ма́е я [[0]] в Хано́й.",
+      "translation": "Tháng Năm tôi đã bay về Hà Nội (rồi quay lại).",
+      "verb": "letat",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "лета́ла",
+          "correct": true,
+          "explain": "Chuyến bay khứ hồi đã xong → лета́ла (= была́ в Хано́е)."
+        },
+        {
+          "text": "лете́ла",
+          "correct": false,
+          "explain": "лете́ла là lúc đang bay."
+        },
+        {
+          "text": "е́здила",
+          "correct": false,
+          "explain": "е́здила là đi xe; hình vẽ là máy bay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-14.m11",
+      "route": "one",
+      "mode": "air",
+      "text": "Когда́ мы [[0]] над океа́ном, я спала́.",
+      "translation": "Lúc chúng tôi đang bay trên đại dương, tôi ngủ.",
+      "verb": "letet",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "лете́ли",
+          "correct": true,
+          "explain": "Lúc đang bay (nền cho việc khác) → лете́ли."
+        },
+        {
+          "text": "лета́ли",
+          "correct": false,
+          "explain": "лета́ли là chuyến bay đã xong hoặc thói quen."
+        },
+        {
+          "text": "плы́ли",
+          "correct": false,
+          "explain": "плы́ли là đi trên nước."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
   "reviewed": false,
   "reviewer": null
 }

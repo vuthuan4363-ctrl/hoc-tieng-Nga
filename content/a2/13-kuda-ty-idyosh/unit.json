@@ -1981,6 +1981,288 @@
     "reviewed": false,
     "reviewer": null
   },
+  "motion": [
+    {
+      "id": "a2-13.m01",
+      "route": "one",
+      "mode": "foot",
+      "text": "Сейча́с я [[0]] в спортза́л.",
+      "translation": "Bây giờ tôi đang đi bộ đến phòng tập.",
+      "verb": "idti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "иду́",
+          "correct": true,
+          "explain": "Đang đi bộ tới một đích → иду́."
+        },
+        {
+          "text": "хожу́",
+          "correct": false,
+          "explain": "хожу́ là thói quen, nhiều lần; hình vẽ là một lần, đang đi."
+        },
+        {
+          "text": "е́ду",
+          "correct": false,
+          "explain": "е́ду là đi bằng xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m02",
+      "route": "habit",
+      "mode": "foot",
+      "text": "Я [[0]] в спортза́л три ра́за в неде́лю.",
+      "translation": "Tôi đến phòng tập ba lần một tuần.",
+      "verb": "khodit",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "хожу́",
+          "correct": true,
+          "explain": "Thói quen, đi bộ → хожу́."
+        },
+        {
+          "text": "иду́",
+          "correct": false,
+          "explain": "иду́ là một lần, đang đi; ở đây có số lần."
+        },
+        {
+          "text": "е́зжу",
+          "correct": false,
+          "explain": "е́зжу là đi xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m03",
+      "route": "one",
+      "mode": "vehicle",
+      "text": "Сейча́с мы [[0]] на метро́ в центр.",
+      "translation": "Bây giờ chúng tôi đang đi metro vào trung tâm.",
+      "verb": "ekhat",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "е́дем",
+          "correct": true,
+          "explain": "Đang đi bằng xe tới một đích → е́дем."
+        },
+        {
+          "text": "е́здим",
+          "correct": false,
+          "explain": "е́здим là thói quen; hình vẽ là một lần, đang đi."
+        },
+        {
+          "text": "идём",
+          "correct": false,
+          "explain": "идём là đi bộ; đi metro là đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m04",
+      "route": "habit",
+      "mode": "vehicle",
+      "text": "Ка́ждое ле́то ба́бушка [[0]] на да́чу.",
+      "translation": "Mùa hè nào bà cũng đi ra nhà ngoại ô.",
+      "verb": "ezdit",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "е́здит",
+          "correct": true,
+          "explain": "Thói quen (ка́ждое ле́то), đi xe → е́здит."
+        },
+        {
+          "text": "е́дет",
+          "correct": false,
+          "explain": "е́дет là một lần, đang đi."
+        },
+        {
+          "text": "хо́дит",
+          "correct": false,
+          "explain": "хо́дит là đi bộ; hình vẽ là đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m05",
+      "route": "round",
+      "mode": "foot",
+      "text": "Вчера́ я [[0]] в кинотеа́тр.",
+      "translation": "Hôm qua tôi đã đi xem phim (rồi về).",
+      "verb": "khodit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "ходи́ла",
+          "correct": true,
+          "explain": "Đi tới rồi về, chuyến đi đã xong, đi bộ → ходи́ла (= была́ в кинотеа́тре)."
+        },
+        {
+          "text": "шла",
+          "correct": false,
+          "explain": "шла là lúc đang trên đường; hình vẽ là đi rồi về."
+        },
+        {
+          "text": "е́здила",
+          "correct": false,
+          "explain": "е́здила là đi xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m06",
+      "route": "round",
+      "mode": "vehicle",
+      "text": "Ле́том мы [[0]] на мо́ре.",
+      "translation": "Mùa hè chúng tôi đã đi biển (rồi về).",
+      "verb": "ezdit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "е́здили",
+          "correct": true,
+          "explain": "Chuyến đi khứ hồi đã xong, bằng xe → е́здили."
+        },
+        {
+          "text": "е́хали",
+          "correct": false,
+          "explain": "е́хали là lúc đang trên đường."
+        },
+        {
+          "text": "ходи́ли",
+          "correct": false,
+          "explain": "ходи́ли là đi bộ; ra biển thì đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m07",
+      "route": "one",
+      "mode": "foot",
+      "text": "Когда́ я [[0]] домо́й, начался́ дождь.",
+      "translation": "Lúc tôi đang đi bộ về nhà thì trời đổ mưa.",
+      "verb": "idti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "шла",
+          "correct": true,
+          "explain": "Lúc đang đi (nền cho việc khác) → шла."
+        },
+        {
+          "text": "ходи́ла",
+          "correct": false,
+          "explain": "ходи́ла là chuyến đi đã xong; ở đây là lúc đang đi."
+        },
+        {
+          "text": "е́хала",
+          "correct": false,
+          "explain": "е́хала là đi xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m08",
+      "route": "one",
+      "mode": "vehicle",
+      "text": "Когда́ мы [[0]] обра́тно, была́ про́бка.",
+      "translation": "Lúc chúng tôi đang đi về thì bị tắc đường.",
+      "verb": "ekhat",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "е́хали",
+          "correct": true,
+          "explain": "Lúc đang đi bằng xe → е́хали."
+        },
+        {
+          "text": "е́здили",
+          "correct": false,
+          "explain": "е́здили là chuyến đi đã xong; ở đây là lúc đang đi."
+        },
+        {
+          "text": "шли",
+          "correct": false,
+          "explain": "шли là đi bộ; tắc đường thì đang đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m09",
+      "route": "one",
+      "mode": "foot",
+      "text": "В суббо́ту мы [[0]] в зоопа́рк.",
+      "translation": "Thứ Bảy chúng tôi sẽ đi sở thú.",
+      "verb": "idti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "идём",
+          "correct": true,
+          "explain": "Kế hoạch đi một lần → động từ một hướng: идём."
+        },
+        {
+          "text": "хо́дим",
+          "correct": false,
+          "explain": "хо́дим là thói quen."
+        },
+        {
+          "text": "е́здим",
+          "correct": false,
+          "explain": "е́здим là thói quen và đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-13.m10",
+      "route": "habit",
+      "mode": "vehicle",
+      "text": "Ты ча́сто [[0]] на маршру́тке?",
+      "translation": "Bạn có hay đi xe buýt nhỏ không?",
+      "verb": "ezdit",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "е́здишь",
+          "correct": true,
+          "explain": "ча́сто là thói quen, đi xe → е́здишь."
+        },
+        {
+          "text": "е́дешь",
+          "correct": false,
+          "explain": "е́дешь là một lần, đang đi."
+        },
+        {
+          "text": "хо́дишь",
+          "correct": false,
+          "explain": "хо́дишь là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
   "reviewed": false,
   "reviewer": null
 }

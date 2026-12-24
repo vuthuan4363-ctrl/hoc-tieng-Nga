@@ -43,6 +43,61 @@
         "$ref": "#/$defs/__schema3"
       }
     },
+    "art": {
+      "type": "string",
+      "enum": [
+        "dome",
+        "alphabet",
+        "family",
+        "cafe",
+        "station",
+        "school",
+        "winter",
+        "food",
+        "city",
+        "market",
+        "nature",
+        "greeting",
+        "desk",
+        "home",
+        "morning",
+        "speech",
+        "shop",
+        "clock",
+        "leisure",
+        "dorm",
+        "bus",
+        "books",
+        "hobby",
+        "clinic",
+        "weather",
+        "birthday",
+        "clothes",
+        "room",
+        "university",
+        "work",
+        "portrait",
+        "suitcase",
+        "gifts",
+        "friends",
+        "map",
+        "phone",
+        "stall",
+        "neighbors",
+        "newyear",
+        "chores",
+        "summer",
+        "recipe",
+        "skills",
+        "commute",
+        "voyage",
+        "moving",
+        "game-match",
+        "game-listen",
+        "game-stress",
+        "game-cases"
+      ]
+    },
     "goals": {
       "minItems": 3,
       "maxItems": 5,
@@ -168,7 +223,7 @@
       "maxItems": 40,
       "type": "array",
       "items": {
-        "$ref": "#/$defs/__schema21"
+        "$ref": "#/$defs/__schema22"
       }
     },
     "listening": {
@@ -186,7 +241,7 @@
           "minItems": 1,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema27"
+            "$ref": "#/$defs/__schema28"
           }
         },
         "translation": {
@@ -197,7 +252,7 @@
           "minItems": 2,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema21"
+            "$ref": "#/$defs/__schema22"
           }
         },
         "reviewed": {
@@ -236,14 +291,14 @@
           "minItems": 3,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema44"
+            "$ref": "#/$defs/__schema45"
           }
         },
         "tasks": {
           "minItems": 1,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema45"
+            "$ref": "#/$defs/__schema46"
           }
         },
         "reviewed": {
@@ -277,7 +332,7 @@
           "minItems": 1,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema21"
+            "$ref": "#/$defs/__schema22"
           }
         },
         "reviewed": {
@@ -350,7 +405,7 @@
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema46"
+                "$ref": "#/$defs/__schema47"
               }
             }
           },
@@ -370,7 +425,7 @@
           "minItems": 8,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema21"
+            "$ref": "#/$defs/__schema22"
           }
         },
         "reviewed": {
@@ -392,6 +447,95 @@
       ],
       "additionalProperties": false
     },
+    "motion": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/__schema0"
+          },
+          "route": {
+            "type": "string",
+            "enum": [
+              "one",
+              "round",
+              "habit",
+              "around"
+            ]
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "foot",
+              "vehicle",
+              "air",
+              "water",
+              "run",
+              "carry",
+              "lead",
+              "cargo"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation": {
+            "$ref": "#/$defs/__schema2"
+          },
+          "verb": {
+            "$ref": "#/$defs/__schema0"
+          },
+          "difficulty": {
+            "anyOf": [
+              {
+                "type": "number",
+                "const": 1
+              },
+              {
+                "type": "number",
+                "const": 2
+              },
+              {
+                "type": "number",
+                "const": 3
+              }
+            ]
+          },
+          "options": {
+            "minItems": 2,
+            "maxItems": 4,
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/__schema29"
+            }
+          },
+          "reviewed": {
+            "$ref": "#/$defs/__schema8"
+          },
+          "reviewer": {
+            "$ref": "#/$defs/__schema9"
+          },
+          "reviewNote": {
+            "$ref": "#/$defs/__schema10"
+          }
+        },
+        "required": [
+          "id",
+          "route",
+          "mode",
+          "text",
+          "translation",
+          "verb",
+          "difficulty",
+          "options",
+          "reviewed",
+          "reviewer"
+        ],
+        "additionalProperties": false
+      }
+    },
     "reviewed": {
       "$ref": "#/$defs/__schema8"
     },
@@ -410,6 +554,7 @@
     "titleVi",
     "minutes",
     "topics",
+    "art",
     "goals",
     "vocab",
     "dialogue",
@@ -543,6 +688,28 @@
             },
             "plural": {
               "$ref": "#/$defs/__schema1"
+            }
+          },
+          "additionalProperties": false
+        },
+        "cases": {
+          "type": "object",
+          "properties": {
+            "sg": {
+              "minItems": 6,
+              "maxItems": 6,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema1"
+              }
+            },
+            "pl": {
+              "minItems": 6,
+              "maxItems": 6,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema1"
+              }
             }
           },
           "additionalProperties": false
@@ -932,6 +1099,13 @@
         },
         "vi": {
           "type": "string"
+        },
+        "ik": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema21"
+          }
         }
       },
       "required": [
@@ -943,6 +1117,24 @@
       "$ref": "#/$defs/__schema7"
     },
     "__schema21": {
+      "type": "object",
+      "properties": {
+        "word": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "type": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "word",
+        "type"
+      ],
+      "additionalProperties": false
+    },
+    "__schema22": {
       "oneOf": [
         {
           "type": "object",
@@ -951,19 +1143,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -983,7 +1175,7 @@
               "minLength": 1
             },
             "audio": {
-              "$ref": "#/$defs/__schema27"
+              "$ref": "#/$defs/__schema28"
             },
             "multiple": {
               "default": false,
@@ -993,7 +1185,7 @@
               "minItems": 2,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema28"
+                "$ref": "#/$defs/__schema29"
               }
             }
           },
@@ -1016,19 +1208,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1054,7 +1246,7 @@
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema29"
+                "$ref": "#/$defs/__schema30"
               }
             }
           },
@@ -1077,19 +1269,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1115,7 +1307,7 @@
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema38"
+                "$ref": "#/$defs/__schema39"
               }
             }
           },
@@ -1138,19 +1330,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1169,7 +1361,7 @@
               "minItems": 3,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema39"
+                "$ref": "#/$defs/__schema40"
               }
             }
           },
@@ -1191,19 +1383,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1251,19 +1443,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1310,19 +1502,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1338,13 +1530,13 @@
               "const": "dictation"
             },
             "audio": {
-              "$ref": "#/$defs/__schema27"
+              "$ref": "#/$defs/__schema28"
             },
             "answers": {
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema40"
+                "$ref": "#/$defs/__schema41"
               }
             }
           },
@@ -1367,19 +1559,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1395,7 +1587,7 @@
               "const": "listen-choose"
             },
             "audio": {
-              "$ref": "#/$defs/__schema27"
+              "$ref": "#/$defs/__schema28"
             },
             "prompt": {
               "type": "string",
@@ -1405,7 +1597,7 @@
               "minItems": 2,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema28"
+                "$ref": "#/$defs/__schema29"
               }
             }
           },
@@ -1429,19 +1621,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1482,19 +1674,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1560,19 +1752,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1601,7 +1793,7 @@
               "default": [],
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema34"
+                "$ref": "#/$defs/__schema35"
               }
             }
           },
@@ -1624,19 +1816,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1691,19 +1883,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1729,7 +1921,7 @@
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema41"
+                "$ref": "#/$defs/__schema42"
               }
             }
           },
@@ -1752,19 +1944,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1797,7 +1989,7 @@
               "default": [],
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema34"
+                "$ref": "#/$defs/__schema35"
               }
             }
           },
@@ -1821,19 +2013,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1858,7 +2050,7 @@
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema42"
+                "$ref": "#/$defs/__schema43"
               }
             }
           },
@@ -1881,19 +2073,19 @@
               "$ref": "#/$defs/__schema0"
             },
             "instruction": {
-              "$ref": "#/$defs/__schema22"
-            },
-            "skill": {
               "$ref": "#/$defs/__schema23"
             },
-            "grammarPoint": {
+            "skill": {
               "$ref": "#/$defs/__schema24"
             },
-            "explain": {
+            "grammarPoint": {
               "$ref": "#/$defs/__schema25"
             },
-            "difficulty": {
+            "explain": {
               "$ref": "#/$defs/__schema26"
+            },
+            "difficulty": {
+              "$ref": "#/$defs/__schema27"
             },
             "reviewed": {
               "$ref": "#/$defs/__schema8"
@@ -1922,7 +2114,7 @@
               "minItems": 2,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema43"
+                "$ref": "#/$defs/__schema44"
               }
             },
             "minWords": {
@@ -1947,11 +2139,11 @@
         }
       ]
     },
-    "__schema22": {
+    "__schema23": {
       "type": "string",
       "minLength": 1
     },
-    "__schema23": {
+    "__schema24": {
       "type": "string",
       "enum": [
         "vocab",
@@ -1963,13 +2155,13 @@
         "speaking"
       ]
     },
-    "__schema24": {
-      "type": "string"
-    },
     "__schema25": {
       "type": "string"
     },
     "__schema26": {
+      "type": "string"
+    },
+    "__schema27": {
       "default": 1,
       "anyOf": [
         {
@@ -1986,7 +2178,7 @@
         }
       ]
     },
-    "__schema27": {
+    "__schema28": {
       "type": "object",
       "properties": {
         "ru": {
@@ -2001,7 +2193,7 @@
       ],
       "additionalProperties": false
     },
-    "__schema28": {
+    "__schema29": {
       "type": "object",
       "properties": {
         "text": {
@@ -2023,26 +2215,26 @@
       ],
       "additionalProperties": false
     },
-    "__schema29": {
+    "__schema30": {
       "type": "object",
       "properties": {
         "answers": {
-          "$ref": "#/$defs/__schema30"
+          "$ref": "#/$defs/__schema31"
         },
         "options": {
-          "$ref": "#/$defs/__schema32"
-        },
-        "traps": {
           "$ref": "#/$defs/__schema33"
         },
-        "hint": {
-          "$ref": "#/$defs/__schema35"
+        "traps": {
+          "$ref": "#/$defs/__schema34"
         },
-        "base": {
+        "hint": {
           "$ref": "#/$defs/__schema36"
         },
-        "form": {
+        "base": {
           "$ref": "#/$defs/__schema37"
+        },
+        "form": {
+          "$ref": "#/$defs/__schema38"
         }
       },
       "required": [
@@ -2050,32 +2242,32 @@
       ],
       "additionalProperties": false
     },
-    "__schema30": {
+    "__schema31": {
       "minItems": 1,
       "type": "array",
       "items": {
-        "$ref": "#/$defs/__schema31"
+        "$ref": "#/$defs/__schema32"
       }
     },
-    "__schema31": {
+    "__schema32": {
       "type": "string",
       "minLength": 1
     },
-    "__schema32": {
+    "__schema33": {
       "type": "array",
       "items": {
         "type": "string",
         "minLength": 1
       }
     },
-    "__schema33": {
+    "__schema34": {
       "default": [],
       "type": "array",
       "items": {
-        "$ref": "#/$defs/__schema34"
+        "$ref": "#/$defs/__schema35"
       }
     },
-    "__schema34": {
+    "__schema35": {
       "type": "object",
       "properties": {
         "answer": {
@@ -2093,9 +2285,6 @@
       ],
       "additionalProperties": false
     },
-    "__schema35": {
-      "type": "string"
-    },
     "__schema36": {
       "type": "string"
     },
@@ -2103,25 +2292,28 @@
       "type": "string"
     },
     "__schema38": {
+      "type": "string"
+    },
+    "__schema39": {
       "type": "object",
       "properties": {
         "answers": {
-          "$ref": "#/$defs/__schema30"
+          "$ref": "#/$defs/__schema31"
         },
         "options": {
-          "$ref": "#/$defs/__schema32"
-        },
-        "traps": {
           "$ref": "#/$defs/__schema33"
         },
-        "hint": {
-          "$ref": "#/$defs/__schema35"
+        "traps": {
+          "$ref": "#/$defs/__schema34"
         },
-        "base": {
+        "hint": {
           "$ref": "#/$defs/__schema36"
         },
-        "form": {
+        "base": {
           "$ref": "#/$defs/__schema37"
+        },
+        "form": {
+          "$ref": "#/$defs/__schema38"
         }
       },
       "required": [
@@ -2131,7 +2323,7 @@
       ],
       "additionalProperties": false
     },
-    "__schema39": {
+    "__schema40": {
       "type": "object",
       "properties": {
         "left": {
@@ -2149,11 +2341,11 @@
       ],
       "additionalProperties": false
     },
-    "__schema40": {
+    "__schema41": {
       "type": "string",
       "minLength": 1
     },
-    "__schema41": {
+    "__schema42": {
       "type": "object",
       "properties": {
         "ipf": {
@@ -2187,7 +2379,7 @@
       ],
       "additionalProperties": false
     },
-    "__schema42": {
+    "__schema43": {
       "type": "object",
       "properties": {
         "text": {
@@ -2214,11 +2406,11 @@
       ],
       "additionalProperties": false
     },
-    "__schema43": {
+    "__schema44": {
       "type": "string",
       "minLength": 1
     },
-    "__schema44": {
+    "__schema45": {
       "type": "object",
       "properties": {
         "ru": {
@@ -2237,11 +2429,11 @@
       ],
       "additionalProperties": false
     },
-    "__schema45": {
+    "__schema46": {
       "type": "string",
       "minLength": 1
     },
-    "__schema46": {
+    "__schema47": {
       "type": "array",
       "items": {
         "type": "string"

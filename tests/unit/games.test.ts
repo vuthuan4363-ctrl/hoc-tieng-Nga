@@ -2,6 +2,9 @@ import { describe, expect, it } from 'vitest';
 import type { Unit } from '../../content/schema';
 import a001 from '../../content/a0/01-alfavit/unit.json';
 import a002 from '../../content/a0/02-syr-mir-mjod/unit.json';
+import a213 from '../../content/a2/13-kuda-ty-idyosh/unit.json';
+import a214 from '../../content/a2/14-puteshestvie/unit.json';
+import a215 from '../../content/a2/15-pereezd/unit.json';
 import {
   CASE_INFO,
   accusativeNote,
@@ -12,8 +15,11 @@ import {
   eligible,
   gameScore,
   isBetter,
+  learnedMotion,
   learnedWords,
   matchRounds,
+  motionAnswer,
+  motionSentence,
   pickWords,
   rng,
   sameForm,
@@ -165,5 +171,48 @@ describe('Chuỗi cách', () => {
     expect(accusativeNote(caseForms(mama, 'sg')!, 'sg')).toBeNull();
     const dom = words.find((w) => w.ru === 'дом')!;
     expect(accusativeNote(caseForms(dom, 'pl')!, 'pl')).toMatch(/chỉ vật/);
+  });
+});
+
+describe('Động từ chuyển động', () => {
+  const motionUnits = [a213, a214, a215] as unknown as Unit[];
+  const learned = (id: string) => ({ ...emptyUnitProgress(id, 'a2'), done: ['vocab' as const] });
+
+  it('chỉ lấy tình huống của Unit đã học, câu điền sẵn đáp án, ôn tập trỏ về động từ', () => {
+    expect(learnedMotion(motionUnits, [])).toEqual([]);
+    const w = learnedMotion(motionUnits, [learned('a2-13')]);
+    expect(w.length).toBe(motionUnits[0]!.motion!.length);
+    for (const x of w) {
+      expect(x.unitId).toBe('a2-13');
+      expect(x.ru).not.toContain('[[0]]');
+      expect(x.ru).toContain(motionAnswer(x.motion!));
+      expect(x.entryId).toBe(x.motion!.verb);
+    }
+  });
+
+  it('mỗi tình huống có đúng một đáp án; câu điền sẵn thay đúng chỗ trống', () => {
+    for (const u of motionUnits)
+      for (const m of u.motion!) {
+        expect(m.options.filter((o) => o.correct)).toHaveLength(1);
+        expect(motionSentence(m)).toBe(m.text.replace('[[0]]', motionAnswer(m)));
+      }
+  });
+
+  it('lọc theo độ khó: dễ ⊂ vừa ⊂ khó, và không lẫn từ thường', () => {
+    const all = [
+      ...learnedWords(motionUnits, ['a2-13', 'a2-14', 'a2-15'].map(learned)),
+      ...learnedMotion(motionUnits, ['a2-13', 'a2-14', 'a2-15'].map(learned)),
+    ];
+    const easy = eligible(all, 'motion', 'easy');
+    const medium = eligible(all, 'motion', 'medium');
+    const hard = eligible(all, 'motion', 'hard');
+    expect(easy.every((w) => w.motion!.difficulty === 1)).toBe(true);
+    expect(medium.every((w) => w.motion!.difficulty <= 2)).toBe(true);
+    expect(easy.length).toBeLessThan(medium.length);
+    expect(medium.length).toBeLessThan(hard.length);
+    expect(hard.length).toBe(31);
+    expect(easy.length).toBeGreaterThanOrEqual(6);
+    // Trò khác không nhận tình huống làm «từ».
+    expect(eligible(all, 'match', 'hard').some((w) => w.motion)).toBe(false);
   });
 });

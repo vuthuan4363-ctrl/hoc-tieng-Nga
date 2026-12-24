@@ -30,4 +30,8 @@ export const NON_TEXT_KEYS = new Set([
   'aspect',
   'aspectPair',
   'answer',
+  // Trò «Động từ chuyển động»: giá trị liệt kê và id mục từ, không phải chữ hiển thị.
+  'route',
+  'mode',
+  'verb',
 ]);

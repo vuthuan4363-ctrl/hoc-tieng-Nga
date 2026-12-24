@@ -67,6 +67,7 @@ export const ART_NAMES = [
   'game-listen',
   'game-stress',
   'game-cases',
+  'game-motion',
 ] as const;
 export type ArtName = (typeof ART_NAMES)[number];
 
@@ -512,6 +513,41 @@ export const dialogueLineSchema = z
   })
   .strict();
 
+/**
+ * Một tình huống của trò «Động từ chuyển động» (CLAUDE.md mục 7): hình minh hoạ đường đi
+ * (`route` × `mode`) và một câu có chỗ trống [[0]]; người học chọn động từ đúng.
+ */
+export const MOTION_ROUTES = ['one', 'round', 'habit', 'around'] as const;
+export const MOTION_MODES = [
+  'foot',
+  'vehicle',
+  'air',
+  'water',
+  'run',
+  'carry',
+  'lead',
+  'cargo',
+] as const;
+export const motionRoundSchema = z
+  .object({
+    id,
+    /** one: một hướng, đang đi tới đích; round: đi rồi về; habit: nhiều lần; around: qua lại, không có đích. */
+    route: z.enum(MOTION_ROUTES),
+    /** Cách di chuyển, vẽ thành biểu tượng ở điểm xuất phát. */
+    mode: z.enum(MOTION_MODES),
+    text: z.string().min(1),
+    translation: vi,
+    /** id mục từ của động từ đúng — để thêm vào ôn tập khi làm sai. */
+    verb: id,
+    difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+    options: z.array(optionSchema).min(2).max(4),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type MotionRound = z.infer<typeof motionRoundSchema>;
+export type MotionRoute = (typeof MOTION_ROUTES)[number];
+export type MotionMode = (typeof MOTION_MODES)[number];
+
 const section = <T extends z.ZodRawShape>(shape: T) =>
   z.object({ title: z.string().min(1), ...shape, ...reviewSchema.shape }).strict();
 
@@ -604,6 +640,8 @@ export const unitSchema = z
       passPercent: z.number().int().min(50).max(100).default(80),
       test: z.array(exerciseSchema).min(8),
     }),
+    /** Tình huống cho trò «Động từ chuyển động» (chỉ các Unit về động từ chuyển động). */
+    motion: z.array(motionRoundSchema).optional(),
     ...reviewSchema.shape,
   })
   .strict();

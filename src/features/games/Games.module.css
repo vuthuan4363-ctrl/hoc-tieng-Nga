@@ -222,3 +222,84 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* «Động từ chuyển động»: hình đường đi + câu có chỗ trống. */
+.motionFig {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--pri);
+}
+.scene {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+}
+.sceneStroke {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sceneFill {
+  fill: currentColor;
+}
+.sceneWin {
+  fill: var(--pri-soft);
+  stroke: var(--line);
+  stroke-width: 1.5;
+}
+.sceneHome {
+  fill: var(--pri-soft);
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+.sceneInk {
+  fill: var(--ink);
+}
+.scenePath {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-dasharray: 8 7;
+  stroke-linecap: round;
+}
+.sceneArrow {
+  fill: currentColor;
+}
+.sceneArea {
+  fill: var(--pri-soft);
+  stroke: var(--line);
+  stroke-width: 2;
+  stroke-dasharray: 4 6;
+}
+.motionCap {
+  margin-top: var(--sp-2);
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  text-align: center;
+}
+.motionText {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  line-height: 1.6;
+}
+.motionGap {
+  display: inline-block;
+  min-width: 4.5em;
+  padding: 0 var(--sp-2);
+  border-bottom: 3px solid var(--pri);
+  text-align: center;
+}
+.motionGapOk {
+  background: var(--ok-soft);
+}
+.motionGapBad {
+  background: var(--bad-soft);
+}

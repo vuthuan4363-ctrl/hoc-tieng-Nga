@@ -2,15 +2,15 @@
  * Logic thuần cho trò chơi (CLAUDE.md mục 7): chỉ dùng từ của những bài người học đã học,
  * có ba mức độ khó. Không phụ thuộc giao diện để có unit test.
  */
-import type { Cases, Entry, Level, Unit } from '../../content/schema';
+import type { Cases, Entry, Level, MotionRound, Unit } from '../../content/schema';
 import { gradeText, type TextGrade } from './grading';
 import { countVowels, stressedVowelIndex, stripStress } from './russian';
 import type { UnitProgress } from './storage/types';
 
-export type GameId = 'match' | 'listen' | 'stress' | 'cases';
+export type GameId = 'match' | 'listen' | 'stress' | 'cases' | 'motion';
 export type Difficulty = 'easy' | 'medium' | 'hard';
 
-export const GAME_IDS: GameId[] = ['match', 'listen', 'stress', 'cases'];
+export const GAME_IDS: GameId[] = ['match', 'listen', 'stress', 'cases', 'motion'];
 
 export interface GameWord {
   id: string;
@@ -21,10 +21,20 @@ export interface GameWord {
   voice?: string;
   /** Bảng 6 cách (chỉ danh từ có bảng) — cho «Chuỗi cách». */
   cases?: Cases;
+  /** Tình huống của «Động từ chuyển động» (khi đó `ru` là câu đã điền đáp án, `vi` là bản dịch). */
+  motion?: MotionRound;
+  /** id mục từ để thêm vào ôn tập, khi khác `id` (tình huống → động từ đúng). */
+  entryId?: string;
 }
 
 /** Số từ tối thiểu để chơi được từng trò. */
-export const MIN_WORDS: Record<GameId, number> = { match: 4, listen: 4, stress: 4, cases: 3 };
+export const MIN_WORDS: Record<GameId, number> = {
+  match: 4,
+  listen: 4,
+  stress: 4,
+  cases: 3,
+  motion: 4,
+};
 
 /** Cấu hình theo độ khó. */
 export const SETTINGS = {
@@ -40,6 +50,12 @@ export const SETTINGS = {
     easy: { nouns: 3, number: 'sg', input: 'choice' },
     medium: { nouns: 3, number: 'sg', input: 'type' },
     hard: { nouns: 3, number: 'pl', input: 'type' },
+  },
+  /** Động từ chuyển động: số tình huống và độ khó tối đa của tình huống được chọn. */
+  motion: {
+    easy: { rounds: 6, maxDifficulty: 1 },
+    medium: { rounds: 8, maxDifficulty: 2 },
+    hard: { rounds: 10, maxDifficulty: 3 },
   },
 } as const;
 
@@ -82,7 +98,9 @@ const isSingle = (w: GameWord) => !/[\s-]/.test(stripStress(w.ru));
  *   dễ = 2 âm tiết, vừa = 2–3, khó = ≥ 3.
  * - Chuỗi cách: danh từ có bảng cách số ít (dễ, vừa) hoặc số nhiều (khó).
  */
-export function eligible(words: GameWord[], game: GameId, d: Difficulty): GameWord[] {
+export function eligible(all: GameWord[], game: GameId, d: Difficulty): GameWord[] {
+  // Tình huống «Động từ chuyển động» chỉ dành cho trò đó; các trò khác chỉ dùng từ.
+  const words = game === 'motion' ? all : all.filter((w) => !w.motion);
   switch (game) {
     case 'match': {
       if (d !== 'easy') return words;
@@ -108,7 +126,41 @@ export function eligible(words: GameWord[], game: GameId, d: Difficulty): GameWo
     }
     case 'cases':
       return words.filter((w) => !!caseForms(w, SETTINGS.cases[d].number));
+    case 'motion':
+      return words.filter(
+        (w) => !!w.motion && w.motion.difficulty <= SETTINGS.motion[d].maxDifficulty,
+      );
   }
+}
+
+/* ------------------------- Động từ chuyển động ------------------------- */
+
+/** Đáp án đúng của một tình huống. */
+export function motionAnswer(m: MotionRound): string {
+  return m.options.find((o) => o.correct)!.text;
+}
+
+/** Câu đã điền đáp án đúng. */
+export function motionSentence(m: MotionRound): string {
+  return m.text.replace('[[0]]', motionAnswer(m));
+}
+
+/** Tình huống của các Unit đã học, dạng GameWord để dùng chung kỷ lục, từ hay sai, ôn tập. */
+export function learnedMotion(units: Unit[], progress: UnitProgress[]): GameWord[] {
+  const byId = new Map(progress.map((p) => [p.unitId, p]));
+  return units
+    .filter((u) => unitLearned(byId.get(u.id)))
+    .flatMap((u) =>
+      (u.motion ?? []).map((m): GameWord => ({
+        id: m.id,
+        ru: motionSentence(m),
+        vi: m.translation,
+        unitId: u.id,
+        level: u.level,
+        motion: m,
+        entryId: m.verb,
+      })),
+    );
 }
 
 /* ------------------------------ Chuỗi cách ------------------------------ */

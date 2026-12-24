@@ -124,6 +124,28 @@
             },
             "additionalProperties": false
           },
+          "cases": {
+            "type": "object",
+            "properties": {
+              "sg": {
+                "minItems": 6,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/__schema1"
+                }
+              },
+              "pl": {
+                "minItems": 6,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/__schema1"
+                }
+              }
+            },
+            "additionalProperties": false
+          },
           "note": {
             "type": "string"
           },

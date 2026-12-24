@@ -1,6 +1,7 @@
 /* eslint-disable react-hooks/exhaustive-deps -- mỗi lượt chơi chọn từ đúng một lần khi mở (component được gắn lại bằng key khi chơi lại); các effect chỉ chạy khi đổi câu. */
 /**
- * Trò chơi (CLAUDE.md mục 7): Ghép cặp có tính giờ, Nghe và gõ, Săn trọng âm, Chuỗi cách.
+ * Trò chơi (CLAUDE.md mục 7): Ghép cặp có tính giờ, Nghe và gõ, Săn trọng âm, Chuỗi cách,
+ * Động từ chuyển động.
  * Mỗi trò nhận danh sách từ người học đã học và báo kết quả cho GamePlay.
  * Tính giờ của Ghép cặp là đồng hồ bấm giờ đếm lên (không đếm ngược gây áp lực).
  */
@@ -20,6 +21,7 @@ import {
   gradeListen,
   listenHint,
   matchRounds,
+  motionAnswer,
   pickWords,
   sameForm,
   shuffle,
@@ -29,6 +31,7 @@ import {
 import { gradeText, type Verdict } from '../../lib/grading';
 import { isRuVowel, stressedVowelIndex, stripStress } from '../../lib/russian';
 import { AudioButton } from '../../components/AudioButton';
+import { MODE_LABEL, MotionScene, ROUTE_LABEL } from './MotionScene';
 import { CheckButton, ChromeContext } from '../exercises/chrome';
 import { Feedback } from '../exercises/Feedback';
 import s from '../exercises/Exercise.module.css';
@@ -540,6 +543,110 @@ export function CasesGame({
             messages={res.verdict === 'correct' ? [] : res.messages}
             expected={answer}
             explain={explain}
+          />
+        )}
+      </div>
+    </ChromeContext.Provider>
+  );
+}
+
+/**
+ * «Động từ chuyển động»: nhìn hình đường đi (một hướng / đi rồi về / nhiều lần / qua lại × cách di chuyển)
+ * và chọn động từ đúng cho câu. Mức dễ, vừa hiện bản dịch; mức khó chỉ hiện sau khi trả lời.
+ */
+export function MotionGame({
+  pool,
+  difficulty,
+  rand,
+  weak,
+  footer,
+  onProgress,
+  onFinish,
+}: GameProps) {
+  const cfg = SETTINGS.motion[difficulty];
+  const rounds = useMemo(() => pickWords(pool, Math.min(cfg.rounds, pool.length), rand, weak), []);
+  const [i, setI] = useState(0);
+  const [picked, setPicked] = useState<string | null>(null);
+  const missed = useRef(new Map<string, GameWord>());
+  const hit = useRef<string[]>([]);
+  const start = useRef(Date.now());
+  const w = rounds[i]!;
+  const m = w.motion!;
+  const answer = motionAnswer(m);
+  const options = useMemo(() => shuffle(m.options, rand), [i]);
+  const [before, after] = m.text.split('[[0]]') as [string, string];
+
+  useEffect(() => onProgress(i, rounds.length), [i]);
+
+  const choose = (text: string) => {
+    if (picked) return;
+    setPicked(text);
+    if (text === answer) hit.current.push(w.id);
+    else missed.current.set(w.id, w);
+  };
+  const next = () => {
+    setPicked(null);
+    if (i + 1 < rounds.length) return setI(i + 1);
+    onFinish({
+      correct: hit.current.length,
+      total: rounds.length,
+      seconds: Math.round((Date.now() - start.current) / 1000),
+      missed: [...missed.current.values()],
+      hit: hit.current.filter((id) => !missed.current.has(id)),
+    });
+  };
+  const right = m.options.find((o) => o.correct)!;
+  const chosen = m.options.find((o) => o.text === picked);
+  const ok = picked === answer;
+
+  return (
+    <ChromeContext.Provider
+      value={{
+        footer,
+        onContinue: next,
+        continueLabel: i + 1 === rounds.length ? 'Xem kết quả' : 'Tiếp tục',
+      }}
+    >
+      <div class={s.ex}>
+        <p class={s.instruction}>Nhìn hình đường đi rồi chọn động từ đúng.</p>
+        <figure class={g.motionFig}>
+          <MotionScene route={m.route} mode={m.mode} />
+          <figcaption class={g.motionCap}>
+            <strong>{ROUTE_LABEL[m.route]}</strong> · {MODE_LABEL[m.mode]}
+          </figcaption>
+        </figure>
+        <p class={g.motionText} lang="ru">
+          {before}
+          <span class={cls(g.motionGap, picked && (ok ? g.motionGapOk : g.motionGapBad))}>
+            {picked ? answer : '…'}
+          </span>
+          {after}
+        </p>
+        {(difficulty !== 'hard' || picked) && <p class="muted">{m.translation}</p>}
+        <div class={g.caseOpts} role="group" aria-label="Chọn động từ">
+          {options.map((o) => (
+            <button
+              key={o.text}
+              type="button"
+              lang="ru"
+              class={cls(
+                g.caseOpt,
+                picked && o.correct && s.optCorrect,
+                picked === o.text && !o.correct && s.optWrong,
+              )}
+              disabled={!!picked}
+              onClick={() => choose(o.text)}
+            >
+              {o.text}
+            </button>
+          ))}
+        </div>
+        {picked && (
+          <Feedback
+            verdict={ok ? 'correct' : 'wrong'}
+            messages={ok || !chosen ? [] : [chosen.explain]}
+            expected={w.ru}
+            explain={right.explain}
           />
         )}
       </div>
