@@ -263,3 +263,7 @@ html.immersive-open body {
     padding: 0 !important;
   }
 }
+/* Đích nhảy tới (mục lục bảng tra…): chừa chỗ cho thanh trên dính để tiêu đề không bị che. */
+[id^='ref-'] {
+  scroll-margin-top: calc(var(--header-h) + var(--sp-3));
+}

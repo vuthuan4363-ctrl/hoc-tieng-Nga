@@ -91,6 +91,25 @@ test('cài đặt: đổi chế độ tối được lưu sau khi tải lại', 
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 });
 
+// Hồi quy: tải lại ngay sau khi đổi cài đặt có thể huỷ lần ghi IndexedDB; lần mở sau từng đọc giá trị cũ rồi ghi đè.
+// Giả lập đúng trạng thái đó: IndexedDB còn «theo hệ thống», localStorage có bản chờ ghi «tối» (DECISIONS mục 42).
+test('cài đặt chưa kịp ghi vào IndexedDB vẫn được giữ sau khi tải lại', async ({ page }) => {
+  await gotoApp(page, '/settings');
+  await expect(page.getByLabel('Theo hệ thống')).toBeChecked();
+  await page.evaluate(() => {
+    localStorage.setItem('htn-theme', JSON.stringify({ theme: 'dark', readable: false, scale: 1 }));
+    localStorage.setItem('htn-settings-pending', JSON.stringify({ theme: 'dark' }));
+  });
+  await page.reload();
+  await expect(page.getByLabel('Tối')).toBeChecked();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  expect(await page.evaluate(() => localStorage.getItem('htn-settings-pending'))).toBeNull();
+  // Đã ghi hẳn vào IndexedDB: xoá bản sao giao diện rồi tải lại vẫn là «tối».
+  await page.evaluate(() => localStorage.removeItem('htn-theme'));
+  await page.reload();
+  await expect(page.getByLabel('Tối')).toBeChecked();
+});
+
 test('sao lưu: xuất file rồi nhập lại; mã chuyển máy tạo được QR', async ({ page }) => {
   await gotoApp(page, '/unit/a0-01/goals');
   await page.getByRole('button', { name: 'Bắt đầu học' }).click();

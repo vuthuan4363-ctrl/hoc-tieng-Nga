@@ -1,11 +1,49 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #13 đã gộp; PR 3a-2 (#14, A2-01…A2-04) và PR 3a-3 (A2-05…A2-08) đang mở
+## Trạng thái: PR #2 đến #15 đã gộp; PR 3a-4 (A2-09…A2-12) đang làm
 
-### PR 3a-3 — Đại từ và số nhiều A2, trò chơi «Chuỗi cách» (nhánh `claude/a2-plural-1798038214`)
+## PR đang làm
 
-Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR, câu hỏi 4: có làm «Chuỗi cách»). Nhánh tạo từ nhánh của PR #14
-(chưa gộp), nên PR này chứa cả các commit của #14; gộp #14 trước thì diff chỉ còn phần 3a-3.
+### PR 3a-4 — Thể động từ, mệnh lệnh thức, động từ khuyết thiếu (nhánh `claude/a2-aspect-1798044562`)
+
+- [x] Sửa ba lỗi chập chờn (DECISIONS mục 42): «Chuỗi cách» và «Nghe và gõ» xoá ô nhập sau lần vẽ đầu (main đỏ sau
+      #15); chế độ tối mất sau khi tải lại (ghi IndexedDB bị huỷ); smoke test chờ nhầm tiêu đề của phần trước.
+- [x] **A2-09 «Что ты сде́лала вчера́?»** — việc nhà, cuối tuần; thể ở quá khứ: quá trình / kết quả, một lần / nhiều
+      lần, nối tiếp / cùng lúc; «So với tiếng Việt» (đã, đang, xong, rồi, hay / thường); 10 cặp thể mới (gắn
+      `aspectPair` cho động từ НСВ ở A1-05, A1-06, A1-14, A1-22, A2-02, A2-07); trọng âm quá khứ была́, начала́,
+      поняла́. 23 từ, 25 bài luyện (10 bài chọn thể), 10 câu kiểm tra; giọng xenia + kseniya.
+- [x] **A2-10 «Пла́ны на ле́то»** — kế hoạch mùa hè, kỳ thi; tương lai бу́ду + НСВ hay СВ (lỗi «бу́ду + СВ», СВ không
+      có hiện tại); bốn cách tạo cặp thể, cặp khác gốc; сдава́ть / сдать (đi thi / thi đỗ); trọng âm куплю́ — ку́пишь.
+      23 từ, 25 bài luyện (10 bài chọn thể, 2 bài biến đổi câu), 10 câu kiểm tra; giọng baya + kseniya.
+- [x] **A2-11 «Как пригото́вить борщ?»** — nấu borscht, mời khách; mệnh lệnh thức -й / -и / -ь và ngoại lệ; thể trong
+      mệnh lệnh (nhờ = СВ; mời, bao lâu, lặp lại = НСВ; не + НСВ; не забу́дь); ИК-2 trong câu nhờ. 23 từ, 25 bài
+      luyện (8 bài chọn thể), 10 câu kiểm tra; giọng baya + kseniya, bài nghe xenia. `build_lemmas.py` chọn phân tích
+      pymorphy3 cùng thể với mục từ (нареза́ть / наре́зать).
+- [x] **A2-12 «Я научу́сь!»** — học trượt băng, kỹ năng; уме́ть / мочь / знать; на́до, мо́жно, нельзя́ + НСВ hay СВ
+      (cấm hay không thể); нача́ть, продолжа́ть + НСВ; ngắt nhịp câu dài. 23 từ, 25 bài luyện (9 bài chọn thể),
+      10 câu kiểm tra; giọng baya + kseniya, bài nghe xenia.
+- [x] **Bảng tra nhanh A2**, 5 mục mới: chọn thể theo kiểu câu (gom quy tắc A2-09…A2-12, «So với tiếng Việt»), cặp
+      thể A1–A2 theo cách tạo (tiền tố, hậu tố, khác gốc), thì tương lai, mệnh lệnh thức, мочь / уме́ть / на́до / нельзя́.
+- [x] `validate`: cặp thể phải hai chiều và khác thể (DECISIONS mục 43); 50 cặp A1–A2 gắn đủ.
+- [x] Bảng tra: bấm mục lục, tiêu đề không còn bị thanh trên che ở khổ điện thoại (test e2e mới).
+- [x] Kiểm tra: `validate:content --strict` 0 lỗi 0 cảnh báo; 319 unit test; e2e **224/224** (375 px và 1280 px);
+      A0-05 khổ điện thoại 30/30 lần chạy liên tiếp; JS lần tải đầu **84,4 KB** gzip; Lighthouse điện thoại 15 trang:
+      hiệu năng 92–97, ba mục còn lại 100.
+- [x] Audio: **A0 2,2 MB, A1 19,6 MB (không đổi); A2 7,3 → 11,1 MB** (1 187 file; thêm 399 file: A2-09 1,08 MB,
+      A2-10 0,96 MB, A2-11 0,84 MB, A2-12 0,95 MB); B1 0,1 MB. `.git` 70 MB.
+- [x] Ảnh 375 px và 1280 px: `reports/screens/a2-aspect/` (không commit, gửi kèm PR).
+
+**Chưa làm / rủi ro:** ví dụ và giải thích về thể do máy soạn, cần giáo viên duyệt kỹ nhất phần «So với tiếng Việt» và
+các câu chọn thể (một số ngữ cảnh người bản ngữ có thể chấp nhận cả hai thể); ngữ điệu ИК-2, ИК-3 do giọng máy đọc.
+
+**Bước tiếp theo:** PR 3a-5 — A2-13…A2-17 (động từ chuyển động), trò chơi «Động từ chuyển động».
+
+## PR đã gộp
+
+### PR 3a-3 — Đại từ và số nhiều A2, trò chơi «Chuỗi cách» (nhánh `claude/a2-plural-1798038214`, PR #15, đã gộp)
+
+Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR, câu hỏi 4: có làm «Chuỗi cách»). Nhánh tạo từ nhánh của PR #14;
+#14 đã gộp (2026-12-23), nên diff chỉ còn phần 3a-3.
 
 - [x] **4 Unit đủ 11 phần**, giọng nữ (kseniya, xenia, baya), `reviewed: false`, mỗi Unit 23 từ, 25 bài luyện, bài
       kiểm tra cuối 10 câu:
@@ -38,7 +76,7 @@ duyệt xem lại; câu ИК-5 do giọng máy đọc, ngữ điệu cảm thán
 
 **Bước tiếp theo:** PR 3a-4 — A2-09…A2-12 (thể động từ, mệnh lệnh, khuyết thiếu).
 
-### PR 3a-2 — Cách số ít A2 (nhánh `claude/a2-cases-1797945620`)
+### PR 3a-2 — Cách số ít A2 (nhánh `claude/a2-cases-1797945620`, PR #14, đã gộp)
 
 Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR): Unit A2-01…A2-04 và bảng tra A2 phần cách. Nhánh tạo từ
 `main` sau khi gộp #11…#13.
@@ -68,8 +106,6 @@ Theo kế hoạch A2 đã duyệt (`docs/PLAN-A2.md`, bảng PR): Unit A2-01…A
 - [x] Ảnh 375 px và 1280 px: `reports/screens/a2/` (không commit, gửi kèm PR).
 
 **Bước tiếp theo:** PR 3a-3 — A2-05…A2-08 (đại từ, số nhiều) và trò chơi «Chuỗi cách» (đã làm, xem trên).
-
-## PR đã gộp
 
 ### PR «Hoàn thiện trải nghiệm» (nhánh `claude/ux-polish-1797941759`)
 

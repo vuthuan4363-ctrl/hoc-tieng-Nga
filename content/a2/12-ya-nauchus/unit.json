@@ -1,0 +1,1992 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-12",
+  "level": "a2",
+  "order": 12,
+  "titleRu": "Я научу́сь!",
+  "titleVi": "Tôi sẽ học được! · мочь, уме́ть; на́до, нельзя́ + thể",
+  "minutes": 55,
+  "art": "skills",
+  "topics": ["kỹ năng", "thể thao", "học tập"],
+  "goals": [
+    "Nói mình biết làm gì, đang học gì, muốn học được gì.",
+    "Phân biệt уме́ть (kỹ năng), мочь (hoàn cảnh) và знать (thông tin).",
+    "Chọn thể sau на́до, мо́жно, нельзя́: phải thường xuyên hay một việc; cấm hay không thể.",
+    "Luôn dùng НСВ sau начина́ть, продолжа́ть, зака́нчивать, уме́ть, научи́ться.",
+    "Đọc câu dài với chỗ ngắt và ngữ điệu đúng."
+  ],
+  "vocab": [
+    {
+      "id": "umet",
+      "ru": "уме́ть",
+      "ipa": "ʊˈmʲetʲ",
+      "vi": ["biết (làm gì, nhờ đã học)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "уме́ю",
+        "pres2sg": "уме́ешь",
+        "pres3pl": "уме́ют",
+        "pastM": "уме́л",
+        "pastF": "уме́ла",
+        "pastPl": "уме́ли"
+      },
+      "note": "уме́ть + nguyên thể НСВ: уме́ю пла́вать, уме́ю води́ть маши́ну. Không nói «зна́ю пла́вать».",
+      "viNote": "«Biết bơi», «biết lái xe» = уме́ть, không phải знать.",
+      "examples": [
+        {
+          "ru": "Ты уме́ешь пла́вать?",
+          "vi": "Bạn biết bơi không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "smoch",
+      "ru": "смочь",
+      "ipa": "smot͡ɕ",
+      "vi": ["có thể (làm được, một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "moch",
+      "forms": {
+        "pres1sg": "смогу́",
+        "pres2sg": "смо́жешь",
+        "pres3pl": "смо́гут",
+        "pastM": "смог",
+        "pastF": "смогла́",
+        "pastPl": "смогли́"
+      },
+      "note": "Cặp thể: мочь — смочь. Hay dùng ở tương lai: Я смогу́ = Tôi sẽ làm được.",
+      "examples": [
+        {
+          "ru": "Ты смо́жешь прийти́ в суббо́ту?",
+          "vi": "Thứ Bảy bạn đến được không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nauchitsya",
+      "ru": "научи́ться",
+      "ipa": "nəʊˈt͡ɕit͡sə",
+      "vi": ["học được, học cho biết (một kỹ năng)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "uchitsja",
+      "forms": {
+        "pres1sg": "научу́сь",
+        "pres2sg": "нау́чишься",
+        "pres3pl": "нау́чатся",
+        "pastM": "научи́лся",
+        "pastF": "научи́лась",
+        "pastPl": "научи́лись"
+      },
+      "note": "научи́ться + nguyên thể НСВ: научи́ться пла́вать. Trọng âm di động: научу́сь, нау́чишься.",
+      "viNote": "учи́ться = đi học, đang học; научи́ться = học cho đến khi biết.",
+      "examples": [
+        {
+          "ru": "Я научи́лась пла́вать в де́сять лет.",
+          "vi": "Tôi biết bơi từ năm mười tuổi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nauchit",
+      "ru": "научи́ть",
+      "ipa": "nəʊˈt͡ɕitʲ",
+      "vi": ["dạy (cho ai biết làm gì)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "научу́",
+        "pres2sg": "нау́чишь",
+        "pres3pl": "нау́чат",
+        "pastM": "научи́л",
+        "pastF": "научи́ла",
+        "pastPl": "научи́ли"
+      },
+      "note": "научи́ть кого́ (cách 4) + nguyên thể: Я научу́ тебя́ ката́ться.",
+      "examples": [
+        {
+          "ru": "Ма́ма научи́ла меня́ гото́вить.",
+          "vi": "Mẹ đã dạy tôi nấu ăn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prodolzhat",
+      "ru": "продолжа́ть",
+      "ipa": "prədɐlˈʐatʲ",
+      "vi": ["tiếp tục"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "prodolzhit",
+      "forms": {
+        "pres1sg": "продолжа́ю",
+        "pres2sg": "продолжа́ешь",
+        "pres3pl": "продолжа́ют",
+        "pastM": "продолжа́л",
+        "pastF": "продолжа́ла",
+        "pastPl": "продолжа́ли"
+      },
+      "note": "Như начина́ть: sau продолжа́ть luôn là nguyên thể НСВ. Продолжа́й! = Cứ tiếp tục đi!",
+      "examples": [
+        {
+          "ru": "Я продолжа́ю учи́ть ру́сский язы́к.",
+          "vi": "Tôi tiếp tục học tiếng Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prodolzhit",
+      "ru": "продо́лжить",
+      "ipa": "prɐˈdolʐɨtʲ",
+      "vi": ["tiếp tục (một lần, sau khi dừng)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "prodolzhat",
+      "forms": {
+        "pres1sg": "продо́лжу",
+        "pres2sg": "продо́лжишь",
+        "pres3pl": "продо́лжат",
+        "pastM": "продо́лжил",
+        "pastF": "продо́лжила",
+        "pastPl": "продо́лжили"
+      },
+      "examples": [
+        {
+          "ru": "По́сле обе́да мы продо́лжим.",
+          "vi": "Ăn trưa xong chúng ta sẽ làm tiếp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "boyatsya",
+      "ru": "боя́ться",
+      "ipa": "bɐˈjæt͡sə",
+      "vi": ["sợ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "бою́сь",
+        "pres2sg": "бои́шься",
+        "pres3pl": "боя́тся",
+        "pastM": "боя́лся",
+        "pastF": "боя́лась",
+        "pastPl": "боя́лись"
+      },
+      "note": "боя́ться чего́, кого́ (cách 2): боя́ться воды́. Mệnh lệnh: Не бо́йся! = Đừng sợ!",
+      "examples": [
+        {
+          "ru": "Не бо́йся, я тебе́ помогу́!",
+          "vi": "Đừng sợ, mình sẽ giúp bạn!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "padat",
+      "ru": "па́дать",
+      "ipa": "ˈpadətʲ",
+      "vi": ["ngã, rơi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "upast",
+      "forms": {
+        "pres1sg": "па́даю",
+        "pres2sg": "па́даешь",
+        "pres3pl": "па́дают",
+        "pastM": "па́дал",
+        "pastF": "па́дала",
+        "pastPl": "па́дали"
+      },
+      "examples": [
+        {
+          "ru": "Снача́ла все па́дают.",
+          "vi": "Lúc đầu ai cũng ngã."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "upast",
+      "ru": "упа́сть",
+      "ipa": "ʊˈpasʲtʲ",
+      "vi": ["ngã (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "padat",
+      "forms": {
+        "pres1sg": "упаду́",
+        "pres2sg": "упадёшь",
+        "pres3pl": "упаду́т",
+        "pastM": "упа́л",
+        "pastF": "упа́ла",
+        "pastPl": "упа́ли"
+      },
+      "note": "Cặp thể khác gốc: па́дать — упа́сть. Не упади́! = Coi chừng ngã! (не + СВ: cảnh báo).",
+      "examples": [
+        {
+          "ru": "Не упади́!",
+          "vi": "Coi chừng ngã!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vodit",
+      "ru": "води́ть",
+      "ipa": "vɐˈdʲitʲ",
+      "vi": ["lái (xe); dẫn (ai đi)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "вожу́",
+        "pres2sg": "во́дишь",
+        "pres3pl": "во́дят",
+        "pastM": "води́л",
+        "pastF": "води́ла",
+        "pastPl": "води́ли"
+      },
+      "note": "води́ть маши́ну = lái ô tô. д đổi thành ж ở ngôi я: вожу́.",
+      "examples": [
+        {
+          "ru": "Па́па у́чит меня́ води́ть маши́ну.",
+          "vi": "Bố đang dạy tôi lái ô tô."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "katatsya",
+      "ru": "ката́ться",
+      "ipa": "kɐˈtat͡sə",
+      "vi": ["đi (xe đạp, trượt băng) để chơi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ката́юсь",
+        "pres2sg": "ката́ешься",
+        "pres3pl": "ката́ются",
+        "pastM": "ката́лся",
+        "pastF": "ката́лась",
+        "pastPl": "ката́лись"
+      },
+      "note": "ката́ться на велосипе́де, на конька́х, на лы́жах: đi chơi bằng xe đạp, giày trượt, ván trượt (на + cách 6).",
+      "examples": [
+        {
+          "ru": "Зимо́й мы ката́емся на конька́х.",
+          "vi": "Mùa đông chúng tôi đi trượt băng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "konki",
+      "ru": "коньки́",
+      "ipa": "kɐnʲˈkʲi",
+      "vi": ["giày trượt băng"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "конько́в"
+      },
+      "note": "Thường dùng ở số nhiều: ката́ться на конька́х.",
+      "examples": [
+        {
+          "ru": "У меня́ нет конько́в.",
+          "vi": "Tôi không có giày trượt băng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trenirovka",
+      "ru": "трениро́вка",
+      "ipa": "trʲɪnʲɪˈrofkə",
+      "vi": ["buổi tập"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "трениро́вки",
+        "nomPl": "трениро́вки"
+      },
+      "viNote": "в trước к đọc [f]: [trʲɪnʲɪˈrofkə].",
+      "examples": [
+        {
+          "ru": "Трениро́вка бу́дет в пя́тницу.",
+          "vi": "Buổi tập sẽ vào thứ Sáu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["трениро́вка", "трениро́вки", "трениро́вке", "трениро́вку", "трениро́вкой", "трениро́вке"],
+        "pl": [
+          "трениро́вки",
+          "трениро́вок",
+          "трениро́вкам",
+          "трениро́вки",
+          "трениро́вками",
+          "трениро́вках"
+        ]
+      }
+    },
+    {
+      "id": "trener",
+      "ru": "тре́нер",
+      "ipa": "ˈtrʲenʲɪr",
+      "vi": ["huấn luyện viên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "тре́нера",
+        "nomPl": "тре́неры"
+      },
+      "examples": [
+        {
+          "ru": "На́ша тре́нер о́чень хоро́шая.",
+          "vi": "Huấn luyện viên của chúng tôi rất giỏi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["тре́нер", "тре́нера", "тре́неру", "тре́нера", "тре́нером", "тре́нере"],
+        "pl": ["тре́неры", "тре́неров", "тре́нерам", "тре́неров", "тре́нерами", "тре́нерах"]
+      }
+    },
+    {
+      "id": "basseyn",
+      "ru": "бассе́йн",
+      "ipa": "bɐˈsʲejn",
+      "vi": ["bể bơi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бассе́йна",
+        "nomPl": "бассе́йны"
+      },
+      "viNote": "Hai chữ с đọc như một [s] dài; е đọc [e] dù đứng sau с.",
+      "examples": [
+        {
+          "ru": "По суббо́там я хожу́ в бассе́йн.",
+          "vi": "Thứ Bảy nào tôi cũng đi bể bơi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["бассе́йн", "бассе́йна", "бассе́йну", "бассе́йн", "бассе́йном", "бассе́йне"],
+        "pl": ["бассе́йны", "бассе́йнов", "бассе́йнам", "бассе́йны", "бассе́йнами", "бассе́йнах"]
+      }
+    },
+    {
+      "id": "poluchatsya",
+      "ru": "получа́ться",
+      "ipa": "pəlʊˈt͡ɕat͡sə",
+      "vi": ["(việc) thành công, làm được"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "poluchitsya",
+      "forms": {
+        "pres1sg": "получа́юсь",
+        "pres2sg": "получа́ешься",
+        "pres3pl": "получа́ются"
+      },
+      "note": "Thường dùng ở ngôi 3: У меня́ получа́ется! = Mình làm được rồi! / Mình đang làm được! Не получа́ется = Không làm được.",
+      "viNote": "Người làm việc ở cách 2 với у: у меня́, у тебя́. Đừng nói «я получа́юсь».",
+      "examples": [
+        {
+          "ru": "У тебя́ уже́ хорошо́ получа́ется!",
+          "vi": "Bạn làm tốt rồi đấy!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poluchitsya",
+      "ru": "получи́ться",
+      "ipa": "pəlʊˈt͡ɕit͡sə",
+      "vi": ["(việc) thành công (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "poluchatsya",
+      "forms": {
+        "pres1sg": "получу́сь",
+        "pres2sg": "полу́чишься",
+        "pres3pl": "полу́чатся",
+        "pastM": "получи́лся",
+        "pastF": "получи́лась",
+        "pastPl": "получи́лись"
+      },
+      "note": "Получи́лось! = Được rồi! Thành công rồi!",
+      "examples": [
+        {
+          "ru": "Борщ получи́лся о́чень вку́сный.",
+          "vi": "Nồi borscht nấu ra rất ngon."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povtorit",
+      "ru": "повтори́ть",
+      "ipa": "pəftɐˈrʲitʲ",
+      "vi": ["nhắc lại, ôn lại (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "povtoryat",
+      "forms": {
+        "pres1sg": "повторю́",
+        "pres2sg": "повтори́шь",
+        "pres3pl": "повторя́т",
+        "pastM": "повтори́л",
+        "pastF": "повтори́ла",
+        "pastPl": "повтори́ли"
+      },
+      "note": "Cặp thể: повторя́ть — повтори́ть. Повтори́те, пожа́луйста! = Xin nhắc lại!",
+      "examples": [
+        {
+          "ru": "Повтори́те, пожа́луйста, ещё раз.",
+          "vi": "Xin nhắc lại một lần nữa ạ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyasnit",
+      "ru": "объясни́ть",
+      "ipa": "ɐbjɪˈsʲnʲitʲ",
+      "vi": ["giải thích (một lần, cho hiểu)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "obyasnyat",
+      "forms": {
+        "pres1sg": "объясню́",
+        "pres2sg": "объясни́шь",
+        "pres3pl": "объясня́т",
+        "pastM": "объясни́л",
+        "pastF": "объясни́ла",
+        "pastPl": "объясни́ли"
+      },
+      "note": "Cặp thể: объясня́ть — объясни́ть. ъ tách phụ âm б với âm [j]: [ɐbjɪˈsʲnʲitʲ].",
+      "examples": [
+        {
+          "ru": "Объясни́ мне, пожа́луйста, э́то пра́вило.",
+          "vi": "Giải thích giúp mình quy tắc này với."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trudno",
+      "ru": "тру́дно",
+      "ipa": "ˈtrudnə",
+      "vi": ["khó"],
+      "pos": "pred",
+      "note": "Мне тру́дно + nguyên thể: Мне тру́дно говори́ть по-ру́сски. Người thấy khó ở cách 3.",
+      "examples": [
+        {
+          "ru": "Снача́ла бы́ло тру́дно.",
+          "vi": "Lúc đầu thấy khó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "legko",
+      "ru": "легко́",
+      "ipa": "lʲɪxˈko",
+      "vi": ["dễ"],
+      "pos": "pred",
+      "note": "г trước к đọc [x]: [lʲɪxˈko].",
+      "examples": [
+        {
+          "ru": "Э́то не так легко́!",
+          "vi": "Việc này không dễ thế đâu!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ponemnogu",
+      "ru": "понемно́гу",
+      "ipa": "pənʲɪˈmnoɡʊ",
+      "vi": ["từng chút một, dần dần"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я понемно́гу учу́сь ката́ться.",
+          "vi": "Tôi đang học trượt băng từng chút một."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sovet",
+      "ru": "сове́т",
+      "ipa": "sɐˈvʲet",
+      "vi": ["lời khuyên"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сове́та",
+        "nomPl": "сове́ты"
+      },
+      "examples": [
+        {
+          "ru": "Дай мне сове́т!",
+          "vi": "Cho mình một lời khuyên đi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["сове́т", "сове́та", "сове́ту", "сове́т", "сове́том", "сове́те"],
+        "pl": ["сове́ты", "сове́тов", "сове́там", "сове́ты", "сове́тами", "сове́тах"]
+      }
+    }
+  ],
+  "dialogue": {
+    "title": "Lần đầu đi trượt băng",
+    "situation": "Tháng Mười hai. Katya rủ Lan đi trượt băng trong công viên.",
+    "speakers": [
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn người Nga",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "katya",
+        "ru": "Лан, ты уме́ешь ката́ться на конька́х?",
+        "vi": "Lan ơi, bạn biết trượt băng không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Нет, не уме́ю. Во Вьетна́ме о́чень тепло́, у нас нет зимы́.",
+        "vi": "Không, mình không biết. Ở Việt Nam ấm lắm, chỗ mình không có mùa đông."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Ничего́, я тебя́ научу́! Ты мо́жешь в суббо́ту?",
+        "vi": "Không sao, mình sẽ dạy bạn! Thứ Bảy bạn đi được không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "В суббо́ту не могу́: мне на́до гото́виться к экза́мену. А в воскресе́нье могу́.",
+        "vi": "Thứ Bảy thì không được: mình phải ôn thi. Còn Chủ nhật thì được."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Хорошо́. Коньки́ покупа́ть не на́до, мо́жно взять у мое́й сестры́.",
+        "vi": "Được. Không cần mua giày trượt đâu, có thể mượn của chị mình."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ой, я бою́сь! Я сейча́с упаду́!",
+        "vi": "Ôi, mình sợ quá! Mình sắp ngã mất!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Не бо́йся! Снача́ла все па́дают. Дай мне ру́ку и иди́ ме́дленно, вот так.",
+        "vi": "Đừng sợ! Lúc đầu ai cũng ngã. Đưa tay đây cho mình và đi chậm thôi, như thế này."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Получа́ется?",
+        "vi": "Được chưa?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Да, у тебя́ уже́ получа́ется! Продолжа́й!",
+        "vi": "Được rồi, bạn làm được rồi đấy! Cứ tiếp tục đi!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ура́! Я ещё не упа́ла!",
+        "vi": "Hoan hô! Mình vẫn chưa ngã!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Молоде́ц! Е́сли ты бу́дешь ката́ться ка́ждую неде́лю, ты бы́стро научи́шься.",
+        "vi": "Giỏi quá! Nếu tuần nào bạn cũng trượt thì bạn sẽ học được nhanh thôi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я обяза́тельно научу́сь! А я научу́ тебя́ гото́вить вьетна́мский суп.",
+        "vi": "Mình nhất định sẽ học được! Còn mình sẽ dạy bạn nấu món súp Việt Nam."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Договори́лись!",
+        "vi": "Chốt nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "мочь và уме́ть: «có thể», «được» và «biết»",
+      "id": "a2-12.g.moch-umet",
+      "summary": "мочь nói về khả năng trong hoàn cảnh cụ thể (có thời gian, có sức, được phép). уме́ть nói về kỹ năng đã học được. Cả hai đi với nguyên thể. Tiếng Việt dùng «có thể», «được», «biết»; tiếng Nga phân biệt rõ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chia мочь và уме́ть",
+          "head": ["Ngôi", "мочь", "уме́ть"],
+          "rows": [
+            ["я", "могу́", "уме́ю"],
+            ["ты", "мо́жешь", "уме́ешь"],
+            ["он, она́", "мо́жет", "уме́ет"],
+            ["мы", "мо́жем", "уме́ем"],
+            ["вы", "мо́жете", "уме́ете"],
+            ["они́", "мо́гут", "уме́ют"],
+            ["quá khứ", "мог, могла́, могли́", "уме́л, уме́ла, уме́ли"],
+            ["tương lai", "смогу́, смо́жешь (СВ)", "бу́ду уме́ть"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Trọng âm và phụ âm của мочь",
+          "text": "Ngôi я và они́ có г: могу́, мо́гут. Các ngôi khác có ж: мо́жешь, мо́жет. Chỉ ngôi я nhấn đuôi."
+        },
+        {
+          "kind": "table",
+          "caption": "Chọn động từ",
+          "head": ["Ý muốn nói", "Tiếng Nga", "Ví dụ"],
+          "rows": [
+            ["biết làm (đã học)", "уме́ть", "Я уме́ю пла́вать. — Tôi biết bơi."],
+            [
+              "làm được lúc này (hoàn cảnh)",
+              "мочь",
+              "Сего́дня я не могу́ пла́вать: я боле́ю. — Hôm nay tôi không bơi được: tôi ốm."
+            ],
+            ["có rảnh, có đến được", "мочь", "Ты мо́жешь в суббо́ту? — Thứ Bảy bạn được không?"],
+            ["xin phép", "мо́жно", "Мо́жно взять твою́ кни́гу? — Mình mượn sách của bạn được không?"],
+            [
+              "học cho biết",
+              "научи́ться",
+              "Я научи́лась пла́вать. — Tôi đã biết bơi rồi (học được rồi)."
+            ],
+            [
+              "dạy cho ai biết",
+              "научи́ть кого́",
+              "Ка́тя научи́ла меня́ ката́ться. — Katya đã dạy tôi trượt băng."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Sau уме́ть, научи́ться: nguyên thể НСВ",
+          "text": "Kỹ năng là việc làm lặp đi lặp lại, nên sau уме́ть, научи́ться, учи́ться dùng НСВ: уме́ю пла́вать, научи́лась ката́ться, учу́сь води́ть."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я уме́ю пла́вать, но сего́дня не могу́: в бассе́йне нет воды́.",
+              "vi": "Tôi biết bơi, nhưng hôm nay không bơi được: bể không có nước."
+            },
+            {
+              "ru": "Ты смо́жешь мне помо́чь за́втра?",
+              "vi": "Mai bạn giúp mình được không?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Biết» trong tiếng Việt có hai nghĩa. «Biết tên cô ấy» (thông tin) = знать: Я зна́ю её и́мя. «Biết bơi» (kỹ năng) = уме́ть: Я уме́ю пла́вать. Lỗi rất hay gặp: «Я зна́ю пла́вать».",
+        "«Có thể», «được» (hoàn cảnh cho phép) = мочь: «Thứ Bảy mình không đi được» = В суббо́ту я не могу́.",
+        "«Được không?» khi xin phép = Мо́жно…?: «Mình ngồi đây được không?» = Мо́жно здесь сесть?",
+        "Tiếng Nga không nói «могу́ говори́ть по-ру́сски» để khoe kỹ năng. Người ta nói Я говорю́ по-ру́сски hoặc Я уме́ю говори́ть по-ру́сски."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "на́до, мо́жно, нельзя́ + НСВ hay СВ; начина́ть, продолжа́ть + НСВ",
+      "id": "a2-12.g.modal-aspect",
+      "summary": "Sau на́до, ну́жно, мо́жно, нельзя́ là nguyên thể, và thể của nó đổi nghĩa câu. Người phải làm hay được phép làm đứng ở cách 3: мне на́до, тебе́ мо́жно. Sau начина́ть, продолжа́ть, зака́нчивать (và cặp СВ của chúng) luôn dùng nguyên thể НСВ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Thể sau на́до, мо́жно, нельзя́",
+          "head": ["Từ", "+ НСВ", "+ СВ"],
+          "rows": [
+            [
+              "на́до, ну́жно",
+              "việc phải làm thường xuyên: Мне на́до ка́ждый день повторя́ть слова́.",
+              "một việc cụ thể, cần xong: Мне на́до купи́ть биле́т."
+            ],
+            ["не на́до", "không cần, đừng: Не на́до покупа́ть коньки́.", "(hầu như không dùng)"],
+            [
+              "мо́жно",
+              "được phép nói chung: Здесь мо́жно ката́ться.",
+              "xin phép làm một việc: Мо́жно взять твою́ ру́чку?"
+            ],
+            [
+              "нельзя́",
+              "không được phép (cấm): Здесь нельзя́ пла́вать.",
+              "không thể làm được: Э́ту зада́чу нельзя́ реши́ть."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "нельзя́: cấm hay không thể?",
+          "text": "В музе́е нельзя́ фотографи́ровать (НСВ) = Trong bảo tàng cấm chụp ảnh. Здесь нельзя́ сфотографи́ровать всё о́зеро (СВ) = Từ chỗ này không chụp được cả cái hồ (vì không đủ xa). Cùng một từ нельзя́, thể quyết định nghĩa."
+        },
+        {
+          "kind": "table",
+          "caption": "Động từ «bắt đầu, tiếp tục, kết thúc» + НСВ",
+          "head": ["Động từ", "Ví dụ", "Nghĩa"],
+          "rows": [
+            [
+              "начина́ть, нача́ть",
+              "Я начала́ учи́ть ру́сский в два́дцать лет.",
+              "Tôi bắt đầu học tiếng Nga năm hai mươi tuổi."
+            ],
+            ["продолжа́ть, продо́лжить", "Продолжа́й ката́ться!", "Cứ tiếp tục trượt đi!"],
+            [
+              "зака́нчивать, зако́нчить",
+              "Мы зако́нчили занима́ться в шесть.",
+              "Chúng tôi học xong lúc sáu giờ."
+            ]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Ba câu hỏi để chọn thể sau на́до, нельзя́",
+          "steps": [
+            "Phải làm thường xuyên? → на́до + НСВ",
+            "Một việc cụ thể cần xong? → на́до + СВ",
+            "Cấm? → нельзя́ + НСВ · Không thể? → нельзя́ + СВ"
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Phải» = на́до / ну́жно, người phải làm ở cách 3: «Tôi phải ôn thi» = Мне на́до гото́виться к экза́мену. Không nói «Я на́до».",
+        "«Không được» (cấm) = нельзя́ + НСВ: «Trong bể bơi không được chạy» = В бассе́йне нельзя́ бе́гать. «Không thể» = нельзя́ + СВ hoặc не могу́ + СВ: «Bài này không giải được» = Э́ту зада́чу нельзя́ реши́ть.",
+        "«Không cần», «khỏi phải» = не на́до + НСВ: «Không cần mua giày trượt» = Не на́до покупа́ть коньки́.",
+        "«Được không?» xin phép một việc cụ thể = Мо́жно + СВ: «Mình mượn cái bút được không?» = Мо́жно взять твою́ ру́чку?"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngắt nhịp câu dài",
+    "id": "a2-12.pr.syntagmas",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu dài được chia thành nhiều cụm nghĩa. Mỗi cụm có một âm nhấn chính. Giữa các cụm có một chỗ ngừng ngắn. Cụm chưa kết thúc câu thường đọc với ИК-3 (giọng lên ở âm nhấn), cụm cuối đọc ИК-1 (giọng xuống)."
+      },
+      {
+        "kind": "table",
+        "caption": "Chia câu thành cụm",
+        "head": ["Câu", "Cách ngắt (|)"],
+        "rows": [
+          [
+            "Когда́ я была́ ма́ленькой, я не уме́ла пла́вать.",
+            "Когда́ я была́ ма́ленькой | я не уме́ла пла́вать."
+          ],
+          [
+            "Е́сли ты бу́дешь ката́ться ка́ждую неде́лю, ты бы́стро научи́шься.",
+            "Е́сли ты бу́дешь ката́ться | ка́ждую неде́лю | ты бы́стро научи́шься."
+          ],
+          [
+            "В суббо́ту я не могу́, мне на́до гото́виться к экза́мену.",
+            "В суббо́ту я не могу́ | мне на́до гото́виться к экза́мену."
+          ]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Quy tắc",
+        "text": "Không ngắt giữa giới từ và danh từ (к экза́мену), giữa tính từ và danh từ (ка́ждую неде́лю), giữa động từ và tân ngữ ngắn của nó. Dấu phẩy thường là chỗ ngắt."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt đọc tiếng Nga hay ngắt sau từng từ, như đọc từng tiếng. Câu nghe rời rạc và khó hiểu. Hãy đọc liền cả cụm như một từ dài, chỉ ngừng ở chỗ ngắt."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Когда́ я была́ ма́ленькой, я не уме́ла пла́вать.",
+        "vi": "Hồi nhỏ tôi không biết bơi."
+      },
+      {
+        "ru": "Е́сли ты бу́дешь ката́ться ка́ждую неде́лю, ты бы́стро научи́шься.",
+        "vi": "Nếu tuần nào bạn cũng trượt thì bạn sẽ học được nhanh thôi."
+      },
+      {
+        "ru": "В суббо́ту я не могу́, мне на́до гото́виться к экза́мену.",
+        "vi": "Thứ Bảy tôi không được, tôi phải ôn thi."
+      }
+    ],
+    "exercises": ["a2-12.p17", "a2-12.p18", "a2-12.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-12.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "уме́ть",
+          "right": "biết (kỹ năng)"
+        },
+        {
+          "left": "научи́ться",
+          "right": "học được"
+        },
+        {
+          "left": "боя́ться",
+          "right": "sợ"
+        },
+        {
+          "left": "ката́ться",
+          "right": "đi chơi (xe đạp, trượt băng)"
+        },
+        {
+          "left": "тре́нер",
+          "right": "huấn luyện viên"
+        },
+        {
+          "left": "сове́т",
+          "right": "lời khuyên"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p02",
+      "type": "match",
+      "instruction": "Nối động từ НСВ với cặp СВ của nó.",
+      "skill": "grammar",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "па́дать",
+          "right": "упа́сть"
+        },
+        {
+          "left": "продолжа́ть",
+          "right": "продо́лжить"
+        },
+        {
+          "left": "повторя́ть",
+          "right": "повтори́ть"
+        },
+        {
+          "left": "объясня́ть",
+          "right": "объясни́ть"
+        },
+        {
+          "left": "получа́ться",
+          "right": "получи́ться"
+        },
+        {
+          "left": "мочь",
+          "right": "смочь"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p03",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.moch-umet",
+      "difficulty": 1,
+      "prompt": "Bạn biết bơi không?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ты уме́ешь пла́вать?",
+          "correct": true,
+          "explain": "Kỹ năng đã học → уме́ть."
+        },
+        {
+          "text": "Ты зна́ешь пла́вать?",
+          "correct": false,
+          "explain": "знать dùng cho thông tin (biết tên, biết địa chỉ), không dùng cho kỹ năng."
+        },
+        {
+          "text": "Ты мо́жешь пла́вать?",
+          "correct": false,
+          "explain": "мо́жешь hỏi về hoàn cảnh: hôm nay bạn bơi được không (có rảnh, có khoẻ). Hỏi về kỹ năng dùng уме́ешь."
+        },
+        {
+          "text": "Ты у́чишь пла́вать?",
+          "correct": false,
+          "explain": "учи́ть + nguyên thể không dùng như vậy; học bơi là учи́ться пла́вать."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p04",
+      "type": "mcq",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.moch-umet",
+      "difficulty": 2,
+      "prompt": "Сего́дня я не … прийти́: я боле́ю.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "могу́",
+          "correct": true,
+          "explain": "Hoàn cảnh không cho phép (ốm) → мочь: не могу́."
+        },
+        {
+          "text": "уме́ю",
+          "correct": false,
+          "explain": "уме́ю nói về kỹ năng. Đến nơi không phải là kỹ năng phải học."
+        },
+        {
+          "text": "зна́ю",
+          "correct": false,
+          "explain": "знать không đi với nguyên thể theo nghĩa này."
+        },
+        {
+          "text": "мо́жет",
+          "correct": false,
+          "explain": "мо́жет là ngôi он, она́; chủ ngữ ở đây là я."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p05",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.moch-umet",
+      "difficulty": 2,
+      "text": "Ты [[0]] мне помо́чь? — Извини́, я не [[1]], у меня́ уро́к.",
+      "translation": "Bạn giúp mình được không? — Xin lỗi, mình không được, mình có tiết học.",
+      "gaps": [
+        {
+          "base": "мочь",
+          "form": "ngôi ты",
+          "answers": ["мо́жешь"],
+          "traps": [
+            {
+              "answer": "мо́жет",
+              "explain": "мо́жет là ngôi он, она́. Ngôi ты: мо́жешь."
+            }
+          ]
+        },
+        {
+          "base": "мочь",
+          "form": "ngôi я",
+          "answers": ["могу́"],
+          "traps": [
+            {
+              "answer": "мо́жешь",
+              "explain": "мо́жешь là ngôi ты. Ngôi я có г: могу́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p06",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 1,
+      "text": "Мне на́до [[0]] биле́т на по́езд.",
+      "translation": "Tôi phải mua vé tàu.",
+      "gaps": [
+        {
+          "ipf": "покупа́ть",
+          "pf": "купи́ть",
+          "answer": "pf",
+          "explainIpf": "покупа́ть sau на́до hợp với việc thường xuyên. Ở đây là một việc cụ thể cần xong → купи́ть.",
+          "explainPf": "Đúng: một việc cụ thể, cần kết quả → на́до + СВ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p07",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 2,
+      "text": "Е́сли хо́чешь хорошо́ говори́ть, на́до ка́ждый день [[0]] но́вые слова́.",
+      "translation": "Muốn nói giỏi thì ngày nào cũng phải ôn từ mới.",
+      "gaps": [
+        {
+          "ipf": "повторя́ть",
+          "pf": "повтори́ть",
+          "answer": "ipf",
+          "explainIpf": "Đúng: ка́ждый день → việc phải làm thường xuyên → на́до + НСВ.",
+          "explainPf": "повтори́ть là ôn một lần. ка́ждый день cần НСВ: повторя́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p08",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 2,
+      "text": "В бассе́йне нельзя́ [[0]]: мо́жно упа́сть.",
+      "translation": "Trong bể bơi không được chạy: có thể bị ngã.",
+      "gaps": [
+        {
+          "ipf": "бе́гать",
+          "pf": "побе́гать",
+          "answer": "ipf",
+          "explainIpf": "Đúng: cấm → нельзя́ + НСВ.",
+          "explainPf": "нельзя́ + СВ nghĩa là «không thể». Ở đây là lệnh cấm → нельзя́ бе́гать."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p09",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 3,
+      "text": "Э́ту зада́чу нельзя́ [[0]]: в ней оши́бка.",
+      "translation": "Bài toán này không giải được: trong đề có lỗi.",
+      "gaps": [
+        {
+          "ipf": "реша́ть",
+          "pf": "реши́ть",
+          "answer": "pf",
+          "explainIpf": "нельзя́ реша́ть nghĩa là «cấm giải». Ở đây ý là không thể giải được → нельзя́ + СВ: реши́ть.",
+          "explainPf": "Đúng: không thể làm được → нельзя́ + СВ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p10",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 2,
+      "text": "Не на́до [[0]] коньки́, мо́жно взять у сестры́.",
+      "translation": "Không cần mua giày trượt, có thể mượn của chị.",
+      "gaps": [
+        {
+          "ipf": "покупа́ть",
+          "pf": "купи́ть",
+          "answer": "ipf",
+          "explainIpf": "Đúng: не на́до («không cần») + НСВ.",
+          "explainPf": "Sau не на́до gần như luôn dùng НСВ: не на́до покупа́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p11",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 2,
+      "text": "Мо́жно [[0]] твою́ ру́чку? Я свою́ забы́ла.",
+      "translation": "Mình mượn cái bút của bạn được không? Mình quên bút rồi.",
+      "gaps": [
+        {
+          "ipf": "брать",
+          "pf": "взять",
+          "answer": "pf",
+          "explainIpf": "брать hợp với phép chung (ai cũng được lấy). Xin phép một việc cụ thể → мо́жно + СВ: взять.",
+          "explainPf": "Đúng: xin phép làm một việc cụ thể → взять."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p12",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 2,
+      "text": "Я начала́ [[0]] на конька́х в декабре́.",
+      "translation": "Tôi bắt đầu trượt băng vào tháng Mười hai.",
+      "gaps": [
+        {
+          "ipf": "ката́ться",
+          "pf": "поката́ться",
+          "answer": "ipf",
+          "explainIpf": "Đúng: sau нача́ть luôn dùng НСВ.",
+          "explainPf": "Sau нача́ть, продо́лжить, зако́нчить không dùng СВ → ката́ться."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p13",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.moch-umet",
+      "difficulty": 2,
+      "text": "Ка́тя научи́ла меня́ [[0]].",
+      "translation": "Katya đã dạy tôi trượt băng.",
+      "gaps": [
+        {
+          "ipf": "ката́ться",
+          "pf": "поката́ться",
+          "answer": "ipf",
+          "explainIpf": "Đúng: kỹ năng → sau научи́ть, уме́ть dùng НСВ.",
+          "explainPf": "Kỹ năng là việc lặp đi lặp lại → научи́ла ката́ться."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p14",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 3,
+      "text": "В музе́е нельзя́ [[0]]. Э́то пра́вило.",
+      "translation": "Trong bảo tàng cấm chụp ảnh. Đó là quy định.",
+      "gaps": [
+        {
+          "ipf": "фотографи́ровать",
+          "pf": "сфотографи́ровать",
+          "answer": "ipf",
+          "explainIpf": "Đúng: quy định cấm → нельзя́ + НСВ.",
+          "explainPf": "нельзя́ сфотографи́ровать nghĩa là «không chụp được» (vì quá tối, quá xa…). Ở đây là quy định cấm → фотографи́ровать."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p15",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 2,
+      "prompt": "Tôi phải ôn thi.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мне на́до гото́виться к экза́мену.",
+          "correct": true,
+          "explain": "Người phải làm ở cách 3: мне на́до."
+        },
+        {
+          "text": "Я на́до гото́виться к экза́мену.",
+          "correct": false,
+          "explain": "на́до không đi với я. Người phải làm ở cách 3: мне."
+        },
+        {
+          "text": "Меня́ на́до гото́виться к экза́мену.",
+          "correct": false,
+          "explain": "меня́ là cách 2, 4. Cần cách 3: мне."
+        },
+        {
+          "text": "Мне на́до гото́вить к экза́мену.",
+          "correct": false,
+          "explain": "«Ôn thi» là гото́виться (có -ся): гото́виться к экза́мену."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p16",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "a2-12.g.modal-aspect",
+      "difficulty": 2,
+      "prompt": "Bạn của bạn đang tập trượt băng và đã làm được. Bạn khen và động viên.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "У тебя́ получа́ется! Продолжа́й!",
+          "correct": true,
+          "explain": "У тебя́ получа́ется = Bạn làm được rồi; Продолжа́й (НСВ) = Cứ tiếp tục đi."
+        },
+        {
+          "text": "Ты получа́ешься! Продолжа́й!",
+          "correct": false,
+          "explain": "Không nói «ты получа́ешься». Người làm ở cách 2 với у: у тебя́ получа́ется."
+        },
+        {
+          "text": "У тебя́ получа́ется! Продо́лжи!",
+          "correct": false,
+          "explain": "Продо́лжи (СВ) nghe như yêu cầu làm tiếp sau khi đã dừng. Động viên khi đang làm thì dùng Продолжа́й."
+        },
+        {
+          "text": "У тебя́ не получа́ется! Продолжа́й!",
+          "correct": false,
+          "explain": "не получа́ется = không làm được, không phải lời khen."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p17",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Câu «В суббо́ту я не могу́, мне на́до гото́виться к экза́мену» nên ngắt ở đâu?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Sau «не могу́»",
+          "correct": true,
+          "explain": "Hai cụm: В суббо́ту я не могу́ | мне на́до гото́виться к экза́мену. Chỗ ngắt trùng dấu phẩy."
+        },
+        {
+          "text": "Sau «к»",
+          "correct": false,
+          "explain": "Không ngắt giữa giới từ và danh từ: к экза́мену đọc liền."
+        },
+        {
+          "text": "Sau mỗi từ",
+          "correct": false,
+          "explain": "Ngắt sau mỗi từ làm câu rời rạc. Đọc liền từng cụm."
+        },
+        {
+          "text": "Không ngắt chỗ nào",
+          "correct": false,
+          "explain": "Câu dài cần chia cụm, nhất là ở dấu phẩy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Когда́ я была́ ма́ленькой, я не уме́ла пла́вать."
+      },
+      "prompt": "Giọng ở cụm thứ nhất (Когда́ я была́ ма́ленькой) đi thế nào?",
+      "options": [
+        {
+          "text": "Lên ở âm nhấn (ИК-3), vì câu chưa hết",
+          "correct": true,
+          "explain": "Cụm chưa kết thúc câu thường dùng ИК-3."
+        },
+        {
+          "text": "Xuống hẳn (ИК-1), như hết câu",
+          "correct": false,
+          "explain": "ИК-1 dành cho cụm cuối: …не уме́ла пла́вать."
+        },
+        {
+          "text": "Đều đều, không lên xuống",
+          "correct": false,
+          "explain": "Mỗi cụm có một âm nhấn và ngữ điệu riêng."
+        },
+        {
+          "text": "Lên rồi xuống như câu cảm thán",
+          "correct": false,
+          "explain": "Đây không phải câu cảm thán (ИК-5)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "explain": "мочь: могу́ nhưng мо́жешь; научи́ться: научу́сь nhưng нау́чишься.",
+      "words": ["могу́", "мо́жешь", "уме́ю", "нау́чишься", "бою́сь", "упа́ла"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Tôi không biết lái ô tô.",
+      "answers": ["Я не уме́ю води́ть маши́ну."],
+      "traps": [
+        {
+          "answer": "Я не зна́ю води́ть маши́ну.",
+          "explain": "«Biết» một kỹ năng = уме́ть, không phải знать."
+        },
+        {
+          "answer": "Я не могу́ води́ть маши́ну.",
+          "explain": "не могу́ nghĩa là lúc này không lái được (hoàn cảnh). Không có kỹ năng → не уме́ю."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Ở đây không được bơi.",
+      "answers": ["Здесь нельзя́ пла́вать."],
+      "traps": [
+        {
+          "answer": "Здесь нельзя́ попла́вать.",
+          "explain": "Cấm → нельзя́ + НСВ: пла́вать."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Kỹ năng → уме́ть: Я уме́ю пла́вать.",
+      "sentence": "Я зна́ю пла́вать и ката́ться на конька́х.",
+      "errorIndex": 1,
+      "corrections": ["уме́ю"],
+      "translation": "Tôi biết bơi và trượt băng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "difficulty": 2,
+      "explain": "Sau нача́ть luôn dùng nguyên thể НСВ: начала́ ката́ться.",
+      "sentence": "Вчера́ я начала́ поката́ться на конька́х.",
+      "errorIndex": 3,
+      "corrections": ["ката́ться"],
+      "translation": "Hôm qua tôi bắt đầu trượt băng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Мне на́до ка́ждый день повторя́ть слова́.",
+      "alternatives": ["Ка́ждый день мне на́до повторя́ть слова́."],
+      "translation": "Ngày nào tôi cũng phải ôn từ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-12.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Лан не уме́ла ката́ться на конька́х, потому́ что во Вьетна́ме нет зимы́. Ка́тя научи́ла её. В суббо́ту Лан не могла́: ей на́до бы́ло гото́виться к экза́мену. Поэ́тому они́ ката́лись в воскресе́нье. Коньки́ Лан взяла́ у сестры́ Ка́ти.",
+      "translation": "Lan không biết trượt băng, vì ở Việt Nam không có mùa đông. Katya đã dạy Lan. Thứ Bảy Lan không đi được: cô ấy phải ôn thi. Vì vậy họ trượt vào Chủ nhật. Lan mượn giày trượt của chị Katya.",
+      "statements": [
+        {
+          "text": "Lan đã mua giày trượt mới.",
+          "answer": "false",
+          "explain": "Коньки́ Лан взяла́ у сестры́ Ка́ти: Lan mượn giày."
+        },
+        {
+          "text": "Họ đi trượt băng vào Chủ nhật.",
+          "answer": "true",
+          "explain": "ката́лись в воскресе́нье."
+        },
+        {
+          "text": "Thứ Bảy Lan bận ôn thi.",
+          "answer": "true",
+          "explain": "ей на́до бы́ло гото́виться к экза́мену."
+        },
+        {
+          "text": "Lan bị ngã ba lần.",
+          "answer": "ni",
+          "explain": "Văn bản không nói Lan có ngã hay không."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: buổi tập bơi đầu tiên",
+    "intro": "Huấn luyện viên nói với nhóm học bơi mới.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте! Я ва́ша тре́нер. Трениро́вки бу́дут по вто́рникам и пя́тницам. Пе́рвое пра́вило: в бассе́йне нельзя́ бе́гать, мо́жно упа́сть. Е́сли вы не уме́ете пла́вать, не бо́йтесь: за ме́сяц вы научи́тесь. Сего́дня мы начнём пла́вать ме́дленно. Е́сли у вас не получа́ется, скажи́те мне.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Xin chào! Tôi là huấn luyện viên của các bạn. Các buổi tập sẽ vào thứ Ba và thứ Sáu. Quy định đầu tiên: trong bể bơi không được chạy, có thể bị ngã. Nếu các bạn chưa biết bơi thì đừng sợ: trong một tháng các bạn sẽ học được. Hôm nay chúng ta bắt đầu bơi chậm thôi. Nếu có gì chưa làm được thì hãy nói với tôi.",
+    "exercises": [
+      {
+        "id": "a2-12.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте! Я ва́ша тре́нер. Трениро́вки бу́дут по вто́рникам и пя́тницам. Пе́рвое пра́вило: в бассе́йне нельзя́ бе́гать, мо́жно упа́сть. Е́сли вы не уме́ете пла́вать, не бо́йтесь: за ме́сяц вы научи́тесь. Сего́дня мы начнём пла́вать ме́дленно. Е́сли у вас не получа́ется, скажи́те мне.",
+          "voice": "xenia"
+        },
+        "prompt": "Các buổi tập vào những ngày nào?",
+        "options": [
+          {
+            "text": "Thứ Ba và thứ Sáu",
+            "correct": true,
+            "explain": "по вто́рникам и пя́тницам."
+          },
+          {
+            "text": "Thứ Hai và thứ Năm",
+            "correct": false,
+            "explain": "Bài nói вто́рникам и пя́тницам."
+          },
+          {
+            "text": "Thứ Bảy và Chủ nhật",
+            "correct": false,
+            "explain": "Không có суббо́та, воскресе́нье trong bài."
+          },
+          {
+            "text": "Mỗi ngày",
+            "correct": false,
+            "explain": "Không có ка́ждый день trong bài."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 3,
+        "audio": {
+          "ru": "Здра́вствуйте! Я ва́ша тре́нер. Трениро́вки бу́дут по вто́рникам и пя́тницам. Пе́рвое пра́вило: в бассе́йне нельзя́ бе́гать, мо́жно упа́сть. Е́сли вы не уме́ете пла́вать, не бо́йтесь: за ме́сяц вы научи́тесь. Сего́дня мы начнём пла́вать ме́дленно. Е́сли у вас не получа́ется, скажи́те мне.",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao huấn luyện viên nói «нельзя́ бе́гать» (НСВ)?",
+        "options": [
+          {
+            "text": "Vì đó là lệnh cấm: нельзя́ + НСВ",
+            "correct": true,
+            "explain": "Cấm làm → нельзя́ + НСВ."
+          },
+          {
+            "text": "Vì không thể chạy được trong bể",
+            "correct": false,
+            "explain": "«Không thể» sẽ dùng нельзя́ + СВ. Ở đây là quy định cấm."
+          },
+          {
+            "text": "Vì đó là việc làm thường xuyên",
+            "correct": false,
+            "explain": "Lý do là lệnh cấm, không phải việc lặp lại."
+          },
+          {
+            "text": "Vì đó là lời xin phép",
+            "correct": false,
+            "explain": "Xin phép dùng мо́жно."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.l03",
+        "type": "dictation",
+        "instruction": "Nghe và viết lại bằng chữ Kirin.",
+        "skill": "listening",
+        "difficulty": 2,
+        "explain": "за ме́сяц + СВ: học được trong vòng một tháng; sau научи́ться dùng НСВ пла́вать.",
+        "audio": {
+          "ru": "За ме́сяц вы научи́тесь пла́вать."
+        },
+        "answers": ["За ме́сяц вы научи́тесь пла́вать."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: bạn biết làm gì, đang học gì",
+    "intro": "Nghe mẫu rồi đọc theo. Đọc liền từng cụm, ngừng ngắn ở dấu phẩy.",
+    "lines": [
+      {
+        "ru": "Я уме́ю пла́вать, но не уме́ю ката́ться на конька́х.",
+        "vi": "Tôi biết bơi nhưng không biết trượt băng."
+      },
+      {
+        "ru": "Сейча́с я учу́сь води́ть маши́ну.",
+        "vi": "Hiện giờ tôi đang học lái ô tô."
+      },
+      {
+        "ru": "В суббо́ту я не могу́, мне на́до гото́виться к экза́мену.",
+        "vi": "Thứ Bảy tôi không được, tôi phải ôn thi."
+      },
+      {
+        "ru": "Не бо́йся, у тебя́ получа́ется!",
+        "vi": "Đừng sợ, bạn làm được mà!"
+      },
+      {
+        "ru": "Я обяза́тельно научу́сь!",
+        "vi": "Tôi nhất định sẽ học được!"
+      }
+    ],
+    "tasks": [
+      "Kể 6–8 câu: bạn biết làm gì (уме́ю), học được từ khi nào (научи́лась), đang học gì (учу́сь), muốn học gì (хочу́ научи́ться).",
+      "Đóng vai: rủ bạn đi tập một môn thể thao. Bạn kia không đi được (не могу́, мне на́до…), hai người hẹn ngày khác.",
+      "Đọc to ba câu dài trong phần Phát âm, ngắt đúng chỗ dấu | và giữ giọng lên ở cụm chưa hết câu."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: một kỹ năng tôi đã học được",
+    "exercises": [
+      {
+        "id": "a2-12.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6–8 câu về một kỹ năng bạn đã học được hoặc đang học (bơi, đi xe đạp, nấu ăn, tiếng Nga…): khi nào bắt đầu, có khó không, ai dạy, phải làm gì để giỏi.",
+        "sample": "Я научи́лась пла́вать, когда́ мне бы́ло де́сять лет. Меня́ научи́л па́па. Снача́ла мне бы́ло о́чень тру́дно: я боя́лась воды́. Но па́па сказа́л: «Не бо́йся, у тебя́ получа́ется!» Ка́ждое ле́то мы ходи́ли на мо́ре. Тепе́рь я уме́ю хорошо́ пла́вать. Е́сли хо́чешь научи́ться, на́до ходи́ть на трениро́вки ка́ждую неде́лю.",
+        "sampleTranslation": "Tôi biết bơi từ năm mười tuổi. Bố đã dạy tôi. Lúc đầu tôi thấy rất khó: tôi sợ nước. Nhưng bố nói: «Đừng sợ, con làm được mà!» Hè nào chúng tôi cũng đi biển. Bây giờ tôi bơi giỏi rồi. Nếu muốn học được thì tuần nào cũng phải đi tập.",
+        "criteria": [
+          "Dùng đúng уме́ть (kỹ năng) và мочь (hoàn cảnh).",
+          "Sau уме́ть, научи́ться, нача́ть dùng nguyên thể НСВ.",
+          "Có câu на́до / ну́жно với người ở cách 3 (мне на́до).",
+          "Có ít nhất một câu dài có dấu phẩy, đọc to được với chỗ ngắt đúng.",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Thứ Bảy mình không được, mình phải ôn thi.",
+        "answers": [
+          "В суббо́ту я не могу́, мне на́до гото́виться к экза́мену.",
+          "В суббо́ту я не могу́: мне на́до гото́виться к экза́мену.",
+          "В суббо́ту я не могу́, мне ну́жно гото́виться к экза́мену.",
+          "В суббо́ту я не могу́, мне на́до гото́виться к экза́менам."
+        ],
+        "traps": [
+          {
+            "answer": "В суббо́ту я не уме́ю, мне на́до гото́виться к экза́мену.",
+            "explain": "«Không được» vì bận → мочь, không phải уме́ть."
+          },
+          {
+            "answer": "В суббо́ту я не могу́, я на́до гото́виться к экза́мену.",
+            "explain": "Người phải làm ở cách 3: мне на́до."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: mùa đông là mùa trượt băng",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, mùa đông dài và lạnh, nên trượt băng (ката́ться на конька́х) và trượt tuyết (ката́ться на лы́жах) là thú vui của mọi lứa tuổi. Nhiều công viên có sân băng ngoài trời, có chỗ cho thuê giày trượt."
+      },
+      {
+        "kind": "p",
+        "text": "Trẻ em Nga thường học bơi, trượt băng, nhạc, khiêu vũ ở các lớp ngoại khoá sau giờ học. Học một kỹ năng mới khi đã lớn cũng rất bình thường: người Nga hay nói Учи́ться никогда́ не по́здно! — Học không bao giờ là muộn!"
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, học bơi là kỹ năng phổ biến nhất của trẻ em mùa hè. Khi kể với bạn Nga, nói: Я научи́лась пла́вать в де́тстве. Nếu bạn chưa từng trượt băng, cứ nói thật: Я не уме́ю, но хочу́ научи́ться! Người Nga sẽ vui vẻ dạy bạn."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["", "Dùng khi", "Ví dụ"],
+      "rows": [
+        ["уме́ть", "kỹ năng đã học («biết bơi»)", "Я уме́ю пла́вать."],
+        ["мочь", "hoàn cảnh cho phép («được», «có thể»)", "Сего́дня я не могу́."],
+        ["научи́ться / научи́ть", "học được / dạy cho biết", "Я научу́сь! Я научу́ тебя́."],
+        [
+          "на́до + НСВ / СВ",
+          "phải làm thường xuyên / một việc cụ thể",
+          "на́до повторя́ть / на́до купи́ть"
+        ],
+        ["нельзя́ + НСВ / СВ", "cấm / không thể", "нельзя́ бе́гать / нельзя́ реши́ть"],
+        ["не на́до + НСВ", "không cần, đừng", "Не на́до покупа́ть."],
+        ["нача́ть, продолжа́ть + НСВ", "luôn НСВ", "начала́ ката́ться"],
+        [
+          "câu dài",
+          "chia cụm; ИК-3 ở cụm giữa, ИК-1 ở cụm cuối",
+          "Когда́ я была́ ма́ленькой | я не уме́ла пла́вать."
+        ]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-12.t01",
+        "type": "mcq",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-12.g.moch-umet",
+        "difficulty": 1,
+        "prompt": "Я … говори́ть по-ру́сски и по-англи́йски.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "уме́ю",
+            "correct": true,
+            "explain": "Kỹ năng → уме́ть."
+          },
+          {
+            "text": "зна́ю",
+            "correct": false,
+            "explain": "знать không dùng cho kỹ năng + nguyên thể."
+          },
+          {
+            "text": "могу́",
+            "correct": false,
+            "explain": "могу́ nói về hoàn cảnh; khoe kỹ năng dùng уме́ю."
+          },
+          {
+            "text": "уме́ет",
+            "correct": false,
+            "explain": "уме́ет là ngôi он, она́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t02",
+        "type": "mcq",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-12.g.moch-umet",
+        "difficulty": 1,
+        "prompt": "Ты … прийти́ за́втра?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "мо́жешь",
+            "correct": true,
+            "explain": "мочь, ngôi ты: мо́жешь."
+          },
+          {
+            "text": "могу́",
+            "correct": false,
+            "explain": "могу́ là ngôi я."
+          },
+          {
+            "text": "мо́гут",
+            "correct": false,
+            "explain": "мо́гут là ngôi они́."
+          },
+          {
+            "text": "мо́жем",
+            "correct": false,
+            "explain": "мо́жем là ngôi мы."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t03",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-12.g.modal-aspect",
+        "difficulty": 2,
+        "text": "Мне на́до [[0]] ма́ме сего́дня ве́чером.",
+        "translation": "Tối nay tôi phải gọi cho mẹ.",
+        "gaps": [
+          {
+            "ipf": "звони́ть",
+            "pf": "позвони́ть",
+            "answer": "pf",
+            "explainIpf": "Một việc cụ thể (tối nay) → на́до + СВ.",
+            "explainPf": "Đúng: на́до позвони́ть."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t04",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-12.g.modal-aspect",
+        "difficulty": 2,
+        "text": "На уро́ке нельзя́ [[0]] по телефо́ну.",
+        "translation": "Trong giờ học không được nói chuyện điện thoại.",
+        "gaps": [
+          {
+            "ipf": "говори́ть",
+            "pf": "сказа́ть",
+            "answer": "ipf",
+            "explainIpf": "Cấm → нельзя́ + НСВ.",
+            "explainPf": "нельзя́ + СВ là «không thể». Ở đây là quy định cấm → говори́ть."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t05",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "a2-12.g.modal-aspect",
+        "difficulty": 2,
+        "text": "Продолжа́й [[0]], у тебя́ получа́ется!",
+        "translation": "Cứ tiếp tục tập đi, bạn làm được rồi!",
+        "gaps": [
+          {
+            "ipf": "ката́ться",
+            "pf": "поката́ться",
+            "answer": "ipf",
+            "explainIpf": "Sau продолжа́ть luôn là НСВ.",
+            "explainPf": "Sau продолжа́ть không dùng СВ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t06",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tôi biết bơi.",
+        "answers": ["Я уме́ю пла́вать."],
+        "traps": [
+          {
+            "answer": "Я зна́ю пла́вать.",
+            "explain": "Kỹ năng → уме́ть."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t07",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 1,
+        "words": ["мо́жешь", "могу́", "нау́чишься"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t08",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "difficulty": 2,
+        "explain": "Người phải làm ở cách 3: Мне на́до.",
+        "sentence": "Я на́до купи́ть хлеб.",
+        "errorIndex": 0,
+        "corrections": ["Мне"],
+        "translation": "Tôi phải mua bánh mì.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t09",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "уме́ть",
+            "right": "biết (kỹ năng)"
+          },
+          {
+            "left": "боя́ться",
+            "right": "sợ"
+          },
+          {
+            "left": "упа́сть",
+            "right": "ngã"
+          },
+          {
+            "left": "продолжа́ть",
+            "right": "tiếp tục"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-12.t10",
+        "type": "mcq",
+        "instruction": "Chọn câu phù hợp.",
+        "skill": "grammar",
+        "grammarPoint": "a2-12.g.modal-aspect",
+        "difficulty": 2,
+        "prompt": "Bạn của bạn đang tập lái xe và đã làm được.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "У тебя́ получа́ется!",
+            "correct": true,
+            "explain": "у + cách 2 + получа́ется."
+          },
+          {
+            "text": "Ты получа́ешься!",
+            "correct": false,
+            "explain": "Người làm ở cách 2 với у."
+          },
+          {
+            "text": "У тебя́ не получа́ется!",
+            "correct": false,
+            "explain": "Đây là câu chê."
+          },
+          {
+            "text": "Ты уме́ешь получа́ться!",
+            "correct": false,
+            "explain": "Không có cách nói này."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

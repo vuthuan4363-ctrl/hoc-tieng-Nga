@@ -1141,6 +1141,129 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       <rect x="268" y="224" width="8" height="38" fill={`url(#${id}-gold)`} />
     </>
   ),
+  /** A2-09: việc nhà — chậu giặt, bàn là, bình tưới. */
+  chores: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
+        <rect x="40" y="170" width="120" height="92" rx="14" fill="#93A2FF" />
+        <circle cx="100" cy="224" r="27" fill="#E9EDFF" />
+        <circle cx="100" cy="224" r="17" fill="#5670F5" />
+        <path
+          d="M88 228 q12 8 24 0"
+          stroke="#E9EDFF"
+          stroke-width="4"
+          fill="none"
+          stroke-linecap="round"
+        />
+        <rect x="40" y="170" width="120" height="22" rx="10" fill="#5670F5" />
+        <rect x="54" y="177" width="30" height="8" rx="4" fill={`url(#${id}-gold)`} />
+        <circle cx="136" cy="181" r="5" fill="#E9EDFF" />
+        <rect x="48" y="254" width="12" height="8" fill="#22308F" />
+        <rect x="140" y="254" width="12" height="8" fill="#22308F" />
+        <path d="M190 246 q10 -46 70 -46 h40 q16 0 16 16 v30z" fill={`url(#${id}-red)`} />
+        <path
+          d="M222 200 q0 -22 30 -22 h34"
+          stroke="#22308F"
+          stroke-width="8"
+          fill="none"
+          stroke-linecap="round"
+        />
+        <rect x="186" y="246" width="134" height="10" rx="5" fill="#22308F" />
+        <path
+          d="M332 176 h34 v52 a8 8 0 0 1 -8 8 h-18 a8 8 0 0 1 -8 -8z"
+          fill={`url(#${id}-gold)`}
+        />
+        <path
+          d="M332 190 l-30 -22"
+          stroke={`url(#${id}-gold)`}
+          stroke-width="8"
+          stroke-linecap="round"
+        />
+        <path
+          d="M366 188 q22 0 22 -22"
+          stroke="#22308F"
+          stroke-width="6"
+          fill="none"
+          stroke-linecap="round"
+        />
+      </g>
+    </>
+  ),
+  /** A2-10: kế hoạch mùa hè — mặt trời, biển, vali. */
+  summer: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <circle cx="320" cy="76" r="34" fill={`url(#${id}-gold)`} />
+        <path d="M0 210 q50 -18 100 0 t100 0 t100 0 t100 0 V370 H0z" fill="#22308F" />
+        <path d="M0 262 H400 V370 H0z" fill="#FFE59A" />
+        <rect x="70" y="188" width="92" height="74" rx="12" fill={`url(#${id}-red)`} />
+        <path
+          d="M98 188 v-16 h36 v16"
+          stroke="#22308F"
+          stroke-width="8"
+          fill="none"
+          stroke-linejoin="round"
+        />
+        <rect x="70" y="214" width="92" height="8" fill="#22308F" />
+        <path d="M270 262 V150" stroke="#8A5A2B" stroke-width="8" stroke-linecap="round" />
+        <path d="M210 160 q60 -60 120 0z" fill={`url(#${id}-gold)`} />
+      </g>
+    </>
+  ),
+  /** A2-11: nồi borscht và củ dền. */
+  recipe: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
+        <path d="M96 170 h168 v62 a30 30 0 0 1 -30 30 h-108 a30 30 0 0 1 -30 -30z" fill="#22308F" />
+        <rect x="80" y="160" width="200" height="16" rx="8" fill="#E9EDFF" />
+        <rect x="64" y="186" width="34" height="12" rx="6" fill="#22308F" />
+        <rect x="262" y="186" width="34" height="12" rx="6" fill="#22308F" />
+        <ellipse cx="180" cy="168" rx="84" ry="10" fill={`url(#${id}-red)`} />
+        <path
+          d="M150 140 q-10 -20 0 -40 M180 140 q-10 -20 0 -40 M210 140 q-10 -20 0 -40"
+          stroke="#E9EDFF"
+          stroke-width="6"
+          fill="none"
+          stroke-linecap="round"
+        />
+        <circle cx="326" cy="226" r="30" fill={`url(#${id}-red)`} />
+        <path
+          d="M326 196 q-8 -30 -26 -40 M326 196 q8 -30 28 -36"
+          stroke="#0B7A4F"
+          stroke-width="8"
+          fill="none"
+          stroke-linecap="round"
+        />
+      </g>
+    </>
+  ),
+  /** A2-12: học kỹ năng mới — cây đàn và cuốn sách mở. */
+  skills: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
+        <path d="M60 252 q60 -24 120 0 v-90 q-60 -24 -120 0z" fill="#FFFFFF" />
+        <path d="M180 252 q60 -24 120 0 v-90 q-60 -24 -120 0z" fill="#E9EDFF" />
+        <path d="M180 162 v90" stroke="#5670F5" stroke-width="4" />
+        <g stroke="#93A2FF" stroke-width="6" stroke-linecap="round" fill="none">
+          <path d="M80 180 q40 -14 80 0" />
+          <path d="M80 204 q40 -14 80 0" />
+          <path d="M200 180 q40 -14 80 0" />
+          <path d="M200 204 q40 -14 80 0" />
+        </g>
+        <ellipse cx="342" cy="210" rx="32" ry="40" fill={`url(#${id}-gold)`} />
+        <circle cx="342" cy="214" r="10" fill="#22308F" />
+        <rect x="336" y="70" width="12" height="130" rx="6" fill="#8A5A2B" />
+        <rect x="330" y="62" width="24" height="20" rx="6" fill={`url(#${id}-red)`} />
+      </g>
+    </>
+  ),
   /** Trò chơi «Ghép cặp»: hai thẻ nối với nhau. */
   'game-match': (id) => (
     <>

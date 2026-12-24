@@ -124,4 +124,38 @@ test.describe('các trò chơi với từ đã học', () => {
     await dlg.getByRole('button', { name: 'Tiếp tục' }).click();
     await expect(dlg.getByLabel('Cách 2 (кого́? чего́?)')).toBeVisible();
   });
+
+  // Hồi quy: các trò từng xoá câu trả lời trong effect sau lần vẽ đầu. Preact chạy effect ở khung hình kế tiếp (hoặc
+  // sau tối đa 100 ms), nên trả lời ngay khi trò vừa mở có thể bị xoá — trên CI chậm, nút «Kiểm tra» bị khoá mãi.
+  // Làm chậm requestAnimationFrame để cửa sổ đó luôn mở, rồi trả lời ngay (DECISIONS mục 42).
+  for (const [g, d, answer] of [
+    ['cases', 'hard', 'cases'],
+    ['listen', 'easy', 'type'],
+    ['stress', 'easy', 'pick'],
+  ] as const) {
+    test(`${g}: trả lời ngay khi vừa mở trò không bị mất`, async ({ page }) => {
+      await page.addInitScript(() => {
+        window.requestAnimationFrame = (cb) =>
+          setTimeout(() => cb(performance.now()), 400) as unknown as number;
+      });
+      await page.goto(`./#/games?g=${g}&d=${d}`);
+      await page.reload();
+      const dlg = page.getByRole('dialog');
+      if (answer === 'pick') {
+        await dlg.getByRole('button', { name: /nguyên âm .*, thứ 1$/ }).click();
+        await page.waitForTimeout(600);
+        await expect(dlg.getByRole('status').first()).toBeVisible();
+        return;
+      }
+      const input =
+        answer === 'cases'
+          ? dlg.getByLabel('Cách 1 (кто? что?)')
+          : dlg.getByLabel('Bạn nghe thấy gì?');
+      await input.fill('кот');
+      await page.waitForTimeout(600);
+      await expect(input).toHaveValue('кот');
+      await dlg.getByRole('button', { name: 'Kiểm tra' }).click({ timeout: 5_000 });
+      await expect(dlg.getByRole('status').first()).toBeVisible();
+    });
+  }
 });

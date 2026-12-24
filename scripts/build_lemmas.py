@@ -65,9 +65,9 @@ CASES = ["nomn", "gent", "datv", "accs", "ablt", "loct"]
 PERSON_FORMS = {"pres1sg": {"1per", "sing"}, "pres2sg": {"2per", "sing"}, "pres3pl": {"3per", "plur"}}
 
 
-def lemma_parses(morph, lemma: str, pos: str, gender: str | None = None):
+def lemma_parses(morph, lemma: str, pos: str, gender: str | None = None, aspect: str | None = None):
     """Mọi phân tích của từ gốc (từ đồng âm: стул «cái ghế» và стул «phân» có bảng dạng khác nhau)."""
-    first = lemma_parse(morph, lemma, pos, gender)
+    first = lemma_parse(morph, lemma, pos, gender, aspect)
     if first is None:
         return []
     want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
@@ -79,7 +79,7 @@ def lemma_parses(morph, lemma: str, pos: str, gender: str | None = None):
     return [first] + [p for p in rest if p.methods_stack != first.methods_stack or str(p.tag) != str(first.tag)]
 
 
-def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None):
+def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None, aspect: str | None = None):
     want = {"noun": {"NOUN"}, "name": {"NOUN"}, "verb": {"INFN"}, "adj": {"ADJF"}}.get(pos)
     parses = morph.parse(lemma)
     # So sánh không phân biệt е / ё: OpenCorpora đôi khi ghi е (вахтер) ở từ viết ё.
@@ -90,6 +90,10 @@ def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None):
         cands = [p for p in parses if p.tag.POS == "NOUN" and {"plur", "nomn"} <= p.tag.grammemes]
     if want:
         cands = [p for p in cands if p.tag.POS in want] or cands
+    if aspect:
+        # Đồng âm khác thể (нареза́ть НСВ / наре́зать СВ): lấy phân tích cùng thể với mục từ.
+        tag = {"ipf": "impf", "pf": "perf"}[aspect]
+        cands = [p for p in cands if tag in p.tag.grammemes] or cands
     return cands[0] if cands else None
 
 
@@ -137,7 +141,7 @@ def main() -> int:
         if not forms and not cases:
             continue
         lemma = plain(e["ru"])
-        p = lemma_parse(morph, lemma, e["pos"], e.get("gender"))
+        p = lemma_parse(morph, lemma, e["pos"], e.get("gender"), e.get("aspect"))
         res = {}
         # Bảng 6 cách (trường `cases`): sg1…sg6, pl1…pl6.
         for num, gnum in (("sg", "sing"), ("pl", "plur")):

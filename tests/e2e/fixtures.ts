@@ -65,6 +65,35 @@ export async function gotoApp(page: Page, hash = '/') {
   await expect(page.locator('main h1').first()).toBeVisible();
 }
 
+const PART_LABELS: Record<string, string> = {
+  goals: '1. Mục tiêu',
+  vocab: '2. Từ mới',
+  dialogue: '3. Hội thoại',
+  grammar: '4. Ngữ pháp',
+  pronunciation: '5. Phát âm',
+  practice: '6. Luyện tập',
+  listening: '7. Nghe',
+  speaking: '8. Nói',
+  writing: '9. Viết',
+  culture: '10. Văn hoá',
+  summary: '11. Tổng kết & kiểm tra',
+};
+
+/**
+ * Mở một phần của Unit và chờ ĐÚNG phần đó hiện xong. Đổi phần chỉ đổi hash: trang không tải lại nên
+ * `networkidle` trả về ngay, và «main h2» đầu tiên có thể vẫn là tiêu đề của phần trước. Vì vậy chờ vùng mang tên
+ * phần mới và chờ hết chỉ báo «Đang tải…» (DECISIONS mục 42).
+ */
+export async function gotoUnitPart(page: Page, unit: string, part: string) {
+  await gotoApp(page, `/unit/${unit}/${part}`);
+  const label = PART_LABELS[part]!;
+  await expect(
+    page.locator(`main section[aria-label="${label}"] > h2`).filter({ hasText: label }),
+  ).toBeVisible();
+  await page.waitForLoadState('networkidle');
+  await expect(page.locator('main').getByText('Đang tải…')).toHaveCount(0);
+}
+
 /**
  * Đánh dấu các Unit đã đạt (ghi thẳng vào IndexedDB của app) để mở khoá Unit phía sau.
  * Cần gọi sau khi app đã mở ít nhất một lần (cơ sở dữ liệu đã được tạo).

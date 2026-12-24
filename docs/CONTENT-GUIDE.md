@@ -55,6 +55,12 @@ content/
   (câu trả lời sai hay gặp + giải thích riêng).
 - `id` bài tập: `<id Unit>.<mã>` (ví dụ `a1-01.p05`), không trùng trong toàn bộ nội dung.
 - `grammarPoint`: id điểm ngữ pháp để câu sai được đưa vào lịch ôn FSRS.
+- **Lựa chọn sai và `traps` chỉ dùng dạng có thật** (thể kia, thì khác, ngôi khác, cách khác), không bịa dạng
+  «trông như lỗi» (чита́и, положь). Người học nhớ cả dạng sai nhìn thấy; validator cũng báo lỗi từ không có trong từ điển.
+- `fix-error` thay đúng **một** từ (`errorIndex`): soạn câu sao cho sửa một từ là đủ.
+- `aspect`: mỗi chỗ trống cho cặp НСВ / СВ, đáp án đúng và giải thích cho **cả hai** lựa chọn; ngữ cảnh phải có dấu
+  hiệu quyết định (ка́ждый день, уже́, за час, нельзя́ = cấm…), không để câu mà cả hai thể đều đúng.
+- Động từ có cặp thể: gắn `aspectPair` ở **cả hai** mục (validator kiểm hai chiều).
 
 ## Ngân hàng câu hỏi xếp lớp (`content/placement/<cấp>.json`)
 

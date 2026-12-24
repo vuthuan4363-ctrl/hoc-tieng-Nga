@@ -30,6 +30,7 @@ export function collectTokens() {
     forms: entry.forms ?? {},
     cases: entry.cases ?? {},
     gender: entry.gender,
+    aspect: entry.aspect,
   }));
   mkdirSync(GENERATED, { recursive: true });
   const out = { tokens: [...tokens].sort(), entries };

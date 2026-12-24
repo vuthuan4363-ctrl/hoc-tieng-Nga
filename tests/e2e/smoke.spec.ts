@@ -1,4 +1,11 @@
-import { expect, expectNoSeriousA11y, gotoApp, markUnitsPassed, test } from './fixtures';
+import {
+  expect,
+  expectNoSeriousA11y,
+  gotoApp,
+  gotoUnitPart,
+  markUnitsPassed,
+  test,
+} from './fixtures';
 
 const PAGES: [string, RegExp][] = [
   ['/', /^Chào buổi (sáng|trưa|chiều|tối)/],
@@ -42,9 +49,7 @@ test('đủ 11 phần của Unit mẫu đều mở được và không lỗi a11
     'summary',
   ];
   for (const part of parts) {
-    await gotoApp(page, `/unit/a0-01/${part}`);
-    await expect(page.locator('main h2').first()).toBeVisible();
-    await page.waitForLoadState('networkidle');
+    await gotoUnitPart(page, 'a0-01', part);
     await expectNoSeriousA11y(page, part);
   }
 });
@@ -88,6 +93,10 @@ const ORDER = [
   'a2-06',
   'a2-07',
   'a2-08',
+  'a2-09',
+  'a2-10',
+  'a2-11',
+  'a2-12',
 ];
 for (const unit of ORDER.slice(1)) {
   test(`Unit ${unit}: các phần chính mở được, không lỗi a11y nghiêm trọng`, async ({ page }) => {
@@ -98,9 +107,7 @@ for (const unit of ORDER.slice(1)) {
       before.map((id) => ({ id, level: id.slice(0, 2) })),
     );
     for (const part of ['vocab', 'dialogue', 'grammar', 'practice', 'summary']) {
-      await gotoApp(page, `/unit/${unit}/${part}`);
-      await expect(page.locator('main h2').first()).toBeVisible();
-      await page.waitForLoadState('networkidle');
+      await gotoUnitPart(page, unit, part);
       await expectNoSeriousA11y(page, `${unit}/${part}`);
     }
   });

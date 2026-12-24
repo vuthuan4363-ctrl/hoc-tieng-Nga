@@ -189,10 +189,10 @@ export function ListenGame({
   const w = words[i]!;
   const req = { text: w.ru, bucket: w.level, voice: w.voice };
 
+  // Chỉ báo tiến độ và phát âm ở đây. Xoá ô gõ nằm trong next(): effect chạy sau lần vẽ đầu, nếu xoá ở đây thì chữ
+  // người học gõ nhanh trước khi effect chạy sẽ mất (DECISIONS mục 42).
   useEffect(() => {
     onProgress(i, n);
-    setValue('');
-    setRes(null);
     void play(req);
   }, [i]);
 
@@ -207,8 +207,11 @@ export function ListenGame({
     });
   };
   const next = () => {
-    if (i + 1 < n) setI(i + 1);
-    else
+    if (i + 1 < n) {
+      setValue('');
+      setRes(null);
+      setI(i + 1);
+    } else
       onFinish({
         correct: hit.current.length,
         total: n,
@@ -285,10 +288,7 @@ export function StressGame({
   const w = words[i]!;
   const answer = stressedVowelIndex(w.ru)!;
 
-  useEffect(() => {
-    onProgress(i, n);
-    setPick(null);
-  }, [i]);
+  useEffect(() => onProgress(i, n), [i]);
 
   const choose = (v: number) => {
     if (pick !== null) return;
@@ -298,8 +298,10 @@ export function StressGame({
     void play({ text: w.ru, bucket: w.level, voice: w.voice });
   };
   const next = () => {
-    if (i + 1 < n) setI(i + 1);
-    else
+    if (i + 1 < n) {
+      setPick(null);
+      setI(i + 1);
+    } else
       onFinish({
         correct: hit.current.length,
         total: n,
@@ -400,11 +402,11 @@ export function CasesGame({
   );
   const numLabel = cfg.number === 'sg' ? 'số ít' : 'số nhiều';
 
-  useEffect(() => {
-    onProgress(wi * steps.length + si, total, `Từ ${wi + 1}/${words.length} · cách ${ci + 1}`);
-    setValue('');
-    setRes(null);
-  }, [wi, si]);
+  useEffect(
+    () =>
+      onProgress(wi * steps.length + si, total, `Từ ${wi + 1}/${words.length} · cách ${ci + 1}`),
+    [wi, si],
+  );
 
   const record = (verdict: Verdict, messages: string[], picked?: string) => {
     if (verdict === 'wrong') missed.current.set(w.id, w);
@@ -424,6 +426,8 @@ export function CasesGame({
     );
   };
   const next = () => {
+    setValue('');
+    setRes(null);
     if (si + 1 < steps.length) return setSi(si + 1);
     if (wi + 1 < words.length) {
       setDone({});
