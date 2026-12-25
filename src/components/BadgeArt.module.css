@@ -1,0 +1,41 @@
+.earned,
+.locked {
+  flex: none;
+  display: block;
+}
+.ribbon {
+  fill: var(--pri);
+  stroke: none;
+}
+.disc {
+  /* Màu huy chương cố định ở cả hai chế độ (nền vàng, nét nâu đậm). */
+  fill: #ffc23d;
+  stroke: #a8740a;
+  stroke-width: 2;
+}
+.ring {
+  fill: none;
+  stroke: #a8740a;
+  stroke-width: 1.5;
+  stroke-dasharray: 2 3;
+}
+.glyph {
+  fill: none;
+  stroke: #5a3d00;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.locked .ribbon {
+  fill: var(--line);
+}
+.locked .disc {
+  fill: var(--card);
+  stroke: var(--line);
+}
+.locked .ring {
+  stroke: var(--line);
+}
+.locked .glyph {
+  stroke: var(--mute);
+}

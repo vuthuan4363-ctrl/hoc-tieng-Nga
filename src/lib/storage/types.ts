@@ -179,6 +179,12 @@ export interface DayActivity {
    * Tuỳ chọn: dữ liệu ghi trước bản có báo cáo tuần không có trường này.
    */
   skills?: Partial<Record<ReportSkill, [number, number]>>;
+  /** Số câu bài tập làm đúng hoàn toàn (nhiệm vụ hằng ngày). Tuỳ chọn: dữ liệu cũ không có. */
+  correct?: number;
+  /** Số phần Unit học xong lần đầu trong ngày. */
+  parts?: number;
+  /** Số lượt chơi trò chơi. */
+  games?: number;
 }
 
 /** Ghi chú của người duyệt nội dung (trang #/admin/review). */

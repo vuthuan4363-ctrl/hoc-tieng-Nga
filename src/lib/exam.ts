@@ -57,3 +57,8 @@ export function selfScore(checks: boolean[][]): number {
   if (!all.length) return 0;
   return Math.round((all.filter(Boolean).length / all.length) * 100);
 }
+
+/** Đã làm đủ cả 5 phần của bài thi thử (huy hiệu «bài thi thử đầu tiên»). */
+export function examComplete(r: ExamResult | undefined): boolean {
+  return !!r && EXAM_SECTIONS.every((s) => r[s]);
+}

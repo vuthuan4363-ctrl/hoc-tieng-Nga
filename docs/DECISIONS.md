@@ -418,3 +418,32 @@ Mỗi mục: quyết định — lý do — hệ quả.
       lựa chọn sai cố ý (У ты, с я, Ха́ное). Các file này hiện ở `#/admin/audio` để người duyệt nghe lại.
     - **Bỏ hẳn Web Speech** trong «Chạm chữ Nga để nghe» (cả giọng cài sẵn trên máy): toàn bộ audio là một giọng nữ
       thống nhất. Chữ không có file thì không phát. Mục 50 (giọng `localService`) không còn áp dụng.
+
+53. **Động lực hằng ngày: nhiệm vụ, huy hiệu, ngày đóng băng dự trữ, màn hình ăn mừng** (UX2-4, 2026-12-25).
+    - **Nhiệm vụ:** mỗi ngày 3 nhiệm vụ, chọn từ những việc làm được với nội dung đã mở: ôn thẻ đến hạn (tối đa 10),
+      học xong một phần mới của Unit đang học, làm đúng 10 câu, thêm từ mới của Unit đang học vào ôn tập, chơi một
+      trò chơi (chỉ khi đã có từ để chơi), học đủ số phút mục tiêu ngày. Có thẻ đến hạn thì nhiệm vụ ôn luôn đứng đầu
+      (CLAUDE.md mục 15.4); phần còn lại chọn theo ngày bằng hàm băm của ngày, nên cùng ngày luôn ra cùng danh sách.
+      Danh sách được lưu khi sinh (meta `quests`) để không đổi trong ngày. Xong mỗi nhiệm vụ +20 XP, cộng một lần.
+      Không có đồng hồ đếm ngược, bỏ qua không mất gì.
+    - Để đo nhiệm vụ, `DayActivity` có thêm 3 bộ đếm tuỳ chọn: `correct` (câu đúng hoàn toàn), `parts` (phần Unit
+      học xong lần đầu), `games` (lượt chơi). Dữ liệu cũ không có các trường này thì tính là 0.
+    - **Huy hiệu:** 12 huy hiệu (Unit đầu tiên; xong A0, A1, A2; 100 / 500 / 1 000 từ đã thuộc; 7 / 30 / 100 ngày
+      liên tiếp; bài thi thử đầu tiên làm đủ 5 phần; 1 000 lượt ôn thẻ). Hình SVG tự vẽ trong `BadgeArt.tsx`.
+      Ngày đạt (meta `badges`) là ngày app **ghi nhận** lần đầu: với tiến độ có từ trước bản này, đó là ngày đầu mở
+      app sau khi cập nhật, không phải ngày đạt thật. Huy hiệu đã ghi thì giữ, kể cả khi nhập lại bản sao lưu cũ hơn.
+      Huy hiệu chưa đạt hiện «còn thiếu bao nhiêu» và thanh tiến độ.
+    - **Ngày đóng băng dự trữ:** giữ quy tắc cũ (mỗi tuần 1 ngày miễn phí). Thêm: đổi 200 XP lấy 1 ngày dự trữ, giữ
+      tối đa 2 (meta `streakFreeze`). `computeStreak` nhận thêm tham số dự trữ: phủ ngày bỏ lỡ khi tuần đó đã dùng
+      ngày miễn phí, chỉ khi người học đã quay lại học sau khoảng bỏ lỡ, chỉ phủ ngày bỏ lỡ **sau** ngày đổi (không
+      mua để cứu chuỗi cũ), và khoảng bỏ lỡ dài nhất được phủ là 4 ngày. Ngày dự trữ đã dùng được ghi lại ngay để
+      không bị trừ hai lần. Đổi XP không làm giảm tổng XP ở thanh trên; trang Thành tích hiện riêng «XP có thể đổi»
+      (tổng XP − XP đã đổi).
+    - **Màn hình ăn mừng:** chỉ lần đầu đạt bài kiểm tra cuối Unit; xong Unit cuối của một cấp thì báo xong cấp.
+      Hiện huy hiệu vừa đạt, nút «Học tiếp» (Unit kế tiếp) và «Xem thành tích». Hộp thoại có focus trap, Esc hoặc
+      nút × để đóng; hoa giấy và hiệu ứng bật lên chỉ chạy khi chế độ chuyển động là «full» (mục 50).
+    - **Trang Thành tích** `#/achievements` (menu và trang Thêm): nhiệm vụ hôm nay, chuỗi ngày, ngày dự trữ, huy hiệu.
+      Trang Tiến độ chỉ còn danh sách huy hiệu đã đạt và đường dẫn tới trang này. Không có bảng xếp hạng.
+    - **Sao lưu:** mọi dữ liệu mới nằm trong `meta`, vốn đã có trong file sao lưu, nên không cần tăng phiên bản sao
+      lưu; bản sao lưu cũ không có các khoá này thì dùng giá trị mặc định (có unit test).
+    - JS lần tải đầu: 87,7 KB / 200 KB gzip (trước 85,5 KB; chip chuỗi ngày ở thanh trên nay tính cả ngày dự trữ).

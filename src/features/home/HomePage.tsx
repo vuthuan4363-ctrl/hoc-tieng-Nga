@@ -15,6 +15,9 @@ import { loadPlanData } from '../../lib/plan-state';
 import { lastWeekKey, weekTotals } from '../../lib/report';
 import { useAsync } from '../../lib/useAsync';
 import { TodayCard, todaySession } from '../plan/TodayCard';
+import { dayGoalMinutes } from '../achievements/data';
+import { QuestList } from '../achievements/QuestList';
+import { ensureQuests } from '../../lib/motivationStore';
 import { GoalCard, HeroCard, PathList, ReviewCard, WordOfDay, type PathStep } from './widgets';
 import s from './Home.module.css';
 
@@ -105,7 +108,13 @@ export default function HomePage() {
         loadPlanData(),
         store.getMeta<string>('reportSeen'),
       ]);
-    return { catalog, units, cards, mistakes, activity, lastBackupAt, plan, reportSeen };
+    const quests = await ensureQuests(store, {
+      catalog,
+      units,
+      cards,
+      dailyGoalMin: dayGoalMinutes(plan, settings),
+    });
+    return { catalog, units, cards, mistakes, activity, lastBackupAt, plan, reportSeen, quests };
   }, [v]);
   // «Từ của ngày» chỉ cần danh sách từ của các cấp đang học, không cần bảng dạng từ (nặng, làm chậm trang chủ).
   const wodLevels =
@@ -117,7 +126,8 @@ export default function HomePage() {
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
-  const { catalog, units, cards, mistakes, activity, lastBackupAt, plan, reportSeen } = st.data;
+  const { catalog, units, cards, mistakes, activity, lastBackupAt, plan, reportSeen, quests } =
+    st.data;
   const now = Date.now();
   const todayK = dayKey(new Date());
   const today = activity.find((a) => a.day === todayK);
@@ -183,6 +193,13 @@ export default function HomePage() {
             <GoalCard minutes={minutes} goal={dayGoal} activity={activity} />
             <ReviewCard words={words} grammar={grammar} mistakes={wrong} />
           </div>
+          <Card aria-labelledby="quests-card-h">
+            <CardTitle id="quests-card-h">Nhiệm vụ hôm nay</CardTitle>
+            <QuestList quests={quests} today={today} />
+            <LinkButton small variant="secondary" href={href('/achievements')}>
+              Xem thành tích
+            </LinkButton>
+          </Card>
           {showReport && (
             <Card aria-labelledby="report-card-h">
               <CardTitle id="report-card-h">Báo cáo tuần trước</CardTitle>

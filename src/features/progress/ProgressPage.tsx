@@ -1,61 +1,29 @@
 /** Trang Tiến độ: phần trăm từng cấp, số từ đã thuộc, điểm từng kỹ năng, lịch học dạng heatmap, XP theo tuần. */
 import { href } from '../../app/router';
+import { BadgeArt } from '../../components/BadgeArt';
 import { Badge, Card, ErrorState, LinkButton, Loading, ProgressBar } from '../../components/ui';
-import { computeStreak, dayKey, weeklyTotals } from '../../lib/activity';
+import { dayKey, weeklyTotals } from '../../lib/activity';
 import { unitStatuses } from '../../lib/course';
-import { loadCatalog } from '../../lib/data';
-import { useProgressVersion, useStore } from '../../lib/store';
+import { BADGES } from '../../lib/motivation';
+import { useProgressVersion, useSettings, useStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
+import { loadAchievements, viDate } from '../achievements/data';
 import p from '../pages.module.css';
-
-const BADGES = [
-  { id: 'first-unit', label: 'Hoàn thành Unit đầu tiên', test: (x: Stats) => x.passedUnits >= 1 },
-  { id: 'words-100', label: '100 từ đã thuộc', test: (x: Stats) => x.wordsKnown >= 100 },
-  { id: 'words-500', label: '500 từ đã thuộc', test: (x: Stats) => x.wordsKnown >= 500 },
-  { id: 'streak-7', label: '7 ngày liên tiếp', test: (x: Stats) => x.bestStreak >= 7 },
-  { id: 'streak-30', label: '30 ngày liên tiếp', test: (x: Stats) => x.bestStreak >= 30 },
-  { id: 'level-a1', label: 'Hoàn thành cấp A1', test: (x: Stats) => x.levelsDone.includes('a1') },
-];
-
-interface Stats {
-  passedUnits: number;
-  wordsKnown: number;
-  bestStreak: number;
-  levelsDone: string[];
-}
 
 export default function ProgressPage() {
   const store = useStore();
   const v = useProgressVersion();
+  const settings = useSettings();
   const st = useAsync(async () => {
-    const [catalog, units, cards, activity, best] = await Promise.all([
-      loadCatalog(),
-      store.listUnits(),
-      store.listCards(),
-      store.listActivity(),
-      store.getMeta<number>('bestStreak'),
-    ]);
-    const streak = computeStreak(activity, new Date());
-    const bestStreak = Math.max(best ?? 0, streak.days);
-    if (bestStreak > (best ?? 0)) await store.setMeta('bestStreak', bestStreak);
-    return { catalog, units, cards, activity, streak, bestStreak };
+    const [a, cards] = await Promise.all([loadAchievements(store, settings), store.listCards()]);
+    return { ...a, cards };
   }, [v]);
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
-  const { catalog, units, cards, activity, streak, bestStreak } = st.data;
+  const { catalog, units, cards, activity, streak, bestStreak, badges } = st.data;
   const statuses = unitStatuses(catalog, units);
   const words = cards.filter((c) => c.kind === 'word' && c.direction === 'ru-vi');
   const wordsKnown = words.filter((c) => c.fsrs.state === 2).length;
-  const levelsDone = catalog.levels
-    .filter((l) => l.units.length > 0 && l.units.every((u) => statuses.get(u.id) === 'passed'))
-    .map((l) => l.id);
-  const stats: Stats = {
-    passedUnits: [...statuses.values()].filter((s) => s === 'passed').length,
-    wordsKnown,
-    bestStreak,
-    levelsDone,
-  };
-
   // Heatmap 26 tuần gần nhất (cột = tuần, hàng = thứ).
   const map = new Map(activity.map((a) => [a.day, a]));
   const today = new Date();
@@ -188,18 +156,31 @@ export default function ProgressPage() {
       </Card>
 
       <Card>
-        <h2>Huy hiệu</h2>
-        <ul class={p.list}>
-          {BADGES.map((b) => {
-            const got = b.test(stats);
-            return (
+        <h2>
+          Huy hiệu ({Object.keys(badges.earned).length}/{BADGES.length})
+        </h2>
+        {Object.keys(badges.earned).length === 0 ? (
+          <p class={p.sub}>
+            Chưa có huy hiệu nào. Hoàn thành Unit đầu tiên để nhận huy hiệu đầu tiên.
+          </p>
+        ) : (
+          <ul class={p.list}>
+            {BADGES.filter((b) => badges.earned[b.id]).map((b) => (
               <li key={b.id} class={p.listItem}>
-                <span class={p.listItemMain}>{b.label}</span>
-                {got ? <Badge tone="ok">đã đạt</Badge> : <Badge>chưa đạt</Badge>}
+                <BadgeArt icon={b.icon} earned />
+                <span class={p.listItemMain}>
+                  <span class={p.title}>{b.label}</span>
+                  <span class={p.sub}>Đạt ngày {viDate(badges.earned[b.id]!)}</span>
+                </span>
               </li>
-            );
-          })}
-        </ul>
+            ))}
+          </ul>
+        )}
+        <p>
+          <LinkButton small href={href('/achievements')}>
+            Xem tất cả huy hiệu, nhiệm vụ hôm nay
+          </LinkButton>
+        </p>
       </Card>
     </section>
   );

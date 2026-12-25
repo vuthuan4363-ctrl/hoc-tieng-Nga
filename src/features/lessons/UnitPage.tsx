@@ -26,6 +26,7 @@ import { UNIT_PARTS, type UnitPart, type UnitProgress } from '../../lib/storage/
 import { useProgressVersion, useSettings, useStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
 import { ExerciseRunner } from '../exercises/ExerciseRunner';
+import { Celebration } from '../achievements/Celebration';
 import p from '../pages.module.css';
 import { PART_LABELS } from './parts';
 import { OfflineUnit } from './OfflineUnit';
@@ -379,6 +380,8 @@ function Culture({ unit, onDone }: PartProps) {
 
 function Summary({ unit, progress, locked }: PartProps) {
   const sm = unit.summary;
+  // Màn hình ăn mừng: chỉ lần đầu đạt bài kiểm tra cuối Unit (UX2-4).
+  const [celebrate, setCelebrate] = useState(false);
   return (
     <div class="stack">
       {locked && (
@@ -422,8 +425,14 @@ function Summary({ unit, progress, locked }: PartProps) {
         label="Bài kiểm tra cuối Unit"
         best={progress?.testBest}
         passPercent={sm.passPercent}
-        onComplete={(percent) => void recordScore(unit, 'test', percent, { skippedByTest: locked })}
+        onComplete={(percent) => {
+          const was = !!progress?.passed;
+          void recordScore(unit, 'test', percent, { skippedByTest: locked }).then((r) => {
+            if (!was && r.passed) setCelebrate(true);
+          });
+        }}
       />
+      {celebrate && <Celebration unit={unit} onClose={() => setCelebrate(false)} />}
     </div>
   );
 }
