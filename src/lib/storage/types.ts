@@ -28,7 +28,17 @@ export interface Settings {
   reviewMode: 'self' | 'type';
   /** Số thẻ mới tối đa mỗi ngày. */
   newPerDay: number;
+  /** Chuyển động và hiệu ứng: theo hệ thống, luôn giảm, hoặc luôn bật. */
+  motion: MotionChoice;
+  /** Âm ngắn khi trả lời đúng / sai trong bài tập. */
+  feedbackSound: boolean;
+  /** Rung nhẹ khi trả lời (chỉ máy hỗ trợ). */
+  haptics: boolean;
+  /** Chạm vào chữ hoặc từ tiếng Nga trong bài tập thì phát âm. */
+  tapToHear: boolean;
 }
+
+export type MotionChoice = 'system' | 'reduce' | 'full';
 
 export const DEFAULT_SETTINGS: Settings = {
   theme: 'system',
@@ -40,6 +50,10 @@ export const DEFAULT_SETTINGS: Settings = {
   showTranslation: false,
   reviewMode: 'self',
   newPerDay: 15,
+  motion: 'system',
+  feedbackSound: true,
+  haptics: true,
+  tapToHear: true,
 };
 
 export type UnitPart =

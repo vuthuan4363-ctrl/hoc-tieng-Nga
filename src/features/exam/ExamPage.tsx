@@ -151,6 +151,7 @@ export default function ExamPage({ route }: PageProps) {
             </Card>
           ) : (
             <ExerciseRunner
+              noTapAudio
               exercises={sec.exercises}
               bucket={level}
               unitId={null}

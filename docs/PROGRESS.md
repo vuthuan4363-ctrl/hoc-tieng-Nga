@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #23 đã gộp (A2 đủ 24 Unit); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #24 đã gộp (A2 đủ 24 Unit, UX2-1 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
@@ -8,11 +8,13 @@
 
 Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба́зовый. Mỗi mục là một PR nhỏ, theo thứ tự:
 
-1. [x] **UX2-1 Sửa lỗi nhỏ** (PR mở, chờ duyệt): hình minh hoạ không còn bị cắt (vùng chính theo từng hình, trang
+1. [x] **UX2-1 Sửa lỗi nhỏ** (PR #24, đã gộp): hình minh hoạ không còn bị cắt (vùng chính theo từng hình, trang
        ẩn `#/admin/art`, e2e cả 60 hình ở 4 khung); tiêu đề tab không giữ tên bài cũ; nhãn bài nối cặp theo loại cặp
        (trường `kind`); xem trước Unit đang khoá. Vẽ lại hình A2-24 không có cờ (DECISIONS mục 49).
-2. [ ] **UX2-2 Bài tập sống động hơn**: chạm chữ Nga để nghe, âm thanh và rung khi đúng / sai (tắt được), hiệu ứng
-       chuyển câu, phím tắt.
+2. [x] **UX2-2 Bài tập sống động hơn** (PR mở, chờ duyệt): âm và rung phản hồi (tắt được), chạm chữ Nga để nghe
+       (file có sẵn, không có thì giọng cài trên máy), phím tắt 1–9 / Enter / Space cho mọi dạng bài, cài đặt «Chuyển
+       động và hiệu ứng», câu mới trượt nhẹ vào (DECISIONS mục 50). Câu hỏi: có sinh audio cho lựa chọn bài tập không
+       (QUESTIONS mục 16).
 3. [ ] **UX2-3 Bàn phím Kirin** cho mọi ô gõ tiếng Nga, gõ phiên âm Latin, tự ẩn khi máy có bàn phím Nga.
 4. [ ] **UX2-4 Động lực hằng ngày**: 3 nhiệm vụ mỗi ngày, huy hiệu, đóng băng chuỗi đổi bằng XP, màn hình ăn mừng,
        trang Thành tích.
@@ -124,6 +126,8 @@ Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đ
       script tự dừng.
 - [ ] **Đợt 2 (24/12/2026 23:10 UTC, `--max-files=20`): 0 file** — 429 cả 5 lần ngay từ yêu cầu đầu. Nếu vẫn 429 thì cách (a)
       (`npm run verify:commons:local` trên máy của chủ dự án) là đường chắc chắn nhất.
+- [ ] **Đợt 3 (25/12/2026 11:53 UTC, `--max-files=20`): 0 file** — vẫn 429 cả 5 lần, tự dừng khoảng 12:45 UTC. Agent
+      không hẹn thêm đợt; việc tải bản thu Commons chuyển sang cách (a) trên máy của chủ dự án (QUESTIONS mục 15).
 
 ### PR «Kiểm chứng nội dung tự động» (nhánh `claude/charming-archimedes-xbrk6d`, PR #17, đã gộp)
 

@@ -82,5 +82,15 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     yêu cầu, chờ đúng `Retry-After` khi gặp 429/503, dừng đợt sau 5 lần 429 liên tiếp và lưu trạng thái để đợt sau
     chạy tiếp, `--max-files=N` để chia đợt. **Đợt thử đầu tiên (`--max-files=3`, 24/12/2026):
     upload.wikimedia.org vẫn trả 429 (`Retry-After: 600`) cho cả 5 lần thử, script tự dừng; 0 file tải được.**
-    **Đợt 2 (`--max-files=20`, 24/12/2026, bắt đầu 23:10 UTC): cũng 429 cả 5 lần ngay từ yêu cầu đầu tiên, 0 file.** Có vẻ giới hạn gắn với địa chỉ mạng của máy chạy agent (máy đám mây dùng chung), không phải với nhịp gửi. Agent sẽ thử thêm một đợt nhỏ sau khoảng 12 giờ với cùng quy tắc. Nếu máy chủ vẫn từ chối, cách (a) (chạy trên máy của chủ
-    dự án) vẫn dùng được và không cần đổi gì.
+    **Đợt 2 (`--max-files=20`, 24/12/2026, bắt đầu 23:10 UTC): cũng 429 cả 5 lần ngay từ yêu cầu đầu tiên, 0 file.** Có vẻ giới hạn gắn với địa chỉ mạng của máy chạy agent (máy đám mây dùng chung), không phải với nhịp gửi. **Đợt 3 (`--max-files=20`, 25/12/2026, bắt đầu 11:53 UTC): vẫn 429 cả 5 lần (mỗi lần chờ đủ 600 s theo
+    `Retry-After`), script tự dừng lúc khoảng 12:45 UTC; 0 file.** Ba đợt cách nhau tới 12 giờ đều bị từ chối ngay từ yêu
+    cầu đầu tiên, nên tải từ máy đám mây của agent không khả thi. Agent không hẹn thêm đợt nào. Đề nghị chủ dự án dùng
+    cách (a): chạy `npm run verify:commons:local` trên máy mình (mạng gia đình thường không bị giới hạn này); script và
+    báo cáo không cần sửa gì.
+
+16. **Sinh audio cho lựa chọn bài tập?** (UX2-2, 25/12/2026.) «Chạm chữ Nga để nghe» phát file sẵn có nếu chữ trùng
+    với một đoạn đã có audio (từ mới, câu ví dụ…); còn lại chỉ dùng giọng đọc tiếng Nga **cài sẵn trên máy**, máy
+    không có thì im lặng. Khoảng 1 000 chữ trong lựa chọn trắc nghiệm, bài nối cặp và ô chữ xếp câu (A0–A2) chưa có
+    file; một phần là chữ cái lẻ và phiên âm trong ngoặc, vốn không đọc. Có thể sinh thêm audio cho những chữ là từ
+    hoặc câu tiếng Nga thật (ước tính vài MB ở 32 kbps, có kiểm bằng Whisper như phần còn lại). Chủ dự án muốn làm
+    việc này không, và làm trong PR riêng hay gộp vào đợt sau?

@@ -393,6 +393,40 @@ export default function SettingsPage(_: PageProps) {
             checked={s.readableFont}
             onChange={(readableFont) => set({ readableFont })}
           />
+          <Radio
+            legend="Chuyển động và hiệu ứng"
+            name="motion"
+            value={s.motion}
+            options={[
+              ['system', 'Theo hệ thống'],
+              ['reduce', 'Giảm chuyển động'],
+              ['full', 'Luôn bật'],
+            ]}
+            onChange={(motion) => set({ motion })}
+          />
+        </section>
+      </Card>
+      <Card>
+        <section aria-labelledby="fb-h">
+          <h2 id="fb-h">Âm thanh và rung trong bài tập</h2>
+          <Toggle
+            label="Âm thanh phản hồi"
+            hint="Một tiếng ngắn, nhỏ khi trả lời đúng hoặc sai."
+            checked={s.feedbackSound}
+            onChange={(feedbackSound) => set({ feedbackSound })}
+          />
+          <Toggle
+            label="Rung nhẹ"
+            hint="Chỉ trên điện thoại hỗ trợ rung (Safari trên iPhone không hỗ trợ)."
+            checked={s.haptics}
+            onChange={(haptics) => set({ haptics })}
+          />
+          <Toggle
+            label="Chạm chữ Nga để nghe"
+            hint="Chạm vào lựa chọn, ô chữ hoặc từ tiếng Nga trong bài tập để nghe phát âm. Tự tắt ở bài nghe, bài đánh trọng âm và bài thi thử."
+            checked={s.tapToHear}
+            onChange={(tapToHear) => set({ tapToHear })}
+          />
         </section>
       </Card>
       <Card>

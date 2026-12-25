@@ -1,5 +1,5 @@
 /** Trắc nghiệm, nghe rồi chọn, phân biệt cặp âm tối thiểu, đúng/sai/không có thông tin, chọn thể động từ. */
-import { useEffect, useState } from 'preact/hooks';
+import { useState } from 'preact/hooks';
 import type { Exercise } from '../../../content/schema';
 import { AudioButton } from '../../components/AudioButton';
 import { RuText } from '../../components/RuText';
@@ -7,14 +7,16 @@ import { Button, cls } from '../../components/ui';
 import { gradeChoices } from '../../lib/grading';
 import { t } from '../../lib/i18n';
 import { stripStress } from '../../lib/russian';
-import { CheckButton, useChrome } from './chrome';
+import { CheckButton } from './chrome';
 import { Feedback } from './Feedback';
+import { useTapAudio } from './tapAudio';
 import { verdictOf, seededShuffle, type ExProps } from './shared';
 import s from './Exercise.module.css';
 
 type Mcq = Extract<Exercise, { type: 'mcq' | 'listen-choose' }>;
 
 export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
+  const tap = useTapAudio(ex);
   const multiple = ex.type === 'mcq' && ex.multiple;
   const [order] = useState(() =>
     seededShuffle(
@@ -28,7 +30,6 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
   const ok = gradeChoices(sel, correct);
   const audio = ex.audio;
   const name = `opt-${ex.id}`;
-  const { footer } = useChrome();
 
   const check = () => {
     setChecked(true);
@@ -44,30 +45,6 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
     });
   };
 
-  // Phím tắt ở màn hình bài tập: 1–9 chọn đáp án, Enter để kiểm tra.
-  useEffect(() => {
-    if (!footer || checked) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.ctrlKey || e.metaKey || e.altKey) return;
-      const tag = (e.target as HTMLElement | null)?.tagName;
-      if (tag === 'TEXTAREA' || (tag === 'INPUT' && (e.target as HTMLInputElement).type === 'text'))
-        return;
-      const n = Number(e.key);
-      if (n >= 1 && n <= order.length) {
-        e.preventDefault();
-        const i = order[n - 1]!;
-        setSel((cur) =>
-          multiple ? (cur.includes(i) ? cur.filter((x) => x !== i) : [...cur, i]) : [i],
-        );
-      } else if (e.key === 'Enter' && sel.length > 0 && tag !== 'BUTTON') {
-        e.preventDefault();
-        check();
-      }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  });
-
   return (
     <div class={s.ex}>
       {audio && (
@@ -78,6 +55,7 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
             bucket={bucket}
             withText
             label="Nghe câu"
+            replayHotkey
           />
           <AudioButton
             text={audio.ru}
@@ -110,14 +88,16 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
                 {k + 1}
               </kbd>
               <input
+                data-choice=""
                 class={s.optInput}
                 type={multiple ? 'checkbox' : 'radio'}
                 name={name}
                 checked={picked}
                 disabled={checked}
-                onChange={() =>
-                  setSel(multiple ? (picked ? sel.filter((x) => x !== i) : [...sel, i]) : [i])
-                }
+                onChange={() => {
+                  setSel(multiple ? (picked ? sel.filter((x) => x !== i) : [...sel, i]) : [i]);
+                  tap?.(o.text);
+                }}
               />
               <span>
                 <RuText text={o.text} plain={!checked} />
@@ -156,7 +136,7 @@ export function MinimalPairExercise({ ex, bucket, onDone }: ExProps<MinimalPair>
   return (
     <div class={s.ex}>
       <div class="row">
-        <AudioButton text={target} bucket={bucket} withText label="Nghe từ cần chọn" />
+        <AudioButton text={target} bucket={bucket} withText label="Nghe từ cần chọn" replayHotkey />
       </div>
       <div class="row" role="group" aria-label="Chọn từ bạn nghe thấy">
         {([0, 1] as const).map((i) => (
@@ -171,6 +151,7 @@ export function MinimalPairExercise({ ex, bucket, onDone }: ExProps<MinimalPair>
             disabled={pick !== null}
             onClick={() => choose(i)}
             lang="ru"
+            data-choice=""
           >
             {ex.pair[i]}
           </Button>
@@ -206,7 +187,7 @@ export function ReadingTfExercise({ ex, bucket, onDone }: ExProps<ReadingTf>) {
   return (
     <div class={s.ex}>
       <div class="row">
-        <AudioButton text={ex.text} bucket={bucket} withText />
+        <AudioButton text={ex.text} bucket={bucket} withText replayHotkey />
         {ex.translation && (
           <Button small variant="ghost" aria-expanded={showTr} onClick={() => setShowTr(!showTr)}>
             {showTr ? t('common.hideTranslation') : t('common.showTranslation')}
@@ -227,6 +208,7 @@ export function ReadingTfExercise({ ex, bucket, onDone }: ExProps<ReadingTf>) {
                   name={`${ex.id}-${i}`}
                   checked={ans[i] === v}
                   disabled={checked}
+                  data-choice={ex.statements.length === 1 ? '' : undefined}
                   onChange={() => setAns(ans.map((a, j) => (j === i ? v : a)))}
                 />
                 {t(`ex.${v}`)}
@@ -266,6 +248,7 @@ export function ReadingTfExercise({ ex, bucket, onDone }: ExProps<ReadingTf>) {
 type Aspect = Extract<Exercise, { type: 'aspect' }>;
 
 export function AspectExercise({ ex, onDone }: ExProps<Aspect>) {
+  const tap = useTapAudio(ex);
   const [ans, setAns] = useState<('ipf' | 'pf' | null)[]>(() => ex.gaps.map(() => null));
   const [checked, setChecked] = useState(false);
   const right = ex.gaps.map((g, i) => g.answer === ans[i]);
@@ -305,7 +288,11 @@ export function AspectExercise({ ex, onDone }: ExProps<Aspect>) {
                   name={`${ex.id}-${i}`}
                   checked={ans[i] === v}
                   disabled={checked}
-                  onChange={() => setAns(ans.map((x, j) => (j === i ? v : x)))}
+                  data-choice={ex.gaps.length === 1 ? '' : undefined}
+                  onChange={() => {
+                    setAns(ans.map((x, j) => (j === i ? v : x)));
+                    tap?.(v === 'ipf' ? g.ipf : g.pf);
+                  }}
                 />
                 <span lang="ru">{v === 'ipf' ? g.ipf : g.pf}</span>
                 <span class="muted">({v === 'ipf' ? 'chưa hoàn thành' : 'hoàn thành'})</span>

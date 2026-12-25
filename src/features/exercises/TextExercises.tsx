@@ -11,6 +11,7 @@ import { t } from '../../lib/i18n';
 import { normalizeAnswer } from '../../lib/normalize';
 import { CheckButton } from './chrome';
 import { Feedback } from './Feedback';
+import { useTapAudio } from './tapAudio';
 import { verdictOf, type ExProps } from './shared';
 import s from './Exercise.module.css';
 
@@ -169,6 +170,7 @@ export function FreeTextExercise({ ex, bucket, onDone }: ExProps<FreeText>) {
             bucket={bucket}
             withText
             label="Nghe câu"
+            replayHotkey
           />
           <AudioButton
             text={ex.audio.ru}
@@ -218,6 +220,7 @@ export function FreeTextExercise({ ex, bucket, onDone }: ExProps<FreeText>) {
 type FixError = Extract<Exercise, { type: 'fix-error' }>;
 
 export function FixErrorExercise({ ex, onDone }: ExProps<FixError>) {
+  const tap = useTapAudio(ex);
   const tokens = ex.sentence.split(/\s+/);
   const [picked, setPicked] = useState<number | null>(null);
   const [val, setVal] = useState('');
@@ -258,7 +261,10 @@ export function FixErrorExercise({ ex, onDone }: ExProps<FixError>) {
             )}
             aria-pressed={picked === i}
             disabled={!!result}
-            onClick={() => setPicked(i)}
+            onClick={() => {
+              setPicked(i);
+              tap?.(tk);
+            }}
           >
             {tk}
           </button>
