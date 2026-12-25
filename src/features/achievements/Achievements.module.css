@@ -156,7 +156,16 @@
 .confetti {
   position: absolute;
   inset: 0;
+  z-index: 0;
   pointer-events: none;
+}
+/* Nội dung nằm trên hoa giấy để chữ luôn đọc rõ. */
+.dialog > :not(.confetti, .close) {
+  position: relative;
+  z-index: 1;
+}
+.close {
+  z-index: 2;
 }
 .confetti i {
   position: absolute;

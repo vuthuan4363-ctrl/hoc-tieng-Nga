@@ -168,8 +168,10 @@ export default function ProgressPage() {
             {BADGES.filter((b) => badges.earned[b.id]).map((b) => (
               <li key={b.id} class={p.listItem}>
                 <BadgeArt icon={b.icon} earned />
-                <span class={p.listItemMain}>{b.label}</span>
-                <Badge tone="ok">đạt {viDate(badges.earned[b.id]!)}</Badge>
+                <span class={p.listItemMain}>
+                  <span class={p.title}>{b.label}</span>
+                  <span class={p.sub}>Đạt ngày {viDate(badges.earned[b.id]!)}</span>
+                </span>
               </li>
             ))}
           </ul>

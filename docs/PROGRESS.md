@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #26 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-3 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #27 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-3 và audio lựa chọn xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
@@ -18,11 +18,12 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
 3. [x] **UX2-3 Bàn phím Kirin** (PR #26, đã gộp): bàn phím ЙЦУКЕН trên màn hình cho mọi ô gõ tiếng Nga (cả ô tìm
        từ điển), cài đặt tự động / luôn hiện / chỉ khi bấm nút, tự ẩn khi máy đã có bàn phím Nga, bảng quy tắc gõ
        phiên âm Latin (DECISIONS mục 51).
-   - [x] **PR «audio cho lựa chọn bài tập»** (PR mở, chờ duyệt; QUESTIONS mục 16): 1 425 file giọng nữ kseniya
+   - [x] **PR «audio cho lựa chọn bài tập»** (PR #27, đã gộp; QUESTIONS mục 16): 1 425 file giọng nữ kseniya
          (6,2 MB), Whisper đạt 94,6 % (73 khoá bị báo, hiện ở `#/admin/audio`); bỏ giọng có sẵn của máy
          (DECISIONS mục 52).
-4. [ ] **UX2-4 Động lực hằng ngày**: 3 nhiệm vụ mỗi ngày, huy hiệu, đóng băng chuỗi đổi bằng XP, màn hình ăn mừng,
-       trang Thành tích.
+4. [x] **UX2-4 Động lực hằng ngày** (PR mở, chờ duyệt): 3 nhiệm vụ mỗi ngày (thẻ ở trang chủ), 12 huy hiệu SVG
+       có ngày đạt, đổi 200 XP lấy ngày đóng băng dự trữ (tối đa 2), màn hình ăn mừng khi xong Unit / cấp, trang
+       Thành tích `#/achievements` (DECISIONS mục 53).
 5. [ ] **UX2-5 Chấm phát âm offline**: so sánh phương án, ghi vào DECISIONS (5a), rồi mới làm (5b).
 6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
 
