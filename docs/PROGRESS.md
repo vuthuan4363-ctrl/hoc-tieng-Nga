@@ -26,7 +26,8 @@
       các đường đi mới, không có lỗi axe nghiêm trọng.
 - [x] Whisper kiểm 193 đoạn audio mới hoặc vừa sinh lại: 191 đạt (99,0 %); 2 bị báo đều là từ đơn đọc riêng
       (та́почки nghe thành «капочки», прихо́жая thành «прихожее»), hiện ở `#/admin/audio`.
-- **Audio:** PR thêm 190 file (2,06 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 1 673 file
+- [x] e2e đầy đủ (375 px và 1280 px): 242 qua; thêm A2-16, A2-17 vào test smoke (4 test, qua).
+- **Audio:** PR thêm 193 file mới hoặc sinh lại (2,06 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 1 673 file
   16,8 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 82 MB.
 
 **Bước tiếp theo:** 3a-6 — A2-18 «Что лу́чше?» (so sánh hơn, nhất), A2-19 «Е́сли бу́дет хоро́шая пого́да» (е́сли, когда́ +
