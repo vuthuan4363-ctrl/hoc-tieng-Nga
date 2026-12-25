@@ -446,13 +446,7 @@ const PARTS: Record<UnitPart, (p: PartProps) => preact.JSX.Element> = {
  * Unit đang khoá: cho xem trước mục tiêu, thời lượng, chủ điểm và từ mới (chỉ chữ, nghĩa, nút nghe; không bài tập),
  * kèm đường tới bài kiểm tra vượt cấp và Unit đang mở.
  */
-function LockedPreview({
-  unit,
-  openUnit,
-}: {
-  unit: Unit;
-  openUnit: { id: string; titleRu: string } | null;
-}) {
+function LockedPreview({ unit, openUnit }: { unit: Unit; openUnit: { id: string } | null }) {
   return (
     <div class="stack" data-testid="locked-preview">
       <Card>
@@ -466,9 +460,7 @@ function LockedPreview({
             Làm bài kiểm tra vượt cấp
           </LinkButton>
           {openUnit && openUnit.id !== unit.id && (
-            <LinkButton href={href(`/unit/${openUnit.id}`)}>
-              Về bài đang học: <span lang="ru">{openUnit.titleRu}</span>
-            </LinkButton>
+            <LinkButton href={href(`/unit/${openUnit.id}`)}>Về bài đang học</LinkButton>
           )}
         </div>
       </Card>
@@ -522,7 +514,7 @@ export default function UnitPage({ route }: PageProps) {
       unit,
       status: unitStatuses(catalog, all).get(unitId) ?? 'locked',
       progress: all.find((x) => x.unitId === unitId),
-      openUnit: open ? { id: open.id, titleRu: open.titleRu } : null,
+      openUnit: open ? { id: open.id } : null,
     };
   }, [unitId, v]);
 
