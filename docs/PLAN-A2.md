@@ -79,8 +79,8 @@ Chưa đối chiếu với văn bản chính thức (QUESTIONS mục 3). Nhân v
 | A2-13 | Куда́ ты идёшь?            | đi lại trong thành phố          | идти́ / ходи́ть, е́хать / е́здить: một chiều và nhiều chiều   | -тся / -ться (ôn)                               |
 | A2-14 | Путеше́ствие               | máy bay, tàu thuỷ, du lịch      | лете́ть / лета́ть, плыть / пла́вать, бежа́ть / бе́гать         | ё có trọng âm: лётчик, полёт                    |
 | A2-15 | Перее́зд                   | chuyển nhà, đưa đón con         | нести́ / носи́ть, вести́ / води́ть, везти́ / вози́ть            | cặp е / ё: несёт, везёт                         |
-| A2-16 | Ко мне пришли́ го́сти       | khách đến, tiễn khách           | по-, при-, у- + идти́ / е́хать; к, от + cách 3 / 2          | phụ âm cuối tiền tố (уе́хать, подъе́хать)         |
-| A2-17 | В метро́ и на вокза́ле      | lối vào, lối ra, chuyển tàu     | в-, вы-, за-, до-, пере- (mức từ vựng); из / с + cách 2   | ъ sau tiền tố (въе́хать, отъе́зд)                 |
+| A2-16 | Ко мне пришли́ го́сти       | khách đến, tiễn khách           | по-, при-, у- + идти́ / е́хать; к, от + cách 3 / 2          | [j] ở chỗ nối tiền tố (прие́хать, уе́хать)¹       |
+| A2-17 | В метро́ и на вокза́ле      | lối vào, lối ra, chuyển tàu     | в-, вы-, за-, до-, пере- (mức từ vựng); из / с + cách 2   | ъ sau tiền tố (подъе́зд, отъе́зд)¹                |
 | A2-18 | Что лу́чше?                | chọn mua, so sánh thành phố     | so sánh hơn, nhất; чем / cách 2                           | trọng âm so sánh: быстре́е, лу́чше                |
 | A2-19 | Е́сли бу́дет хоро́шая пого́да | thời tiết, mùa, dự định         | е́сли, когда́ + tương lai СВ; потому́ что / поэ́тому          | ИК-3 ở mệnh đề phụ đứng trước                   |
 | A2-20 | Что она́ сказа́ла?          | tin nhắn, kể lại lời người khác | lời nói gián tiếp; что, где, ли                           | ИК-3 với ли                                     |
@@ -88,6 +88,9 @@ Chưa đối chiếu với văn bản chính thức (QUESTIONS mục 3). Nhân v
 | A2-22 | Её биогра́фия              | tiểu sử, đời người              | năm, tháng; роди́лась, ста́ла + cách 5; thể khi kể chuyện   | trọng âm năm: в две ты́сячи пе́рвом году́          |
 | A2-23 | Собесе́дование             | xin việc, phỏng vấn             | động từ -ся thường gặp; интересова́ться + cách 5           | -ся / -сь sau nguyên âm và phụ âm               |
 | A2-24 | Ро́ссия и Вьетна́м          | so sánh hai nước, ôn tập A2     | ôn 6 cách số ít và số nhiều, thể, chuyển động             | ôn ngữ điệu ИК-1…ИК-5                           |
+
+¹ Đổi khi soạn (DECISIONS mục 46): подъе́хать, въе́хать cần tiền tố под-, в- với е́хать chưa dạy ở A2, nên dùng
+ví dụ bằng từ đã học.
 
 - **A2-22:** tiểu sử một phụ nữ nổi tiếng, ví dụ Валенти́на Терешко́ва, viết lại hoàn toàn bằng lời tự soạn. Lý do: người
   kể và nhân vật đều là nữ, khớp quy tắc giọng nữ.

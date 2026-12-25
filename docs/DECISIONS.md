@@ -296,3 +296,19 @@ Mỗi mục: quyết định — lý do — hệ quả.
       Thêm 298 file audio làm trang thi thử tụt Lighthouse performance xuống 89 trên CI. Nay danh sách đầy đủ nằm ở
       `data/<cấp>/files.json`, chỉ tải khi bấm «Tải cấp … để học offline» hoặc khi trang Lộ trình kiểm tra cấp đã tải
       chưa; catalog còn 18 KB và chỉ giữ file dữ liệu. Test e2e giữ catalog dưới 40 KB, không chứa đường dẫn audio.
+46. **Động từ chuyển động có tiền tố trong trò chơi và bài học** (PR 3a-5b, 2026-12-25).
+    - **Tám kiểu đường đi mới** (`setoff`, `arrive`, `leave`, `enter`, `exit`, `dropin`, `reach`, `cross`) cho по-,
+      при-, у-, в-, вы-, за-, до-, пере-. Mỗi kiểu có hình riêng (vạch xuất phát và vệt tốc độ, vòng tròn ở đích, vòng
+      tròn quanh nhà khi rời đi, toà nhà có cửa khi vào/ra, đường vòng ghé vào một toà nhà nhỏ, cột mốc «đến tận»,
+      vạch kẻ đường khi đi qua) và chú thích bằng lời riêng; unit test giữ cho 12 hình khác nhau và chú thích không trùng.
+    - **Không dạy tiền tố bằng mẹo chữ.** Lựa chọn sai thường là cùng gốc khác tiền tố (вошли́ / вы́шли / перешли́) hoặc
+      cùng tiền tố khác thể (зайду́ / захожу́), nên người học phải nhìn hướng đi và ngữ cảnh.
+    - **за-, до-, пере- ở A2 chỉ ở mức từ vựng** (theo PLAN-A2): chỉ dạy những động từ hay dùng nhất khi đi lại trong
+      thành phố (зайти́, дойти́, дое́хать до…, перейти́, пересе́сть). Hệ thống tiền tố đầy đủ (под-, от-, об-, с-, раз-…)
+      và động từ chuyển động có tiền tố với нести́, вести́, везти́ để sang B1.
+    - **Phát âm A2-16 đổi từ «phụ âm cuối tiền tố» sang «[j] ở chỗ nối tiền tố»** (прие́хать, пое́хать, уе́хать): ví
+      dụ trong kế hoạch (подъе́хать) cần tiền tố под-, chưa dạy ở A2-16. ъ sau tiền tố được dạy ở A2-17 với các từ đã
+      học (подъе́зд, отъе́зд, объявле́ние).
+    - **Văn bản TTS phải thuần Kirin.** Chú thích kiểu «(nữ)», «(nam nói)» đặt trong câu tiếng Nga sẽ bị giọng máy đọc
+      thành âm lạ. `ttsIssues` nay báo lỗi khi có chữ Latin hay chữ Việt ngoài phần phiên âm `[ … ]`; chú thích như vậy
+      đặt ở bản dịch hoặc ở trường `form` của ô điền.
