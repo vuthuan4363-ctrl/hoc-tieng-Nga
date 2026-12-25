@@ -1,0 +1,1847 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-24",
+  "level": "a2",
+  "order": 24,
+  "titleRu": "Росси́я и Вьетна́м",
+  "titleVi": "Nga và Việt Nam · ôn tập A2",
+  "minutes": 60,
+  "art": "countries",
+  "topics": ["đất nước", "khí hậu", "ôn tập"],
+  "goals": [
+    "Giới thiệu và so sánh Nga, Việt Nam: vị trí, khí hậu, văn hoá.",
+    "Ôn và dùng đúng 6 cách ở số ít và số nhiều.",
+    "Ôn thể động từ và động từ chuyển động khi kể chuyến đi.",
+    "Nói câu so sánh và câu phức (чем, е́сли, когда́, потому́ что).",
+    "Đọc đúng năm kiểu ngữ điệu ИК-1…ИК-5."
+  ],
+  "vocab": [
+    {
+      "id": "raznyy",
+      "ru": "ра́зный",
+      "ipa": "ˈraznɨj",
+      "vi": ["khác nhau, đủ loại"],
+      "pos": "adj",
+      "note": "Thường ở số nhiều: ра́зные стра́ны, ра́зные лю́ди.",
+      "examples": [
+        {
+          "ru": "У нас ра́зные тради́ции.",
+          "vi": "Chúng ta có những truyền thống khác nhau."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odinakovyy",
+      "ru": "одина́ковый",
+      "ipa": "ɐdʲɪˈnakəvɨj",
+      "vi": ["giống hệt nhau"],
+      "pos": "adj",
+      "examples": [
+        {
+          "ru": "У нас одина́ковые телефо́ны.",
+          "vi": "Chúng tôi có điện thoại giống hệt nhau."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otlichatsya",
+      "ru": "отлича́ться",
+      "ipa": "ɐtlʲɪˈt͡ɕat͡sə",
+      "vi": ["khác (với), khác biệt"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отлича́юсь",
+        "pres2sg": "отлича́ешься",
+        "pres3pl": "отлича́ются",
+        "pastM": "отлича́лся",
+        "pastF": "отлича́лась",
+        "pastPl": "отлича́лись"
+      },
+      "note": "отлича́ться от + cách 2 (khác cái gì) + cách 5 (khác ở điểm nào): отлича́ться кли́матом.",
+      "examples": [
+        {
+          "ru": "Ру́сская ку́хня си́льно отлича́ется от вьетна́мской.",
+          "vi": "Ẩm thực Nga khác hẳn ẩm thực Việt Nam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ogromnyy",
+      "ru": "огро́мный",
+      "ipa": "ɐˈɡromnɨj",
+      "vi": ["khổng lồ, rất lớn"],
+      "pos": "adj",
+      "examples": [
+        {
+          "ru": "Росси́я — огро́мная страна́.",
+          "vi": "Nga là một đất nước rộng lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uzkiy",
+      "ru": "у́зкий",
+      "ipa": "ˈuskʲɪj",
+      "vi": ["hẹp"],
+      "pos": "adj",
+      "note": "з trước к đọc [s]: [ˈuskʲɪj].",
+      "examples": [
+        {
+          "ru": "Вьетна́м — у́зкая и дли́нная страна́.",
+          "vi": "Việt Nam là đất nước hẹp và dài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sever",
+      "ru": "се́вер",
+      "ipa": "ˈsʲevʲɪr",
+      "vi": ["phía bắc, miền bắc"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "се́вера"
+      },
+      "note": "на се́вере, на ю́ге, на восто́ке, на за́паде (на + cách 6).",
+      "examples": [
+        {
+          "ru": "Хано́й нахо́дится на се́вере Вьетна́ма.",
+          "vi": "Hà Nội ở miền bắc Việt Nam."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["се́вер", "се́вера", "се́веру", "се́вер", "се́вером", "се́вере"]
+      }
+    },
+    {
+      "id": "vostok",
+      "ru": "восто́к",
+      "ipa": "vɐˈstok",
+      "vi": ["phía đông"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "восто́ка"
+      },
+      "examples": [
+        {
+          "ru": "Со́лнце встаёт на восто́ке.",
+          "vi": "Mặt trời mọc ở phía đông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["восто́к", "восто́ка", "восто́ку", "восто́к", "восто́ком", "восто́ке"]
+      }
+    },
+    {
+      "id": "zapad",
+      "ru": "за́пад",
+      "ipa": "ˈzapət",
+      "vi": ["phía tây"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "за́пада"
+      },
+      "examples": [
+        {
+          "ru": "Москва́ нахо́дится на за́паде Росси́и.",
+          "vi": "Moskva nằm ở phía tây nước Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["за́пад", "за́пада", "за́паду", "за́пад", "за́падом", "за́паде"]
+      }
+    },
+    {
+      "id": "yuzhnyy",
+      "ru": "ю́жный",
+      "ipa": "ˈjuʐnɨj",
+      "vi": ["thuộc phía nam"],
+      "pos": "adj",
+      "examples": [
+        {
+          "ru": "В ю́жных города́х Вьетна́ма всегда́ тепло́.",
+          "vi": "Ở các thành phố phía nam Việt Nam lúc nào cũng ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "severnyy",
+      "ru": "се́верный",
+      "ipa": "ˈsʲevʲɪrnɨj",
+      "vi": ["thuộc phía bắc"],
+      "pos": "adj",
+      "examples": [
+        {
+          "ru": "Зимо́й на се́верном побере́жье хо́лодно.",
+          "vi": "Mùa đông ở bờ biển phía bắc trời lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chast",
+      "ru": "часть",
+      "ipa": "t͡ɕasʲtʲ",
+      "vi": ["phần, bộ phận"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ча́сти",
+        "nomPl": "ча́сти"
+      },
+      "examples": [
+        {
+          "ru": "В се́верной ча́сти страны́ есть зима́.",
+          "vi": "Ở phần phía bắc đất nước có mùa đông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["часть", "ча́сти", "ча́сти", "часть", "ча́стью", "ча́сти"],
+        "pl": ["ча́сти", "часте́й", "частя́м", "ча́сти", "частя́ми", "частя́х"]
+      }
+    },
+    {
+      "id": "naselenie",
+      "ru": "населе́ние",
+      "ipa": "nəsʲɪˈlʲenʲɪje",
+      "vi": ["dân số, dân cư"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "населе́ния"
+      },
+      "examples": [
+        {
+          "ru": "Населе́ние Вьетна́ма — о́коло ста миллио́нов челове́к.",
+          "vi": "Dân số Việt Nam khoảng một trăm triệu người."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["населе́ние", "населе́ния", "населе́нию", "населе́ние", "населе́нием", "населе́нии"]
+      }
+    },
+    {
+      "id": "million",
+      "ru": "миллио́н",
+      "ipa": "mʲɪlʲɪˈon",
+      "vi": ["triệu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "миллио́на",
+        "nomPl": "миллио́ны"
+      },
+      "note": "Sau миллио́н danh từ ở cách 2 số nhiều: миллио́н люде́й. два миллио́на, пять миллио́нов.",
+      "examples": [
+        {
+          "ru": "В Москве́ живёт бо́льше десяти́ миллио́нов челове́к.",
+          "vi": "Ở Moskva có hơn mười triệu người sống."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["миллио́н", "миллио́на", "миллио́ну", "миллио́н", "миллио́ном", "миллио́не"],
+        "pl": ["миллио́ны", "миллио́нов", "миллио́нам", "миллио́ны", "миллио́нами", "миллио́нах"]
+      }
+    },
+    {
+      "id": "zhara",
+      "ru": "жара́",
+      "ipa": "ʐɐˈra",
+      "vi": ["cái nóng, trời nóng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "жары́"
+      },
+      "examples": [
+        {
+          "ru": "Ле́том в Хано́е си́льная жара́.",
+          "vi": "Mùa hè ở Hà Nội nóng gay gắt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["жара́", "жары́", "жаре́", "жару́", "жаро́й", "жаре́"]
+      }
+    },
+    {
+      "id": "sezon",
+      "ru": "сезо́н",
+      "ipa": "sʲɪˈzon",
+      "vi": ["mùa (thời kỳ)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сезо́на",
+        "nomPl": "сезо́ны"
+      },
+      "note": "сезо́н дожде́й = mùa mưa.",
+      "examples": [
+        {
+          "ru": "Во Вьетна́ме есть сезо́н дожде́й.",
+          "vi": "Ở Việt Nam có mùa mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["сезо́н", "сезо́на", "сезо́ну", "сезо́н", "сезо́ном", "сезо́не"],
+        "pl": ["сезо́ны", "сезо́нов", "сезо́нам", "сезо́ны", "сезо́нами", "сезо́нах"]
+      }
+    },
+    {
+      "id": "tropicheskiy",
+      "ru": "тропи́ческий",
+      "ipa": "trɐˈpʲit͡ɕɪskʲɪj",
+      "vi": ["nhiệt đới"],
+      "pos": "adj",
+      "examples": [
+        {
+          "ru": "На ю́ге Вьетна́ма тропи́ческий кли́мат.",
+          "vi": "Miền nam Việt Nam có khí hậu nhiệt đới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poberezhe",
+      "ru": "побере́жье",
+      "ipa": "pəbʲɪˈrʲeʐjə",
+      "vi": ["bờ biển, vùng ven biển"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "побере́жья"
+      },
+      "examples": [
+        {
+          "ru": "Мы отдыха́ли на побере́жье.",
+          "vi": "Chúng tôi nghỉ ở vùng ven biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["побере́жье", "побере́жья", "побере́жью", "побере́жье", "побере́жьем", "побере́жье"]
+      }
+    },
+    {
+      "id": "kultura",
+      "ru": "культу́ра",
+      "ipa": "kʊlʲˈturə",
+      "vi": ["văn hoá"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "культу́ры"
+      },
+      "examples": [
+        {
+          "ru": "Я интересу́юсь ру́сской культу́рой.",
+          "vi": "Tôi quan tâm đến văn hoá Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["культу́ра", "культу́ры", "культу́ре", "культу́ру", "культу́рой", "культу́ре"]
+      }
+    },
+    {
+      "id": "sibir",
+      "ru": "Сиби́рь",
+      "ipa": "sʲɪˈbʲirʲ",
+      "vi": ["Siberia (Xi-bia)"],
+      "pos": "name",
+      "forms": {
+        "genSg": "Сиби́ри"
+      },
+      "note": "Giống cái: в Сиби́ри (cách 6), в Сиби́рь (cách 4).",
+      "examples": [
+        {
+          "ru": "В Сиби́ри зимо́й о́чень хо́лодно.",
+          "vi": "Ở Siberia mùa đông rất lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otnoshenie",
+      "ru": "отноше́ние",
+      "ipa": "ətnɐˈʂenʲɪje",
+      "vi": ["quan hệ", "thái độ"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "отноше́ния",
+        "nomPl": "отноше́ния"
+      },
+      "note": "Thường ở số nhiều khi nói về quan hệ giữa các nước: отноше́ния ме́жду стра́нами.",
+      "examples": [
+        {
+          "ru": "У на́ших стран до́брые отноше́ния.",
+          "vi": "Hai nước chúng ta có quan hệ tốt đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["отноше́ние", "отноше́ния", "отноше́нию", "отноше́ние", "отноше́нием", "отноше́нии"],
+        "pl": ["отноше́ния", "отноше́ний", "отноше́ниям", "отноше́ния", "отноше́ниями", "отноше́ниях"]
+      }
+    }
+  ],
+  "dialogue": {
+    "title": "Hai đất nước",
+    "situation": "Lan và Katya chuẩn bị cho buổi giao lưu sinh viên quốc tế. Mỗi bạn kể về đất nước mình.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn người Nga",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "katya",
+        "ru": "Лан, а како́й кли́мат во Вьетна́ме? Всегда́ жа́рко?",
+        "vi": "Lan, khí hậu ở Việt Nam thế nào? Lúc nào cũng nóng à?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Нет, не всегда́. На ю́ге всегда́ тепло́, а на се́вере, в Хано́е, есть зима́. Но без сне́га!",
+        "vi": "Không phải lúc nào cũng thế. Ở miền nam lúc nào cũng ấm, còn ở miền bắc, ở Hà Nội, có mùa đông. Nhưng không có tuyết!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "А ле́том?",
+        "vi": "Thế còn mùa hè?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ле́том — жара́ и сезо́н дожде́й. А в Росси́и зима́ гора́здо длинне́е, пра́вда?",
+        "vi": "Mùa hè thì nóng và là mùa mưa. Còn ở Nga mùa đông dài hơn nhiều, đúng không?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Да, осо́бенно в Сиби́ри. Росси́я — огро́мная страна́: когда́ в Москве́ у́тро, на восто́ке уже́ ве́чер.",
+        "vi": "Đúng vậy, nhất là ở Siberia. Nga là đất nước rộng mênh mông: khi ở Moskva là buổi sáng thì ở phía đông đã là buổi tối."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Кака́я огро́мная страна́! А Вьетна́м — у́зкая и дли́нная страна́ на берегу́ мо́ря.",
+        "vi": "Đất nước rộng thật! Còn Việt Nam là một đất nước hẹp và dài bên bờ biển."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Я по́мню, ты говори́ла, что е́здила на Байка́л. Тебе́ понра́вилось?",
+        "vi": "Mình nhớ cậu từng nói cậu đã đi hồ Baikal. Cậu có thích không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "О́чень! Мы ходи́ли по льду и фотографи́ровали го́ры. А ты была́ во Вьетна́ме?",
+        "vi": "Rất thích! Bọn mình đi bộ trên băng và chụp ảnh núi. Còn cậu đã đến Việt Nam chưa?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Ещё нет, но ле́том обяза́тельно полечу́. Что мне посмотре́ть снача́ла?",
+        "vi": "Chưa, nhưng mùa hè mình nhất định sẽ bay sang. Mình nên xem gì trước?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Е́сли бу́дет вре́мя, пое́зжай и на се́вер, и на юг. Они́ о́чень отлича́ются!",
+        "vi": "Nếu có thời gian thì đi cả miền bắc lẫn miền nam. Hai miền khác nhau lắm!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "А что у нас о́бщего?",
+        "vi": "Thế hai nước mình có gì giống nhau?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "И мы, и вы лю́бим пра́здники, госте́й и большо́й стол с едо́й!",
+        "vi": "Cả người Việt lẫn người Nga đều thích lễ hội, thích khách và một bàn đầy đồ ăn!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Ôn tập: 6 cách ở số ít và số nhiều",
+      "id": "a2-24.g.cases-review",
+      "summary": "Mỗi cách trả lời một câu hỏi và đi với những giới từ, động từ riêng. Bảng dưới đây tóm tắt toàn bộ những gì đã học ở A2-01…A2-08, với ví dụ страна́ (giống cái) và го́род (giống đực).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Câu hỏi, cách dùng, đuôi",
+          "head": ["Cách", "Câu hỏi", "Dùng khi", "Số ít", "Số nhiều"],
+          "rows": [
+            ["1", "кто? что?", "chủ ngữ", "страна́, го́род", "стра́ны, города́"],
+            [
+              "2",
+              "кого́? чего́?",
+              "нет, у, из, от, до, без, о́коло; số đếm 5+",
+              "страны́, го́рода",
+              "стран, городо́в"
+            ],
+            [
+              "3",
+              "кому́? чему́?",
+              "дать, звони́ть, нра́виться; к, по",
+              "стране́, го́роду",
+              "стра́нам, города́м"
+            ],
+            [
+              "4",
+              "кого́? что?",
+              "tân ngữ; в, на (đi đâu); че́рез",
+              "страну́, го́род",
+              "стра́ны, города́"
+            ],
+            [
+              "5",
+              "кем? чем?",
+              "с; стать, рабо́тать, интересова́ться",
+              "страно́й, го́родом",
+              "стра́нами, города́ми"
+            ],
+            [
+              "6",
+              "о ком? о чём? где?",
+              "о; в, на (ở đâu)",
+              "о стране́, в го́роде",
+              "о стра́нах, в города́х"
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Một câu, sáu cách",
+          "head": ["Cách", "Ví dụ"],
+          "rows": [
+            ["1", "Вьетна́м — у́зкая страна́."],
+            ["2", "В Росси́и мно́го городо́в. В Хано́е нет сне́га."],
+            ["3", "Я пишу́ подру́ге. Мне нра́вится Росси́я."],
+            ["4", "Мы е́здили на Байка́л. Я люблю́ э́ту страну́."],
+            ["5", "Я интересу́юсь ру́сской культу́рой. Она́ ста́ла ги́дом."],
+            ["6", "Мы говори́ли о на́ших стра́нах. Хано́й на се́вере."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Cách tự kiểm tra",
+          "text": "Khi viết, hỏi: từ này đứng sau giới từ hay động từ nào? Giới từ, động từ đó cần câu hỏi nào (кого́? кому́? кем?…)? Rồi chọn đuôi theo giống và số. Xem thêm Bảng tra A2."
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ đổi giới từ («ở», «đến», «với», «về»…); tiếng Nga đổi cả giới từ lẫn đuôi từ. Đây là điểm khó nhất của A2 với người Việt, nên hãy ôn bảng thường xuyên.",
+        "Nhiều giới từ tiếng Việt không có trong tiếng Nga: «quan tâm ĐẾN» = интересова́ться + cách 5, «gọi điện CHO» = звони́ть + cách 3."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Ôn tập: thể động từ và động từ chuyển động",
+      "id": "a2-24.g.aspect-motion-review",
+      "summary": "НСВ: quá trình, lặp lại, kéo dài, hoặc chỉ nói việc có xảy ra không. СВ: một lần, có kết quả, việc nối tiếp nhau. Động từ chuyển động: идти́, е́хать (một chiều, đang đi); ходи́ть, е́здить (nhiều chiều, đi rồi về, thói quen); thêm tiền tố → по-, при-, у-… (пойти́, прие́хать, уйти́).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chọn thể",
+          "head": ["Tình huống", "Thể", "Ví dụ"],
+          "rows": [
+            ["đang diễn ra, kéo dài", "НСВ", "Я до́лго чита́ла."],
+            ["lặp lại, thói quen", "НСВ", "Ка́ждый день я звоню́ ма́ме."],
+            ["một lần, có kết quả", "СВ", "Я прочита́ла кни́гу."],
+            ["nối tiếp nhau", "СВ", "Я пришла́ домо́й и позвони́ла ма́ме."],
+            ["không cần / không được", "НСВ sau не на́до, нельзя́", "Не на́до звони́ть."],
+            ["sau е́сли, когда́ (tương lai)", "СВ (xong rồi mới…)", "Когда́ прие́дешь, позвони́."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Động từ chuyển động",
+          "head": ["Ý", "Đi bộ", "Bằng xe"],
+          "rows": [
+            ["đang đi, một chiều", "идти́", "е́хать"],
+            ["đi rồi về, thói quen", "ходи́ть", "е́здить"],
+            ["lên đường", "пойти́", "пое́хать"],
+            ["đến nơi", "прийти́ — приходи́ть", "прие́хать — приезжа́ть"],
+            ["rời đi", "уйти́ — уходи́ть", "уе́хать — уезжа́ть"]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Мы е́здили на Байка́л.",
+              "vi": "Chúng tôi đã đi hồ Baikal (rồi về)."
+            },
+            {
+              "ru": "Ле́том я обяза́тельно полечу́ во Вьетна́м.",
+              "vi": "Mùa hè tôi nhất định sẽ bay sang Việt Nam."
+            },
+            {
+              "ru": "Е́сли бу́дет вре́мя, пое́зжай на юг.",
+              "vi": "Nếu có thời gian thì đi vào miền nam."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «đã», «đang», «xong», «rồi» để nói điều tiếng Nga nói bằng thể. «Đọc xong» → прочита́ть (СВ); «đang đọc», «hay đọc» → чита́ть (НСВ).",
+        "«Đi» trong tiếng Việt là một từ; tiếng Nga chọn theo cách đi (bộ / xe), hướng (một chiều / nhiều chiều) và tiền tố (đến, rời, ghé…)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ôn tập ngữ điệu ИК-1…ИК-5",
+    "id": "a2-24.pr.ik-review",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Năm kiểu ngữ điệu đã học. Mỗi kiểu có chỗ đặc biệt ở âm nhấn của từ trung tâm. Hãy đọc to các câu mẫu, chú ý giọng lên hay xuống ở đâu."
+      },
+      {
+        "kind": "table",
+        "caption": "Năm kiểu ngữ điệu",
+        "head": ["Kiểu", "Dùng khi", "Ví dụ"],
+        "rows": [
+          ["ИК-1 ↘", "câu kể", "Вьетна́м — у́зкая страна́."],
+          ["ИК-2 ↘ (nhấn mạnh)", "câu hỏi có từ để hỏi, lời đề nghị", "Что мне посмотре́ть?"],
+          ["ИК-3 ↗", "câu hỏi có / không; vế chưa hết", "Ты была́ во Вьетна́ме?"],
+          ["ИК-4 ↗ (lên ở cuối)", "câu hỏi nối «а…?»", "А ле́том?"],
+          ["ИК-5 ↗↘", "câu cảm thán", "Кака́я огро́мная страна́!"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Ngữ điệu tiếng Nga không đổi nghĩa của từ như thanh điệu tiếng Việt, nhưng đổi loại câu: cùng «Ты была́ во Вьетна́ме» đọc ИК-1 là câu kể, đọc ИК-3 là câu hỏi."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Вьетна́м — у́зкая и дли́нная страна́.",
+        "vi": "Việt Nam là đất nước hẹp và dài."
+      },
+      {
+        "ru": "Что мне посмотре́ть снача́ла?",
+        "vi": "Mình nên xem gì trước?"
+      },
+      {
+        "ru": "Ты была́ во Вьетна́ме?",
+        "vi": "Cậu đã đến Việt Nam chưa?"
+      },
+      {
+        "ru": "А ле́том?",
+        "vi": "Thế còn mùa hè?"
+      },
+      {
+        "ru": "Кака́я огро́мная страна́!",
+        "vi": "Đất nước rộng thật!"
+      }
+    ],
+    "exercises": ["a2-24.p17", "a2-24.p18", "a2-24.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-24.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "се́вер",
+          "right": "phía bắc"
+        },
+        {
+          "left": "юг",
+          "right": "phía nam"
+        },
+        {
+          "left": "восто́к",
+          "right": "phía đông"
+        },
+        {
+          "left": "за́пад",
+          "right": "phía tây"
+        },
+        {
+          "left": "побере́жье",
+          "right": "bờ biển"
+        },
+        {
+          "left": "жара́",
+          "right": "cái nóng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ра́зный",
+          "right": "khác nhau"
+        },
+        {
+          "left": "одина́ковый",
+          "right": "giống hệt"
+        },
+        {
+          "left": "огро́мный",
+          "right": "rất lớn"
+        },
+        {
+          "left": "у́зкий",
+          "right": "hẹp"
+        },
+        {
+          "left": "населе́ние",
+          "right": "dân số"
+        },
+        {
+          "left": "культу́ра",
+          "right": "văn hoá"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 1,
+      "text": "Хано́й нахо́дится на [[0]] Вьетна́ма.",
+      "translation": "Hà Nội ở miền bắc Việt Nam.",
+      "gaps": [
+        {
+          "answers": ["се́вере"],
+          "options": ["се́вере", "се́вер", "се́вера"],
+          "traps": [
+            {
+              "answer": "се́вер",
+              "explain": "Ở đâu → на + cách 6: се́вере."
+            },
+            {
+              "answer": "се́вера",
+              "explain": "на + cách 6: се́вере."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 2,
+      "text": "В Росси́и мно́го больши́х [[0]].",
+      "translation": "Ở Nga có nhiều thành phố lớn.",
+      "gaps": [
+        {
+          "answers": ["городо́в"],
+          "options": ["городо́в", "города́", "города́х"],
+          "traps": [
+            {
+              "answer": "города́",
+              "explain": "Sau мно́го dùng cách 2 số nhiều: городо́в."
+            },
+            {
+              "answer": "города́х",
+              "explain": "Sau мно́го dùng cách 2: городо́в."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 1,
+      "text": "Я интересу́юсь ру́сской [[0]].",
+      "translation": "Tôi quan tâm đến văn hoá Nga.",
+      "gaps": [
+        {
+          "answers": ["культу́рой"],
+          "options": ["культу́рой", "культу́ру", "культу́ре"],
+          "traps": [
+            {
+              "answer": "культу́ру",
+              "explain": "интересова́ться + cách 5: культу́рой."
+            },
+            {
+              "answer": "культу́ре",
+              "explain": "интересова́ться + cách 5."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 2,
+      "text": "Я ча́сто звоню́ [[0]] во Вьетна́м.",
+      "translation": "Tôi hay gọi điện về cho bố mẹ ở Việt Nam.",
+      "gaps": [
+        {
+          "answers": ["роди́телям"],
+          "options": ["роди́телям", "роди́телей", "роди́телями"],
+          "traps": [
+            {
+              "answer": "роди́телей",
+              "explain": "звони́ть + cách 3: роди́телям."
+            },
+            {
+              "answer": "роди́телями",
+              "explain": "звони́ть + cách 3: роди́телям."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 2,
+      "text": "Мы говори́ли о на́ших [[0]].",
+      "translation": "Chúng tôi nói về đất nước của mình.",
+      "gaps": [
+        {
+          "answers": ["стра́нах"],
+          "options": ["стра́нах", "стра́нами", "стра́ны"],
+          "traps": [
+            {
+              "answer": "стра́нами",
+              "explain": "о + cách 6: стра́нах."
+            },
+            {
+              "answer": "стра́ны",
+              "explain": "о + cách 6 số nhiều: стра́нах."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 3,
+      "text": "Во Вьетна́ме живёт о́коло ста миллио́нов [[0]].",
+      "translation": "Việt Nam có khoảng một trăm triệu người.",
+      "gaps": [
+        {
+          "answers": ["челове́к"],
+          "options": ["челове́к", "лю́ди", "люде́й"],
+          "traps": [
+            {
+              "answer": "лю́ди",
+              "explain": "Sau số đếm và миллио́нов dùng челове́к."
+            },
+            {
+              "answer": "люде́й",
+              "explain": "Sau số đếm thường nói челове́к (ста миллио́нов челове́к)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p09",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.aspect-motion-review",
+      "difficulty": 2,
+      "text": "В про́шлом году́ мы [[0]] на Байка́л.",
+      "translation": "Năm ngoái chúng tôi đã đi hồ Baikal (rồi về).",
+      "gaps": [
+        {
+          "answers": ["е́здили"],
+          "options": ["е́здили", "е́хали", "пое́дем"],
+          "traps": [
+            {
+              "answer": "е́хали",
+              "explain": "е́хали = đang trên đường; đi rồi về → е́здили."
+            },
+            {
+              "answer": "пое́дем",
+              "explain": "Năm ngoái → quá khứ: е́здили."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p10",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.aspect-motion-review",
+      "difficulty": 2,
+      "text": "Я [[0]] кни́гу о Росси́и и дала́ её Ка́те.",
+      "translation": "Tôi đọc xong cuốn sách về Nga rồi đưa cho Katya.",
+      "gaps": [
+        {
+          "answers": ["прочита́ла"],
+          "options": ["прочита́ла", "чита́ла", "бу́ду чита́ть"],
+          "traps": [
+            {
+              "answer": "чита́ла",
+              "explain": "Đọc xong rồi mới đưa → СВ прочита́ла."
+            },
+            {
+              "answer": "бу́ду чита́ть",
+              "explain": "Câu ở quá khứ → прочита́ла."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p11",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.aspect-motion-review",
+      "difficulty": 3,
+      "text": "Когда́ ты [[0]] в Хано́й, позвони́ мне.",
+      "translation": "Khi nào đến Hà Nội thì gọi cho mình.",
+      "gaps": [
+        {
+          "answers": ["прие́дешь"],
+          "options": ["прие́дешь", "приезжа́ешь", "прие́хала"],
+          "traps": [
+            {
+              "answer": "приезжа́ешь",
+              "explain": "Việc tương lai một lần, đến rồi mới gọi → СВ прие́дешь."
+            },
+            {
+              "answer": "прие́хала",
+              "explain": "Chưa đến → tương lai прие́дешь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p12",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 1,
+      "text": "Росси́я бо́льше, [[0]] Вьетна́м.",
+      "translation": "Nga lớn hơn Việt Nam.",
+      "gaps": [
+        {
+          "answers": ["чем"],
+          "options": ["чем", "как", "что"],
+          "traps": [
+            {
+              "answer": "как",
+              "explain": "So sánh hơn + чем."
+            },
+            {
+              "answer": "что",
+              "explain": "So sánh hơn + чем."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p13",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 2,
+      "prompt": "«Ở Siberia mùa đông rất lạnh.» Chọn câu đúng.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В Сиби́ри зимо́й о́чень хо́лодно.",
+          "correct": true,
+          "explain": "в + cách 6: Сиби́ри; зимо́й = vào mùa đông."
+        },
+        {
+          "text": "В Сиби́рь зимо́й о́чень хо́лодно.",
+          "correct": false,
+          "explain": "Ở đâu → cách 6: в Сиби́ри."
+        },
+        {
+          "text": "В Сиби́ри зима́ о́чень хо́лодно.",
+          "correct": false,
+          "explain": "«Vào mùa đông» = зимо́й (trạng từ)."
+        },
+        {
+          "text": "На Сиби́ри зимо́й о́чень хо́лодно.",
+          "correct": false,
+          "explain": "Dùng в: в Сиби́ри."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p14",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.aspect-motion-review",
+      "difficulty": 2,
+      "prompt": "Katya hỏi «Ты была́ во Вьетна́ме?». Câu nào trả lời đúng ngữ pháp và đúng nghĩa «chưa, nhưng sẽ đi»?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ещё нет, но ле́том обяза́тельно пое́ду.",
+          "correct": true,
+          "explain": "Tương lai СВ пое́ду: sẽ lên đường."
+        },
+        {
+          "text": "Ещё нет, но ле́том обяза́тельно е́здила.",
+          "correct": false,
+          "explain": "е́здила là quá khứ."
+        },
+        {
+          "text": "Ещё нет, но ле́том обяза́тельно е́ду.",
+          "correct": false,
+          "explain": "Hiện tại е́ду chỉ dùng cho kế hoạch rất gần; mùa hè → пое́ду."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p15",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 2,
+      "source": "Вьетна́м ме́ньше Росси́и.",
+      "task": "Viết lại với чем.",
+      "answers": ["Вьетна́м ме́ньше, чем Росси́я."],
+      "traps": [
+        {
+          "answer": "Вьетна́м ме́ньше, чем Росси́и.",
+          "explain": "Sau чем dùng cùng cách với vế trước (cách 1): Росси́я."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p16",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-24.g.aspect-motion-review",
+      "difficulty": 2,
+      "source": "Я была́ в Москве́.",
+      "task": "Viết lại với е́здить (đã đi rồi về).",
+      "answers": ["Я е́здила в Москву́."],
+      "traps": [
+        {
+          "answer": "Я е́здила в Москве́.",
+          "explain": "е́здить + в + cách 4 (đi đâu): в Москву́."
+        },
+        {
+          "answer": "Я е́хала в Москву́.",
+          "explain": "е́хала = đang trên đường; đi rồi về → е́здила."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Ты была́ во Вьетна́ме?"
+      },
+      "prompt": "Đây là kiểu ngữ điệu nào?",
+      "options": [
+        {
+          "text": "ИК-3: câu hỏi có / không",
+          "correct": true,
+          "explain": "Giọng vọt lên ở -на́- trong Вьетна́ме."
+        },
+        {
+          "text": "ИК-1: câu kể",
+          "correct": false,
+          "explain": "Có giọng lên ở từ được hỏi → câu hỏi ИК-3."
+        },
+        {
+          "text": "ИК-5: cảm thán",
+          "correct": false,
+          "explain": "Không có како́й, как…; đây là câu hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Кака́я огро́мная страна́!"
+      },
+      "prompt": "Đây là kiểu ngữ điệu nào?",
+      "options": [
+        {
+          "text": "ИК-5: cảm thán",
+          "correct": true,
+          "explain": "Có кака́я: giọng lên ở кака́я, giữ cao rồi hạ sau страна́."
+        },
+        {
+          "text": "ИК-2: câu hỏi có từ để hỏi",
+          "correct": false,
+          "explain": "Không phải câu hỏi; đây là cảm thán."
+        },
+        {
+          "text": "ИК-4: câu hỏi «а…?»",
+          "correct": false,
+          "explain": "Không có а…? ở đầu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "се́вер, восто́к, за́пад, побере́жье, населе́ние, миллио́н, культу́ра, Сиби́рь.",
+      "words": [
+        "се́вер",
+        "восто́к",
+        "за́пад",
+        "побере́жье",
+        "населе́ние",
+        "миллио́н",
+        "культу́ра",
+        "Сиби́рь"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Ở miền nam Việt Nam lúc nào cũng ấm.",
+      "answers": ["На ю́ге Вьетна́ма всегда́ тепло́.", "На ю́ге Вьетна́ма всегда́ жа́рко."],
+      "traps": [
+        {
+          "answer": "На юг Вьетна́ма всегда́ тепло́.",
+          "explain": "Ở đâu → на + cách 6: на ю́ге."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Ẩm thực Nga khác ẩm thực Việt Nam.",
+      "answers": [
+        "Ру́сская ку́хня отлича́ется от вьетна́мской.",
+        "Ру́сская ку́хня отлича́ется от вьетна́мской ку́хни."
+      ],
+      "traps": [
+        {
+          "answer": "Ру́сская ку́хня отлича́ется вьетна́мской.",
+          "explain": "отлича́ться от + cách 2."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-24.g.cases-review",
+      "difficulty": 2,
+      "explain": "Đi đâu → на + cách 4: на Байка́л.",
+      "sentence": "Мы е́здили на Байка́ле.",
+      "errorIndex": 3,
+      "corrections": ["Байка́л"],
+      "translation": "Chúng tôi đã đi hồ Baikal.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-24.g.aspect-motion-review",
+      "difficulty": 2,
+      "explain": "Việc nối tiếp, có kết quả → СВ прочита́ла.",
+      "sentence": "Вчера́ я чита́ла кни́гу и пото́м дала́ её Ка́те.",
+      "errorIndex": 2,
+      "corrections": ["прочита́ла"],
+      "translation": "Hôm qua tôi đọc xong cuốn sách rồi đưa cho Katya.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Росси́я — са́мая больша́я страна́ в ми́ре.",
+      "alternatives": [],
+      "translation": "Nga là đất nước lớn nhất thế giới.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-24.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Росси́я — са́мая больша́я страна́ в ми́ре. Вьетна́м — у́зкая и дли́нная страна́. На се́вере Вьетна́ма есть зима́, но без сне́га. В Сиби́ри зимо́й о́чень хо́лодно. Населе́ние Вьетна́ма — о́коло ста миллио́нов челове́к.",
+      "translation": "Nga là đất nước lớn nhất thế giới. Việt Nam là đất nước hẹp và dài. Miền bắc Việt Nam có mùa đông nhưng không có tuyết. Ở Siberia mùa đông rất lạnh. Dân số Việt Nam khoảng một trăm triệu người.",
+      "statements": [
+        {
+          "text": "Ở miền bắc Việt Nam có tuyết vào mùa đông.",
+          "answer": "false",
+          "explain": "есть зима́, но без сне́га."
+        },
+        {
+          "text": "Nga là đất nước lớn nhất thế giới.",
+          "answer": "true",
+          "explain": "са́мая больша́я страна́ в ми́ре."
+        },
+        {
+          "text": "Dân số Việt Nam khoảng một trăm triệu người.",
+          "answer": "true",
+          "explain": "о́коло ста миллио́нов челове́к."
+        },
+        {
+          "text": "Ở Siberia mùa hè rất nóng.",
+          "answer": "ni",
+          "explain": "Bài chỉ nói về mùa đông ở Siberia."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: chuyến đi Việt Nam của Masha",
+    "intro": "Masha kể ở buổi giao lưu về chuyến đi Việt Nam của mình.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т Ма́ша. Два го́да наза́д я е́здила во Вьетна́м. Снача́ла я была́ в Хано́е. Был янва́рь, и в Хано́е бы́ло прохла́дно. Пото́м я пое́хала на юг, и там бы́ло жа́рко, как ле́том в Москве́. Мне о́чень понра́вилась вьетна́мская ку́хня. На́ши стра́ны о́чень ра́зные, но у нас мно́го о́бщего: мы лю́бим семе́йные пра́здники и всегда́ ра́ды гостя́м.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Mình tên là Masha. Hai năm trước mình đã đi Việt Nam. Đầu tiên mình ở Hà Nội. Lúc đó là tháng một, và ở Hà Nội trời se lạnh. Sau đó mình đi vào miền nam, và ở đó nóng như mùa hè ở Moskva. Mình rất thích ẩm thực Việt Nam. Hai nước chúng ta rất khác nhau, nhưng có nhiều điểm chung: chúng ta yêu những ngày lễ gia đình và luôn vui khi có khách.",
+    "exercises": [
+      {
+        "id": "a2-24.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т Ма́ша. Два го́да наза́д я е́здила во Вьетна́м. Снача́ла я была́ в Хано́е. Был янва́рь, и в Хано́е бы́ло прохла́дно. Пото́м я пое́хала на юг, и там бы́ло жа́рко, как ле́том в Москве́. Мне о́чень понра́вилась вьетна́мская ку́хня. На́ши стра́ны о́чень ра́зные, но у нас мно́го о́бщего: мы лю́бим семе́йные пра́здники и всегда́ ра́ды гостя́м.",
+          "voice": "xenia"
+        },
+        "prompt": "Masha đi Việt Nam khi nào?",
+        "options": [
+          {
+            "text": "Hai năm trước",
+            "correct": true,
+            "explain": "Два го́да наза́д."
+          },
+          {
+            "text": "Năm ngoái",
+            "correct": false,
+            "explain": "Nghe lại: два го́да наза́д."
+          },
+          {
+            "text": "Hai năm nữa",
+            "correct": false,
+            "explain": "наза́д = trước, không phải че́рез."
+          },
+          {
+            "text": "Tháng trước",
+            "correct": false,
+            "explain": "Nghe lại: два го́да наза́д."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т Ма́ша. Два го́да наза́д я е́здила во Вьетна́м. Снача́ла я была́ в Хано́е. Был янва́рь, и в Хано́е бы́ло прохла́дно. Пото́м я пое́хала на юг, и там бы́ло жа́рко, как ле́том в Москве́. Мне о́чень понра́вилась вьетна́мская ку́хня. На́ши стра́ны о́чень ра́зные, но у нас мно́го о́бщего: мы лю́бим семе́йные пра́здники и всегда́ ра́ды гостя́м.",
+          "voice": "xenia"
+        },
+        "prompt": "Thời tiết ở Hà Nội lúc đó thế nào?",
+        "options": [
+          {
+            "text": "Se lạnh",
+            "correct": true,
+            "explain": "в Хано́е бы́ло прохла́дно."
+          },
+          {
+            "text": "Nóng",
+            "correct": false,
+            "explain": "Nóng là ở miền nam."
+          },
+          {
+            "text": "Có tuyết",
+            "correct": false,
+            "explain": "Bài không nói có tuyết."
+          },
+          {
+            "text": "Mưa nhiều",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т Ма́ша. Два го́да наза́д я е́здила во Вьетна́м. Снача́ла я была́ в Хано́е. Был янва́рь, и в Хано́е бы́ло прохла́дно. Пото́м я пое́хала на юг, и там бы́ло жа́рко, как ле́том в Москве́. Мне о́чень понра́вилась вьетна́мская ку́хня. На́ши стра́ны о́чень ра́зные, но у нас мно́го о́бщего: мы лю́бим семе́йные пра́здники и всегда́ ра́ды гостя́м.",
+          "voice": "xenia"
+        },
+        "prompt": "Theo Masha, hai nước giống nhau ở điểm nào?",
+        "options": [
+          {
+            "text": "Yêu lễ hội gia đình và luôn vui khi có khách",
+            "correct": true,
+            "explain": "лю́бим семе́йные пра́здники и всегда́ ра́ды гостя́м."
+          },
+          {
+            "text": "Thích cùng một món ăn",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          },
+          {
+            "text": "Có khí hậu giống nhau",
+            "correct": false,
+            "explain": "Bài nói hai nước rất khác nhau."
+          },
+          {
+            "text": "Nói cùng một ngôn ngữ",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: giới thiệu đất nước",
+    "intro": "Nghe mẫu rồi đọc theo, chú ý năm kiểu ngữ điệu.",
+    "lines": [
+      {
+        "ru": "Вьетна́м — у́зкая и дли́нная страна́.",
+        "vi": "Việt Nam là đất nước hẹp và dài."
+      },
+      {
+        "ru": "На ю́ге всегда́ тепло́, а на се́вере есть зима́.",
+        "vi": "Miền nam lúc nào cũng ấm, còn miền bắc có mùa đông."
+      },
+      {
+        "ru": "А ле́том?",
+        "vi": "Thế còn mùa hè?"
+      },
+      {
+        "ru": "Кака́я огро́мная страна́!",
+        "vi": "Đất nước rộng thật!"
+      },
+      {
+        "ru": "Е́сли бу́дет вре́мя, пое́зжай и на се́вер, и на юг.",
+        "vi": "Nếu có thời gian thì đi cả miền bắc lẫn miền nam."
+      }
+    ],
+    "tasks": [
+      "Giới thiệu Việt Nam trong 1–2 phút cho một bạn Nga: vị trí, khí hậu các miền, một thành phố bạn thích, một món ăn.",
+      "So sánh Nga và Việt Nam bằng ít nhất 4 câu so sánh (бо́льше, ме́ньше, длинне́е, тепле́е…, чем…).",
+      "Kể một chuyến đi của bạn (е́здила / лета́ла куда́, когда́, с кем, что понра́вилось), dùng đúng thể động từ."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: so sánh hai đất nước",
+    "exercises": [
+      {
+        "id": "a2-24.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 8–10 câu so sánh Nga và Việt Nam: diện tích, khí hậu, thiên nhiên, món ăn, lễ hội; một điểm giống nhau; bạn muốn đến đâu ở Nga và vì sao.",
+        "sample": "Росси́я и Вьетна́м — о́чень ра́зные стра́ны. Росси́я — са́мая больша́я страна́ в ми́ре, а Вьетна́м — у́зкая и дли́нная страна́ на берегу́ мо́ря. В Росси́и зима́ гора́здо длинне́е и холодне́е, чем во Вьетна́ме. На се́вере Вьетна́ма есть зима́, но там никогда́ нет сне́га. Ру́сская ку́хня отлича́ется от вьетна́мской: ру́сские едя́т мно́го хле́ба, а мы — ри́са. Но у нас мно́го о́бщего: мы лю́бим семе́йные пра́здники. Я уже́ е́здила на Байка́л. Ле́том я хочу́ пое́хать в Петербу́рг, потому́ что там краси́вые бе́лые но́чи.",
+        "sampleTranslation": "Nga và Việt Nam là hai đất nước rất khác nhau. Nga là nước lớn nhất thế giới, còn Việt Nam là đất nước hẹp và dài bên bờ biển. Ở Nga mùa đông dài hơn và lạnh hơn nhiều so với Việt Nam. Miền bắc Việt Nam có mùa đông nhưng không bao giờ có tuyết. Ẩm thực Nga khác ẩm thực Việt Nam: người Nga ăn nhiều bánh mì, còn chúng tôi ăn nhiều cơm. Nhưng chúng ta có nhiều điểm chung: chúng ta yêu những ngày lễ gia đình. Tôi đã đi hồ Baikal. Mùa hè tôi muốn đi Peterburg, vì ở đó có những đêm trắng đẹp.",
+        "criteria": [
+          "Có ít nhất 3 câu so sánh (… чем …, са́мый …).",
+          "Dùng đúng cách sau giới từ: в, на + cách 6 (ở đâu) và cách 4 (đi đâu); от + cách 2.",
+          "Có ít nhất 1 động từ chuyển động đúng (е́здила, пое́хать, полете́ть…).",
+          "Có ít nhất 1 câu phức với потому́ что, е́сли hoặc когда́.",
+          "Ít nhất 8 câu."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Nga là đất nước lớn nhất thế giới.",
+        "answers": ["Росси́я — са́мая больша́я страна́ в ми́ре."],
+        "traps": [
+          {
+            "answer": "Росси́я — са́мый большо́й страна́ в ми́ре.",
+            "explain": "страна́ giống cái: са́мая больша́я."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: Nga và Việt Nam",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Liên Xô và Việt Nam Dân chủ Cộng hoà thiết lập quan hệ ngoại giao ngày 30 tháng 1 năm 1950. Từ đó, rất nhiều người Việt Nam đã sang Liên Xô và sau này là Nga để học đại học, làm việc; ở Việt Nam có nhiều người nói được tiếng Nga, và ở Nga có những sinh viên học tiếng Việt."
+      },
+      {
+        "kind": "p",
+        "text": "Nga trải dài từ châu Âu sang châu Á, nên giữa Moskva và vùng Viễn Đông có chênh lệch nhiều múi giờ. Việt Nam nằm trong vùng nhiệt đới, dài từ bắc xuống nam, nên khí hậu miền bắc và miền nam khác nhau rõ rệt."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Lời khuyên khi kết thúc A2",
+        "text": "Bạn đã học xong A2: đủ 6 cách ở số ít và số nhiều, thể động từ, động từ chuyển động, câu phức. Hãy làm bài thi thử Ба́зовый, ôn lại những bài có điểm thấp, và đọc truyện A2 trong Thư viện."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết A2",
+    "table": {
+      "head": ["Chủ đề", "Đã học ở", "Điểm chính"],
+      "rows": [
+        ["6 cách số ít", "A2-01…A2-05", "câu hỏi + giới từ + đuôi theo giống"],
+        ["6 cách số nhiều", "A2-06…A2-08", "стран, стра́нам, стра́нами, стра́нах"],
+        ["thể động từ", "A2-09…A2-12", "НСВ: quá trình, lặp lại; СВ: một lần, kết quả"],
+        ["chuyển động", "A2-13…A2-17", "идти́ / ходи́ть, е́хать / е́здить, tiền tố по-, при-, у-…"],
+        ["so sánh, câu phức", "A2-18…A2-20", "лу́чше, чем; е́сли, когда́; lời nói gián tiếp"],
+        ["thời gian, tiểu sử, -ся", "A2-21…A2-23", "че́рез, наза́д; в … году́; интересова́ться чем"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-24.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-24.g.cases-review",
+        "difficulty": 1,
+        "text": "Я живу́ в [[0]].",
+        "translation": "Tôi sống ở Siberia.",
+        "gaps": [
+          {
+            "answers": ["Сиби́ри"],
+            "options": ["Сиби́ри", "Сиби́рь", "Сиби́рью"],
+            "traps": [
+              {
+                "answer": "Сиби́рь",
+                "explain": "Ở đâu → в + cách 6: Сиби́ри."
+              },
+              {
+                "answer": "Сиби́рью",
+                "explain": "Cách 5; ở đâu → cách 6."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-24.g.cases-review",
+        "difficulty": 2,
+        "text": "У меня́ мно́го ру́сских [[0]].",
+        "translation": "Tôi có nhiều bạn người Nga.",
+        "gaps": [
+          {
+            "answers": ["друзе́й"],
+            "options": ["друзе́й", "друзья́", "друзья́м"],
+            "traps": [
+              {
+                "answer": "друзья́",
+                "explain": "Sau мно́го → cách 2 số nhiều: друзе́й."
+              },
+              {
+                "answer": "друзья́м",
+                "explain": "Sau мно́го → cách 2: друзе́й."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-24.g.cases-review",
+        "difficulty": 1,
+        "text": "Я рабо́таю [[0]].",
+        "translation": "Tôi làm hướng dẫn viên.",
+        "gaps": [
+          {
+            "answers": ["ги́дом"],
+            "options": ["ги́дом", "гид", "ги́да"],
+            "traps": [
+              {
+                "answer": "гид",
+                "explain": "рабо́тать + cách 5: ги́дом."
+              },
+              {
+                "answer": "ги́да",
+                "explain": "рабо́тать + cách 5: ги́дом."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t04",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-24.g.aspect-motion-review",
+        "difficulty": 2,
+        "text": "Ка́ждое ле́то мы [[0]] на мо́ре.",
+        "translation": "Mùa hè nào chúng tôi cũng đi biển.",
+        "gaps": [
+          {
+            "answers": ["е́здим"],
+            "options": ["е́здим", "е́дем", "пое́дем"],
+            "traps": [
+              {
+                "answer": "е́дем",
+                "explain": "Thói quen, đi rồi về → е́здим."
+              },
+              {
+                "answer": "пое́дем",
+                "explain": "Thói quen → НСВ nhiều chiều: е́здим."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t05",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-24.g.aspect-motion-review",
+        "difficulty": 3,
+        "text": "Когда́ я [[0]] университе́т, я пое́ду домо́й.",
+        "translation": "Khi tốt nghiệp đại học, tôi sẽ về nước.",
+        "gaps": [
+          {
+            "answers": ["око́нчу"],
+            "options": ["око́нчу", "око́нчить", "око́нчила"],
+            "traps": [
+              {
+                "answer": "око́нчить",
+                "explain": "Cần chia theo я, ở tương lai: око́нчу."
+              },
+              {
+                "answer": "око́нчила",
+                "explain": "Chưa xảy ra → tương lai око́нчу."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-24.g.cases-review",
+        "difficulty": 2,
+        "prompt": "Chọn câu đúng.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Мы говори́ли о ра́зных стра́нах.",
+            "correct": true,
+            "explain": "о + cách 6 số nhiều: ра́зных стра́нах."
+          },
+          {
+            "text": "Мы говори́ли о ра́зные стра́ны.",
+            "correct": false,
+            "explain": "о + cách 6."
+          },
+          {
+            "text": "Мы говори́ли о ра́зных стра́нами.",
+            "correct": false,
+            "explain": "о + cách 6: стра́нах."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t07",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "се́вер, восто́к, побере́жье, населе́ние, миллио́н, Сиби́рь.",
+        "words": ["се́вер", "восто́к", "побере́жье", "населе́ние", "миллио́н", "Сиби́рь"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Hai năm trước tôi đã đi Moskva.",
+        "answers": [
+          "Два го́да наза́д я е́здила в Москву́.",
+          "Два го́да наза́д я е́здил в Москву́.",
+          "Два го́да наза́д я была́ в Москве́.",
+          "Два го́да наза́д я был в Москве́."
+        ],
+        "traps": [
+          {
+            "answer": "Че́рез два го́да я е́здила в Москву́.",
+            "explain": "Đã xảy ra → два го́да наза́д."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "a2-24.g.cases-review",
+        "difficulty": 2,
+        "explain": "Sau чем dùng cùng cách với vế trước (cách 1): Вьетна́м.",
+        "sentence": "Росси́я бо́льше, чем Вьетна́ма.",
+        "errorIndex": 3,
+        "corrections": ["Вьетна́м"],
+        "translation": "Nga lớn hơn Việt Nam.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-24.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "се́вер",
+            "right": "phía bắc"
+          },
+          {
+            "left": "жара́",
+            "right": "cái nóng"
+          },
+          {
+            "left": "населе́ние",
+            "right": "dân số"
+          },
+          {
+            "left": "отлича́ться",
+            "right": "khác"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

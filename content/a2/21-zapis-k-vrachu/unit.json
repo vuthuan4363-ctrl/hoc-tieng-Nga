@@ -1,0 +1,1880 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-21",
+  "level": "a2",
+  "order": 21,
+  "titleRu": "Запи́сь к врачу́",
+  "titleVi": "Đặt lịch khám · че́рез, наза́д, на / за + cách 4, с… до…",
+  "minutes": 50,
+  "art": "appointment",
+  "topics": ["sức khoẻ", "lịch hẹn", "thời gian"],
+  "goals": [
+    "Gọi điện đặt lịch, dời lịch khám: Я хочу́ записа́ться к терапе́вту. Мо́жно перенести́ на сре́ду?",
+    "Nói «… nữa» và «cách đây …»: че́рез час, три дня наза́д.",
+    "Phân biệt cách 4, за, на khi nói về thời lượng.",
+    "Nói giờ làm việc: с девяти́ до трёх (số ở cách 2).",
+    "Nghe được số và giờ khi người khác nói nhanh."
+  ],
+  "vocab": [
+    {
+      "id": "zapis",
+      "ru": "запи́сь",
+      "ipa": "ˈzapʲɪsʲ",
+      "vi": ["lịch hẹn (khám, làm tóc…)", "bản ghi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "запи́си",
+        "nomPl": "запи́си"
+      },
+      "note": "запи́сь к врачу́ (к + cách 3: đến ai) на пя́тницу, на де́сять часо́в (на + cách 4: vào lúc nào).",
+      "examples": [
+        {
+          "ru": "У меня́ запи́сь к врачу́ на пя́тницу.",
+          "vi": "Tôi có lịch hẹn khám bác sĩ vào thứ sáu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["запи́сь", "запи́си", "запи́си", "запи́сь", "запи́сью", "запи́си"],
+        "pl": ["запи́си", "запи́сей", "запи́сям", "запи́си", "запи́сями", "запи́сях"]
+      }
+    },
+    {
+      "id": "zapisatsya",
+      "ru": "записа́ться",
+      "ipa": "zəpʲɪˈsat͡sə",
+      "vi": ["đăng ký, đặt lịch hẹn (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "zapisyvatsya",
+      "forms": {
+        "pres1sg": "запишу́сь",
+        "pres2sg": "запи́шешься",
+        "pres3pl": "запи́шутся",
+        "pastM": "записа́лся",
+        "pastF": "записа́лась",
+        "pastPl": "записа́лись"
+      },
+      "note": "Chia như писа́ть: запишу́сь, запи́шешься. Quá khứ giống cái: записа́лась.",
+      "examples": [
+        {
+          "ru": "Я записа́лась к врачу́ на за́втра.",
+          "vi": "Tôi đã đặt lịch khám bác sĩ cho ngày mai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zapisyvatsya",
+      "ru": "запи́сываться",
+      "ipa": "zɐˈpʲisɨvət͡sə",
+      "vi": ["đăng ký, đặt lịch (thường xuyên, đang)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "zapisatsya",
+      "forms": {
+        "pres1sg": "запи́сываюсь",
+        "pres2sg": "запи́сываешься",
+        "pres3pl": "запи́сываются",
+        "pastM": "запи́сывался",
+        "pastF": "запи́сывалась",
+        "pastPl": "запи́сывались"
+      },
+      "examples": [
+        {
+          "ru": "К э́тому врачу́ запи́сываются за неде́лю.",
+          "vi": "Muốn khám bác sĩ này phải đặt trước một tuần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "terapevt",
+      "ru": "терапе́вт",
+      "ipa": "tʲɪrɐˈpʲeft",
+      "vi": ["bác sĩ đa khoa (nội)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "терапе́вта",
+        "nomPl": "терапе́вты"
+      },
+      "note": "Ở phòng khám Nga, thường khám терапе́вт trước, rồi bác sĩ mới gửi sang chuyên khoa.",
+      "viNote": "в trước т đọc [f]: [tʲɪrɐˈpʲeft].",
+      "examples": [
+        {
+          "ru": "Снача́ла на́до записа́ться к терапе́вту.",
+          "vi": "Trước tiên phải đặt lịch khám bác sĩ đa khoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["терапе́вт", "терапе́вта", "терапе́вту", "терапе́вта", "терапе́втом", "терапе́вте"],
+        "pl": ["терапе́вты", "терапе́втов", "терапе́втам", "терапе́втов", "терапе́втами", "терапе́втах"]
+      }
+    },
+    {
+      "id": "stomatolog",
+      "ru": "стомато́лог",
+      "ipa": "stəmɐˈtoɫək",
+      "vi": ["nha sĩ"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "стомато́лога",
+        "nomPl": "стомато́логи"
+      },
+      "viNote": "г cuối từ đọc [k].",
+      "examples": [
+        {
+          "ru": "У меня́ боли́т зуб, мне ну́жно к стомато́логу.",
+          "vi": "Tôi đau răng, tôi cần đi nha sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": [
+          "стомато́лог",
+          "стомато́лога",
+          "стомато́логу",
+          "стомато́лога",
+          "стомато́логом",
+          "стомато́логе"
+        ],
+        "pl": [
+          "стомато́логи",
+          "стомато́логов",
+          "стомато́логам",
+          "стомато́логов",
+          "стомато́логами",
+          "стомато́логах"
+        ]
+      }
+    },
+    {
+      "id": "priyom",
+      "ru": "приём",
+      "ipa": "prʲɪˈjɵm",
+      "vi": ["buổi khám, giờ tiếp (bác sĩ)", "buổi tiếp đón"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "приёма",
+        "nomPl": "приёмы"
+      },
+      "note": "на приём к врачу́ = đi khám bác sĩ (theo lịch).",
+      "examples": [
+        {
+          "ru": "Приём начина́ется в де́вять.",
+          "vi": "Giờ khám bắt đầu lúc chín giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["приём", "приёма", "приёму", "приём", "приёмом", "приёме"],
+        "pl": ["приёмы", "приёмов", "приёмам", "приёмы", "приёмами", "приёмах"]
+      }
+    },
+    {
+      "id": "prinimat",
+      "ru": "принима́ть",
+      "ipa": "prʲɪnʲɪˈmatʲ",
+      "vi": ["khám (bệnh nhân), tiếp (khách)", "nhận; uống (thuốc)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "принима́ю",
+        "pres2sg": "принима́ешь",
+        "pres3pl": "принима́ют",
+        "pastM": "принима́л",
+        "pastF": "принима́ла",
+        "pastPl": "принима́ли"
+      },
+      "note": "Врач принима́ет = bác sĩ có giờ khám. принима́ть лека́рство = uống thuốc.",
+      "examples": [
+        {
+          "ru": "Терапе́вт принима́ет с девяти́ до трёх.",
+          "vi": "Bác sĩ đa khoa khám từ chín giờ đến ba giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "registratura",
+      "ru": "регистрату́ра",
+      "ipa": "rʲɪɡʲɪstrɐˈturə",
+      "vi": ["quầy tiếp nhận (ở phòng khám)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "регистрату́ры"
+      },
+      "examples": [
+        {
+          "ru": "Позвони́те в регистрату́ру.",
+          "vi": "Hãy gọi điện đến quầy tiếp nhận."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": [
+          "регистрату́ра",
+          "регистрату́ры",
+          "регистрату́ре",
+          "регистрату́ру",
+          "регистрату́рой",
+          "регистрату́ре"
+        ]
+      }
+    },
+    {
+      "id": "cherez",
+      "ru": "че́рез",
+      "ipa": "ˈt͡ɕerʲɪs",
+      "vi": ["sau (một khoảng thời gian) nữa", "qua, xuyên qua"],
+      "pos": "prep",
+      "note": "че́рез + cách 4: че́рез час, че́рез неде́лю, че́рез два дня.",
+      "examples": [
+        {
+          "ru": "Врач придёт че́рез полчаса́.",
+          "vi": "Nửa tiếng nữa bác sĩ sẽ đến."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nazad",
+      "ru": "наза́д",
+      "ipa": "nɐˈzat",
+      "vi": ["trước (cách đây)", "về phía sau"],
+      "pos": "adv",
+      "note": "Đứng SAU khoảng thời gian: неде́лю наза́д, год наза́д (cách 4).",
+      "examples": [
+        {
+          "ru": "Я заболе́ла три дня наза́д.",
+          "vi": "Tôi bị ốm từ ba hôm trước."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polchasa",
+      "ru": "полчаса́",
+      "ipa": "pəɫt͡ɕɪˈsa",
+      "vi": ["nửa tiếng"],
+      "pos": "noun",
+      "note": "пол- + часа́ (cách 2): nửa giờ.",
+      "examples": [
+        {
+          "ru": "Я жда́ла врача́ полчаса́.",
+          "vi": "Tôi đã chờ bác sĩ nửa tiếng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zanyat",
+      "ru": "за́нят",
+      "ipa": "ˈzanʲət",
+      "vi": ["bận, đã có người"],
+      "pos": "adj",
+      "note": "Tính từ ngắn: он за́нят, она́ занята́, оно́ за́нято, они́ за́няты. Chú ý trọng âm: занята́.",
+      "examples": [
+        {
+          "ru": "Врач сейча́с за́нят, приходи́те че́рез час.",
+          "vi": "Bác sĩ đang bận, một tiếng nữa hãy quay lại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perenesti",
+      "ru": "перенести́",
+      "ipa": "pʲɪrʲɪnʲɪˈsʲtʲi",
+      "vi": ["dời (lịch), chuyển sang"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "перенесу́",
+        "pres2sg": "перенесёшь",
+        "pres3pl": "перенесу́т",
+        "pastM": "перенёс",
+        "pastF": "перенесла́",
+        "pastPl": "перенесли́"
+      },
+      "note": "перенести́ что на когда́: перенести́ встре́чу на пя́тницу. Quá khứ giống đực: перенёс (không có -л).",
+      "examples": [
+        {
+          "ru": "Мо́жно перенести́ запи́сь на сре́ду?",
+          "vi": "Có thể dời lịch hẹn sang thứ tư không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "srochno",
+      "ru": "сро́чно",
+      "ipa": "ˈsrot͡ɕnə",
+      "vi": ["gấp, khẩn"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Мне сро́чно ну́жно к врачу́.",
+          "vi": "Tôi cần đi khám gấp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polis",
+      "ru": "по́лис",
+      "ipa": "ˈpolʲɪs",
+      "vi": ["thẻ (hợp đồng) bảo hiểm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "по́лиса",
+        "nomPl": "по́лисы"
+      },
+      "examples": [
+        {
+          "ru": "Возьми́те па́спорт и по́лис.",
+          "vi": "Hãy mang theo hộ chiếu và thẻ bảo hiểm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["по́лис", "по́лиса", "по́лису", "по́лис", "по́лисом", "по́лисе"],
+        "pl": ["по́лисы", "по́лисов", "по́лисам", "по́лисы", "по́лисами", "по́лисах"]
+      }
+    },
+    {
+      "id": "prostuda",
+      "ru": "просту́да",
+      "ipa": "prɐˈstudə",
+      "vi": ["cảm lạnh"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "просту́ды"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ просту́да: боли́т го́рло и ка́шель.",
+          "vi": "Tôi bị cảm: đau họng và ho."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["просту́да", "просту́ды", "просту́де", "просту́ду", "просту́дой", "просту́де"]
+      }
+    },
+    {
+      "id": "prostyt",
+      "ru": "просты́ть",
+      "ipa": "prɐˈstɨtʲ",
+      "vi": ["bị cảm lạnh"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "просты́ну",
+        "pres2sg": "просты́нешь",
+        "pres3pl": "просты́нут",
+        "pastM": "просты́л",
+        "pastF": "просты́ла",
+        "pastPl": "просты́ли"
+      },
+      "note": "Thường dùng ở quá khứ: я просты́ла (nữ), я просты́л (nam).",
+      "examples": [
+        {
+          "ru": "Вчера́ я просты́ла.",
+          "vi": "Hôm qua tôi bị cảm lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podkhodit",
+      "ru": "подходи́ть",
+      "ipa": "pətxɐˈdʲitʲ",
+      "vi": ["phù hợp, tiện (với ai)", "đi lại gần"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "подхожу́",
+        "pres2sg": "подхо́дишь",
+        "pres3pl": "подхо́дят",
+        "pastM": "подходи́л",
+        "pastF": "подходи́ла",
+        "pastPl": "подходи́ли"
+      },
+      "note": "Кому́ (cách 3) подхо́дит? = Có tiện cho ai không? Мне подхо́дит. = Tôi thấy được.",
+      "examples": [
+        {
+          "ru": "Вам подхо́дит в три часа́?",
+          "vi": "Ba giờ có tiện cho anh/chị không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zakazat",
+      "ru": "заказа́ть",
+      "ipa": "zəkɐˈzatʲ",
+      "vi": ["đặt (vé, món, hàng)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "закажу́",
+        "pres2sg": "зака́жешь",
+        "pres3pl": "зака́жут",
+        "pastM": "заказа́л",
+        "pastF": "заказа́ла",
+        "pastPl": "заказа́ли"
+      },
+      "note": "з → ж ở thì tương lai: закажу́, зака́жешь.",
+      "examples": [
+        {
+          "ru": "Я заказа́ла биле́т на по́езд за ме́сяц.",
+          "vi": "Tôi đã đặt vé tàu trước một tháng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rovno",
+      "ru": "ро́вно",
+      "ipa": "ˈrovnə",
+      "vi": ["đúng (giờ)", "bằng phẳng"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Приём начина́ется ро́вно в де́вять.",
+          "vi": "Giờ khám bắt đầu đúng chín giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Gọi điện đặt lịch khám",
+    "situation": "Lan bị cảm. Cô gọi đến quầy tiếp nhận của phòng khám để đặt lịch khám bác sĩ đa khoa.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "reg",
+        "name": "Ни́на",
+        "role": "nhân viên quầy tiếp nhận",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "reg",
+        "ru": "Поликли́ника, регистрату́ра. Слу́шаю вас.",
+        "vi": "Phòng khám, quầy tiếp nhận xin nghe."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Здра́вствуйте! Я хочу́ записа́ться к терапе́вту. Я просты́ла.",
+        "vi": "Chào chị! Tôi muốn đặt lịch khám bác sĩ đa khoa. Tôi bị cảm."
+      },
+      {
+        "speaker": "reg",
+        "ru": "Терапе́вт принима́ет с девяти́ до трёх. Есть запи́сь на за́втра на де́сять часо́в.",
+        "vi": "Bác sĩ đa khoa khám từ chín giờ đến ba giờ. Ngày mai có lịch lúc mười giờ."
+      },
+      {
+        "speaker": "lan",
+        "ru": "За́втра в де́сять у меня́ заня́тия. А сего́дня мо́жно?",
+        "vi": "Mai mười giờ tôi có giờ học. Thế hôm nay có được không?"
+      },
+      {
+        "speaker": "reg",
+        "ru": "Сего́дня всё за́нято… Хотя́ нет, мо́жно че́рез два часа́, в два три́дцать. Вам подхо́дит?",
+        "vi": "Hôm nay kín hết rồi… À không, được, hai tiếng nữa, lúc hai giờ ba mươi. Chị thấy có tiện không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, подхо́дит. Спаси́бо!",
+        "vi": "Vâng, được ạ. Cảm ơn chị!"
+      },
+      {
+        "speaker": "reg",
+        "ru": "Когда́ вы заболе́ли?",
+        "vi": "Chị bị ốm từ khi nào?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Три дня наза́д. Снача́ла боле́ло го́рло, а вчера́ начался́ ка́шель.",
+        "vi": "Ba hôm trước. Lúc đầu đau họng, còn hôm qua thì bắt đầu ho."
+      },
+      {
+        "speaker": "reg",
+        "ru": "Поня́тно. Как вас зову́т?",
+        "vi": "Tôi hiểu rồi. Chị tên là gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Лан. Я студе́нтка из Вьетна́ма.",
+        "vi": "Lan. Tôi là sinh viên Việt Nam."
+      },
+      {
+        "speaker": "reg",
+        "ru": "Хорошо́. Возьми́те па́спорт и по́лис и приходи́те на де́сять мину́т ра́ньше.",
+        "vi": "Được rồi. Chị mang hộ chiếu và thẻ bảo hiểm, và đến sớm mười phút nhé."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́. До свида́ния!",
+        "vi": "Vâng. Chào chị!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "че́рез и наза́д: «… nữa» và «… trước»",
+      "id": "a2-21.g.cherez-nazad",
+      "summary": "че́рез + cách 4 = sau một khoảng thời gian nữa (tính từ bây giờ hoặc từ một mốc): че́рез час, че́рез неде́лю. Cách 4 + наза́д = cách đây bao lâu: час наза́д, неде́лю наза́д. наза́д luôn đứng SAU khoảng thời gian. Với số: че́рез два дня, пять мину́т наза́д (theo quy tắc số đếm đã học).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai hướng thời gian",
+          "head": ["Khoảng thời gian", "че́рез… (nữa, sau đó)", "… наза́д (trước, cách đây)"],
+          "rows": [
+            ["час", "че́рез час", "час наза́д"],
+            ["неде́ля", "че́рез неде́лю", "неде́лю наза́д"],
+            ["два дня", "че́рез два дня", "два дня наза́д"],
+            ["пять мину́т", "че́рез пять мину́т", "пять мину́т наза́д"],
+            ["полчаса́", "че́рез полчаса́", "полчаса́ наза́д"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Cách 4 của danh từ giống cái",
+          "text": "неде́ля → неде́лю, мину́та → мину́ту: че́рез мину́ту, мину́ту наза́д. Giống đực và giống trung không đổi: че́рез год, че́рез ме́сяц."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Врач придёт че́рез полчаса́.",
+              "vi": "Nửa tiếng nữa bác sĩ sẽ đến."
+            },
+            {
+              "ru": "Я была́ у стомато́лога ме́сяц наза́д.",
+              "vi": "Tôi đi nha sĩ cách đây một tháng."
+            },
+            {
+              "ru": "Мы прие́хали в Москву́ год наза́д, а че́рез год пое́дем домо́й.",
+              "vi": "Chúng tôi đến Moskva cách đây một năm, và một năm nữa sẽ về nước."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «hai tiếng nữa», «hai tiếng sau» → че́рез два часа́; «hai tiếng trước», «cách đây hai tiếng» → два часа́ наза́д.",
+        "Tiếng Việt đặt «nữa», «trước» ở cuối; tiếng Nga đặt че́рез ở đầu nhưng наза́д ở cuối. Đừng nói «наза́д два часа́»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Bao lâu, đến khi nào: cách 4, на, за, с… до…",
+      "id": "a2-21.g.na-za-s-do",
+      "summary": "Cách 4 không giới từ = kéo dài bao lâu (thường với НСВ): Я жда́ла полчаса́. за + cách 4 = mất bao lâu để làm xong (với СВ): Я сде́лала э́то за час. на + cách 4 = định ở lại / dự định trong bao lâu, hoặc lịch hẹn cho lúc nào: Я прие́хала на неде́лю; запи́сь на пя́тницу, на де́сять часо́в. с + cách 2 до + cách 2 = từ… đến…: с девяти́ до трёх.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bốn cách nói thời lượng",
+          "head": ["Mẫu", "Ý nghĩa", "Ví dụ"],
+          "rows": [
+            ["cách 4", "kéo dài bao lâu", "Я жда́ла час. Мы гуля́ли полчаса́."],
+            ["за + cách 4", "mất bao lâu để xong", "Я написа́ла докла́д за два дня."],
+            [
+              "на + cách 4",
+              "dự định trong bao lâu; hẹn vào lúc",
+              "Я прие́хала на неде́лю. Запи́сь на пя́тницу."
+            ],
+            ["с + cách 2 до + cách 2", "từ… đến…", "Врач принима́ет с девяти́ до трёх."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Số giờ ở cách 2 (sau с, до)",
+          "head": ["Cách 1", "Cách 2"],
+          "rows": [
+            ["час", "ча́са (с ча́са = từ một giờ)"],
+            ["два, три, четы́ре", "двух, трёх, четырёх"],
+            ["пять, шесть, семь, во́семь", "пяти́, шести́, семи́, восьми́"],
+            ["де́вять, де́сять", "девяти́, десяти́"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "на неде́лю và неде́лю khác nhau",
+          "text": "Я прие́хала на неде́лю = tôi đến (dự định ở) một tuần. Я жила́ там неде́лю = tôi đã sống ở đó một tuần (thời gian thật). Đi với động từ đi đến, đặt, cho mượn… thì dùng на."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Терапе́вт принима́ет с девяти́ до трёх.",
+              "vi": "Bác sĩ đa khoa khám từ chín giờ đến ba giờ."
+            },
+            {
+              "ru": "Я записа́лась на сре́ду на де́сять часо́в.",
+              "vi": "Tôi đã đặt lịch vào thứ tư lúc mười giờ."
+            },
+            {
+              "ru": "Я вы́учила э́ти слова́ за полчаса́.",
+              "vi": "Tôi đã học thuộc những từ này trong nửa tiếng."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «trong» cho cả hai nghĩa: «chờ trong một tiếng», «làm xong trong một tiếng». Tiếng Nga tách: жда́ла час (kéo dài) — сде́лала за час (xong trong).",
+        "«Đặt lịch vào thứ sáu» dùng на (запи́сь на пя́тницу), không dùng в như khi nói «vào thứ sáu tôi đi khám» (в пя́тницу)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Số và giờ trong lời nói nhanh",
+    "id": "a2-21.pr.numbers-fast",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi nói nhanh (qua điện thoại, ở quầy), số đếm bị đọc gọn: nguyên âm không nhấn bị giảm, cụm -дц- đọc thành [ц], và số giờ thường nói không có từ час. Hãy nghe trọng âm để nhận ra số."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết — nghe",
+        "head": ["Viết", "Nghe gần như", "Ghi chú"],
+        "rows": [
+          ["два́дцать", "[ˈdvat͡sətʲ]", "-дц- đọc [ц], -а- sau trọng âm bị giảm"],
+          ["пятна́дцать", "[pʲɪtˈnat͡sətʲ]", "-дц- đọc [ц]"],
+          ["с девяти́ до трёх", "[zʲdʲɪvʲɪˈtʲi dɐ ˈtrʲɵx]", "с trước д đọc [з]"],
+          ["в два три́дцать", "[v dva ˈtrʲit͡sətʲ]", "không nói час, мину́т"],
+          ["полчаса́", "[pəɫt͡ɕɪˈsa]", "trọng âm ở cuối"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt đọc rõ từng âm tiết của số («hai mươi lăm»). Tiếng Nga chỉ đọc rõ âm tiết có trọng âm, các âm khác ngắn và mờ. Nếu không nghe kịp, hãy hỏi lại: Повтори́те, пожа́луйста. Во ско́лько?"
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Терапе́вт принима́ет с девяти́ до трёх.",
+        "vi": "Bác sĩ đa khoa khám từ chín giờ đến ba giờ."
+      },
+      {
+        "ru": "Мо́жно че́рез два часа́, в два три́дцать.",
+        "vi": "Được, hai tiếng nữa, lúc hai giờ ba mươi."
+      },
+      {
+        "ru": "Приходи́те в пятна́дцать два́дцать.",
+        "vi": "Hãy đến lúc mười lăm giờ hai mươi."
+      },
+      {
+        "ru": "Я жда́ла полчаса́.",
+        "vi": "Tôi đã chờ nửa tiếng."
+      }
+    ],
+    "exercises": ["a2-21.p17", "a2-21.p18", "a2-21.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-21.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "запи́сь",
+          "right": "lịch hẹn"
+        },
+        {
+          "left": "приём",
+          "right": "buổi khám"
+        },
+        {
+          "left": "регистрату́ра",
+          "right": "quầy tiếp nhận"
+        },
+        {
+          "left": "терапе́вт",
+          "right": "bác sĩ đa khoa"
+        },
+        {
+          "left": "стомато́лог",
+          "right": "nha sĩ"
+        },
+        {
+          "left": "по́лис",
+          "right": "thẻ bảo hiểm"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p02",
+      "type": "match",
+      "instruction": "Nối cụm từ với nghĩa.",
+      "skill": "vocab",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "че́рез час",
+          "right": "một tiếng nữa"
+        },
+        {
+          "left": "час наза́д",
+          "right": "một tiếng trước"
+        },
+        {
+          "left": "за час",
+          "right": "trong một tiếng (xong)"
+        },
+        {
+          "left": "на час",
+          "right": "(dự định) một tiếng"
+        },
+        {
+          "left": "с ча́са до двух",
+          "right": "từ một đến hai giờ"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p03",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.cherez-nazad",
+      "difficulty": 1,
+      "text": "Врач придёт [[0]] полчаса́.",
+      "translation": "Nửa tiếng nữa bác sĩ sẽ đến.",
+      "gaps": [
+        {
+          "answers": ["че́рез"],
+          "options": ["че́рез", "наза́д", "за"],
+          "traps": [
+            {
+              "answer": "наза́д",
+              "explain": "наза́д đứng sau và chỉ quá khứ. Việc sẽ xảy ra → че́рез полчаса́."
+            },
+            {
+              "answer": "за",
+              "explain": "за полчаса́ = xong trong nửa tiếng; ở đây là «nửa tiếng nữa» → че́рез."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p04",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.cherez-nazad",
+      "difficulty": 1,
+      "text": "Я заболе́ла три дня [[0]].",
+      "translation": "Tôi bị ốm từ ba hôm trước.",
+      "gaps": [
+        {
+          "answers": ["наза́д"],
+          "options": ["наза́д", "че́рез", "до"],
+          "traps": [
+            {
+              "answer": "че́рез",
+              "explain": "че́рез chỉ tương lai và đứng trước. Quá khứ → три дня наза́д."
+            },
+            {
+              "answer": "до",
+              "explain": "до + cách 2 = đến (mốc). «Cách đây» → наза́д."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.cherez-nazad",
+      "difficulty": 1,
+      "text": "Мы пое́дем домо́й че́рез [[0]].",
+      "translation": "Một tuần nữa chúng tôi sẽ về nhà.",
+      "gaps": [
+        {
+          "answers": ["неде́лю"],
+          "options": ["неде́лю", "неде́ля", "неде́ли"],
+          "traps": [
+            {
+              "answer": "неде́ля",
+              "explain": "че́рез + cách 4: неде́лю."
+            },
+            {
+              "answer": "неде́ли",
+              "explain": "че́рез + cách 4, không phải cách 2: неде́лю."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 2,
+      "text": "Терапе́вт принима́ет с [[0]] до трёх.",
+      "translation": "Bác sĩ khám từ chín giờ đến ba giờ.",
+      "gaps": [
+        {
+          "answers": ["девяти́"],
+          "options": ["девяти́", "де́вять", "девятью́"],
+          "traps": [
+            {
+              "answer": "де́вять",
+              "explain": "Sau с (từ) dùng cách 2: девяти́."
+            },
+            {
+              "answer": "девятью́",
+              "explain": "девятью́ là cách 5. Sau с = «từ» dùng cách 2: девяти́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 2,
+      "text": "Апте́ка рабо́тает с восьми́ до [[0]].",
+      "translation": "Hiệu thuốc mở cửa từ tám đến mười giờ.",
+      "gaps": [
+        {
+          "answers": ["десяти́"],
+          "options": ["десяти́", "де́сять", "десяти́ часа́"],
+          "traps": [
+            {
+              "answer": "де́сять",
+              "explain": "Sau до dùng cách 2: десяти́."
+            },
+            {
+              "answer": "десяти́ часа́",
+              "explain": "Nói giờ ngắn gọn không cần часа́; nếu có thì là десяти́ часо́в."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 2,
+      "text": "Я написа́ла докла́д [[0]] два дня.",
+      "translation": "Tôi viết xong bài thuyết trình trong hai ngày.",
+      "gaps": [
+        {
+          "answers": ["за"],
+          "options": ["за", "на", "че́рез"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "на два дня = dự định hai ngày. Làm xong trong → за."
+            },
+            {
+              "answer": "че́рез",
+              "explain": "че́рез два дня = hai ngày sau. Mất bao lâu để xong → за."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 2,
+      "text": "Ма́ма прие́хала ко мне [[0]] неде́лю.",
+      "translation": "Mẹ đến chỗ tôi (ở) một tuần.",
+      "gaps": [
+        {
+          "answers": ["на"],
+          "options": ["на", "за", "—"],
+          "traps": [
+            {
+              "answer": "за",
+              "explain": "за неде́лю = xong trong một tuần. Đến và định ở bao lâu → на."
+            },
+            {
+              "answer": "—",
+              "explain": "Không có giới từ = kéo dài thật sự; với прие́хать (dự định) dùng на неде́лю."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p10",
+      "type": "gap",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 2,
+      "text": "Я жда́ла врача́ [[0]].",
+      "translation": "Tôi chờ bác sĩ một tiếng.",
+      "gaps": [
+        {
+          "answers": ["час"],
+          "options": ["час", "на час", "за час"],
+          "traps": [
+            {
+              "answer": "на час",
+              "explain": "на + cách 4 là dự định; chờ kéo dài bao lâu → cách 4 không giới từ: час."
+            },
+            {
+              "answer": "за час",
+              "explain": "за là xong việc trong; chờ (НСВ) kéo dài → час."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p11",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 2,
+      "text": "У меня́ запи́сь к врачу́ [[0]] пя́тницу.",
+      "translation": "Tôi có lịch khám bác sĩ vào thứ sáu.",
+      "gaps": [
+        {
+          "answers": ["на"],
+          "options": ["на", "в", "за"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "в пя́тницу = vào thứ sáu (làm gì). Lịch hẹn cho ngày nào → запи́сь на пя́тницу."
+            },
+            {
+              "answer": "за",
+              "explain": "за пя́тницу không có nghĩa ở đây. Lịch hẹn cho → на."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p12",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 1,
+      "text": "Мо́жно перенести́ запи́сь на [[0]]?",
+      "translation": "Có thể dời lịch hẹn sang thứ tư không?",
+      "gaps": [
+        {
+          "answers": ["сре́ду"],
+          "options": ["сре́ду", "сре́да", "сре́де"],
+          "traps": [
+            {
+              "answer": "сре́да",
+              "explain": "на + cách 4: сре́ду."
+            },
+            {
+              "answer": "сре́де",
+              "explain": "сре́де là cách 6; dời sang (hướng) → на + cách 4: сре́ду."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p13",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.cherez-nazad",
+      "difficulty": 2,
+      "prompt": "«Bác sĩ sẽ đến sau mười lăm phút nữa.» Chọn câu đúng.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Врач придёт че́рез пятна́дцать мину́т.",
+          "correct": true,
+          "explain": "че́рез + khoảng thời gian; пятна́дцать + мину́т (cách 2 số nhiều)."
+        },
+        {
+          "text": "Врач придёт пятна́дцать мину́т наза́д.",
+          "correct": false,
+          "explain": "наза́д chỉ quá khứ."
+        },
+        {
+          "text": "Врач придёт за пятна́дцать мину́т.",
+          "correct": false,
+          "explain": "за = trong vòng (xong), hoặc trước một mốc; ở đây cần че́рез."
+        },
+        {
+          "text": "Врач придёт че́рез пятна́дцать мину́ты.",
+          "correct": false,
+          "explain": "Sau пятна́дцать dùng cách 2 số nhiều: мину́т."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p14",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 2,
+      "prompt": "Chọn câu nói về thời gian KÉO DÀI của việc chờ.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я жда́ла полчаса́.",
+          "correct": true,
+          "explain": "Cách 4 không giới từ + НСВ: kéo dài bao lâu."
+        },
+        {
+          "text": "Я жда́ла за полчаса́.",
+          "correct": false,
+          "explain": "Không dùng за với việc chờ; за là xong việc trong bao lâu."
+        },
+        {
+          "text": "Я жда́ла на полчаса́.",
+          "correct": false,
+          "explain": "на + cách 4 là dự định, không dùng cho việc chờ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p15",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.cherez-nazad",
+      "difficulty": 2,
+      "source": "Сейча́с два часа́. Врач придёт в три.",
+      "task": "Nói lại bằng че́рез.",
+      "answers": ["Врач придёт че́рез час."],
+      "traps": [
+        {
+          "answer": "Врач придёт час наза́д.",
+          "explain": "Việc sắp xảy ra → че́рез час."
+        },
+        {
+          "answer": "Врач придёт за час.",
+          "explain": "за час không có nghĩa «một tiếng nữa» → че́рез час."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p16",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-21.g.cherez-nazad",
+      "difficulty": 2,
+      "source": "Сего́дня пя́тница. Я была́ у врача́ в пя́тницу на про́шлой неде́ле.",
+      "task": "Nói lại bằng наза́д.",
+      "answers": ["Я была́ у врача́ неде́лю наза́д."],
+      "traps": [
+        {
+          "answer": "Я была́ у врача́ че́рез неде́лю.",
+          "explain": "Việc đã qua → неде́лю наза́д."
+        },
+        {
+          "answer": "Я была́ у врача́ наза́д неде́лю.",
+          "explain": "наза́д đứng sau khoảng thời gian."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Мо́жно че́рез два часа́, в два три́дцать."
+      },
+      "prompt": "Giờ hẹn là mấy giờ?",
+      "options": [
+        {
+          "text": "2:30",
+          "correct": true,
+          "explain": "в два три́дцать = lúc hai giờ ba mươi."
+        },
+        {
+          "text": "2:00",
+          "correct": false,
+          "explain": "два часа́ là khoảng thời gian (че́рез два часа́), giờ hẹn là два три́дцать."
+        },
+        {
+          "text": "3:20",
+          "correct": false,
+          "explain": "Nghe kỹ trọng âm: два — три́дцать."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Приходи́те в пятна́дцать два́дцать."
+      },
+      "prompt": "Bạn nghe được giờ nào?",
+      "options": [
+        {
+          "text": "15:20",
+          "correct": true,
+          "explain": "пятна́дцать два́дцать: -дц- đọc [ц] trong cả hai số."
+        },
+        {
+          "text": "5:20",
+          "correct": false,
+          "explain": "пятна́дцать (15), không phải пять."
+        },
+        {
+          "text": "15:02",
+          "correct": false,
+          "explain": "два́дцать (20), không phải два."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "запи́сь — записа́ться, приём, регистрату́ра, терапе́вт, полчаса́, девяти́ (cách 2 nhấn đuôi), занята́.",
+      "words": [
+        "запи́сь",
+        "записа́ться",
+        "приём",
+        "регистрату́ра",
+        "терапе́вт",
+        "полчаса́",
+        "девяти́",
+        "занята́"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi muốn đặt lịch khám bác sĩ đa khoa.",
+      "answers": ["Я хочу́ записа́ться к терапе́вту.", "Я хочу́ записа́ться на приём к терапе́вту."],
+      "traps": [
+        {
+          "answer": "Я хочу́ записа́ться у терапе́вта.",
+          "explain": "Đặt lịch đến ai → к + cách 3: к терапе́вту."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Hiệu thuốc mở cửa từ tám giờ đến tám giờ.",
+      "answers": [
+        "Апте́ка рабо́тает с восьми́ до восьми́.",
+        "Апте́ка рабо́тает с восьми́ часо́в до восьми́ часо́в."
+      ],
+      "traps": [
+        {
+          "answer": "Апте́ка рабо́тает с во́семь до во́семь.",
+          "explain": "Sau с và до dùng cách 2: восьми́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-21.g.cherez-nazad",
+      "difficulty": 2,
+      "explain": "наза́д đứng sau khoảng thời gian: ме́сяц наза́д.",
+      "sentence": "Я была́ у стомато́лога наза́д ме́сяц.",
+      "errorIndex": 4,
+      "corrections": ["ме́сяц наза́д"],
+      "translation": "Tôi đi nha sĩ cách đây một tháng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-21.g.na-za-s-do",
+      "difficulty": 2,
+      "explain": "Lịch hẹn cho ngày nào → на пя́тницу.",
+      "sentence": "Я записа́лась к врачу́ в пя́тницу на де́сять часо́в.",
+      "errorIndex": 4,
+      "corrections": ["на"],
+      "translation": "Tôi đã đặt lịch khám vào thứ sáu lúc mười giờ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Врач принима́ет с девяти́ до трёх.",
+      "alternatives": [],
+      "translation": "Bác sĩ khám từ chín giờ đến ba giờ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-21.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Лан просты́ла три дня наза́д. Она́ позвони́ла в регистрату́ру. На за́втра была́ запи́сь на де́сять часо́в, но у Лан заня́тия. Поэ́тому она́ записа́лась на сего́дня, на два три́дцать.",
+      "translation": "Lan bị cảm từ ba hôm trước. Cô gọi đến quầy tiếp nhận. Ngày mai có lịch lúc mười giờ, nhưng Lan có giờ học. Vì vậy cô đặt lịch hôm nay, lúc hai giờ ba mươi.",
+      "statements": [
+        {
+          "text": "Lan bị cảm từ ba hôm trước.",
+          "answer": "true",
+          "explain": "Лан просты́ла три дня наза́д."
+        },
+        {
+          "text": "Lan sẽ đi khám vào ngày mai lúc mười giờ.",
+          "answer": "false",
+          "explain": "Cô được đặt lịch hôm nay lúc 2:30."
+        },
+        {
+          "text": "Bác sĩ là phụ nữ.",
+          "answer": "ni",
+          "explain": "Bài không nói bác sĩ là nam hay nữ."
+        },
+        {
+          "text": "Ngày mai Lan có giờ học.",
+          "answer": "true",
+          "explain": "у Лан заня́тия."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: lời nhắn tự động của phòng khám",
+    "intro": "Bạn gọi đến phòng khám và nghe lời nhắn ghi âm sẵn.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте! Вы позвони́ли в поликли́нику. Регистрату́ра рабо́тает с восьми́ до восьми́, в суббо́ту с девяти́ до трёх. Терапе́вт принима́ет ка́ждый день с девяти́ до девятна́дцати. Стомато́лог принима́ет по понеде́льникам и четверга́м. Запи́сь к врачу́ — по телефо́ну и́ли в регистрату́ре. Е́сли вам сро́чно ну́жно к врачу́, приходи́те без запи́си.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Xin chào! Bạn đã gọi đến phòng khám. Quầy tiếp nhận làm việc từ tám giờ sáng đến tám giờ tối, thứ bảy từ chín giờ đến ba giờ. Bác sĩ đa khoa khám hằng ngày từ chín giờ đến mười chín giờ. Nha sĩ khám vào các ngày thứ hai và thứ năm. Đặt lịch khám qua điện thoại hoặc tại quầy tiếp nhận. Nếu bạn cần bác sĩ gấp, hãy đến mà không cần đặt lịch.",
+    "exercises": [
+      {
+        "id": "a2-21.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте! Вы позвони́ли в поликли́нику. Регистрату́ра рабо́тает с восьми́ до восьми́, в суббо́ту с девяти́ до трёх. Терапе́вт принима́ет ка́ждый день с девяти́ до девятна́дцати. Стомато́лог принима́ет по понеде́льникам и четверга́м. Запи́сь к врачу́ — по телефо́ну и́ли в регистрату́ре. Е́сли вам сро́чно ну́жно к врачу́, приходи́те без запи́си.",
+          "voice": "xenia"
+        },
+        "prompt": "Thứ bảy quầy tiếp nhận làm việc giờ nào?",
+        "options": [
+          {
+            "text": "Từ 9 đến 15 giờ",
+            "correct": true,
+            "explain": "в суббо́ту с девяти́ до трёх."
+          },
+          {
+            "text": "Từ 8 đến 20 giờ",
+            "correct": false,
+            "explain": "Đó là ngày thường."
+          },
+          {
+            "text": "Từ 9 đến 19 giờ",
+            "correct": false,
+            "explain": "Đó là giờ khám của bác sĩ đa khoa."
+          },
+          {
+            "text": "Nghỉ",
+            "correct": false,
+            "explain": "Thứ bảy vẫn làm việc."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Вы позвони́ли в поликли́нику. Регистрату́ра рабо́тает с восьми́ до восьми́, в суббо́ту с девяти́ до трёх. Терапе́вт принима́ет ка́ждый день с девяти́ до девятна́дцати. Стомато́лог принима́ет по понеде́льникам и четверга́м. Запи́сь к врачу́ — по телефо́ну и́ли в регистрату́ре. Е́сли вам сро́чно ну́жно к врачу́, приходи́те без запи́си.",
+          "voice": "xenia"
+        },
+        "prompt": "Nha sĩ khám vào những ngày nào?",
+        "options": [
+          {
+            "text": "Thứ hai và thứ năm",
+            "correct": true,
+            "explain": "по понеде́льникам и четверга́м."
+          },
+          {
+            "text": "Hằng ngày",
+            "correct": false,
+            "explain": "Hằng ngày là bác sĩ đa khoa."
+          },
+          {
+            "text": "Thứ bảy",
+            "correct": false,
+            "explain": "Thứ bảy chỉ nói giờ của quầy tiếp nhận."
+          },
+          {
+            "text": "Thứ ba và thứ sáu",
+            "correct": false,
+            "explain": "Nghe lại: понеде́льникам и четверга́м."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Вы позвони́ли в поликли́нику. Регистрату́ра рабо́тает с восьми́ до восьми́, в суббо́ту с девяти́ до трёх. Терапе́вт принима́ет ка́ждый день с девяти́ до девятна́дцати. Стомато́лог принима́ет по понеде́льникам и четверга́м. Запи́сь к врачу́ — по телефо́ну и́ли в регистрату́ре. Е́сли вам сро́чно ну́жно к врачу́, приходи́те без запи́си.",
+          "voice": "xenia"
+        },
+        "prompt": "Nếu cần bác sĩ gấp thì làm gì?",
+        "options": [
+          {
+            "text": "Đến mà không cần đặt lịch",
+            "correct": true,
+            "explain": "приходи́те без запи́си."
+          },
+          {
+            "text": "Gọi lại sau",
+            "correct": false,
+            "explain": "Lời nhắn không nói vậy."
+          },
+          {
+            "text": "Đặt lịch trước một tuần",
+            "correct": false,
+            "explain": "Lời nhắn không nói vậy."
+          },
+          {
+            "text": "Đến vào thứ bảy",
+            "correct": false,
+            "explain": "Lời nhắn không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: đặt và dời lịch hẹn",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý trọng âm trong số giờ: девяти́, трёх, два три́дцать.",
+    "lines": [
+      {
+        "ru": "Здра́вствуйте! Я хочу́ записа́ться к терапе́вту.",
+        "vi": "Xin chào! Tôi muốn đặt lịch khám bác sĩ đa khoa."
+      },
+      {
+        "ru": "А сего́дня мо́жно?",
+        "vi": "Thế hôm nay có được không?"
+      },
+      {
+        "ru": "Да, подхо́дит. Спаси́бо!",
+        "vi": "Vâng, được ạ. Cảm ơn!"
+      },
+      {
+        "ru": "Мо́жно перенести́ запи́сь на сре́ду?",
+        "vi": "Có thể dời lịch hẹn sang thứ tư không?"
+      },
+      {
+        "ru": "Я заболе́ла три дня наза́д.",
+        "vi": "Tôi bị ốm từ ba hôm trước."
+      }
+    ],
+    "tasks": [
+      "Đóng vai: gọi đến quầy tiếp nhận, đặt lịch khám nha sĩ. Hỏi bác sĩ khám từ mấy giờ đến mấy giờ (с… до…).",
+      "Đóng vai: bạn không đến được buổi hẹn; gọi điện xin dời lịch (перенести́ на…) và giải thích lý do (потому́ что…).",
+      "Kể: bạn bị ốm từ bao giờ (… наза́д), đi khám khi nào, bao lâu nữa thì khỏi (че́рез…)."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tin nhắn xin dời lịch",
+    "exercises": [
+      {
+        "id": "a2-21.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bạn có lịch hẹn với cô giáo hướng dẫn vào thứ năm lúc 11 giờ nhưng bị ốm. Viết tin nhắn 5–7 câu: xin lỗi, nói bạn bị ốm từ khi nào, xin dời lịch sang ngày khác, hỏi cô có tiện không.",
+        "sample": "Здра́вствуйте, А́нна Петро́вна! Извини́те, пожа́луйста, но в четве́рг я не смогу́ прийти́. Я заболе́ла два дня наза́д, у меня́ просту́да. За́втра у меня́ запи́сь к врачу́ на де́вять часо́в. Мо́жно перенести́ на́шу встре́чу на сле́дующий понеде́льник, на оди́ннадцать часо́в? Е́сли вам не подхо́дит, я могу́ прийти́ во вто́рник с ча́са до трёх. Спаси́бо!",
+        "sampleTranslation": "Chào cô Anna Petrovna! Em xin lỗi, nhưng thứ năm em không đến được. Em bị ốm từ hai hôm trước, em bị cảm. Mai em có lịch khám bác sĩ lúc chín giờ. Có thể dời buổi gặp của chúng ta sang thứ hai tuần sau, lúc mười một giờ được không ạ? Nếu cô thấy không tiện, em có thể đến vào thứ ba từ một giờ đến ba giờ. Em cảm ơn cô!",
+        "criteria": [
+          "Có lời chào và lời xin lỗi lịch sự với вы.",
+          "Có một câu với наза́д (ốm từ khi nào).",
+          "Có перенести́ … на + cách 4 (dời sang khi nào).",
+          "Có с… до… với số giờ ở cách 2, hoặc hỏi Вам подхо́дит?",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 40,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Một tuần nữa tôi sẽ về nhà.",
+        "answers": ["Че́рез неде́лю я пое́ду домо́й.", "Я пое́ду домо́й че́рез неде́лю."],
+        "traps": [
+          {
+            "answer": "Неде́лю наза́д я пое́ду домо́й.",
+            "explain": "Việc sắp tới → че́рез неде́лю."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi khám bệnh ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, người ta thường khám ở поликли́ника gần nhà hoặc gần trường. Muốn khám phải đặt lịch: gọi điện đến регистрату́ра, đến tận quầy, hoặc đặt qua trang web, ứng dụng của phòng khám. Lần đầu thường khám терапе́вт; nếu cần, bác sĩ mới gửi sang chuyên khoa."
+      },
+      {
+        "kind": "p",
+        "text": "Khi đi khám, mang theo hộ chiếu và по́лис (thẻ bảo hiểm y tế). Sinh viên nước ngoài cần hỏi trường hoặc ký túc xá xem mình được khám ở phòng khám nào theo bảo hiểm của mình."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam gọi cấp cứu là 115; ở Nga số chung cho mọi trường hợp khẩn cấp là 112, còn gọi xe cấp cứu là 103. Nên lưu hai số này trong điện thoại."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["че́рез + cách 4", "… nữa", "че́рез час, че́рез неде́лю"],
+        ["cách 4 + наза́д", "cách đây …", "три дня наза́д"],
+        ["cách 4", "kéo dài bao lâu", "Я жда́ла час."],
+        ["за + cách 4", "xong trong bao lâu", "написа́ла за два дня"],
+        ["на + cách 4", "dự định; hẹn vào", "прие́хала на неде́лю; запи́сь на пя́тницу"],
+        ["с + cách 2 до + cách 2", "từ… đến…", "с девяти́ до трёх"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-21.t01",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-21.g.cherez-nazad",
+        "difficulty": 1,
+        "text": "Врач придёт [[0]] де́сять мину́т.",
+        "translation": "Mười phút nữa bác sĩ sẽ đến.",
+        "gaps": [
+          {
+            "answers": ["че́рез"],
+            "options": ["че́рез", "наза́д", "на"],
+            "traps": [
+              {
+                "answer": "наза́д",
+                "explain": "Tương lai → че́рез; наза́д đứng sau và chỉ quá khứ."
+              },
+              {
+                "answer": "на",
+                "explain": "на де́сять мину́т = dự định mười phút. «Mười phút nữa» → че́рез."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t02",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-21.g.cherez-nazad",
+        "difficulty": 1,
+        "text": "Я прие́хала в Москву́ год [[0]].",
+        "translation": "Tôi đến Moskva cách đây một năm.",
+        "gaps": [
+          {
+            "answers": ["наза́д"],
+            "options": ["наза́д", "че́рез", "за"],
+            "traps": [
+              {
+                "answer": "че́рез",
+                "explain": "Đã xảy ra → год наза́д."
+              },
+              {
+                "answer": "за",
+                "explain": "за год = trong vòng một năm (xong)."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-21.g.na-za-s-do",
+        "difficulty": 2,
+        "text": "Поликли́ника рабо́тает с восьми́ до [[0]].",
+        "translation": "Phòng khám làm việc từ tám đến tám giờ tối.",
+        "gaps": [
+          {
+            "answers": ["восьми́"],
+            "options": ["восьми́", "во́семь", "восьмью́"],
+            "traps": [
+              {
+                "answer": "во́семь",
+                "explain": "Sau до dùng cách 2: восьми́."
+              },
+              {
+                "answer": "восьмью́",
+                "explain": "Cách 5; sau до dùng cách 2: восьми́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-21.g.na-za-s-do",
+        "difficulty": 2,
+        "text": "Я вы́учила но́вые слова́ [[0]] час.",
+        "translation": "Tôi học thuộc các từ mới trong một tiếng.",
+        "gaps": [
+          {
+            "answers": ["за"],
+            "options": ["за", "на", "че́рез"],
+            "traps": [
+              {
+                "answer": "на",
+                "explain": "Xong việc trong bao lâu → за час."
+              },
+              {
+                "answer": "че́рез",
+                "explain": "че́рез час = một tiếng sau."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-21.g.na-za-s-do",
+        "difficulty": 1,
+        "text": "Мо́жно перенести́ встре́чу на [[0]]?",
+        "translation": "Có thể dời buổi gặp sang thứ sáu không?",
+        "gaps": [
+          {
+            "answers": ["пя́тницу"],
+            "options": ["пя́тницу", "пя́тница", "пя́тнице"],
+            "traps": [
+              {
+                "answer": "пя́тница",
+                "explain": "на + cách 4: пя́тницу."
+              },
+              {
+                "answer": "пя́тнице",
+                "explain": "на + cách 4: пя́тницу."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-21.g.na-za-s-do",
+        "difficulty": 2,
+        "prompt": "«Tôi chờ bác sĩ nửa tiếng.» Chọn câu đúng.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Я жда́ла врача́ полчаса́.",
+            "correct": true,
+            "explain": "Kéo dài → cách 4 không giới từ."
+          },
+          {
+            "text": "Я жда́ла врача́ на полчаса́.",
+            "correct": false,
+            "explain": "на là dự định; chờ kéo dài → полчаса́."
+          },
+          {
+            "text": "Я жда́ла врача́ че́рез полчаса́.",
+            "correct": false,
+            "explain": "че́рез = nửa tiếng nữa, không phải thời lượng chờ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t07",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "запи́сь, записа́лась, приём, терапе́вт, девяти́, полчаса́.",
+        "words": ["запи́сь", "записа́лась", "приём", "терапе́вт", "девяти́", "полчаса́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Hai ngày nữa tôi sẽ khám nha sĩ.",
+        "answers": [
+          "Че́рез два дня я пойду́ к стомато́логу.",
+          "Я пойду́ к стомато́логу че́рез два дня.",
+          "Че́рез два дня у меня́ запи́сь к стомато́логу."
+        ],
+        "traps": [
+          {
+            "answer": "Два дня наза́д я пойду́ к стомато́логу.",
+            "explain": "Tương lai → че́рез два дня."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "a2-21.g.na-za-s-do",
+        "difficulty": 2,
+        "explain": "Sau с (từ) dùng cách 2: девяти́.",
+        "sentence": "Врач принима́ет с де́вять до трёх.",
+        "errorIndex": 3,
+        "corrections": ["девяти́"],
+        "translation": "Bác sĩ khám từ chín đến ba giờ.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-21.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "запи́сь",
+            "right": "lịch hẹn"
+          },
+          {
+            "left": "по́лис",
+            "right": "thẻ bảo hiểm"
+          },
+          {
+            "left": "сро́чно",
+            "right": "gấp"
+          },
+          {
+            "left": "перенести́",
+            "right": "dời lịch"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
