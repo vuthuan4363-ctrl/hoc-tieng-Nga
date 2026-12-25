@@ -42,3 +42,24 @@ test('không còn nhãn «chờ duyệt» ở đầu Unit, bài tập, thẻ tra
   // Số đơn vị đã kiểm chứng tự động lấy từ catalog (sinh lúc build).
   await expect(page.getByText(/Hiện có \d+ \/ \d+ đơn vị nội dung \(\d+%\) đạt đủ/)).toBeVisible();
 });
+
+test('tiêu đề tab không giữ tên bài cũ khi chuyển sang Unit khác', async ({ page }) => {
+  await gotoApp(page, '/unit/a0-01/goals');
+  await expect(page).toHaveTitle(/Chữ quen và chữ lạ/);
+  const oldTitle = (await page.title()).split(' · ')[1]!;
+  // Ghi lại mọi giá trị tiêu đề từ lúc bấm chuyển trang.
+  await page.evaluate(() => {
+    const w = window as unknown as { titles: string[] };
+    w.titles = [];
+    new MutationObserver(() => w.titles.push(document.title)).observe(
+      document.querySelector('title')!,
+      { childList: true, characterData: true, subtree: true },
+    );
+  });
+  await page.evaluate(() => (location.hash = '#/unit/a0-02/vocab'));
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Nguyên âm cứng và mềm');
+  await expect(page).toHaveTitle(/Từ mới · Nguyên âm cứng và mềm/);
+  const titles = await page.evaluate(() => (window as unknown as { titles: string[] }).titles);
+  expect(titles.length).toBeGreaterThan(0);
+  for (const t of titles) expect(t).not.toContain(oldTitle);
+});

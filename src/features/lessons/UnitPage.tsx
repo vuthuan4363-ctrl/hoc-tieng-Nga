@@ -463,7 +463,9 @@ export default function UnitPage({ route }: PageProps) {
     };
   }, [unitId, v]);
 
-  const titleVi = st.status === 'ok' ? st.data.unit.titleVi : null;
+  // useAsync giữ dữ liệu cũ trong lúc tải lại; khi đổi sang Unit khác, dữ liệu đó thuộc Unit trước, không dùng.
+  const fresh = st.status === 'ok' && st.data.unit.id === unitId;
+  const titleVi = fresh ? st.data.unit.titleVi : null;
   useEffect(() => {
     if (titleVi) document.title = `${PART_LABELS[part]} · ${titleVi} · Học tiếng Nga`;
   }, [titleVi, part]);
@@ -477,9 +479,9 @@ export default function UnitPage({ route }: PageProps) {
     ol.scrollLeft = li.offsetLeft - (ol.clientWidth - li.offsetWidth) / 2 - ol.offsetLeft;
   }, [titleVi, part]);
 
-  if (st.status === 'loading') return <Loading />;
   if (st.status === 'error')
     return <ErrorState onRetry={st.reload} message="Không tải được bài học này." />;
+  if (st.status === 'loading' || !fresh) return <Loading />;
   const { unit, status, progress } = st.data;
   const locked = status === 'locked';
   const idx = UNIT_PARTS.indexOf(part);
