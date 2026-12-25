@@ -462,6 +462,29 @@ export default function SettingsPage(_: PageProps) {
             checked={s.translit}
             onChange={(translit) => set({ translit })}
           />
+          <Radio
+            legend="Bàn phím chữ Nga trên màn hình"
+            name="ru-keyboard"
+            value={s.ruKeyboard}
+            options={[
+              ['auto', 'Tự động'],
+              ['always', 'Luôn hiện khi gõ'],
+              ['button', 'Chỉ khi bấm nút'],
+            ]}
+            onChange={(ruKeyboard) => set({ ruKeyboard })}
+          />
+          <p class={p.sub} id="ru-kb-status">
+            {s.ruLayoutDetected
+              ? 'Đã nhận ra máy bạn có bàn phím tiếng Nga, nên ở chế độ «Tự động» bàn phím trên màn hình chỉ mở khi bấm nút.'
+              : '«Tự động»: bàn phím trên màn hình mở khi bạn bấm vào ô gõ tiếng Nga, và tự ẩn khi app thấy bạn gõ chữ Kirin bằng bàn phím của máy.'}
+          </p>
+          {s.ruLayoutDetected && (
+            <div>
+              <Button small onClick={() => set({ ruLayoutDetected: false })}>
+                Đặt lại: máy chưa có bàn phím Nga
+              </Button>
+            </div>
+          )}
           <Toggle
             label="Hiện bản dịch hội thoại ngay từ đầu"
             checked={s.showTranslation}

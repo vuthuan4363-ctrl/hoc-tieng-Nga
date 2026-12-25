@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #24 đã gộp (A2 đủ 24 Unit, UX2-1 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #25 đã gộp (A2 đủ 24 Unit, UX2-1 và UX2-2 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
@@ -11,17 +11,21 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
 1. [x] **UX2-1 Sửa lỗi nhỏ** (PR #24, đã gộp): hình minh hoạ không còn bị cắt (vùng chính theo từng hình, trang
        ẩn `#/admin/art`, e2e cả 60 hình ở 4 khung); tiêu đề tab không giữ tên bài cũ; nhãn bài nối cặp theo loại cặp
        (trường `kind`); xem trước Unit đang khoá. Vẽ lại hình A2-24 không có cờ (DECISIONS mục 49).
-2. [x] **UX2-2 Bài tập sống động hơn** (PR mở, chờ duyệt): âm và rung phản hồi (tắt được), chạm chữ Nga để nghe
+2. [x] **UX2-2 Bài tập sống động hơn** (PR #25, đã gộp): âm và rung phản hồi (tắt được), chạm chữ Nga để nghe
        (file có sẵn, không có thì giọng cài trên máy), phím tắt 1–9 / Enter / Space cho mọi dạng bài, cài đặt «Chuyển
        động và hiệu ứng», câu mới trượt nhẹ vào (DECISIONS mục 50). Câu hỏi: có sinh audio cho lựa chọn bài tập không
-       (QUESTIONS mục 16).
-3. [ ] **UX2-3 Bàn phím Kirin** cho mọi ô gõ tiếng Nga, gõ phiên âm Latin, tự ẩn khi máy có bàn phím Nga.
+       (QUESTIONS mục 16: **có**, làm PR «audio cho lựa chọn» ngay sau UX2-3, bỏ giọng có sẵn của máy).
+3. [x] **UX2-3 Bàn phím Kirin** (PR mở, chờ duyệt): bàn phím ЙЦУКЕН trên màn hình cho mọi ô gõ tiếng Nga (cả ô tìm
+       từ điển), cài đặt tự động / luôn hiện / chỉ khi bấm nút, tự ẩn khi máy đã có bàn phím Nga, bảng quy tắc gõ
+       phiên âm Latin (DECISIONS mục 51).
+   - [ ] **Tiếp theo: PR «audio cho lựa chọn bài tập»** (QUESTIONS mục 16): sinh audio giọng nữ Silero cho chữ là
+         từ / câu tiếng Nga thật, kiểm Whisper, bỏ giọng có sẵn của máy trong «Chạm chữ Nga để nghe».
 4. [ ] **UX2-4 Động lực hằng ngày**: 3 nhiệm vụ mỗi ngày, huy hiệu, đóng băng chuỗi đổi bằng XP, màn hình ăn mừng,
        trang Thành tích.
 5. [ ] **UX2-5 Chấm phát âm offline**: so sánh phương án, ghi vào DECISIONS (5a), rồi mới làm (5b).
 6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
 
-Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; cần chủ dự án chọn nguồn văn bản Толсто́й).
+Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm).
 
 ## PR đã gộp
 

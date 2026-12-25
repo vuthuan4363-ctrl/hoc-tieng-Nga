@@ -92,6 +92,8 @@ describe('backup', () => {
       feedbackSound: true,
       haptics: true,
       tapToHear: true,
+      ruKeyboard: 'auto' as const,
+      ruLayoutDetected: false,
     },
     meta: {},
     units: [],
