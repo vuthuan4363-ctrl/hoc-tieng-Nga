@@ -2,6 +2,7 @@
  * Từ điển (CLAUDE.md mục 8). Chưa gõ gì: duyệt theo cấp rồi theo Unit / chủ điểm; đã gõ: kết quả tìm.
  * Máy tính: thẻ xếp lưới 2–3 cột, thẻ đang mở chi tiết chiếm trọn một hàng.
  */
+import { RuInput } from '../../components/RuInput';
 import { ChevronLeft, ChevronRight } from 'lucide-preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { CatalogUnit, DictEntry, Level } from '../../../content/schema';
@@ -130,19 +131,7 @@ export default function DictionaryPage({ route }: PageProps) {
         </p>
       </div>
       <form role="search" onSubmit={(e) => e.preventDefault()}>
-        <label class={p.fieldLabel} for="dict-q">
-          Từ cần tìm
-        </label>
-        <input
-          id="dict-q"
-          class={p.input}
-          type="search"
-          value={q}
-          autoComplete="off"
-          autoCapitalize="off"
-          spellcheck={false}
-          onInput={(e) => setQ((e.target as HTMLInputElement).value)}
-        />
+        <RuInput id="dict-q" type="search" mixed label="Từ cần tìm" value={q} onInput={setQ} />
       </form>
       {lex.status === 'loading' && <Loading />}
       {lex.status === 'error' && <ErrorState onRetry={lex.reload} />}

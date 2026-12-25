@@ -104,3 +104,40 @@ export function translit(latin: string): string {
   for (const ch of latin) out = translitStep(out, ch);
   return out;
 }
+
+/** Bảng quy tắc xem nhanh (hiện cạnh ô nhập): chữ Latin gõ vào → chữ Kirin. */
+export const TRANSLIT_RULES: readonly (readonly [string, string])[] = [
+  ['a', 'а'],
+  ['b', 'б'],
+  ['v', 'в'],
+  ['g', 'г'],
+  ['d', 'д'],
+  ['e', 'е'],
+  ['yo', 'ё'],
+  ['zh', 'ж'],
+  ['z', 'з'],
+  ['i', 'и'],
+  ['j', 'й'],
+  ['k', 'к'],
+  ['l', 'л'],
+  ['m', 'м'],
+  ['n', 'н'],
+  ['o', 'о'],
+  ['p', 'п'],
+  ['r', 'р'],
+  ['s', 'с'],
+  ['t', 'т'],
+  ['u', 'у'],
+  ['f', 'ф'],
+  ['h, kh, x', 'х'],
+  ['c', 'ц'],
+  ['ch', 'ч'],
+  ['sh', 'ш'],
+  ['shch', 'щ'],
+  ['#', 'ъ'],
+  ['y', 'ы'],
+  ["'", 'ь'],
+  ["e'", 'э'],
+  ['yu', 'ю'],
+  ['ya', 'я'],
+];

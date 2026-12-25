@@ -57,25 +57,31 @@ textarea.input {
 .kb {
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: var(--sp-2);
+  gap: 6px;
+  padding: var(--sp-2) 4px;
   background: var(--bg);
+  border: 1px solid var(--line);
   border-radius: var(--r-md);
   user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
 }
 .kbRow {
   display: flex;
   gap: 4px;
   justify-content: center;
 }
+/* Cao 48 px (vùng bấm tối thiểu 44 px); rộng chia đều theo hàng 11 phím như bàn phím tiếng Nga của
+   điện thoại, không nhỏ hơn 24 px (WCAG 2.2, 2.5.8). */
 .key {
   flex: 1 1 0;
-  min-width: 0;
-  max-width: 48px;
-  height: 44px;
+  min-width: 24px;
+  max-width: 52px;
+  height: 48px;
   border: 1px solid var(--line);
   border-radius: var(--r-sm);
   background: var(--card);
+  color: var(--ink);
   font-size: var(--fs-md);
   cursor: pointer;
   padding: 0;
@@ -83,12 +89,41 @@ textarea.input {
 .key:active {
   background: var(--pri-soft);
 }
-.wide {
-  max-width: 96px;
-  flex-grow: 2;
-  font-size: var(--fs-sm);
+.key[aria-pressed='true'] {
+  background: var(--pri-soft);
+  border-color: var(--pri);
+}
+.fn {
+  flex-grow: 1.5;
+  max-width: 72px;
 }
 .space {
-  max-width: 260px;
+  max-width: 300px;
   flex-grow: 6;
+}
+.rules summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  cursor: pointer;
+  color: var(--pri);
+}
+.rulesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr));
+  gap: var(--sp-1) var(--sp-3);
+  margin: 0 0 var(--sp-2);
+}
+.rulesGrid div {
+  display: flex;
+  gap: var(--sp-2);
+  align-items: baseline;
+}
+.rulesGrid dt {
+  font-family: var(--font-mono, monospace);
+  color: var(--mute);
+}
+.rulesGrid dd {
+  margin: 0;
+  font-weight: 600;
 }

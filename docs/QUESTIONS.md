@@ -45,6 +45,9 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
 13. **Nguồn văn bản truyện Толсто́й cho thư viện đọc A2** (`docs/PLAN-A2.md` mục 5, 9). Các câu khác của kế hoạch A2 đã
     được duyệt (DECISIONS mục 37). Còn câu này: mạng phiên làm việc không mở được ru.wikisource.org hay archive.org;
     chủ dự án chọn cho phép một host, hay thay 3 truyện bằng truyện tự soạn. Cần trả lời trước PR 3a-7.
+    **Trả lời (25/12/2026): dùng văn bản từ ru.wikisource.org (hết bản quyền), ghi nguồn đầy đủ.** Mạng của phiên
+    làm việc hiện chưa cho phép host này; khi làm PR 3a-7 agent sẽ đề nghị chủ dự án mở đúng một host
+    `ru.wikisource.org` (có màn xác nhận), rồi ghi ấn bản, trang nguồn và giấy phép vào `CREDITS.md`.
 14. **Common Voice tiếng Nga (CC0) cho bài ngữ điệu ИК-1…ИК-5.** Giọng máy đã được chỉnh F0 theo mẫu ИК (20/21 câu
     đạt, `docs/VERIFY-REPORT.md`), nhưng mẫu nghe ngữ điệu tốt nhất vẫn là giọng người thật. Nếu chủ dự án tải bộ
     dữ liệu tiếng Nga từ commonvoice.mozilla.org (cần đăng nhập bằng email, nên agent không tự tải), chỉ cần:
@@ -94,3 +97,6 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     file; một phần là chữ cái lẻ và phiên âm trong ngoặc, vốn không đọc. Có thể sinh thêm audio cho những chữ là từ
     hoặc câu tiếng Nga thật (ước tính vài MB ở 32 kbps, có kiểm bằng Whisper như phần còn lại). Chủ dự án muốn làm
     việc này không, và làm trong PR riêng hay gộp vào đợt sau?
+    **Trả lời (25/12/2026): có.** Sinh audio cho các chữ là từ hoặc câu tiếng Nga thật (bỏ chữ cái lẻ và phiên âm
+    trong ngoặc), giọng nữ Silero như phần còn lại, kiểm bằng Whisper, làm PR riêng ngay sau UX2-3. **Bỏ hẳn phương
+    án dùng giọng đọc có sẵn của máy** (`localService`), để toàn bộ audio là một giọng nữ thống nhất.
