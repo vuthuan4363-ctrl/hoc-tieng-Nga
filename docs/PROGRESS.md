@@ -24,8 +24,8 @@
 - [x] Lexicon: войти́, вы́йти, перейти́, объявле́ние (B1) và пойти́, прийти́, прие́хать, приходи́ть, уезжа́ть chuyển vào Unit.
 - [x] Test: hình của cả 12 kiểu đường đi × 8 cách đi (unit, happy-dom); e2e chỉ học A2-16, A2-17 thì trò chơi hiện
       các đường đi mới, không có lỗi axe nghiêm trọng.
-- [ ] Whisper đang kiểm 193 đoạn audio mới hoặc vừa sinh lại (A2-16, A2-17, 4 đoạn sửa); kết quả sẽ ghi vào đây
-      trước khi mở PR.
+- [x] Whisper kiểm 193 đoạn audio mới hoặc vừa sinh lại: 191 đạt (99,0 %); 2 bị báo đều là từ đơn đọc riêng
+      (та́почки nghe thành «капочки», прихо́жая thành «прихожее»), hiện ở `#/admin/audio`.
 - **Audio:** PR thêm 190 file (2,06 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 1 673 file
   16,8 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 82 MB.
 
