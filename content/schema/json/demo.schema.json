@@ -249,6 +249,14 @@
               "type": "string",
               "const": "match"
             },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "meaning",
+                "sound",
+                "pair"
+              ]
+            },
             "pairs": {
               "minItems": 3,
               "type": "array",

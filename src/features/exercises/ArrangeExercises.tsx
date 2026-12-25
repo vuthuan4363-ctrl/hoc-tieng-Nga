@@ -5,7 +5,14 @@ import type { Exercise } from '../../../content/schema';
 import { AudioButton } from '../../components/AudioButton';
 import { RuText } from '../../components/RuText';
 import { Button, cls } from '../../components/ui';
-import { explainMatch, explainParagraphOrder, explainStress, sameRight } from '../../lib/explain';
+import {
+  explainMatch,
+  explainParagraphOrder,
+  explainStress,
+  MATCH_LABELS,
+  matchKind,
+  sameRight,
+} from '../../lib/explain';
 import { gradeOrder, gradeText, type TextGrade } from '../../lib/grading';
 import { t } from '../../lib/i18n';
 import { isRuVowel, stressedVowelIndex, stripStress } from '../../lib/russian';
@@ -35,6 +42,10 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
   const [errors, setErrors] = useState(0);
   const [msg, setMsg] = useState('');
   const done = matchedL.length === ex.pairs.length;
+  const kind = matchKind(ex);
+  const labels = MATCH_LABELS[kind];
+  // Cột phải là chữ Nga (cặp cứng ↔ mềm, НСВ ↔ СВ…) thì đánh dấu lang để đọc đúng.
+  const rightLang = ex.pairs.every((p) => /[а-яё]/i.test(p.right)) ? 'ru' : undefined;
 
   const pickRight = (r: number) => {
     if (left === null) {
@@ -69,9 +80,9 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
 
   return (
     <div class={s.ex}>
-      <p class="visually-hidden">Chọn một mục ở cột trái rồi chọn nghĩa tương ứng ở cột phải.</p>
+      <p class="visually-hidden">{labels.hint}</p>
       <div class={s.matchGrid}>
-        <ul class={s.matchCol} aria-label="Tiếng Nga">
+        <ul class={s.matchCol} aria-label={labels.left}>
           {ex.pairs.map((p, i) => (
             <li key={i}>
               <button
@@ -87,12 +98,13 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
             </li>
           ))}
         </ul>
-        <ul class={s.matchCol} aria-label="Nghĩa">
+        <ul class={s.matchCol} aria-label={labels.right}>
           {rights.map((r) => (
             <li key={r}>
               <button
                 type="button"
                 class={cls(s.matchBtn, wrongFlash === r && s.shake)}
+                lang={rightLang}
                 disabled={matchedR.includes(r)}
                 onClick={() => pickRight(r)}
               >

@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import {
   explainGap,
   explainMatch,
+  MATCH_LABELS,
+  matchKind,
   explainParagraphOrder,
   explainSpelling,
   explainStress,
@@ -66,5 +68,27 @@ describe('giải thích khi trả lời sai', () => {
       'Cần «книга» ở dạng «cách 4»: «книгу».',
     );
     expect(explainGap({ answers: ['да'] })).toBeNull();
+  });
+});
+
+describe('matchKind: loại bài nối cặp', () => {
+  const pairs = (r: string[]) => r.map((right, i) => ({ left: `l${i}`, right }));
+  it('dùng trường kind nếu có', () => {
+    expect(matchKind({ kind: 'sound', pairs: pairs(['a', 'b', 'c']) })).toBe('sound');
+  });
+  it('cột phải toàn chữ Nga → pair', () => {
+    expect(matchKind({ pairs: pairs(['я', 'ё', 'ю']) })).toBe('pair');
+  });
+  it('lời hướng dẫn nói âm hoặc cách đọc → sound', () => {
+    expect(
+      matchKind({ instruction: 'Nối chữ với cách đọc.', pairs: pairs(['s cứng', 'x', 'y']) }),
+    ).toBe('sound');
+  });
+  it('mặc định → meaning, có nhãn cột «Nghĩa»', () => {
+    const k = matchKind({ instruction: 'Nối từ với nghĩa.', pairs: pairs(['nhà', 'mẹ', 'bố']) });
+    expect(k).toBe('meaning');
+    expect(MATCH_LABELS[k].right).toBe('Nghĩa');
+    expect(MATCH_LABELS.sound.hint).not.toContain('nghĩa');
+    expect(MATCH_LABELS.pair.hint).not.toContain('nghĩa');
   });
 });

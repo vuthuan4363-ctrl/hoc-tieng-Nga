@@ -301,6 +301,12 @@ export const exerciseSchema = z.discriminatedUnion('type', [
     .object({
       ...exerciseBase,
       type: z.literal('match'),
+      /**
+       * Loại cặp, quyết định nhãn cột và lời hướng dẫn cho trình đọc màn hình: meaning (từ ↔ nghĩa tiếng Việt),
+       * sound (chữ ↔ âm, cách đọc), pair (hai mục tiếng Nga đi cặp: cứng ↔ mềm, НСВ ↔ СВ, cách 1 ↔ cách 4…).
+       * Bỏ trống thì đoán theo dữ liệu (xem matchKind trong src/lib/explain.ts).
+       */
+      kind: z.enum(['meaning', 'sound', 'pair']).optional(),
       pairs: z
         .array(z.object({ left: z.string().min(1), right: z.string().min(1) }).strict())
         .min(3),

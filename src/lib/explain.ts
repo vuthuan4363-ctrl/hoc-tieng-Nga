@@ -18,6 +18,39 @@ export function explainMatch(
   return `${q(L.left)} là ${q(L.right)}, không phải ${q(C.right)}. ${q(C.right)} đi với ${q(C.left)}.`;
 }
 
+export type MatchKind = 'meaning' | 'sound' | 'pair';
+
+/** Loại bài nối cặp: theo trường `kind`, nếu không có thì đoán từ dữ liệu và lời hướng dẫn. */
+export function matchKind(ex: {
+  kind?: MatchKind | undefined;
+  instruction?: string | undefined;
+  pairs: readonly { right: string }[];
+}): MatchKind {
+  if (ex.kind) return ex.kind;
+  if (ex.pairs.every((p) => /[а-яё]/i.test(p.right))) return 'pair';
+  if (/\bâm\b|cách đọc|phát âm/i.test(ex.instruction ?? '')) return 'sound';
+  return 'meaning';
+}
+
+/** Nhãn hai cột và lời hướng dẫn ẩn (cho trình đọc màn hình) theo loại bài nối cặp. */
+export const MATCH_LABELS: Record<MatchKind, { left: string; right: string; hint: string }> = {
+  meaning: {
+    left: 'Tiếng Nga',
+    right: 'Nghĩa',
+    hint: 'Chọn một mục ở cột trái rồi chọn nghĩa tương ứng ở cột phải.',
+  },
+  sound: {
+    left: 'Chữ',
+    right: 'Âm, cách đọc',
+    hint: 'Chọn một chữ ở cột trái rồi chọn âm hoặc cách đọc tương ứng ở cột phải.',
+  },
+  pair: {
+    left: 'Cột trái',
+    right: 'Cột phải',
+    hint: 'Chọn một mục ở cột trái rồi chọn mục đi cặp với nó ở cột phải.',
+  },
+};
+
 /** Hai mục phải có cùng chữ thì chọn mục nào cũng là đúng. */
 export function sameRight(pairs: readonly { right: string }[], a: number, b: number): boolean {
   return stripStress(pairs[a]!.right).trim() === stripStress(pairs[b]!.right).trim();
