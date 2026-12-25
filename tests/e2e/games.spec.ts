@@ -1,15 +1,18 @@
 import { expect, expectNoSeriousA11y, gotoApp, markUnitsPassed, test } from './fixtures';
 
-test('chưa học bài nào: vẫn thấy đủ 4 trò, đang khoá, có cách mở', async ({ page }) => {
+test('chưa học bài nào: vẫn thấy đủ 5 trò, đang khoá, có cách mở', async ({ page }) => {
   await gotoApp(page, '/games');
   const cards = page.getByRole('list', { name: 'Các trò chơi' }).getByRole('listitem');
-  await expect(cards).toHaveCount(4);
+  await expect(cards).toHaveCount(5);
   for (const name of ['Ghép cặp', 'Nghe và gõ', 'Săn trọng âm', 'Chuỗi cách']) {
     const card = cards.filter({ hasText: name });
     await expect(card.getByText('Đang khoá')).toBeVisible();
     await expect(card.getByText(/Cách mở:.*Từ mới.*Unit «Chữ quen và chữ lạ»/)).toBeVisible();
     await expect(card.locator('svg[aria-hidden="true"]').first()).toBeVisible();
   }
+  const motion = cards.filter({ hasText: 'Động từ chuyển động' });
+  await expect(motion.getByText('Đang khoá')).toBeVisible();
+  await expect(motion.getByText(/Cách mở:.*Unit A2-13/)).toBeVisible();
   await expect(page.getByRole('link', { name: 'Chơi Ghép cặp' })).toHaveCount(0);
   await expectNoSeriousA11y(page, 'games-locked');
   await page.getByRole('link', { name: 'Học từ mới để mở Ghép cặp' }).click();
@@ -158,4 +161,56 @@ test.describe('các trò chơi với từ đã học', () => {
       await expect(dlg.getByRole('status').first()).toBeVisible();
     });
   }
+});
+
+test.describe('Động từ chuyển động', () => {
+  test.beforeEach(async ({ page }) => {
+    await gotoApp(page, '/');
+    await markUnitsPassed(page, [
+      { id: 'a2-13', level: 'a2' },
+      { id: 'a2-14', level: 'a2' },
+      { id: 'a2-15', level: 'a2' },
+    ]);
+    await gotoApp(page, '/games');
+    await expect(page.getByText(/Đang dùng \d+ từ/)).toBeVisible();
+  });
+
+  test('mức dễ: hình đường đi có chú thích, chọn động từ, có giải thích, thêm động từ vào ôn tập', async ({
+    page,
+  }) => {
+    await page.getByRole('link', { name: 'Chơi Động từ chuyển động' }).click();
+    await expect(page).toHaveURL(/g=motion&d=easy/);
+    const dlg = page.getByRole('dialog');
+    await expect(
+      dlg.getByText(/Một lần, một hướng|Đi tới rồi quay về|Lặp lại nhiều lần|qua lại/),
+    ).toBeVisible();
+    await expect(dlg.locator('figure svg')).toBeVisible();
+    await expectNoSeriousA11y(page, 'motion');
+    for (let i = 0; i < 6; i++) {
+      // Luôn chọn lựa chọn cuối: có lượt đúng, có lượt sai — đi qua cả hai nhánh phản hồi.
+      await dlg.getByRole('group', { name: 'Chọn động từ' }).getByRole('button').last().click();
+      await expect(dlg.getByRole('status').first()).toBeVisible();
+      if (i === 0) await expectNoSeriousA11y(page, 'motion-feedback');
+      await dlg.getByRole('button', { name: /Tiếp tục|Xem kết quả/ }).click();
+    }
+    await expect(dlg.getByText(/Đúng \d+\/6/)).toBeVisible();
+    const add = dlg.getByRole('button', { name: 'Thêm các động từ này vào ôn tập' });
+    if (await add.isVisible()) {
+      await add.click();
+      await expect(dlg.getByRole('button', { name: 'Đã thêm vào ôn tập' })).toBeDisabled();
+    }
+    await dlg.getByRole('button', { name: 'Xong' }).click();
+    await expect(page.getByText(/Kỷ lục: \d+%/).first()).toBeVisible();
+  });
+
+  test('mức khó: 10 tình huống, bản dịch chỉ hiện sau khi trả lời', async ({ page }) => {
+    await page.getByRole('radio', { name: 'Khó' }).click();
+    await page.getByRole('link', { name: 'Chơi Động từ chuyển động' }).click();
+    const dlg = page.getByRole('dialog');
+    await expect(dlg.getByText('Câu 1/10')).toBeVisible();
+    const before = await dlg.locator('p.muted').count();
+    await dlg.getByRole('group', { name: 'Chọn động từ' }).getByRole('button').first().click();
+    await expect(dlg.getByRole('status').first()).toBeVisible();
+    expect(await dlg.locator('p.muted').count()).toBeGreaterThan(before);
+  });
 });

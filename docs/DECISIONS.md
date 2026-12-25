@@ -277,3 +277,22 @@ Mỗi mục: quyết định — lý do — hệ quả.
       `#/admin/review` giữ nguyên để người duyệt dùng khi có, kèm lý do máy chưa kiểm được.
     - **Parselmouth (GPLv3)** chỉ là công cụ build, không phân phối cùng app, nên không ảnh hưởng giấy phép MIT của mã
       nguồn.
+
+45. **Trò «Động từ chuyển động» và động từ chuyển động không tiền tố** (PR 3a-5a, 2026-12-24).
+    - **Tình huống nằm trong file Unit** (mảng `motion`, tuỳ chọn), không tách file riêng: Unit đã được đóng gói, tải
+      theo cấp và kiểm trọng âm, từ điển, cờ duyệt, nên tình huống tự có các bước kiểm đó. Trò chỉ lấy tình huống của
+      Unit người học đã học (`learnedMotion`).
+    - **Hình đường đi tự vẽ bằng SVG** từ hai trường dữ liệu: `route` (một hướng / đi rồi về / nhiều lần / qua lại) và
+      `mode` (đi bộ, xe, bay, nước, chạy, mang, dẫn, chở). Hình để `aria-hidden`; nội dung hình được viết thành chú
+      thích bằng lời ngay dưới hình, nên người dùng trình đọc màn hình và người nhìn nhận cùng một thông tin.
+    - **Phân biệt bằng hình, không bằng mẹo chữ.** Lựa chọn sai lấy từ cặp kia (cùng phương tiện, khác hướng) hoặc cùng
+      hướng khác phương tiện; mỗi lựa chọn có giải thích riêng. Mức khó ẩn bản dịch tới khi trả lời, vì bản dịch tiếng
+      Việt («đang», «rồi về») gần như cho đáp án.
+    - **Làm sai thì thêm động từ đúng vào ôn tập** (`verb` trỏ về mục từ), không thêm câu: thẻ ôn là thẻ từ.
+    - **Trò khác không nhận tình huống làm «từ»**: `eligible` lọc riêng, có unit test.
+    - **Quá khứ «đi rồi về»** dạy bằng động từ nhiều chiều (ходи́ла = была́), «lúc đang đi thì…» bằng một chiều (шла).
+    - **Danh sách file để tải offline tách khỏi `catalog.json`** (sửa CI của PR này): catalog được mọi trang tải lúc
+      mở app, mà danh sách file audio trong đó lớn dần theo từng Unit (130 KB, trong đó 118 KB là danh sách file).
+      Thêm 298 file audio làm trang thi thử tụt Lighthouse performance xuống 89 trên CI. Nay danh sách đầy đủ nằm ở
+      `data/<cấp>/files.json`, chỉ tải khi bấm «Tải cấp … để học offline» hoặc khi trang Lộ trình kiểm tra cấp đã tải
+      chưa; catalog còn 18 KB và chỉ giữ file dữ liệu. Test e2e giữ catalog dưới 40 KB, không chứa đường dẫn audio.

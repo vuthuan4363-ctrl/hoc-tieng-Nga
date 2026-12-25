@@ -1243,6 +1243,109 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
     </>
   ),
   /** A2-12: học kỹ năng mới — cây đàn và cuốn sách mở. */
+  commute: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <path
+          d="M0 150 h60 v-70 h50 v70 h30 v-100 h56 v100 h40 v-60 h48 v60 h116 v200 H0z"
+          fill="#93A2FF"
+        />
+        <path d="M0 262 H400 V344 H0z" fill="#22308F" />
+        <g stroke="#FFFFFF" stroke-width="6" stroke-dasharray="26 18">
+          <path d="M0 304 H400" />
+        </g>
+        <path d="M0 252 H400 v10 H0z" fill="#E9EDFF" />
+        <rect x="190" y="196" width="170" height="76" rx="16" fill={`url(#${id}-gold)`} />
+        <rect x="204" y="208" width="34" height="26" rx="5" fill="#E9EDFF" />
+        <rect x="246" y="208" width="34" height="26" rx="5" fill="#E9EDFF" />
+        <rect x="288" y="208" width="34" height="26" rx="5" fill="#E9EDFF" />
+        <rect x="330" y="208" width="22" height="40" rx="5" fill="#E9EDFF" />
+        <circle cx="226" cy="274" r="14" fill="#1A1F4D" />
+        <circle cx="322" cy="274" r="14" fill="#1A1F4D" />
+        <circle cx="226" cy="274" r="5" fill="#E9EDFF" />
+        <circle cx="322" cy="274" r="5" fill="#E9EDFF" />
+        <circle cx="96" cy="176" r="14" fill="#FFD2B0" />
+        <path d="M84 196 h24 l6 44 h-36z" fill={`url(#${id}-red)`} />
+        <path
+          d="M88 240 l-10 22 M104 240 l12 22"
+          stroke="#1A1F4D"
+          stroke-width="7"
+          stroke-linecap="round"
+        />
+        <path
+          d="M60 140 q36 -40 80 -20"
+          stroke="#FFFFFF"
+          stroke-width="5"
+          fill="none"
+          stroke-linecap="round"
+          stroke-dasharray="10 9"
+        />
+        <path d="M134 112 l12 10 -15 6z" fill="#FFFFFF" />
+      </g>
+    </>
+  ),
+  voyage: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <circle cx="340" cy="130" r="24" fill={`url(#${id}-gold)`} />
+        <path d="M30 150 q20 -26 48 -10 q20 -22 44 0 q24 2 18 20 H40z" fill="#E9EDFF" />
+        <path d="M250 176 q16 -20 38 -8 q16 -16 34 0 q18 2 14 16 H250z" fill="#E9EDFF" />
+        <path
+          transform="translate(30 76)"
+          d="M120 70 l70 -12 26 -22 h10 l-12 28 40 -4 8 8 -40 12 10 6 -8 4 -18 -8 -50 10z"
+          fill="#FFFFFF"
+        />
+        <path d="M0 236 H400 V344 H0z" fill="#22308F" />
+        <path
+          d="M0 236 q25 -10 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 v10 H0z"
+          fill="#5670F5"
+        />
+        <path d="M100 236 h200 l-26 40 H126z" fill={`url(#${id}-red)`} />
+        <rect x="140" y="204" width="110" height="32" rx="6" fill="#FFFFFF" />
+        <circle cx="162" cy="220" r="6" fill="#5670F5" />
+        <circle cx="186" cy="220" r="6" fill="#5670F5" />
+        <circle cx="210" cy="220" r="6" fill="#5670F5" />
+        <rect x="226" y="178" width="16" height="28" rx="3" fill={`url(#${id}-gold)`} />
+        <path
+          d="M20 300 q20 -8 40 0 M300 310 q20 -8 40 0"
+          stroke="#93A2FF"
+          stroke-width="5"
+          fill="none"
+          stroke-linecap="round"
+        />
+      </g>
+    </>
+  ),
+  moving: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 -24)">
+        <rect x="40" y="100" width="130" height="146" rx="6" fill="#E9EDFF" />
+        <g fill="#93A2FF">
+          <rect x="58" y="126" width="36" height="30" rx="4" />
+          <rect x="116" y="126" width="36" height="30" rx="4" />
+          <rect x="58" y="176" width="36" height="30" rx="4" />
+          <rect x="116" y="176" width="36" height="30" rx="4" />
+        </g>
+        <rect x="88" y="204" width="34" height="42" rx="4" fill="#5670F5" />
+        <path d="M0 246 H400 V344 H0z" fill="#22308F" />
+        <g transform="translate(0 -24)">
+          <rect x="200" y="176" width="120" height="86" rx="8" fill={`url(#${id}-red)`} />
+          <path d="M320 200 h40 l26 30 v32 h-66z" fill={`url(#${id}-red)`} />
+          <path d="M330 208 h26 l18 22 h-44z" fill="#E9EDFF" />
+          <circle cx="236" cy="266" r="15" fill="#1A1F4D" />
+          <circle cx="350" cy="266" r="15" fill="#1A1F4D" />
+          <circle cx="236" cy="266" r="5" fill="#E9EDFF" />
+          <circle cx="350" cy="266" r="5" fill="#E9EDFF" />
+          <rect x="222" y="140" width="40" height="36" rx="3" fill={`url(#${id}-gold)`} />
+          <rect x="266" y="150" width="34" height="26" rx="3" fill={`url(#${id}-gold)`} />
+          <path d="M222 156 h40 M283 150 v26" stroke="#B57A00" stroke-width="3" />
+        </g>
+      </g>
+    </>
+  ),
   skills: (id) => (
     <>
       <Sky id={id} />
@@ -1386,6 +1489,40 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       </g>
       <rect x="196" y="196" width="6" height="30" rx="3" fill="#C1121F" />
       <path d="M0 270 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
+  /** Trò chơi «Động từ chuyển động»: đường đi khứ hồi giữa nhà và lá cờ, người đi bộ, xe buýt, máy bay. */
+  'game-motion': (id) => (
+    <>
+      <Sky id={id} top="#2D4BE0" bottom="#8193FF" />
+      <path d="M70 196 l34 -34 l34 34 v40 h-68z" fill="#E9EDFF" />
+      <rect x="94" y="206" width="20" height="30" rx="3" fill="#2D4BE0" opacity=".55" />
+      <path d="M318 236 V140" stroke="#E9EDFF" stroke-width="8" stroke-linecap="round" />
+      <path d="M318 140 l48 18 l-48 18z" fill={`url(#${id}-red)`} />
+      <g
+        stroke="#E9EDFF"
+        stroke-width="7"
+        fill="none"
+        stroke-linecap="round"
+        stroke-dasharray="4 14"
+      >
+        <path d="M150 178 Q228 120 300 168" />
+        <path d="M300 220 Q228 262 150 226" />
+      </g>
+      <path d="M290 156 l14 14 l-20 4z" fill="#E9EDFF" />
+      <path d="M160 238 l-14 -10 l18 -8z" fill="#E9EDFF" />
+      <g transform="translate(262 100) scale(-1 1)" fill={`url(#${id}-gold)`}>
+        <path d="M0 34 l26 -4 l16 -26 h8 l-8 26 l20 -2 l6 -10 h6 l-4 14 l4 14 h-6 l-6 -10 l-20 -2 l8 26 h-8 l-16 -26 l-26 -4z" />
+      </g>
+      <g transform="translate(176 186)">
+        <rect x="0" y="0" width="70" height="38" rx="10" fill={`url(#${id}-gold)`} />
+        <rect x="8" y="7" width="16" height="13" rx="3" fill="#E9EDFF" />
+        <rect x="30" y="7" width="16" height="13" rx="3" fill="#E9EDFF" />
+        <rect x="52" y="7" width="11" height="20" rx="3" fill="#E9EDFF" />
+        <circle cx="18" cy="40" r="7" fill="#1F36B8" />
+        <circle cx="52" cy="40" r="7" fill="#1F36B8" />
+      </g>
+      <path d="M0 262 H400 V320 H0z" fill="#1F36B8" />
     </>
   ),
 };

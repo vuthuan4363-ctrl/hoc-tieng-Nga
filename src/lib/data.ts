@@ -170,13 +170,19 @@ export function lookupWord(lex: Lexicon, word: string): WordLookup {
   return { word, parses, main, phrases };
 }
 
+/** Mọi file của một cấp (dữ liệu và audio) — `data/<cấp>/files.json`; cấp chưa có nội dung thì rỗng. */
+async function levelFiles(level: Level): Promise<string[]> {
+  const c = await loadCatalog();
+  if (!c.files[level]?.length) return [];
+  return getJson<string[]>(`data/${level}/files.json`);
+}
+
 /** Tải trước toàn bộ file của một cấp vào cache để học offline (chỉ khi người học bấm nút). */
 export async function downloadLevel(
   level: Level,
   onProgress?: (done: number, total: number) => void,
 ) {
-  const c = await loadCatalog();
-  const files = c.files[level] ?? [];
+  const files = await levelFiles(level);
   if (!('caches' in window)) throw new Error('Trình duyệt không hỗ trợ lưu offline.');
   await cacheFiles(level, files, onProgress);
   return files.length;
@@ -258,8 +264,7 @@ export function saveDataOn(): boolean {
 
 export async function isLevelCached(level: Level): Promise<boolean> {
   if (!('caches' in window)) return false;
-  const c = await loadCatalog();
-  const files = c.files[level] ?? [];
+  const files = await levelFiles(level).catch(() => []);
   if (!files.length) return false;
   const cache = await caches.open(`level-${level}`);
   for (const f of files) if (!(await cache.match(dataUrl(f)))) return false;

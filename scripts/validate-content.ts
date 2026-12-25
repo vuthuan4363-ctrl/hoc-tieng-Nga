@@ -103,6 +103,21 @@ for (const it of dict.items) {
   else exact.set(k, `${it.file}#${it.path}`);
 }
 
+// Trò «Động từ chuyển động»: một chỗ trống, đúng một đáp án, lựa chọn không trùng, động từ có trong từ điển.
+for (const { file, data: u } of c.units)
+  (u.motion ?? []).forEach((m, i) => {
+    const path = `motion[${i}]`;
+    claim(m.id, file, path);
+    if (!m.id.startsWith(`${u.id}.`)) err(file, path, `id "${m.id}" phải bắt đầu bằng "${u.id}."`);
+    if ((m.text.match(/\[\[0\]\]/g) ?? []).length !== 1 || /\[\[[1-9]/.test(m.text))
+      err(file, path, 'câu phải có đúng một chỗ trống [[0]]');
+    const k = m.options.filter((o) => o.correct).length;
+    if (k !== 1) err(file, path, `cần đúng một đáp án đúng, đang có ${k}`);
+    const texts = m.options.map((o) => normalizeAnswer(o.text));
+    if (new Set(texts).size !== texts.length) err(file, path, 'các lựa chọn bị trùng');
+    if (!byId.has(m.verb)) err(file, path, `verb "${m.verb}" không có trong từ điển`);
+  });
+
 for (const { file, data: u } of c.units) {
   claim(u.id, file, 'id');
   for (const g of u.grammar) claim(g.id, file, `grammar.${g.id}`);

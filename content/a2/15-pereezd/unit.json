@@ -1,0 +1,2138 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-15",
+  "level": "a2",
+  "order": 15,
+  "titleRu": "Перее́зд",
+  "titleVi": "Chuyển nhà · нести́ / носи́ть, вести́ / води́ть, везти́ / вози́ть",
+  "minutes": 55,
+  "art": "moving",
+  "topics": ["nhà ở", "gia đình", "giao thông"],
+  "goals": [
+    "Nói ai đang mang, dẫn, chở cái gì và đi đâu.",
+    "Phân biệt нести́ (mang khi đi bộ), вести́ (dẫn người, con vật), везти́ (chở bằng xe).",
+    "Chọn đúng một hướng hay nhiều hướng; dùng носи́ть «đeo, mặc», води́ть маши́ну «lái xe».",
+    "Chia quá khứ bất quy tắc: нёс, вёл, вёз.",
+    "Đọc đúng е và ё khi trọng âm dời: несу́, несёшь, нёс."
+  ],
+  "vocab": [
+    {
+      "id": "nesti",
+      "ru": "нести́",
+      "ipa": "nʲɪˈsʲtʲi",
+      "vi": ["mang, xách, bê (đi bộ, một hướng)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "несу́",
+        "pres2sg": "несёшь",
+        "pres3pl": "несу́т",
+        "pastM": "нёс",
+        "pastF": "несла́",
+        "pastPl": "несли́"
+      },
+      "note": "Cặp chuyển động: нести́ (một hướng) — носи́ть (nhiều hướng). Quá khứ giống đực không có -л: нёс.",
+      "examples": [
+        {
+          "ru": "Что ты несёшь? — Коро́бку с посу́дой.",
+          "vi": "Bạn đang bê gì thế? — Thùng bát đĩa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vesti",
+      "ru": "вести́",
+      "ipa": "vʲɪˈsʲtʲi",
+      "vi": ["dẫn, dắt (ai, con vật; đi bộ, một hướng)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "веду́",
+        "pres2sg": "ведёшь",
+        "pres3pl": "веду́т",
+        "pastM": "вёл",
+        "pastF": "вела́",
+        "pastPl": "вели́"
+      },
+      "note": "Cặp chuyển động: вести́ (một hướng) — води́ть (nhiều hướng). Gốc có д: веду́, ведёшь; quá khứ вёл, вела́.",
+      "examples": [
+        {
+          "ru": "Сосе́дка ведёт соба́ку в парк.",
+          "vi": "Bà hàng xóm đang dắt chó ra công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vezti",
+      "ru": "везти́",
+      "ipa": "vʲɪˈsʲtʲi",
+      "vi": ["chở (bằng xe, một hướng)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "везу́",
+        "pres2sg": "везёшь",
+        "pres3pl": "везу́т",
+        "pastM": "вёз",
+        "pastF": "везла́",
+        "pastPl": "везли́"
+      },
+      "note": "Cặp chuyển động: везти́ (một hướng) — вози́ть (nhiều hướng). Мне везёт! = Tôi gặp may!",
+      "viNote": "вести́ và везти́ đọc giống nhau [vʲɪˈsʲtʲi] (з trước т vô thanh hoá), nhưng chia khác: веду́ — везу́.",
+      "examples": [
+        {
+          "ru": "Грузови́к везёт наш дива́н.",
+          "vi": "Xe tải đang chở chiếc ghế ghế sô-pha của chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vozit",
+      "ru": "вози́ть",
+      "ipa": "vɐˈzʲitʲ",
+      "vi": ["chở (bằng xe, nhiều lần, nhiều hướng)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "вожу́",
+        "pres2sg": "во́зишь",
+        "pres3pl": "во́зят",
+        "pastM": "вози́л",
+        "pastF": "вози́ла",
+        "pastPl": "вози́ли"
+      },
+      "note": "Ngôi я: з đổi thành ж → вожу́. Trùng với вожу́ của води́ть: hiểu theo ngữ cảnh. Trọng âm dời: вожу́ nhưng во́зишь.",
+      "examples": [
+        {
+          "ru": "Брат ча́сто во́зит друзе́й на свое́й маши́не.",
+          "vi": "Anh tôi hay chở bạn bè bằng xe của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pereezd",
+      "ru": "перее́зд",
+      "ipa": "pʲɪrʲɪˈjest",
+      "vi": ["việc chuyển nhà"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "перее́зда",
+        "nomPl": "перее́зды"
+      },
+      "note": "Cùng gốc với е́хать. Tiền tố пере- (sang chỗ khác) sẽ học ở A2-17.",
+      "viNote": "Ở cuối từ, з và д vô thanh hoá thành [st]: [pʲɪrʲɪˈjest].",
+      "examples": [
+        {
+          "ru": "Перее́зд — э́то всегда́ тру́дно.",
+          "vi": "Chuyển nhà lúc nào cũng vất vả."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["перее́зд", "перее́зда", "перее́зду", "перее́зд", "перее́здом", "перее́зде"],
+        "pl": ["перее́зды", "перее́здов", "перее́здам", "перее́зды", "перее́здами", "перее́здах"]
+      }
+    },
+    {
+      "id": "gruzovik",
+      "ru": "грузови́к",
+      "ipa": "ɡrʊzɐˈvʲik",
+      "vi": ["xe tải"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "грузовика́",
+        "nomPl": "грузовики́"
+      },
+      "note": "Trọng âm chuyển xuống đuôi ở các dạng khác: грузовика́, грузовико́м.",
+      "examples": [
+        {
+          "ru": "Грузови́к уже́ стои́т у до́ма.",
+          "vi": "Xe tải đã đậu trước nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["грузови́к", "грузовика́", "грузовику́", "грузови́к", "грузовико́м", "грузовике́"],
+        "pl": ["грузовики́", "грузовико́в", "грузовика́м", "грузовики́", "грузовика́ми", "грузовика́х"]
+      }
+    },
+    {
+      "id": "gruzchik",
+      "ru": "гру́зчик",
+      "ipa": "ˈɡruʂʲːɪk",
+      "vi": ["người bốc vác"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "гру́зчика",
+        "nomPl": "гру́зчики"
+      },
+      "viNote": "з và ч đứng liền đọc như một [щ]: [ˈɡruʂʲːɪk].",
+      "examples": [
+        {
+          "ru": "Гру́зчики несу́т шкаф.",
+          "vi": "Những người bốc vác đang khiêng cái tủ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["гру́зчик", "гру́зчика", "гру́зчику", "гру́зчика", "гру́зчиком", "гру́зчике"],
+        "pl": ["гру́зчики", "гру́зчиков", "гру́зчикам", "гру́зчиков", "гру́зчиками", "гру́зчиках"]
+      }
+    },
+    {
+      "id": "lestnitsa",
+      "ru": "ле́стница",
+      "ipa": "ˈlʲesʲnʲɪt͡sə",
+      "vi": ["cầu thang"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ле́стницы",
+        "nomPl": "ле́стницы"
+      },
+      "note": "идти́ по ле́стнице (по + cách 3).",
+      "viNote": "Chữ т giữa с và н không đọc: [ˈlʲesʲnʲɪt͡sə].",
+      "examples": [
+        {
+          "ru": "Лифт не рабо́тает, мы идём по ле́стнице.",
+          "vi": "Thang máy hỏng, chúng tôi đi cầu thang bộ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["ле́стница", "ле́стницы", "ле́стнице", "ле́стницу", "ле́стницей", "ле́стнице"],
+        "pl": ["ле́стницы", "ле́стниц", "ле́стницам", "ле́стницы", "ле́стницами", "ле́стницах"]
+      }
+    },
+    {
+      "id": "pomoshch",
+      "ru": "по́мощь",
+      "ipa": "ˈpoməɕ",
+      "vi": ["sự giúp đỡ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "по́мощи"
+      },
+      "note": "Спаси́бо за + cách 4: за по́мощь. Cùng gốc với помо́чь.",
+      "examples": [
+        {
+          "ru": "Спаси́бо за по́мощь!",
+          "vi": "Cảm ơn bạn đã giúp!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["по́мощь", "по́мощи", "по́мощи", "по́мощь", "по́мощью", "по́мощи"]
+      }
+    },
+    {
+      "id": "novosele",
+      "ru": "новосе́лье",
+      "ipa": "nəvɐˈsʲelʲjɪ",
+      "vi": ["tiệc tân gia"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "новосе́лья"
+      },
+      "note": "Ghép từ но́вый + село́ (làng). Đi dự: идти́ на новосе́лье.",
+      "examples": [
+        {
+          "ru": "В суббо́ту у Лан новосе́лье.",
+          "vi": "Thứ Bảy nhà Lan làm tiệc tân gia."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["новосе́лье", "новосе́лья", "новосе́лью", "новосе́лье", "новосе́льем", "новосе́лье"]
+      }
+    },
+    {
+      "id": "kolyaska",
+      "ru": "коля́ска",
+      "ipa": "kɐˈlʲaskə",
+      "vi": ["xe đẩy trẻ em"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "коля́ски",
+        "nomPl": "коля́ски"
+      },
+      "note": "Đẩy xe đẩy cũng dùng везти́, вози́ть: везти́ коля́ску.",
+      "examples": [
+        {
+          "ru": "Ма́ма везёт ребёнка в коля́ске.",
+          "vi": "Người mẹ đẩy em bé trong xe đẩy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["коля́ска", "коля́ски", "коля́ске", "коля́ску", "коля́ской", "коля́ске"],
+        "pl": ["коля́ски", "коля́сок", "коля́скам", "коля́ски", "коля́сками", "коля́сках"]
+      }
+    },
+    {
+      "id": "posylka",
+      "ru": "посы́лка",
+      "ipa": "pɐˈsɨlkə",
+      "vi": ["bưu kiện"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "посы́лки",
+        "nomPl": "посы́лки"
+      },
+      "examples": [
+        {
+          "ru": "Я несу́ посы́лку на по́чту.",
+          "vi": "Tôi đang mang bưu kiện ra bưu điện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["посы́лка", "посы́лки", "посы́лке", "посы́лку", "посы́лкой", "посы́лке"],
+        "pl": ["посы́лки", "посы́лок", "посы́лкам", "посы́лки", "посы́лками", "посы́лках"]
+      }
+    },
+    {
+      "id": "telezhka",
+      "ru": "теле́жка",
+      "ipa": "tʲɪˈlʲeʂkə",
+      "vi": ["xe đẩy hàng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "теле́жки",
+        "nomPl": "теле́жки"
+      },
+      "viNote": "ж trước к đọc [ш]: [tʲɪˈlʲeʂkə].",
+      "examples": [
+        {
+          "ru": "Мы везём коро́бки на теле́жке.",
+          "vi": "Chúng tôi chở các thùng bằng xe đẩy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["теле́жка", "теле́жки", "теле́жке", "теле́жку", "теле́жкой", "теле́жке"],
+        "pl": ["теле́жки", "теле́жек", "теле́жкам", "теле́жки", "теле́жками", "теле́жках"]
+      }
+    },
+    {
+      "id": "tyazhyolyj",
+      "ru": "тяжёлый",
+      "ipa": "tʲɪˈʐolɨj",
+      "vi": ["nặng"],
+      "pos": "adj",
+      "note": "Trái nghĩa: лёгкий. ё luôn nhấn, nên я trước đó đọc nhẹ gần [и].",
+      "examples": [
+        {
+          "ru": "Осторо́жно, коро́бка тяжёлая!",
+          "vi": "Cẩn thận, thùng nặng đấy!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "detskij",
+      "ru": "де́тский",
+      "ipa": "ˈdʲet͡skʲɪj",
+      "vi": ["thuộc về trẻ em"],
+      "pos": "adj",
+      "note": "де́тский сад = nhà trẻ, mẫu giáo.",
+      "viNote": "т, с, к đọc liền thành [t͡sk]: [ˈdʲet͡skʲɪj].",
+      "examples": [
+        {
+          "ru": "Ка́ждое у́тро я вожу́ сы́на в де́тский сад.",
+          "vi": "Sáng nào tôi cũng đưa con trai đến nhà trẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ostorozhno",
+      "ru": "осторо́жно",
+      "ipa": "ɐstɐˈroʐnə",
+      "vi": ["cẩn thận"],
+      "pos": "adv",
+      "note": "Осторо́жно! đứng một mình = Cẩn thận!",
+      "examples": [
+        {
+          "ru": "Неси́ осторо́жно, там ва́за!",
+          "vi": "Bê cẩn thận nhé, trong đó có cái bình!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "naverkh",
+      "ru": "наве́рх",
+      "ipa": "nɐˈvʲerx",
+      "vi": ["lên trên (hướng)"],
+      "pos": "adv",
+      "note": "Куда́? наве́рх (lên trên); где? наверху́ (ở trên).",
+      "examples": [
+        {
+          "ru": "Мы несём дива́н наве́рх.",
+          "vi": "Chúng tôi khiêng ghế sô-pha lên trên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vniz",
+      "ru": "вниз",
+      "ipa": "vnʲis",
+      "vi": ["xuống dưới (hướng)"],
+      "pos": "adv",
+      "note": "Куда́? вниз; где? внизу́.",
+      "viNote": "з cuối từ đọc [s]: [vnʲis].",
+      "examples": [
+        {
+          "ru": "Гру́зчики несу́т ста́рый шкаф вниз.",
+          "vi": "Người bốc vác khiêng cái tủ cũ xuống dưới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ngày chuyển nhà",
+    "situation": "Lan chuyển từ ký túc xá sang một căn hộ thuê. Katya đến giúp.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn người Nga",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "katya",
+        "ru": "Лан, ты уже́ здесь! Что ты несёшь?",
+        "vi": "Lan, bạn đến rồi à! Bạn đang bê gì thế?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Посу́ду. Осторо́жно, коро́бка тяжёлая!",
+        "vi": "Bát đĩa. Cẩn thận, thùng nặng đấy!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Дава́й я тебе́ помогу́. А где грузови́к?",
+        "vi": "Để mình giúp bạn. Thế xe tải đâu?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Он уже́ е́дет. Гру́зчики везу́т дива́н и шкаф.",
+        "vi": "Xe đang tới rồi. Mấy người bốc vác đang chở ghế sô-pha và tủ."
+      },
+      {
+        "speaker": "katya",
+        "ru": "А кто везёт твои́ кни́ги?",
+        "vi": "Thế ai chở sách của bạn?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Твой брат! Он сказа́л, что ча́сто во́зит ве́щи друзе́й на свое́й маши́не.",
+        "vi": "Anh trai bạn đấy! Anh ấy bảo anh ấy hay chở đồ cho bạn bè bằng xe của mình."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Э́то пра́вда. Смотри́, вот твоя́ но́вая сосе́дка. Она́ ведёт соба́ку.",
+        "vi": "Đúng thế. Nhìn kìa, hàng xóm mới của bạn đấy. Bà ấy đang dắt chó."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я её зна́ю. Ка́ждое у́тро она́ во́дит соба́ку в парк, а пото́м ведёт вну́ка в де́тский сад.",
+        "vi": "Mình biết bà ấy. Sáng nào bà ấy cũng dắt chó ra công viên, rồi đưa cháu đến nhà trẻ."
+      },
+      {
+        "speaker": "katya",
+        "ru": "А лифт рабо́тает?",
+        "vi": "Thế thang máy có chạy không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Нет, не рабо́тает. Мы несём всё наве́рх по ле́стнице.",
+        "vi": "Không, hỏng rồi. Bọn mình khiêng mọi thứ lên bằng cầu thang bộ."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Ужа́с! А како́й у тебя́ эта́ж?",
+        "vi": "Khổ thật! Thế nhà bạn ở tầng mấy?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Пя́тый. Но ничего́, мы си́льные!",
+        "vi": "Tầng năm. Nhưng không sao, bọn mình khoẻ mà!"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Ну, тогда́ несём!",
+        "vi": "Thôi, vậy thì khiêng thôi!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо за по́мощь! В суббо́ту жду тебя́ на новосе́лье.",
+        "vi": "Cảm ơn bạn đã giúp! Thứ Bảy mình đợi bạn đến dự tiệc tân gia nhé."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Mang, dẫn, chở: нести́ / носи́ть, вести́ / води́ть, везти́ / вози́ть",
+      "id": "a2-15.g.carry",
+      "summary": "Ba cặp này nói việc di chuyển kèm theo người hoặc vật: нести́ (mang trên tay, đi bộ), вести́ (dẫn người, dắt con vật, đi bộ), везти́ (chở bằng xe). Sau động từ là tân ngữ ở cách 4 (нести́ коро́бку, вести́ ребёнка) và hướng đi (в, на + cách 4; к + cách 3).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Động từ một hướng: hiện tại và quá khứ",
+          "head": ["", "нести́", "вести́", "везти́"],
+          "rows": [
+            ["я", "несу́", "веду́", "везу́"],
+            ["ты", "несёшь", "ведёшь", "везёшь"],
+            ["он, она́", "несёт", "ведёт", "везёт"],
+            ["они́", "несу́т", "веду́т", "везу́т"],
+            ["quá khứ: он", "нёс", "вёл", "вёз"],
+            ["quá khứ: она́, они́", "несла́, несли́", "вела́, вели́", "везла́, везли́"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Động từ nhiều hướng: nhóm 2, phụ âm đổi ở ngôi я",
+          "head": ["", "я", "ты", "они́"],
+          "rows": [
+            ["носи́ть", "ношу́", "но́сишь", "но́сят"],
+            ["води́ть", "вожу́", "во́дишь", "во́дят"],
+            ["вози́ть", "вожу́", "во́зишь", "во́зят"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Quá khứ giống đực không có -л",
+          "text": "нести́ → нёс, везти́ → вёз (không có -л). вести́ → вёл (có -л, vì gốc là вед-). Các dạng còn lại thêm -ла, -ли như thường: несла́, вела́, везла́."
+        },
+        {
+          "kind": "table",
+          "caption": "Chọn động từ theo cách đi và theo thứ được mang",
+          "head": ["", "Đi bộ", "Bằng xe"],
+          "rows": [
+            ["mang đồ vật", "нести́, носи́ть: несу́ коро́бку", "везти́, вози́ть: везу́ ве́щи на маши́не"],
+            [
+              "dẫn người, dắt con vật",
+              "вести́, води́ть: веду́ сы́на в сад",
+              "везти́, вози́ть: везу́ сы́на в сад на маши́не"
+            ]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я несу́ посы́лку на по́чту.",
+              "vi": "Tôi đang mang bưu kiện ra bưu điện."
+            },
+            {
+              "ru": "Ма́ма ведёт дочь к врачу́.",
+              "vi": "Mẹ đang đưa con gái đi khám bác sĩ."
+            },
+            {
+              "ru": "Грузови́к везёт дива́н в но́вую кварти́ру.",
+              "vi": "Xe tải đang chở ghế sô-pha đến căn hộ mới."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt có nhiều từ cho «mang»: xách, bê, khiêng, ôm, cầm… Tiếng Nga dùng một cặp нести́ / носи́ть cho mọi cách mang khi đi bộ.",
+        "«Đưa con đi học»: nếu đi bộ là вести́, води́ть; nếu chở bằng xe là везти́, вози́ть. Tiếng Việt dùng chung «đưa».",
+        "Người hay con vật được dẫn đứng ở cách 4; danh từ động vật giống đực có cách 4 giống cách 2: веду́ сы́на, вну́ка."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Một hướng hay nhiều hướng, và hai nghĩa riêng: носи́ть «mặc», води́ть «lái»",
+      "id": "a2-15.g.choose",
+      "summary": "Quy tắc chọn giống bài trước: đang mang, đang dẫn tới một đích → нести́, вести́, везти́; thói quen, đi rồi về → носи́ть, води́ть, вози́ть. Ngoài ra носи́ть còn nghĩa «thường mặc, đeo», còn води́ть маши́ну nghĩa «biết lái xe, lái xe».",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "So sánh một hướng và nhiều hướng",
+          "head": ["Một hướng (lúc này, một đích)", "Nhiều hướng (thói quen, khứ hồi)"],
+          "rows": [
+            ["Сейча́с я веду́ сы́на в сад.", "Ка́ждое у́тро я вожу́ сы́на в сад."],
+            ["Брат везёт мои́ кни́ги.", "Брат ча́сто во́зит ве́щи друзе́й."],
+            [
+              "Когда́ я несла́ коро́бку, я уви́дела сосе́дку.",
+              "Вчера́ я носи́ла посы́лку на по́чту. (đi rồi về)"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Nghĩa riêng của động từ nhiều hướng",
+          "text": "носи́ть оде́жду, очки́ = thường mặc quần áo, đeo kính: Она́ но́сит очки́. води́ть маши́ну = lái ô tô: Ты уме́ешь води́ть маши́ну? Ở hai nghĩa này luôn dùng động từ nhiều hướng."
+        },
+        {
+          "kind": "diagram",
+          "caption": "Ba câu hỏi để chọn động từ",
+          "steps": [
+            "Mang đồ vật hay dẫn người, con vật?",
+            "Đi bộ (нести́, вести́) hay bằng xe (везти́)?",
+            "Một lần, một đích (нести́, вести́, везти́) hay thói quen, khứ hồi (носи́ть, води́ть, вози́ть)?"
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Она́ но́сит очки́.",
+              "vi": "Cô ấy đeo kính."
+            },
+            {
+              "ru": "Мой брат хорошо́ во́дит маши́ну.",
+              "vi": "Anh tôi lái xe giỏi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Cô ấy mặc áo đỏ» (hôm nay) = На ней кра́сное пла́тье hoặc Она́ в кра́сном. «Cô ấy hay mặc váy» (thói quen) = Она́ но́сит пла́тья. Không dùng нести́ cho quần áo.",
+        "«Lái xe» = води́ть маши́ну, không dùng е́хать khi nói về kỹ năng: Я не уме́ю води́ть маши́ну.",
+        "вожу́ vừa là ngôi я của води́ть vừa của вози́ть: Я вожу́ сы́на в сад có thể là dắt bộ hoặc chở xe; muốn rõ thì thêm пешко́м hoặc на маши́не."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "е và ё trong cùng một động từ: несу́, несёшь, нёс",
+    "id": "a2-15.pr.e-yo",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi chia нести́, вести́, везти́, trọng âm lúc ở đuôi, lúc ở gốc. Nguyên âm nhấn ở vị trí của е thì viết ё và đọc [o]: несёшь, ведёт, везём, нёс, вёл, вёз. Nguyên âm không nhấn viết е và đọc nhẹ gần [и]: несу́ [nʲɪˈsu], несла́ [nʲɪˈsla]."
+      },
+      {
+        "kind": "table",
+        "caption": "Đọc theo trọng âm",
+        "head": ["Dạng", "Đọc", "Vì sao"],
+        "rows": [
+          ["несу́", "[nʲɪˈsu]", "е không nhấn → [и] nhẹ"],
+          ["несёшь", "[nʲɪˈsʲoʂ]", "đuôi -ёшь mang trọng âm"],
+          ["нёс", "[nʲos]", "một âm tiết, gốc mang trọng âm → ё"],
+          ["несла́", "[nʲɪˈsla]", "trọng âm ở đuôi -ла́, gốc đọc nhẹ"],
+          ["вёз", "[vʲos]", "з cuối từ vô thanh hoá → [s]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Мне везёт!",
+        "text": "везёт ngoài nghĩa «chở» còn có nghĩa «gặp may»: Мне везёт! = Mình gặp may! Тебе́ везёт! = Bạn may thật!"
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay đọc mọi chữ е thành «e» rõ. Ở đây gốc нес- đọc ba kiểu theo trọng âm: [nʲɪs] (несу́), [nʲos] (нёс), và đuôi [sʲo] (несёшь). Nghe kỹ âm tiết mang trọng âm rồi mới đọc."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Что ты несёшь?",
+        "vi": "Bạn đang mang gì thế?"
+      },
+      {
+        "ru": "Я несу́ посы́лку.",
+        "vi": "Tôi đang mang bưu kiện."
+      },
+      {
+        "ru": "Он нёс коро́бку, а она́ несла́ ла́мпу.",
+        "vi": "Anh ấy bê cái thùng, còn cô ấy cầm cái đèn."
+      },
+      {
+        "ru": "Мне сего́дня везёт!",
+        "vi": "Hôm nay mình gặp may!"
+      }
+    ],
+    "exercises": ["a2-15.p17", "a2-15.p18", "a2-15.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-15.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "грузови́к",
+          "right": "xe tải"
+        },
+        {
+          "left": "ле́стница",
+          "right": "cầu thang"
+        },
+        {
+          "left": "коля́ска",
+          "right": "xe đẩy trẻ em"
+        },
+        {
+          "left": "посы́лка",
+          "right": "bưu kiện"
+        },
+        {
+          "left": "новосе́лье",
+          "right": "tiệc tân gia"
+        },
+        {
+          "left": "тяжёлый",
+          "right": "nặng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.carry",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "нести́",
+          "right": "mang khi đi bộ, một hướng"
+        },
+        {
+          "left": "носи́ть",
+          "right": "mang khi đi bộ, nhiều lần"
+        },
+        {
+          "left": "вести́",
+          "right": "dẫn khi đi bộ, một hướng"
+        },
+        {
+          "left": "везти́",
+          "right": "chở bằng xe, một hướng"
+        },
+        {
+          "left": "вози́ть",
+          "right": "chở bằng xe, nhiều lần"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.carry",
+      "difficulty": 1,
+      "text": "Что ты [[0]]? — Коро́бку с кни́гами.",
+      "translation": "Bạn đang bê gì thế? — Thùng sách.",
+      "gaps": [
+        {
+          "answers": ["несёшь"],
+          "options": ["несёшь", "ведёшь", "везёшь"],
+          "traps": [
+            {
+              "answer": "ведёшь",
+              "explain": "вести́ là dẫn người, dắt con vật. Thùng sách là đồ vật mang trên tay → несёшь."
+            },
+            {
+              "answer": "везёшь",
+              "explain": "везти́ là chở bằng xe. Đang bê trên tay → несёшь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.carry",
+      "difficulty": 1,
+      "text": "Ма́ма [[0]] сы́на в де́тский сад пешко́м.",
+      "translation": "Mẹ đang dắt con trai bộ đến nhà trẻ.",
+      "gaps": [
+        {
+          "answers": ["ведёт"],
+          "options": ["ведёт", "несёт", "везёт"],
+          "traps": [
+            {
+              "answer": "несёт",
+              "explain": "нести́ là mang đồ, bế trên tay. Dắt con đi bộ → ведёт."
+            },
+            {
+              "answer": "везёт",
+              "explain": "везти́ là chở bằng xe. пешко́м → ведёт."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.carry",
+      "difficulty": 1,
+      "text": "Грузови́к [[0]] наш дива́н.",
+      "translation": "Xe tải đang chở chiếc ghế sô-pha của chúng tôi.",
+      "gaps": [
+        {
+          "answers": ["везёт"],
+          "options": ["везёт", "несёт", "ведёт"],
+          "traps": [
+            {
+              "answer": "несёт",
+              "explain": "Xe tải không «mang trên tay»: chở bằng xe → везёт."
+            },
+            {
+              "answer": "ведёт",
+              "explain": "вести́ là dẫn người, con vật."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng quá khứ của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.carry",
+      "difficulty": 2,
+      "text": "Вчера́ па́па [[0]] большу́ю коро́бку, а ма́ма [[1]] ла́мпу.",
+      "translation": "Hôm qua bố bê cái thùng to, còn mẹ cầm cái đèn.",
+      "gaps": [
+        {
+          "base": "нести́",
+          "form": "quá khứ, он",
+          "answers": ["нёс"],
+          "traps": [
+            {
+              "answer": "нёсл",
+              "explain": "Giống đực của нести́ không có -л: нёс."
+            },
+            {
+              "answer": "нести́л",
+              "explain": "Quá khứ của нести́: нёс, несла́, несли́."
+            }
+          ]
+        },
+        {
+          "base": "нести́",
+          "form": "quá khứ, она́",
+          "answers": ["несла́"],
+          "traps": [
+            {
+              "answer": "несло́",
+              "explain": "несло́ là giống trung. Chủ ngữ ма́ма là nữ → несла́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng hiện tại của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 2,
+      "text": "Обы́чно я [[0]] сы́на в сад, а сего́дня его́ [[1]] па́па.",
+      "translation": "Thường thì tôi dắt con trai đến nhà trẻ, còn hôm nay bố cháu dắt.",
+      "gaps": [
+        {
+          "base": "води́ть",
+          "form": "ngôi я",
+          "answers": ["вожу́"],
+          "traps": [
+            {
+              "answer": "водю́",
+              "explain": "Ngôi я: д đổi thành ж → вожу́."
+            }
+          ]
+        },
+        {
+          "base": "вести́",
+          "form": "ngôi он",
+          "answers": ["ведёт"],
+          "traps": [
+            {
+              "answer": "водит",
+              "explain": "Hôm nay, một lần → вести́: ведёт."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p08",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 1,
+      "text": "Ка́ждое у́тро сосе́дка [[0]] соба́ку в парк.",
+      "translation": "Sáng nào bà hàng xóm cũng dắt chó ra công viên.",
+      "gaps": [
+        {
+          "answers": ["во́дит"],
+          "options": ["во́дит", "ведёт"],
+          "traps": [
+            {
+              "answer": "ведёт",
+              "explain": "Ка́ждое у́тро là thói quen → во́дит."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p09",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 2,
+      "text": "Мой брат ча́сто [[0]] друзе́й на свое́й маши́не.",
+      "translation": "Anh tôi hay chở bạn bè bằng xe của mình.",
+      "gaps": [
+        {
+          "answers": ["во́зит"],
+          "options": ["во́зит", "везёт", "во́дит"],
+          "traps": [
+            {
+              "answer": "везёт",
+              "explain": "ча́сто là thói quen → во́зит."
+            },
+            {
+              "answer": "во́дит",
+              "explain": "води́ть là dẫn đi bộ hoặc lái xe. Chở người bằng xe → во́зит."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p10",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 1,
+      "text": "Она́ всегда́ [[0]] очки́.",
+      "translation": "Cô ấy lúc nào cũng đeo kính.",
+      "gaps": [
+        {
+          "answers": ["но́сит"],
+          "options": ["но́сит", "несёт"],
+          "traps": [
+            {
+              "answer": "несёт",
+              "explain": "Đeo kính, mặc quần áo thường xuyên → носи́ть: но́сит."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 2,
+      "prompt": "Bạn có biết lái ô tô không?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ты уме́ешь води́ть маши́ну?",
+          "correct": true,
+          "explain": "Lái xe (kỹ năng) = води́ть маши́ну."
+        },
+        {
+          "text": "Ты уме́ешь вести́ маши́ну?",
+          "correct": false,
+          "explain": "Sau уме́ть luôn dùng động từ nhiều hướng: води́ть."
+        },
+        {
+          "text": "Ты уме́ешь вози́ть маши́ну?",
+          "correct": false,
+          "explain": "вози́ть là chở cái gì đó; «lái xe» là води́ть маши́ну."
+        },
+        {
+          "text": "Ты уме́ешь е́хать маши́ну?",
+          "correct": false,
+          "explain": "е́хать không có tân ngữ; «lái xe» là води́ть маши́ну."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p12",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 3,
+      "prompt": "Hôm qua lúc tôi (nữ) đang bê thùng lên tầng, tôi gặp bà hàng xóm.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Вчера́, когда́ я несла́ коро́бку наве́рх, я встре́тила сосе́дку.",
+          "correct": true,
+          "explain": "Lúc đang bê → несла́ (một hướng)."
+        },
+        {
+          "text": "Вчера́, когда́ я носи́ла коро́бку наве́рх, я встре́тила сосе́дку.",
+          "correct": false,
+          "explain": "носи́ла là chuyến đi đã xong hoặc thói quen; ở đây là lúc đang bê."
+        },
+        {
+          "text": "Вчера́, когда́ я нёс коро́бку наве́рх, я встре́тила сосе́дку.",
+          "correct": false,
+          "explain": "Chủ ngữ nữ → несла́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 2,
+      "source": "Сейча́с я веду́ сы́на в сад.",
+      "task": "Nói về thói quen: thêm ка́ждое у́тро.",
+      "answers": ["Ка́ждое у́тро я вожу́ сы́на в сад.", "Я вожу́ сы́на в сад ка́ждое у́тро."],
+      "traps": [
+        {
+          "answer": "Ка́ждое у́тро я веду́ сы́на в сад.",
+          "explain": "Thói quen → động từ nhiều hướng: вожу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p14",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-15.g.carry",
+      "difficulty": 3,
+      "source": "Брат везёт мои́ кни́ги.",
+      "task": "Nói ở quá khứ, lúc đang chở (Когда́…).",
+      "answers": ["Когда́ брат вёз мои́ кни́ги", "Когда́ брат вёз мои́ кни́ги,"],
+      "traps": [
+        {
+          "answer": "Когда́ брат вози́л мои́ кни́ги",
+          "explain": "Lúc đang chở → vẫn một hướng: вёз."
+        },
+        {
+          "answer": "Когда́ брат везл мои́ кни́ги",
+          "explain": "Giống đực của везти́: вёз, không có -л."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p15",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-15.g.carry",
+      "difficulty": 2,
+      "explain": "Tủ là đồ vật, khiêng trên tay → несу́т. вести́ là dẫn người, dắt con vật.",
+      "sentence": "Гру́зчики веду́т шкаф наве́рх.",
+      "errorIndex": 1,
+      "corrections": ["несу́т"],
+      "translation": "Những người bốc vác đang khiêng tủ lên trên.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p16",
+      "type": "mcq",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Лифт не рабо́тает, мы идём по … .",
+      "multiple": false,
+      "options": [
+        {
+          "text": "ле́стнице",
+          "correct": true,
+          "explain": "идти́ по ле́стнице = đi cầu thang bộ (по + cách 3)."
+        },
+        {
+          "text": "теле́жке",
+          "correct": false,
+          "explain": "теле́жка là xe đẩy hàng."
+        },
+        {
+          "text": "коля́ске",
+          "correct": false,
+          "explain": "коля́ска là xe đẩy trẻ em."
+        },
+        {
+          "text": "посы́лке",
+          "correct": false,
+          "explain": "посы́лка là bưu kiện."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Что ты несёшь?"
+      },
+      "prompt": "Trong «несёшь», âm tiết nào được nhấn?",
+      "options": [
+        {
+          "text": "Âm tiết cuối: -сёшь [sʲoʂ]",
+          "correct": true,
+          "explain": "Đuôi -ёшь mang trọng âm; не- đọc nhẹ."
+        },
+        {
+          "text": "Âm tiết đầu: не-",
+          "correct": false,
+          "explain": "Âm tiết đầu đọc nhẹ [nʲɪ]."
+        },
+        {
+          "text": "Cả hai âm tiết nhấn như nhau",
+          "correct": false,
+          "explain": "Mỗi từ tiếng Nga chỉ có một trọng âm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "несу́, несла́, веду́, вела́: trọng âm ở đuôi. вожу́ nhưng во́зишь: trọng âm dời sang gốc từ ngôi ты.",
+      "words": ["несу́", "несёшь", "несла́", "веду́", "вела́", "вожу́", "во́зишь", "грузови́к"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Chọn dạng viết đúng: «Anh ấy đã chở».",
+      "multiple": false,
+      "options": [
+        {
+          "text": "вёз",
+          "correct": true,
+          "explain": "Một âm tiết, gốc mang trọng âm → ё; giống đực không có -л."
+        },
+        {
+          "text": "везла́",
+          "correct": false,
+          "explain": "везла́ là giống cái; «anh ấy» → вёз."
+        },
+        {
+          "text": "вози́л",
+          "correct": false,
+          "explain": "вози́л là quá khứ của вози́ть (nhiều hướng), không phải của везти́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mẹ đang đưa con gái đến bác sĩ (đi bộ).",
+      "answers": ["Ма́ма ведёт дочь к врачу́."],
+      "traps": [
+        {
+          "answer": "Ма́ма несёт дочь к врачу́.",
+          "explain": "нести́ là bế, mang trên tay. Dắt đi bộ → ведёт."
+        },
+        {
+          "answer": "Ма́ма ведёт дочь к врач.",
+          "explain": "к + cách 3: к врачу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Cảm ơn bạn đã giúp!",
+      "answers": ["Спаси́бо за по́мощь!"],
+      "traps": [
+        {
+          "answer": "Спаси́бо для по́мощи!",
+          "explain": "Cảm ơn vì điều gì: спаси́бо за + cách 4."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 2,
+      "explain": "Ка́ждое у́тро là thói quen → вожу́.",
+      "sentence": "Ка́ждое у́тро я веду́ сы́на в сад.",
+      "errorIndex": 3,
+      "corrections": ["вожу́"],
+      "translation": "Sáng nào tôi cũng đưa con trai đến nhà trẻ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-15.g.choose",
+      "difficulty": 2,
+      "explain": "Thói quen mang, đeo (всегда́) → но́сит.",
+      "sentence": "Она́ всегда́ несёт кра́сную су́мку.",
+      "errorIndex": 2,
+      "corrections": ["но́сит"],
+      "translation": "Cô ấy lúc nào cũng mang một chiếc túi đỏ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Гру́зчики несу́т ста́рый шкаф вниз.",
+      "alternatives": ["Ста́рый шкаф гру́зчики несу́т вниз."],
+      "translation": "Những người bốc vác đang khiêng cái tủ cũ xuống dưới.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В суббо́ту Лан е́хала в но́вую кварти́ру. Гру́зчики везли́ дива́н и шкаф, а брат Ка́ти вёз кни́ги на свое́й маши́не. Лифт не рабо́тал, поэ́тому все несли́ ве́щи наве́рх по ле́стнице. Кварти́ра Лан на пя́том этаже́.",
+      "translation": "Thứ Bảy Lan chuyển đến căn hộ mới. Người bốc vác chở ghế sô-pha và tủ, còn anh trai Katya chở sách bằng xe của mình. Thang máy hỏng, nên mọi người khiêng đồ lên bằng cầu thang bộ. Căn hộ của Lan ở tầng năm.",
+      "statements": [
+        {
+          "text": "Anh trai Katya chở sách của Lan.",
+          "answer": "true",
+          "explain": "брат Ка́ти вёз кни́ги на свое́й маши́не."
+        },
+        {
+          "text": "Mọi người đi thang máy lên tầng.",
+          "answer": "false",
+          "explain": "Лифт не рабо́тал… по ле́стнице."
+        },
+        {
+          "text": "Căn hộ của Lan ở tầng ba.",
+          "answer": "false",
+          "explain": "на пя́том этаже́: tầng năm."
+        },
+        {
+          "text": "Lan thuê căn hộ với giá rẻ.",
+          "answer": "ni",
+          "explain": "Bài không nói giá thuê."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: buổi sáng của một người mẹ",
+    "intro": "Một người mẹ kể về buổi sáng của mình.",
+    "audio": [
+      {
+        "ru": "У меня́ сын и дочь. Ка́ждое у́тро я вожу́ сы́на в де́тский сад на маши́не, а дочь сама́ хо́дит в шко́лу. Но сего́дня маши́на не рабо́тает, поэ́тому я веду́ сы́на пешко́м. Сын несёт свой рюкза́к, а я несу́ его́ игру́шку. По доро́ге мы ви́дим на́шу сосе́дку: она́ ведёт соба́ку в парк. А ве́чером я везу́ ба́бушке посы́лку.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Tôi có một con trai và một con gái. Sáng nào tôi cũng chở con trai đến nhà trẻ bằng ô tô, còn con gái tự đi bộ đến trường. Nhưng hôm nay xe hỏng, nên tôi dắt con trai đi bộ. Con trai đeo ba lô của mình, còn tôi cầm đồ chơi của cháu. Dọc đường chúng tôi gặp bà hàng xóm: bà đang dắt chó ra công viên. Còn buổi tối tôi chở một bưu kiện đến cho bà.",
+    "exercises": [
+      {
+        "id": "a2-15.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "У меня́ сын и дочь. Ка́ждое у́тро я вожу́ сы́на в де́тский сад на маши́не, а дочь сама́ хо́дит в шко́лу. Но сего́дня маши́на не рабо́тает, поэ́тому я веду́ сы́на пешко́м. Сын несёт свой рюкза́к, а я несу́ его́ игру́шку. По доро́ге мы ви́дим на́шу сосе́дку: она́ ведёт соба́ку в парк. А ве́чером я везу́ ба́бушке посы́лку.",
+          "voice": "xenia"
+        },
+        "prompt": "Thường ngày người mẹ đưa con trai đến nhà trẻ thế nào?",
+        "options": [
+          {
+            "text": "Chở bằng ô tô",
+            "correct": true,
+            "explain": "Ка́ждое у́тро я вожу́ сы́на в де́тский сад на маши́не."
+          },
+          {
+            "text": "Dắt đi bộ",
+            "correct": false,
+            "explain": "Dắt đi bộ chỉ là hôm nay, vì xe hỏng."
+          },
+          {
+            "text": "Con trai tự đi",
+            "correct": false,
+            "explain": "Người tự đi là con gái (дочь сама́ хо́дит в шко́лу)."
+          },
+          {
+            "text": "Đi xe buýt",
+            "correct": false,
+            "explain": "Bài không nhắc đến xe buýt."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "У меня́ сын и дочь. Ка́ждое у́тро я вожу́ сы́на в де́тский сад на маши́не, а дочь сама́ хо́дит в шко́лу. Но сего́дня маши́на не рабо́тает, поэ́тому я веду́ сы́на пешко́м. Сын несёт свой рюкза́к, а я несу́ его́ игру́шку. По доро́ге мы ви́дим на́шу сосе́дку: она́ ведёт соба́ку в парк. А ве́чером я везу́ ба́бушке посы́лку.",
+          "voice": "xenia"
+        },
+        "prompt": "Ai mang ba lô?",
+        "options": [
+          {
+            "text": "Con trai",
+            "correct": true,
+            "explain": "Сын несёт свой рюкза́к."
+          },
+          {
+            "text": "Người mẹ",
+            "correct": false,
+            "explain": "Người mẹ cầm đồ chơi (я несу́ его́ игру́шку)."
+          },
+          {
+            "text": "Bà hàng xóm",
+            "correct": false,
+            "explain": "Bà hàng xóm đang dắt chó."
+          },
+          {
+            "text": "Con gái",
+            "correct": false,
+            "explain": "Bài không nói con gái mang gì."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 3,
+        "audio": {
+          "ru": "У меня́ сын и дочь. Ка́ждое у́тро я вожу́ сы́на в де́тский сад на маши́не, а дочь сама́ хо́дит в шко́лу. Но сего́дня маши́на не рабо́тает, поэ́тому я веду́ сы́на пешко́м. Сын несёт свой рюкза́к, а я несу́ его́ игру́шку. По доро́ге мы ви́дим на́шу сосе́дку: она́ ведёт соба́ку в парк. А ве́чером я везу́ ба́бушке посы́лку.",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao người mẹ nói «я веду́ сы́на», không phải «вожу́»?",
+        "options": [
+          {
+            "text": "Vì hôm nay, một lần, đi bộ, đang trên đường",
+            "correct": true,
+            "explain": "Một lần, một hướng, đi bộ → веду́."
+          },
+          {
+            "text": "Vì đó là thói quen",
+            "correct": false,
+            "explain": "Thói quen là вожу́ (на маши́не)."
+          },
+          {
+            "text": "Vì chở bằng xe",
+            "correct": false,
+            "explain": "Chở bằng xe là везу́, вожу́."
+          },
+          {
+            "text": "Vì con trai mang ba lô",
+            "correct": false,
+            "explain": "Không liên quan đến việc chọn động từ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: mang, dẫn, chở",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý е đọc nhẹ và ё nhấn: несу́, несёшь, нёс.",
+    "lines": [
+      {
+        "ru": "Что ты несёшь? — Коро́бку с посу́дой.",
+        "vi": "Bạn đang bê gì thế? — Thùng bát đĩa."
+      },
+      {
+        "ru": "Ка́ждое у́тро я вожу́ сы́на в сад.",
+        "vi": "Sáng nào tôi cũng đưa con trai đến nhà trẻ."
+      },
+      {
+        "ru": "Сего́дня я веду́ его́ пешко́м.",
+        "vi": "Hôm nay tôi dắt cháu đi bộ."
+      },
+      {
+        "ru": "Осторо́жно, коро́бка тяжёлая!",
+        "vi": "Cẩn thận, thùng nặng đấy!"
+      },
+      {
+        "ru": "Спаси́бо за по́мощь!",
+        "vi": "Cảm ơn bạn đã giúp!"
+      }
+    ],
+    "tasks": [
+      "Kể 6–8 câu về một ngày chuyển nhà (thật hoặc tưởng tượng): ai mang gì, ai chở gì, dùng нести́, везти́, вести́.",
+      "Kể một thói quen hằng ngày với носи́ть, води́ть, вози́ть (Я ношу́ очки́. Я вожу́ сестру́ в шко́лу…).",
+      "Đóng vai: nhờ bạn giúp chuyển nhà. Nói vật gì nặng, nhắc bạn cẩn thận, cảm ơn và mời dự tân gia."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: ngày chuyển nhà",
+    "exercises": [
+      {
+        "id": "a2-15.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6–8 câu kể về một lần chuyển nhà: ai giúp, ai mang, ai chở gì, có chuyện gì trên đường.",
+        "sample": "Год наза́д мы е́хали в но́вую кварти́ру. Гру́зчики везли́ ме́бель на грузовике́, а мы с бра́том несли́ ма́ленькие коро́бки. Па́па вёз на маши́не на́шу соба́ку. Лифт не рабо́тал, и мы носи́ли ве́щи наве́рх по ле́стнице. Когда́ я несла́ ва́зу, я о́чень боя́лась! Ве́чером мы о́чень уста́ли, но бы́ли ра́ды. В суббо́ту у нас бы́ло новосе́лье.",
+        "sampleTranslation": "Một năm trước chúng tôi chuyển đến căn hộ mới. Người bốc vác chở đồ đạc bằng xe tải, còn tôi và anh trai bê những thùng nhỏ. Bố chở con chó của chúng tôi bằng ô tô. Thang máy hỏng, chúng tôi khuân đồ lên bằng cầu thang bộ. Lúc bê cái bình, tôi rất sợ! Buổi tối chúng tôi rất mệt nhưng vui. Thứ Bảy nhà tôi làm tiệc tân gia.",
+        "criteria": [
+          "Chọn đúng: mang đồ khi đi bộ нести́, носи́ть; dẫn người, con vật вести́, води́ть; chở bằng xe везти́, вози́ть.",
+          "Lúc đang mang, đang chở dùng động từ một hướng (Когда́ я несла́…).",
+          "Quá khứ giống đực đúng: нёс, вёл, вёз.",
+          "Tân ngữ ở cách 4; hướng đi dùng в, на + cách 4 hoặc наве́рх, вниз.",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Xe tải đang chở đồ của chúng tôi đến căn hộ mới.",
+        "answers": [
+          "Грузови́к везёт на́ши ве́щи в но́вую кварти́ру.",
+          "Грузови́к везёт в но́вую кварти́ру на́ши ве́щи."
+        ],
+        "traps": [
+          {
+            "answer": "Грузови́к несёт на́ши ве́щи в но́вую кварти́ру.",
+            "explain": "Xe tải chở → везёт."
+          },
+          {
+            "answer": "Грузови́к везёт на́ши ве́щи в но́вой кварти́ре.",
+            "explain": "Hướng đi: в + cách 4 (в но́вую кварти́ру)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: новосе́лье",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Chuyển đến nhà mới, người Nga thường mời bạn bè đến dự новосе́лье. Khách mang quà cho ngôi nhà: đồ dùng nhà bếp, cây cảnh, bánh. Theo một phong tục dân gian cũ, khi vào nhà mới, người ta thả con mèo vào trước để mang lại may mắn."
+      },
+      {
+        "kind": "p",
+        "text": "Câu chúc quen thuộc: «С новосе́льем!» (Mừng nhà mới!)."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam có lễ nhập trạch, chọn ngày giờ tốt và mang bếp, gạo, muối vào nhà trước. Bạn có thể kể với bạn Nga: Во Вьетна́ме на новосе́лье несу́т в дом рис и соль."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Nghĩa", "Một hướng", "Nhiều hướng"],
+      "rows": [
+        ["mang đồ (đi bộ)", "нести́: несу́, несёшь; нёс, несла́", "носи́ть: ношу́, но́сишь"],
+        ["dẫn người, con vật (đi bộ)", "вести́: веду́, ведёшь; вёл, вела́", "води́ть: вожу́, во́дишь"],
+        ["chở (bằng xe)", "везти́: везу́, везёшь; вёз, везла́", "вози́ть: вожу́, во́зишь"],
+        ["nghĩa riêng", "—", "носи́ть очки́ (đeo kính), води́ть маши́ну (lái xe)"],
+        ["е / ё", "nhấn → ё: несёшь, нёс", "không nhấn → е đọc nhẹ: несу́, несла́"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-15.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-15.g.carry",
+        "difficulty": 1,
+        "text": "Я [[0]] посы́лку на по́чту.",
+        "translation": "Tôi đang mang bưu kiện ra bưu điện.",
+        "gaps": [
+          {
+            "answers": ["несу́"],
+            "options": ["несу́", "веду́", "везу́"],
+            "traps": [
+              {
+                "answer": "веду́",
+                "explain": "вести́ là dẫn người, con vật."
+              },
+              {
+                "answer": "везу́",
+                "explain": "везти́ là chở bằng xe."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-15.g.choose",
+        "difficulty": 1,
+        "text": "Ка́ждый день па́па [[0]] нас в шко́лу на маши́не.",
+        "translation": "Ngày nào bố cũng chở chúng tôi đến trường bằng ô tô.",
+        "gaps": [
+          {
+            "answers": ["во́зит"],
+            "options": ["во́зит", "везёт", "во́дит"],
+            "traps": [
+              {
+                "answer": "везёт",
+                "explain": "Thói quen (ка́ждый день) → во́зит."
+              },
+              {
+                "answer": "во́дит",
+                "explain": "Chở bằng xe → вози́ть."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t03",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-15.g.choose",
+        "difficulty": 1,
+        "text": "Смотри́, сосе́дка [[0]] соба́ку.",
+        "translation": "Nhìn kìa, bà hàng xóm đang dắt chó.",
+        "gaps": [
+          {
+            "answers": ["ведёт"],
+            "options": ["ведёт", "во́дит"],
+            "traps": [
+              {
+                "answer": "во́дит",
+                "explain": "Смотри́! — đang dắt lúc này → ведёт."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t04",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng quá khứ của động từ trong ngoặc.",
+        "skill": "grammar",
+        "grammarPoint": "a2-15.g.carry",
+        "difficulty": 2,
+        "text": "Вчера́ брат [[0]] мои́ кни́ги, а сестра́ [[1]] посу́ду.",
+        "translation": "Hôm qua anh tôi chở sách của tôi, còn chị tôi bê bát đĩa.",
+        "gaps": [
+          {
+            "base": "везти́",
+            "form": "quá khứ, он",
+            "answers": ["вёз"],
+            "traps": [
+              {
+                "answer": "везл",
+                "explain": "Giống đực: вёз, không có -л."
+              }
+            ]
+          },
+          {
+            "base": "нести́",
+            "form": "quá khứ, она́",
+            "answers": ["несла́"],
+            "traps": [
+              {
+                "answer": "несло́",
+                "explain": "несло́ là giống trung. сестра́ là nữ → несла́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t05",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-15.g.choose",
+        "difficulty": 2,
+        "text": "Ле́на не уме́ет [[0]] маши́ну.",
+        "translation": "Lena không biết lái ô tô.",
+        "gaps": [
+          {
+            "answers": ["води́ть"],
+            "options": ["води́ть", "вести́", "вози́ть"],
+            "traps": [
+              {
+                "answer": "вести́",
+                "explain": "Sau уме́ть → nhiều hướng; lái xe là води́ть маши́ну."
+              },
+              {
+                "answer": "вози́ть",
+                "explain": "вози́ть là chở; «lái xe» là води́ть маши́ну."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t06",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-15.g.choose",
+        "difficulty": 2,
+        "prompt": "Cô ấy đeo kính.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Она́ но́сит очки́.",
+            "correct": true,
+            "explain": "Thường đeo, mặc → носи́ть."
+          },
+          {
+            "text": "Она́ несёт очки́.",
+            "correct": false,
+            "explain": "несёт là đang cầm mang đi đâu đó."
+          },
+          {
+            "text": "Она́ во́дит очки́.",
+            "correct": false,
+            "explain": "води́ть là dẫn, lái."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t07",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "a2-15.g.choose",
+        "difficulty": 2,
+        "source": "Сейча́с я везу́ сестру́ в шко́лу.",
+        "task": "Nói về thói quen: thêm ка́ждый день.",
+        "answers": ["Ка́ждый день я вожу́ сестру́ в шко́лу.", "Я вожу́ сестру́ в шко́лу ка́ждый день."],
+        "traps": [
+          {
+            "answer": "Ка́ждый день я везу́ сестру́ в шко́лу.",
+            "explain": "Thói quen → вожу́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "несу́, несла́ nhấn đuôi; вожу́ nhưng во́зишь; грузови́к, грузовика́ (trọng âm chuyển xuống đuôi).",
+        "words": ["несу́", "несла́", "вожу́", "во́зишь", "грузови́к", "грузовика́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Cẩn thận, thùng nặng đấy!",
+        "answers": ["Осторо́жно, коро́бка тяжёлая!"],
+        "traps": [
+          {
+            "answer": "Осторо́жно, коро́бка тяжёлый!",
+            "explain": "коро́бка giống cái → тяжёлая."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-15.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "наве́рх",
+            "right": "lên trên"
+          },
+          {
+            "left": "вниз",
+            "right": "xuống dưới"
+          },
+          {
+            "left": "по́мощь",
+            "right": "sự giúp đỡ"
+          },
+          {
+            "left": "перее́зд",
+            "right": "việc chuyển nhà"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "motion": [
+    {
+      "id": "a2-15.m01",
+      "route": "one",
+      "mode": "carry",
+      "text": "Что ты [[0]]? — Коро́бку.",
+      "translation": "Bạn đang bê gì thế? — Cái thùng.",
+      "verb": "nesti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "несёшь",
+          "correct": true,
+          "explain": "Đang mang đồ, đi bộ, một hướng → несёшь."
+        },
+        {
+          "text": "но́сишь",
+          "correct": false,
+          "explain": "но́сишь là thói quen."
+        },
+        {
+          "text": "ведёшь",
+          "correct": false,
+          "explain": "ведёшь là dẫn người, dắt con vật."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m02",
+      "route": "one",
+      "mode": "lead",
+      "text": "Сосе́дка [[0]] соба́ку в парк.",
+      "translation": "Bà hàng xóm đang dắt chó ra công viên.",
+      "verb": "vesti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "ведёт",
+          "correct": true,
+          "explain": "Đang dắt con vật tới một đích → ведёт."
+        },
+        {
+          "text": "во́дит",
+          "correct": false,
+          "explain": "во́дит là thói quen."
+        },
+        {
+          "text": "несёт",
+          "correct": false,
+          "explain": "несёт là mang trên tay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m03",
+      "route": "one",
+      "mode": "cargo",
+      "text": "Грузови́к [[0]] наш дива́н.",
+      "translation": "Xe tải đang chở chiếc ghế sô-pha của chúng tôi.",
+      "verb": "vezti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "везёт",
+          "correct": true,
+          "explain": "Đang chở bằng xe, một hướng → везёт."
+        },
+        {
+          "text": "во́зит",
+          "correct": false,
+          "explain": "во́зит là thói quen."
+        },
+        {
+          "text": "несёт",
+          "correct": false,
+          "explain": "несёт là mang khi đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m04",
+      "route": "habit",
+      "mode": "lead",
+      "text": "Ка́ждое у́тро ма́ма [[0]] сы́на в де́тский сад.",
+      "translation": "Sáng nào mẹ cũng dắt con trai đến nhà trẻ.",
+      "verb": "vodit",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "во́дит",
+          "correct": true,
+          "explain": "Thói quen, dẫn người đi bộ → во́дит."
+        },
+        {
+          "text": "ведёт",
+          "correct": false,
+          "explain": "ведёт là một lần, đang dẫn."
+        },
+        {
+          "text": "во́зит",
+          "correct": false,
+          "explain": "во́зит là chở bằng xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m05",
+      "route": "habit",
+      "mode": "cargo",
+      "text": "Брат ча́сто [[0]] друзе́й на маши́не.",
+      "translation": "Anh tôi hay chở bạn bè bằng ô tô.",
+      "verb": "vozit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "во́зит",
+          "correct": true,
+          "explain": "Thói quen, chở bằng xe → во́зит."
+        },
+        {
+          "text": "везёт",
+          "correct": false,
+          "explain": "везёт là một lần, đang chở."
+        },
+        {
+          "text": "во́дит",
+          "correct": false,
+          "explain": "во́дит là dẫn đi bộ hoặc lái xe; chở người là во́зит."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m06",
+      "route": "habit",
+      "mode": "carry",
+      "text": "Я всегда́ [[0]] с собо́й зонт.",
+      "translation": "Tôi lúc nào cũng mang theo ô.",
+      "verb": "nosit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "ношу́",
+          "correct": true,
+          "explain": "Thói quen mang theo → ношу́."
+        },
+        {
+          "text": "несу́",
+          "correct": false,
+          "explain": "несу́ là đang mang một lần."
+        },
+        {
+          "text": "вожу́",
+          "correct": false,
+          "explain": "вожу́ là dẫn hoặc chở; ô thì mang trên tay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m07",
+      "route": "one",
+      "mode": "carry",
+      "text": "Когда́ я [[0]] посы́лку на по́чту, я встре́тила Ка́тю.",
+      "translation": "Lúc tôi đang mang bưu kiện ra bưu điện thì gặp Katya.",
+      "verb": "nesti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "несла́",
+          "correct": true,
+          "explain": "Lúc đang mang (nền cho việc khác) → несла́."
+        },
+        {
+          "text": "носи́ла",
+          "correct": false,
+          "explain": "носи́ла là chuyến đi đã xong; ở đây là lúc đang mang."
+        },
+        {
+          "text": "везла́",
+          "correct": false,
+          "explain": "везла́ là chở bằng xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m08",
+      "route": "round",
+      "mode": "carry",
+      "text": "Вчера́ я [[0]] посы́лку на по́чту.",
+      "translation": "Hôm qua tôi đã mang bưu kiện ra bưu điện (rồi về).",
+      "verb": "nosit",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "носи́ла",
+          "correct": true,
+          "explain": "Đi tới rồi về, chuyến đi đã xong → носи́ла."
+        },
+        {
+          "text": "несла́",
+          "correct": false,
+          "explain": "несла́ là lúc đang mang; hình vẽ là đi rồi về."
+        },
+        {
+          "text": "вози́ла",
+          "correct": false,
+          "explain": "вози́ла là chở bằng xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m09",
+      "route": "one",
+      "mode": "lead",
+      "text": "Когда́ па́па [[0]] сы́на в шко́лу, начался́ дождь.",
+      "translation": "Lúc bố đang dắt con trai đến trường thì trời đổ mưa.",
+      "verb": "vesti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "вёл",
+          "correct": true,
+          "explain": "Lúc đang dẫn → вёл (quá khứ của вести́)."
+        },
+        {
+          "text": "води́л",
+          "correct": false,
+          "explain": "води́л là chuyến đi đã xong hoặc thói quen."
+        },
+        {
+          "text": "вёз",
+          "correct": false,
+          "explain": "вёз là chở bằng xe; hình vẽ là đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-15.m10",
+      "route": "one",
+      "mode": "cargo",
+      "text": "Когда́ брат [[0]] мои́ кни́ги, была́ про́бка.",
+      "translation": "Lúc anh tôi đang chở sách của tôi thì bị tắc đường.",
+      "verb": "vezti",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "вёз",
+          "correct": true,
+          "explain": "Lúc đang chở bằng xe → вёз."
+        },
+        {
+          "text": "вози́л",
+          "correct": false,
+          "explain": "вози́л là chuyến đi đã xong hoặc thói quen."
+        },
+        {
+          "text": "нёс",
+          "correct": false,
+          "explain": "нёс là mang khi đi bộ; tắc đường thì đang đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

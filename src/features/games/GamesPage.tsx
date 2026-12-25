@@ -1,6 +1,6 @@
 /**
- * Trang Trò chơi (CLAUDE.md mục 7): bốn trò, chỉ dùng từ của các bài đã học, có chọn độ khó.
- * Mở trò: #/games?g=match|listen|stress|cases&d=easy|medium|hard. Kỷ lục và từ hay sai lưu trong meta.
+ * Trang Trò chơi (CLAUDE.md mục 7): năm trò, chỉ dùng từ của các bài đã học, có chọn độ khó.
+ * Mở trò: #/games?g=match|listen|stress|cases|motion&d=easy|medium|hard. Kỷ lục và từ hay sai lưu trong meta.
  */
 import { Lock, RotateCcw, Trophy } from 'lucide-preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
@@ -29,6 +29,7 @@ import {
   eligible,
   gameScore,
   isBetter,
+  learnedMotion,
   learnedWords,
   rng,
   unitLearned,
@@ -43,7 +44,7 @@ import { addWordCards, recordGame } from '../../lib/progress';
 import { getStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
 import { Burst } from '../exercises/Burst';
-import { CasesGame, ListenGame, MatchGame, StressGame, type GameResult } from './games';
+import { CasesGame, ListenGame, MatchGame, MotionGame, StressGame, type GameResult } from './games';
 import r from '../exercises/Exercise.module.css';
 import g from './Games.module.css';
 
@@ -69,9 +70,21 @@ const INFO: Record<GameId, { title: string; lead: string; art: ArtName; unit?: s
     art: 'game-cases',
     unit: 'danh từ',
   },
+  motion: {
+    title: 'Động từ chuyển động',
+    lead: 'Nhìn hình đường đi — một hướng, đi rồi về, nhiều lần hay qua lại — rồi chọn động từ cho đúng: идти́ hay ходи́ть, е́хать hay е́здить…',
+    art: 'game-motion',
+    unit: 'tình huống',
+  },
 };
 
-const GAME = { match: MatchGame, listen: ListenGame, stress: StressGame, cases: CasesGame };
+const GAME = {
+  match: MatchGame,
+  listen: ListenGame,
+  stress: StressGame,
+  cases: CasesGame,
+  motion: MotionGame,
+};
 
 const DIFF: { value: Difficulty; label: string }[] = [
   { value: 'easy', label: 'Dễ' },
@@ -101,7 +114,11 @@ async function loadWords(): Promise<{
       if (b) best[bestKey(game, d.value)] = b;
     }
   const nextUnit = catalog.levels.flatMap((l) => l.units).find((u) => !unitLearned(byId.get(u.id)));
-  return { words: learnedWords(units, progress), best, nextUnit };
+  return {
+    words: [...learnedWords(units, progress), ...learnedMotion(units, progress)],
+    best,
+    nextUnit,
+  };
 }
 
 export default function GamesPage({ route }: PageProps) {
@@ -115,7 +132,8 @@ export default function GamesPage({ route }: PageProps) {
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
   const { words, best, nextUnit } = st.data;
-  const noWords = words.length < MIN_WORDS.match;
+  const vocab = words.filter((w) => !w.motion);
+  const noWords = vocab.length < MIN_WORDS.match;
 
   return (
     <section>
@@ -127,7 +145,7 @@ export default function GamesPage({ route }: PageProps) {
         <p class="muted">
           {noWords
             ? 'Trò chơi dùng từ của các bài bạn đã học — học xong phần «Từ mới» của một Unit là mở.'
-            : `Đang dùng ${words.length} từ từ các bài bạn đã học.`}
+            : `Đang dùng ${vocab.length} từ từ các bài bạn đã học.`}
         </p>
         {!noWords && (
           <Segmented label="Độ khó" options={DIFF} value={diff} onChange={setDiff} columns={3} />
@@ -167,6 +185,13 @@ export default function GamesPage({ route }: PageProps) {
                         >
                           Chơi
                         </LinkButton>
+                      </div>
+                    ) : id === 'motion' && !words.some((w) => w.motion) ? (
+                      <div class={g.unlock}>
+                        <p>
+                          <strong>Cách mở:</strong> học xong phần «Từ mới» của Unit A2-13 «Куда́ ты
+                          идёшь?» — Unit đầu tiên về động từ chuyển động.
+                        </p>
                       </div>
                     ) : noWords ? (
                       <div class={g.unlock}>
@@ -322,7 +347,11 @@ function GamePlay({
             </p>
             {result.missed.length > 0 && (
               <>
-                <p class="muted">Những từ cần ôn thêm (sẽ xuất hiện trước ở lượt sau):</p>
+                <p class="muted">
+                  {game === 'motion'
+                    ? 'Những câu cần luyện lại (sẽ xuất hiện trước ở lượt sau):'
+                    : 'Những từ cần ôn thêm (sẽ xuất hiện trước ở lượt sau):'}
+                </p>
                 <ul class={g.missed}>
                   {result.missed.map((w) => (
                     <li key={w.id}>
@@ -339,13 +368,17 @@ function GamePlay({
                   onClick={async () => {
                     for (const u of missedUnits)
                       await addWordCards(
-                        result.missed.filter((w) => w.unitId === u).map((w) => w.id),
+                        result.missed.filter((w) => w.unitId === u).map((w) => w.entryId ?? w.id),
                         u,
                       );
                     setAdded(true);
                   }}
                 >
-                  {added ? 'Đã thêm vào ôn tập' : 'Thêm các từ này vào ôn tập'}
+                  {added
+                    ? 'Đã thêm vào ôn tập'
+                    : game === 'motion'
+                      ? 'Thêm các động từ này vào ôn tập'
+                      : 'Thêm các từ này vào ôn tập'}
                 </Button>
               </>
             )}
