@@ -64,6 +64,7 @@ export function Feedback({ verdict, messages = [], explain, expected, bucket, in
           big
           block
           onClick={chrome.onContinue}
+          data-hotkey="enter"
         >
           {chrome.continueLabel ?? t('common.continue')}
         </Button>

@@ -7,12 +7,16 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Exercise } from '../../../content/schema';
 import { Immersive } from '../../components/Immersive';
 import { Button, Card, cls } from '../../components/ui';
+import { answerFeedback } from '../../lib/feedback';
 import { t } from '../../lib/i18n';
 import { recordExercise } from '../../lib/progress';
+import { currentSettings } from '../../lib/store';
 import { ChromeContext } from './chrome';
 import { ExerciseView } from './ExerciseView';
 import type { Outcome } from './shared';
 import { Burst } from './Burst';
+import { focusKind, hotkeyAction, runHotkey } from './hotkeys';
+import { TapAudioContext } from './tapAudio';
 import s from './Exercise.module.css';
 
 interface Props {
@@ -31,6 +35,8 @@ interface Props {
   autoStart?: boolean;
   /** Gọi khi đóng màn hình bài tập (thoát hoặc xong). */
   onClose?: () => void;
+  /** Tắt «chạm chữ Nga để nghe» (bài thi thử: giữ điều kiện như phòng thi). */
+  noTapAudio?: boolean;
   best?: number | null;
 }
 
@@ -74,6 +80,7 @@ function RunnerScreen({
   passPercent,
   label,
   onExit,
+  noTapAudio,
 }: Props & { onExit: () => void }) {
   const [i, setI] = useState(0);
   const [outcomes, setOutcomes] = useState<(Outcome | null)[]>(() => exercises.map(() => null));
@@ -81,12 +88,27 @@ function RunnerScreen({
   const finished = i >= exercises.length;
   const current = exercises[i];
   const resultRef = useRef<HTMLHeadingElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
+  const footRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     if (finished) resultRef.current?.focus();
   }, [finished]);
 
+  // Phím tắt trên máy tính: 1–9 chọn, Enter kiểm tra / tiếp tục, Space nghe lại (xem hotkeys.ts).
+  useEffect(() => {
+    if (finished) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.defaultPrevented || !stage.current) return;
+      const a = hotkeyAction(e, focusKind(document.activeElement));
+      if (a && runHotkey(a, stage.current, footRef.current)) e.preventDefault();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [finished]);
+
   const done = (o: Outcome) => {
+    answerFeedback(o.verdict, currentSettings());
     setOutcomes((arr) => arr.map((x, j) => (j === i ? o : x)));
     if (current) void recordExercise({ ...o, exercise: current }, { unitId, source });
   };
@@ -135,8 +157,9 @@ function RunnerScreen({
         ) : undefined
       }
     >
-      {(footer) =>
-        finished ? (
+      {(footer) => {
+        footRef.current = footer;
+        return finished ? (
           <div class={s.result}>
             <span class={cls(s.resultIcon, passed ? s.resultOk : s.resultTry)} aria-hidden="true">
               <Trophy size={44} />
@@ -165,16 +188,19 @@ function RunnerScreen({
               continueLabel: i + 1 < exercises.length ? t('common.continue') : t('ex.seeResult'),
             }}
           >
-            <ExerciseView
-              key={`${current!.id}-${round}`}
-              ex={current!}
-              bucket={bucket}
-              onDone={done}
-              headingLevel={2}
-            />
+            <TapAudioContext.Provider value={!noTapAudio}>
+              {/* Câu mới trượt nhẹ vào (chỉ khi không giảm chuyển động, xem Exercise.module.css). */}
+              <div ref={stage} key={`${current!.id}-${round}`} class={s.stage}>
+                <ExerciseView ex={current!} bucket={bucket} onDone={done} headingLevel={2} />
+              </div>
+              <p class={s.hotkeyHint} aria-hidden="true">
+                Phím tắt: <kbd>1</kbd>–<kbd>9</kbd> chọn · <kbd>Enter</kbd> kiểm tra / tiếp ·{' '}
+                <kbd>Space</kbd> nghe lại
+              </p>
+            </TapAudioContext.Provider>
           </ChromeContext.Provider>
-        )
-      }
+        );
+      }}
     </Immersive>
   );
 }

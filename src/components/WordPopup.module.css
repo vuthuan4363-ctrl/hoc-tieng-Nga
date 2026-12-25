@@ -28,10 +28,8 @@
     border-radius: var(--r-lg);
   }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .dialog[open] {
-    animation: pop var(--dur) var(--ease);
-  }
+:global([data-motion='full']) .dialog[open] {
+  animation: pop var(--dur) var(--ease);
 }
 @keyframes pop {
   from {

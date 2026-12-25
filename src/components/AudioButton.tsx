@@ -20,9 +20,11 @@ interface Props extends PlayRequest {
   round?: boolean;
   /** Nghe chậm (SLOW_RATE, giữ cao độ), biểu tượng con ốc sên. */
   slow?: boolean;
+  /** Nút «nghe lại» của câu: phím Space ở màn hình bài tập bấm nút này. */
+  replayHotkey?: boolean;
 }
 
-export function AudioButton({ label, withText, small, round, slow, ...rest }: Props) {
+export function AudioButton({ label, withText, small, round, slow, replayHotkey, ...rest }: Props) {
   const req: PlayRequest = slow ? { ...rest, rate: SLOW_RATE } : rest;
   const id = requestId(req);
   const [playing, setPlaying] = useState(false);
@@ -36,6 +38,7 @@ export function AudioButton({ label, withText, small, round, slow, ...rest }: Pr
       iconOnly={!withText}
       aria-label={playing ? `${t('common.playing')}: ${req.text}` : name}
       aria-pressed={playing}
+      data-hotkey={replayHotkey ? 'replay' : undefined}
       onClick={() => (playing ? stopAudio() : void play(req))}
     >
       {playing ? (

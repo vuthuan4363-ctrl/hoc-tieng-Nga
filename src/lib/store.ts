@@ -42,16 +42,56 @@ export function applySettingsToDocument(s: Settings): void {
   else root.setAttribute('data-theme', s.theme);
   root.setAttribute('data-readable', String(s.readableFont));
   root.style.setProperty('--font-scale', String(s.fontScale));
+  applyMotion(s.motion);
   try {
     // Lưu nhanh để áp dụng giao diện trước khi JS tải xong lần sau (không phải dữ liệu cá nhân).
     localStorage.setItem(
       'htn-theme',
-      JSON.stringify({ theme: s.theme, readable: s.readableFont, scale: s.fontScale }),
+      JSON.stringify({
+        theme: s.theme,
+        readable: s.readableFont,
+        scale: s.fontScale,
+        motion: s.motion,
+      }),
     );
   } catch {
     /* bỏ qua */
   }
 }
+
+/* ---------------- Chuyển động ---------------- */
+
+let motionChoice: Settings['motion'] = 'system';
+let motionQuery: MediaQueryList | null = null;
+
+/** Hệ thống có yêu cầu giảm chuyển động không. */
+function systemReduces(): boolean {
+  if (typeof matchMedia !== 'function') return false;
+  motionQuery ??= matchMedia('(prefers-reduced-motion: reduce)');
+  return motionQuery.matches;
+}
+
+/** Có nên giảm chuyển động không, theo cài đặt và hệ thống. */
+export function reducedMotion(choice: Settings['motion'] = motionChoice): boolean {
+  return choice === 'reduce' || (choice === 'system' && systemReduces());
+}
+
+/**
+ * Đặt `data-motion="reduce" | "full"` trên <html>; CSS chỉ chạy hiệu ứng khi là "full".
+ * Với «theo hệ thống», theo dõi thay đổi của hệ thống để cập nhật ngay.
+ */
+function applyMotion(choice: Settings['motion']): void {
+  motionChoice = choice;
+  const set = () =>
+    document.documentElement.setAttribute('data-motion', reducedMotion() ? 'reduce' : 'full');
+  set();
+  systemReduces(); // tạo motionQuery nếu trình duyệt hỗ trợ
+  if (motionQuery && !motionListening) {
+    motionListening = true;
+    motionQuery.addEventListener?.('change', set);
+  }
+}
+let motionListening = false;
 
 /**
  * Cài đặt đang chờ ghi vào IndexedDB. Ghi IndexedDB là bất đồng bộ: đóng hoặc tải lại trang ngay sau khi đổi cài đặt

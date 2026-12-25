@@ -18,12 +18,14 @@ import { t } from '../../lib/i18n';
 import { isRuVowel, stressedVowelIndex, stripStress } from '../../lib/russian';
 import { CheckButton } from './chrome';
 import { Feedback } from './Feedback';
+import { useTapAudio } from './tapAudio';
 import { seededShuffle, verdictOf, type ExProps } from './shared';
 import s from './Exercise.module.css';
 
 type Match = Extract<Exercise, { type: 'match' }>;
 
 export function MatchExercise({ ex, onDone }: ExProps<Match>) {
+  const tap = useTapAudio(ex);
   const rights = useMemo(
     () =>
       seededShuffle(
@@ -91,7 +93,10 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
                 lang="ru"
                 aria-pressed={left === i}
                 disabled={matchedL.includes(i)}
-                onClick={() => setLeft(i)}
+                onClick={() => {
+                  setLeft(i);
+                  tap?.(p.left);
+                }}
               >
                 {p.left}
               </button>
@@ -106,7 +111,10 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
                 class={cls(s.matchBtn, wrongFlash === r && s.shake)}
                 lang={rightLang}
                 disabled={matchedR.includes(r)}
-                onClick={() => pickRight(r)}
+                onClick={() => {
+                  if (rightLang) tap?.(ex.pairs[r]!.right);
+                  pickRight(r);
+                }}
               >
                 {ex.pairs[r]!.right}
               </button>
@@ -134,6 +142,7 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
 type OrderWords = Extract<Exercise, { type: 'order-words' }>;
 
 export function OrderWordsExercise({ ex, bucket, onDone }: ExProps<OrderWords>) {
+  const tap = useTapAudio(ex);
   const words = useMemo(() => ex.sentence.split(/\s+/), [ex]);
   const bank = useMemo(
     () =>
@@ -188,7 +197,10 @@ export function OrderWordsExercise({ ex, bucket, onDone }: ExProps<OrderWords>) 
                 type="button"
                 class={s.chip}
                 disabled={!!grade}
-                onClick={() => setLine([...line, i])}
+                onClick={() => {
+                  setLine([...line, i]);
+                  tap?.(words[i]!);
+                }}
               >
                 {words[i]}
               </button>

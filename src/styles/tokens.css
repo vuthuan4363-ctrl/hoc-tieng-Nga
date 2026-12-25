@@ -253,12 +253,11 @@
   --head-lh: 1.3;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  :root {
-    --dur: 0ms;
-    --dur-fast: 0ms;
-    --dur-slow: 0ms;
-  }
+/* Giảm chuyển động: data-motion do app đặt theo Cài đặt (theo hệ thống / luôn giảm / luôn bật). */
+:root[data-motion='reduce'] {
+  --dur: 0ms;
+  --dur-fast: 0ms;
+  --dur-slow: 0ms;
 }
 
 /* Màu nhấn của cấp đang xem: đặt data-level="a1"… trên phần tử bọc (trang Unit, nhóm cấp ở Lộ trình). */

@@ -73,7 +73,31 @@ export default function AboutPage() {
           <li>
             Bản ghi âm giọng nói chỉ nằm trong bộ nhớ của tab đang mở, không được lưu hay gửi đi.
           </li>
+          <li>
+            «Chạm chữ Nga để nghe» trong bài tập phát file audio đóng gói sẵn; chữ chưa có file thì
+            chỉ dùng giọng đọc tiếng Nga cài sẵn trên máy (không dùng giọng đọc trực tuyến của trình
+            duyệt).
+          </li>
         </ul>
+      </Card>
+      <Card>
+        <h2 id="hotkeys">Phím tắt khi làm bài tập (máy tính)</h2>
+        <ul>
+          <li>
+            <kbd>1</kbd>–<kbd>9</kbd>: chọn đáp án thứ 1–9 (trắc nghiệm, chọn từ, đúng / sai).
+          </li>
+          <li>
+            <kbd>Enter</kbd>: kiểm tra, rồi sang câu tiếp theo.
+          </li>
+          <li>
+            <kbd>Space</kbd>: nghe lại câu; khi đang gõ trong ô trả lời thì dùng <kbd>Ctrl</kbd> +{' '}
+            <kbd>Space</kbd>.
+          </li>
+        </ul>
+        <p>
+          Khi một nút đang được chọn (có viền focus), <kbd>Enter</kbd> và <kbd>Space</kbd> bấm nút
+          đó như bình thường, nên trình đọc màn hình và người dùng bàn phím không bị ảnh hưởng.
+        </p>
       </Card>
       <Card>
         <h2>Nội dung</h2>

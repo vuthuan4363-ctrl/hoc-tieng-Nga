@@ -48,6 +48,7 @@ export function CheckButton({
         block={!!footer}
         disabled={disabled}
         onClick={onClick}
+        data-hotkey="enter"
       >
         {label ?? t('common.check')}
       </Button>
