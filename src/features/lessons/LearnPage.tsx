@@ -93,7 +93,7 @@ export default function LearnPage() {
         <h1>Lộ trình học</h1>
         <p class={p.lead}>
           Bảy cấp theo khung CEFR và kỳ thi ТРКИ. Đạt ≥ 80% bài kiểm tra cuối Unit để mở Unit tiếp
-          theo; Unit đang khoá vẫn có thể làm bài kiểm tra để vượt qua.
+          theo; Unit đang khoá vẫn xem trước được và có thể làm bài kiểm tra để vượt qua.
         </p>
       </div>
       <PlanPanel data={st.data.plan} onChanged={st.reload} />
@@ -140,7 +140,7 @@ export default function LearnPage() {
                       const Icon = STATUS_ICON[s];
                       const up = prog.get(u.id);
                       const target =
-                        s === 'locked' ? `/unit/${u.id}/summary` : `/unit/${u.id}/${nextPart(up)}`;
+                        s === 'locked' ? `/unit/${u.id}/goals` : `/unit/${u.id}/${nextPart(up)}`;
                       return (
                         <li key={u.id}>
                           <a class={`${p.listItem} ${p.linkItem}`} href={href(target)}>
@@ -156,7 +156,7 @@ export default function LearnPage() {
                                 {STATUS_TEXT[s]} · {u.minutes} phút · {u.vocabCount} từ ·{' '}
                                 {u.exerciseCount} bài tập
                                 {up && ` · ${unitPercent(up)}%`}
-                                {s === 'locked' && ' · bấm để làm bài kiểm tra vượt cấp'}
+                                {s === 'locked' && ' · bấm để xem trước hoặc kiểm tra vượt cấp'}
                               </span>
                             </span>
                             {up?.testBest != null && (

@@ -19,7 +19,7 @@ import {
   ProgressBar,
 } from '../../components/ui';
 import { playSequence, stopAudio } from '../../lib/audio';
-import { unitStatuses } from '../../lib/course';
+import { nextUnit, unitStatuses } from '../../lib/course';
 import { levelOfUnit, loadCatalog, loadUnit } from '../../lib/data';
 import { markPartDone, recordScore } from '../../lib/progress';
 import { UNIT_PARTS, type UnitPart, type UnitProgress } from '../../lib/storage/types';
@@ -442,6 +442,67 @@ const PARTS: Record<UnitPart, (p: PartProps) => preact.JSX.Element> = {
   summary: Summary,
 };
 
+/**
+ * Unit đang khoá: cho xem trước mục tiêu, thời lượng, chủ điểm và từ mới (chỉ chữ, nghĩa, nút nghe; không bài tập),
+ * kèm đường tới bài kiểm tra vượt cấp và Unit đang mở.
+ */
+function LockedPreview({
+  unit,
+  openUnit,
+}: {
+  unit: Unit;
+  openUnit: { id: string; titleRu: string } | null;
+}) {
+  return (
+    <div class="stack" data-testid="locked-preview">
+      <Card>
+        <p>
+          <Lock size={18} aria-hidden="true" /> Unit này đang khoá. Bạn có thể xem trước nội dung
+          dưới đây. Để học, hãy đạt bài kiểm tra của Unit trước, hoặc làm bài kiểm tra vượt cấp của
+          Unit này.
+        </p>
+        <div class="row">
+          <LinkButton variant="primary" href={href(`/unit/${unit.id}/summary`)}>
+            Làm bài kiểm tra vượt cấp
+          </LinkButton>
+          {openUnit && openUnit.id !== unit.id && (
+            <LinkButton href={href(`/unit/${openUnit.id}`)}>
+              Về bài đang học: <span lang="ru">{openUnit.titleRu}</span>
+            </LinkButton>
+          )}
+        </div>
+      </Card>
+      <section aria-labelledby="preview-goals" class="stack">
+        <h2 id="preview-goals">Xem trước: bạn sẽ học được gì</h2>
+        <Card>
+          <ul>
+            {unit.goals.map((g) => (
+              <li key={g}>{g}</li>
+            ))}
+          </ul>
+          <p class={p.sub}>
+            Thời lượng khoảng {unit.minutes} phút · Chủ điểm: {unit.topics.join(', ')}
+          </p>
+        </Card>
+      </section>
+      <section aria-labelledby="preview-vocab" class="stack">
+        <h2 id="preview-vocab">Từ mới ({unit.vocab.length})</h2>
+        <ul class={p.wordGrid} aria-label="Từ mới của bài">
+          {unit.vocab.map((e) => (
+            <li key={e.id} class={p.listItem}>
+              <AudioButton text={e.ru} bucket={unit.level} voice={e.voice} />
+              <div class={p.listItemMain}>
+                <strong lang="ru">{e.ru}</strong>
+                <span>{e.vi.join('; ')}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  );
+}
+
 export default function UnitPage({ route }: PageProps) {
   const store = useStore();
   const v = useProgressVersion();
@@ -456,10 +517,12 @@ export default function UnitPage({ route }: PageProps) {
       loadCatalog(),
       store.listUnits(),
     ]);
+    const open = nextUnit(catalog, all);
     return {
       unit,
       status: unitStatuses(catalog, all).get(unitId) ?? 'locked',
       progress: all.find((x) => x.unitId === unitId),
+      openUnit: open ? { id: open.id, titleRu: open.titleRu } : null,
     };
   }, [unitId, v]);
 
@@ -482,7 +545,7 @@ export default function UnitPage({ route }: PageProps) {
   if (st.status === 'error')
     return <ErrorState onRetry={st.reload} message="Không tải được bài học này." />;
   if (st.status === 'loading' || !fresh) return <Loading />;
-  const { unit, status, progress } = st.data;
+  const { unit, status, progress, openUnit } = st.data;
   const locked = status === 'locked';
   const idx = UNIT_PARTS.indexOf(part);
   const Part = PARTS[part];
@@ -514,15 +577,7 @@ export default function UnitPage({ route }: PageProps) {
         )}
       </div>
       {locked && part !== 'summary' ? (
-        <Card>
-          <p>
-            <Lock size={18} aria-hidden="true" /> Unit này đang khoá. Hãy đạt bài kiểm tra của Unit
-            trước, hoặc làm bài kiểm tra vượt cấp của Unit này.
-          </p>
-          <LinkButton variant="primary" href={href(`/unit/${unit.id}/summary`)}>
-            Làm bài kiểm tra vượt cấp
-          </LinkButton>
-        </Card>
+        <LockedPreview unit={unit} openUnit={openUnit} />
       ) : (
         <>
           {!locked && (
