@@ -214,3 +214,28 @@ test.describe('Động từ chuyển động', () => {
     expect(await dlg.locator('p.muted').count()).toBeGreaterThan(before);
   });
 });
+
+test('Động từ chuyển động có tiền tố: chỉ học A2-16, A2-17 thì hình là các đường đi mới', async ({
+  page,
+}) => {
+  await gotoApp(page, '/');
+  await markUnitsPassed(page, [
+    { id: 'a2-16', level: 'a2' },
+    { id: 'a2-17', level: 'a2' },
+  ]);
+  await gotoApp(page, '/games');
+  await page.getByRole('radio', { name: 'Khó' }).click();
+  await page.getByRole('link', { name: 'Chơi Động từ chuyển động' }).click();
+  const dlg = page.getByRole('dialog');
+  await expect(dlg.getByText('Câu 1/10')).toBeVisible();
+  const prefixRoute =
+    /Vừa rời nhà|Đã tới đích|Rời khỏi chỗ này|từ ngoài vào trong|từ trong toà nhà ra|ghé vào một chỗ|đến tận một điểm|qua đường|Lặp lại nhiều lần/;
+  for (let i = 0; i < 3; i++) {
+    await expect(dlg.locator('figure svg')).toBeVisible();
+    await expect(dlg.locator('figure').getByText(prefixRoute)).toBeVisible();
+    await dlg.getByRole('group', { name: 'Chọn động từ' }).getByRole('button').first().click();
+    await expect(dlg.getByRole('status').first()).toBeVisible();
+    if (i === 0) await expectNoSeriousA11y(page, 'motion-prefix');
+    await dlg.getByRole('button', { name: /Tiếp tục|Xem kết quả/ }).click();
+  }
+});

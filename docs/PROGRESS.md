@@ -1,10 +1,42 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #19 đã gộp; PR 3a-5a (#20: A2-13…A2-15 + trò «Động từ chuyển động») đang mở
+## Trạng thái: PR #2 đến #20 đã gộp; PR 3a-5b (A2-16, A2-17: động từ chuyển động có tiền tố) đang mở
 
 ## PR đang làm
 
-### PR 3a-5a: động từ chuyển động không tiền tố (nhánh `claude/a2-motion-1798136195`, PR #20)
+### PR 3a-5b: động từ chuyển động có tiền tố (nhánh `claude/a2-prefix-1798161879`)
+
+- [x] **A2-16 «Ко мне пришли́ го́сти»**: по-, при-, у- + идти́ / е́хать (cặp thể прийти́ — приходи́ть, уйти́ — уходи́ть,
+      прие́хать — приезжа́ть, уе́хать — уезжа́ть); к / от + người, у / к / от; пошла́ ↔ ходи́ла ↔ ушла́ ↔ пришла́;
+      20 từ, hội thoại ba giọng nữ, phát âm [j] ở chỗ nối tiền tố (прие́хать, пое́хать), 25 bài luyện, nghe, 10 câu
+      kiểm tra, văn hoá đón khách; 11 tình huống cho trò chơi; 104 đoạn audio.
+- [x] **A2-17 «В метро́ и на вокза́ле»**: в-, вы- (войти́ — входи́ть, вы́йти — выходи́ть) với в, на ↔ из, с; за-, до-,
+      пере- ở mức từ vựng (зайти́, дойти́, дое́хать до…, перейти́, пересе́сть); 19 từ; phát âm ъ sau tiền tố (подъе́зд,
+      отъе́зд, объявле́ние) và trọng âm вы́йти — выходи́ть; văn hoá tàu điện ngầm Moskva; 12 tình huống; 86 đoạn audio.
+- [x] **Trò «Động từ chuyển động»**: thêm 8 kiểu đường đi có hình SVG và chú thích riêng (lên đường, tới nơi, rời đi,
+      vào, ra, ghé qua, đến tận, đi qua); nay có 54 tình huống. DECISIONS mục 46.
+- [x] Minh hoạ `guests`, `metro` (không dùng logo tàu điện ngầm thật).
+- [x] **Bảng tra A2**: mục mới «Động từ chuyển động có tiền tố» (8 tiền tố, cặp thể, giới từ; bảng где / куда́ /
+      отку́да); sửa ghi chú cũ «вёл không có -л» thành đúng: нёс, вёз không có -л, còn вёл có.
+- [x] **Kiểm tra mới: văn bản đưa vào TTS không được có chữ Latin hay tiếng Việt.** Kiểm tra này tìm ra 4 đoạn audio cũ
+      mà giọng máy đọc lẫn chữ Việt: bài viết mẫu A0-02 («Mềm: …», «Cứng: …»), hai câu ví dụ A1-10 («(nam nói)»,
+      «(nữ nói)»), câu kiểm tra A1-19 «(hỏi một bạn nữ)». Đã chuyển chú thích sang bản dịch và sinh lại audio.
+- [x] Lexicon: войти́, вы́йти, перейти́, объявле́ние (B1) và пойти́, прийти́, прие́хать, приходи́ть, уезжа́ть chuyển vào Unit.
+- [x] Test: hình của cả 12 kiểu đường đi × 8 cách đi (unit, happy-dom); e2e chỉ học A2-16, A2-17 thì trò chơi hiện
+      các đường đi mới, không có lỗi axe nghiêm trọng.
+- [x] Whisper kiểm 193 đoạn audio mới hoặc vừa sinh lại: 191 đạt (99,0 %); 2 bị báo đều là từ đơn đọc riêng
+      (та́почки nghe thành «капочки», прихо́жая thành «прихожее»), hiện ở `#/admin/audio`.
+- [x] e2e đầy đủ (375 px và 1280 px): 242 qua; thêm A2-16, A2-17 vào test smoke (4 test, qua).
+- **Audio:** PR thêm 193 file mới hoặc sinh lại (2,06 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 1 673 file
+  16,8 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 82 MB.
+
+**Bước tiếp theo:** 3a-6 — A2-18 «Что лу́чше?» (so sánh hơn, nhất), A2-19 «Е́сли бу́дет хоро́шая пого́да» (е́сли, когда́ +
+tương lai СВ), A2-20 «Что она́ сказа́ла?» (lời nói gián tiếp). Commons: đợt 3 chạy lúc 11:52 UTC 25/12 (trừ khi chủ dự
+án tự chạy `npm run verify:commons:local` trên máy mình).
+
+## PR đã gộp
+
+### PR 3a-5a: động từ chuyển động không tiền tố (nhánh `claude/a2-motion-1798136195`, PR #20, đã gộp)
 
 - [x] **A2-13 «Куда́ ты идёшь?»**: идти́/ходи́ть, е́хать/е́здить ở quá khứ (шла ↔ ходи́ла = была́), thói quen;
       21 từ, hội thoại, 2 điểm ngữ pháp, phát âm -тся/-ться, 25 bài luyện, nghe, 10 câu kiểm tra; 96 đoạn audio.
@@ -17,12 +49,6 @@
 - [x] Minh hoạ `commute`, `voyage`, `moving`, `game-motion`; đã chỉnh để không bị cắt trên điện thoại.
 - [x] Whisper kiểm 298 đoạn audio mới: 293 đạt (98,3 %); 5 bị báo (4 từ đơn hoặc cụm ngắn: е́зжу, путь, вниз,
       по доро́ге; 1 câu có tên Лан), hiện ở `#/admin/audio`.
-
-**Bước tiếp theo:** 3a-5b — A2-16 «Ко мне пришли́ го́сти» (по-, при-, у-; к, от), A2-17 «В метро́ и на вокза́ле»
-(в-, вы-, за-, до-, пере-; из, с; ъ sau tiền tố). Commons: đợt 2 cũng 0 file (xem dưới); chờ chủ dự án chọn thử đợt 3 từ máy đám mây hay tự chạy
-`npm run verify:commons:local` trên máy mình.
-
-## PR đã gộp
 
 ### Commons: tải chậm theo `WIKIMEDIA_CONTACT` (nhánh `claude/charming-archimedes-xbrk6d`, PR #19, đã gộp)
 

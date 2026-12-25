@@ -270,6 +270,18 @@
   stroke-dasharray: 8 7;
   stroke-linecap: round;
 }
+.scenePathFaint {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 3;
+  stroke-dasharray: 3 8;
+  stroke-linecap: round;
+}
+.sceneZebra {
+  fill: none;
+  stroke: var(--card);
+  stroke-width: 9;
+}
 .sceneArrow {
   fill: currentColor;
 }

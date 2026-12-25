@@ -8,7 +8,7 @@ import p from '../pages.module.css';
 
 const LEAD: Partial<Record<Level, string>> = {
   a1: 'Đuôi 6 cách, chia động từ, động từ chuyển động, giới từ và cách đi kèm, số đếm.',
-  a2: 'Đuôi tính từ và đại từ theo cách, đại từ nhân xưng, các nhóm danh từ đặc biệt, giới từ và động từ theo cách, thể động từ, động từ chuyển động.',
+  a2: 'Đuôi tính từ và đại từ theo cách, đại từ nhân xưng, các nhóm danh từ đặc biệt, giới từ và động từ theo cách, thể động từ, động từ chuyển động có và không có tiền tố.',
 };
 
 export default function ReferencePage() {
