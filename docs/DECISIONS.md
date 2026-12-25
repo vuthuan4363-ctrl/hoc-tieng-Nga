@@ -323,3 +323,18 @@ Mỗi mục: quyết định — lý do — hệ quả.
       mẫu; что́бы + quá khứ để sang B1 cùng thức giả định.
     - **Ngữ điệu với ли:** bài chỉ nói điều chắc chắn: câu hỏi trực tiếp dùng ИК-3 ở từ được hỏi; khi chuyển sang ли, từ
       đó lên đầu vế và là trọng tâm, ли không có trọng âm. Không đưa mô tả đường nét chi tiết cho câu gián tiếp.
+48. **Thời gian, tiểu sử và động từ -ся ở cuối A2** (PR 3a-6b, 2026-12-25).
+    - **Tiểu sử người thật chỉ dùng sự kiện công khai, lời tự soạn.** A2-22 kể về Валенти́на Терешко́ва qua hội thoại
+      do dự án viết; chỉ đưa các mốc phổ biến (năm sinh, nơi sinh, nghề trước khi bay, ngày bay, tên gọi «Ча́йка»), không
+      trích hay diễn giải sách, bài báo nào. Ghi chú văn hoá về Гага́рин và Phạm Tuân cũng chỉ ghi ngày tháng.
+    - **Tên riêng và số thứ tự vào lexicon A2.** Яросла́вль, Валенти́на, Терешко́ва, шестна́дцатый, девятна́дцатый,
+      восьмидеся́тый cần cho câu năm và tiểu sử nhưng không phải «từ mới» trọng tâm, nên đặt ở `content/lexicon/a2.json`.
+      Терешко́ва chỉ dùng ở cách 1 vì pymorphy3 không nhận ra dạng biến cách của họ này.
+    - **Từ chuyển từ lexicon vào Unit:** че́рез, наза́д (A2-21) và поступи́ть (từ lexicon B1, A2-22), vì đây là trọng tâm
+      của bài; validate không cho trùng `ru` giữa Unit và lexicon.
+    - **-ся: dạy bốn nghĩa thường gặp, không dạy thuật ngữ.** Bài không dùng các tên «phản thân», «tương hỗ»; chỉ ghi
+      «chính mình», «nhau», «tự diễn ra», «chỉ có dạng -ся», kèm câu hỏi chỉ cách (чем? с кем? чего́?). Bị động bằng -ся
+      (Дом стро́ится) để sang B2 cùng câu bị động.
+    - **Cách đọc -ся / -сь:** bài nói cả cách đọc cứng lẫn mềm đều được chấp nhận ngày nay, và chỉ yêu cầu chắc hai
+      điểm: -тся / -ться đọc liền [цə], và không bỏ -сь ở cuối.
+    - **A2-24 là Unit ôn tập**, không thêm điểm ngữ pháp mới; bảng tổng kết chỉ về các Unit đã học để người học ôn lại.

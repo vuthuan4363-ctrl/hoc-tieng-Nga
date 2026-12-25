@@ -1,10 +1,41 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #21 đã gộp; PR 3a-6a (A2-18…A2-20: so sánh, câu phức, lời nói gián tiếp) đang mở
+## Trạng thái: PR #2 đến #22 đã gộp; PR 3a-6b (A2-21…A2-24: thời gian, tiểu sử, động từ -ся, ôn tập A2) đang mở
 
 ## PR đang làm
 
-### PR 3a-6a: so sánh, câu phức, lời nói gián tiếp (nhánh `claude/a2-complex-1798178231`)
+### PR 3a-6b: thời gian, tiểu sử, động từ -ся, ôn tập A2 (nhánh `claude/a2-final-1798185554`)
+
+- [x] **A2-21 «Запи́сь к врачу́»**: че́рез + cách 4 / cách 4 + наза́д, на + cách 4 (dự định) và за + cách 4 (mất bao
+      lâu để xong), с + cách 2 … до + cách 2; 20 từ, hội thoại đặt lịch khám ở phòng khám (hai giọng nữ), phát âm số
+      đếm trong lời nói nhanh, nghe tin nhắn tự động của phòng khám, văn hoá phòng khám đa khoa và по́лис (số khẩn cấp
+      112, 103 ở Nga; 115 ở Việt Nam); minh hoạ `appointment`; 84 đoạn audio.
+- [x] **A2-22 «Её биогра́фия»**: năm (в … году́, số thứ tự ở cách 6; ngày đủ ở cách 2), kể tiểu sử với роди́лась,
+      око́нчила, поступи́ла, ста́ла + cách 5; hội thoại tự soạn về Валенти́на Терешко́ва (chỉ dùng các sự kiện công khai:
+      sinh năm 1937 gần Яросла́вль, làm ở nhà máy, nhảy dù, bay ngày 16/6/1963, tên gọi «Ча́йка»); phát âm số năm; nghe
+      tiểu sử người bà; văn hoá Гага́рин (12/4/1961) và Phạm Tuân (23/7/1980); minh hoạ `space`; 87 đoạn audio.
+- [x] **A2-23 «Собесе́дование»**: động từ -ся (-ся sau phụ âm, -сь sau nguyên âm; bốn nghĩa: chính mình, nhau, tự
+      diễn ra, chỉ có dạng -ся), cách đi kèm (интересова́ться + cách 5, сове́товаться / обща́ться с + cách 5, боя́ться +
+      cách 2); 24 từ, hội thoại phỏng vấn việc làm thêm, phát âm -тся / -ться = [цə], nghe cuộc gọi báo kết quả, văn
+      hoá phỏng vấn ở Nga; minh hoạ `interview`; 100 đoạn audio.
+- [x] **A2-24 «Росси́я и Вьетна́м»**: Unit ôn tập cuối A2 (6 cách số ít và số nhiều, thể, động từ chuyển động, so
+      sánh, câu phức) qua chủ đề so sánh hai nước; ôn ngữ điệu ИК-1…ИК-5; văn hoá quan hệ hai nước (từ 30/1/1950);
+      minh hoạ `countries`; 83 đoạn audio.
+- [x] **Bảng tra A2**: hai mục mới «Thời gian: че́рез, наза́д, на, за, с… до…, năm» và «Động từ -ся».
+- [x] Lexicon: че́рез, наза́д (A2) và поступи́ть (B1) chuyển vào Unit; thêm tên riêng và số thứ tự dùng trong A2-22
+      vào lexicon A2. DECISIONS mục 48.
+- [ ] Whisper kiểm audio mới.
+- [ ] e2e đầy đủ (375 px và 1280 px).
+- **Audio:** PR thêm 359 file (4,01 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 2 289 file
+  23,7 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 92 MB.
+
+**Bước tiếp theo:** 3a-7 (thư viện đọc A2) cần chủ dự án chọn nguồn văn bản Толсто́й (PLAN-A2 mục 9, câu 3); có thể
+làm trước thi thử Ба́зовый (PLAN-A2 mục 6). Commons: đợt 3 chạy lúc 11:52 UTC 25/12 (trừ khi chủ dự án tự chạy
+`npm run verify:commons:local` trên máy mình).
+
+## PR đã gộp
+
+### PR 3a-6a: so sánh, câu phức, lời nói gián tiếp (nhánh `claude/a2-complex-1798178231`, PR #22, đã gộp)
 
 - [x] **A2-18 «Что лу́чше?»**: so sánh hơn (-ее, dạng riêng лу́чше, ху́же, бо́льше…; чем + cùng cách hoặc cách 2;
       гора́здо, намно́го; на + cách 4 = hơn bao nhiêu) và so sánh nhất (са́мый, лу́чший, бо́льше всего́, лу́чше всех);
@@ -27,11 +58,6 @@
 - [x] e2e đầy đủ (375 px và 1280 px): 252 qua, gồm smoke mới cho a2-18, a2-19, a2-20.
 - **Audio:** PR thêm 257 file (2,88 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 1 930 file
   19,7 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 87 MB.
-
-**Bước tiếp theo:** 3a-6b — A2-21…A2-24 theo `docs/PLAN-A2.md`. Commons: đợt 3 chạy lúc 11:52 UTC 25/12 (trừ khi chủ
-dự án tự chạy `npm run verify:commons:local` trên máy mình).
-
-## PR đã gộp
 
 ### PR 3a-5b: động từ chuyển động có tiền tố (nhánh `claude/a2-prefix-1798161879`, PR #21, đã gộp)
 

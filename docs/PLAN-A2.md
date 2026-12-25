@@ -174,6 +174,8 @@ báo dung lượng audio từng cấp.
 - **Tổng:** khoảng **9 PR**, có thể thành 10–11 nếu tách đôi 3a-5 hoặc 3a-6.
 - **3a-5 đã tách đôi (2026-12-24):** 3a-5a = A2-13…A2-15 (không tiền tố) + trò «Động từ chuyển động»;
   3a-5b = A2-16, A2-17 (có tiền tố).
+- **3a-6 đã tách đôi (2026-12-25):** 3a-6a = A2-18…A2-20 (so sánh, câu phức, lời nói gián tiếp);
+  3a-6b = A2-21…A2-24 (thời gian, tiểu sử, -ся, ôn tập). A2 nay đủ 24 Unit theo bảng mục 3.
 - **Audio:** A1 hiện 19,1 MB cho 24 Unit. Dự kiến A2 khoảng 22–28 MB (câu dài hơn), thư viện đọc A2 khoảng 3–5 MB.
 - **Repo:** hiện khoảng 77 MB (gồm `.git`), dự kiến khoảng 130 MB sau A2, vẫn dưới mức 500 MB.
 

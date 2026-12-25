@@ -1419,14 +1419,14 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
         />
         <rect x="356" y="60" width="4" height="200" fill="#1B2154" />
         <path
-          d="M170 230 Q200 200 230 230"
+          d="M184 108 Q200 88 216 108"
           stroke="#1B2154"
           stroke-width="6"
           fill="none"
           stroke-linecap="round"
         />
-        <circle cx="170" cy="230" r="8" fill="#3D5BF0" />
-        <circle cx="230" cy="230" r="8" fill="#D5283A" />
+        <circle cx="184" cy="108" r="8" fill="#3D5BF0" />
+        <circle cx="216" cy="108" r="8" fill="#D5283A" />
       </g>
     </>
   ),
