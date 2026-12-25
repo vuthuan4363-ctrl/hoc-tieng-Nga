@@ -1,10 +1,10 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #18 đã gộp; PR 3a-5a (A2-13…A2-15 + trò «Động từ chuyển động») đang mở
+## Trạng thái: PR #2 đến #19 đã gộp; PR 3a-5a (#20: A2-13…A2-15 + trò «Động từ chuyển động») đang mở
 
 ## PR đang làm
 
-### PR 3a-5a: động từ chuyển động không tiền tố (nhánh `claude/a2-motion-1798136195`)
+### PR 3a-5a: động từ chuyển động không tiền tố (nhánh `claude/a2-motion-1798136195`, PR #20)
 
 - [x] **A2-13 «Куда́ ты идёшь?»**: идти́/ходи́ть, е́хать/е́здить ở quá khứ (шла ↔ ходи́ла = была́), thói quen;
       21 từ, hội thoại, 2 điểm ngữ pháp, phát âm -тся/-ться, 25 bài luyện, nghe, 10 câu kiểm tra; 96 đoạn audio.
@@ -19,9 +19,21 @@
       по доро́ге; 1 câu có tên Лан), hiện ở `#/admin/audio`.
 
 **Bước tiếp theo:** 3a-5b — A2-16 «Ко мне пришли́ го́сти» (по-, при-, у-; к, от), A2-17 «В метро́ и на вокза́ле»
-(в-, вы-, за-, до-, пере-; из, с; ъ sau tiền tố). Commons: tiếp ở PR riêng «Commons: tải chậm».
+(в-, вы-, за-, до-, пере-; из, с; ъ sau tiền tố). Commons: đợt 2 cũng 0 file (xem dưới); chờ chủ dự án chọn thử đợt 3 từ máy đám mây hay tự chạy
+`npm run verify:commons:local` trên máy mình.
 
 ## PR đã gộp
+
+### Commons: tải chậm theo `WIKIMEDIA_CONTACT` (nhánh `claude/charming-archimedes-xbrk6d`, PR #19, đã gộp)
+
+- [x] (đã gộp ở #18) `npm run verify:commons:local` — lệnh một bước cho máy của chủ dự án; `--dry-run`: 930 từ,
+      1 097 file ứng viên.
+- [x] Theo lựa chọn (b) của chủ dự án: `WIKIMEDIA_CONTACT` (URL repo) trong User-Agent, tối đa 1 yêu cầu/giây, tôn
+      trọng `Retry-After`, dừng đợt sau 5 lần 429 liên tiếp, lưu trạng thái, `--max-files=N` (QUESTIONS mục 15).
+- [ ] **Đợt 1 (24/12/2026, `--max-files=3`): 0 file** — upload.wikimedia.org trả 429 (`Retry-After: 600`) cả 5 lần,
+      script tự dừng.
+- [ ] **Đợt 2 (24/12/2026 23:10 UTC, `--max-files=20`): 0 file** — 429 cả 5 lần ngay từ yêu cầu đầu. Nếu vẫn 429 thì cách (a)
+      (`npm run verify:commons:local` trên máy của chủ dự án) là đường chắc chắn nhất.
 
 ### PR «Kiểm chứng nội dung tự động» (nhánh `claude/charming-archimedes-xbrk6d`, PR #17, đã gộp)
 
@@ -46,7 +58,7 @@ Thay việc chờ người bản ngữ duyệt bằng đối chiếu tự độn
 - [ ] **Bản thu người thật từ Commons / Lingua Libre:** mã đã xong (chọn file đúng trọng âm, chỉ nhận CC0 / CC BY /
       CC BY-SA, ghi tác giả và giấy phép từng file, ưu tiên giọng nữ, kiểm bằng Whisper, MP3 32 kbps mono), nhưng
       **0 / 1 097 file tải được**: upload.wikimedia.org trả 429 cho mọi lần tải trong 1,5 giờ. App vẫn dùng giọng máy.
-      Chủ dự án chọn tự chạy trên máy mình: `npm run verify:commons:local` (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
+      Tiếp tục ở PR #18 (QUESTIONS mục 15). Câu Common Voice cần cho ИК-1…ИК-5: QUESTIONS mục 14
       (`scripts/verify/cv_select.py`).
 - [x] Sửa: nhãn kiểm tự động dài làm `#/admin/audio` tràn ngang 777 px ở khổ điện thoại; xoá 15 file audio cũ không còn
       dùng sau khi sửa trọng âm; bỏ file `.pyc` khỏi git.

@@ -70,6 +70,9 @@ có câu luyện ngữ điệu mới (trường `pronunciation.drill[].ik`).
   cung so với cao độ trung vị của chính câu, thay bằng PSOLA. Chỉnh quá xa giọng gốc làm méo âm, nên script thử
   nhẹ dần (100%, 80%, 65%) và chỉ thay file khi đạt mẫu **và** Whisper còn nghe đúng; không đạt thì giữ audio gốc
   và báo. Chạy lại không chỉnh chồng (nhận ra file đã chỉnh bằng mã băm).
-- **Commons.** Wikimedia giới hạn tốc độ theo IP; script tôn trọng `Retry-After`, lưu giấy phép, file gốc và kết
-  quả kiểm vào `.cache/verify/` để chạy tiếp. `--finalize` dùng phần đã tải mà không gọi mạng.
+- **Commons.** Wikimedia giới hạn tốc độ theo IP. Script gửi User-Agent riêng kèm liên hệ lấy từ biến môi trường
+  `WIKIMEDIA_CONTACT` (không có thì ghi «offline build tool»), tối đa 1 yêu cầu mỗi giây, chờ đúng `Retry-After` khi
+  gặp 429/503, dừng đợt sau 5 lần 429 liên tiếp; `--max-files=N` chia đợt. Giấy phép, file gốc và kết quả kiểm lưu
+  vào `.cache/verify/` để đợt sau chạy tiếp. `--finalize` dùng phần đã tải mà không gọi mạng.
+  Ví dụ: `WIKIMEDIA_CONTACT=https://github.com/vuthuan4363-ctrl/hoc-tieng-Nga npm run verify:commons -- --max-files=50`.
 - **Giấy phép công cụ.** Parselmouth/Praat là GPLv3: chỉ chạy lúc build, không phân phối cùng ứng dụng.
