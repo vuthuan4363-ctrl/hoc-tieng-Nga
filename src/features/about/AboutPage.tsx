@@ -95,8 +95,9 @@ export default function AboutPage() {
           </li>
         </ul>
         <p>
-          Khi một nút đang được chọn (có viền focus), <kbd>Enter</kbd> và <kbd>Space</kbd> bấm nút
-          đó như bình thường, nên trình đọc màn hình và người dùng bàn phím không bị ảnh hưởng.
+          Khi một nút đang được chọn bằng bàn phím (có khung viền nổi bật), <kbd>Enter</kbd> và{' '}
+          <kbd>Space</kbd> bấm nút đó như bình thường, nên trình đọc màn hình và người dùng bàn phím
+          không bị ảnh hưởng.
         </p>
       </Card>
       <Card>

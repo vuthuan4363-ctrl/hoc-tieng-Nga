@@ -95,7 +95,9 @@ test('cài đặt: đổi chế độ tối được lưu sau khi tải lại', 
 // Giả lập đúng trạng thái đó: IndexedDB còn «theo hệ thống», localStorage có bản chờ ghi «tối» (DECISIONS mục 42).
 test('cài đặt chưa kịp ghi vào IndexedDB vẫn được giữ sau khi tải lại', async ({ page }) => {
   await gotoApp(page, '/settings');
-  await expect(page.getByLabel('Theo hệ thống')).toBeChecked();
+  await expect(
+    page.getByRole('group', { name: 'Chế độ màu' }).getByLabel('Theo hệ thống'),
+  ).toBeChecked();
   await page.evaluate(() => {
     localStorage.setItem('htn-theme', JSON.stringify({ theme: 'dark', readable: false, scale: 1 }));
     localStorage.setItem('htn-settings-pending', JSON.stringify({ theme: 'dark' }));
