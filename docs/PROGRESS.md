@@ -8,8 +8,9 @@
 
 Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба́зовый. Mỗi mục là một PR nhỏ, theo thứ tự:
 
-1. [ ] **UX2-1 Sửa lỗi nhỏ**: hình minh hoạ bị cắt ở 375 px; tiêu đề tab giữ tên bài cũ; nhãn bài nối cặp theo loại
-       cặp; xem trước Unit đang khoá.
+1. [x] **UX2-1 Sửa lỗi nhỏ** (PR mở, chờ duyệt): hình minh hoạ không còn bị cắt (vùng chính theo từng hình, trang
+       ẩn `#/admin/art`, e2e cả 60 hình ở 4 khung); tiêu đề tab không giữ tên bài cũ; nhãn bài nối cặp theo loại cặp
+       (trường `kind`); xem trước Unit đang khoá. Vẽ lại hình A2-24 không có cờ (DECISIONS mục 49).
 2. [ ] **UX2-2 Bài tập sống động hơn**: chạm chữ Nga để nghe, âm thanh và rung khi đúng / sai (tắt được), hiệu ứng
        chuyển câu, phím tắt.
 3. [ ] **UX2-3 Bàn phím Kirin** cho mọi ô gõ tiếng Nga, gõ phiên âm Latin, tự ẩn khi máy có bàn phím Nga.

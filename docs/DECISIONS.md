@@ -338,3 +338,24 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Cách đọc -ся / -сь:** bài nói cả cách đọc cứng lẫn mềm đều được chấp nhận ngày nay, và chỉ yêu cầu chắc hai
       điểm: -тся / -ться đọc liền [цə], và không bỏ -сь ở cuối.
     - **A2-24 là Unit ôn tập**, không thêm điểm ngữ pháp mới; bảng tổng kết chỉ về các Unit đã học để người học ôn lại.
+
+49. **Sửa lỗi nhỏ đợt UX 2.0** (PR UX2-1, 2026-12-25).
+    - **Hình minh hoạ: mỗi hình khai báo một dải «vùng chính» theo chiều dọc** (`FOCUS` trong
+      `src/components/illustrations/scenes.tsx`), không đánh dấu từng phần bằng `data-key` như kế hoạch ban đầu.
+      Lý do: các hình có bố cục ngang (nhân vật, vật thể nằm cạnh nhau), chỉ bị cắt theo chiều dọc khi khung dẹt hơn
+      tỉ lệ 400 × 320; một dải đủ để mô tả và kiểm tra. `Illustration` đo khung thật rồi đặt `viewBox` dời theo dải
+      đó (`visibleBand` trong `src/components/illustrationBand.ts`). Mỗi dải cao tối đa 172, vừa khung thấp nhất
+      (trang chủ trên điện thoại 343 × 150). Khung đầu Unit trên điện thoại tăng từ 128 lên 156 px.
+    - **Trang ẩn `#/admin/art`** hiện mọi hình ở bốn khung thật (đầu Unit điện thoại, đầu Unit máy tính, trang chủ,
+      trò chơi) kèm đường viền vùng chính, để người vẽ kiểm tra bằng mắt; e2e kiểm tra vùng chính của cả 60 hình nằm
+      trọn trong khung ở cả 375 px và 1280 px.
+    - **Hình A2-24 vẽ lại không có cờ.** Bản trong PR #23 vẽ cờ Nga và cờ Việt Nam, trái quy tắc trong
+      `docs/design/DESIGN.md` («Không dùng cờ, quốc huy, hay biểu tượng chính trị»). Bản mới: mái vòm củ hành, nón lá
+      và hoa sen, nối bằng đường bay.
+    - **Tiêu đề tab:** `useAsync` cố ý giữ dữ liệu cũ trong lúc tải lại (để không nháy trang). Trang Unit và trang
+      truyện nay so mã Unit / truyện trong dữ liệu với đường dẫn; lệch thì coi như đang tải.
+    - **Bài nối cặp có trường tuỳ chọn `kind`** (`meaning`, `sound`, `pair`). Bỏ trống thì đoán: cột phải toàn chữ Nga
+      → `pair`; lời hướng dẫn nói «âm», «cách đọc» → `sound`; còn lại → `meaning`. Nhãn cột và lời hướng dẫn ẩn cho
+      trình đọc màn hình đổi theo loại. Bốn bài A0 ghi `kind` rõ ràng.
+    - **Unit khoá cho xem trước** mục tiêu, thời lượng, chủ điểm và từ mới (chữ, nghĩa, nút nghe); không có bài tập,
+      các phần khác vẫn khoá. Từ Lộ trình, Unit khoá mở trang xem trước thay vì vào thẳng bài kiểm tra.

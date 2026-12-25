@@ -65,6 +65,9 @@ Xong UX 2.0 thì quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư v
 - Vẫn có nút «Làm bài kiểm tra vượt cấp» và đường dẫn về Unit đang mở.
 - Các phần khác của Unit đang khoá vẫn không vào được.
 
+**Đã làm (khác kế hoạch):** thay vì `data-key` cho từng phần, mỗi hình khai báo một dải vùng chính theo chiều dọc;
+lý do ở DECISIONS mục 49.
+
 ## UX2-2. Bài tập sống động hơn
 
 **Chạm chữ hoặc từ Nga trong bài tập thì phát âm:**
@@ -193,7 +196,7 @@ Xong UX 2.0 thì quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư v
 
 | PR    | Nội dung                    | Trạng thái |
 | ----- | --------------------------- | ---------- |
-| UX2-1 | Sửa lỗi nhỏ                 | đang làm   |
+| UX2-1 | Sửa lỗi nhỏ                 | PR mở      |
 | UX2-2 | Bài tập sống động hơn       | chưa làm   |
 | UX2-3 | Bàn phím Kirin              | chưa làm   |
 | UX2-4 | Động lực hằng ngày          | chưa làm   |
