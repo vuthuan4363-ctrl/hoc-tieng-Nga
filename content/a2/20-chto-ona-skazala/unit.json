@@ -1,0 +1,1816 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-20",
+  "level": "a2",
+  "order": 20,
+  "titleRu": "Что она́ сказа́ла?",
+  "titleVi": "Cô ấy đã nói gì? · lời nói gián tiếp với что, где, ли",
+  "minutes": 50,
+  "art": "message",
+  "topics": ["tin nhắn", "chuyển lời", "học tập"],
+  "goals": [
+    "Kể lại lời người khác: Она́ сказа́ла, что напи́шет ве́чером.",
+    "Chuyển câu hỏi thành câu gián tiếp: Она́ спроси́ла, где ты / придёшь ли ты.",
+    "Đổi ngôi đúng và giữ thì của câu gốc khi chuyển lời.",
+    "Hiểu một tin nhắn thoại ngắn và kể lại nội dung.",
+    "Nhấn đúng từ được hỏi (ИК-3) và đọc ли dính vào từ trước nó."
+  ],
+  "vocab": [
+    {
+      "id": "sprosit",
+      "ru": "спроси́ть",
+      "ipa": "sprɐˈsʲitʲ",
+      "vi": ["hỏi (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "спрошу́",
+        "pres2sg": "спро́сишь",
+        "pres3pl": "спро́сят",
+        "pastM": "спроси́л",
+        "pastF": "спроси́ла",
+        "pastPl": "спроси́ли"
+      },
+      "note": "Cặp thể: спра́шивать (НСВ) — спроси́ть (СВ). Ngôi я đổi с → ш: спрошу́. Hỏi ai: спроси́ть + cách 4 (спроси́ть преподава́теля).",
+      "examples": [
+        {
+          "ru": "Преподава́тель спроси́л, где ты.",
+          "vi": "Thầy giáo hỏi bạn ở đâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "li",
+      "ru": "ли",
+      "ipa": "lʲɪ",
+      "vi": ["có… không (trong câu hỏi gián tiếp)"],
+      "pos": "part",
+      "note": "ли không có trọng âm, luôn đứng ngay sau từ được hỏi: придёшь ли ты, в суббо́ту ли.",
+      "examples": [
+        {
+          "ru": "Она́ спроси́ла, придёшь ли ты.",
+          "vi": "Cô ấy hỏi bạn có đến không."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zabolet",
+      "ru": "заболе́ть",
+      "ipa": "zəbɐˈlʲetʲ",
+      "vi": ["bị ốm, ngã bệnh"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "заболе́ю",
+        "pres2sg": "заболе́ешь",
+        "pres3pl": "заболе́ют",
+        "pastM": "заболе́л",
+        "pastF": "заболе́ла",
+        "pastPl": "заболе́ли"
+      },
+      "note": "заболе́ть = bắt đầu ốm (СВ); боле́ть = đang ốm (НСВ).",
+      "examples": [
+        {
+          "ru": "Лан заболе́ла и не пришла́ на заня́тие.",
+          "vi": "Lan bị ốm và không đến lớp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dolzhen",
+      "ru": "до́лжен",
+      "ipa": "ˈdolʐɨn",
+      "vi": ["phải, có nghĩa vụ"],
+      "pos": "adj",
+      "note": "Tính từ ngắn, chỉ làm vị ngữ. Hoà hợp với chủ ngữ: он до́лжен, она́ должна́, они́ должны́ + động từ nguyên mẫu. Quá khứ: до́лжен был, должна́ была́.",
+      "examples": [
+        {
+          "ru": "Ты должна́ прочита́ть текст.",
+          "vi": "Bạn phải đọc bài khoá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "napomnit",
+      "ru": "напо́мнить",
+      "ipa": "nɐˈpomnʲɪtʲ",
+      "vi": ["nhắc (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "napominat",
+      "forms": {
+        "pres1sg": "напо́мню",
+        "pres2sg": "напо́мнишь",
+        "pres3pl": "напо́мнят",
+        "pastM": "напо́мнил",
+        "pastF": "напо́мнила",
+        "pastPl": "напо́мнили"
+      },
+      "note": "напо́мнить кому́ (cách 3) + что / о чём: напо́мни мне об э́том.",
+      "examples": [
+        {
+          "ru": "Напо́мни мне, что на́до позвони́ть Ка́те.",
+          "vi": "Nhắc mình là phải gọi cho Katya nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "napominat",
+      "ru": "напомина́ть",
+      "ipa": "nəpəmʲɪˈnatʲ",
+      "vi": ["nhắc (nhiều lần)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "napomnit",
+      "forms": {
+        "pres1sg": "напомина́ю",
+        "pres2sg": "напомина́ешь",
+        "pres3pl": "напомина́ют",
+        "pastM": "напомина́л",
+        "pastF": "напомина́ла",
+        "pastPl": "напомина́ли"
+      },
+      "examples": [
+        {
+          "ru": "Ма́ма всегда́ напомина́ет мне, что на́до есть суп.",
+          "vi": "Mẹ lúc nào cũng nhắc tôi phải ăn canh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "novost",
+      "ru": "но́вость",
+      "ipa": "ˈnovəsʲtʲ",
+      "vi": ["tin tức, tin"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "но́вости",
+        "nomPl": "но́вости"
+      },
+      "note": "Số nhiều cách 2, 3, 5, 6 nhấn đuôi: новосте́й, новостя́м.",
+      "examples": [
+        {
+          "ru": "У меня́ хоро́шая но́вость!",
+          "vi": "Mình có tin vui!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["но́вость", "но́вости", "но́вости", "но́вость", "но́востью", "но́вости"],
+        "pl": ["но́вости", "новосте́й", "новостя́м", "но́вости", "новостя́ми", "новостя́х"]
+      }
+    },
+    {
+      "id": "doklad",
+      "ru": "докла́д",
+      "ipa": "dɐˈklat",
+      "vi": ["bài thuyết trình, báo cáo"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "докла́да",
+        "nomPl": "докла́ды"
+      },
+      "note": "де́лать / сде́лать докла́д = thuyết trình.",
+      "viNote": "д cuối từ đọc [t]: [dɐˈklat].",
+      "examples": [
+        {
+          "ru": "В пя́тницу я де́лаю докла́д на семина́ре.",
+          "vi": "Thứ sáu tôi thuyết trình ở xê-mi-na."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["докла́д", "докла́да", "докла́ду", "докла́д", "докла́дом", "докла́де"],
+        "pl": ["докла́ды", "докла́дов", "докла́дам", "докла́ды", "докла́дами", "докла́дах"]
+      }
+    },
+    {
+      "id": "otmenit",
+      "ru": "отмени́ть",
+      "ipa": "ətmʲɪˈnʲitʲ",
+      "vi": ["huỷ, hoãn (buổi học, chuyến đi)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "отменю́",
+        "pres2sg": "отме́нишь",
+        "pres3pl": "отме́нят",
+        "pastM": "отмени́л",
+        "pastF": "отмени́ла",
+        "pastPl": "отмени́ли"
+      },
+      "note": "Отмени́ли (ngôi «họ» không nói rõ ai) = «bị huỷ»: cách nói rất hay gặp.",
+      "examples": [
+        {
+          "ru": "За́втра ле́кцию отмени́ли.",
+          "vi": "Buổi giảng ngày mai bị huỷ rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razgovor",
+      "ru": "разгово́р",
+      "ipa": "rəzɡɐˈvor",
+      "vi": ["cuộc nói chuyện"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "разгово́ра",
+        "nomPl": "разгово́ры"
+      },
+      "examples": [
+        {
+          "ru": "По́сле разгово́ра с преподава́телем мне ста́ло поня́тно.",
+          "vi": "Sau khi nói chuyện với thầy, tôi đã hiểu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["разгово́р", "разгово́ра", "разгово́ру", "разгово́р", "разгово́ром", "разгово́ре"],
+        "pl": ["разгово́ры", "разгово́ров", "разгово́рам", "разгово́ры", "разгово́рами", "разгово́рах"]
+      }
+    },
+    {
+      "id": "uslyshat",
+      "ru": "услы́шать",
+      "ipa": "ʊˈslɨʂətʲ",
+      "vi": ["nghe thấy (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "услы́шу",
+        "pres2sg": "услы́шишь",
+        "pres3pl": "услы́шат",
+        "pastM": "услы́шал",
+        "pastF": "услы́шала",
+        "pastPl": "услы́шали"
+      },
+      "note": "Cặp thể: слы́шать (НСВ) — услы́шать (СВ).",
+      "examples": [
+        {
+          "ru": "Я не услы́шала, что ты сказа́ла.",
+          "vi": "Mình không nghe thấy bạn nói gì."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perespros",
+      "ru": "переспроси́ть",
+      "ipa": "pʲɪrʲɪsprɐˈsʲitʲ",
+      "vi": ["hỏi lại"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "переспрошу́",
+        "pres2sg": "переспро́сишь",
+        "pres3pl": "переспро́сят",
+        "pastM": "переспроси́л",
+        "pastF": "переспроси́ла",
+        "pastPl": "переспроси́ли"
+      },
+      "note": "пере- + спроси́ть: hỏi lại vì chưa nghe rõ hoặc chưa hiểu.",
+      "examples": [
+        {
+          "ru": "Я не поняла́ и переспроси́ла.",
+          "vi": "Mình không hiểu nên hỏi lại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyzdoravlivay",
+      "ru": "выздора́вливай",
+      "ipa": "vɨzdɐˈravlʲɪvəj",
+      "vi": ["mau khoẻ nhé"],
+      "pos": "phrase",
+      "note": "Lời chúc người ốm, nói với người mình gọi là ты.",
+      "examples": [
+        {
+          "ru": "Выздора́вливай! Пей чай и отдыха́й.",
+          "vi": "Mau khoẻ nhé! Uống trà và nghỉ ngơi đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kabinet",
+      "ru": "кабине́т",
+      "ipa": "kəbʲɪˈnʲet",
+      "vi": ["phòng làm việc"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "кабине́та",
+        "nomPl": "кабине́ты"
+      },
+      "examples": [
+        {
+          "ru": "Преподава́тель ждёт тебя́ в кабине́те.",
+          "vi": "Thầy đang đợi bạn ở phòng làm việc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["кабине́т", "кабине́та", "кабине́ту", "кабине́т", "кабине́том", "кабине́те"],
+        "pl": ["кабине́ты", "кабине́тов", "кабине́там", "кабине́ты", "кабине́тами", "кабине́тах"]
+      }
+    },
+    {
+      "id": "strashnyy",
+      "ru": "стра́шный",
+      "ipa": "ˈstraʂnɨj",
+      "vi": ["đáng sợ, nghiêm trọng"],
+      "pos": "adj",
+      "note": "Ничего́ стра́шного = không có gì nghiêm trọng, không sao (cách 2 sau ничего́). г trong -ого đọc [v].",
+      "examples": [
+        {
+          "ru": "— Извини́те, я опозда́ла. — Ничего́ стра́шного.",
+          "vi": "— Xin lỗi, em đến muộn. — Không sao đâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "verno",
+      "ru": "ве́рно",
+      "ipa": "ˈvʲernə",
+      "vi": ["đúng, chính xác"],
+      "pos": "adv",
+      "note": "ве́рно ≈ пра́вильно.",
+      "examples": [
+        {
+          "ru": "Я ве́рно поняла́? Докла́д в пя́тницу?",
+          "vi": "Mình hiểu đúng không? Thuyết trình vào thứ sáu à?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "proshlyy",
+      "ru": "про́шлый",
+      "ipa": "ˈproʂlɨj",
+      "vi": ["trước, vừa rồi (tuần, năm)"],
+      "pos": "adj",
+      "note": "на про́шлой неде́ле (tuần trước) — на сле́дующей неде́ле (tuần sau).",
+      "examples": [
+        {
+          "ru": "На про́шлой неде́ле я была́ в Петербу́рге.",
+          "vi": "Tuần trước mình ở Peterburg."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zachem",
+      "ru": "заче́м",
+      "ipa": "zɐˈt͡ɕem",
+      "vi": ["để làm gì"],
+      "pos": "adv",
+      "note": "почему́ = vì sao (nguyên nhân); заче́м = để làm gì (mục đích).",
+      "examples": [
+        {
+          "ru": "Она́ спроси́ла, заче́м мне э́та кни́га.",
+          "vi": "Cô ấy hỏi mình cần quyển sách này để làm gì."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Cô giáo đã nói gì?",
+    "situation": "Lan bị ốm nên nghỉ học. Masha, bạn cùng phòng, đi học về và kể lại lời cô giáo Anna Petrovna và tin nhắn của Katya.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam, đang ốm",
+        "voice": "kseniya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng phòng",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lan",
+        "ru": "Ма́ша, ну как заня́тие? Что сказа́ла А́нна Петро́вна?",
+        "vi": "Masha, buổi học thế nào? Cô Anna Petrovna nói gì?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Она́ спроси́ла, где ты. Я сказа́ла, что ты заболе́ла.",
+        "vi": "Cô hỏi cậu đâu. Mình nói là cậu bị ốm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А она́ что?",
+        "vi": "Thế cô nói sao?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Сказа́ла, что ничего́ стра́шного, но ты должна́ прочита́ть текст на страни́це со́рок.",
+        "vi": "Cô nói là không sao, nhưng cậu phải đọc bài khoá ở trang bốn mươi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́. А когда́ на́до сдать докла́д?",
+        "vi": "Được. Thế khi nào phải nộp bài thuyết trình?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Она́ сказа́ла, что докла́д бу́дет в пя́тницу. И ещё она́ спроси́ла, смо́жешь ли ты прийти́ в четве́рг.",
+        "vi": "Cô nói là thuyết trình vào thứ sáu. Cô còn hỏi thứ năm cậu có đến được không."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Наве́рное, смогу́. А заче́м?",
+        "vi": "Chắc là được. Mà để làm gì vậy?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Не зна́ю, она́ не сказа́ла. Да, ещё звони́ла Ка́тя. Она́ спра́шивала, пойдёшь ли ты в суббо́ту в кино́.",
+        "vi": "Mình không biết, cô không nói. À, Katya cũng gọi. Cậu ấy hỏi thứ bảy cậu có đi xem phim không."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А ты не зна́ешь, како́й фильм?",
+        "vi": "Cậu có biết phim gì không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Нет. Она́ сказа́ла, что напи́шет тебе́ ве́чером.",
+        "vi": "Không. Cậu ấy nói tối sẽ nhắn cho cậu."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо, что всё передала́! Напо́мни мне за́втра, что на́до позвони́ть в университе́т.",
+        "vi": "Cảm ơn cậu đã chuyển lời hết! Mai nhắc mình phải gọi điện lên trường nhé."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Хорошо́, напо́мню. А сейча́с пей чай и выздора́вливай!",
+        "vi": "Ừ, mình sẽ nhắc. Còn bây giờ uống trà và mau khoẻ nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Lời nói gián tiếp với что: Она́ сказа́ла, что…",
+      "id": "a2-20.g.reported-chto",
+      "summary": "Kể lại lời người khác: сказа́ть / говори́ть / написа́ть + , что + câu. Đổi ngôi cho hợp với người kể (я → она́, ты → я…), nhưng GIỮ NGUYÊN thì của câu gốc: «Я заболе́ла» → Она́ сказа́ла, что заболе́ла; «Я напишу́» → Она́ сказа́ла, что напи́шет. Lời đề nghị, nhờ vả: попроси́ть + động từ nguyên mẫu (Она́ попроси́ла позвони́ть).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Trực tiếp → gián tiếp",
+          "head": ["Lời trực tiếp", "Lời gián tiếp"],
+          "rows": [
+            ["Ка́тя: «Я напишу́ ве́чером».", "Ка́тя сказа́ла, что напи́шет ве́чером."],
+            ["Лан: «Я заболе́ла».", "Лан сказа́ла, что заболе́ла."],
+            [
+              "Преподава́тель: «Ты до́лжен прочита́ть текст».",
+              "Преподава́тель сказа́л, что я до́лжен прочита́ть текст."
+            ],
+            ["Ма́ша: «Ле́кцию отмени́ли».", "Ма́ша сказа́ла, что ле́кцию отмени́ли."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Thì không lùi như tiếng Anh",
+          "text": "Tiếng Nga giữ thì của câu gốc: «Я живу́ в Москве́» → Он сказа́л, что живёт в Москве́ (hiện tại vẫn là hiện tại, dù сказа́л ở quá khứ). Nếu bạn học tiếng Anh, đừng đổi sang quá khứ."
+        },
+        {
+          "kind": "table",
+          "caption": "Đổi ngôi theo người kể",
+          "head": ["Câu gốc", "Ai nói", "Người kể lại nói"],
+          "rows": [
+            ["«Я приду́»", "Ма́ша nói với tôi", "Ма́ша сказа́ла, что придёт."],
+            ["«Ты молоде́ц»", "Ма́ша nói với tôi", "Ма́ша сказа́ла, что я молоде́ц."],
+            ["«Позвони́ мне»", "Ка́тя nhờ tôi", "Ка́тя попроси́ла позвони́ть ей."]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Она́ сказа́ла, что докла́д бу́дет в пя́тницу.",
+              "vi": "Cô ấy nói là buổi thuyết trình vào thứ sáu."
+            },
+            {
+              "ru": "Ка́тя написа́ла, что не смо́жет прийти́.",
+              "vi": "Katya nhắn là không đến được."
+            },
+            {
+              "ru": "Преподава́тель попроси́л прочита́ть текст.",
+              "vi": "Thầy giáo dặn đọc bài khoá."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «nói là…», «bảo rằng…» cũng giữ thì như câu gốc, nên điểm này dễ với người Việt hơn với người học tiếng Anh.",
+        "Tiếng Việt có thể bỏ «là»: «Cô nói mai nghỉ». Tiếng Nga không bỏ được что, và luôn có dấu phẩy trước что."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Câu hỏi gián tiếp: где, когда́… và ли",
+      "id": "a2-20.g.reported-question",
+      "summary": "Câu hỏi có từ để hỏi (где, когда́, куда́, заче́м, почему́, како́й…) → giữ nguyên từ để hỏi: «Где ты?» → Она́ спроси́ла, где я. Câu hỏi có / không (không có từ để hỏi) → dùng ли: đưa từ được hỏi lên đầu vế, đặt ли ngay sau nó: «Ты придёшь?» → Она́ спроси́ла, приду́ ли я. Không dùng что trong câu hỏi gián tiếp.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Có từ để hỏi: giữ nguyên",
+          "head": ["Câu hỏi trực tiếp", "Câu hỏi gián tiếp"],
+          "rows": [
+            ["«Где ты?»", "Она́ спроси́ла, где я."],
+            ["«Когда́ бу́дет докла́д?»", "Лан спроси́ла, когда́ бу́дет докла́д."],
+            ["«Како́й фильм?»", "Я не зна́ю, како́й фильм."],
+            ["«Заче́м ты пришла́?»", "Он спроси́л, заче́м я пришла́."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Có / không: từ được hỏi + ли",
+          "head": ["Câu hỏi trực tiếp", "Câu hỏi gián tiếp"],
+          "rows": [
+            ["«Ты придёшь?»", "Она́ спроси́ла, приду́ ли я."],
+            ["«Ты смо́жешь прийти́ в четве́рг?»", "Она́ спроси́ла, смогу́ ли я прийти́ в четве́рг."],
+            ["«Ты пойдёшь в кино́?»", "Ка́тя спра́шивала, пойду́ ли я в кино́."],
+            ["«В суббо́ту?» (hỏi về ngày)", "Он спроси́л, в суббо́ту ли фильм."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không dùng что trước câu hỏi",
+          "text": "Sai: «Она́ спроси́ла, что ты придёшь». Câu này nghe như «cô ấy hỏi rằng bạn sẽ đến». Đúng: Она́ спроси́ла, придёшь ли ты. ли không bao giờ đứng đầu vế."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я не зна́ю, где она́ живёт.",
+              "vi": "Mình không biết cô ấy sống ở đâu."
+            },
+            {
+              "ru": "Спроси́, мо́жно ли сдать докла́д в понеде́льник.",
+              "vi": "Hỏi xem có thể nộp bài thuyết trình vào thứ hai không."
+            },
+            {
+              "ru": "Она́ спроси́ла, заче́м мне э́та кни́га.",
+              "vi": "Cô ấy hỏi mình cần quyển sách này để làm gì."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «có… không» hoặc «… không» ở cuối: «Cô hỏi bạn có đến không». Tiếng Nga đưa từ được hỏi lên trước và thêm ли: придёшь ли ты.",
+        "Tiếng Việt «hỏi xem…» không cần đổi trật tự từ; tiếng Nga phải đổi: từ được hỏi đứng đầu vế, ngay trước ли."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ИК-3 trong câu hỏi có / không và từ đứng trước ли",
+    "id": "a2-20.pr.ik3-li",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu hỏi có / không trực tiếp dùng ИК-3: giọng vọt lên ở âm nhấn của từ được hỏi. Khi kể lại bằng ли, chính từ đó được đưa lên đầu vế, đứng trước ли và vẫn là từ được nhấn mạnh nhất trong vế. ли không có trọng âm, đọc dính vào từ trước nó: придёшь‿ли."
+      },
+      {
+        "kind": "table",
+        "caption": "Từ được hỏi giữ vai trò trọng tâm",
+        "head": ["Câu hỏi trực tiếp (ИК-3 ↗)", "Câu gián tiếp (từ trước ли được nhấn)"],
+        "rows": [
+          ["Ты ↗придёшь?", "Она́ спроси́ла, придёшь‿ли ты."],
+          ["Ты пойдёшь в ↗кино́?", "Она́ спроси́ла, в кино́‿ли ты пойдёшь."],
+          ["Ты смо́жешь прийти́ в ↗четве́рг?", "Она́ спроси́ла, в четве́рг‿ли ты смо́жешь прийти́."]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay nâng giọng ở cuối câu hỏi (như hỏi «…không?»). Trong tiếng Nga, giọng nâng ở âm nhấn của TỪ ĐƯỢC HỎI, dù từ đó ở đầu hay giữa câu. Đổi từ được nâng là đổi điều bạn hỏi: Ты пойдёшь в ↗кино́? (đi xem phim hay đi đâu khác?) khác với ↗Ты пойдёшь в кино́? (bạn hay người khác?)."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Ты придёшь?",
+        "vi": "Bạn có đến không?"
+      },
+      {
+        "ru": "Она́ спроси́ла, придёшь ли ты.",
+        "vi": "Cô ấy hỏi bạn có đến không."
+      },
+      {
+        "ru": "Ты пойдёшь в кино́?",
+        "vi": "Bạn có đi xem phim không?"
+      },
+      {
+        "ru": "Ка́тя спра́шивала, пойдёшь ли ты в кино́.",
+        "vi": "Katya hỏi bạn có đi xem phim không."
+      }
+    ],
+    "exercises": ["a2-20.p17", "a2-20.p18", "a2-20.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-20.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "спроси́ть",
+          "right": "hỏi"
+        },
+        {
+          "left": "напо́мнить",
+          "right": "nhắc"
+        },
+        {
+          "left": "заболе́ть",
+          "right": "bị ốm"
+        },
+        {
+          "left": "отмени́ть",
+          "right": "huỷ"
+        },
+        {
+          "left": "услы́шать",
+          "right": "nghe thấy"
+        },
+        {
+          "left": "переспроси́ть",
+          "right": "hỏi lại"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "но́вость",
+          "right": "tin tức"
+        },
+        {
+          "left": "докла́д",
+          "right": "bài thuyết trình"
+        },
+        {
+          "left": "разгово́р",
+          "right": "cuộc nói chuyện"
+        },
+        {
+          "left": "кабине́т",
+          "right": "phòng làm việc"
+        },
+        {
+          "left": "заче́м",
+          "right": "để làm gì"
+        },
+        {
+          "left": "ве́рно",
+          "right": "đúng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p03",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-chto",
+      "difficulty": 1,
+      "text": "Лан: «Я заболе́ла». → Лан сказа́ла, [[0]] заболе́ла.",
+      "translation": "Lan nói là cô ấy bị ốm.",
+      "gaps": [
+        {
+          "answers": ["что"],
+          "options": ["что", "ли", "где"],
+          "traps": [
+            {
+              "answer": "ли",
+              "explain": "ли dùng cho câu hỏi; đây là câu kể → что."
+            },
+            {
+              "answer": "где",
+              "explain": "где là từ hỏi nơi chốn; câu gốc là câu kể → что."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-chto",
+      "difficulty": 2,
+      "text": "Ка́тя: «Я напишу́ ве́чером». → Ка́тя сказа́ла, что [[0]] ве́чером.",
+      "translation": "Katya nói là tối cậu ấy sẽ nhắn.",
+      "gaps": [
+        {
+          "answers": ["напи́шет"],
+          "options": ["напи́шет", "напишу́", "написа́ла"],
+          "traps": [
+            {
+              "answer": "напишу́",
+              "explain": "Đổi ngôi: я của Katya → она́ → напи́шет."
+            },
+            {
+              "answer": "написа́ла",
+              "explain": "Giữ thì của câu gốc (tương lai): напи́шет, không lùi về quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-chto",
+      "difficulty": 2,
+      "text": "Ма́ша: «Я живу́ в общежи́тии». → Ма́ша сказа́ла, что [[0]] в общежи́тии.",
+      "translation": "Masha nói là cô ấy sống ở ký túc xá.",
+      "gaps": [
+        {
+          "answers": ["живёт"],
+          "options": ["живёт", "жила́", "живу́"],
+          "traps": [
+            {
+              "answer": "жила́",
+              "explain": "Tiếng Nga không lùi thì: hiện tại giữ hiện tại → живёт."
+            },
+            {
+              "answer": "живу́",
+              "explain": "Đổi ngôi: я → она́ → живёт."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p06",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-chto",
+      "difficulty": 2,
+      "text": "Преподава́тель: «Ты до́лжен прочита́ть текст». → Он сказа́л, что я [[0]] прочита́ть текст.",
+      "translation": "Thầy nói là tôi (nam) phải đọc bài khoá.",
+      "gaps": [
+        {
+          "answers": ["до́лжен"],
+          "options": ["до́лжен", "должна́", "должны́"],
+          "traps": [
+            {
+              "answer": "должна́",
+              "explain": "Người kể là nam (я до́лжен) theo câu gốc «Ты до́лжен»."
+            },
+            {
+              "answer": "должны́",
+              "explain": "должны́ là số nhiều; я (một người, nam) → до́лжен."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-question",
+      "difficulty": 1,
+      "text": "«Где ты?» → Она́ спроси́ла, [[0]] я.",
+      "translation": "Cô ấy hỏi tôi ở đâu.",
+      "gaps": [
+        {
+          "answers": ["где"],
+          "options": ["где", "что", "ли"],
+          "traps": [
+            {
+              "answer": "что",
+              "explain": "Câu hỏi có từ để hỏi → giữ nguyên где, không dùng что."
+            },
+            {
+              "answer": "ли",
+              "explain": "Có từ để hỏi где thì không cần ли."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-question",
+      "difficulty": 1,
+      "text": "«Ты придёшь?» → Она́ спроси́ла, приду́ [[0]] я.",
+      "translation": "Cô ấy hỏi tôi có đến không.",
+      "gaps": [
+        {
+          "answers": ["ли"],
+          "options": ["ли", "что", "е́сли"],
+          "traps": [
+            {
+              "answer": "что",
+              "explain": "Câu hỏi có / không → ли, không phải что."
+            },
+            {
+              "answer": "е́сли",
+              "explain": "е́сли = nếu, không dùng cho câu hỏi gián tiếp ở đây."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-question",
+      "difficulty": 1,
+      "text": "«Когда́ бу́дет докла́д?» → Лан спроси́ла, [[0]] бу́дет докла́д.",
+      "translation": "Lan hỏi khi nào có buổi thuyết trình.",
+      "gaps": [
+        {
+          "answers": ["когда́"],
+          "options": ["когда́", "ли", "что"],
+          "traps": [
+            {
+              "answer": "ли",
+              "explain": "Có từ để hỏi когда́ → giữ nguyên когда́."
+            },
+            {
+              "answer": "что",
+              "explain": "Không dùng что trước câu hỏi gián tiếp."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-chto",
+      "difficulty": 2,
+      "text": "«Позвони́ мне!» → Ка́тя попроси́ла [[0]] ей.",
+      "translation": "Katya nhờ gọi cho cậu ấy.",
+      "gaps": [
+        {
+          "answers": ["позвони́ть"],
+          "options": ["позвони́ть", "позвони́", "позвоню́"],
+          "traps": [
+            {
+              "answer": "позвони́",
+              "explain": "Sau попроси́ть dùng động từ nguyên mẫu: позвони́ть."
+            },
+            {
+              "answer": "позвоню́",
+              "explain": "Sau попроси́ть dùng nguyên mẫu: позвони́ть."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p11",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-question",
+      "difficulty": 2,
+      "text": "Ка́тя спра́шивала, [[0]] ли ты в кино́.",
+      "translation": "Katya hỏi bạn có đi xem phim không.",
+      "gaps": [
+        {
+          "answers": ["пойдёшь"],
+          "options": ["пойдёшь", "ты пойдёшь", "что пойдёшь"],
+          "traps": [
+            {
+              "answer": "ты пойдёшь",
+              "explain": "Từ được hỏi (пойдёшь) đứng ngay trước ли; ты đứng sau: пойдёшь ли ты."
+            },
+            {
+              "answer": "что пойдёшь",
+              "explain": "Không dùng что trong câu hỏi gián tiếp."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p12",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-question",
+      "difficulty": 2,
+      "text": "Я не зна́ю, [[0]] она́ живёт.",
+      "translation": "Mình không biết cô ấy sống ở đâu.",
+      "gaps": [
+        {
+          "answers": ["где"],
+          "options": ["где", "куда́", "ли"],
+          "traps": [
+            {
+              "answer": "куда́",
+              "explain": "жить ở đâu (vị trí) → где; куда́ là đi đâu (hướng)."
+            },
+            {
+              "answer": "ли",
+              "explain": "Đây là câu hỏi «ở đâu» → где."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p13",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-question",
+      "difficulty": 2,
+      "prompt": "«Ты пойдёшь в кино́?» — Chọn câu gián tiếp đúng.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Она́ спроси́ла, пойду́ ли я в кино́.",
+          "correct": true,
+          "explain": "Từ được hỏi пойду́ + ли, đổi ngôi ты → я."
+        },
+        {
+          "text": "Она́ спроси́ла, что я пойду́ в кино́.",
+          "correct": false,
+          "explain": "Không dùng что cho câu hỏi gián tiếp."
+        },
+        {
+          "text": "Она́ спроси́ла, ли я пойду́ в кино́.",
+          "correct": false,
+          "explain": "ли không đứng đầu vế; nó đứng sau từ được hỏi."
+        },
+        {
+          "text": "Она́ спроси́ла, я пойду́ в кино́.",
+          "correct": false,
+          "explain": "Thiếu ли: câu hỏi có / không cần ли."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p14",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-chto",
+      "difficulty": 1,
+      "prompt": "Ма́ша: «Ле́кцию отмени́ли». Chọn cách kể lại đúng.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ма́ша сказа́ла, что ле́кцию отмени́ли.",
+          "correct": true,
+          "explain": "Câu kể → что; giữ thì quá khứ như câu gốc."
+        },
+        {
+          "text": "Ма́ша сказа́ла, отмени́ли ли ле́кцию.",
+          "correct": false,
+          "explain": "ли dùng cho câu hỏi; Masha đang thông báo."
+        },
+        {
+          "text": "Ма́ша спроси́ла, что ле́кцию отмени́ли.",
+          "correct": false,
+          "explain": "Masha nói, không hỏi; và không dùng спроси́ть + что ở đây."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p15",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-question",
+      "difficulty": 3,
+      "source": "Ка́тя: «Ты смо́жешь прийти́ в суббо́ту?»",
+      "task": "Kể lại: Ка́тя спроси́ла, …",
+      "answers": [
+        "Ка́тя спроси́ла, смогу́ ли я прийти́ в суббо́ту.",
+        "Ка́тя спроси́ла, смогу́ ли я прийти́ в суббо́ту?"
+      ],
+      "traps": [
+        {
+          "answer": "Ка́тя спроси́ла, что я смогу́ прийти́ в суббо́ту.",
+          "explain": "Câu hỏi có / không → ли, không phải что."
+        },
+        {
+          "answer": "Ка́тя спроси́ла, смо́жешь ли ты прийти́ в суббо́ту.",
+          "explain": "Đổi ngôi: Katya hỏi tôi → смогу́ ли я."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p16",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-20.g.reported-chto",
+      "difficulty": 2,
+      "source": "Лан: «Я сде́лаю докла́д в пя́тницу».",
+      "task": "Kể lại: Лан сказа́ла, …",
+      "answers": ["Лан сказа́ла, что сде́лает докла́д в пя́тницу."],
+      "traps": [
+        {
+          "answer": "Лан сказа́ла, что сде́лала докла́д в пя́тницу.",
+          "explain": "Giữ thì tương lai của câu gốc: сде́лает."
+        },
+        {
+          "answer": "Лан сказа́ла, что сде́лаю докла́д в пя́тницу.",
+          "explain": "Đổi ngôi я → она́: сде́лает."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Ты придёшь?"
+      },
+      "prompt": "Giọng nâng lên ở đâu?",
+      "options": [
+        {
+          "text": "ở -дё- trong придёшь",
+          "correct": true,
+          "explain": "ИК-3: giọng vọt lên ở âm nhấn của từ được hỏi."
+        },
+        {
+          "text": "ở ты",
+          "correct": false,
+          "explain": "Câu hỏi về việc đến, không phải về người."
+        },
+        {
+          "text": "không nâng",
+          "correct": false,
+          "explain": "Câu hỏi có / không dùng ИК-3, có nâng giọng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Она́ спроси́ла, придёшь ли ты."
+      },
+      "prompt": "Từ nào được nhấn mạnh nhất trong vế sau?",
+      "options": [
+        {
+          "text": "придёшь",
+          "correct": true,
+          "explain": "Từ được hỏi đứng trước ли và mang trọng tâm."
+        },
+        {
+          "text": "ли",
+          "correct": false,
+          "explain": "ли không có trọng âm, đọc dính vào придёшь."
+        },
+        {
+          "text": "ты",
+          "correct": false,
+          "explain": "ты đứng cuối, không phải trọng tâm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "спроси́ть, спрошу́, напо́мнить, напомина́ть, но́вость — новосте́й (số nhiều nhấn đuôi), докла́д, отмени́ть.",
+      "words": [
+        "спроси́ть",
+        "спрошу́",
+        "напо́мнить",
+        "напомина́ть",
+        "но́вость",
+        "новосте́й",
+        "докла́д",
+        "отмени́ть"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Cô ấy hỏi tôi có đến không.",
+      "answers": ["Она́ спроси́ла, приду́ ли я.", "Она́ спроси́ла меня́, приду́ ли я."],
+      "traps": [
+        {
+          "answer": "Она́ спроси́ла, что я приду́.",
+          "explain": "Câu hỏi có / không → ли: приду́ ли я."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Katya nói là tối cậu ấy sẽ nhắn.",
+      "answers": [
+        "Ка́тя сказа́ла, что напи́шет ве́чером.",
+        "Ка́тя сказа́ла, что ве́чером напи́шет.",
+        "Ка́тя сказа́ла, что она́ напи́шет ве́чером."
+      ],
+      "traps": [
+        {
+          "answer": "Ка́тя сказа́ла, что написа́ла ве́чером.",
+          "explain": "Giữ thì tương lai: напи́шет."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-20.g.reported-question",
+      "difficulty": 2,
+      "explain": "Câu hỏi có / không: bỏ что, dùng ли sau từ được hỏi: пойдёшь ли ты.",
+      "sentence": "Она́ спроси́ла, что ты пойдёшь в кино́.",
+      "errorIndex": 2,
+      "corrections": ["пойдёшь ли ты", "пойдёшь ли"],
+      "translation": "Cô ấy hỏi bạn có đi xem phim không.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-20.g.reported-chto",
+      "difficulty": 2,
+      "explain": "Đổi ngôi: я của anh ấy → он: живёт.",
+      "sentence": "Он сказа́л, что живу́ в Москве́.",
+      "errorIndex": 3,
+      "corrections": ["живёт"],
+      "translation": "Anh ấy nói là anh ấy sống ở Moskva.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я не зна́ю, когда́ бу́дет докла́д.",
+      "alternatives": [],
+      "translation": "Mình không biết khi nào có buổi thuyết trình.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-20.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Лан заболе́ла и не пришла́ на заня́тие. А́нна Петро́вна сказа́ла, что ничего́ стра́шного, но Лан должна́ прочита́ть текст. Ка́тя спроси́ла, пойдёт ли Лан в суббо́ту в кино́, и сказа́ла, что напи́шет ве́чером.",
+      "translation": "Lan bị ốm và không đến lớp. Cô Anna Petrovna nói là không sao, nhưng Lan phải đọc bài khoá. Katya hỏi thứ bảy Lan có đi xem phim không, và nói là tối sẽ nhắn.",
+      "statements": [
+        {
+          "text": "Cô giáo giận vì Lan nghỉ học.",
+          "answer": "false",
+          "explain": "Она́ сказа́ла, что ничего́ стра́шного."
+        },
+        {
+          "text": "Lan phải đọc bài khoá.",
+          "answer": "true",
+          "explain": "Лан должна́ прочита́ть текст."
+        },
+        {
+          "text": "Katya sẽ nhắn cho Lan vào buổi tối.",
+          "answer": "true",
+          "explain": "Ка́тя сказа́ла, что напи́шет ве́чером."
+        },
+        {
+          "text": "Phim chiếu lúc bảy giờ.",
+          "answer": "ni",
+          "explain": "Bài không nói giờ chiếu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: tin nhắn thoại của Katya",
+    "intro": "Katya để lại tin nhắn thoại cho Lan.",
+    "audio": [
+      {
+        "ru": "Приве́т, Лан! Э́то Ка́тя. Я звони́ла, но ты не отве́тила. Есть но́вость: в суббо́ту ле́кцию отмени́ли, поэ́тому мы с Ма́шей идём в кино́ в два часа́. Ма́ша спра́шивала, пойдёшь ли ты с на́ми. И ещё А́нна Петро́вна сказа́ла, что докла́д бу́дет не в пя́тницу, а в понеде́льник. Напиши́, когда́ смо́жешь!",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Chào Lan! Katya đây. Mình gọi nhưng cậu không nghe máy. Có tin mới: thứ bảy buổi giảng bị huỷ, vì vậy mình với Masha đi xem phim lúc hai giờ. Masha hỏi cậu có đi cùng không. Còn nữa, cô Anna Petrovna nói buổi thuyết trình không phải thứ sáu mà là thứ hai. Khi nào được thì nhắn mình nhé!",
+    "exercises": [
+      {
+        "id": "a2-20.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Приве́т, Лан! Э́то Ка́тя. Я звони́ла, но ты не отве́тила. Есть но́вость: в суббо́ту ле́кцию отмени́ли, поэ́тому мы с Ма́шей идём в кино́ в два часа́. Ма́ша спра́шивала, пойдёшь ли ты с на́ми. И ещё А́нна Петро́вна сказа́ла, что докла́д бу́дет не в пя́тницу, а в понеде́льник. Напиши́, когда́ смо́жешь!",
+          "voice": "baya"
+        },
+        "prompt": "Vì sao thứ bảy các bạn đi xem phim được?",
+        "options": [
+          {
+            "text": "Buổi giảng bị huỷ",
+            "correct": true,
+            "explain": "в суббо́ту ле́кцию отмени́ли, поэ́тому…"
+          },
+          {
+            "text": "Lan bị ốm",
+            "correct": false,
+            "explain": "Tin nhắn không nói vậy."
+          },
+          {
+            "text": "Katya được nghỉ làm",
+            "correct": false,
+            "explain": "Tin nhắn không nói về công việc."
+          },
+          {
+            "text": "Masha có vé miễn phí",
+            "correct": false,
+            "explain": "Tin nhắn không nói về vé."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т, Лан! Э́то Ка́тя. Я звони́ла, но ты не отве́тила. Есть но́вость: в суббо́ту ле́кцию отмени́ли, поэ́тому мы с Ма́шей идём в кино́ в два часа́. Ма́ша спра́шивала, пойдёшь ли ты с на́ми. И ещё А́нна Петро́вна сказа́ла, что докла́д бу́дет не в пя́тницу, а в понеде́льник. Напиши́, когда́ смо́жешь!",
+          "voice": "baya"
+        },
+        "prompt": "Masha hỏi gì?",
+        "options": [
+          {
+            "text": "Lan có đi xem phim cùng không",
+            "correct": true,
+            "explain": "Ма́ша спра́шивала, пойдёшь ли ты с на́ми."
+          },
+          {
+            "text": "Lan ở đâu",
+            "correct": false,
+            "explain": "Không có câu hỏi где."
+          },
+          {
+            "text": "Phim gì",
+            "correct": false,
+            "explain": "Tin nhắn không nhắc tên phim."
+          },
+          {
+            "text": "Khi nào Lan thuyết trình",
+            "correct": false,
+            "explain": "Đó là lời cô Anna Petrovna, không phải câu hỏi của Masha."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т, Лан! Э́то Ка́тя. Я звони́ла, но ты не отве́тила. Есть но́вость: в суббо́ту ле́кцию отмени́ли, поэ́тому мы с Ма́шей идём в кино́ в два часа́. Ма́ша спра́шивала, пойдёшь ли ты с на́ми. И ещё А́нна Петро́вна сказа́ла, что докла́д бу́дет не в пя́тницу, а в понеде́льник. Напиши́, когда́ смо́жешь!",
+          "voice": "baya"
+        },
+        "prompt": "Buổi thuyết trình chuyển sang ngày nào?",
+        "options": [
+          {
+            "text": "Thứ hai",
+            "correct": true,
+            "explain": "докла́д бу́дет не в пя́тницу, а в понеде́льник."
+          },
+          {
+            "text": "Thứ sáu",
+            "correct": false,
+            "explain": "Không phải thứ sáu nữa: не в пя́тницу."
+          },
+          {
+            "text": "Thứ bảy",
+            "correct": false,
+            "explain": "Thứ bảy là ngày đi xem phim."
+          },
+          {
+            "text": "Bị huỷ",
+            "correct": false,
+            "explain": "Bị huỷ là buổi giảng, không phải buổi thuyết trình."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: chuyển lời",
+    "intro": "Nghe mẫu rồi đọc theo. Ở vế có ли, nhấn vào từ đứng trước ли và đọc ли dính vào từ đó.",
+    "lines": [
+      {
+        "ru": "Она́ спроси́ла, где ты.",
+        "vi": "Cô ấy hỏi bạn ở đâu."
+      },
+      {
+        "ru": "Я сказа́ла, что ты заболе́ла.",
+        "vi": "Mình nói là bạn bị ốm."
+      },
+      {
+        "ru": "Она́ спроси́ла, смо́жешь ли ты прийти́ в четве́рг.",
+        "vi": "Cô ấy hỏi thứ năm bạn có đến được không."
+      },
+      {
+        "ru": "Ка́тя сказа́ла, что напи́шет ве́чером.",
+        "vi": "Katya nói là tối sẽ nhắn."
+      },
+      {
+        "ru": "Напо́мни мне, что на́до позвони́ть.",
+        "vi": "Nhắc mình là phải gọi điện nhé."
+      }
+    ],
+    "tasks": [
+      "Đóng vai: bạn của bạn nghỉ học; kể lại cho bạn ấy 3 điều thầy cô đã nói (Преподава́тель сказа́л, что…) và 1 điều thầy cô hỏi (… спроси́л, … ли …).",
+      "Nghe lại tin nhắn thoại của Katya rồi kể lại bằng lời gián tiếp: Ка́тя сказа́ла, что… Ма́ша спра́шивала, …",
+      "Hỏi lại khi không nghe rõ: Извини́те, я не услы́шала. Вы сказа́ли, что докла́д в пя́тницу?"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: chuyển lời cho bạn",
+    "exercises": [
+      {
+        "id": "a2-20.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bạn cùng phòng nghỉ học. Viết tin nhắn 5–7 câu kể lại cho bạn ấy: thầy cô đã nói gì (ít nhất 2 câu với что), đã hỏi gì (ít nhất 1 câu với ли và 1 câu với từ để hỏi), và nhờ bạn ấy làm gì.",
+        "sample": "Приве́т! Сего́дня А́нна Петро́вна спроси́ла, где ты. Я сказа́ла, что ты заболе́ла. Она́ сказа́ла, что ничего́ стра́шного. Ещё она́ сказа́ла, что за́втра ле́кции не бу́дет, потому́ что её отмени́ли. Она́ спроси́ла, смо́жешь ли ты сде́лать докла́д в понеде́льник. И она́ попроси́ла прочита́ть текст на страни́це со́рок. Выздора́вливай!",
+        "sampleTranslation": "Chào cậu! Hôm nay cô Anna Petrovna hỏi cậu đâu. Mình nói là cậu bị ốm. Cô nói là không sao. Cô còn nói mai không có buổi giảng vì bị huỷ rồi. Cô hỏi thứ hai cậu có thuyết trình được không. Và cô dặn đọc bài khoá ở trang bốn mươi. Mau khoẻ nhé!",
+        "criteria": [
+          "Có ít nhất 2 câu với что, đổi ngôi đúng và giữ thì của câu gốc.",
+          "Có ít nhất 1 câu hỏi gián tiếp với ли: từ được hỏi + ли.",
+          "Có ít nhất 1 câu hỏi gián tiếp với từ để hỏi (где, когда́, заче́м…), không dùng что.",
+          "Có dấu phẩy trước что, ли-vế và từ để hỏi.",
+          "Ít nhất 5 câu."
+        ],
+        "minWords": 40,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Mình không biết khi nào có buổi thuyết trình.",
+        "answers": ["Я не зна́ю, когда́ бу́дет докла́д.", "Не зна́ю, когда́ бу́дет докла́д."],
+        "traps": [
+          {
+            "answer": "Я не зна́ю, что когда́ бу́дет докла́д.",
+            "explain": "Không dùng что trước từ để hỏi."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: tin nhắn thoại và cách xưng hô khi chuyển lời",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, nhiều người thích gửi tin nhắn thoại (голосово́е сообще́ние) thay vì gõ chữ, nhất là khi đang đi đường. Nhưng không phải ai cũng thích nhận: trong công việc hoặc với người lớn tuổi, viết tin nhắn chữ ngắn gọn vẫn lịch sự hơn."
+      },
+      {
+        "kind": "p",
+        "text": "Khi kể lại lời thầy cô, sinh viên Nga gọi bằng tên và phụ danh: А́нна Петро́вна сказа́ла, что… Không nói «cô giáo nói» kiểu chung chung mà nhắc đúng tên. Khi nói về thầy cô với bạn bè, vẫn giữ tên và phụ danh, không gọi trống không."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Tiếng Việt chuyển lời hay đổi đại từ theo vai vế (cô bảo em…, bạn ấy bảo mình…). Tiếng Nga chỉ đổi ngôi theo ngữ pháp (я, ты, он, она́); sự kính trọng thể hiện qua вы và tên — phụ danh."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Câu gốc", "Mẫu gián tiếp", "Ví dụ"],
+      "rows": [
+        ["câu kể", ", что + câu (giữ thì)", "Она́ сказа́ла, что напи́шет ве́чером."],
+        ["hỏi có từ để hỏi", ", где / когда́ / заче́м…", "Она́ спроси́ла, где я."],
+        ["hỏi có / không", ", từ được hỏi + ли", "Она́ спроси́ла, приду́ ли я."],
+        ["lời nhờ, dặn", "попроси́ть + nguyên mẫu", "Ка́тя попроси́ла позвони́ть ей."],
+        ["đổi ngôi", "theo người kể", "«Я приду́» → Он сказа́л, что придёт."],
+        ["ngữ điệu", "ИК-3 ở từ được hỏi; ли không nhấn", "Ты ↗придёшь? → …придёшь‿ли ты."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-20.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-20.g.reported-chto",
+        "difficulty": 1,
+        "text": "Лан: «Я заболе́ла». → Лан сказа́ла, что [[0]].",
+        "translation": "Lan nói là cô ấy bị ốm.",
+        "gaps": [
+          {
+            "answers": ["заболе́ла"],
+            "options": ["заболе́ла", "заболе́ю", "боле́ю"],
+            "traps": [
+              {
+                "answer": "заболе́ю",
+                "explain": "Giữ thì quá khứ của câu gốc: заболе́ла."
+              },
+              {
+                "answer": "боле́ю",
+                "explain": "Đổi ngôi và giữ thì: заболе́ла."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t02",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-20.g.reported-question",
+        "difficulty": 1,
+        "text": "«Ты придёшь в суббо́ту?» → Он спроси́л, приду́ [[0]] я в суббо́ту.",
+        "translation": "Anh ấy hỏi thứ bảy tôi có đến không.",
+        "gaps": [
+          {
+            "answers": ["ли"],
+            "options": ["ли", "что", "где"],
+            "traps": [
+              {
+                "answer": "что",
+                "explain": "Câu hỏi có / không → ли."
+              },
+              {
+                "answer": "где",
+                "explain": "Câu gốc không hỏi nơi chốn."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-20.g.reported-question",
+        "difficulty": 1,
+        "text": "«Где библиоте́ка?» → Я спроси́ла, [[0]] библиоте́ка.",
+        "translation": "Tôi hỏi thư viện ở đâu.",
+        "gaps": [
+          {
+            "answers": ["где"],
+            "options": ["где", "ли", "что"],
+            "traps": [
+              {
+                "answer": "ли",
+                "explain": "Có từ để hỏi → giữ где."
+              },
+              {
+                "answer": "что",
+                "explain": "Không dùng что trước câu hỏi."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t04",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-20.g.reported-chto",
+        "difficulty": 2,
+        "text": "Ма́ша: «Я куплю́ хлеб». → Ма́ша сказа́ла, что [[0]] хлеб.",
+        "translation": "Masha nói là cô ấy sẽ mua bánh mì.",
+        "gaps": [
+          {
+            "answers": ["ку́пит"],
+            "options": ["ку́пит", "купи́ла", "куплю́"],
+            "traps": [
+              {
+                "answer": "купи́ла",
+                "explain": "Giữ thì tương lai: ку́пит."
+              },
+              {
+                "answer": "куплю́",
+                "explain": "Đổi ngôi я → она́: ку́пит."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-20.g.reported-chto",
+        "difficulty": 2,
+        "text": "«Позвони́ преподава́телю!» → Ма́ма попроси́ла [[0]] преподава́телю.",
+        "translation": "Mẹ dặn gọi cho thầy giáo.",
+        "gaps": [
+          {
+            "answers": ["позвони́ть"],
+            "options": ["позвони́ть", "позвони́", "позвони́ла"],
+            "traps": [
+              {
+                "answer": "позвони́",
+                "explain": "попроси́ть + nguyên mẫu: позвони́ть."
+              },
+              {
+                "answer": "позвони́ла",
+                "explain": "попроси́ть + nguyên mẫu: позвони́ть."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-20.g.reported-question",
+        "difficulty": 2,
+        "prompt": "«Вы смо́жете прийти́ в четве́рг?» — Chọn câu gián tiếp đúng.",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Он спроси́л, смогу́ ли я прийти́ в четве́рг.",
+            "correct": true,
+            "explain": "смогу́ + ли, đổi ngôi вы → я."
+          },
+          {
+            "text": "Он спроси́л, ли я смогу́ прийти́ в четве́рг.",
+            "correct": false,
+            "explain": "ли không đứng đầu vế."
+          },
+          {
+            "text": "Он спроси́л, что я смогу́ прийти́ в четве́рг.",
+            "correct": false,
+            "explain": "Không dùng что cho câu hỏi có / không."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t07",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "спроси́ть — спро́сишь (trọng âm lùi về gốc), напо́мнить, но́вость, докла́д, заболе́ть.",
+        "words": ["спроси́ть", "спро́сишь", "напо́мнить", "но́вость", "докла́д", "заболе́ть"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Cô ấy nói là lớp học bị huỷ.",
+        "answers": [
+          "Она́ сказа́ла, что заня́тие отмени́ли.",
+          "Она́ сказа́ла, что ле́кцию отмени́ли.",
+          "Она́ сказа́ла, что уро́к отмени́ли."
+        ],
+        "traps": [
+          {
+            "answer": "Она́ сказа́ла, отмени́ли ли заня́тие.",
+            "explain": "Câu kể → что; ли chỉ dùng cho câu hỏi."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "a2-20.g.reported-question",
+        "difficulty": 2,
+        "explain": "ли đứng sau từ được hỏi: придёшь ли ты.",
+        "sentence": "Она́ спроси́ла, ли ты придёшь.",
+        "errorIndex": 2,
+        "corrections": ["придёшь ли"],
+        "translation": "Cô ấy hỏi bạn có đến không.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-20.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "спроси́ть",
+            "right": "hỏi"
+          },
+          {
+            "left": "напо́мнить",
+            "right": "nhắc"
+          },
+          {
+            "left": "но́вость",
+            "right": "tin tức"
+          },
+          {
+            "left": "докла́д",
+            "right": "bài thuyết trình"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

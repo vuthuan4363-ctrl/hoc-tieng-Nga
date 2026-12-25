@@ -58,6 +58,9 @@ def parse_lemma(p) -> str:
         for f in p.lexeme:
             if "Supr" in f.tag and {"sing", "masc", "nomn"} <= f.tag.grammemes and f.word[:3] == p.word[:3]:
                 return f.word
+    # Dạng ngắn до́лжен, должна́, должны́ (= phải) là một mục riêng; OpenCorpora gộp vào до́лжный (= thích đáng).
+    if p.tag.POS == "ADJS" and p.normal_form == "должный":
+        return "должен"
     return norm_lemma(p.normal_form)
 
 

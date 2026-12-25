@@ -65,6 +65,8 @@ export const ART_NAMES = [
   'moving',
   'guests',
   'compare',
+  'forecast',
+  'message',
   'metro',
   'game-match',
   'game-listen',
