@@ -384,8 +384,7 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Bố cục** giống bàn phím tiếng Nga của điện thoại: hai hàng 11 phím (йцукенгшщзх, фывапролджэ), hàng ba
       ⇧ + 9 chữ + xoá lùi, hàng cuối ё, ъ, dấu trọng âm, dấu cách, Enter. Phím cao 48 px. **Chiều rộng không đạt
       44 px trên điện thoại**: 11 phím trên khổ 375 px còn khoảng 26–27 px mỗi phím (đo ở e2e / ảnh chụp: 26,6 px; bản cũ
-      13 phím một hàng chỉ 21,5 px) (bàn phím tiếng Nga của
-      chính điện thoại cũng cỡ này). Mức này trên ngưỡng 24 px của WCAG 2.2 AA (tiêu chí 2.5.8), có khoảng cách giữa
+      13 phím một hàng chỉ 21,5 px); bàn phím tiếng Nga của điện thoại cũng xếp 11 phím một hàng. Mức này trên ngưỡng 24 px của WCAG 2.2 AA (tiêu chí 2.5.8), có khoảng cách giữa
       các phím; e2e kiểm cao ≥ 44 px và rộng ≥ 24 px. Muốn rộng 44 px thì phải chia bàn phím thành 5–6 hàng, không
       còn giống ЙЦУКЕН nữa, nên không làm.
     - **Ba chế độ** trong Cài đặt: tự động (mặc định), luôn hiện khi gõ, chỉ khi bấm nút. Chỉ ô được chọn gần nhất
