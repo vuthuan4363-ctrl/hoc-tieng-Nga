@@ -179,3 +179,24 @@ test('chạm chữ Nga trong bài nối cặp thì phát audio có sẵn; tắt 
   // Cùng một trang (chỉ đổi hash): vẫn chỉ có một lần phát, từ lần chạm đầu.
   expect(await played(page)).toHaveLength(1);
 });
+
+test('lựa chọn trắc nghiệm trước đây chưa có audio nay phát file đóng gói sẵn, không dùng giọng của trình duyệt', async ({
+  page,
+}) => {
+  await recordPlayed(page);
+  await page.addInitScript(() => {
+    const w = window as unknown as { spoken: number };
+    w.spoken = 0;
+    if ('speechSynthesis' in window)
+      speechSynthesis.speak = () => {
+        w.spoken++;
+      };
+  });
+  await gotoApp(page, '/unit/a1-03/summary');
+  await page.getByRole('button', { name: 'Bắt đầu' }).first().click();
+  const dialog = page.getByRole('dialog');
+  await dialog.getByText('больши́е', { exact: true }).click();
+  await expect.poll(async () => (await played(page)).length).toBe(1);
+  expect((await played(page))[0]).toMatch(/\/audio\/a1\/.+\.mp3$/);
+  expect(await page.evaluate(() => (window as unknown as { spoken: number }).spoken)).toBe(0);
+});

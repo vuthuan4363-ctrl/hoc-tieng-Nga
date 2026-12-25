@@ -74,9 +74,8 @@ export default function AboutPage() {
             Bản ghi âm giọng nói chỉ nằm trong bộ nhớ của tab đang mở, không được lưu hay gửi đi.
           </li>
           <li>
-            «Chạm chữ Nga để nghe» trong bài tập phát file audio đóng gói sẵn; chữ chưa có file thì
-            chỉ dùng giọng đọc tiếng Nga cài sẵn trên máy (không dùng giọng đọc trực tuyến của trình
-            duyệt).
+            «Chạm chữ Nga để nghe» trong bài tập chỉ phát file audio đóng gói sẵn trong app (cùng
+            giọng đọc với các bài nghe), không dùng giọng đọc của trình duyệt.
           </li>
         </ul>
       </Card>

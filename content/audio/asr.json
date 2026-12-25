@@ -1,14 +1,22 @@
 {
   "description": "Kết quả kiểm phát âm tự động bằng Whisper (scripts/verify/asr_check.py). ok = độ giống văn bản gốc ≥ 0.9. Khoá = tên file audio giọng máy.",
   "threshold": 0.9,
-  "checked": 5028,
-  "passed": 4936,
+  "checked": 6210,
+  "passed": 6055,
   "files": {
     "1018rnbskpr": {
       "score": 1.0,
       "ok": true
     },
     "10kx1htndv6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "10nvkaqwgyj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "10nyw4cto9j": {
       "score": 1.0,
       "ok": true
     },
@@ -124,6 +132,10 @@
       "ok": true
     },
     "17ejqqiq7am": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17hi7dmxjtk": {
       "score": 1.0,
       "ok": true
     },
@@ -344,6 +356,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1i22ayvs7e9": {
+      "score": 1.0,
+      "ok": true
+    },
     "1iay8yciolt": {
       "score": 1.0,
       "ok": true
@@ -403,6 +419,13 @@
     "1kzo91of3tm": {
       "score": 1.0,
       "ok": true
+    },
+    "1l0ft683k5b": {
+      "score": 0.875,
+      "ok": false,
+      "heard": "Тетрадь?",
+      "diff": ["а → ∅"],
+      "text": "А тетра́дь"
     },
     "1lfdfb353jg": {
       "score": 1.0,
@@ -499,6 +522,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1q0a9cx2n9g": {
+      "score": 1.0,
+      "ok": true
+    },
     "1qitfamsqec": {
       "score": 1.0,
       "ok": true
@@ -570,6 +597,10 @@
       "ok": true
     },
     "1tusfiivfgr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tvzff4cain": {
       "score": 1.0,
       "ok": true
     },
@@ -676,7 +707,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1y3knfbf5zp": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ya93ay5tv7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1yl324j74vu": {
       "score": 1.0,
       "ok": true
     },
@@ -801,6 +840,10 @@
       "score": 1.0,
       "ok": true
     },
+    "22qls4hn85f": {
+      "score": 1.0,
+      "ok": true
+    },
     "22zrlanqyx2": {
       "score": 1.0,
       "ok": true
@@ -900,6 +943,10 @@
       "score": 1.0,
       "ok": true
     },
+    "26yvwpdwpe2": {
+      "score": 1.0,
+      "ok": true
+    },
     "27p3ukwaiv9": {
       "score": 0.993,
       "ok": true
@@ -985,6 +1032,10 @@
       "ok": true
     },
     "2baz578aylz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bjezyr6d4g": {
       "score": 1.0,
       "ok": true
     },
@@ -1131,6 +1182,13 @@
       "score": 1.0,
       "ok": true
     },
+    "4twcc1hola": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "То...",
+      "diff": ["что → то"],
+      "text": "Что"
+    },
     "50xkt9e1dg": {
       "score": 1.0,
       "ok": true
@@ -1170,6 +1228,10 @@
       "ok": true
     },
     "6tdsesaca9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7182dklzry": {
       "score": 1.0,
       "ok": true
     },
@@ -1322,6 +1384,10 @@
       "score": 1.0,
       "ok": true
     },
+    "gh9o10hdez": {
+      "score": 1.0,
+      "ok": true
+    },
     "gno7cc9i78": {
       "score": 1.0,
       "ok": true
@@ -1394,6 +1460,13 @@
       "score": 1.0,
       "ok": true
     },
+    "l48tk7h9tf": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "то...",
+      "diff": ["кто → то"],
+      "text": "Кто"
+    },
     "lloq5mtazl": {
       "score": 1.0,
       "ok": true
@@ -1415,6 +1488,10 @@
       "ok": true
     },
     "mhdqrp6dnk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ms06h4x4k0": {
       "score": 1.0,
       "ok": true
     },
@@ -1494,7 +1571,7 @@
       "ok": true
     },
     "ri6qj3q9es": {
-      "score": 1.0,
+      "score": 0.909,
       "ok": true
     },
     "rlbzvmtgsw": {
@@ -1533,6 +1610,10 @@
       "ok": true
     },
     "u3yj7lnwzm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "u5c0ydyjuv": {
       "score": 1.0,
       "ok": true
     },
@@ -1714,6 +1795,10 @@
       "score": 1.0,
       "ok": true
     },
+    "10v9z9mfwxu": {
+      "score": 1.0,
+      "ok": true
+    },
     "10xbmz2j69w": {
       "score": 1.0,
       "ok": true
@@ -1745,7 +1830,19 @@
       "score": 1.0,
       "ok": true
     },
+    "116ii3faz80": {
+      "score": 0.917,
+      "ok": true
+    },
+    "1183abidrtb": {
+      "score": 1.0,
+      "ok": true
+    },
     "11e2w8jxrk6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11ep1g9xhcd": {
       "score": 1.0,
       "ok": true
     },
@@ -1757,6 +1854,10 @@
       "score": 1.0,
       "ok": true
     },
+    "11fx36o1ui8": {
+      "score": 0.909,
+      "ok": true
+    },
     "11gjgqofoo2": {
       "score": 1.0,
       "ok": true
@@ -1765,11 +1866,19 @@
       "score": 1.0,
       "ok": true
     },
+    "11jmalgqrxx": {
+      "score": 1.0,
+      "ok": true
+    },
     "11jqm3j44pn": {
       "score": 1.0,
       "ok": true
     },
     "11jvsswlzuf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11kg30np0mt": {
       "score": 1.0,
       "ok": true
     },
@@ -1805,6 +1914,21 @@
       "score": 1.0,
       "ok": true
     },
+    "122zpi7t8xa": {
+      "score": 1.0,
+      "ok": true
+    },
+    "124j5m7r3zi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "124xhytixu4": {
+      "score": 0.5,
+      "ok": false,
+      "heard": "Диум!",
+      "diff": ["пьем → диум"],
+      "text": "пьём"
+    },
     "126nlrlnedg": {
       "score": 1.0,
       "ok": true
@@ -1833,6 +1957,10 @@
       "score": 1.0,
       "ok": true
     },
+    "12gml89itr6": {
+      "score": 1.0,
+      "ok": true
+    },
     "12h01e3hi8l": {
       "score": 1.0,
       "ok": true
@@ -1849,7 +1977,15 @@
       "score": 1.0,
       "ok": true
     },
+    "12jt7d09mpa": {
+      "score": 1.0,
+      "ok": true
+    },
     "12kd9mw4wml": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12m309dqfpl": {
       "score": 1.0,
       "ok": true
     },
@@ -1909,7 +2045,15 @@
       "score": 1.0,
       "ok": true
     },
+    "12zoepj16yx": {
+      "score": 1.0,
+      "ok": true
+    },
     "132sysjflh2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13300r1g74x": {
       "score": 1.0,
       "ok": true
     },
@@ -1926,6 +2070,10 @@
       "ok": true
     },
     "134lc1sj7og": {
+      "score": 1.0,
+      "ok": true
+    },
+    "134ox9i8w7o": {
       "score": 1.0,
       "ok": true
     },
@@ -1950,6 +2098,14 @@
       "ok": true
     },
     "13av7m4hg06": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13b2j6yp0ad": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13ciocghy11": {
       "score": 1.0,
       "ok": true
     },
@@ -1997,7 +2153,15 @@
       "score": 1.0,
       "ok": true
     },
+    "13mxr76exnj": {
+      "score": 1.0,
+      "ok": true
+    },
     "13n2spqacvl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13rc4msjl8d": {
       "score": 1.0,
       "ok": true
     },
@@ -2013,6 +2177,14 @@
       "score": 1.0,
       "ok": true
     },
+    "13v7ha1eyyc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13vzx9p1ebg": {
+      "score": 1.0,
+      "ok": true
+    },
     "13xmeox0ytj": {
       "score": 1.0,
       "ok": true
@@ -2022,6 +2194,10 @@
       "ok": true
     },
     "13xxhlwia4p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13yhwhg5b04": {
       "score": 1.0,
       "ok": true
     },
@@ -2037,11 +2213,23 @@
       "score": 0.9,
       "ok": true
     },
+    "1422acqibtm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "142ten60fxd": {
+      "score": 1.0,
+      "ok": true
+    },
     "144myrfx676": {
       "score": 1.0,
       "ok": true
     },
     "145diax3tky": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1466ljd6gme": {
       "score": 1.0,
       "ok": true
     },
@@ -2052,6 +2240,13 @@
     "1484eqiihyo": {
       "score": 1.0,
       "ok": true
+    },
+    "148uldxhawm": {
+      "score": 0.833,
+      "ok": false,
+      "heard": "Доброе!",
+      "diff": ["добрые → доброе"],
+      "text": "до́брые"
     },
     "1494jpf13hh": {
       "score": 1.0,
@@ -2065,11 +2260,19 @@
       "score": 1.0,
       "ok": true
     },
+    "14aam75ipkz": {
+      "score": 1.0,
+      "ok": true
+    },
     "14be1yjo8z": {
       "score": 1.0,
       "ok": true
     },
     "14c62rpm1dx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14c6ytfnu6v": {
       "score": 1.0,
       "ok": true
     },
@@ -2095,6 +2298,10 @@
     },
     "14g53joqkq8": {
       "score": 1.0,
+      "ok": true
+    },
+    "14hrrjenz62": {
+      "score": 0.969,
       "ok": true
     },
     "14hv5wfz7zz": {
@@ -2134,6 +2341,10 @@
       "ok": true
     },
     "14n436h6v6z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14o0md65h0p": {
       "score": 1.0,
       "ok": true
     },
@@ -2184,6 +2395,14 @@
       "score": 1.0,
       "ok": true
     },
+    "152nyitboez": {
+      "score": 1.0,
+      "ok": true
+    },
+    "152opt5ph15": {
+      "score": 1.0,
+      "ok": true
+    },
     "153qa90wded": {
       "score": 1.0,
       "ok": true
@@ -2191,6 +2410,13 @@
     "1543lep16dz": {
       "score": 0.923,
       "ok": true
+    },
+    "155zv2kodx0": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Грыжи",
+      "diff": ["рыжие → грыжи"],
+      "text": "ры́жие"
     },
     "156856bg67w": {
       "score": 1.0,
@@ -2201,6 +2427,10 @@
       "ok": true
     },
     "157lvqbk5c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1585wqx4v7s": {
       "score": 1.0,
       "ok": true
     },
@@ -2229,6 +2459,10 @@
       "ok": true
     },
     "15g9ki21fr1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "15gdipbr2em": {
       "score": 1.0,
       "ok": true
     },
@@ -2304,11 +2538,30 @@
       "score": 1.0,
       "ok": true
     },
+    "15vd0b7htva": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Хануя.",
+      "diff": ["ханоя → хануя"],
+      "text": "Хано́я"
+    },
+    "15wlwl6dtjn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "15xfecu9pxu": {
+      "score": 1.0,
+      "ok": true
+    },
     "15xnb0l6dvd": {
       "score": 1.0,
       "ok": true
     },
     "15yein64dec": {
+      "score": 1.0,
+      "ok": true
+    },
+    "15yv826vznk": {
       "score": 1.0,
       "ok": true
     },
@@ -2330,6 +2583,10 @@
     },
     "164dhiho4qx": {
       "score": 0.909,
+      "ok": true
+    },
+    "166zxjy36kr": {
+      "score": 1.0,
       "ok": true
     },
     "168ureskz2r": {
@@ -2404,11 +2661,19 @@
       "score": 1.0,
       "ok": true
     },
+    "16uy9q5k7a2": {
+      "score": 1.0,
+      "ok": true
+    },
     "16vawf0lxjw": {
       "score": 1.0,
       "ok": true
     },
     "16w68ajxmvl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "16x9pj2nywv": {
       "score": 1.0,
       "ok": true
     },
@@ -2421,6 +2686,10 @@
       "ok": true
     },
     "16zcg3jzvzn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "16zdo8x4w00": {
       "score": 1.0,
       "ok": true
     },
@@ -2441,6 +2710,10 @@
       "ok": true
     },
     "174v3xdtyia": {
+      "score": 1.0,
+      "ok": true
+    },
+    "174wukidbsv": {
       "score": 1.0,
       "ok": true
     },
@@ -2469,6 +2742,10 @@
       "ok": true
     },
     "178cijc57fp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "179rbyznpnh": {
       "score": 1.0,
       "ok": true
     },
@@ -2520,6 +2797,10 @@
       "score": 0.995,
       "ok": true
     },
+    "17mgj1zodjs": {
+      "score": 1.0,
+      "ok": true
+    },
     "17nefmhu4ms": {
       "score": 1.0,
       "ok": true
@@ -2536,6 +2817,10 @@
       "score": 1.0,
       "ok": true
     },
+    "17ssywbjfn6": {
+      "score": 1.0,
+      "ok": true
+    },
     "17viow8u5ra": {
       "score": 1.0,
       "ok": true
@@ -2549,6 +2834,14 @@
       "ok": true
     },
     "17xgpbf61d2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17xuolvuzfd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17zgo6hfkmo": {
       "score": 1.0,
       "ok": true
     },
@@ -2580,6 +2873,13 @@
       "score": 0.968,
       "ok": true
     },
+    "186u3atrux3": {
+      "score": 0.842,
+      "ok": false,
+      "heard": "Поддыхайте!",
+      "diff": ["отдыхаете → поддыхаите"],
+      "text": "отдыха́ете"
+    },
     "187b64nywr0": {
       "score": 0.985,
       "ok": true
@@ -2593,6 +2893,10 @@
       "ok": true
     },
     "189mb9mkugb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18d7gly4ceh": {
       "score": 1.0,
       "ok": true
     },
@@ -2628,7 +2932,23 @@
       "score": 1.0,
       "ok": true
     },
+    "18lnesm91py": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18nt1mpjhv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18nwpg4setk": {
+      "score": 1.0,
+      "ok": true
+    },
     "18o5ndkqoib": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18oh967kr69": {
       "score": 1.0,
       "ok": true
     },
@@ -2660,7 +2980,15 @@
       "score": 0.982,
       "ok": true
     },
+    "18v80ihwq90": {
+      "score": 1.0,
+      "ok": true
+    },
     "18vtptg82cl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18vxwkljkhr": {
       "score": 1.0,
       "ok": true
     },
@@ -2676,11 +3004,27 @@
       "score": 1.0,
       "ok": true
     },
+    "18y66p0lvg1": {
+      "score": 1.0,
+      "ok": true
+    },
     "18ya3r5zl0k": {
       "score": 1.0,
       "ok": true
     },
+    "18yi0d7nc7y": {
+      "score": 1.0,
+      "ok": true
+    },
     "18yizw1qabr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1915xi1elei": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1917gq39wf0": {
       "score": 1.0,
       "ok": true
     },
@@ -2693,6 +3037,10 @@
       "ok": true
     },
     "194hdw8u33r": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1965pg9avup": {
       "score": 1.0,
       "ok": true
     },
@@ -2723,11 +3071,19 @@
       "diff": ["тоже → ложи"],
       "text": "то́же"
     },
+    "19c803e43ic": {
+      "score": 1.0,
+      "ok": true
+    },
     "19dbwe278gv": {
       "score": 1.0,
       "ok": true
     },
     "19djd06514f": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19f4o8rp88w": {
       "score": 1.0,
       "ok": true
     },
@@ -2747,7 +3103,15 @@
       "score": 1.0,
       "ok": true
     },
+    "19lw2xpftfw": {
+      "score": 1.0,
+      "ok": true
+    },
     "19nf3k5s1va": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19oxyy7ssiw": {
       "score": 1.0,
       "ok": true
     },
@@ -2761,6 +3125,14 @@
       "heard": "А не...",
       "diff": ["о неи → а не"],
       "text": "о ней"
+    },
+    "19rgmrs5472": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19rjr1czr8v": {
+      "score": 1.0,
+      "ok": true
     },
     "19vcpvev7ys": {
       "score": 1.0,
@@ -2786,6 +3158,10 @@
       "score": 1.0,
       "ok": true
     },
+    "19xn2zeahkz": {
+      "score": 1.0,
+      "ok": true
+    },
     "19xokevph04": {
       "score": 1.0,
       "ok": true
@@ -2802,6 +3178,14 @@
       "score": 1.0,
       "ok": true
     },
+    "1a4u80h7xlx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1a4wxja4blc": {
+      "score": 1.0,
+      "ok": true
+    },
     "1a7x3eeryh2": {
       "score": 1.0,
       "ok": true
@@ -2814,11 +3198,22 @@
       "score": 1.0,
       "ok": true
     },
+    "1aabz9g01k6": {
+      "score": 0.857,
+      "ok": false,
+      "heard": "Ежу!",
+      "diff": ["езжу → ежу"],
+      "text": "е́зжу"
+    },
     "1aar9su9vbj": {
       "score": 1.0,
       "ok": true
     },
     "1ac8vhel0mb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1aeov9hvvq1": {
       "score": 1.0,
       "ok": true
     },
@@ -2838,11 +3233,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1ajsegwdcm7": {
+      "score": 0.933,
+      "ok": true
+    },
     "1akiqoj2fgz": {
       "score": 1.0,
       "ok": true
     },
+    "1akzrwrpje0": {
+      "score": 0.966,
+      "ok": true
+    },
     "1aln9cjji9h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1anplquvlsc": {
       "score": 1.0,
       "ok": true
     },
@@ -2898,6 +3305,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1ayjl3hwggv": {
+      "score": 0.909,
+      "ok": true
+    },
     "1b07g41dxkp": {
       "score": 1.0,
       "ok": true
@@ -2906,7 +3317,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1b2e3no4hgk": {
+      "score": 1.0,
+      "ok": true
+    },
     "1b7ll3xpi1z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1banucufh5k": {
       "score": 1.0,
       "ok": true
     },
@@ -2977,6 +3396,18 @@
       "score": 1.0,
       "ok": true
     },
+    "1byslq7wm8w": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1bzhsja7em9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1bzj8lk4seh": {
+      "score": 1.0,
+      "ok": true
+    },
     "1c0agk2fxf3": {
       "score": 1.0,
       "ok": true
@@ -2986,6 +3417,10 @@
       "ok": true
     },
     "1c144ok6ub9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1c2io6lwq6y": {
       "score": 1.0,
       "ok": true
     },
@@ -3001,7 +3436,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1c9k2clobaf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1c9q0525cb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1cb4ef14wpq": {
+      "score": 1.0,
+      "ok": true
+    },
     "1cb7zo0awjd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1cbe5z0wwpw": {
       "score": 1.0,
       "ok": true
     },
@@ -3017,6 +3468,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1ci9fhcyzqn": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ciceuihtve": {
       "score": 1.0,
       "ok": true
@@ -3029,7 +3484,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1ckbx10grz8": {
+      "score": 1.0,
+      "ok": true
+    },
     "1cl2tevfuin": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1cly4thpdcj": {
       "score": 1.0,
       "ok": true
     },
@@ -3088,7 +3551,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1d1699h7422": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1d2s0ajzlec": {
+      "score": 1.0,
+      "ok": true
+    },
     "1d3150izls2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1d332y5984j": {
       "score": 1.0,
       "ok": true
     },
@@ -3098,6 +3573,10 @@
     },
     "1d82jo2vt7d": {
       "score": 0.941,
+      "ok": true
+    },
+    "1d94tck8vem": {
+      "score": 1.0,
       "ok": true
     },
     "1db3uoqm2rz": {
@@ -3140,6 +3619,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1djv3lvs7ia": {
+      "score": 1.0,
+      "ok": true
+    },
     "1dk3fy907fg": {
       "score": 1.0,
       "ok": true
@@ -3168,12 +3651,20 @@
       "score": 1.0,
       "ok": true
     },
+    "1dso5vf36eb": {
+      "score": 1.0,
+      "ok": true
+    },
     "1dt43wggmqq": {
       "score": 1.0,
       "ok": true
     },
     "1dva67kc79r": {
       "score": 1.0,
+      "ok": true
+    },
+    "1dvimtlgg86": {
+      "score": 0.955,
       "ok": true
     },
     "1dwhth9lgmf": {
@@ -3189,6 +3680,10 @@
       "ok": true
     },
     "1dytrf22aq8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1dz5fckw3ac": {
       "score": 1.0,
       "ok": true
     },
@@ -3216,7 +3711,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1e3w3j4sdug": {
+      "score": 1.0,
+      "ok": true
+    },
     "1e5jwrom3cf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1e5ymn3s4ol": {
       "score": 1.0,
       "ok": true
     },
@@ -3306,6 +3809,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1evkz347630": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ews4rrdi51": {
       "score": 1.0,
       "ok": true
@@ -3313,6 +3820,13 @@
     "1ews8u1cqar": {
       "score": 1.0,
       "ok": true
+    },
+    "1ez5ro7j1xm": {
+      "score": 0.667,
+      "ok": false,
+      "heard": "КАФО",
+      "diff": ["шкафу → кафо"],
+      "text": "шкафу́"
     },
     "1f0nlbjfw95": {
       "score": 1.0,
@@ -3331,6 +3845,10 @@
       "ok": true
     },
     "1fac6txnk9h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1fawn7kojrj": {
       "score": 1.0,
       "ok": true
     },
@@ -3378,6 +3896,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1fk216hnrxc": {
+      "score": 1.0,
+      "ok": true
+    },
     "1fkaoo69wu6": {
       "score": 1.0,
       "ok": true
@@ -3394,7 +3916,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1frj5qrcgak": {
+      "score": 1.0,
+      "ok": true
+    },
     "1fshznqnijt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1fsqi57cnu9": {
       "score": 1.0,
       "ok": true
     },
@@ -3410,6 +3940,10 @@
       "ok": true
     },
     "1fwy4pgr75t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1fxeggtdsgh": {
       "score": 1.0,
       "ok": true
     },
@@ -3445,6 +3979,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1g5qxevo2mb": {
+      "score": 1.0,
+      "ok": true
+    },
     "1g6tutuw7xe": {
       "score": 1.0,
       "ok": true
@@ -3477,7 +4015,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1gb7ywjqjdd": {
+      "score": 1.0,
+      "ok": true
+    },
     "1gegwnskama": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1genxhhdfbj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ghdtkas8h0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1gk1cmcjev9": {
       "score": 1.0,
       "ok": true
     },
@@ -3537,6 +4091,14 @@
       "score": 1.0,
       "ok": true
     },
+    "1gvteoxzygf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1gx22l6g2p0": {
+      "score": 0.933,
+      "ok": true
+    },
     "1gyubfw6elq": {
       "score": 1.0,
       "ok": true
@@ -3549,8 +4111,20 @@
       "score": 1.0,
       "ok": true
     },
+    "1h5xz3ip8kf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1h6gw8nwdvl": {
+      "score": 1.0,
+      "ok": true
+    },
     "1h7ac7lsh5m": {
       "score": 1.0,
+      "ok": true
+    },
+    "1h8mlm50uvb": {
+      "score": 0.909,
       "ok": true
     },
     "1ha4koknwwn": {
@@ -3565,6 +4139,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1hctsij62mo": {
+      "score": 1.0,
+      "ok": true
+    },
     "1hdicqrgriy": {
       "score": 1.0,
       "ok": true
@@ -3573,7 +4151,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1he0we7g815": {
+      "score": 1.0,
+      "ok": true
+    },
     "1hekf54r5wj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hekgsbf9ct": {
       "score": 1.0,
       "ok": true
     },
@@ -3605,6 +4191,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1hocb4qcisp": {
+      "score": 1.0,
+      "ok": true
+    },
     "1hrtg2ufl9c": {
       "score": 1.0,
       "ok": true
@@ -3618,6 +4208,10 @@
       "ok": true
     },
     "1hvnm9g7qgf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hwcshadj1b": {
       "score": 1.0,
       "ok": true
     },
@@ -3637,7 +4231,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1i2w0079sbc": {
+      "score": 1.0,
+      "ok": true
+    },
     "1i35clr39cp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1i3zocatra0": {
       "score": 1.0,
       "ok": true
     },
@@ -3665,7 +4267,22 @@
       "score": 1.0,
       "ok": true
     },
+    "1iapgnd2vfb": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Талет.",
+      "diff": ["столе → талет"],
+      "text": "столе́"
+    },
+    "1ib3ii1j9wm": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ibvt4bx1pr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ici6rx0s98": {
       "score": 1.0,
       "ok": true
     },
@@ -3709,6 +4326,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1iq2dd4lxb1": {
+      "score": 1.0,
+      "ok": true
+    },
     "1iq53x8htnr": {
       "score": 1.0,
       "ok": true
@@ -3733,6 +4354,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1ix2fgjkcvt": {
+      "score": 1.0,
+      "ok": true
+    },
     "1izq4xapuxb": {
       "score": 1.0,
       "ok": true
@@ -3749,11 +4374,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1jdpccgmihv": {
+      "score": 1.0,
+      "ok": true
+    },
     "1jdqvmmyk95": {
       "score": 1.0,
       "ok": true
     },
     "1jfrrhizuxx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1jfxnq8x0p9": {
       "score": 1.0,
       "ok": true
     },
@@ -3767,6 +4400,10 @@
     },
     "1jimvlbmafv": {
       "score": 1.0,
+      "ok": true
+    },
+    "1jjdb4ue132": {
+      "score": 0.923,
       "ok": true
     },
     "1jjweunrxmd": {
@@ -3813,6 +4450,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1jsl2fx8u6v": {
+      "score": 1.0,
+      "ok": true
+    },
     "1jtm5wmugml": {
       "score": 1.0,
       "ok": true
@@ -3825,11 +4466,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1jvb92ic5hi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1jwclzb3o4": {
+      "score": 1.0,
+      "ok": true
+    },
     "1jzekjqzye0": {
       "score": 1.0,
       "ok": true
     },
     "1jzv8tn3bm9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1k3htcpyisa": {
       "score": 1.0,
       "ok": true
     },
@@ -3857,7 +4510,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1kh7yv7whyj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1khk31d4oxi": {
+      "score": 1.0,
+      "ok": true
+    },
     "1kivxkqncrm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1kjt7nmzgcm": {
       "score": 1.0,
       "ok": true
     },
@@ -3885,6 +4550,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1kseim8qxnc": {
+      "score": 1.0,
+      "ok": true
+    },
     "1kufacl1wye": {
       "score": 1.0,
       "ok": true
@@ -3905,7 +4574,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1l012le7xwh": {
+      "score": 1.0,
+      "ok": true
+    },
     "1l3gg32ts24": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1l5aqyysmmi": {
       "score": 1.0,
       "ok": true
     },
@@ -3941,6 +4618,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1lhg5w5ssi6": {
+      "score": 1.0,
+      "ok": true
+    },
     "1li4ypc6fg6": {
       "score": 1.0,
       "ok": true
@@ -3973,6 +4654,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1lvwj2ltce6": {
+      "score": 1.0,
+      "ok": true
+    },
     "1lw04jiu8m0": {
       "score": 1.0,
       "ok": true
@@ -3982,6 +4667,10 @@
       "ok": true
     },
     "1lxvqfvaos3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1lzrty1u9g8": {
       "score": 1.0,
       "ok": true
     },
@@ -4001,11 +4690,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1m3rszq64zq": {
+      "score": 1.0,
+      "ok": true
+    },
     "1m6pltoyiag": {
       "score": 1.0,
       "ok": true
     },
     "1m7rmh5fctj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1m9c7etw3tv": {
       "score": 1.0,
       "ok": true
     },
@@ -4041,6 +4738,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1mjkk2wea3c": {
+      "score": 1.0,
+      "ok": true
+    },
     "1mjpr7khrco": {
       "score": 1.0,
       "ok": true
@@ -4073,6 +4774,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1mweiid6lwv": {
+      "score": 1.0,
+      "ok": true
+    },
     "1mx5mj1myv8": {
       "score": 1.0,
       "ok": true
@@ -4089,6 +4794,18 @@
       "score": 1.0,
       "ok": true
     },
+    "1n0q38me0qu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1n2o6obdq4c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1n30kc509sb": {
+      "score": 1.0,
+      "ok": true
+    },
     "1n3cjmr9jlc": {
       "score": 1.0,
       "ok": true
@@ -4097,12 +4814,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1n4egcn7gms": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Чи!",
+      "diff": ["чьи → чи"],
+      "text": "Чьи"
+    },
     "1n4hbs88vmi": {
       "score": 1.0,
       "ok": true
     },
     "1nazbpdxbxw": {
       "score": 0.997,
+      "ok": true
+    },
+    "1nbgmcsoclf": {
+      "score": 1.0,
       "ok": true
     },
     "1ndqo0u4nt9": {
@@ -4164,7 +4892,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1npnof6a78b": {
+      "score": 1.0,
+      "ok": true
+    },
     "1npy3szb90r": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1nvf9r57ml2": {
       "score": 1.0,
       "ok": true
     },
@@ -4173,6 +4909,10 @@
       "ok": true
     },
     "1nwuk4q8y1e": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1nxk3ddijnd": {
       "score": 1.0,
       "ok": true
     },
@@ -4224,6 +4964,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1ob0ii5f02r": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ocvotd4wqx": {
       "score": 1.0,
       "ok": true
@@ -4241,6 +4985,10 @@
       "ok": true
     },
     "1ogx2ic9tgt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ohpkjd9o46": {
       "score": 1.0,
       "ok": true
     },
@@ -4300,6 +5048,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1ovnfw7ytiy": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ow0ngjxdyl": {
       "score": 1.0,
       "ok": true
@@ -4308,7 +5060,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1p0rm3oiz7": {
+      "score": 1.0,
+      "ok": true
+    },
     "1p4gwxbbkp7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1p57dx6kdlu": {
       "score": 1.0,
       "ok": true
     },
@@ -4345,6 +5105,10 @@
       "ok": true
     },
     "1pf3013pj3o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1picsnd6f9u": {
       "score": 1.0,
       "ok": true
     },
@@ -4388,6 +5152,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1psdn50comy": {
+      "score": 0.966,
+      "ok": true
+    },
     "1psn7ti9bpi": {
       "score": 1.0,
       "ok": true
@@ -4396,11 +5164,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1pvvwmwvfza": {
+      "score": 1.0,
+      "ok": true
+    },
     "1pxjm9hb49i": {
       "score": 0.973,
       "ok": true
     },
+    "1pxydovfwts": {
+      "score": 0.95,
+      "ok": true
+    },
     "1pycin61rxh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1pyxrt5sno9": {
       "score": 1.0,
       "ok": true
     },
@@ -4420,7 +5200,18 @@
       "score": 1.0,
       "ok": true
     },
+    "1q705mw91bh": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Стой!",
+      "diff": ["стоит → стои"],
+      "text": "стои́т"
+    },
     "1q7c9sv1de3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1q92edmxadk": {
       "score": 1.0,
       "ok": true
     },
@@ -4444,11 +5235,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1qd3hqztdnp": {
+      "score": 1.0,
+      "ok": true
+    },
     "1qgxzr9xza": {
       "score": 0.98,
       "ok": true
     },
     "1qhaxipsp1j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1qhinj5xpr5": {
       "score": 1.0,
       "ok": true
     },
@@ -4516,7 +5315,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1r1734fop4r": {
+      "score": 1.0,
+      "ok": true
+    },
     "1r2euh3h59j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1r2spvcva0e": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1r4ubpij54w": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1r7melckbr5": {
       "score": 1.0,
       "ok": true
     },
@@ -4536,6 +5351,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1rahb531e9t": {
+      "score": 1.0,
+      "ok": true
+    },
     "1rb4rqvvfd3": {
       "score": 1.0,
       "ok": true
@@ -4552,6 +5371,14 @@
       "score": 1.0,
       "ok": true
     },
+    "1rjmzg8pju3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rmp0cqjnw3": {
+      "score": 0.917,
+      "ok": true
+    },
     "1rn14156rmi": {
       "score": 1.0,
       "ok": true
@@ -4561,6 +5388,10 @@
       "ok": true
     },
     "1rnruzqq6s6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rppsv2vaf7": {
       "score": 1.0,
       "ok": true
     },
@@ -4589,6 +5420,10 @@
       "ok": true
     },
     "1s36x10iog3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1s3emiulx5w": {
       "score": 1.0,
       "ok": true
     },
@@ -4636,7 +5471,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1siqm4hrtj1": {
+      "score": 1.0,
+      "ok": true
+    },
     "1sju07ot8vf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1sl2pdck3x1": {
       "score": 1.0,
       "ok": true
     },
@@ -4667,6 +5510,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1snzdzjpaws": {
+      "score": 1.0,
+      "ok": true
+    },
     "1sou1jfx6hg": {
       "score": 1.0,
       "ok": true
@@ -4683,6 +5530,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1sxbu0gt6b": {
+      "score": 1.0,
+      "ok": true
+    },
     "1sycyck2xan": {
       "score": 1.0,
       "ok": true
@@ -4692,6 +5543,14 @@
       "ok": true
     },
     "1sz2c54fa2d": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1szf41esxvs": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1t0r0syugsa": {
       "score": 1.0,
       "ok": true
     },
@@ -4735,11 +5594,19 @@
       "score": 0.983,
       "ok": true
     },
+    "1tdlijqri5q": {
+      "score": 1.0,
+      "ok": true
+    },
     "1tdzyhjhct2": {
       "score": 1.0,
       "ok": true
     },
     "1ten968fyv3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tgazct3t7o": {
       "score": 1.0,
       "ok": true
     },
@@ -4765,6 +5632,10 @@
     },
     "1towliqfvky": {
       "score": 1.0,
+      "ok": true
+    },
+    "1tpxwzeu3hx": {
+      "score": 0.909,
       "ok": true
     },
     "1twaasfghxf": {
@@ -4795,6 +5666,13 @@
       "score": 1.0,
       "ok": true
     },
+    "1u2by543mwf": {
+      "score": 0.75,
+      "ok": false,
+      "heard": "О, ты!",
+      "diff": ["у → о"],
+      "text": "У ты"
+    },
     "1u31xjzlep4": {
       "score": 1.0,
       "ok": true
@@ -4808,6 +5686,18 @@
       "ok": true
     },
     "1u8y2p5neze": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ubisdhgbqt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ubztmehzn5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ueog59de2f": {
       "score": 1.0,
       "ok": true
     },
@@ -4859,6 +5749,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1uy83ibueld": {
+      "score": 1.0,
+      "ok": true
+    },
     "1v1n8pjzy3w": {
       "score": 1.0,
       "ok": true
@@ -4896,6 +5790,21 @@
       "ok": true
     },
     "1vbeclry9b0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vbwt3wu7q3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vdc2gese49": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Поддыхаю.",
+      "diff": ["отдыхаю → поддыхаю"],
+      "text": "отдыха́ю"
+    },
+    "1vdio5igdps": {
       "score": 1.0,
       "ok": true
     },
@@ -4951,7 +5860,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1vnuqp2bxyu": {
+      "score": 1.0,
+      "ok": true
+    },
     "1vozglaa0xp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vp794xv1us": {
       "score": 1.0,
       "ok": true
     },
@@ -5031,6 +5948,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1wayv9uqiqb": {
+      "score": 1.0,
+      "ok": true
+    },
     "1wdv6l9uunp": {
       "score": 1.0,
       "ok": true
@@ -5040,6 +5961,10 @@
       "ok": true
     },
     "1wg074e8ll1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1wg96a7lglq": {
       "score": 1.0,
       "ok": true
     },
@@ -5079,11 +6004,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1wsj4fgfwtu": {
+      "score": 1.0,
+      "ok": true
+    },
     "1wtm4xbasnf": {
       "score": 1.0,
       "ok": true
     },
     "1wwqyy1tz69": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1wwuzh1wrb": {
       "score": 1.0,
       "ok": true
     },
@@ -5115,7 +6048,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1x7jn3kpts5": {
+      "score": 1.0,
+      "ok": true
+    },
     "1x7m9206ofk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1x9e6wgqj9m": {
       "score": 1.0,
       "ok": true
     },
@@ -5134,7 +6075,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1xd0orxpobu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xeayko62zb": {
+      "score": 1.0,
+      "ok": true
+    },
     "1xeuv0p3hfp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xfonakzgvr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xg45yips54": {
       "score": 1.0,
       "ok": true
     },
@@ -5158,6 +6115,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1xlmh0vay7t": {
+      "score": 1.0,
+      "ok": true
+    },
     "1xmmbtgxaqx": {
       "score": 0.991,
       "ok": true
@@ -5175,6 +6136,10 @@
       "ok": true
     },
     "1xth4r79mcv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xuam03hgfo": {
       "score": 1.0,
       "ok": true
     },
@@ -5202,7 +6167,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1xz2baz1tau": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xz2qqylli1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1y07ker7zjj": {
+      "score": 1.0,
+      "ok": true
+    },
     "1y0ty6ijtz7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1y2aoj860p9": {
       "score": 1.0,
       "ok": true
     },
@@ -5222,7 +6203,18 @@
       "score": 1.0,
       "ok": true
     },
+    "1y7o7yodf8q": {
+      "score": 0.857,
+      "ok": false,
+      "heard": "В первом.",
+      "diff": ["∅ → в"],
+      "text": "пе́рвом"
+    },
     "1y7uyqohvpz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1y9cqakdpb4": {
       "score": 1.0,
       "ok": true
     },
@@ -5294,6 +6286,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1yrum08y80i": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ysaund5vp7": {
       "score": 1.0,
       "ok": true
@@ -5306,6 +6302,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1ywhwi6kmx": {
+      "score": 1.0,
+      "ok": true
+    },
     "1yxidg14qbv": {
       "score": 1.0,
       "ok": true
@@ -5314,11 +6314,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1yzx3gyb99o": {
+      "score": 1.0,
+      "ok": true
+    },
     "1z03zxqzplz": {
       "score": 1.0,
       "ok": true
     },
     "1z0sgcjj3dg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1z1e2q1n11u": {
       "score": 1.0,
       "ok": true
     },
@@ -5347,6 +6355,10 @@
       "ok": true
     },
     "1z6pykxgd17": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1z7ffad5bhn": {
       "score": 1.0,
       "ok": true
     },
@@ -5386,6 +6398,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1zjncw5wmu4": {
+      "score": 1.0,
+      "ok": true
+    },
     "1zm97slrk9m": {
       "score": 1.0,
       "ok": true
@@ -5394,8 +6410,24 @@
       "score": 1.0,
       "ok": true
     },
+    "1zog7a7gnv8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1zpe2ntyy9v": {
+      "score": 1.0,
+      "ok": true
+    },
     "1zpv8cpi0ds": {
       "score": 1.0,
+      "ok": true
+    },
+    "1zr1edm44c7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1zri3m1aadz": {
+      "score": 0.947,
       "ok": true
     },
     "1zrigbn0wol": {
@@ -5417,6 +6449,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1zvlo1jdtr0": {
+      "score": 0.929,
+      "ok": true
+    },
     "1zvynnz8lrq": {
       "score": 1.0,
       "ok": true
@@ -5427,6 +6463,10 @@
     },
     "1zwsp0u6diy": {
       "score": 0.909,
+      "ok": true
+    },
+    "1zyw6kxys0f": {
+      "score": 1.0,
       "ok": true
     },
     "1zzuc46gglb": {
@@ -5477,7 +6517,19 @@
       "score": 1.0,
       "ok": true
     },
+    "20a5dosk7rh": {
+      "score": 1.0,
+      "ok": true
+    },
     "20bkb7pvqm9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20bud9bpesz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20chm7y47ff": {
       "score": 1.0,
       "ok": true
     },
@@ -5489,11 +6541,23 @@
       "score": 1.0,
       "ok": true
     },
+    "20g8sq1i5k4": {
+      "score": 1.0,
+      "ok": true
+    },
     "20hb48mfs76": {
       "score": 1.0,
       "ok": true
     },
     "20jtqitug3s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20k94qrptqa": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20kyhfdez75": {
       "score": 1.0,
       "ok": true
     },
@@ -5511,6 +6575,14 @@
     },
     "20o48ayghm9": {
       "score": 0.933,
+      "ok": true
+    },
+    "20pc4jehu2h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20ppcuuzko7": {
+      "score": 1.0,
       "ok": true
     },
     "20q1k5etjj2": {
@@ -5564,6 +6636,10 @@
       "score": 1.0,
       "ok": true
     },
+    "213wi4atnvc": {
+      "score": 1.0,
+      "ok": true
+    },
     "214l1vdcsgm": {
       "score": 1.0,
       "ok": true
@@ -5585,6 +6661,10 @@
       "ok": true
     },
     "2187mfyhxc7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "218uv7xsm4b": {
       "score": 1.0,
       "ok": true
     },
@@ -5640,6 +6720,10 @@
       "score": 1.0,
       "ok": true
     },
+    "21ol3tqwyuu": {
+      "score": 1.0,
+      "ok": true
+    },
     "21pgx66nuaj": {
       "score": 1.0,
       "ok": true
@@ -5670,6 +6754,14 @@
       "heard": "Я родилась с 7 июля.",
       "diff": ["седьмого → с семь"],
       "text": "Я родила́сь седьмо́го ию́ля."
+    },
+    "21vcmjp4r65": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21vn2eni4s8": {
+      "score": 1.0,
+      "ok": true
     },
     "21wakev96u3": {
       "score": 1.0,
@@ -5711,7 +6803,15 @@
       "score": 1.0,
       "ok": true
     },
+    "221t9au03c2": {
+      "score": 1.0,
+      "ok": true
+    },
     "2223sp9wl55": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2235x0mpb5o": {
       "score": 1.0,
       "ok": true
     },
@@ -5727,12 +6827,28 @@
       "score": 1.0,
       "ok": true
     },
+    "22608hfbryn": {
+      "score": 1.0,
+      "ok": true
+    },
     "227fqdoe8p8": {
       "score": 1.0,
       "ok": true
     },
+    "227xjgytvvy": {
+      "score": 0.941,
+      "ok": true
+    },
     "228na5c4i4x": {
       "score": 1.0,
+      "ok": true
+    },
+    "22acgjys71d": {
+      "score": 1.0,
+      "ok": true
+    },
+    "22e7vissbdf": {
+      "score": 0.972,
       "ok": true
     },
     "22g3ber9bj7": {
@@ -5752,6 +6868,10 @@
       "ok": true
     },
     "22i0d75nj66": {
+      "score": 1.0,
+      "ok": true
+    },
+    "22il4ia2drb": {
       "score": 1.0,
       "ok": true
     },
@@ -5775,6 +6895,10 @@
       "score": 1.0,
       "ok": true
     },
+    "22p6siyswue": {
+      "score": 1.0,
+      "ok": true
+    },
     "22shr9gvz87": {
       "score": 1.0,
       "ok": true
@@ -5792,6 +6916,10 @@
       "ok": true
     },
     "22wrq2kkhmw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "22xkvlmj2mo": {
       "score": 1.0,
       "ok": true
     },
@@ -5835,6 +6963,14 @@
       "score": 0.988,
       "ok": true
     },
+    "239wssxj3ba": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23b7hempxf8": {
+      "score": 1.0,
+      "ok": true
+    },
     "23bnfugyl6": {
       "score": 1.0,
       "ok": true
@@ -5859,6 +6995,10 @@
       "score": 0.978,
       "ok": true
     },
+    "23du1odets3": {
+      "score": 1.0,
+      "ok": true
+    },
     "23fmqxg1tn5": {
       "score": 1.0,
       "ok": true
@@ -5872,6 +7012,10 @@
       "ok": true
     },
     "23m6pvper9o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23mu6t2t9qo": {
       "score": 1.0,
       "ok": true
     },
@@ -5910,6 +7054,10 @@
       "diff": ["пол → бол"],
       "text": "пол"
     },
+    "23s5yh86wua": {
+      "score": 1.0,
+      "ok": true
+    },
     "23s9rb9gzh1": {
       "score": 1.0,
       "ok": true
@@ -5919,6 +7067,10 @@
       "ok": true
     },
     "23ttjovqusg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23u22f40sz": {
       "score": 1.0,
       "ok": true
     },
@@ -5954,6 +7106,18 @@
       "score": 1.0,
       "ok": true
     },
+    "245moiezzge": {
+      "score": 1.0,
+      "ok": true
+    },
+    "246f0rwccf6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "247365oily3": {
+      "score": 1.0,
+      "ok": true
+    },
     "247srnxlwcy": {
       "score": 1.0,
       "ok": true
@@ -5979,6 +7143,10 @@
       "ok": true
     },
     "24fgc4a9s4i": {
+      "score": 1.0,
+      "ok": true
+    },
+    "24fsrml66ym": {
       "score": 1.0,
       "ok": true
     },
@@ -6014,6 +7182,10 @@
       "score": 1.0,
       "ok": true
     },
+    "24o76yj1zfp": {
+      "score": 1.0,
+      "ok": true
+    },
     "24rry5c9ra8": {
       "score": 1.0,
       "ok": true
@@ -6042,6 +7214,10 @@
       "score": 1.0,
       "ok": true
     },
+    "24wcvqjqoy0": {
+      "score": 1.0,
+      "ok": true
+    },
     "24x7csszwm8": {
       "score": 1.0,
       "ok": true
@@ -6051,6 +7227,10 @@
       "ok": true
     },
     "250avf9jfej": {
+      "score": 1.0,
+      "ok": true
+    },
+    "251f5mbaejw": {
       "score": 1.0,
       "ok": true
     },
@@ -6094,6 +7274,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2570l7jsgic": {
+      "score": 1.0,
+      "ok": true
+    },
     "258t3frsfsf": {
       "score": 1.0,
       "ok": true
@@ -6118,7 +7302,22 @@
       "score": 1.0,
       "ok": true
     },
+    "25e08vhegz3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "25e4c3pow0t": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Коля.",
+      "diff": ["школе → коля"],
+      "text": "шко́ле"
+    },
     "25ealy4x33p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "25fy30ks12b": {
       "score": 1.0,
       "ok": true
     },
@@ -6142,6 +7341,10 @@
       "score": 1.0,
       "ok": true
     },
+    "25lz8z1u01j": {
+      "score": 1.0,
+      "ok": true
+    },
     "25muyu7zrre": {
       "score": 1.0,
       "ok": true
@@ -6150,11 +7353,23 @@
       "score": 1.0,
       "ok": true
     },
+    "25o53hrbs6g": {
+      "score": 1.0,
+      "ok": true
+    },
     "25owypw5cpa": {
       "score": 1.0,
       "ok": true
     },
     "25p9dj0yqyc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "25ppfljoggy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "25pr7o28np7": {
       "score": 1.0,
       "ok": true
     },
@@ -6246,6 +7461,10 @@
       "score": 1.0,
       "ok": true
     },
+    "26a408jtytt": {
+      "score": 1.0,
+      "ok": true
+    },
     "26c5y2bfxrr": {
       "score": 1.0,
       "ok": true
@@ -6268,6 +7487,17 @@
     },
     "26lutqlp4ub": {
       "score": 1.0,
+      "ok": true
+    },
+    "26mbrvza20e": {
+      "score": 0.75,
+      "ok": false,
+      "heard": "Бьют!",
+      "diff": ["пьют → бьют"],
+      "text": "пьют"
+    },
+    "26om6gamv2e": {
+      "score": 0.966,
       "ok": true
     },
     "26p9yllsww6": {
@@ -6307,6 +7537,10 @@
       "ok": true
     },
     "26yzw1014ok": {
+      "score": 1.0,
+      "ok": true
+    },
+    "26zvw88kr8r": {
       "score": 1.0,
       "ok": true
     },
@@ -6350,11 +7584,23 @@
       "score": 1.0,
       "ok": true
     },
+    "2792hlv156q": {
+      "score": 1.0,
+      "ok": true
+    },
     "279o2weenwm": {
       "score": 1.0,
       "ok": true
     },
+    "27awv6szsbo": {
+      "score": 1.0,
+      "ok": true
+    },
     "27bg0b2ao2c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27c4wqli5ya": {
       "score": 1.0,
       "ok": true
     },
@@ -6366,7 +7612,15 @@
       "score": 0.909,
       "ok": true
     },
+    "27gfddcj6lj": {
+      "score": 1.0,
+      "ok": true
+    },
     "27hvcaflr8s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27i0ohacmbi": {
       "score": 1.0,
       "ok": true
     },
@@ -6402,6 +7656,10 @@
       "score": 0.909,
       "ok": true
     },
+    "27py08nmpkm": {
+      "score": 1.0,
+      "ok": true
+    },
     "27qn5br1urv": {
       "score": 1.0,
       "ok": true
@@ -6423,6 +7681,10 @@
       "ok": true
     },
     "27wkf924hha": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27wvc5j2mmj": {
       "score": 1.0,
       "ok": true
     },
@@ -6450,11 +7712,23 @@
       "score": 1.0,
       "ok": true
     },
+    "284cr8hipdm": {
+      "score": 1.0,
+      "ok": true
+    },
     "288lbciuz5i": {
       "score": 1.0,
       "ok": true
     },
+    "288yr2295pn": {
+      "score": 1.0,
+      "ok": true
+    },
     "289xbptutu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28ah0njr7u2": {
       "score": 1.0,
       "ok": true
     },
@@ -6482,6 +7756,10 @@
       "score": 1.0,
       "ok": true
     },
+    "28issglephd": {
+      "score": 1.0,
+      "ok": true
+    },
     "28j4t7uvbbp": {
       "score": 1.0,
       "ok": true
@@ -6491,6 +7769,10 @@
       "ok": true
     },
     "28lgpjjp9j9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28lnk0l0ohs": {
       "score": 1.0,
       "ok": true
     },
@@ -6526,6 +7808,17 @@
       "score": 1.0,
       "ok": true
     },
+    "28oyftzginj": {
+      "score": 0.857,
+      "ok": false,
+      "heard": "Футбол",
+      "diff": ["в → ∅"],
+      "text": "в футбо́л"
+    },
+    "28p84kskyxa": {
+      "score": 1.0,
+      "ok": true
+    },
     "28q8r1ohhnr": {
       "score": 1.0,
       "ok": true
@@ -6535,6 +7828,14 @@
       "ok": true
     },
     "28tccvy6agz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28ulp90jvav": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28vne2tbskk": {
       "score": 1.0,
       "ok": true
     },
@@ -6572,6 +7873,10 @@
     },
     "29238tpem0s": {
       "score": 0.909,
+      "ok": true
+    },
+    "292admij62e": {
+      "score": 1.0,
       "ok": true
     },
     "297b5ohv3xp": {
@@ -6642,8 +7947,20 @@
       "score": 0.987,
       "ok": true
     },
+    "29s7movdy08": {
+      "score": 1.0,
+      "ok": true
+    },
+    "29v8lxv2ehu": {
+      "score": 1.0,
+      "ok": true
+    },
     "29vcxrn0pq4": {
       "score": 1.0,
+      "ok": true
+    },
+    "29w07ed6hvp": {
+      "score": 0.966,
       "ok": true
     },
     "29wdm5pmmbw": {
@@ -6678,6 +7995,14 @@
       "score": 1.0,
       "ok": true
     },
+    "2a5a7l6lrtx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2a5hmr04v8x": {
+      "score": 1.0,
+      "ok": true
+    },
     "2a5y1aadfix": {
       "score": 1.0,
       "ok": true
@@ -6686,11 +8011,23 @@
       "score": 1.0,
       "ok": true
     },
+    "2a7d8uy6omg": {
+      "score": 1.0,
+      "ok": true
+    },
     "2a7phwgrc0h": {
       "score": 1.0,
       "ok": true
     },
     "2a8eeo3jyh4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2a8vv70l5f2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2a9ostlcotc": {
       "score": 1.0,
       "ok": true
     },
@@ -6726,6 +8063,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2ag52b7jarw": {
+      "score": 1.0,
+      "ok": true
+    },
     "2ahb791zgoa": {
       "score": 0.905,
       "ok": true
@@ -6735,6 +8076,10 @@
       "ok": true
     },
     "2ai0zct4sr1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2akxgd7kqgg": {
       "score": 1.0,
       "ok": true
     },
@@ -6774,6 +8119,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2azl6bo7mda": {
+      "score": 1.0,
+      "ok": true
+    },
     "2b0sfbpjtff": {
       "score": 1.0,
       "ok": true
@@ -6798,6 +8147,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2b3ob9x3ux6": {
+      "score": 1.0,
+      "ok": true
+    },
     "2b3tknzf70i": {
       "score": 1.0,
       "ok": true
@@ -6810,12 +8163,28 @@
       "score": 1.0,
       "ok": true
     },
+    "2b8kvudysn4": {
+      "score": 0.933,
+      "ok": true
+    },
     "2b9nvxjsuwb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2b9qp0zqfj4": {
       "score": 1.0,
       "ok": true
     },
     "2be04hkfyfm": {
       "score": 0.99,
+      "ok": true
+    },
+    "2be6fas2rvy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bf9gylgeg6": {
+      "score": 1.0,
       "ok": true
     },
     "2bfm2yxsvmc": {
@@ -6842,6 +8211,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2bjy7zvqkzl": {
+      "score": 1.0,
+      "ok": true
+    },
     "2bkl3qish8r": {
       "score": 0.842,
       "ok": false,
@@ -6853,7 +8226,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2bo1md0ptc6": {
+      "score": 1.0,
+      "ok": true
+    },
     "2bp25xn864f": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bpd30a9q0q": {
       "score": 1.0,
       "ok": true
     },
@@ -6862,6 +8243,10 @@
       "ok": true
     },
     "2bs47e3x7sd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bs5iybaedi": {
       "score": 1.0,
       "ok": true
     },
@@ -6909,6 +8294,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2byphba48hf": {
+      "score": 1.0,
+      "ok": true
+    },
     "2bz6p4hn8bp": {
       "score": 0.714,
       "ok": false,
@@ -6948,7 +8337,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2c5afvcldd0": {
+      "score": 1.0,
+      "ok": true
+    },
     "2c69t4ccsug": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2c6ux91e3qx": {
       "score": 1.0,
       "ok": true
     },
@@ -6980,11 +8377,27 @@
       "score": 1.0,
       "ok": true
     },
+    "2cc11ibfs9q": {
+      "score": 1.0,
+      "ok": true
+    },
     "2cc4o3p4jhv": {
       "score": 1.0,
       "ok": true
     },
+    "2ccj3cq9njb": {
+      "score": 1.0,
+      "ok": true
+    },
     "2cddxla28yi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2cdu9w9hg4t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2cezpbkmr3d": {
       "score": 1.0,
       "ok": true
     },
@@ -7072,6 +8485,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2dbbnntbcc9": {
+      "score": 1.0,
+      "ok": true
+    },
     "2dc7lf2fwh1": {
       "score": 1.0,
       "ok": true
@@ -7100,6 +8517,14 @@
       "score": 1.0,
       "ok": true
     },
+    "2defhzbjxde": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2dem08nzqbz": {
+      "score": 1.0,
+      "ok": true
+    },
     "2dfb93z0sr9": {
       "score": 0.955,
       "ok": true
@@ -7108,10 +8533,25 @@
       "score": 1.0,
       "ok": true
     },
+    "2dgfe5e6c0w": {
+      "score": 0.75,
+      "ok": false,
+      "heard": "Капу.",
+      "diff": ["папу → капу"],
+      "text": "па́пу"
+    },
+    "2dgx42bg0yc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2dh1tu49mvp": {
+      "score": 1.0,
+      "ok": true
+    },
     "2digz9ntcx": {
       "score": 0.667,
       "ok": false,
-      "heard": "А",
+      "heard": "А.",
       "diff": ["по → а"],
       "text": "по"
     },
@@ -7138,6 +8578,13 @@
     "2dntv4v99ye": {
       "score": 1.0,
       "ok": true
+    },
+    "2doy8f14njq": {
+      "score": 0.833,
+      "ok": false,
+      "heard": "В стене!",
+      "diff": ["∅ → в"],
+      "text": "стене́"
     },
     "2dprix2eknx": {
       "score": 1.0,
@@ -7167,7 +8614,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2dxfy6tihuc": {
+      "score": 1.0,
+      "ok": true
+    },
     "2e0lqzmqa2l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2e0nvjnrdyk": {
       "score": 1.0,
       "ok": true
     },
@@ -7181,6 +8636,18 @@
     },
     "2e1k9hjpouq": {
       "score": 1.0,
+      "ok": true
+    },
+    "2e1ymu99vlg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2e29x6vnfhb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2e4f47y2urs": {
+      "score": 0.909,
       "ok": true
     },
     "2e5nawmz2pi": {
@@ -7219,6 +8686,14 @@
       "score": 1.0,
       "ok": true
     },
+    "2efkovddq4h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2efx2aegw13": {
+      "score": 1.0,
+      "ok": true
+    },
     "2eg4vulxf": {
       "score": 1.0,
       "ok": true
@@ -7247,12 +8722,32 @@
       "score": 1.0,
       "ok": true
     },
+    "2esdqe2wwod": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2eu9qghetjk": {
+      "score": 1.0,
+      "ok": true
+    },
     "2eutjo7qwmf": {
       "score": 1.0,
       "ok": true
     },
     "2ev7bphztmu": {
       "score": 1.0,
+      "ok": true
+    },
+    "2evf9q1473b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2evfvge442t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2evwc1eur6c": {
+      "score": 0.909,
       "ok": true
     },
     "2ex1rhhbxir": {
@@ -7315,6 +8810,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2fezgyzvgmt": {
+      "score": 0.986,
+      "ok": true
+    },
     "2fh4ojjgh69": {
       "score": 1.0,
       "ok": true
@@ -7323,7 +8822,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2fhdgchlsy1": {
+      "score": 1.0,
+      "ok": true
+    },
     "2fhud3k2w0t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fhw7rpdkaf": {
       "score": 1.0,
       "ok": true
     },
@@ -7352,6 +8859,14 @@
       "ok": true
     },
     "2fo61r8l01q": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fpe8zuoji9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2frghww4nvd": {
       "score": 1.0,
       "ok": true
     },
@@ -7395,6 +8910,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2g5wcs7l637": {
+      "score": 1.0,
+      "ok": true
+    },
     "2g6mtvg1uhy": {
       "score": 1.0,
       "ok": true
@@ -7427,6 +8946,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2gl9ksabjml": {
+      "score": 1.0,
+      "ok": true
+    },
     "2gmr0o4gmfb": {
       "score": 1.0,
       "ok": true
@@ -7443,7 +8966,19 @@
       "score": 1.0,
       "ok": true
     },
+    "2iqivo05ll": {
+      "score": 1.0,
+      "ok": true
+    },
     "2k2u3fk9xe": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2k48auqemm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2k7jr4ifox": {
       "score": 1.0,
       "ok": true
     },
@@ -7475,6 +9010,10 @@
       "score": 0.997,
       "ok": true
     },
+    "2q5v7x8lao": {
+      "score": 1.0,
+      "ok": true
+    },
     "2rb5neqa14": {
       "score": 1.0,
       "ok": true
@@ -7484,6 +9023,10 @@
       "ok": true
     },
     "2tkjqx61b8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2tln48u4ao": {
       "score": 1.0,
       "ok": true
     },
@@ -7511,12 +9054,20 @@
       "score": 1.0,
       "ok": true
     },
+    "2zmcswq08v": {
+      "score": 1.0,
+      "ok": true
+    },
     "316pi5vdn": {
       "score": 1.0,
       "ok": true
     },
     "3186okr37a": {
       "score": 1.0,
+      "ok": true
+    },
+    "31eu25qfmo": {
+      "score": 0.923,
       "ok": true
     },
     "31qfpcvtqn": {
@@ -7543,6 +9094,13 @@
       "score": 1.0,
       "ok": true
     },
+    "3ccobfsm4f": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Чё?",
+      "diff": ["чья → че"],
+      "text": "Чья"
+    },
     "3cyb60ivff": {
       "score": 1.0,
       "ok": true
@@ -7564,6 +9122,10 @@
       "ok": true
     },
     "3hx7pigxmy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3iz99h0uph": {
       "score": 1.0,
       "ok": true
     },
@@ -7635,6 +9197,10 @@
       "score": 1.0,
       "ok": true
     },
+    "3zt2z4vf3f": {
+      "score": 1.0,
+      "ok": true
+    },
     "402flsepvv": {
       "score": 1.0,
       "ok": true
@@ -7656,6 +9222,10 @@
       "ok": true
     },
     "44bmmtjeb9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "44def2l6f5": {
       "score": 1.0,
       "ok": true
     },
@@ -7703,6 +9273,13 @@
       "score": 1.0,
       "ok": true
     },
+    "4w1332m9b0": {
+      "score": 0.667,
+      "ok": false,
+      "heard": "НЕ ЙОК",
+      "diff": ["нее → не иок"],
+      "text": "неё"
+    },
     "4wqpux6g5r": {
       "score": 1.0,
       "ok": true
@@ -7747,11 +9324,23 @@
       "score": 1.0,
       "ok": true
     },
+    "58an05qldw": {
+      "score": 1.0,
+      "ok": true
+    },
     "5auiumd3bu": {
       "score": 1.0,
       "ok": true
     },
+    "5b322tktek": {
+      "score": 1.0,
+      "ok": true
+    },
     "5b819i3ahs": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5bs707fur6": {
       "score": 1.0,
       "ok": true
     },
@@ -7763,7 +9352,15 @@
       "score": 1.0,
       "ok": true
     },
+    "5fsw6v0dzw": {
+      "score": 1.0,
+      "ok": true
+    },
     "5gl4mwcapn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5h9d0u5cjw": {
       "score": 1.0,
       "ok": true
     },
@@ -7823,6 +9420,13 @@
       "score": 1.0,
       "ok": true
     },
+    "5tncp88h3p": {
+      "score": 0.857,
+      "ok": false,
+      "heard": "Майя!",
+      "diff": ["мая → маия"],
+      "text": "ма́я"
+    },
     "5toag6r3y5": {
       "score": 1.0,
       "ok": true
@@ -7840,6 +9444,10 @@
       "ok": true
     },
     "5vhmi1zdml": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5vubqqz7d3": {
       "score": 1.0,
       "ok": true
     },
@@ -7883,6 +9491,10 @@
       "score": 1.0,
       "ok": true
     },
+    "691tlzkzl2": {
+      "score": 1.0,
+      "ok": true
+    },
     "69ly344u9z": {
       "score": 1.0,
       "ok": true
@@ -7909,6 +9521,10 @@
       "heard": "Как китайский?",
       "diff": ["по китаиски → как китаискии"],
       "text": "по-кита́йски"
+    },
+    "6i5js00olq": {
+      "score": 1.0,
+      "ok": true
     },
     "6jxfi2dc8m": {
       "score": 1.0,
@@ -7949,11 +9565,23 @@
       "diff": ["хотеть → хотите"],
       "text": "хоте́ть"
     },
+    "6vz5i6gd0c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6xpegroest": {
+      "score": 1.0,
+      "ok": true
+    },
     "6zun7vxjnd": {
       "score": 1.0,
       "ok": true
     },
     "70j1qhe7yi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "72ic8757wf": {
       "score": 1.0,
       "ok": true
     },
@@ -7970,6 +9598,10 @@
       "ok": true
     },
     "760gb2lsq9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "76nvjazxmx": {
       "score": 1.0,
       "ok": true
     },
@@ -7993,11 +9625,23 @@
       "score": 1.0,
       "ok": true
     },
+    "7ayzkfekfz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7cfsd8j2x1": {
+      "score": 1.0,
+      "ok": true
+    },
     "7cipo4ohjl": {
       "score": 1.0,
       "ok": true
     },
     "7ilrkwsj7x": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7juoorvq2a": {
       "score": 1.0,
       "ok": true
     },
@@ -8017,6 +9661,10 @@
       "score": 1.0,
       "ok": true
     },
+    "7oos4eaga8": {
+      "score": 1.0,
+      "ok": true
+    },
     "7pmypa6402": {
       "score": 1.0,
       "ok": true
@@ -8029,7 +9677,15 @@
       "score": 1.0,
       "ok": true
     },
+    "7s0dtjqfqy": {
+      "score": 1.0,
+      "ok": true
+    },
     "7sm0ann4k3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7t2ot2gxhl": {
       "score": 1.0,
       "ok": true
     },
@@ -8045,6 +9701,10 @@
       "text": "к"
     },
     "7x7ixjga8m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7ygx6apbhc": {
       "score": 1.0,
       "ok": true
     },
@@ -8068,6 +9728,10 @@
       "score": 1.0,
       "ok": true
     },
+    "8381imimr6": {
+      "score": 1.0,
+      "ok": true
+    },
     "845n2vyilr": {
       "score": 1.0,
       "ok": true
@@ -8085,6 +9749,10 @@
       "ok": true
     },
     "8bo5yael9c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "8c1bdokhng": {
       "score": 1.0,
       "ok": true
     },
@@ -8107,6 +9775,17 @@
     "8gv3zloca8": {
       "score": 1.0,
       "ok": true
+    },
+    "8i5iixaaab": {
+      "score": 1.0,
+      "ok": true
+    },
+    "8iah8t80oq": {
+      "score": 0.667,
+      "ok": false,
+      "heard": "Хануя!",
+      "diff": ["в ханое → хануя"],
+      "text": "в Хано́е"
     },
     "8ji2vxodbm": {
       "score": 0.923,
@@ -8157,6 +9836,14 @@
       "ok": true
     },
     "91be291c0v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "93ih2lr13h": {
+      "score": 0.955,
+      "ok": true
+    },
+    "93uhqyn533": {
       "score": 1.0,
       "ok": true
     },
@@ -8212,6 +9899,10 @@
       "score": 1.0,
       "ok": true
     },
+    "9efl9mkc4s": {
+      "score": 1.0,
+      "ok": true
+    },
     "9fbtiub0r9": {
       "score": 1.0,
       "ok": true
@@ -8240,7 +9931,23 @@
       "score": 1.0,
       "ok": true
     },
+    "9mdifct8zz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "9mooyrg8h0": {
+      "score": 1.0,
+      "ok": true
+    },
     "9n830oxisg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "9o6xibog0h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "9r2c2y664t": {
       "score": 1.0,
       "ok": true
     },
@@ -8276,6 +9983,10 @@
       "ok": true
     },
     "a11krtc2r3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "a1qjysjpyb": {
       "score": 1.0,
       "ok": true
     },
@@ -8331,6 +10042,14 @@
       "score": 1.0,
       "ok": true
     },
+    "afw93owh6h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "aicdpy77jx": {
+      "score": 1.0,
+      "ok": true
+    },
     "aivax4sibo": {
       "score": 1.0,
       "ok": true
@@ -8340,6 +10059,10 @@
       "ok": true
     },
     "ak0m7pgjsl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ak7hsyecn9": {
       "score": 1.0,
       "ok": true
     },
@@ -8371,6 +10094,10 @@
       "score": 1.0,
       "ok": true
     },
+    "attly553qj": {
+      "score": 1.0,
+      "ok": true
+    },
     "aus6jsvz5f": {
       "score": 1.0,
       "ok": true
@@ -8399,6 +10126,10 @@
       "score": 1.0,
       "ok": true
     },
+    "b167a6ynq2": {
+      "score": 1.0,
+      "ok": true
+    },
     "b3zfkwnwvv": {
       "score": 1.0,
       "ok": true
@@ -8420,6 +10151,10 @@
       "ok": true
     },
     "babp9v57ec": {
+      "score": 1.0,
+      "ok": true
+    },
+    "barvte2su3": {
       "score": 1.0,
       "ok": true
     },
@@ -8455,6 +10190,10 @@
       "score": 1.0,
       "ok": true
     },
+    "biihientfv": {
+      "score": 1.0,
+      "ok": true
+    },
     "bjiju7uui": {
       "score": 1.0,
       "ok": true
@@ -8475,12 +10214,20 @@
       "score": 1.0,
       "ok": true
     },
+    "bnaldkctit": {
+      "score": 1.0,
+      "ok": true
+    },
     "bnfbt56qsz": {
       "score": 0.75,
       "ok": false,
       "heard": "Бить!",
       "diff": ["пить → бить"],
       "text": "пить"
+    },
+    "boymddtwfl": {
+      "score": 1.0,
+      "ok": true
     },
     "brp00pzi60": {
       "score": 1.0,
@@ -8494,11 +10241,23 @@
       "score": 0.947,
       "ok": true
     },
+    "buu61t3xls": {
+      "score": 1.0,
+      "ok": true
+    },
+    "bvjiqzpidt": {
+      "score": 1.0,
+      "ok": true
+    },
     "byamxbp7pl": {
       "score": 0.981,
       "ok": true
     },
     "byr70j2pnd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "bzjnlejthh": {
       "score": 1.0,
       "ok": true
     },
@@ -8527,6 +10286,10 @@
       "ok": true
     },
     "camh07tpog": {
+      "score": 1.0,
+      "ok": true
+    },
+    "camohj0fdh": {
       "score": 1.0,
       "ok": true
     },
@@ -8566,6 +10329,10 @@
       "score": 1.0,
       "ok": true
     },
+    "cnccwo9rvi": {
+      "score": 1.0,
+      "ok": true
+    },
     "co6t4fghsz": {
       "score": 1.0,
       "ok": true
@@ -8579,6 +10346,10 @@
       "ok": true
     },
     "cqdlj42rt9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "cqfmhsqbnw": {
       "score": 1.0,
       "ok": true
     },
@@ -8626,6 +10397,10 @@
       "score": 1.0,
       "ok": true
     },
+    "d11u74iw7": {
+      "score": 1.0,
+      "ok": true
+    },
     "d209396rik": {
       "score": 1.0,
       "ok": true
@@ -8633,6 +10408,13 @@
     "d2369e8g5": {
       "score": 1.0,
       "ok": true
+    },
+    "d26lofjjg5": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Грыжи",
+      "diff": ["рыжие → грыжи"],
+      "text": "Ры́жие"
     },
     "d29yl1cy7d": {
       "score": 1.0,
@@ -8659,6 +10441,10 @@
       "ok": true
     },
     "d6k4e8duo2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "dah4ozn0as": {
       "score": 1.0,
       "ok": true
     },
@@ -8714,7 +10500,15 @@
       "score": 1.0,
       "ok": true
     },
+    "drbrs8bt5t": {
+      "score": 1.0,
+      "ok": true
+    },
     "drgjyqg50t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ds1xdqxki9": {
       "score": 1.0,
       "ok": true
     },
@@ -8723,6 +10517,10 @@
       "ok": true
     },
     "dthsgf7z9q": {
+      "score": 1.0,
+      "ok": true
+    },
+    "dwb7hlcwkh": {
       "score": 1.0,
       "ok": true
     },
@@ -8746,6 +10544,10 @@
       "score": 1.0,
       "ok": true
     },
+    "e1v8v676q9": {
+      "score": 1.0,
+      "ok": true
+    },
     "e21mm064n7": {
       "score": 1.0,
       "ok": true
@@ -8759,6 +10561,10 @@
       "ok": true
     },
     "e3uxdrp0gx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "e5mcye0esd": {
       "score": 1.0,
       "ok": true
     },
@@ -8786,12 +10592,20 @@
       "score": 1.0,
       "ok": true
     },
+    "ef8g7fzwnt": {
+      "score": 0.966,
+      "ok": true
+    },
     "efetba86r9": {
       "score": 0.8,
       "ok": false,
       "heard": "Киатр.",
       "diff": ["театр → киатр"],
       "text": "теа́тр"
+    },
+    "eghnddk7xh": {
+      "score": 1.0,
+      "ok": true
     },
     "eiq52rupp0": {
       "score": 0.971,
@@ -8818,6 +10632,10 @@
       "ok": true
     },
     "eoz44gtw81": {
+      "score": 1.0,
+      "ok": true
+    },
+    "epsh4t72wm": {
       "score": 1.0,
       "ok": true
     },
@@ -8853,6 +10671,14 @@
       "score": 1.0,
       "ok": true
     },
+    "etiex249er": {
+      "score": 1.0,
+      "ok": true
+    },
+    "exqrw2lvg0": {
+      "score": 1.0,
+      "ok": true
+    },
     "eyxinss8oq": {
       "score": 1.0,
       "ok": true
@@ -8870,6 +10696,10 @@
       "ok": true
     },
     "f408n7bccq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "f4h8wx3elt": {
       "score": 1.0,
       "ok": true
     },
@@ -8896,6 +10726,10 @@
       "diff": ["счет → чет"],
       "text": "счёт"
     },
+    "fa9lpwgamq": {
+      "score": 1.0,
+      "ok": true
+    },
     "fb1l3zv54e": {
       "score": 1.0,
       "ok": true
@@ -8909,6 +10743,10 @@
       "ok": true
     },
     "fghcnt2y67": {
+      "score": 1.0,
+      "ok": true
+    },
+    "fgk7jc7mvu": {
       "score": 1.0,
       "ok": true
     },
@@ -8932,6 +10770,10 @@
       "score": 1.0,
       "ok": true
     },
+    "fk2erbrtqy": {
+      "score": 1.0,
+      "ok": true
+    },
     "fl8x5he3ki": {
       "score": 1.0,
       "ok": true
@@ -8947,6 +10789,13 @@
     "fn5t0ws8lu": {
       "score": 1.0,
       "ok": true
+    },
+    "foaow13tgu": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Чё?",
+      "diff": ["чье → че"],
+      "text": "Чьё"
     },
     "frmyk1xgwf": {
       "score": 1.0,
@@ -8964,7 +10813,19 @@
       "score": 1.0,
       "ok": true
     },
+    "fw57y988n8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "fx46ssobkn": {
+      "score": 1.0,
+      "ok": true
+    },
     "fx70uh5smd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "fxz8kmydj3": {
       "score": 1.0,
       "ok": true
     },
@@ -8977,6 +10838,10 @@
       "ok": true
     },
     "g1wkzb62s5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "g23dpanite": {
       "score": 1.0,
       "ok": true
     },
@@ -9008,7 +10873,23 @@
       "score": 1.0,
       "ok": true
     },
+    "ge4nhoizwi": {
+      "score": 1.0,
+      "ok": true
+    },
     "ghjsn9504x": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gi9nywrtz4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gifk39n0hv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "giun7fcgga": {
       "score": 1.0,
       "ok": true
     },
@@ -9052,7 +10933,15 @@
       "score": 1.0,
       "ok": true
     },
+    "gtkg5kdzti": {
+      "score": 1.0,
+      "ok": true
+    },
     "gtsnn55bn6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gua71ow9ya": {
       "score": 1.0,
       "ok": true
     },
@@ -9076,6 +10965,14 @@
       "score": 1.0,
       "ok": true
     },
+    "gvyzwcasrp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gy3mus4xnl": {
+      "score": 0.966,
+      "ok": true
+    },
     "gyoas5uqld": {
       "score": 0.95,
       "ok": true
@@ -9085,6 +10982,10 @@
       "ok": true
     },
     "gz20jszn7t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "h035cdugaf": {
       "score": 1.0,
       "ok": true
     },
@@ -9151,6 +11052,10 @@
       "score": 1.0,
       "ok": true
     },
+    "hf03bp6np5": {
+      "score": 1.0,
+      "ok": true
+    },
     "hf8iy3ggo9": {
       "score": 1.0,
       "ok": true
@@ -9195,6 +11100,10 @@
       "score": 1.0,
       "ok": true
     },
+    "hvwtsdh8n4": {
+      "score": 1.0,
+      "ok": true
+    },
     "hwb2c5rg72": {
       "score": 1.0,
       "ok": true
@@ -9207,7 +11116,19 @@
       "score": 1.0,
       "ok": true
     },
+    "i0oi0eirr8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "i1ifqqc3y6": {
+      "score": 1.0,
+      "ok": true
+    },
     "i1rva056ge": {
+      "score": 1.0,
+      "ok": true
+    },
+    "i2qi7bjvp": {
       "score": 1.0,
       "ok": true
     },
@@ -9219,6 +11140,10 @@
       "score": 1.0,
       "ok": true
     },
+    "i8bpn6iotd": {
+      "score": 1.0,
+      "ok": true
+    },
     "icp2jlvu5j": {
       "score": 1.0,
       "ok": true
@@ -9227,11 +11152,19 @@
       "score": 1.0,
       "ok": true
     },
+    "ieidt1l5g": {
+      "score": 1.0,
+      "ok": true
+    },
     "ieyzw2y5e4": {
       "score": 0.909,
       "ok": true
     },
     "if1kdpwxaf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "if52ld1byn": {
       "score": 1.0,
       "ok": true
     },
@@ -9244,6 +11177,10 @@
       "ok": true
     },
     "igyqdc8z0k": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ihf2faqxb": {
       "score": 1.0,
       "ok": true
     },
@@ -9291,6 +11228,10 @@
       "score": 1.0,
       "ok": true
     },
+    "ixbw0ngu3l": {
+      "score": 1.0,
+      "ok": true
+    },
     "iy3q8tg47n": {
       "score": 1.0,
       "ok": true
@@ -9304,6 +11245,10 @@
       "ok": true
     },
     "j0wo511jnb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "j1fo3xtlu8": {
       "score": 1.0,
       "ok": true
     },
@@ -9335,7 +11280,19 @@
       "score": 1.0,
       "ok": true
     },
+    "jaihn0relc": {
+      "score": 1.0,
+      "ok": true
+    },
     "jargyach51": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jaufdrcl7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "javn8tud4s": {
       "score": 1.0,
       "ok": true
     },
@@ -9349,6 +11306,18 @@
       "heard": "Талли.",
       "diff": ["столы → талли"],
       "text": "столы́"
+    },
+    "jcxn0g6uv4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jdp2urws2c": {
+      "score": 0.941,
+      "ok": true
+    },
+    "jfsh2542vz": {
+      "score": 1.0,
+      "ok": true
     },
     "jg8b3beo5r": {
       "score": 1.0,
@@ -9370,6 +11339,14 @@
       "score": 1.0,
       "ok": true
     },
+    "jp9gxhe6m2": {
+      "score": 0.986,
+      "ok": true
+    },
+    "jpini3jx1g": {
+      "score": 1.0,
+      "ok": true
+    },
     "jpopy675aw": {
       "score": 1.0,
       "ok": true
@@ -9379,6 +11356,18 @@
       "ok": true
     },
     "jtp3hx3dw3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "juknk5ek8n": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jvebebcenf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jwn17zwgv2": {
       "score": 1.0,
       "ok": true
     },
@@ -9398,11 +11387,23 @@
       "score": 1.0,
       "ok": true
     },
+    "k13yoyr3fu": {
+      "score": 0.909,
+      "ok": true
+    },
     "k1oj906kcc": {
       "score": 1.0,
       "ok": true
     },
     "k29butwqx9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "k2btq83nxh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "k33yhdjtjn": {
       "score": 1.0,
       "ok": true
     },
@@ -9443,6 +11444,14 @@
       "ok": true
     },
     "kddthii2k5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "kgsrofyuub": {
+      "score": 1.0,
+      "ok": true
+    },
+    "kgv4v05o1a": {
       "score": 1.0,
       "ok": true
     },
@@ -9542,6 +11551,14 @@
       "score": 0.985,
       "ok": true
     },
+    "lbs0oscipd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ldmoabx466": {
+      "score": 1.0,
+      "ok": true
+    },
     "lf2rimpgsn": {
       "score": 1.0,
       "ok": true
@@ -9567,6 +11584,10 @@
       "ok": true
     },
     "ljlat2jjvo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "lnppuefdbp": {
       "score": 1.0,
       "ok": true
     },
@@ -9605,6 +11626,10 @@
       "score": 1.0,
       "ok": true
     },
+    "lzepyqit8n": {
+      "score": 1.0,
+      "ok": true
+    },
     "m3xo597sak": {
       "score": 1.0,
       "ok": true
@@ -9621,6 +11646,14 @@
       "score": 1.0,
       "ok": true
     },
+    "m6on99wk8v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "m72bwqk89e": {
+      "score": 1.0,
+      "ok": true
+    },
     "m9ne3qw3eg": {
       "score": 1.0,
       "ok": true
@@ -9630,6 +11663,10 @@
       "ok": true
     },
     "ma5xw6k6pd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "malgbtainm": {
       "score": 1.0,
       "ok": true
     },
@@ -9645,6 +11682,10 @@
       "score": 0.957,
       "ok": true
     },
+    "me87k51gqw": {
+      "score": 1.0,
+      "ok": true
+    },
     "mf46e6x6sx": {
       "score": 1.0,
       "ok": true
@@ -9654,6 +11695,10 @@
       "ok": true
     },
     "mjgcg1fm6y": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ml9pf6iuvx": {
       "score": 1.0,
       "ok": true
     },
@@ -9677,6 +11722,10 @@
       "score": 1.0,
       "ok": true
     },
+    "mr88mbet44": {
+      "score": 1.0,
+      "ok": true
+    },
     "mrdaufr041": {
       "score": 1.0,
       "ok": true
@@ -9697,6 +11746,14 @@
       "score": 1.0,
       "ok": true
     },
+    "mvun6p2i1t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "mvwt8sodhc": {
+      "score": 1.0,
+      "ok": true
+    },
     "my4bgtds0v": {
       "score": 1.0,
       "ok": true
@@ -9706,6 +11763,14 @@
       "ok": true
     },
     "my82afo5xp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "myqbifen70": {
+      "score": 1.0,
+      "ok": true
+    },
+    "n0lew0t8v9": {
       "score": 1.0,
       "ok": true
     },
@@ -9742,6 +11807,10 @@
       "ok": true
     },
     "na7qlkbty7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "nb2g34nwxy": {
       "score": 1.0,
       "ok": true
     },
@@ -9785,11 +11854,27 @@
       "score": 1.0,
       "ok": true
     },
+    "nkwc0v4m8k": {
+      "score": 1.0,
+      "ok": true
+    },
     "nlxep11896": {
       "score": 1.0,
       "ok": true
     },
     "nqkukht129": {
+      "score": 1.0,
+      "ok": true
+    },
+    "nqqngnejh7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "nrb5fhhhdv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "nrc8q0jass": {
       "score": 1.0,
       "ok": true
     },
@@ -9799,6 +11884,10 @@
     },
     "ns92qoq9bp": {
       "score": 0.996,
+      "ok": true
+    },
+    "nuqpoy6f39": {
+      "score": 1.0,
       "ok": true
     },
     "nv7ji8ji4a": {
@@ -9813,11 +11902,19 @@
       "score": 1.0,
       "ok": true
     },
+    "nxj7zseybd": {
+      "score": 1.0,
+      "ok": true
+    },
     "nyf60ljmbf": {
       "score": 1.0,
       "ok": true
     },
     "nyp111l76q": {
+      "score": 1.0,
+      "ok": true
+    },
+    "nzu6rc7h1s": {
       "score": 1.0,
       "ok": true
     },
@@ -9861,6 +11958,10 @@
       "score": 1.0,
       "ok": true
     },
+    "ocbh9rhh38": {
+      "score": 1.0,
+      "ok": true
+    },
     "occjcq4jos": {
       "score": 1.0,
       "ok": true
@@ -9873,12 +11974,20 @@
       "score": 1.0,
       "ok": true
     },
+    "ofesafojes": {
+      "score": 1.0,
+      "ok": true
+    },
     "ofyzz2n7lu": {
       "score": 1.0,
       "ok": true
     },
     "og8jf6bq3c": {
       "score": 1.0,
+      "ok": true
+    },
+    "ogroc76374": {
+      "score": 0.9,
       "ok": true
     },
     "ogs8sodt8d": {
@@ -9893,6 +12002,10 @@
       "score": 1.0,
       "ok": true
     },
+    "om1j5d2z89": {
+      "score": 1.0,
+      "ok": true
+    },
     "onvf4fvoo4": {
       "score": 1.0,
       "ok": true
@@ -9901,11 +12014,23 @@
       "score": 1.0,
       "ok": true
     },
+    "opek23hs5e": {
+      "score": 1.0,
+      "ok": true
+    },
     "oqmtilpalo": {
       "score": 1.0,
       "ok": true
     },
+    "or3iu8fs6": {
+      "score": 1.0,
+      "ok": true
+    },
     "org06f3ium": {
+      "score": 1.0,
+      "ok": true
+    },
+    "osllkut7q9": {
       "score": 1.0,
       "ok": true
     },
@@ -9973,6 +12098,10 @@
       "score": 1.0,
       "ok": true
     },
+    "pbc940ltws": {
+      "score": 1.0,
+      "ok": true
+    },
     "pbyq4segxa": {
       "score": 1.0,
       "ok": true
@@ -9982,6 +12111,10 @@
       "ok": true
     },
     "pdm3i2jyp5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "pe4ieduo4t": {
       "score": 1.0,
       "ok": true
     },
@@ -10009,12 +12142,28 @@
       "score": 1.0,
       "ok": true
     },
+    "pvi4nwpsw2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "px1ugxb8h3": {
+      "score": 1.0,
+      "ok": true
+    },
     "pxlngg8l1w": {
+      "score": 1.0,
+      "ok": true
+    },
+    "pyaztlizxs": {
       "score": 1.0,
       "ok": true
     },
     "q12edt8dow": {
       "score": 1.0,
+      "ok": true
+    },
+    "q1b865cejx": {
+      "score": 0.909,
       "ok": true
     },
     "q1rd46yhcn": {
@@ -10032,6 +12181,13 @@
     "q4dx7et7fj": {
       "score": 1.0,
       "ok": true
+    },
+    "q5trjegpik": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Валил.",
+      "diff": ["болел → валил"],
+      "text": "боле́л"
     },
     "q88y4syhyx": {
       "score": 1.0,
@@ -10057,11 +12213,23 @@
       "score": 1.0,
       "ok": true
     },
+    "qhnisjvsjd": {
+      "score": 1.0,
+      "ok": true
+    },
     "qj6n0rp1kq": {
       "score": 1.0,
       "ok": true
     },
+    "qj970w3dyd": {
+      "score": 1.0,
+      "ok": true
+    },
     "qlozif1smv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "qnjod2psu7": {
       "score": 1.0,
       "ok": true
     },
@@ -10141,7 +12309,15 @@
       "score": 1.0,
       "ok": true
     },
+    "raw9larrzd": {
+      "score": 1.0,
+      "ok": true
+    },
     "rcr2j0kx00": {
+      "score": 1.0,
+      "ok": true
+    },
+    "re5wpi1n8e": {
       "score": 1.0,
       "ok": true
     },
@@ -10193,7 +12369,23 @@
       "score": 1.0,
       "ok": true
     },
+    "rnv3im3ohr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ro1r33w1xt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "roc6alg4iq": {
+      "score": 1.0,
+      "ok": true
+    },
     "rp31vfneia": {
+      "score": 1.0,
+      "ok": true
+    },
+    "rr2qkrz4ml": {
       "score": 1.0,
       "ok": true
     },
@@ -10222,6 +12414,10 @@
       "ok": true
     },
     "s068m2p69v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "s06dou5r4w": {
       "score": 1.0,
       "ok": true
     },
@@ -10265,6 +12461,10 @@
       "score": 1.0,
       "ok": true
     },
+    "sd8sgm5zgs": {
+      "score": 1.0,
+      "ok": true
+    },
     "sf1w9upq8q": {
       "score": 0.947,
       "ok": true
@@ -10293,7 +12493,15 @@
       "score": 1.0,
       "ok": true
     },
+    "snp2vwqnj": {
+      "score": 1.0,
+      "ok": true
+    },
     "ss7lwncges": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ssb7600x82": {
       "score": 1.0,
       "ok": true
     },
@@ -10357,6 +12565,10 @@
       "score": 1.0,
       "ok": true
     },
+    "t7uay7vj3r": {
+      "score": 1.0,
+      "ok": true
+    },
     "t8ggdo28g8": {
       "score": 1.0,
       "ok": true
@@ -10365,11 +12577,27 @@
       "score": 1.0,
       "ok": true
     },
+    "tb0ou03thu": {
+      "score": 1.0,
+      "ok": true
+    },
     "tb3szyd2aa": {
       "score": 1.0,
       "ok": true
     },
     "tcy8pn1m18": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tef775l9x1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tf7ayb2j6f": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tij3mf9d6p": {
       "score": 1.0,
       "ok": true
     },
@@ -10385,6 +12613,18 @@
       "text": "ест"
     },
     "tmzlixaxnl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tn0g6w09ue": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tp2x8gxmj9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tqgvk0r0ae": {
       "score": 1.0,
       "ok": true
     },
@@ -10420,9 +12660,20 @@
       "score": 1.0,
       "ok": true
     },
+    "u130di0llm": {
+      "score": 1.0,
+      "ok": true
+    },
     "u2389fg7pg": {
       "score": 1.0,
       "ok": true
+    },
+    "u5x3fae2k9": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Хануэ",
+      "diff": ["ханое → хануэ"],
+      "text": "Хано́е"
     },
     "u5zpgejyfu": {
       "score": 1.0,
@@ -10433,6 +12684,14 @@
       "ok": true
     },
     "u9lkhu011b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "u9vrkfnda6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ua4n5yr9k0": {
       "score": 1.0,
       "ok": true
     },
@@ -10464,11 +12723,19 @@
       "score": 1.0,
       "ok": true
     },
+    "uhkqlsxqve": {
+      "score": 1.0,
+      "ok": true
+    },
     "uhkz6ngoat": {
       "score": 1.0,
       "ok": true
     },
     "uhva2u5dxi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ui7ygqgfuk": {
       "score": 1.0,
       "ok": true
     },
@@ -10480,7 +12747,15 @@
       "score": 1.0,
       "ok": true
     },
+    "um40q5jg9k": {
+      "score": 1.0,
+      "ok": true
+    },
     "um8uqofqn1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "unyvrsgx4p": {
       "score": 1.0,
       "ok": true
     },
@@ -10492,6 +12767,14 @@
       "score": 1.0,
       "ok": true
     },
+    "uq0io4jvap": {
+      "score": 1.0,
+      "ok": true
+    },
+    "urfk0i5r8o": {
+      "score": 1.0,
+      "ok": true
+    },
     "uuk7xc49rb": {
       "score": 1.0,
       "ok": true
@@ -10500,7 +12783,15 @@
       "score": 1.0,
       "ok": true
     },
+    "uwn6tyb72e": {
+      "score": 0.933,
+      "ok": true
+    },
     "uxthtrjry4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "uym51ez3x8": {
       "score": 1.0,
       "ok": true
     },
@@ -10545,6 +12836,10 @@
       "ok": true
     },
     "vgk750itvg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "vifoxjuovd": {
       "score": 1.0,
       "ok": true
     },
@@ -10596,6 +12891,13 @@
       "score": 1.0,
       "ok": true
     },
+    "w2z8koeyb": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Хочет!",
+      "diff": ["хотят → хочет"],
+      "text": "хотя́т"
+    },
     "w480800qvr": {
       "score": 1.0,
       "ok": true
@@ -10636,7 +12938,15 @@
       "score": 1.0,
       "ok": true
     },
+    "wgzhd1wknm": {
+      "score": 1.0,
+      "ok": true
+    },
     "wimp69jmrm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "wl7myg43rl": {
       "score": 1.0,
       "ok": true
     },
@@ -10649,6 +12959,10 @@
       "ok": true
     },
     "wo1s6l0qu1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "wqur5a6wn0": {
       "score": 1.0,
       "ok": true
     },
@@ -10685,6 +12999,10 @@
       "ok": true
     },
     "x4x4qtms97": {
+      "score": 1.0,
+      "ok": true
+    },
+    "x4x6sgiqnf": {
       "score": 1.0,
       "ok": true
     },
@@ -10736,6 +13054,10 @@
       "score": 1.0,
       "ok": true
     },
+    "xgvzkbb7r0": {
+      "score": 1.0,
+      "ok": true
+    },
     "xk9yjea3rr": {
       "score": 1.0,
       "ok": true
@@ -10773,6 +13095,10 @@
       "ok": true
     },
     "y1vuzw3w1l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "y2s7d1pgza": {
       "score": 1.0,
       "ok": true
     },
@@ -10832,6 +13158,10 @@
       "score": 1.0,
       "ok": true
     },
+    "yh3tifl06": {
+      "score": 1.0,
+      "ok": true
+    },
     "yj13vzxn6q": {
       "score": 1.0,
       "ok": true
@@ -10856,11 +13186,23 @@
       "score": 1.0,
       "ok": true
     },
+    "ynakn81i7m": {
+      "score": 1.0,
+      "ok": true
+    },
     "ynklewgdv8": {
       "score": 1.0,
       "ok": true
     },
+    "ypadm7am7g": {
+      "score": 1.0,
+      "ok": true
+    },
     "yqvoq54lk7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "yr3j9lfk2d": {
       "score": 1.0,
       "ok": true
     },
@@ -10888,7 +13230,15 @@
       "score": 1.0,
       "ok": true
     },
+    "yx8rwx0xo0": {
+      "score": 1.0,
+      "ok": true
+    },
     "yz11i6ixn8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "yzfmnjc46n": {
       "score": 1.0,
       "ok": true
     },
@@ -10908,6 +13258,14 @@
       "score": 1.0,
       "ok": true
     },
+    "z9kbordwso": {
+      "score": 1.0,
+      "ok": true
+    },
+    "zap74zzzbi": {
+      "score": 1.0,
+      "ok": true
+    },
     "zbp4b4c21b": {
       "score": 0.97,
       "ok": true
@@ -10920,11 +13278,22 @@
       "score": 1.0,
       "ok": true
     },
+    "zlhvlfwc74": {
+      "score": 0.727,
+      "ok": false,
+      "heard": "Фирму.",
+      "diff": ["фильму → фирму"],
+      "text": "фи́льму"
+    },
     "zn0aljleo8": {
       "score": 1.0,
       "ok": true
     },
     "znr7z3wunp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "zoj4qfaqxn": {
       "score": 1.0,
       "ok": true
     },
@@ -10968,6 +13337,14 @@
       "ok": true
     },
     "zvf159as8g": {
+      "score": 1.0,
+      "ok": true
+    },
+    "zvk9kra6qx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "zwp58ua53t": {
       "score": 1.0,
       "ok": true
     },
@@ -11019,11 +13396,19 @@
       "score": 1.0,
       "ok": true
     },
+    "10d4lr27cwz": {
+      "score": 0.947,
+      "ok": true
+    },
     "10f7onr5l9e": {
       "score": 1.0,
       "ok": true
     },
     "10g52p9tynp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "10g6zh0kybw": {
       "score": 1.0,
       "ok": true
     },
@@ -11036,6 +13421,10 @@
       "ok": true
     },
     "10j01jtv3ol": {
+      "score": 1.0,
+      "ok": true
+    },
+    "10j40o5euq3": {
       "score": 1.0,
       "ok": true
     },
@@ -11107,6 +13496,10 @@
       "score": 1.0,
       "ok": true
     },
+    "113niy126je": {
+      "score": 1.0,
+      "ok": true
+    },
     "113upqaa45m": {
       "score": 1.0,
       "ok": true
@@ -11159,7 +13552,27 @@
       "score": 1.0,
       "ok": true
     },
+    "11gwwwxscwx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11icacqh6pp": {
+      "score": 1.0,
+      "ok": true
+    },
     "11jr17aw3q8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11l43pgp3je": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11liptc8dz9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11mys1cgi14": {
       "score": 1.0,
       "ok": true
     },
@@ -11167,7 +13580,19 @@
       "score": 1.0,
       "ok": true
     },
+    "11q0a2eghda": {
+      "score": 0.982,
+      "ok": true
+    },
     "11rai4916o2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11rlqqr2kvd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11t6xp93ipu": {
       "score": 1.0,
       "ok": true
     },
@@ -11176,6 +13601,10 @@
       "ok": true
     },
     "11v0yij0pz8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11vkgm4oc7w": {
       "score": 1.0,
       "ok": true
     },
@@ -11195,11 +13624,23 @@
       "score": 1.0,
       "ok": true
     },
+    "11zl6rdrvpk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11zmgusvo84": {
+      "score": 1.0,
+      "ok": true
+    },
     "1222lncoqfw": {
       "score": 1.0,
       "ok": true
     },
     "124e62kql0y": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12564p0er95": {
       "score": 1.0,
       "ok": true
     },
@@ -11259,6 +13700,10 @@
       "score": 1.0,
       "ok": true
     },
+    "12mvf5ixfdv": {
+      "score": 1.0,
+      "ok": true
+    },
     "12ngbixxwwa": {
       "score": 0.998,
       "ok": true
@@ -11269,6 +13714,14 @@
     },
     "12qttpnsjnx": {
       "score": 1.0,
+      "ok": true
+    },
+    "12si89m54fx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12ssucfhy1h": {
+      "score": 0.97,
       "ok": true
     },
     "12zk8bkhrmj": {
@@ -11295,7 +13748,15 @@
       "score": 1.0,
       "ok": true
     },
+    "13490spv5eo": {
+      "score": 1.0,
+      "ok": true
+    },
     "134wlmymyxc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "134xo6yg0v6": {
       "score": 1.0,
       "ok": true
     },
@@ -11335,6 +13796,10 @@
       "score": 1.0,
       "ok": true
     },
+    "13fd5ra68ch": {
+      "score": 1.0,
+      "ok": true
+    },
     "13g90fdj0pu": {
       "score": 1.0,
       "ok": true
@@ -11357,6 +13822,10 @@
     },
     "13kwjjbhc0f": {
       "score": 1.0,
+      "ok": true
+    },
+    "13l4qnvhqd1": {
+      "score": 0.905,
       "ok": true
     },
     "13m1sbek7ls": {
@@ -11387,6 +13856,18 @@
       "score": 1.0,
       "ok": true
     },
+    "13ywk49go9c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13zi530fxg2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13zji503vo4": {
+      "score": 1.0,
+      "ok": true
+    },
     "140w3q6u35c": {
       "score": 1.0,
       "ok": true
@@ -11396,6 +13877,10 @@
       "ok": true
     },
     "145ln07q65z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1462nxsx68d": {
       "score": 1.0,
       "ok": true
     },
@@ -11451,12 +13936,20 @@
       "score": 1.0,
       "ok": true
     },
+    "14fsrg3291k": {
+      "score": 1.0,
+      "ok": true
+    },
     "14fudx34on5": {
       "score": 1.0,
       "ok": true
     },
     "14is94ztwhj": {
       "score": 0.947,
+      "ok": true
+    },
+    "14iu7x4na0t": {
+      "score": 1.0,
       "ok": true
     },
     "14jlw377hev": {
@@ -11472,6 +13965,10 @@
       "ok": true
     },
     "14o5jszp0hw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14q9j13zvr5": {
       "score": 1.0,
       "ok": true
     },
@@ -11491,6 +13988,14 @@
       "score": 1.0,
       "ok": true
     },
+    "14v7exzfj5x": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14ve0ah6az3": {
+      "score": 1.0,
+      "ok": true
+    },
     "14w9a9uqbs6": {
       "score": 1.0,
       "ok": true
@@ -11504,6 +14009,18 @@
       "ok": true
     },
     "14zuvdvgd0u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "150rtzrpqrd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "15116tvw861": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1514yhs39a3": {
       "score": 1.0,
       "ok": true
     },
@@ -11523,6 +14040,10 @@
       "score": 1.0,
       "ok": true
     },
+    "154dkmbnhio": {
+      "score": 1.0,
+      "ok": true
+    },
     "1550y7xcdv0": {
       "score": 1.0,
       "ok": true
@@ -11531,11 +14052,19 @@
       "score": 1.0,
       "ok": true
     },
+    "157d4j77d5s": {
+      "score": 1.0,
+      "ok": true
+    },
     "159hq8tpjgo": {
       "score": 0.971,
       "ok": true
     },
     "15c2j01ih7b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "15cqoqxoha6": {
       "score": 1.0,
       "ok": true
     },
@@ -11579,6 +14108,10 @@
       "score": 1.0,
       "ok": true
     },
+    "15jvxcwozfw": {
+      "score": 1.0,
+      "ok": true
+    },
     "15ls74gy56i": {
       "score": 1.0,
       "ok": true
@@ -11592,6 +14125,10 @@
       "ok": true
     },
     "15mqvu19bf8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "15o6eneo0zi": {
       "score": 1.0,
       "ok": true
     },
@@ -11627,6 +14164,14 @@
       "score": 1.0,
       "ok": true
     },
+    "163cck7hvao": {
+      "score": 1.0,
+      "ok": true
+    },
+    "163jmvhwd7r": {
+      "score": 1.0,
+      "ok": true
+    },
     "164x1e309ea": {
       "score": 1.0,
       "ok": true
@@ -11636,6 +14181,14 @@
       "ok": true
     },
     "165h09k92xj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "167zuyuusec": {
+      "score": 1.0,
+      "ok": true
+    },
+    "169jdj1sr03": {
       "score": 1.0,
       "ok": true
     },
@@ -11655,6 +14208,10 @@
       "score": 1.0,
       "ok": true
     },
+    "16fgdes4j8x": {
+      "score": 1.0,
+      "ok": true
+    },
     "16fro5z48f7": {
       "score": 1.0,
       "ok": true
@@ -11663,7 +14220,15 @@
       "score": 0.97,
       "ok": true
     },
+    "16iieo9mqm7": {
+      "score": 0.923,
+      "ok": true
+    },
     "16l31ux1bf7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "16o7drmcqxr": {
       "score": 1.0,
       "ok": true
     },
@@ -11695,6 +14260,10 @@
       "score": 1.0,
       "ok": true
     },
+    "16yco3o4ygi": {
+      "score": 1.0,
+      "ok": true
+    },
     "16yy4oxm6nb": {
       "score": 1.0,
       "ok": true
@@ -11702,6 +14271,29 @@
     "16z0cis72fm": {
       "score": 1.0,
       "ok": true
+    },
+    "16zany9pmnj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "16zznsym6ch": {
+      "score": 1.0,
+      "ok": true
+    },
+    "171b91ruuc5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "172xzs2c0c0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "176di1ut0t0": {
+      "score": 0.857,
+      "ok": false,
+      "heard": "Все.",
+      "diff": ["всеи → все"],
+      "text": "всей"
     },
     "176twpmmkkp": {
       "score": 1.0,
@@ -11763,6 +14355,14 @@
       "score": 1.0,
       "ok": true
     },
+    "17o4kysukgm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17ovo7kewpx": {
+      "score": 1.0,
+      "ok": true
+    },
     "17q1tesbsgi": {
       "score": 1.0,
       "ok": true
@@ -11775,6 +14375,10 @@
       "score": 1.0,
       "ok": true
     },
+    "17sfj0ij73a": {
+      "score": 1.0,
+      "ok": true
+    },
     "17wd2y0h7il": {
       "score": 1.0,
       "ok": true
@@ -11783,7 +14387,15 @@
       "score": 1.0,
       "ok": true
     },
+    "17y1ncomji5": {
+      "score": 1.0,
+      "ok": true
+    },
     "17y42ihw7gi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17ze25rji1a": {
       "score": 1.0,
       "ok": true
     },
@@ -11795,7 +14407,19 @@
       "score": 1.0,
       "ok": true
     },
+    "181dmjanohq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "183hrpmmu2c": {
+      "score": 1.0,
+      "ok": true
+    },
     "184e3nks8lz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18601nt02mo": {
       "score": 1.0,
       "ok": true
     },
@@ -11863,6 +14487,10 @@
       "score": 1.0,
       "ok": true
     },
+    "18kwoz3oatj": {
+      "score": 1.0,
+      "ok": true
+    },
     "18lrqgpkhmo": {
       "score": 0.875,
       "ok": false,
@@ -11878,6 +14506,10 @@
       "score": 1.0,
       "ok": true
     },
+    "18px2hl9ayb": {
+      "score": 1.0,
+      "ok": true
+    },
     "18r0j5sn9xb": {
       "score": 1.0,
       "ok": true
@@ -11890,7 +14522,15 @@
       "score": 1.0,
       "ok": true
     },
+    "18wl56d5uzv": {
+      "score": 1.0,
+      "ok": true
+    },
     "18xvz9pf9fm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18ya1onfgz4": {
       "score": 1.0,
       "ok": true
     },
@@ -11934,6 +14574,14 @@
       "score": 1.0,
       "ok": true
     },
+    "197tt54vabi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "198ek3o46hp": {
+      "score": 1.0,
+      "ok": true
+    },
     "198pqb6om2h": {
       "score": 1.0,
       "ok": true
@@ -11942,11 +14590,22 @@
       "score": 0.944,
       "ok": true
     },
+    "19hfbcnaxj7": {
+      "score": 0.75,
+      "ok": false,
+      "heard": "КУЖЕ",
+      "diff": ["хуже → куже"],
+      "text": "ху́же"
+    },
     "19itw6klrhj": {
       "score": 1.0,
       "ok": true
     },
     "19jm5yaud7s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19jpct6efn9": {
       "score": 1.0,
       "ok": true
     },
@@ -11958,8 +14617,16 @@
       "score": 1.0,
       "ok": true
     },
+    "19kbvsjrljv": {
+      "score": 1.0,
+      "ok": true
+    },
     "19loq92yw8": {
       "score": 1.0,
+      "ok": true
+    },
+    "19mue6ph3dz": {
+      "score": 0.923,
       "ok": true
     },
     "19n9f1mtbqr": {
@@ -12033,6 +14700,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1a18naxwvia": {
+      "score": 1.0,
+      "ok": true
+    },
     "1a4dd54jyif": {
       "score": 1.0,
       "ok": true
@@ -12041,16 +14712,13 @@
       "score": 1.0,
       "ok": true
     },
-    "1a9lzcw81uc": {
+    "1a8fj387rht": {
       "score": 1.0,
       "ok": true
     },
-    "1aabz9g01k6": {
-      "score": 0.857,
-      "ok": false,
-      "heard": "Ежу!",
-      "diff": ["езжу → ежу"],
-      "text": "е́зжу"
+    "1a9lzcw81uc": {
+      "score": 1.0,
+      "ok": true
     },
     "1abpkvhh44t": {
       "score": 1.0,
@@ -12076,7 +14744,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1aesqt86hns": {
+      "score": 1.0,
+      "ok": true
+    },
     "1afp2z8w57a": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ai329qxi45": {
       "score": 1.0,
       "ok": true
     },
@@ -12088,6 +14764,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1ar673ucpg7": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ar8tv5idtf": {
       "score": 1.0,
       "ok": true
@@ -12096,11 +14776,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1aud3hirx9": {
+      "score": 1.0,
+      "ok": true
+    },
     "1auv11456is": {
       "score": 1.0,
       "ok": true
     },
     "1av71nnkoe9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1awtnoxtf0p": {
       "score": 1.0,
       "ok": true
     },
@@ -12120,7 +14808,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1b2b94vkecm": {
+      "score": 1.0,
+      "ok": true
+    },
     "1b2yb4g5r8s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1b4cuppdxsl": {
       "score": 1.0,
       "ok": true
     },
@@ -12148,6 +14844,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1bblply48km": {
+      "score": 1.0,
+      "ok": true
+    },
     "1bc9xnbpios": {
       "score": 1.0,
       "ok": true
@@ -12168,11 +14868,26 @@
       "score": 0.996,
       "ok": true
     },
+    "1bhzi5s5ofu": {
+      "score": 0.984,
+      "ok": true
+    },
     "1bjfrrt4ts6": {
       "score": 1.0,
       "ok": true
     },
     "1bjoknwvpjm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1bkj7eag42b": {
+      "score": 0.857,
+      "ok": false,
+      "heard": "В Россию",
+      "diff": ["∅ → в"],
+      "text": "Росси́ю"
+    },
+    "1bm8z82sajf": {
       "score": 1.0,
       "ok": true
     },
@@ -12188,6 +14903,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1bq888wqp5l": {
+      "score": 1.0,
+      "ok": true
+    },
     "1bq8n93608i": {
       "score": 1.0,
       "ok": true
@@ -12200,6 +14919,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1brb3z9s4wa": {
+      "score": 0.909,
+      "ok": true
+    },
     "1bsa0vdgwo6": {
       "score": 1.0,
       "ok": true
@@ -12210,6 +14933,10 @@
     },
     "1bsrlmp6pz9": {
       "score": 0.993,
+      "ok": true
+    },
+    "1bt9yysskct": {
+      "score": 1.0,
       "ok": true
     },
     "1btmmme80h8": {
@@ -12229,6 +14956,10 @@
       "ok": true
     },
     "1bwh098bz5r": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1bwj99b20y7": {
       "score": 1.0,
       "ok": true
     },
@@ -12280,6 +15011,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1c6vtbsz7ov": {
+      "score": 1.0,
+      "ok": true
+    },
     "1c7gfrexejo": {
       "score": 0.968,
       "ok": true
@@ -12296,6 +15031,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1cff109iwdo": {
+      "score": 1.0,
+      "ok": true
+    },
     "1cg9u9mad62": {
       "score": 1.0,
       "ok": true
@@ -12304,11 +15043,31 @@
       "score": 1.0,
       "ok": true
     },
+    "1cggoec9q4z": {
+      "score": 0.96,
+      "ok": true
+    },
+    "1ch5pbryrq6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ck3mbcghvp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1cl84yz22dg": {
+      "score": 1.0,
+      "ok": true
+    },
     "1cl8ncoejei": {
       "score": 1.0,
       "ok": true
     },
     "1cmjj83o33z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1cmo0hsrqp1": {
       "score": 1.0,
       "ok": true
     },
@@ -12322,6 +15081,10 @@
       "heard": "Пути!",
       "diff": ["путь → пути"],
       "text": "путь"
+    },
+    "1cqj1z3in8": {
+      "score": 1.0,
+      "ok": true
     },
     "1cr6beu0hdw": {
       "score": 1.0,
@@ -12360,6 +15123,10 @@
       "heard": "Сысье!",
       "diff": ["сессия → сысье"],
       "text": "се́ссия"
+    },
+    "1cxfdxzlx6w": {
+      "score": 1.0,
+      "ok": true
     },
     "1cz0xcu8m1a": {
       "score": 0.947,
@@ -12405,7 +15172,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1d3t0l8uc5e": {
+      "score": 1.0,
+      "ok": true
+    },
     "1d5dnyduztf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1d5jy6w8gro": {
       "score": 1.0,
       "ok": true
     },
@@ -12499,6 +15274,14 @@
       "score": 1.0,
       "ok": true
     },
+    "1e1wc70imht": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1e20svmy7ei": {
+      "score": 0.963,
+      "ok": true
+    },
     "1e2dvp13lkx": {
       "score": 1.0,
       "ok": true
@@ -12535,6 +15318,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1edqafh8i2e": {
+      "score": 1.0,
+      "ok": true
+    },
     "1edw4yf7tr8": {
       "score": 1.0,
       "ok": true
@@ -12564,6 +15351,10 @@
       "ok": true
     },
     "1ej5nmiihyk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1el02ulei72": {
       "score": 1.0,
       "ok": true
     },
@@ -12599,6 +15390,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1es6vc2a67r": {
+      "score": 1.0,
+      "ok": true
+    },
     "1esj4rofbpm": {
       "score": 1.0,
       "ok": true
@@ -12610,6 +15405,13 @@
     "1eu2qro975p": {
       "score": 0.964,
       "ok": true
+    },
+    "1ew0piafq1y": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Абой!",
+      "diff": ["тобои → абои"],
+      "text": "тобо́й"
     },
     "1ewlosf6hir": {
       "score": 1.0,
@@ -12647,6 +15449,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1f3c1v40yqv": {
+      "score": 1.0,
+      "ok": true
+    },
     "1f4defuvrid": {
       "score": 1.0,
       "ok": true
@@ -12663,6 +15469,14 @@
       "score": 1.0,
       "ok": true
     },
+    "1ffhkmmnigp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1fi22n8ryln": {
+      "score": 1.0,
+      "ok": true
+    },
     "1flirskwump": {
       "score": 1.0,
       "ok": true
@@ -12672,6 +15486,14 @@
       "ok": true
     },
     "1fnch9qxfoi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1fp4m2ngo57": {
+      "score": 0.909,
+      "ok": true
+    },
+    "1fpajqzxfmh": {
       "score": 1.0,
       "ok": true
     },
@@ -12695,6 +15517,18 @@
       "score": 1.0,
       "ok": true
     },
+    "1fyaq81syr8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1fypi75ykii": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1fz1nkp87u6": {
+      "score": 1.0,
+      "ok": true
+    },
     "1fzggchbvzv": {
       "score": 1.0,
       "ok": true
@@ -12715,11 +15549,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1g3jd9950m9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1g3nle4nnrs": {
+      "score": 1.0,
+      "ok": true
+    },
     "1g3rnayvr4f": {
       "score": 1.0,
       "ok": true
     },
     "1g4mnguz3ug": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1g6zpgn0pz6": {
       "score": 1.0,
       "ok": true
     },
@@ -12743,11 +15589,27 @@
       "score": 1.0,
       "ok": true
     },
+    "1g8kbf9zc2q": {
+      "score": 1.0,
+      "ok": true
+    },
     "1g9h489n74a": {
       "score": 1.0,
       "ok": true
     },
+    "1gbpkrwortk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1gej96hrju": {
+      "score": 1.0,
+      "ok": true
+    },
     "1gex1azf3ae": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1gg20ptdwqh": {
       "score": 1.0,
       "ok": true
     },
@@ -12771,6 +15633,10 @@
       "score": 0.939,
       "ok": true
     },
+    "1grbpddypo3": {
+      "score": 1.0,
+      "ok": true
+    },
     "1gt952hfx44": {
       "score": 1.0,
       "ok": true
@@ -12780,6 +15646,14 @@
       "ok": true
     },
     "1gw5dnjieiv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1gx6lsfnq92": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1gx7fx67do3": {
       "score": 1.0,
       "ok": true
     },
@@ -12799,6 +15673,18 @@
       "score": 1.0,
       "ok": true
     },
+    "1h3jcl8ge4s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1h41sioe1bs": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1h477pt4kkf": {
+      "score": 1.0,
+      "ok": true
+    },
     "1h5286retr8": {
       "score": 1.0,
       "ok": true
@@ -12807,11 +15693,31 @@
       "score": 1.0,
       "ok": true
     },
+    "1h85e49bmtn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1h9atdgtel6": {
+      "score": 1.0,
+      "ok": true
+    },
     "1h9cihicfu7": {
       "score": 1.0,
       "ok": true
     },
     "1harzxbyv5v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hbc0wdqu6y": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hc1lhmlq3b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hcvg90yrje": {
       "score": 1.0,
       "ok": true
     },
@@ -12835,6 +15741,14 @@
       "score": 1.0,
       "ok": true
     },
+    "1hlcu6gihch": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hlj09f3az4": {
+      "score": 1.0,
+      "ok": true
+    },
     "1hma70vsva9": {
       "score": 1.0,
       "ok": true
@@ -12844,6 +15758,14 @@
       "ok": true
     },
     "1ho8wwcwtny": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hqqaymyzxx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hrxy30shmg": {
       "score": 1.0,
       "ok": true
     },
@@ -12886,10 +15808,6 @@
       "score": 1.0,
       "ok": true
     },
-    "1i2w0079sbc": {
-      "score": 1.0,
-      "ok": true
-    },
     "1i48iaj5z2f": {
       "score": 1.0,
       "ok": true
@@ -12918,6 +15836,10 @@
       "score": 0.988,
       "ok": true
     },
+    "1igukfp6kyk": {
+      "score": 1.0,
+      "ok": true
+    },
     "1igzm78dh0m": {
       "score": 1.0,
       "ok": true
@@ -12934,11 +15856,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1ijyj1o8u25": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ik52bxadd7": {
       "score": 1.0,
       "ok": true
     },
     "1ikuhn5znm6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1infq7h8p0z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1iokc4ietyd": {
       "score": 1.0,
       "ok": true
     },
@@ -12993,11 +15927,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1j2jgvcnm13": {
+      "score": 1.0,
+      "ok": true
+    },
     "1j3esreem2d": {
       "score": 1.0,
       "ok": true
     },
     "1j3gc13c38y": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1j3jltelkqd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1j5fdlibdbl": {
       "score": 1.0,
       "ok": true
     },
@@ -13021,6 +15967,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1j99vu4y9nf": {
+      "score": 1.0,
+      "ok": true
+    },
     "1j9szehpv8b": {
       "score": 1.0,
       "ok": true
@@ -13041,11 +15991,23 @@
       "score": 0.9,
       "ok": true
     },
+    "1jhl1f2ibw6": {
+      "score": 0.976,
+      "ok": true
+    },
     "1jj37udq6tt": {
       "score": 1.0,
       "ok": true
     },
     "1jj62jqzp65": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1jjiyiht9as": {
+      "score": 0.984,
+      "ok": true
+    },
+    "1jjykup54qa": {
       "score": 1.0,
       "ok": true
     },
@@ -13061,11 +16023,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1jrn1os945r": {
+      "score": 0.923,
+      "ok": true
+    },
+    "1jtovpgupdb": {
+      "score": 1.0,
+      "ok": true
+    },
     "1jtyg7atj5g": {
       "score": 1.0,
       "ok": true
     },
     "1jv1766k99": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1jv7lbub8dz": {
       "score": 1.0,
       "ok": true
     },
@@ -13089,11 +16063,27 @@
       "score": 1.0,
       "ok": true
     },
+    "1k0e6vfdxbs": {
+      "score": 1.0,
+      "ok": true
+    },
     "1k0xv7v3zo6": {
       "score": 1.0,
       "ok": true
     },
+    "1k3kv8flloj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1k44e5xwpb7": {
+      "score": 1.0,
+      "ok": true
+    },
     "1k59c588ci1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1k5s510hvrz": {
       "score": 1.0,
       "ok": true
     },
@@ -13137,7 +16127,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1keq9dv6lpm": {
+      "score": 1.0,
+      "ok": true
+    },
     "1khw089y28u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1kibdd36rjb": {
       "score": 1.0,
       "ok": true
     },
@@ -13160,11 +16158,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1kmpvlzn5nq": {
+      "score": 0.909,
+      "ok": true
+    },
     "1kn1j1673a2": {
       "score": 1.0,
       "ok": true
     },
     "1knm9qdbxdo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1kowus9n72y": {
       "score": 1.0,
       "ok": true
     },
@@ -13197,6 +16203,10 @@
     },
     "1kuppumigxx": {
       "score": 0.964,
+      "ok": true
+    },
+    "1kw9grml6qp": {
+      "score": 1.0,
       "ok": true
     },
     "1kwm9iy3jy0": {
@@ -13302,11 +16312,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1ll559wowbc": {
+      "score": 1.0,
+      "ok": true
+    },
     "1lld9m94ulg": {
       "score": 1.0,
       "ok": true
     },
+    "1lnlcwsoc9j": {
+      "score": 1.0,
+      "ok": true
+    },
     "1lobg9vx8ay": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1lpixcadluw": {
       "score": 1.0,
       "ok": true
     },
@@ -13318,11 +16340,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1lsbh7crmiq": {
+      "score": 1.0,
+      "ok": true
+    },
     "1lt3o57ydco": {
       "score": 1.0,
       "ok": true
     },
     "1ltrwqk7z9m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1lv1rol90mr": {
       "score": 1.0,
       "ok": true
     },
@@ -13346,6 +16376,14 @@
       "score": 1.0,
       "ok": true
     },
+    "1m1wy0utpe": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1m3yxm0sike": {
+      "score": 1.0,
+      "ok": true
+    },
     "1m4akkq1si1": {
       "score": 0.923,
       "ok": true
@@ -13362,7 +16400,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1maekj6acpc": {
+      "score": 1.0,
+      "ok": true
+    },
     "1mauglfdzck": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mbe81kg7rd": {
       "score": 1.0,
       "ok": true
     },
@@ -13378,6 +16424,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1mgzp3sm9qq": {
+      "score": 1.0,
+      "ok": true
+    },
     "1mhi9h1myrr": {
       "score": 1.0,
       "ok": true
@@ -13387,6 +16437,10 @@
       "ok": true
     },
     "1mka8hxgq28": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mmdz1s0toh": {
       "score": 1.0,
       "ok": true
     },
@@ -13402,7 +16456,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1mpy8z2rsn": {
+      "score": 1.0,
+      "ok": true
+    },
     "1mqj44rytyi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mti0xb8rxq": {
       "score": 1.0,
       "ok": true
     },
@@ -13477,11 +16539,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1nbw3z0al4w": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ncdfv7vles": {
       "score": 1.0,
       "ok": true
     },
     "1nh9ors0ibw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1nhghk4kbf9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1nhyerlsy3a": {
       "score": 1.0,
       "ok": true
     },
@@ -13493,8 +16567,16 @@
       "score": 1.0,
       "ok": true
     },
+    "1nmgvlfjdxv": {
+      "score": 1.0,
+      "ok": true
+    },
     "1no2xuzax04": {
       "score": 1.0,
+      "ok": true
+    },
+    "1nq774khupa": {
+      "score": 0.957,
       "ok": true
     },
     "1nr5rzymec3": {
@@ -13542,6 +16624,10 @@
       "ok": true
     },
     "1nzkxfecysg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1o0g2kj7dlp": {
       "score": 1.0,
       "ok": true
     },
@@ -13597,6 +16683,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1ohty4kv7ie": {
+      "score": 1.0,
+      "ok": true
+    },
     "1oi2bzjyra9": {
       "score": 1.0,
       "ok": true
@@ -13625,6 +16715,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1oopmjg03le": {
+      "score": 1.0,
+      "ok": true
+    },
     "1oowaxaovri": {
       "score": 1.0,
       "ok": true
@@ -13645,11 +16739,11 @@
       "score": 1.0,
       "ok": true
     },
-    "1ovnfw7ytiy": {
+    "1owinlxj6yp": {
       "score": 1.0,
       "ok": true
     },
-    "1owinlxj6yp": {
+    "1owklt1qwbo": {
       "score": 1.0,
       "ok": true
     },
@@ -13677,6 +16771,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1p36u1f1az1": {
+      "score": 1.0,
+      "ok": true
+    },
     "1p49svm6686": {
       "score": 1.0,
       "ok": true
@@ -13697,7 +16795,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1p8z0f3kafa": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1p9n7721e4r": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1p9u5wtoz3o": {
+      "score": 1.0,
+      "ok": true
+    },
     "1pam5c090js": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1pceq2w42kl": {
       "score": 1.0,
       "ok": true
     },
@@ -13710,6 +16824,10 @@
       "ok": true
     },
     "1pd8p3ph7do": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1pdfpidtg5t": {
       "score": 1.0,
       "ok": true
     },
@@ -13730,6 +16848,10 @@
       "ok": true
     },
     "1pht9yv6cd9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1pijieffudj": {
       "score": 1.0,
       "ok": true
     },
@@ -13757,6 +16879,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1pp9w76ckn5": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ps3lxcy2bw": {
       "score": 1.0,
       "ok": true
@@ -13767,6 +16893,10 @@
     },
     "1ptwcxxjme6": {
       "score": 1.0,
+      "ok": true
+    },
+    "1puepo7d6q8": {
+      "score": 0.986,
       "ok": true
     },
     "1pv0d6oa0g7": {
@@ -13785,7 +16915,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1q1xsy141y7": {
+      "score": 1.0,
+      "ok": true
+    },
     "1q25sq2xm67": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1q2hk1dgrg0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1q39sp212gs": {
       "score": 1.0,
       "ok": true
     },
@@ -13805,6 +16947,18 @@
       "score": 1.0,
       "ok": true
     },
+    "1q77hdi51ga": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1q78uxyjgta": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1q8ee4yac2v": {
+      "score": 1.0,
+      "ok": true
+    },
     "1qbj2jxyn6c": {
       "score": 1.0,
       "ok": true
@@ -13818,6 +16972,10 @@
       "ok": true
     },
     "1qf8leiiihw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1qfu8x7a78t": {
       "score": 1.0,
       "ok": true
     },
@@ -13929,12 +17087,36 @@
       "score": 1.0,
       "ok": true
     },
+    "1r8epm32hm5": {
+      "score": 0.964,
+      "ok": true
+    },
+    "1r8z8yz6882": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ra435uy4op": {
       "score": 1.0,
       "ok": true
     },
     "1rabkhpe45v": {
       "score": 0.941,
+      "ok": true
+    },
+    "1rdn2nbrtm0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rdtqmnyt1g": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rf1ms8vbzo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rfu9p9cmb9": {
+      "score": 1.0,
       "ok": true
     },
     "1rh38vur7vb": {
@@ -13945,7 +17127,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1rl0kqkodfo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rlhzsw5frw": {
+      "score": 1.0,
+      "ok": true
+    },
     "1rliioj3d2a": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rlqulq9a2f": {
       "score": 1.0,
       "ok": true
     },
@@ -13954,6 +17148,14 @@
       "ok": true
     },
     "1rlvik0vhz2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rnk3aenuup": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rq5nsiimub": {
       "score": 1.0,
       "ok": true
     },
@@ -14029,6 +17231,10 @@
       "score": 0.923,
       "ok": true
     },
+    "1s6hh1ugw1o": {
+      "score": 1.0,
+      "ok": true
+    },
     "1s6ikd7h2fd": {
       "score": 1.0,
       "ok": true
@@ -14045,11 +17251,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1sd14hjunxa": {
+      "score": 1.0,
+      "ok": true
+    },
     "1sdcn440sem": {
       "score": 1.0,
       "ok": true
     },
     "1sdpcccii7g": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1sey8pol08j": {
       "score": 1.0,
       "ok": true
     },
@@ -14081,7 +17295,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1snubz25de4": {
+      "score": 1.0,
+      "ok": true
+    },
     "1snx6106nvv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1snyqlabjte": {
       "score": 1.0,
       "ok": true
     },
@@ -14093,7 +17315,18 @@
       "score": 1.0,
       "ok": true
     },
+    "1srqqh4ef6m": {
+      "score": 0.571,
+      "ok": false,
+      "heard": "Сьяк!",
+      "diff": ["с я → сьяк"],
+      "text": "с я"
+    },
     "1ss3uflyp5i": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ss6g9um8ug": {
       "score": 1.0,
       "ok": true
     },
@@ -14110,6 +17343,10 @@
       "ok": true
     },
     "1stikb9qyuf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1su3s0vvbjd": {
       "score": 1.0,
       "ok": true
     },
@@ -14165,6 +17402,14 @@
       "score": 1.0,
       "ok": true
     },
+    "1tax6momofl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tbgh5g9wid": {
+      "score": 1.0,
+      "ok": true
+    },
     "1tbszq7ways": {
       "score": 1.0,
       "ok": true
@@ -14190,6 +17435,14 @@
       "ok": true
     },
     "1tfourt7b9l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1thgly4twmi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tihjq7r18m": {
       "score": 1.0,
       "ok": true
     },
@@ -14228,7 +17481,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1tmumjl6dd0": {
+      "score": 1.0,
+      "ok": true
+    },
     "1tnm9l8fuy5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1to5o527o7s": {
       "score": 1.0,
       "ok": true
     },
@@ -14240,7 +17501,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1tp6lntr1ec": {
+      "score": 1.0,
+      "ok": true
+    },
     "1tpq4l927x4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tqhxhcgg61": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tqj75tw16c": {
       "score": 1.0,
       "ok": true
     },
@@ -14254,6 +17527,10 @@
     },
     "1txtglk4rqi": {
       "score": 0.997,
+      "ok": true
+    },
+    "1tyn299tioc": {
+      "score": 1.0,
       "ok": true
     },
     "1u0wfnhi529": {
@@ -14280,12 +17557,24 @@
       "score": 1.0,
       "ok": true
     },
+    "1u6odlm1ulx": {
+      "score": 1.0,
+      "ok": true
+    },
     "1u7hetkszoh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1u7xtn4a4f6": {
       "score": 1.0,
       "ok": true
     },
     "1u86qym46zb": {
       "score": 1.0,
+      "ok": true
+    },
+    "1uc64mczx9": {
+      "score": 0.933,
       "ok": true
     },
     "1udm9pq21n7": {
@@ -14304,9 +17593,24 @@
       "score": 1.0,
       "ok": true
     },
+    "1uftr4y3k93": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1uhe5203yjy": {
+      "score": 1.0,
+      "ok": true
+    },
     "1uitdcwldfm": {
       "score": 1.0,
       "ok": true
+    },
+    "1ulkcu8agu7": {
+      "score": 0.571,
+      "ok": false,
+      "heard": "Риш!",
+      "diff": ["режь → риш"],
+      "text": "Режь"
     },
     "1ulps8wrze5": {
       "score": 1.0,
@@ -14316,12 +17620,20 @@
       "score": 1.0,
       "ok": true
     },
+    "1uo80l1pph6": {
+      "score": 1.0,
+      "ok": true
+    },
     "1uofvi97pbr": {
       "score": 1.0,
       "ok": true
     },
     "1uok7skly8x": {
       "score": 1.0,
+      "ok": true
+    },
+    "1uq4ernb3mb": {
+      "score": 0.952,
       "ok": true
     },
     "1uqkyn74grt": {
@@ -14361,6 +17673,10 @@
       "ok": true
     },
     "1uu8l9pokef": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1uv9tz1mcdj": {
       "score": 1.0,
       "ok": true
     },
@@ -14408,6 +17724,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1vakzj6m37z": {
+      "score": 1.0,
+      "ok": true
+    },
     "1vcb3xytttv": {
       "score": 1.0,
       "ok": true
@@ -14421,6 +17741,10 @@
       "ok": true
     },
     "1vg53cla6x3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vhi4fxtwfa": {
       "score": 1.0,
       "ok": true
     },
@@ -14504,6 +17828,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1w6gnu69gn5": {
+      "score": 1.0,
+      "ok": true
+    },
     "1w7mz1gdz48": {
       "score": 1.0,
       "ok": true
@@ -14524,8 +17852,16 @@
       "score": 1.0,
       "ok": true
     },
+    "1wbbb8nfdw2": {
+      "score": 1.0,
+      "ok": true
+    },
     "1wcsz5yjnr9": {
       "score": 0.982,
+      "ok": true
+    },
+    "1wd8b1rpr41": {
+      "score": 1.0,
       "ok": true
     },
     "1wekjxj8uda": {
@@ -14549,6 +17885,21 @@
       "ok": true
     },
     "1wpz99du5f4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1wqn7bc9bhn": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Умит!",
+      "diff": ["умеет → умит"],
+      "text": "уме́ет"
+    },
+    "1wr7xsm9wyk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1wsp8xye8rz": {
       "score": 1.0,
       "ok": true
     },
@@ -14580,6 +17931,10 @@
       "score": 0.933,
       "ok": true
     },
+    "1x0o6kr97mn": {
+      "score": 1.0,
+      "ok": true
+    },
     "1x1k9qjl69m": {
       "score": 1.0,
       "ok": true
@@ -14597,6 +17952,10 @@
       "ok": true
     },
     "1x6bcw04d44": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1x71mh5mxwz": {
       "score": 1.0,
       "ok": true
     },
@@ -14652,6 +18011,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1xhdd57za2y": {
+      "score": 1.0,
+      "ok": true
+    },
     "1xilc6vprn7": {
       "score": 0.958,
       "ok": true
@@ -14692,11 +18055,27 @@
       "score": 1.0,
       "ok": true
     },
+    "1xt7lnyru88": {
+      "score": 1.0,
+      "ok": true
+    },
     "1xtaumer8gj": {
       "score": 1.0,
       "ok": true
     },
     "1xtwkd12pad": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xur3hwpr1g": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xux41ytmps": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xuzxoxschu": {
       "score": 1.0,
       "ok": true
     },
@@ -14712,7 +18091,22 @@
       "score": 1.0,
       "ok": true
     },
+    "1xyoy0wejpe": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Далее.",
+      "diff": ["дали → далее"],
+      "text": "да́ли"
+    },
+    "1xyxpvv48tz": {
+      "score": 1.0,
+      "ok": true
+    },
     "1xzoje82w8m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1y2keybmpvf": {
       "score": 1.0,
       "ok": true
     },
@@ -14732,7 +18126,19 @@
       "score": 1.0,
       "ok": true
     },
+    "1yc8dj2jhbx": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ydvwugqkvw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1yei4dxame6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1yesirsnlry": {
       "score": 1.0,
       "ok": true
     },
@@ -14756,6 +18162,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1yjv7ocyt81": {
+      "score": 1.0,
+      "ok": true
+    },
     "1yl11qjyges": {
       "score": 0.971,
       "ok": true
@@ -14768,7 +18178,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1ynlj0njfzh": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ynu75xv9fq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ys230oczbx": {
       "score": 1.0,
       "ok": true
     },
@@ -14805,6 +18223,10 @@
       "ok": true
     },
     "1z28oweoaim": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1z2tigi5tb": {
       "score": 1.0,
       "ok": true
     },
@@ -14852,11 +18274,23 @@
       "score": 1.0,
       "ok": true
     },
+    "1zki2m4xxwa": {
+      "score": 1.0,
+      "ok": true
+    },
     "1zlhu3pb56j": {
       "score": 1.0,
       "ok": true
     },
     "1zmncx4zftt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1zo2784si5f": {
+      "score": 0.947,
+      "ok": true
+    },
+    "1zo7eukmwia": {
       "score": 1.0,
       "ok": true
     },
@@ -14871,7 +18305,15 @@
       "diff": ["матрешка → матрюшка"],
       "text": "матрёшка"
     },
+    "1zpafvyof4s": {
+      "score": 1.0,
+      "ok": true
+    },
     "1zpef9cbrwt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1zr5ipczo6p": {
       "score": 1.0,
       "ok": true
     },
@@ -14883,8 +18325,16 @@
       "score": 1.0,
       "ok": true
     },
+    "1zvn2bpz92s": {
+      "score": 1.0,
+      "ok": true
+    },
     "1zx52vkuegj": {
       "score": 0.95,
+      "ok": true
+    },
+    "1zzhyjss4rf": {
+      "score": 1.0,
       "ok": true
     },
     "203asq4k08d": {
@@ -14903,7 +18353,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2091q4icmee": {
+      "score": 1.0,
+      "ok": true
+    },
     "20etqryrarx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20if1241j5v": {
       "score": 1.0,
       "ok": true
     },
@@ -14915,6 +18373,13 @@
       "score": 1.0,
       "ok": true
     },
+    "20j2l5fqgsr": {
+      "score": 0.875,
+      "ok": false,
+      "heard": "Лестница",
+      "diff": ["лестнице → лестница"],
+      "text": "ле́стнице"
+    },
     "20jzyal33rh": {
       "score": 1.0,
       "ok": true
@@ -14923,11 +18388,27 @@
       "score": 1.0,
       "ok": true
     },
+    "20kclxo4ihq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20lo2bsxn4z": {
+      "score": 1.0,
+      "ok": true
+    },
     "20m7nqnubxj": {
       "score": 1.0,
       "ok": true
     },
+    "20myvb2unhv": {
+      "score": 1.0,
+      "ok": true
+    },
     "20p08z7ksyu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20p7624o7j0": {
       "score": 1.0,
       "ok": true
     },
@@ -14971,7 +18452,19 @@
       "score": 1.0,
       "ok": true
     },
+    "20v5ck93ee2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20v6z1hpkmf": {
+      "score": 1.0,
+      "ok": true
+    },
     "20vkdljaz2c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20vnf4zhke6": {
       "score": 1.0,
       "ok": true
     },
@@ -14979,7 +18472,15 @@
       "score": 0.968,
       "ok": true
     },
+    "20x71oklda7": {
+      "score": 1.0,
+      "ok": true
+    },
     "20ze0iwvzuk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21004g1cu1z": {
       "score": 1.0,
       "ok": true
     },
@@ -14999,11 +18500,19 @@
       "score": 1.0,
       "ok": true
     },
+    "2164pc1yiz6": {
+      "score": 1.0,
+      "ok": true
+    },
     "217qj1viq2u": {
       "score": 1.0,
       "ok": true
     },
     "219x1a72ii": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21aqbdve303": {
       "score": 1.0,
       "ok": true
     },
@@ -15015,11 +18524,19 @@
       "score": 1.0,
       "ok": true
     },
+    "21hw04r1xbl": {
+      "score": 1.0,
+      "ok": true
+    },
     "21isqo2h0xa": {
       "score": 1.0,
       "ok": true
     },
     "21j2y8vc6x9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21je71p5a0j": {
       "score": 1.0,
       "ok": true
     },
@@ -15040,6 +18557,10 @@
       "ok": true
     },
     "21oyhiyll5e": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21pqz0hso16": {
       "score": 1.0,
       "ok": true
     },
@@ -15095,15 +18616,30 @@
       "score": 1.0,
       "ok": true
     },
+    "225b62rsngp": {
+      "score": 1.0,
+      "ok": true
+    },
     "22hcsmeudsn": {
       "score": 1.0,
       "ok": true
+    },
+    "22hgvx59ahk": {
+      "score": 0.875,
+      "ok": false,
+      "heard": "За парки!",
+      "diff": ["зоопарке → за парки"],
+      "text": "зоопа́рке"
     },
     "22p1h297uw0": {
       "score": 1.0,
       "ok": true
     },
     "22pdn3rf6on": {
+      "score": 1.0,
+      "ok": true
+    },
+    "22qnubtg4nb": {
       "score": 1.0,
       "ok": true
     },
@@ -15134,6 +18670,10 @@
       "score": 1.0,
       "ok": true
     },
+    "230a28tkbki": {
+      "score": 1.0,
+      "ok": true
+    },
     "23152p2dx2": {
       "score": 1.0,
       "ok": true
@@ -15150,7 +18690,23 @@
       "score": 1.0,
       "ok": true
     },
+    "2350kksda0j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "236746lc1fw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "236j2mxm03d": {
+      "score": 1.0,
+      "ok": true
+    },
     "23751ajooqk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2379c2xcs05": {
       "score": 1.0,
       "ok": true
     },
@@ -15159,6 +18715,10 @@
       "ok": true
     },
     "239ujudm074": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23bx8lax1to": {
       "score": 1.0,
       "ok": true
     },
@@ -15194,6 +18754,10 @@
       "score": 1.0,
       "ok": true
     },
+    "23j1gn9zzfj": {
+      "score": 1.0,
+      "ok": true
+    },
     "23j8tdd3zgr": {
       "score": 1.0,
       "ok": true
@@ -15206,7 +18770,15 @@
       "score": 1.0,
       "ok": true
     },
+    "23n4npurwj2": {
+      "score": 1.0,
+      "ok": true
+    },
     "23thwubyeta": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23u4g5tem7n": {
       "score": 1.0,
       "ok": true
     },
@@ -15215,6 +18787,10 @@
       "ok": true
     },
     "23vxcvoy0im": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23wcqeerp8j": {
       "score": 1.0,
       "ok": true
     },
@@ -15227,6 +18803,14 @@
       "ok": true
     },
     "23za55xyl7l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23zco8xvy3l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23znyjunpb8": {
       "score": 1.0,
       "ok": true
     },
@@ -15243,6 +18827,10 @@
       "ok": true
     },
     "2444giwkwwu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "244f722b9f8": {
       "score": 1.0,
       "ok": true
     },
@@ -15302,6 +18890,10 @@
       "score": 1.0,
       "ok": true
     },
+    "24kfaydqh57": {
+      "score": 1.0,
+      "ok": true
+    },
     "24kmcih5ru7": {
       "score": 1.0,
       "ok": true
@@ -15318,6 +18910,10 @@
       "score": 1.0,
       "ok": true
     },
+    "24nmbyhqi3i": {
+      "score": 1.0,
+      "ok": true
+    },
     "24ob3l7rwd7": {
       "score": 1.0,
       "ok": true
@@ -15331,6 +18927,14 @@
       "ok": true
     },
     "24rm9vttccy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "24rvxqm421d": {
+      "score": 1.0,
+      "ok": true
+    },
+    "24s29bbog7q": {
       "score": 1.0,
       "ok": true
     },
@@ -15378,6 +18982,10 @@
       "score": 1.0,
       "ok": true
     },
+    "255ulqw1hq9": {
+      "score": 1.0,
+      "ok": true
+    },
     "255xj6ecm20": {
       "score": 1.0,
       "ok": true
@@ -15406,7 +19014,15 @@
       "score": 1.0,
       "ok": true
     },
+    "25cqf3txl1q": {
+      "score": 1.0,
+      "ok": true
+    },
     "25drqglfdaw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "25e7qo8cdvy": {
       "score": 1.0,
       "ok": true
     },
@@ -15420,6 +19036,10 @@
     },
     "25gtrs85fdn": {
       "score": 0.923,
+      "ok": true
+    },
+    "25hi1jq17ls": {
+      "score": 1.0,
       "ok": true
     },
     "25i5ytj27x3": {
@@ -15450,6 +19070,14 @@
       "score": 1.0,
       "ok": true
     },
+    "25rviqe632b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "25rzkelq4jt": {
+      "score": 1.0,
+      "ok": true
+    },
     "25squ05grik": {
       "score": 1.0,
       "ok": true
@@ -15470,11 +19098,23 @@
       "score": 1.0,
       "ok": true
     },
+    "260myx522hy": {
+      "score": 1.0,
+      "ok": true
+    },
     "261tpi0vqf5": {
       "score": 1.0,
       "ok": true
     },
     "263h5gxk2ec": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2647ma65hxh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "264elebjbm2": {
       "score": 1.0,
       "ok": true
     },
@@ -15522,6 +19162,10 @@
       "score": 1.0,
       "ok": true
     },
+    "26guw3pvn5r": {
+      "score": 1.0,
+      "ok": true
+    },
     "26iel0dt00j": {
       "score": 1.0,
       "ok": true
@@ -15546,11 +19190,23 @@
       "score": 1.0,
       "ok": true
     },
+    "26lz1fxwnpd": {
+      "score": 1.0,
+      "ok": true
+    },
     "26n2p63od1y": {
       "score": 1.0,
       "ok": true
     },
     "26puli1bapg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "26swvs3bbwr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "26urg1kpuo1": {
       "score": 1.0,
       "ok": true
     },
@@ -15570,9 +19226,24 @@
       "score": 1.0,
       "ok": true
     },
+    "270075nmnt3": {
+      "score": 0.923,
+      "ok": true
+    },
+    "2728o9zh6ac": {
+      "score": 1.0,
+      "ok": true
+    },
     "274hwjfxj22": {
       "score": 1.0,
       "ok": true
+    },
+    "27a2hu3rf34": {
+      "score": 0.875,
+      "ok": false,
+      "heard": "Часть им.",
+      "diff": ["счастьем → часть им"],
+      "text": "сча́стьем"
     },
     "27a2iq9cwf3": {
       "score": 0.667,
@@ -15586,6 +19257,14 @@
       "ok": true
     },
     "27enfibymux": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27fr7e6kpor": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27g0sixbprz": {
       "score": 1.0,
       "ok": true
     },
@@ -15645,6 +19324,10 @@
       "score": 1.0,
       "ok": true
     },
+    "285wd3bc15u": {
+      "score": 1.0,
+      "ok": true
+    },
     "285wxaoeyws": {
       "score": 0.993,
       "ok": true
@@ -15653,11 +19336,23 @@
       "score": 1.0,
       "ok": true
     },
+    "287s4lz94fa": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28avogko25f": {
+      "score": 1.0,
+      "ok": true
+    },
     "28b1f5e0ziw": {
       "score": 1.0,
       "ok": true
     },
     "28bkf1gnsds": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28c39iwoka8": {
       "score": 1.0,
       "ok": true
     },
@@ -15685,6 +19380,10 @@
       "score": 1.0,
       "ok": true
     },
+    "28iuo22xvfr": {
+      "score": 1.0,
+      "ok": true
+    },
     "28j3or7sbat": {
       "score": 1.0,
       "ok": true
@@ -15693,7 +19392,15 @@
       "score": 1.0,
       "ok": true
     },
+    "28lj66w5343": {
+      "score": 0.923,
+      "ok": true
+    },
     "28nautwwytx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28oj2t4rtca": {
       "score": 1.0,
       "ok": true
     },
@@ -15704,6 +19411,13 @@
     "28paiu0bbgn": {
       "score": 1.0,
       "ok": true
+    },
+    "28qryx81v2u": {
+      "score": 0.571,
+      "ok": false,
+      "heard": "Фот.",
+      "diff": ["вход → фот"],
+      "text": "Вход"
     },
     "28rvlbuuqcb": {
       "score": 1.0,
@@ -15729,6 +19443,10 @@
       "score": 1.0,
       "ok": true
     },
+    "290lljir5cb": {
+      "score": 1.0,
+      "ok": true
+    },
     "293c5yi1x5b": {
       "score": 1.0,
       "ok": true
@@ -15738,6 +19456,14 @@
       "ok": true
     },
     "296t7dkzsnm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "297e3kvwocj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "299c96pgxkc": {
       "score": 1.0,
       "ok": true
     },
@@ -15757,13 +19483,28 @@
       "score": 1.0,
       "ok": true
     },
+    "29egvhv2yq3": {
+      "score": 1.0,
+      "ok": true
+    },
     "29eqoupmua8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "29f7q746vua": {
       "score": 1.0,
       "ok": true
     },
     "29glzc6kpew": {
       "score": 1.0,
       "ok": true
+    },
+    "29gnxwr8lb5": {
+      "score": 0.833,
+      "ok": false,
+      "heard": "Прийти",
+      "diff": ["придти → приити"],
+      "text": "придти́"
     },
     "29hyv1ejf4x": {
       "score": 1.0,
@@ -15785,6 +19526,10 @@
       "score": 1.0,
       "ok": true
     },
+    "29l289hxpg9": {
+      "score": 1.0,
+      "ok": true
+    },
     "29l2hflxvd4": {
       "score": 1.0,
       "ok": true
@@ -15795,6 +19540,10 @@
     },
     "29mhf04z2kn": {
       "score": 1.0,
+      "ok": true
+    },
+    "29nxra2u36i": {
+      "score": 0.9,
       "ok": true
     },
     "29o98n3dvyb": {
@@ -15853,7 +19602,15 @@
       "score": 1.0,
       "ok": true
     },
+    "29z6gb41otj": {
+      "score": 0.966,
+      "ok": true
+    },
     "2a0zs43a9l0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2a1b4t4kvlg": {
       "score": 1.0,
       "ok": true
     },
@@ -15865,11 +19622,23 @@
       "score": 1.0,
       "ok": true
     },
+    "2a2226gcuz5": {
+      "score": 1.0,
+      "ok": true
+    },
     "2a369ss6w6z": {
       "score": 1.0,
       "ok": true
     },
+    "2a3iwyjw0g1": {
+      "score": 1.0,
+      "ok": true
+    },
     "2a8epj54fli": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2a8v49tqa09": {
       "score": 1.0,
       "ok": true
     },
@@ -15921,7 +19690,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2au8x19wbcm": {
+      "score": 1.0,
+      "ok": true
+    },
     "2av28u7pkt1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2ax81uvr8ee": {
       "score": 1.0,
       "ok": true
     },
@@ -15934,6 +19711,10 @@
       "ok": true
     },
     "2b1cmoh9l7m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2b2bnlzv12l": {
       "score": 1.0,
       "ok": true
     },
@@ -15969,7 +19750,18 @@
       "score": 1.0,
       "ok": true
     },
+    "2bbvy89kmad": {
+      "score": 0.833,
+      "ok": false,
+      "heard": "Семьюй",
+      "diff": ["семьеи → семьюи"],
+      "text": "семьёй"
+    },
     "2bcx3a5wibt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bei8den8fr": {
       "score": 1.0,
       "ok": true
     },
@@ -15995,6 +19787,10 @@
     },
     "2bm92xxon2d": {
       "score": 1.0,
+      "ok": true
+    },
+    "2bo3z88mxsa": {
+      "score": 0.923,
       "ok": true
     },
     "2bpqhxws4zb": {
@@ -16032,6 +19828,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2bukvbfrbrz": {
+      "score": 1.0,
+      "ok": true
+    },
     "2buptpfbstl": {
       "score": 1.0,
       "ok": true
@@ -16060,11 +19860,23 @@
       "score": 1.0,
       "ok": true
     },
+    "2bz8z211yxo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2c160u5q0eg": {
+      "score": 1.0,
+      "ok": true
+    },
     "2c2ivyccpdy": {
       "score": 1.0,
       "ok": true
     },
     "2c2y5bcmh2r": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2c3m6ub2lj5": {
       "score": 1.0,
       "ok": true
     },
@@ -16096,6 +19908,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2cb1wk9jnio": {
+      "score": 1.0,
+      "ok": true
+    },
     "2ce1c6ed2l6": {
       "score": 1.0,
       "ok": true
@@ -16104,8 +19920,16 @@
       "score": 1.0,
       "ok": true
     },
+    "2cgezw0nvj": {
+      "score": 1.0,
+      "ok": true
+    },
     "2cgl69a4azt": {
       "score": 0.909,
+      "ok": true
+    },
+    "2ch3yilw1bp": {
+      "score": 1.0,
       "ok": true
     },
     "2ch76mmbxtk": {
@@ -16120,7 +19944,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2clllgf067o": {
+      "score": 1.0,
+      "ok": true
+    },
     "2cmrpa34jrg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2cnkdge91li": {
       "score": 1.0,
       "ok": true
     },
@@ -16144,6 +19976,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2cplhg0lh4e": {
+      "score": 0.923,
+      "ok": true
+    },
     "2cr26amo1l1": {
       "score": 1.0,
       "ok": true
@@ -16161,6 +19997,10 @@
       "ok": true
     },
     "2cxyu4umy0r": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2czyrisk5gm": {
       "score": 1.0,
       "ok": true
     },
@@ -16211,7 +20051,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2d6vjt85w0d": {
+      "score": 1.0,
+      "ok": true
+    },
     "2d9dca2fk6b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2d9uayfla66": {
       "score": 1.0,
       "ok": true
     },
@@ -16255,6 +20103,10 @@
       "score": 0.923,
       "ok": true
     },
+    "2dnlnnksacu": {
+      "score": 1.0,
+      "ok": true
+    },
     "2dozim929gj": {
       "score": 1.0,
       "ok": true
@@ -16291,6 +20143,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2e7qmh7z8v2": {
+      "score": 1.0,
+      "ok": true
+    },
     "2e7vpwh23bz": {
       "score": 1.0,
       "ok": true
@@ -16315,7 +20171,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2eelny2vo6c": {
+      "score": 1.0,
+      "ok": true
+    },
     "2ehnax9wt6a": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2ehyf6fu294": {
       "score": 1.0,
       "ok": true
     },
@@ -16347,7 +20211,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2eqtkbcc6cq": {
+      "score": 1.0,
+      "ok": true
+    },
     "2es36k8yeu8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2etbo412b4q": {
       "score": 1.0,
       "ok": true
     },
@@ -16371,12 +20243,28 @@
       "score": 1.0,
       "ok": true
     },
+    "2ex2xffm06j": {
+      "score": 1.0,
+      "ok": true
+    },
     "2ext59gv1ty": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2exvp5t8p58": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2eywal0w78w": {
       "score": 1.0,
       "ok": true
     },
     "2ezcxn6emnf": {
       "score": 0.927,
+      "ok": true
+    },
+    "2f0cyfwqne1": {
+      "score": 1.0,
       "ok": true
     },
     "2f0sje5ktm2": {
@@ -16392,6 +20280,10 @@
       "ok": true
     },
     "2f64t11q7bv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2f6fhejrrc0": {
       "score": 1.0,
       "ok": true
     },
@@ -16411,6 +20303,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2fac8g8eo1k": {
+      "score": 1.0,
+      "ok": true
+    },
     "2fdp6rkwnxm": {
       "score": 1.0,
       "ok": true
@@ -16419,7 +20315,15 @@
       "score": 1.0,
       "ok": true
     },
+    "2fkv7kwfg6z": {
+      "score": 1.0,
+      "ok": true
+    },
     "2flyprfyz02": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fmplm429bz": {
       "score": 1.0,
       "ok": true
     },
@@ -16451,6 +20355,14 @@
       "score": 1.0,
       "ok": true
     },
+    "2fupto1gcq1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fxjgkudx1e": {
+      "score": 1.0,
+      "ok": true
+    },
     "2fxoirjyn8g": {
       "score": 1.0,
       "ok": true
@@ -16462,6 +20374,13 @@
     "2fyjdcj9vww": {
       "score": 1.0,
       "ok": true
+    },
+    "2fzxbe9nzkt": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Грижу.",
+      "diff": ["режу → грижу"],
+      "text": "ре́жу"
     },
     "2g0hb4ivwir": {
       "score": 1.0,
@@ -16479,12 +20398,20 @@
       "score": 1.0,
       "ok": true
     },
+    "2g54b3m4ogt": {
+      "score": 1.0,
+      "ok": true
+    },
     "2g56ys27scc": {
       "score": 0.968,
       "ok": true
     },
     "2g5qttnlagd": {
       "score": 0.944,
+      "ok": true
+    },
+    "2g78oagskft": {
+      "score": 1.0,
       "ok": true
     },
     "2g91c207pxd": {
@@ -16611,6 +20538,10 @@
       "score": 1.0,
       "ok": true
     },
+    "2xkyh6o53c": {
+      "score": 1.0,
+      "ok": true
+    },
     "2yd4zfmxlh": {
       "score": 1.0,
       "ok": true
@@ -16623,7 +20554,15 @@
       "score": 1.0,
       "ok": true
     },
+    "330tszy03w": {
+      "score": 1.0,
+      "ok": true
+    },
     "35yplk869f": {
+      "score": 1.0,
+      "ok": true
+    },
+    "363pbenwjf": {
       "score": 1.0,
       "ok": true
     },
@@ -16635,11 +20574,19 @@
       "score": 0.923,
       "ok": true
     },
+    "3anvzkaspw": {
+      "score": 0.978,
+      "ok": true
+    },
     "3as9ebjfx8": {
       "score": 1.0,
       "ok": true
     },
     "3auc6a5m5m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3azu2h9w06": {
       "score": 1.0,
       "ok": true
     },
@@ -16667,12 +20614,23 @@
       "score": 0.992,
       "ok": true
     },
+    "3g4k24f1b6": {
+      "score": 1.0,
+      "ok": true
+    },
     "3gagmrim63": {
       "score": 0.889,
       "ok": false,
       "heard": "Ко дороге?",
       "diff": ["по → ко"],
       "text": "по доро́ге"
+    },
+    "3hy95td7tq": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "С соседкой.",
+      "diff": ["∅ → с"],
+      "text": "сосе́дкой"
     },
     "3j87g9dxvf": {
       "score": 1.0,
@@ -16682,11 +20640,23 @@
       "score": 1.0,
       "ok": true
     },
+    "3k8x7q3avm": {
+      "score": 0.9,
+      "ok": true
+    },
     "3ki8pqs6za": {
       "score": 1.0,
       "ok": true
     },
     "3lf0foxjq4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3lterotm51": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3mr11luari": {
       "score": 1.0,
       "ok": true
     },
@@ -16731,6 +20701,10 @@
       "ok": true
     },
     "3v2mg216yt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3ym9ujlo2y": {
       "score": 1.0,
       "ok": true
     },
@@ -16806,7 +20780,19 @@
       "score": 1.0,
       "ok": true
     },
+    "4mmkrunxku": {
+      "score": 1.0,
+      "ok": true
+    },
+    "4n6m2szzhw": {
+      "score": 1.0,
+      "ok": true
+    },
     "4nkeksa09v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "4obglt9zmi": {
       "score": 1.0,
       "ok": true
     },
@@ -16826,11 +20812,23 @@
       "score": 1.0,
       "ok": true
     },
+    "4szfpmdr7": {
+      "score": 1.0,
+      "ok": true
+    },
     "4t1yxket5j": {
       "score": 1.0,
       "ok": true
     },
+    "4t62gsbkbw": {
+      "score": 1.0,
+      "ok": true
+    },
     "4tsb1utsnz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "4u79it7htk": {
       "score": 1.0,
       "ok": true
     },
@@ -16846,8 +20844,24 @@
       "score": 0.988,
       "ok": true
     },
+    "550c6pozks": {
+      "score": 1.0,
+      "ok": true
+    },
+    "570hhmiutx": {
+      "score": 1.0,
+      "ok": true
+    },
     "57sndb6v0n": {
       "score": 1.0,
+      "ok": true
+    },
+    "599te3cntc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5aykfqdcba": {
+      "score": 0.923,
       "ok": true
     },
     "5b3iihw3z3": {
@@ -16894,6 +20908,10 @@
       "score": 1.0,
       "ok": true
     },
+    "5jopc2stkt": {
+      "score": 1.0,
+      "ok": true
+    },
     "5kxtwhb4gs": {
       "score": 1.0,
       "ok": true
@@ -16903,6 +20921,10 @@
       "ok": true
     },
     "5nmo9owm5x": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5q4s6ihm2z": {
       "score": 1.0,
       "ok": true
     },
@@ -16926,11 +20948,19 @@
       "score": 1.0,
       "ok": true
     },
+    "5u9n8y4n17": {
+      "score": 1.0,
+      "ok": true
+    },
     "5ub4wjloxp": {
       "score": 0.933,
       "ok": true
     },
     "5vet780uhn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5veuk0b7dy": {
       "score": 1.0,
       "ok": true
     },
@@ -16958,6 +20988,10 @@
       "score": 1.0,
       "ok": true
     },
+    "65goxyp85v": {
+      "score": 1.0,
+      "ok": true
+    },
     "65trbuuorz": {
       "score": 1.0,
       "ok": true
@@ -16971,6 +21005,14 @@
       "ok": true
     },
     "6ckezct2we": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6eyqudqohb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6fawdkugmf": {
       "score": 1.0,
       "ok": true
     },
@@ -16990,6 +21032,10 @@
       "score": 1.0,
       "ok": true
     },
+    "6nxihvzc6n": {
+      "score": 0.909,
+      "ok": true
+    },
     "6opwxgmsja": {
       "score": 0.982,
       "ok": true
@@ -17006,7 +21052,15 @@
       "score": 1.0,
       "ok": true
     },
+    "6qh8szput2": {
+      "score": 1.0,
+      "ok": true
+    },
     "6sfw3iazui": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6ss1bm9alf": {
       "score": 1.0,
       "ok": true
     },
@@ -17031,6 +21085,10 @@
       "ok": true
     },
     "71pgbl2qq3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "73id25wga": {
       "score": 1.0,
       "ok": true
     },
@@ -17074,12 +21132,28 @@
       "score": 1.0,
       "ok": true
     },
+    "7ges2totul": {
+      "score": 1.0,
+      "ok": true
+    },
     "7gqz2xa9dp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7hkvehyzw7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7i3sq1lcfl": {
       "score": 1.0,
       "ok": true
     },
     "7i7pnjioiv": {
       "score": 0.994,
+      "ok": true
+    },
+    "7iq609whve": {
+      "score": 1.0,
       "ok": true
     },
     "7jv8sbij29": {
@@ -17103,6 +21177,10 @@
       "ok": true
     },
     "7o2vqfirch": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7qo4kfi9oc": {
       "score": 1.0,
       "ok": true
     },
@@ -17130,11 +21208,27 @@
       "score": 1.0,
       "ok": true
     },
+    "7y56atbpnv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7yfb0uj6ii": {
+      "score": 1.0,
+      "ok": true
+    },
     "813ih1ih2y": {
       "score": 1.0,
       "ok": true
     },
     "81m33zh5sn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "82j0u7u44p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "82vxjj0v38": {
       "score": 1.0,
       "ok": true
     },
@@ -17186,6 +21280,10 @@
       "score": 1.0,
       "ok": true
     },
+    "8gnsdca17p": {
+      "score": 1.0,
+      "ok": true
+    },
     "8idafkyvw0": {
       "score": 1.0,
       "ok": true
@@ -17206,6 +21304,10 @@
       "score": 1.0,
       "ok": true
     },
+    "8kz623vzem": {
+      "score": 1.0,
+      "ok": true
+    },
     "8l369krcso": {
       "score": 0.96,
       "ok": true
@@ -17219,6 +21321,10 @@
       "ok": true
     },
     "8nds88riva": {
+      "score": 1.0,
+      "ok": true
+    },
+    "8p17e2p6mr": {
       "score": 1.0,
       "ok": true
     },
@@ -17251,6 +21357,14 @@
       "ok": true
     },
     "8w7ezdnqs6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "8w9e3si8px": {
+      "score": 1.0,
+      "ok": true
+    },
+    "8wih5m0e5l": {
       "score": 1.0,
       "ok": true
     },
@@ -17301,6 +21415,10 @@
       "score": 1.0,
       "ok": true
     },
+    "96qxs28goa": {
+      "score": 1.0,
+      "ok": true
+    },
     "97sas0oimr": {
       "score": 1.0,
       "ok": true
@@ -17321,12 +21439,27 @@
       "score": 1.0,
       "ok": true
     },
+    "9bskag4ob0": {
+      "score": 0.667,
+      "ok": false,
+      "heard": "Лёс!",
+      "diff": ["вез → лес"],
+      "text": "вёз"
+    },
+    "9by6sxk5xu": {
+      "score": 1.0,
+      "ok": true
+    },
     "9d66lqv8iv": {
       "score": 1.0,
       "ok": true
     },
     "9fh1l7mdtt": {
       "score": 1.0,
+      "ok": true
+    },
+    "9i1qnvpoj3": {
+      "score": 0.909,
       "ok": true
     },
     "9itybugh6": {
@@ -17381,11 +21514,23 @@
       "score": 1.0,
       "ok": true
     },
+    "9t9h604buh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "9u5khyc01c": {
+      "score": 1.0,
+      "ok": true
+    },
     "9ueb9v97aj": {
       "score": 1.0,
       "ok": true
     },
     "9ufuvhz26c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "9uu5f34nma": {
       "score": 1.0,
       "ok": true
     },
@@ -17417,6 +21562,14 @@
       "text": "сто́роны"
     },
     "a3mhcyhxqt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "a4oj5m86t4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "a520dy7phm": {
       "score": 1.0,
       "ok": true
     },
@@ -17452,6 +21605,18 @@
       "score": 1.0,
       "ok": true
     },
+    "ac0reciln8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "achjoqvl8z": {
+      "score": 0.941,
+      "ok": true
+    },
+    "acvrz1dfqh": {
+      "score": 1.0,
+      "ok": true
+    },
     "ad0c10rzol": {
       "score": 1.0,
       "ok": true
@@ -17471,12 +21636,20 @@
       "diff": ["умею → умил"],
       "text": "уме́ю"
     },
+    "aeomk6y3id": {
+      "score": 1.0,
+      "ok": true
+    },
     "afn7uxd24k": {
       "score": 1.0,
       "ok": true
     },
     "ah4vinzwf5": {
       "score": 0.923,
+      "ok": true
+    },
+    "aihtcsvute": {
+      "score": 1.0,
       "ok": true
     },
     "aj7yn7httz": {
@@ -17495,11 +21668,19 @@
       "score": 1.0,
       "ok": true
     },
+    "an9rm25zsa": {
+      "score": 1.0,
+      "ok": true
+    },
     "aoh5oqd84k": {
       "score": 0.986,
       "ok": true
     },
     "aoown3fjn6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "arxgdc25o3": {
       "score": 1.0,
       "ok": true
     },
@@ -17511,8 +21692,16 @@
       "score": 1.0,
       "ok": true
     },
+    "au3skjikr0": {
+      "score": 1.0,
+      "ok": true
+    },
     "ay9728fitu": {
       "score": 0.941,
+      "ok": true
+    },
+    "aymlova3ji": {
+      "score": 1.0,
       "ok": true
     },
     "az6lqnp4hh": {
@@ -17563,6 +21752,10 @@
       "score": 1.0,
       "ok": true
     },
+    "befkz3jeas": {
+      "score": 1.0,
+      "ok": true
+    },
     "bg62zhxo4m": {
       "score": 1.0,
       "ok": true
@@ -17599,6 +21792,10 @@
       "score": 1.0,
       "ok": true
     },
+    "bpx8jgy998": {
+      "score": 1.0,
+      "ok": true
+    },
     "bqee6vrykj": {
       "score": 1.0,
       "ok": true
@@ -17615,6 +21812,14 @@
       "score": 1.0,
       "ok": true
     },
+    "bsad0bvkup": {
+      "score": 1.0,
+      "ok": true
+    },
+    "bw2yve4u3e": {
+      "score": 1.0,
+      "ok": true
+    },
     "bwk4cyqvpj": {
       "score": 1.0,
       "ok": true
@@ -17623,11 +21828,23 @@
       "score": 1.0,
       "ok": true
     },
+    "byi7fw2qpj": {
+      "score": 1.0,
+      "ok": true
+    },
     "c0lj74lwe1": {
       "score": 1.0,
       "ok": true
     },
     "c1ewya4lrn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "c1hosaxttz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "c2gja27ie7": {
       "score": 1.0,
       "ok": true
     },
@@ -17651,6 +21868,10 @@
       "score": 1.0,
       "ok": true
     },
+    "caftu5bo0d": {
+      "score": 1.0,
+      "ok": true
+    },
     "cbj24q089t": {
       "score": 0.933,
       "ok": true
@@ -17658,6 +21879,13 @@
     "cc9e1xdyax": {
       "score": 1.0,
       "ok": true
+    },
+    "ccrtfuma7w": {
+      "score": 0.833,
+      "ok": false,
+      "heard": "Общежить имею.",
+      "diff": ["общежитиями → общежить имею"],
+      "text": "общежи́тиями"
     },
     "cd6g8wne8q": {
       "score": 0.991,
@@ -17684,6 +21912,14 @@
       "ok": true
     },
     "cjbaspj4br": {
+      "score": 1.0,
+      "ok": true
+    },
+    "clj8otuu86": {
+      "score": 1.0,
+      "ok": true
+    },
+    "cnuu7d7u78": {
       "score": 1.0,
       "ok": true
     },
@@ -17729,6 +21965,10 @@
     },
     "cz736jj31g": {
       "score": 0.949,
+      "ok": true
+    },
+    "czzvgmxvn4": {
+      "score": 1.0,
       "ok": true
     },
     "d005fmt329": {
@@ -17795,6 +22035,10 @@
       "score": 1.0,
       "ok": true
     },
+    "dltsh6hfk4": {
+      "score": 1.0,
+      "ok": true
+    },
     "dokfwkxk6p": {
       "score": 1.0,
       "ok": true
@@ -17816,6 +22060,14 @@
       "ok": true
     },
     "dvo1z7nt9w": {
+      "score": 1.0,
+      "ok": true
+    },
+    "dvzxtrq2mr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "dw3bem24hb": {
       "score": 1.0,
       "ok": true
     },
@@ -17851,6 +22103,10 @@
       "score": 1.0,
       "ok": true
     },
+    "ecek296oss": {
+      "score": 1.0,
+      "ok": true
+    },
     "edip6fr9nq": {
       "score": 1.0,
       "ok": true
@@ -17860,6 +22116,10 @@
       "ok": true
     },
     "eibv1b04gg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ejrjh3gwg5": {
       "score": 1.0,
       "ok": true
     },
@@ -17881,6 +22141,10 @@
       "heard": "Лит.",
       "diff": ["литр → лит"],
       "text": "литр"
+    },
+    "emrvlsdj4p": {
+      "score": 1.0,
+      "ok": true
     },
     "enpwd4tipf": {
       "score": 1.0,
@@ -17937,12 +22201,27 @@
       "score": 1.0,
       "ok": true
     },
+    "fbduer66xa": {
+      "score": 0.833,
+      "ok": false,
+      "heard": "Молоко.",
+      "diff": ["молоку → молоко"],
+      "text": "молоку́"
+    },
     "fdcsnf8h5d": {
       "score": 0.945,
       "ok": true
     },
+    "ff5h9vhvxe": {
+      "score": 1.0,
+      "ok": true
+    },
     "fg7dte7yjf": {
       "score": 1.0,
+      "ok": true
+    },
+    "fhfy92w2l6": {
+      "score": 0.952,
       "ok": true
     },
     "fpvqbk8fgn": {
@@ -17955,6 +22234,10 @@
     },
     "frt0ocey35": {
       "score": 1.0,
+      "ok": true
+    },
+    "ftkavm0ugj": {
+      "score": 0.971,
       "ok": true
     },
     "fvok5lat3": {
@@ -17986,6 +22269,10 @@
       "ok": true
     },
     "g3d84jrtbd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "g6aaiszjt": {
       "score": 1.0,
       "ok": true
     },
@@ -18037,7 +22324,15 @@
       "score": 1.0,
       "ok": true
     },
+    "gh8qblrmqs": {
+      "score": 1.0,
+      "ok": true
+    },
     "gh95xtt3cm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ghufimfsif": {
       "score": 1.0,
       "ok": true
     },
@@ -18046,6 +22341,14 @@
       "ok": true
     },
     "gkx4yy5x1p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gl3u0jszat": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gmuypefab4": {
       "score": 1.0,
       "ok": true
     },
@@ -18069,12 +22372,28 @@
       "score": 1.0,
       "ok": true
     },
+    "gpbsatgxwk": {
+      "score": 0.971,
+      "ok": true
+    },
+    "grpt78t5wj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gsk1i9jf1y": {
+      "score": 1.0,
+      "ok": true
+    },
     "gsonhioify": {
       "score": 1.0,
       "ok": true
     },
     "gt8du8fkpd": {
       "score": 1.0,
+      "ok": true
+    },
+    "gu7vujrbvj": {
+      "score": 0.909,
       "ok": true
     },
     "guzvu5e7s": {
@@ -18112,6 +22431,14 @@
       "score": 1.0,
       "ok": true
     },
+    "h1r1vp8ned": {
+      "score": 1.0,
+      "ok": true
+    },
+    "h6jit8blcu": {
+      "score": 1.0,
+      "ok": true
+    },
     "h72p0u8f8t": {
       "score": 1.0,
       "ok": true
@@ -18140,11 +22467,19 @@
       "score": 1.0,
       "ok": true
     },
+    "hdv7w9yv31": {
+      "score": 1.0,
+      "ok": true
+    },
     "hdzzhwf7jq": {
       "score": 1.0,
       "ok": true
     },
     "hg5lezbunp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "hg7rnzt7iz": {
       "score": 1.0,
       "ok": true
     },
@@ -18160,7 +22495,22 @@
       "score": 1.0,
       "ok": true
     },
+    "hlgzrlvjun": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Камой.",
+      "diff": ["помои → камои"],
+      "text": "помо́й"
+    },
+    "hlnq52tsjw": {
+      "score": 1.0,
+      "ok": true
+    },
     "hod79jcj12": {
+      "score": 1.0,
+      "ok": true
+    },
+    "hodw3mvbuc": {
       "score": 1.0,
       "ok": true
     },
@@ -18172,11 +22522,19 @@
       "score": 1.0,
       "ok": true
     },
+    "htwb9w34r0": {
+      "score": 1.0,
+      "ok": true
+    },
     "hu7uv54d0s": {
       "score": 0.927,
       "ok": true
     },
     "hub8y1csfy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "hvegwc0rox": {
       "score": 1.0,
       "ok": true
     },
@@ -18188,11 +22546,19 @@
       "score": 0.962,
       "ok": true
     },
+    "i2fimywxac": {
+      "score": 1.0,
+      "ok": true
+    },
     "i3ixemla0h": {
       "score": 1.0,
       "ok": true
     },
     "i4lo5yt2ib": {
+      "score": 1.0,
+      "ok": true
+    },
+    "i5nyxkfcb2": {
       "score": 1.0,
       "ok": true
     },
@@ -18216,6 +22582,10 @@
       "score": 1.0,
       "ok": true
     },
+    "ib08i16pa7": {
+      "score": 1.0,
+      "ok": true
+    },
     "ibfrruvsdn": {
       "score": 1.0,
       "ok": true
@@ -18226,6 +22596,10 @@
     },
     "ictqvvo8x": {
       "score": 1.0,
+      "ok": true
+    },
+    "idkykds6s8": {
+      "score": 0.957,
       "ok": true
     },
     "ie7qo7pl00": {
@@ -18247,6 +22621,10 @@
       "score": 1.0,
       "ok": true
     },
+    "ii3xh5bykn": {
+      "score": 1.0,
+      "ok": true
+    },
     "iia8zk3hfi": {
       "score": 1.0,
       "ok": true
@@ -18263,11 +22641,19 @@
       "score": 1.0,
       "ok": true
     },
+    "imchk645sc": {
+      "score": 1.0,
+      "ok": true
+    },
     "imq4y0i5ch": {
       "score": 1.0,
       "ok": true
     },
     "ipjg0jrv7e": {
+      "score": 1.0,
+      "ok": true
+    },
+    "irl60tq4d7": {
       "score": 1.0,
       "ok": true
     },
@@ -18311,8 +22697,16 @@
       "score": 1.0,
       "ok": true
     },
+    "j2ezzcttf7": {
+      "score": 1.0,
+      "ok": true
+    },
     "j3vqe7o7il": {
       "score": 1.0,
+      "ok": true
+    },
+    "j4svc2swlw": {
+      "score": 0.987,
       "ok": true
     },
     "j5fbvxqq8q": {
@@ -18347,8 +22741,16 @@
       "score": 1.0,
       "ok": true
     },
+    "jf8jxddsj9": {
+      "score": 1.0,
+      "ok": true
+    },
     "jfjjwofbwk": {
       "score": 0.954,
+      "ok": true
+    },
+    "jibr8n0kdd": {
+      "score": 1.0,
       "ok": true
     },
     "jij87gkl4j": {
@@ -18379,6 +22781,10 @@
       "score": 1.0,
       "ok": true
     },
+    "jpdtszhj4x": {
+      "score": 1.0,
+      "ok": true
+    },
     "jq0d23mpou": {
       "score": 1.0,
       "ok": true
@@ -18391,6 +22797,10 @@
       "text": "у́зкий"
     },
     "js5vrykkkc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jsgn606hul": {
       "score": 1.0,
       "ok": true
     },
@@ -18407,6 +22817,14 @@
       "ok": true
     },
     "jujmb3d1pd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jw18sfbvrm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jwjcm9xh17": {
       "score": 1.0,
       "ok": true
     },
@@ -18458,6 +22876,10 @@
       "score": 1.0,
       "ok": true
     },
+    "k4vxgqysut": {
+      "score": 1.0,
+      "ok": true
+    },
     "k521nqertm": {
       "score": 1.0,
       "ok": true
@@ -18482,6 +22904,10 @@
       "score": 1.0,
       "ok": true
     },
+    "kf9iz0l6pl": {
+      "score": 1.0,
+      "ok": true
+    },
     "kfa0mrq5ha": {
       "score": 0.995,
       "ok": true
@@ -18492,6 +22918,14 @@
     },
     "kgs7vonqz7": {
       "score": 1.0,
+      "ok": true
+    },
+    "kn8lcjqijl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "kocgn0w6m0": {
+      "score": 0.909,
       "ok": true
     },
     "kp5fyejkzd": {
@@ -18526,6 +22960,14 @@
       "score": 1.0,
       "ok": true
     },
+    "kwoqg63b9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "kxncn956ks": {
+      "score": 0.978,
+      "ok": true
+    },
     "kzdcg54ve9": {
       "score": 0.985,
       "ok": true
@@ -18547,6 +22989,25 @@
       "ok": true
     },
     "l438omlc59": {
+      "score": 1.0,
+      "ok": true
+    },
+    "l46pd0gab6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "l4z3xf6yxx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "l5nxhpjrxg": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Ханэ!",
+      "diff": ["ханое → ханэ"],
+      "text": "Ха́ное"
+    },
+    "l7k3r0jtub": {
       "score": 1.0,
       "ok": true
     },
@@ -18590,6 +23051,14 @@
       "score": 1.0,
       "ok": true
     },
+    "lexdnyy3ql": {
+      "score": 1.0,
+      "ok": true
+    },
+    "lgn3k2w2hi": {
+      "score": 1.0,
+      "ok": true
+    },
     "lhbmr74m8m": {
       "score": 1.0,
       "ok": true
@@ -18626,7 +23095,15 @@
       "score": 1.0,
       "ok": true
     },
+    "lt5f2h9zya": {
+      "score": 1.0,
+      "ok": true
+    },
     "lu0dx2nzlq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "lu42nn32ez": {
       "score": 1.0,
       "ok": true
     },
@@ -18681,6 +23158,10 @@
       "score": 1.0,
       "ok": true
     },
+    "m5mg61noy1": {
+      "score": 1.0,
+      "ok": true
+    },
     "m5nyudbg7r": {
       "score": 1.0,
       "ok": true
@@ -18693,12 +23174,24 @@
       "score": 0.991,
       "ok": true
     },
+    "m7nwopk0ro": {
+      "score": 1.0,
+      "ok": true
+    },
     "makzgho371": {
+      "score": 1.0,
+      "ok": true
+    },
+    "mb14t1w22d": {
       "score": 1.0,
       "ok": true
     },
     "mfeg70fy7e": {
       "score": 0.984,
+      "ok": true
+    },
+    "mft5bui11n": {
+      "score": 0.909,
       "ok": true
     },
     "mfv8o2x4xh": {
@@ -18729,7 +23222,26 @@
       "score": 1.0,
       "ok": true
     },
+    "mm11t8evqi": {
+      "score": 0.857,
+      "ok": false,
+      "heard": "Козвоню!",
+      "diff": ["позвоню → козвоню"],
+      "text": "позвоню́"
+    },
+    "mmgsxke2wy": {
+      "score": 1.0,
+      "ok": true
+    },
     "mmmyvcg04t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "mn811pmtdm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "mp1s6ans3b": {
       "score": 1.0,
       "ok": true
     },
@@ -18737,11 +23249,33 @@
       "score": 1.0,
       "ok": true
     },
+    "ms5fs2zxho": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Свои.",
+      "diff": ["своеи → свои"],
+      "text": "свое́й"
+    },
+    "mt1xl5gr42": {
+      "score": 1.0,
+      "ok": true
+    },
     "mtkp62m6dx": {
       "score": 1.0,
       "ok": true
     },
+    "muczgw5457": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "С соседним.",
+      "diff": ["соседнем → с соседним"],
+      "text": "сосе́днем"
+    },
     "mvtelqefi5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "mw52zr6rej": {
       "score": 1.0,
       "ok": true
     },
@@ -18751,6 +23285,14 @@
     },
     "n4zzbvj5sl": {
       "score": 0.984,
+      "ok": true
+    },
+    "n7myqzyxg2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "n839jc6xg8": {
+      "score": 1.0,
       "ok": true
     },
     "n93b3p2vge": {
@@ -18782,6 +23324,10 @@
       "ok": true
     },
     "ndybv5gp2j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ng5acd8sbp": {
       "score": 1.0,
       "ok": true
     },
@@ -18820,12 +23366,20 @@
       "score": 1.0,
       "ok": true
     },
+    "nrc9de32by": {
+      "score": 1.0,
+      "ok": true
+    },
     "nrs7h6srzz": {
       "score": 1.0,
       "ok": true
     },
     "nt98wmm9gw": {
       "score": 0.917,
+      "ok": true
+    },
+    "nwmsyzsqts": {
+      "score": 1.0,
       "ok": true
     },
     "nx71pzplld": {
@@ -18860,6 +23414,18 @@
       "score": 1.0,
       "ok": true
     },
+    "o1ipa8icfd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "o1pl5iljif": {
+      "score": 1.0,
+      "ok": true
+    },
+    "o1wshbju7o": {
+      "score": 1.0,
+      "ok": true
+    },
     "o2ordf6pg0": {
       "score": 1.0,
       "ok": true
@@ -18872,12 +23438,20 @@
       "score": 1.0,
       "ok": true
     },
+    "o7dnfsbcnd": {
+      "score": 1.0,
+      "ok": true
+    },
     "o99ivc5p0h": {
       "score": 1.0,
       "ok": true
     },
     "ob7n7leqo": {
       "score": 1.0,
+      "ok": true
+    },
+    "oe6sli9pnw": {
+      "score": 0.909,
       "ok": true
     },
     "oeb8s6sfzr": {
@@ -18892,6 +23466,10 @@
       "score": 1.0,
       "ok": true
     },
+    "ofuoz82umw": {
+      "score": 1.0,
+      "ok": true
+    },
     "ogy9x5to43": {
       "score": 1.0,
       "ok": true
@@ -18901,6 +23479,10 @@
       "ok": true
     },
     "oiw4eo3vzw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "oj48vsp7qw": {
       "score": 1.0,
       "ok": true
     },
@@ -18938,6 +23520,10 @@
     },
     "ovprnzc0ku": {
       "score": 1.0,
+      "ok": true
+    },
+    "ovrmw8om1k": {
+      "score": 0.984,
       "ok": true
     },
     "ox307v2mat": {
@@ -19003,6 +23589,10 @@
       "score": 0.992,
       "ok": true
     },
+    "patlv5udsl": {
+      "score": 1.0,
+      "ok": true
+    },
     "patpypu0lg": {
       "score": 0.955,
       "ok": true
@@ -19015,6 +23605,14 @@
       "score": 1.0,
       "ok": true
     },
+    "pc2q3t7l4t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "pdj5dmy5s7": {
+      "score": 1.0,
+      "ok": true
+    },
     "pe8i59zi10": {
       "score": 1.0,
       "ok": true
@@ -19023,12 +23621,20 @@
       "score": 0.965,
       "ok": true
     },
+    "pexdxppf9z": {
+      "score": 1.0,
+      "ok": true
+    },
     "pf3dk24tzm": {
       "score": 1.0,
       "ok": true
     },
     "pf7zu6d4p3": {
       "score": 1.0,
+      "ok": true
+    },
+    "pfbl3oe4ok": {
+      "score": 0.959,
       "ok": true
     },
     "pfwgvvmh": {
@@ -19051,7 +23657,15 @@
       "score": 1.0,
       "ok": true
     },
+    "pk8te5t129": {
+      "score": 1.0,
+      "ok": true
+    },
     "pl6ysel9j8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "pm8g74ehed": {
       "score": 1.0,
       "ok": true
     },
@@ -19095,6 +23709,10 @@
       "score": 1.0,
       "ok": true
     },
+    "q0o3cedmm8": {
+      "score": 1.0,
+      "ok": true
+    },
     "q191nkmrpm": {
       "score": 1.0,
       "ok": true
@@ -19111,6 +23729,10 @@
       "score": 1.0,
       "ok": true
     },
+    "q5igx60xg9": {
+      "score": 1.0,
+      "ok": true
+    },
     "q6lyt7yswr": {
       "score": 1.0,
       "ok": true
@@ -19124,6 +23746,10 @@
       "ok": true
     },
     "q9cjjchyz1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "qawb5l1m7u": {
       "score": 1.0,
       "ok": true
     },
@@ -19175,12 +23801,20 @@
       "score": 1.0,
       "ok": true
     },
+    "ql5jhhfku9": {
+      "score": 1.0,
+      "ok": true
+    },
     "qm69eax5qr": {
       "score": 0.857,
       "ok": false,
       "heard": "ПАТЬ!",
       "diff": ["под → пать"],
       "text": "под"
+    },
+    "qnoqlpu5hu": {
+      "score": 1.0,
+      "ok": true
     },
     "qolnv5rc0i": {
       "score": 0.941,
@@ -19198,7 +23832,15 @@
       "score": 1.0,
       "ok": true
     },
+    "qubyo8553c": {
+      "score": 1.0,
+      "ok": true
+    },
     "qupqib7ea5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "qw1shifkym": {
       "score": 1.0,
       "ok": true
     },
@@ -19211,6 +23853,10 @@
       "ok": true
     },
     "qz4ef7y06w": {
+      "score": 1.0,
+      "ok": true
+    },
+    "r1l3qvf42r": {
       "score": 1.0,
       "ok": true
     },
@@ -19254,7 +23900,19 @@
       "score": 1.0,
       "ok": true
     },
+    "rfbqx4r4yo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "rg3zvee6ju": {
+      "score": 1.0,
+      "ok": true
+    },
     "rgyrqr0wex": {
+      "score": 1.0,
+      "ok": true
+    },
+    "rhbrem337b": {
       "score": 1.0,
       "ok": true
     },
@@ -19285,6 +23943,13 @@
     "rn9hoeb3gr": {
       "score": 1.0,
       "ok": true
+    },
+    "rnpktt9j4t": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "В доме.",
+      "diff": ["∅ → в"],
+      "text": "до́ме"
     },
     "rpdglw50h6": {
       "score": 1.0,
@@ -19333,6 +23998,17 @@
       "score": 1.0,
       "ok": true
     },
+    "s3r9tf457p": {
+      "score": 0.727,
+      "ok": false,
+      "heard": "Бегут.",
+      "diff": ["бегают → бегут"],
+      "text": "бе́гают"
+    },
+    "s5lbg9z9dr": {
+      "score": 1.0,
+      "ok": true
+    },
     "s5uio2v8im": {
       "score": 1.0,
       "ok": true
@@ -19358,6 +24034,10 @@
       "ok": true
     },
     "sbpc106efh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "seigmndmik": {
       "score": 1.0,
       "ok": true
     },
@@ -19401,6 +24081,10 @@
       "score": 0.972,
       "ok": true
     },
+    "ssxfn2l4r2": {
+      "score": 1.0,
+      "ok": true
+    },
     "stymqdg98k": {
       "score": 1.0,
       "ok": true
@@ -19410,6 +24094,14 @@
       "ok": true
     },
     "svj8khl4m9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "svkb9m3whu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "svu8n9zt90": {
       "score": 1.0,
       "ok": true
     },
@@ -19445,11 +24137,19 @@
       "score": 1.0,
       "ok": true
     },
+    "t0wew84263": {
+      "score": 1.0,
+      "ok": true
+    },
     "t1h8aduhwu": {
       "score": 1.0,
       "ok": true
     },
     "t3k5yzkmw5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "t4v8bvcihs": {
       "score": 1.0,
       "ok": true
     },
@@ -19468,6 +24168,10 @@
       "score": 1.0,
       "ok": true
     },
+    "t9ebylx242": {
+      "score": 1.0,
+      "ok": true
+    },
     "t9txxtz9ch": {
       "score": 1.0,
       "ok": true
@@ -19476,15 +24180,18 @@
       "score": 0.997,
       "ok": true
     },
+    "ta1bltd0yh": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Маши",
+      "diff": ["машеи → маши"],
+      "text": "Ма́шей"
+    },
     "ta8f8hpddw": {
       "score": 1.0,
       "ok": true
     },
     "tai84hh2j7": {
-      "score": 1.0,
-      "ok": true
-    },
-    "tb0ou03thu": {
       "score": 1.0,
       "ok": true
     },
@@ -19512,6 +24219,14 @@
       "ok": true
     },
     "tgxmjs70g1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tgzusvo6j0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tjtwvtirgb": {
       "score": 1.0,
       "ok": true
     },
@@ -19547,7 +24262,15 @@
       "score": 1.0,
       "ok": true
     },
+    "tqhh2q8wc9": {
+      "score": 1.0,
+      "ok": true
+    },
     "tqrqnuy7go": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ts5hiad5id": {
       "score": 1.0,
       "ok": true
     },
@@ -19599,7 +24322,15 @@
       "score": 0.983,
       "ok": true
     },
+    "u4zo4wzysh": {
+      "score": 1.0,
+      "ok": true
+    },
     "u5gfdove2c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "u6x6l90993": {
       "score": 1.0,
       "ok": true
     },
@@ -19610,6 +24341,13 @@
     "u7m5mqqsab": {
       "score": 1.0,
       "ok": true
+    },
+    "u7qtw763uk": {
+      "score": 0.667,
+      "ok": false,
+      "heard": "Чицы",
+      "diff": ["птицы → чицы"],
+      "text": "Пти́цы"
     },
     "u830ickfi9": {
       "score": 1.0,
@@ -19639,7 +24377,15 @@
       "score": 1.0,
       "ok": true
     },
+    "ul8bh0esev": {
+      "score": 1.0,
+      "ok": true
+    },
     "unf0fs2vil": {
+      "score": 1.0,
+      "ok": true
+    },
+    "upv1qc18id": {
       "score": 1.0,
       "ok": true
     },
@@ -19671,6 +24417,10 @@
       "score": 1.0,
       "ok": true
     },
+    "v3fwfcnrs7": {
+      "score": 0.923,
+      "ok": true
+    },
     "v3snvv8tbl": {
       "score": 1.0,
       "ok": true
@@ -19680,6 +24430,10 @@
       "ok": true
     },
     "v49d4f7aaw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "v4xe6l2dbi": {
       "score": 1.0,
       "ok": true
     },
@@ -19711,7 +24465,15 @@
       "score": 1.0,
       "ok": true
     },
+    "vap6lxwaj4": {
+      "score": 1.0,
+      "ok": true
+    },
     "vc9ktj6nlw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "vcfu4tg4kb": {
       "score": 1.0,
       "ok": true
     },
@@ -19731,9 +24493,20 @@
       "score": 1.0,
       "ok": true
     },
+    "vizge47f3q": {
+      "score": 1.0,
+      "ok": true
+    },
     "vmbscdmv8t": {
       "score": 1.0,
       "ok": true
+    },
+    "vnwvv3mf2e": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Ближайшее",
+      "diff": ["ближаишая → ближаишее"],
+      "text": "ближа́йшая"
     },
     "vodnh2pgvz": {
       "score": 1.0,
@@ -19743,11 +24516,23 @@
       "score": 1.0,
       "ok": true
     },
+    "vr3sp0uei4": {
+      "score": 1.0,
+      "ok": true
+    },
     "vrsyhjegsd": {
       "score": 1.0,
       "ok": true
     },
+    "vxssw97m89": {
+      "score": 1.0,
+      "ok": true
+    },
     "vy2sk8as1z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "vyat14v8ev": {
       "score": 1.0,
       "ok": true
     },
@@ -19799,11 +24584,19 @@
       "score": 1.0,
       "ok": true
     },
+    "wf6qgzohy7": {
+      "score": 1.0,
+      "ok": true
+    },
     "wgvs85kpl2": {
       "score": 1.0,
       "ok": true
     },
     "wh2osuq9ew": {
+      "score": 1.0,
+      "ok": true
+    },
+    "whj8kjk6c6": {
       "score": 1.0,
       "ok": true
     },
@@ -19820,6 +24613,10 @@
       "ok": true
     },
     "wjqrappzx1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "wjz6zoonkz": {
       "score": 1.0,
       "ok": true
     },
@@ -19907,6 +24704,10 @@
       "score": 1.0,
       "ok": true
     },
+    "x54xz49v6m": {
+      "score": 0.979,
+      "ok": true
+    },
     "x5tf226t3f": {
       "score": 1.0,
       "ok": true
@@ -19916,6 +24717,10 @@
       "ok": true
     },
     "x85x0h5hvy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "xb2jy10v0j": {
       "score": 1.0,
       "ok": true
     },
@@ -19929,6 +24734,14 @@
     },
     "xda924nka6": {
       "score": 0.966,
+      "ok": true
+    },
+    "xe21715qt7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "xersbyuizs": {
+      "score": 1.0,
       "ok": true
     },
     "xga05d473k": {
@@ -19947,6 +24760,10 @@
       "score": 1.0,
       "ok": true
     },
+    "xsdseyke0e": {
+      "score": 1.0,
+      "ok": true
+    },
     "xst24czqx9": {
       "score": 1.0,
       "ok": true
@@ -19955,11 +24772,27 @@
       "score": 1.0,
       "ok": true
     },
+    "xt1ax2q082": {
+      "score": 1.0,
+      "ok": true
+    },
     "xu28rsum05": {
       "score": 1.0,
       "ok": true
     },
     "xwlhwvffui": {
+      "score": 1.0,
+      "ok": true
+    },
+    "xy5nzdrkmv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "xykrwb1s6n": {
+      "score": 1.0,
+      "ok": true
+    },
+    "xyukc1hgnh": {
       "score": 1.0,
       "ok": true
     },
@@ -19979,7 +24812,15 @@
       "score": 1.0,
       "ok": true
     },
+    "y26f3yksiu": {
+      "score": 0.909,
+      "ok": true
+    },
     "y3kcmh4vm3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "y3sv492isf": {
       "score": 1.0,
       "ok": true
     },
@@ -19987,7 +24828,15 @@
       "score": 1.0,
       "ok": true
     },
+    "ya4uvozcwf": {
+      "score": 1.0,
+      "ok": true
+    },
     "yei675r5fh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "yeic5dn0z4": {
       "score": 1.0,
       "ok": true
     },
@@ -19996,6 +24845,14 @@
       "ok": true
     },
     "yi3yfjtubu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "yifjkbe0ng": {
+      "score": 1.0,
+      "ok": true
+    },
+    "yirqykm1y7": {
       "score": 1.0,
       "ok": true
     },
@@ -20019,6 +24876,13 @@
       "score": 1.0,
       "ok": true
     },
+    "yql0yd9txy": {
+      "score": 0.875,
+      "ok": false,
+      "heard": "Плаванью!",
+      "diff": ["плаванию → плаванью"],
+      "text": "пла́ванию"
+    },
     "yrbwbg5uln": {
       "score": 1.0,
       "ok": true
@@ -20030,7 +24894,18 @@
       "diff": ["проще → короче"],
       "text": "про́ще"
     },
+    "yuwmnsv8te": {
+      "score": 0.667,
+      "ok": false,
+      "heard": "Да ладно.",
+      "diff": ["дала → да ладно"],
+      "text": "дала́"
+    },
     "yux0qn0abd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "yvwdrg96l5": {
       "score": 1.0,
       "ok": true
     },
@@ -20048,6 +24923,10 @@
       "heard": "Честь!",
       "diff": ["часть → честь"],
       "text": "часть"
+    },
+    "yz426qj986": {
+      "score": 1.0,
+      "ok": true
     },
     "yz5v313eo3": {
       "score": 1.0,
@@ -20069,9 +24948,20 @@
       "score": 1.0,
       "ok": true
     },
+    "z3draso6kb": {
+      "score": 1.0,
+      "ok": true
+    },
     "z5516xeumk": {
       "score": 1.0,
       "ok": true
+    },
+    "z84l1u7whk": {
+      "score": 0.667,
+      "ok": false,
+      "heard": "А.",
+      "diff": ["по → а"],
+      "text": "По"
     },
     "z8g0b27iz8": {
       "score": 0.987,
@@ -20081,15 +24971,30 @@
       "score": 0.959,
       "ok": true
     },
+    "zbq96r7oin": {
+      "score": 1.0,
+      "ok": true
+    },
     "zc6gx617vu": {
       "score": 0.968,
       "ok": true
+    },
+    "zednr9losh": {
+      "score": 0.571,
+      "ok": false,
+      "heard": "Риш!",
+      "diff": ["режь → риш"],
+      "text": "режь"
     },
     "zfrdnb81r5": {
       "score": 1.0,
       "ok": true
     },
     "ziwigulejl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "zjj51p2sfj": {
       "score": 1.0,
       "ok": true
     },
@@ -20153,7 +25058,15 @@
       "score": 1.0,
       "ok": true
     },
+    "zrzneugho4": {
+      "score": 1.0,
+      "ok": true
+    },
     "zt0dp4w2mg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "zt50n3981n": {
       "score": 1.0,
       "ok": true
     },
@@ -20166,6 +25079,10 @@
       "ok": true
     },
     "zx9tin6g5p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "zxgtjt1i42": {
       "score": 1.0,
       "ok": true
     },

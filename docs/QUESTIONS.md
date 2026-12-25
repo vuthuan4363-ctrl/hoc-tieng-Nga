@@ -99,4 +99,5 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     việc này không, và làm trong PR riêng hay gộp vào đợt sau?
     **Trả lời (25/12/2026): có.** Sinh audio cho các chữ là từ hoặc câu tiếng Nga thật (bỏ chữ cái lẻ và phiên âm
     trong ngoặc), giọng nữ Silero như phần còn lại, kiểm bằng Whisper, làm PR riêng ngay sau UX2-3. **Bỏ hẳn phương
-    án dùng giọng đọc có sẵn của máy** (`localService`), để toàn bộ audio là một giọng nữ thống nhất.
+    án dùng giọng đọc có sẵn của máy** (`localService`), để toàn bộ audio là một giọng nữ thống nhất. Đã làm
+    (DECISIONS mục 52).
