@@ -36,7 +36,16 @@ export interface Settings {
   haptics: boolean;
   /** Chạm vào chữ hoặc từ tiếng Nga trong bài tập thì phát âm. */
   tapToHear: boolean;
+  /**
+   * Bàn phím chữ Nga trên màn hình: tự động (hiện khi máy chưa có bàn phím Nga), luôn hiện khi gõ,
+   * hoặc chỉ mở khi bấm nút.
+   */
+  ruKeyboard: RuKeyboardMode;
+  /** App đã nhận ra máy có bàn phím tiếng Nga (người học gõ chữ Kirin bằng bàn phím của máy). */
+  ruLayoutDetected: boolean;
 }
+
+export type RuKeyboardMode = 'auto' | 'always' | 'button';
 
 export type MotionChoice = 'system' | 'reduce' | 'full';
 
@@ -54,6 +63,8 @@ export const DEFAULT_SETTINGS: Settings = {
   feedbackSound: true,
   haptics: true,
   tapToHear: true,
+  ruKeyboard: 'auto',
+  ruLayoutDetected: false,
 };
 
 export type UnitPart =
