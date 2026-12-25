@@ -1,6 +1,6 @@
 import { Flame, Star } from 'lucide-preact';
-import { computeStreak } from '../lib/activity';
 import { useProgressVersion, useStore } from '../lib/store';
+import { loadStreak } from '../lib/motivationStore';
 import { useAsync } from '../lib/useAsync';
 import s from './StatChips.module.css';
 
@@ -8,10 +8,13 @@ import s from './StatChips.module.css';
 export function StatChips() {
   const store = useStore();
   const v = useProgressVersion();
-  const st = useAsync(() => store.listActivity(), [v]);
+  const st = useAsync(async () => {
+    const activity = await store.listActivity();
+    return { activity, ...(await loadStreak(store, activity)) };
+  }, [v]);
   if (st.status !== 'ok') return null;
-  const streak = computeStreak(st.data, new Date());
-  const xp = st.data.reduce((a, d) => a + d.xp, 0);
+  const { streak, activity } = st.data;
+  const xp = activity.reduce((a, d) => a + d.xp, 0);
   return (
     <div class={s.chips}>
       <span class={s.chip} title="Chuỗi ngày học">

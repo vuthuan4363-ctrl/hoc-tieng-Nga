@@ -15,6 +15,7 @@ import {
   Route as RouteIcon,
   Settings as SettingsIcon,
   Table2,
+  Trophy,
   X,
 } from 'lucide-preact';
 import { Logo } from '../components/Logo';
@@ -41,6 +42,7 @@ const NAV = [
 /** Các trang phụ trong menu của thanh trên. */
 export const MENU = [
   { path: '/progress', key: 'progress', icon: ChartNoAxesColumn },
+  { path: '/achievements', key: 'achievements', icon: Trophy },
   { path: '/library', key: 'library', icon: LibraryBig },
   { path: '/listen', key: 'listen', icon: Headphones },
   { path: '/mistakes', key: 'mistakes', icon: NotebookPen },

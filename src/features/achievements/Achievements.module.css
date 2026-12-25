@@ -1,0 +1,190 @@
+/* Nhiệm vụ hằng ngày */
+.quests {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-3);
+}
+.quest,
+.questDone {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.questMark {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  display: grid;
+  place-items: center;
+}
+.questDone .questMark {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: var(--on-ok);
+}
+.questBody {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.questLabel {
+  font-weight: 600;
+}
+.questXp {
+  display: grid;
+  justify-items: end;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.questXp small {
+  color: var(--mute);
+  font-weight: 500;
+}
+
+/* Quy tắc đóng băng */
+.rules {
+  margin: var(--sp-3) 0;
+  padding-left: 1.2em;
+  display: grid;
+  gap: 6px;
+  color: var(--mute);
+}
+
+/* Huy hiệu */
+.badges {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+}
+.badge,
+.badgeDone {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: center;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--line);
+}
+.badgeDone {
+  background: var(--gold-soft);
+  border-color: transparent;
+}
+.badgeBody {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+
+/* Màn hình ăn mừng */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgb(10 14 30 / 55%);
+  overflow-y: auto;
+}
+.dialog {
+  position: relative;
+  width: min(100%, 440px);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: var(--r-lg);
+  padding: var(--sp-5) var(--sp-4) var(--sp-4);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 30%);
+  text-align: center;
+  display: grid;
+  gap: var(--sp-3);
+  overflow: hidden;
+}
+.dialog h2 {
+  margin: 0;
+}
+.trophy {
+  justify-self: center;
+}
+.newBadges {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2);
+  text-align: left;
+}
+.newBadges li {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.actions {
+  display: grid;
+  gap: var(--sp-2);
+}
+@media (min-width: 420px) {
+  .actions {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: var(--tap);
+  height: var(--tap);
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--mute);
+}
+.close:hover {
+  color: var(--ink);
+}
+
+/* Hoa giấy: chỉ chạy khi chế độ chuyển động là "full" (Cài đặt / hệ thống). */
+.confetti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.confetti i {
+  position: absolute;
+  top: -12px;
+  width: 8px;
+  height: 12px;
+  border-radius: 2px;
+  opacity: 0;
+}
+:root[data-motion='full'] .confetti i {
+  animation: fall 1.6s ease-in forwards;
+}
+@keyframes fall {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(420px) rotate(540deg);
+  }
+}
+:root[data-motion='full'] .dialog {
+  animation: popIn 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+@keyframes popIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+}

@@ -7,6 +7,7 @@ import {
   LibraryBig,
   NotebookPen,
   Settings,
+  Trophy,
 } from 'lucide-preact';
 import { href } from '../../app/router';
 import p from '../pages.module.css';
@@ -17,6 +18,12 @@ const ITEMS = [
     label: 'Tiến độ',
     sub: 'Phần trăm từng cấp, từ đã thuộc, lịch học',
     icon: BarChart3,
+  },
+  {
+    path: '/achievements',
+    label: 'Thành tích',
+    sub: 'Nhiệm vụ hôm nay, chuỗi ngày, huy hiệu',
+    icon: Trophy,
   },
   {
     path: '/library',

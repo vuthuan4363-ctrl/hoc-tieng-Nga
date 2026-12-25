@@ -15,6 +15,7 @@ const Reference = lazyPage<PageProps>(() => import('../features/reference/Refere
 const Settings = lazyPage<PageProps>(() => import('../features/settings/SettingsPage'));
 const Import = lazyPage<PageProps>(() => import('../features/settings/ImportPage'));
 const Progress = lazyPage<PageProps>(() => import('../features/progress/ProgressPage'));
+const Achievements = lazyPage<PageProps>(() => import('../features/achievements/AchievementsPage'));
 const Demo = lazyPage<PageProps>(() => import('../features/demo/DemoPage'));
 const About = lazyPage<PageProps>(() => import('../features/about/AboutPage'));
 const More = lazyPage<PageProps>(() => import('../features/about/MorePage'));
@@ -54,6 +55,7 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
   settings: (p) => <Settings {...p} />,
   import: (p) => <Import {...p} />,
   progress: (p) => <Progress {...p} />,
+  achievements: (p) => <Achievements {...p} />,
   demo: (p) => <Demo {...p} />,
   about: (p) => <About {...p} />,
   more: (p) => <More {...p} />,
@@ -96,6 +98,7 @@ export const ROUTE_TITLES: Record<string, string> = {
   settings: 'Cài đặt',
   import: 'Nhập tiến độ',
   progress: 'Tiến độ',
+  achievements: 'Thành tích',
   demo: 'Các dạng bài tập',
   about: 'Giới thiệu & bản quyền',
   more: 'Thêm',

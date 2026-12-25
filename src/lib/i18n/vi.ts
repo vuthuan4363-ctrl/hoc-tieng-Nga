@@ -7,6 +7,7 @@ export const vi = {
     path: 'Lộ trình',
     games: 'Trò chơi',
     progress: 'Tiến độ',
+    achievements: 'Thành tích',
     learn: 'Học',
     review: 'Ôn tập',
     dictionary: 'Từ điển',
