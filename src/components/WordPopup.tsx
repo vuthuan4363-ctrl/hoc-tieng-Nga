@@ -26,6 +26,7 @@ const FORM_LABELS: Record<string, string> = {
   fem: 'Giống cái',
   neut: 'Giống trung',
   plural: 'Số nhiều',
+  comp: 'So sánh hơn',
 };
 
 export function EntryDetails({ entry, headingId }: { entry: DictEntry; headingId?: string }) {

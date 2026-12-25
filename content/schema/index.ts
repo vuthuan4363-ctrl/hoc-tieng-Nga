@@ -64,6 +64,9 @@ export const ART_NAMES = [
   'voyage',
   'moving',
   'guests',
+  'compare',
+  'forecast',
+  'message',
   'metro',
   'game-match',
   'game-listen',
@@ -139,6 +142,8 @@ export const formsSchema = z
     fem: ru.optional(),
     neut: ru.optional(),
     plural: ru.optional(),
+    /** Tính từ: dạng so sánh hơn (быстре́е, лу́чше). */
+    comp: ru.optional(),
   })
   .strict();
 export type Forms = z.infer<typeof formsSchema>;

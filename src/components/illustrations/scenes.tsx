@@ -1377,6 +1377,98 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
     </>
   ),
   /** A2-17: sân ga tàu điện ngầm, đoàn tàu trong đường hầm, biển chỉ lối. */
+  message: (id) => (
+    <>
+      <Sky id={id} top="#5670F5" bottom="#A9B6FF" />
+      <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
+      <g transform="translate(40 52) scale(0.8)">
+        <rect x="150" y="40" width="100" height="196" rx="18" fill="#1B2154" />
+        <rect x="158" y="56" width="84" height="164" rx="8" fill="#FFFFFF" />
+        <rect x="166" y="68" width="52" height="22" rx="11" fill="#DDE3FF" />
+        <rect x="182" y="100" width="52" height="22" rx="11" fill={`url(#${id}-gold)`} />
+        <rect x="166" y="132" width="60" height="22" rx="11" fill="#DDE3FF" />
+        <g fill="#3D5BF0">
+          <circle cx="180" cy="79" r="3" />
+          <circle cx="192" cy="79" r="3" />
+          <circle cx="204" cy="79" r="3" />
+        </g>
+        <path
+          d="M84 96 Q84 72 108 72 H128 Q144 72 144 92 Q144 112 128 112 H104 L92 124 L96 110 Q84 106 84 96z"
+          fill="#FFFFFF"
+        />
+        <path
+          d="M100 92 H128 M100 100 H120"
+          stroke="#93A2FF"
+          stroke-width="4"
+          stroke-linecap="round"
+        />
+        <path
+          d="M316 140 Q316 116 292 116 H272 Q256 116 256 136 Q256 156 272 156 H296 L308 168 L304 154 Q316 150 316 140z"
+          fill={`url(#${id}-red)`}
+        />
+        <path
+          d="M272 136 H300 M272 144 H292"
+          stroke="#FFFFFF"
+          stroke-width="4"
+          stroke-linecap="round"
+        />
+      </g>
+    </>
+  ),
+  forecast: (id) => (
+    <>
+      <Sky id={id} top="#5670F5" bottom="#A9B6FF" />
+      <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
+      <g transform="translate(40 52) scale(0.8)">
+        <circle cx="150" cy="96" r="44" fill={`url(#${id}-gold)`} />
+        <g stroke={`url(#${id}-gold)`} stroke-width="6" stroke-linecap="round">
+          <path d="M92 96 H80 M109 55 L101 47" />
+        </g>
+        <path
+          d="M118 168 Q112 126 156 124 Q170 92 210 100 Q246 84 262 120 Q300 120 298 152 Q298 174 272 174 H134 Q118 174 118 168z"
+          fill="#FFFFFF"
+        />
+        <g stroke="#3D5BF0" stroke-width="6" stroke-linecap="round">
+          <path d="M160 192 L152 210 M200 192 L192 210 M240 192 L232 210" />
+        </g>
+        <rect x="318" y="96" width="24" height="120" rx="12" fill="#FFFFFF" />
+        <rect x="325" y="140" width="10" height="70" rx="5" fill={`url(#${id}-red)`} />
+        <circle cx="330" cy="220" r="18" fill={`url(#${id}-red)`} />
+        <g stroke="#93A2FF" stroke-width="3" stroke-linecap="round">
+          <path d="M346 116 H354 M346 136 H354 M346 156 H354 M346 176 H354" />
+        </g>
+      </g>
+    </>
+  ),
+  compare: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 16)">
+        <path d="M0 246 H400 V370 H0z" fill="#E9EDFF" />
+        <path d="M170 262 L200 120 L230 262z" fill="#1A1F4D" />
+        <rect x="150" y="252" width="100" height="14" rx="7" fill="#1A1F4D" />
+        <path
+          d="M80 136 L320 104"
+          stroke={`url(#${id}-gold)`}
+          stroke-width="10"
+          stroke-linecap="round"
+        />
+        <circle cx="200" cy="120" r="12" fill={`url(#${id}-gold)`} />
+        <g stroke="#1A1F4D" stroke-width="3" fill="none">
+          <path d="M80 136 L52 196 M80 136 L108 196" />
+          <path d="M320 104 L292 164 M320 104 L348 164" />
+        </g>
+        <path d="M40 196 H120 Q80 222 40 196z" fill={`url(#${id}-gold)`} />
+        <path d="M280 164 H360 Q320 190 280 164z" fill={`url(#${id}-gold)`} />
+        <rect x="54" y="160" width="52" height="34" rx="4" fill="#FFFFFF" />
+        <rect x="60" y="165" width="40" height="24" rx="2" fill="#5670F5" />
+        <rect x="46" y="192" width="68" height="6" rx="3" fill="#E9EDFF" />
+        <rect x="300" y="134" width="40" height="28" rx="4" fill="#FFFFFF" />
+        <rect x="305" y="138" width="30" height="20" rx="2" fill={`url(#${id}-red)`} />
+        <rect x="294" y="160" width="52" height="5" rx="2.5" fill="#E9EDFF" />
+      </g>
+    </>
+  ),
   metro: (id) => (
     <>
       <Sky id={id} top="#22308F" bottom="#3D5BF0" />

@@ -1,0 +1,1869 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-19",
+  "level": "a2",
+  "order": 19,
+  "titleRu": "Е́сли бу́дет хоро́шая пого́да",
+  "titleVi": "Nếu thời tiết đẹp · е́сли, когда́, потому́ что, поэ́тому",
+  "minutes": 50,
+  "art": "forecast",
+  "topics": ["thời tiết", "kế hoạch", "cuối tuần"],
+  "goals": [
+    "Nói kế hoạch tuỳ thời tiết: Е́сли бу́дет дождь, мы оста́немся до́ма.",
+    "Dùng когда́ + tương lai СВ cho việc xong trước: Когда́ прие́дем, пойдём в лес.",
+    "Nói nguyên nhân và kết quả bằng потому́ что và поэ́тому.",
+    "Hiểu bản tin dự báo thời tiết ngắn: тума́н, о́блачно, гроза́, прохла́дно.",
+    "Đọc câu phức với ngữ điệu ИК-3 ở vế phụ đứng trước."
+  ],
+  "vocab": [
+    {
+      "id": "esli",
+      "ru": "е́сли",
+      "ipa": "ˈjeslʲɪ",
+      "vi": ["nếu"],
+      "pos": "conj",
+      "note": "Nói về tương lai thì cả hai vế đều ở thì tương lai: е́сли бу́дет…, мы пое́дем…",
+      "examples": [
+        {
+          "ru": "Е́сли за́втра бу́дет дождь, мы оста́немся до́ма.",
+          "vi": "Nếu mai trời mưa, chúng tôi sẽ ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "potomu",
+      "ru": "потому́",
+      "ipa": "pətɐˈmu",
+      "vi": ["vì (trong потому́ что)"],
+      "pos": "conj",
+      "note": "Luôn đi cùng что: потому́ что = vì, bởi vì. Trước потому́ что có dấu phẩy.",
+      "examples": [
+        {
+          "ru": "Мы оста́лись до́ма, потому́ что шёл дождь.",
+          "vi": "Chúng tôi ở nhà vì trời mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poetomu",
+      "ru": "поэ́тому",
+      "ipa": "pɐˈɛtəmʊ",
+      "vi": ["vì vậy, cho nên"],
+      "pos": "adv",
+      "note": "поэ́тому mở đầu vế kết quả; потому́ что mở đầu vế nguyên nhân.",
+      "examples": [
+        {
+          "ru": "Шёл дождь, поэ́тому мы оста́лись до́ма.",
+          "vi": "Trời mưa, vì vậy chúng tôi ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poguljat",
+      "ru": "погуля́ть",
+      "ipa": "pəɡʊˈlʲatʲ",
+      "vi": ["đi dạo một lúc"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "погуля́ю",
+        "pres2sg": "погуля́ешь",
+        "pres3pl": "погуля́ют",
+        "pastM": "погуля́л",
+        "pastF": "погуля́ла",
+        "pastPl": "погуля́ли"
+      },
+      "note": "по- + гуля́ть: đi dạo một lúc rồi thôi. Không phải cặp thể đầy đủ của гуля́ть.",
+      "examples": [
+        {
+          "ru": "Е́сли бу́дет со́лнце, мы погуля́ем в па́рке.",
+          "vi": "Nếu có nắng, chúng mình sẽ đi dạo trong công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "piknik",
+      "ru": "пикни́к",
+      "ipa": "pʲɪˈkʲnʲik",
+      "vi": ["buổi dã ngoại"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пикника́",
+        "nomPl": "пикники́"
+      },
+      "note": "Trọng âm chuyển sang đuôi: пикника́, пикники́. Đi đâu: на пикни́к; ở đâu: на пикнике́.",
+      "examples": [
+        {
+          "ru": "В воскресе́нье мы пое́дем на пикни́к.",
+          "vi": "Chủ nhật chúng mình sẽ đi dã ngoại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["пикни́к", "пикника́", "пикнику́", "пикни́к", "пикнико́м", "пикнике́"],
+        "pl": ["пикники́", "пикнико́в", "пикника́м", "пикники́", "пикника́ми", "пикника́х"]
+      }
+    },
+    {
+      "id": "tuman",
+      "ru": "тума́н",
+      "ipa": "tʊˈman",
+      "vi": ["sương mù"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "тума́на"
+      },
+      "examples": [
+        {
+          "ru": "У́тром в го́роде был тума́н.",
+          "vi": "Sáng nay thành phố có sương mù."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["тума́н", "тума́на", "тума́ну", "тума́н", "тума́ном", "тума́не"]
+      }
+    },
+    {
+      "id": "groza",
+      "ru": "гроза́",
+      "ipa": "ɡrɐˈza",
+      "vi": ["giông, dông (có sấm sét)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "грозы́",
+        "nomPl": "гро́зы"
+      },
+      "note": "Số ít nhấn đuôi (грозы́), số nhiều nhấn gốc (гро́зы).",
+      "examples": [
+        {
+          "ru": "Ве́чером бу́дет гроза́.",
+          "vi": "Tối nay sẽ có giông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["гроза́", "грозы́", "грозе́", "грозу́", "грозо́й", "грозе́"],
+        "pl": ["гро́зы", "гроз", "гро́зам", "гро́зы", "гро́зами", "гро́зах"]
+      }
+    },
+    {
+      "id": "oblachno",
+      "ru": "о́блачно",
+      "ipa": "ˈoblət͡ɕnə",
+      "vi": ["nhiều mây, trời âm u"],
+      "pos": "pred",
+      "note": "Câu không chủ ngữ như тепло́, хо́лодно: бы́ло о́блачно, бу́дет о́блачно.",
+      "examples": [
+        {
+          "ru": "За́втра бу́дет о́блачно, но без дождя́.",
+          "vi": "Mai trời nhiều mây nhưng không mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prokhladno",
+      "ru": "прохла́дно",
+      "ipa": "prɐˈxladnə",
+      "vi": ["mát, se lạnh"],
+      "pos": "pred",
+      "examples": [
+        {
+          "ru": "Ве́чером прохла́дно, возьми́ сви́тер.",
+          "vi": "Buổi tối trời se lạnh, mang theo áo len nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skolzko",
+      "ru": "ско́льзко",
+      "ipa": "ˈskolʲskə",
+      "vi": ["trơn (đường)"],
+      "pos": "pred",
+      "viNote": "з trước к đọc [s]: [ˈskolʲskə].",
+      "examples": [
+        {
+          "ru": "Зимо́й на у́лице ско́льзко.",
+          "vi": "Mùa đông ngoài đường trơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odetsya",
+      "ru": "оде́ться",
+      "ipa": "ɐˈdʲet͡sə",
+      "vi": ["mặc quần áo (xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "odevatsya",
+      "forms": {
+        "pres1sg": "оде́нусь",
+        "pres2sg": "оде́нешься",
+        "pres3pl": "оде́нутся",
+        "pastM": "оде́лся",
+        "pastF": "оде́лась",
+        "pastPl": "оде́лись"
+      },
+      "note": "Оде́нься потепле́е! = Mặc ấm hơn vào! (потепле́е = ấm hơn một chút).",
+      "examples": [
+        {
+          "ru": "Оде́нься потепле́е, на у́лице хо́лодно.",
+          "vi": "Mặc ấm vào, ngoài trời lạnh đấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odevatsya",
+      "ru": "одева́ться",
+      "ipa": "ədʲɪˈvat͡sə",
+      "vi": ["mặc quần áo (thói quen, quá trình)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "odetsya",
+      "forms": {
+        "pres1sg": "одева́юсь",
+        "pres2sg": "одева́ешься",
+        "pres3pl": "одева́ются",
+        "pastM": "одева́лся",
+        "pastF": "одева́лась",
+        "pastPl": "одева́лись"
+      },
+      "examples": [
+        {
+          "ru": "Зимо́й в Москве́ на́до тепло́ одева́ться.",
+          "vi": "Mùa đông ở Moskva phải mặc ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sapogi",
+      "ru": "сапоги́",
+      "ipa": "səpɐˈɡʲi",
+      "vi": ["ủng, bốt (đôi)"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "сапо́г"
+      },
+      "note": "Thường dùng số nhiều (một đôi). Cách 2 số nhiều không có đuôi: па́ра сапо́г.",
+      "examples": [
+        {
+          "ru": "Возьми́ сапоги́, вчера́ шёл дождь.",
+          "vi": "Mang ủng đi, hôm qua trời mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nadeyatsya",
+      "ru": "наде́яться",
+      "ipa": "nɐˈdʲejɪt͡sə",
+      "vi": ["hy vọng"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "наде́юсь",
+        "pres2sg": "наде́ешься",
+        "pres3pl": "наде́ются",
+        "pastM": "наде́ялся",
+        "pastF": "наде́ялась",
+        "pastPl": "наде́ялись"
+      },
+      "note": "Наде́юсь, что… = Mình hy vọng là…",
+      "examples": [
+        {
+          "ru": "Наде́юсь, что за́втра бу́дет со́лнце.",
+          "vi": "Mình hy vọng mai trời nắng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poslezavtra",
+      "ru": "послеза́втра",
+      "ipa": "pəsʲlʲɪˈzaftrə",
+      "vi": ["ngày kia"],
+      "pos": "adv",
+      "note": "вчера́ — сего́дня — за́втра — послеза́втра.",
+      "viNote": "в trước т đọc [f]: [pəsʲlʲɪˈzaftrə].",
+      "examples": [
+        {
+          "ru": "Послеза́втра обеща́ют дождь.",
+          "vi": "Người ta dự báo ngày kia có mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sobirat",
+      "ru": "собира́ть",
+      "ipa": "səbʲɪˈratʲ",
+      "vi": ["hái, nhặt (nấm, quả)", "thu gom"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "sobrat",
+      "forms": {
+        "pres1sg": "собира́ю",
+        "pres2sg": "собира́ешь",
+        "pres3pl": "собира́ют",
+        "pastM": "собира́л",
+        "pastF": "собира́ла",
+        "pastPl": "собира́ли"
+      },
+      "examples": [
+        {
+          "ru": "О́сенью мы собира́ем грибы́ в лесу́.",
+          "vi": "Mùa thu chúng tôi đi hái nấm trong rừng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sobrat",
+      "ru": "собра́ть",
+      "ipa": "sɐˈbratʲ",
+      "vi": ["hái xong, thu được"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "sobirat",
+      "forms": {
+        "pres1sg": "соберу́",
+        "pres2sg": "соберёшь",
+        "pres3pl": "соберу́т",
+        "pastM": "собра́л",
+        "pastF": "собрала́",
+        "pastPl": "собра́ли"
+      },
+      "note": "Quá khứ giống cái nhấn đuôi: собрала́.",
+      "examples": [
+        {
+          "ru": "Ба́бушка собрала́ мно́го я́год.",
+          "vi": "Bà hái được nhiều quả mọng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "yagoda",
+      "ru": "я́года",
+      "ipa": "ˈjaɡədə",
+      "vi": ["quả mọng (dâu, việt quất…)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "я́годы",
+        "nomPl": "я́годы"
+      },
+      "examples": [
+        {
+          "ru": "Ле́том на да́че мно́го я́год.",
+          "vi": "Mùa hè ở nhà nghỉ ngoại ô có nhiều quả mọng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["я́года", "я́годы", "я́годе", "я́году", "я́годой", "я́годе"],
+        "pl": ["я́годы", "я́год", "я́годам", "я́годы", "я́годами", "я́годах"]
+      }
+    },
+    {
+      "id": "kupatsya",
+      "ru": "купа́ться",
+      "ipa": "kʊˈpat͡sə",
+      "vi": ["tắm (sông, hồ, biển)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "купа́юсь",
+        "pres2sg": "купа́ешься",
+        "pres3pl": "купа́ются",
+        "pastM": "купа́лся",
+        "pastF": "купа́лась",
+        "pastPl": "купа́лись"
+      },
+      "note": "купа́ться = tắm ngoài trời (sông, hồ, biển), không dùng cho tắm ở nhà.",
+      "examples": [
+        {
+          "ru": "Е́сли бу́дет жа́рко, мы бу́дем купа́ться в реке́.",
+          "vi": "Nếu trời nóng, chúng mình sẽ tắm sông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "priroda",
+      "ru": "приро́да",
+      "ipa": "prʲɪˈrodə",
+      "vi": ["thiên nhiên"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "приро́ды"
+      },
+      "note": "на приро́де = ở ngoài trời, giữa thiên nhiên (не в го́роде).",
+      "examples": [
+        {
+          "ru": "На да́че мы отдыха́ем на приро́де.",
+          "vi": "Ở nhà nghỉ ngoại ô chúng tôi nghỉ ngơi giữa thiên nhiên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["приро́да", "приро́ды", "приро́де", "приро́ду", "приро́дой", "приро́де"]
+      }
+    }
+  ],
+  "dialogue": {
+    "title": "Kế hoạch cuối tuần",
+    "situation": "Katya rủ Lan và Masha về nhà nghỉ ngoại ô của gia đình vào cuối tuần. Ba bạn xem dự báo thời tiết.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn người Nga",
+        "voice": "baya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng phòng",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "katya",
+        "ru": "Лан, Ма́ша, пое́дем в суббо́ту ко мне на да́чу?",
+        "vi": "Lan, Masha, thứ bảy về nhà nghỉ ngoại ô của mình nhé?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Коне́чно! А кака́я бу́дет пого́да?",
+        "vi": "Tất nhiên rồi! Thế thời tiết thế nào?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Сейча́с посмотрю́ прогно́з… В суббо́ту у́тром тума́н, а днём со́лнце, плюс восемна́дцать.",
+        "vi": "Để mình xem dự báo… Thứ bảy buổi sáng có sương mù, còn buổi trưa nắng, mười tám độ."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Отли́чно! Е́сли бу́дет тепло́, мы пойдём купа́ться в реке́.",
+        "vi": "Tuyệt! Nếu trời ấm, mình sẽ ra sông tắm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А е́сли пойдёт дождь?",
+        "vi": "Thế nếu trời mưa thì sao?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Тогда́ оста́немся до́ма, бу́дем пить чай и игра́ть в ка́рты.",
+        "vi": "Thì ở nhà, uống trà và chơi bài."
+      },
+      {
+        "speaker": "masha",
+        "ru": "А в воскресе́нье ве́чером обеща́ют грозу́.",
+        "vi": "Còn tối chủ nhật người ta dự báo có giông."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Ничего́, мы уе́дем днём. Когда́ прие́дем на да́чу, пойдём в лес собира́ть грибы́.",
+        "vi": "Không sao, mình về lúc trưa. Khi đến nhà nghỉ, mình sẽ vào rừng hái nấm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я никогда́ не собира́ла грибы́! А что на́до взять?",
+        "vi": "Mình chưa bao giờ hái nấm! Thế cần mang gì?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Возьми́ сапоги́, потому́ что вчера́ шёл дождь. И оде́нься потепле́е: у́тром прохла́дно.",
+        "vi": "Mang ủng đi, vì hôm qua trời mưa. Và mặc ấm vào: buổi sáng trời se lạnh."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Наде́юсь, что пого́да бу́дет хоро́шая!",
+        "vi": "Hy vọng thời tiết sẽ đẹp!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я то́же. Е́сли бу́дет хоро́шая пого́да, я сде́лаю мно́го фотогра́фий.",
+        "vi": "Mình cũng vậy. Nếu thời tiết đẹp, mình sẽ chụp thật nhiều ảnh."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "е́сли, когда́ + tương lai: Е́сли бу́дет дождь, мы оста́немся до́ма",
+      "id": "a2-19.g.esli-kogda",
+      "summary": "Khi nói về tương lai, cả vế có е́сли (nếu) hoặc когда́ (khi) lẫn vế chính đều dùng thì tương lai. Trong vế когда́: СВ = việc xong trước rồi việc kia mới diễn ra (Когда́ я сдам экза́мен, я пое́ду домо́й); НСВ = hai việc diễn ra cùng lúc (Когда́ я бу́ду жить в Москве́, я бу́ду ходи́ть в теа́тр). Hai vế ngăn bằng dấu phẩy; vế phụ đứng trước hay sau đều được.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cả hai vế đều ở tương lai",
+          "head": ["Vế е́сли / когда́", "Vế chính"],
+          "rows": [
+            ["Е́сли за́втра бу́дет дождь,", "мы оста́немся до́ма."],
+            ["Е́сли бу́дет тепло́,", "мы бу́дем купа́ться."],
+            ["Когда́ мы прие́дем на да́чу,", "мы пойдём в лес."],
+            ["Когда́ ко́нчится семе́стр,", "я пое́ду домо́й."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không dùng thì hiện tại cho việc sẽ xảy ra",
+          "text": "«Nếu mai trời mưa» = Е́сли за́втра бу́дет дождь (tương lai). Không nói «Е́сли за́втра идёт дождь». Tương tự: Когда́ я прие́ду (không phải «Когда́ я приезжа́ю») — vì việc chưa xảy ra."
+        },
+        {
+          "kind": "table",
+          "caption": "Thể trong vế когда́",
+          "head": ["Thể", "Ý nghĩa", "Ví dụ"],
+          "rows": [
+            ["СВ", "xong việc này rồi mới đến việc kia", "Когда́ я сдам экза́мен, я отдохну́."],
+            ["НСВ", "hai việc cùng diễn ra", "Когда́ я бу́ду отдыха́ть, я бу́ду чита́ть."]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Е́сли бу́дет хоро́шая пого́да, мы пое́дем на пикни́к.",
+              "vi": "Nếu thời tiết đẹp, chúng ta sẽ đi dã ngoại."
+            },
+            {
+              "ru": "Когда́ прие́дешь, позвони́ мне.",
+              "vi": "Khi nào đến thì gọi cho mình."
+            },
+            {
+              "ru": "Мы пойдём гуля́ть, е́сли не бу́дет дождя́.",
+              "vi": "Chúng ta sẽ đi dạo nếu trời không mưa."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt không chia thì: «Nếu mai mưa, mình ở nhà». Tiếng Nga phải đánh dấu tương lai ở cả hai vế: бу́дет дождь, оста́немся.",
+        "«Nếu không mưa» = е́сли не бу́дет дождя́: phủ định của бу́дет + danh từ dùng cách 2 (дождя́), như нет дождя́.",
+        "Trong tiếng Việt «khi» và «nếu» có khi dùng lẫn; tiếng Nga tách rõ: когда́ là chắc chắn sẽ xảy ra, е́сли là có thể xảy ra."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "потому́ что (vì) và поэ́тому (cho nên)",
+      "id": "a2-19.g.potomu-poetomu",
+      "summary": "потому́ что mở đầu vế nguyên nhân: Мы оста́лись до́ма, потому́ что шёл дождь. поэ́тому mở đầu vế kết quả: Шёл дождь, поэ́тому мы оста́лись до́ма. Hai câu cùng nghĩa, chỉ khác thứ tự. Trước cả hai từ đều có dấu phẩy.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cùng một ý, hai cách nói",
+          "head": ["Kết quả, потому́ что + nguyên nhân", "Nguyên nhân, поэ́тому + kết quả"],
+          "rows": [
+            ["Я возьму́ зонт, потому́ что обеща́ют дождь.", "Обеща́ют дождь, поэ́тому я возьму́ зонт."],
+            ["Мы не пое́хали, потому́ что была́ гроза́.", "Была́ гроза́, поэ́тому мы не пое́хали."],
+            [
+              "Оде́нься тепло́, потому́ что на у́лице хо́лодно.",
+              "На у́лице хо́лодно, поэ́тому оде́нься тепло́."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Почему́? — Потому́ что…",
+          "text": "Trả lời câu hỏi Почему́? (Tại sao?) thì bắt đầu bằng Потому́ что…: — Почему́ ты не пришла́? — Потому́ что шёл дождь."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Возьми́ сапоги́, потому́ что вчера́ шёл дождь.",
+              "vi": "Mang ủng đi, vì hôm qua trời mưa."
+            },
+            {
+              "ru": "У́тром прохла́дно, поэ́тому оде́нься потепле́е.",
+              "vi": "Buổi sáng se lạnh, cho nên mặc ấm vào."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Vì… nên…» trong tiếng Việt dùng cả hai từ trong một câu: «Vì mưa nên chúng tôi ở nhà». Tiếng Nga chỉ dùng một: hoặc потому́ что, hoặc поэ́тому — không dùng cả hai.",
+        "Dấu phẩy trước потому́ что và поэ́тому là bắt buộc trong tiếng Nga."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu ИК-3 ở vế phụ đứng trước",
+    "id": "a2-19.pr.ik3-clause",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi vế е́сли / когда́ đứng trước, giọng nâng lên ở âm nhấn của từ quan trọng cuối vế (ИК-3), báo hiệu câu chưa hết; rồi vế chính hạ giọng ở cuối (ИК-1). Chỗ dấu phẩy là một quãng ngắt nhỏ."
+      },
+      {
+        "kind": "table",
+        "caption": "Nâng ↗ ở vế trước, hạ ↘ ở cuối câu",
+        "head": ["Vế trước (ИК-3 ↗)", "Vế sau (ИК-1 ↘)"],
+        "rows": [
+          ["Е́сли бу́дет хоро́шая ↗пого́да,", "мы пое́дем на ↘да́чу."],
+          ["Когда́ мы ↗прие́дем,", "пойдём в ↘лес."],
+          ["Е́сли пойдёт ↗дождь,", "оста́немся ↘до́ма."]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Giọng nâng ở ИК-3 không phải thanh sắc hay thanh hỏi: không đổi nghĩa của từ, chỉ cho biết câu còn tiếp. Hãy nâng giọng trên âm nhấn (пого́да: -го́-) rồi để âm tiết sau đi xuống một chút."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Е́сли бу́дет хоро́шая пого́да, мы пое́дем на да́чу.",
+        "vi": "Nếu thời tiết đẹp, chúng ta sẽ về nhà nghỉ ngoại ô."
+      },
+      {
+        "ru": "Когда́ мы прие́дем, пойдём в лес.",
+        "vi": "Khi đến nơi, chúng ta sẽ vào rừng."
+      },
+      {
+        "ru": "Е́сли пойдёт дождь, оста́немся до́ма.",
+        "vi": "Nếu trời mưa, chúng ta sẽ ở nhà."
+      },
+      {
+        "ru": "Когда́ ко́нчится дождь, пойдём гуля́ть.",
+        "vi": "Khi tạnh mưa, chúng ta sẽ đi dạo."
+      }
+    ],
+    "exercises": ["a2-19.p17", "a2-19.p18", "a2-19.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-19.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "тума́н",
+          "right": "sương mù"
+        },
+        {
+          "left": "гроза́",
+          "right": "giông"
+        },
+        {
+          "left": "о́блачно",
+          "right": "nhiều mây"
+        },
+        {
+          "left": "прохла́дно",
+          "right": "se lạnh"
+        },
+        {
+          "left": "ско́льзко",
+          "right": "trơn"
+        },
+        {
+          "left": "послеза́втра",
+          "right": "ngày kia"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p02",
+      "type": "match",
+      "instruction": "Nối cụm từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "собира́ть грибы́",
+          "right": "hái nấm"
+        },
+        {
+          "left": "купа́ться в реке́",
+          "right": "tắm sông"
+        },
+        {
+          "left": "пое́хать на пикни́к",
+          "right": "đi dã ngoại"
+        },
+        {
+          "left": "оде́ться потепле́е",
+          "right": "mặc ấm hơn"
+        },
+        {
+          "left": "наде́яться",
+          "right": "hy vọng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 1,
+      "text": "Е́сли за́втра [[0]] дождь, мы оста́немся до́ма.",
+      "translation": "Nếu mai trời mưa, chúng tôi sẽ ở nhà.",
+      "gaps": [
+        {
+          "answers": ["бу́дет"],
+          "options": ["бу́дет", "есть", "был"],
+          "traps": [
+            {
+              "answer": "есть",
+              "explain": "Nói về ngày mai → tương lai: бу́дет дождь."
+            },
+            {
+              "answer": "был",
+              "explain": "был là quá khứ; за́втра cần tương lai бу́дет."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 1,
+      "text": "Е́сли бу́дет тепло́, мы [[0]] в реке́.",
+      "translation": "Nếu trời ấm, chúng tôi sẽ tắm sông.",
+      "gaps": [
+        {
+          "answers": ["бу́дем купа́ться"],
+          "options": ["бу́дем купа́ться", "купа́емся", "купа́лись"],
+          "traps": [
+            {
+              "answer": "купа́емся",
+              "explain": "Vế chính cũng phải ở tương lai: бу́дем купа́ться."
+            },
+            {
+              "answer": "купа́лись",
+              "explain": "купа́лись là quá khứ. Việc chưa xảy ra → бу́дем купа́ться."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 2,
+      "text": "Когда́ я [[0]] на да́чу, я позвоню́ тебе́.",
+      "translation": "Khi đến nhà nghỉ ngoại ô, mình sẽ gọi cho bạn.",
+      "gaps": [
+        {
+          "answers": ["прие́ду"],
+          "options": ["прие́ду", "приезжа́ю", "прие́хала"],
+          "traps": [
+            {
+              "answer": "приезжа́ю",
+              "explain": "Việc sẽ xảy ra một lần, xong rồi mới gọi → tương lai СВ: прие́ду."
+            },
+            {
+              "answer": "прие́хала",
+              "explain": "прие́хала là quá khứ; vế chính позвоню́ ở tương lai → прие́ду."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p06",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 2,
+      "text": "Когда́ я [[0]] экза́мен, я пое́ду домо́й.",
+      "translation": "Khi thi xong, tôi sẽ về nhà.",
+      "gaps": [
+        {
+          "answers": ["сдам"],
+          "options": ["сдам", "бу́ду сдава́ть", "сдаю́"],
+          "traps": [
+            {
+              "answer": "бу́ду сдава́ть",
+              "explain": "НСВ là cùng lúc; ở đây thi xong rồi mới về → СВ сдам."
+            },
+            {
+              "answer": "сдаю́",
+              "explain": "Hiện tại không dùng cho việc sẽ xảy ra → сдам."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 2,
+      "text": "Мы пойдём гуля́ть, е́сли не бу́дет [[0]].",
+      "translation": "Chúng ta sẽ đi dạo nếu trời không mưa.",
+      "gaps": [
+        {
+          "answers": ["дождя́"],
+          "options": ["дождя́", "дождь", "дождём"],
+          "traps": [
+            {
+              "answer": "дождь",
+              "explain": "Sau не бу́дет danh từ ở cách 2: дождя́ (như нет дождя́)."
+            },
+            {
+              "answer": "дождём",
+              "explain": "Sau не бу́дет dùng cách 2: дождя́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.potomu-poetomu",
+      "difficulty": 1,
+      "text": "Я возьму́ зонт, [[0]] обеща́ют дождь.",
+      "translation": "Tôi sẽ mang ô vì người ta dự báo mưa.",
+      "gaps": [
+        {
+          "answers": ["потому́ что"],
+          "options": ["потому́ что", "поэ́тому", "е́сли"],
+          "traps": [
+            {
+              "answer": "поэ́тому",
+              "explain": "Sau chỗ trống là nguyên nhân (dự báo mưa) → потому́ что."
+            },
+            {
+              "answer": "е́сли",
+              "explain": "Dự báo mưa là sự thật đã biết, không phải điều kiện → потому́ что."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.potomu-poetomu",
+      "difficulty": 1,
+      "text": "Обеща́ют дождь, [[0]] я возьму́ зонт.",
+      "translation": "Người ta dự báo mưa, vì vậy tôi sẽ mang ô.",
+      "gaps": [
+        {
+          "answers": ["поэ́тому"],
+          "options": ["поэ́тому", "потому́ что", "когда́"],
+          "traps": [
+            {
+              "answer": "потому́ что",
+              "explain": "Sau chỗ trống là kết quả (mang ô) → поэ́тому."
+            },
+            {
+              "answer": "когда́",
+              "explain": "Đây là quan hệ nguyên nhân – kết quả → поэ́тому."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.potomu-poetomu",
+      "difficulty": 2,
+      "text": "У́тром прохла́дно, поэ́тому [[0]] потепле́е.",
+      "translation": "Buổi sáng se lạnh, cho nên mặc ấm vào.",
+      "gaps": [
+        {
+          "answers": ["оде́нься"],
+          "options": ["оде́нься", "одева́ешься", "оде́лась"],
+          "traps": [
+            {
+              "answer": "одева́ешься",
+              "explain": "Đây là lời khuyên → mệnh lệnh: оде́нься."
+            },
+            {
+              "answer": "оде́лась",
+              "explain": "оде́лась là quá khứ; lời khuyên → оде́нься."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p11",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 2,
+      "text": "Когда́ ко́нчится дождь, мы [[0]] гуля́ть.",
+      "translation": "Khi tạnh mưa, chúng ta sẽ đi dạo.",
+      "gaps": [
+        {
+          "answers": ["пойдём"],
+          "options": ["пойдём", "идём", "пошли́"],
+          "traps": [
+            {
+              "answer": "идём",
+              "explain": "Việc sau khi tạnh mưa → tương lai: пойдём."
+            },
+            {
+              "answer": "пошли́",
+              "explain": "пошли́ là quá khứ. Vế chính phải ở tương lai: пойдём."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p12",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 1,
+      "text": "Е́сли пойдёт дождь, [[0]] оста́немся до́ма.",
+      "translation": "Nếu trời mưa thì chúng mình ở nhà.",
+      "gaps": [
+        {
+          "answers": ["мы"],
+          "options": ["мы", "нам", "нас"],
+          "traps": [
+            {
+              "answer": "нам",
+              "explain": "оста́немся là ngôi мы, chủ ngữ ở cách 1: мы."
+            },
+            {
+              "answer": "нас",
+              "explain": "Chủ ngữ ở cách 1: мы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p13",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 2,
+      "prompt": "Chọn câu đúng: «Nếu mai thời tiết đẹp, chúng ta sẽ đi dã ngoại.»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Е́сли за́втра бу́дет хоро́шая пого́да, мы пое́дем на пикни́к.",
+          "correct": true,
+          "explain": "Cả hai vế ở tương lai."
+        },
+        {
+          "text": "Е́сли за́втра хоро́шая пого́да, мы пое́дем на пикни́к.",
+          "correct": false,
+          "explain": "Thiếu бу́дет: nói về ngày mai cần tương lai."
+        },
+        {
+          "text": "Е́сли за́втра бу́дет хоро́шая пого́да, мы е́дем на пикни́к.",
+          "correct": false,
+          "explain": "Vế chính cũng ở tương lai: пое́дем."
+        },
+        {
+          "text": "Когда́ за́втра бу́дет хоро́шая пого́да, мы пое́дем на пикни́к.",
+          "correct": false,
+          "explain": "Thời tiết đẹp chỉ là có thể → е́сли, không phải когда́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p14",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.potomu-poetomu",
+      "difficulty": 1,
+      "prompt": "— Почему́ ты не пришла́? Chọn câu trả lời đúng.",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Потому́ что шёл дождь.",
+          "correct": true,
+          "explain": "Trả lời Почему́? bằng Потому́ что…"
+        },
+        {
+          "text": "Поэ́тому шёл дождь.",
+          "correct": false,
+          "explain": "поэ́тому mở đầu kết quả, không trả lời câu hỏi Почему́?"
+        },
+        {
+          "text": "Е́сли шёл дождь.",
+          "correct": false,
+          "explain": "е́сли là điều kiện, không phải nguyên nhân."
+        },
+        {
+          "text": "Потому́ шёл дождь.",
+          "correct": false,
+          "explain": "Thiếu что: потому́ что."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p15",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.potomu-poetomu",
+      "difficulty": 2,
+      "source": "Шёл дождь, поэ́тому мы оста́лись до́ма.",
+      "task": "Viết lại bằng потому́ что.",
+      "answers": ["Мы оста́лись до́ма, потому́ что шёл дождь."],
+      "traps": [
+        {
+          "answer": "Мы оста́лись до́ма, поэ́тому шёл дождь.",
+          "explain": "Vế nguyên nhân (шёл дождь) đi sau потому́ что, không phải поэ́тому."
+        },
+        {
+          "answer": "Потому́ что мы оста́лись до́ма, шёл дождь.",
+          "explain": "Đảo nghĩa: nguyên nhân là mưa, nên потому́ что đứng trước шёл дождь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p16",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 2,
+      "source": "За́втра я сдам экза́мен. Пото́м я пое́ду домо́й.",
+      "task": "Nối thành một câu bằng когда́.",
+      "answers": [
+        "Когда́ я сдам экза́мен, я пое́ду домо́й.",
+        "Когда́ сдам экза́мен, я пое́ду домо́й.",
+        "Я пое́ду домо́й, когда́ сдам экза́мен.",
+        "Я пое́ду домо́й, когда́ я сдам экза́мен."
+      ],
+      "traps": [
+        {
+          "answer": "Когда́ я сдаю́ экза́мен, я пое́ду домо́й.",
+          "explain": "Việc tương lai → сдам, không phải сдаю́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Е́сли бу́дет хоро́шая пого́да, мы пое́дем на да́чу."
+      },
+      "prompt": "Giọng nâng lên (ИК-3) ở từ nào?",
+      "options": [
+        {
+          "text": "пого́да",
+          "correct": true,
+          "explain": "Vế trước kết thúc ở пого́да: giọng nâng ở -го́-, báo câu chưa hết."
+        },
+        {
+          "text": "да́чу",
+          "correct": false,
+          "explain": "Cuối câu giọng hạ xuống (ИК-1)."
+        },
+        {
+          "text": "е́сли",
+          "correct": false,
+          "explain": "е́сли mở đầu câu, giọng chưa nâng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Когда́ мы прие́дем, пойдём в лес."
+      },
+      "prompt": "Chỗ ngắt và giọng nâng nằm ở đâu?",
+      "options": [
+        {
+          "text": "Sau прие́дем",
+          "correct": true,
+          "explain": "Vế когда́ kết thúc ở прие́дем: nâng giọng ở -е́-, rồi ngắt."
+        },
+        {
+          "text": "Sau когда́",
+          "correct": false,
+          "explain": "Không ngắt ngay sau когда́."
+        },
+        {
+          "text": "Sau пойдём",
+          "correct": false,
+          "explain": "Chỗ ngắt là ở dấu phẩy, sau прие́дем."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "пого́да, прохла́дно, о́блачно, послеза́втра, наде́юсь, оде́нься, собрала́ (quá khứ giống cái nhấn đuôi), пикни́к.",
+      "words": [
+        "пого́да",
+        "прохла́дно",
+        "о́блачно",
+        "послеза́втра",
+        "наде́юсь",
+        "оде́нься",
+        "собрала́",
+        "пикни́к"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Nếu mai trời mưa, chúng tôi sẽ ở nhà.",
+      "answers": [
+        "Е́сли за́втра бу́дет дождь, мы оста́немся до́ма.",
+        "Е́сли за́втра пойдёт дождь, мы оста́немся до́ма.",
+        "Мы оста́немся до́ма, е́сли за́втра бу́дет дождь.",
+        "Мы оста́немся до́ма, е́сли за́втра пойдёт дождь."
+      ],
+      "traps": [
+        {
+          "answer": "Е́сли за́втра идёт дождь, мы оста́немся до́ма.",
+          "explain": "Việc ngày mai → tương lai: бу́дет дождь / пойдёт дождь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Mặc ấm vào, vì ngoài trời lạnh.",
+      "answers": [
+        "Оде́нься потепле́е, потому́ что на у́лице хо́лодно.",
+        "Оде́нься тепло́, потому́ что на у́лице хо́лодно.",
+        "Оде́нься потепле́е, на у́лице хо́лодно.",
+        "Оде́нься тепло́, на у́лице хо́лодно."
+      ],
+      "traps": [
+        {
+          "answer": "Оде́нься потепле́е, поэ́тому на у́лице хо́лодно.",
+          "explain": "Lạnh là nguyên nhân → потому́ что, không phải поэ́тому."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-19.g.esli-kogda",
+      "difficulty": 2,
+      "explain": "Vế chính cũng phải ở tương lai: погуля́ем (hoặc бу́дем гуля́ть).",
+      "sentence": "Е́сли за́втра бу́дет со́лнце, мы гуля́ли в па́рке.",
+      "errorIndex": 6,
+      "corrections": ["погуля́ем", "бу́дем гуля́ть", "пойдём гуля́ть"],
+      "translation": "Nếu mai có nắng, chúng mình sẽ đi dạo trong công viên.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-19.g.potomu-poetomu",
+      "difficulty": 2,
+      "explain": "Vế sau là kết quả → поэ́тому. потому́ что mở đầu nguyên nhân.",
+      "sentence": "Шёл дождь, потому́ что мы оста́лись до́ма.",
+      "errorIndex": 3,
+      "corrections": ["поэ́тому"],
+      "translation": "Trời mưa, vì vậy chúng tôi ở nhà.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Когда́ мы прие́дем на да́чу, мы пойдём в лес.",
+      "alternatives": ["Мы пойдём в лес, когда́ мы прие́дем на да́чу."],
+      "translation": "Khi đến nhà nghỉ ngoại ô, chúng ta sẽ vào rừng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-19.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ка́тя пригласи́ла Лан и Ма́шу на да́чу. В суббо́ту бу́дет со́лнце, плюс восемна́дцать. Е́сли бу́дет тепло́, они́ пойду́т купа́ться. В воскресе́нье ве́чером обеща́ют грозу́, поэ́тому они́ уе́дут днём.",
+      "translation": "Katya mời Lan và Masha về nhà nghỉ ngoại ô. Thứ bảy trời nắng, mười tám độ. Nếu trời ấm, các bạn sẽ đi tắm. Tối chủ nhật dự báo có giông, vì vậy các bạn sẽ về lúc trưa.",
+      "statements": [
+        {
+          "text": "Thứ bảy trời sẽ nắng.",
+          "answer": "true",
+          "explain": "В суббо́ту бу́дет со́лнце."
+        },
+        {
+          "text": "Các bạn sẽ về vào tối chủ nhật.",
+          "answer": "false",
+          "explain": "Они́ уе́дут днём, vì tối có giông."
+        },
+        {
+          "text": "Nếu trời ấm, các bạn sẽ đi tắm.",
+          "answer": "true",
+          "explain": "Е́сли бу́дет тепло́, они́ пойду́т купа́ться."
+        },
+        {
+          "text": "Masha sẽ mang đồ ăn.",
+          "answer": "ni",
+          "explain": "Bài không nói ai mang đồ ăn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: dự báo thời tiết cuối tuần",
+    "intro": "Bản tin dự báo thời tiết cuối tuần ở Moskva trên radio.",
+    "audio": [
+      {
+        "ru": "Прогно́з пого́ды на выходны́е. В суббо́ту у́тром в Москве́ тума́н, днём о́блачно, плюс пятна́дцать. В воскресе́нье бу́дет тепле́е — плюс два́дцать, но по́сле обе́да пойдёт дождь, а ве́чером бу́дет гроза́. Е́сли вы пое́дете на приро́ду, возьми́те зонт и оде́ньтесь потепле́е, потому́ что ве́чером прохла́дно.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Dự báo thời tiết cuối tuần. Sáng thứ bảy ở Moskva có sương mù, ban ngày nhiều mây, mười lăm độ. Chủ nhật sẽ ấm hơn — hai mươi độ, nhưng sau bữa trưa trời sẽ mưa, còn buổi tối sẽ có giông. Nếu bạn đi chơi ngoài trời, hãy mang ô và mặc ấm hơn, vì buổi tối trời se lạnh.",
+    "exercises": [
+      {
+        "id": "a2-19.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Прогно́з пого́ды на выходны́е. В суббо́ту у́тром в Москве́ тума́н, днём о́блачно, плюс пятна́дцать. В воскресе́нье бу́дет тепле́е — плюс два́дцать, но по́сле обе́да пойдёт дождь, а ве́чером бу́дет гроза́. Е́сли вы пое́дете на приро́ду, возьми́те зонт и оде́ньтесь потепле́е, потому́ что ве́чером прохла́дно.",
+          "voice": "xenia"
+        },
+        "prompt": "Thứ bảy ban ngày nhiệt độ bao nhiêu?",
+        "options": [
+          {
+            "text": "Mười lăm độ",
+            "correct": true,
+            "explain": "днём о́блачно, плюс пятна́дцать."
+          },
+          {
+            "text": "Hai mươi độ",
+            "correct": false,
+            "explain": "Hai mươi độ là chủ nhật."
+          },
+          {
+            "text": "Mười tám độ",
+            "correct": false,
+            "explain": "Bài không nói mười tám."
+          },
+          {
+            "text": "Bài không nói",
+            "correct": false,
+            "explain": "Bài có nói: плюс пятна́дцать."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Прогно́з пого́ды на выходны́е. В суббо́ту у́тром в Москве́ тума́н, днём о́блачно, плюс пятна́дцать. В воскресе́нье бу́дет тепле́е — плюс два́дцать, но по́сле обе́да пойдёт дождь, а ве́чером бу́дет гроза́. Е́сли вы пое́дете на приро́ду, возьми́те зонт и оде́ньтесь потепле́е, потому́ что ве́чером прохла́дно.",
+          "voice": "xenia"
+        },
+        "prompt": "Chủ nhật khi nào trời bắt đầu mưa?",
+        "options": [
+          {
+            "text": "Sau bữa trưa",
+            "correct": true,
+            "explain": "по́сле обе́да пойдёт дождь."
+          },
+          {
+            "text": "Buổi sáng",
+            "correct": false,
+            "explain": "Sương mù là sáng thứ bảy."
+          },
+          {
+            "text": "Cả ngày",
+            "correct": false,
+            "explain": "Bài nói по́сле обе́да."
+          },
+          {
+            "text": "Không mưa",
+            "correct": false,
+            "explain": "Bài nói пойдёт дождь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Прогно́з пого́ды на выходны́е. В суббо́ту у́тром в Москве́ тума́н, днём о́блачно, плюс пятна́дцать. В воскресе́нье бу́дет тепле́е — плюс два́дцать, но по́сле обе́да пойдёт дождь, а ве́чером бу́дет гроза́. Е́сли вы пое́дете на приро́ду, возьми́те зонт и оде́ньтесь потепле́е, потому́ что ве́чером прохла́дно.",
+          "voice": "xenia"
+        },
+        "prompt": "Bản tin khuyên gì nếu đi chơi ngoài trời?",
+        "options": [
+          {
+            "text": "Mang ô và mặc ấm hơn",
+            "correct": true,
+            "explain": "возьми́те зонт и оде́ньтесь потепле́е."
+          },
+          {
+            "text": "Ở nhà",
+            "correct": false,
+            "explain": "Bản tin không khuyên ở nhà."
+          },
+          {
+            "text": "Mang ủng",
+            "correct": false,
+            "explain": "Bài không nhắc ủng."
+          },
+          {
+            "text": "Đi tắm sông",
+            "correct": false,
+            "explain": "Bài không nói về tắm sông."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kế hoạch tuỳ thời tiết",
+    "intro": "Nghe mẫu rồi đọc theo. Nâng giọng ở cuối vế е́сли / когда́ (ИК-3), hạ giọng ở cuối câu.",
+    "lines": [
+      {
+        "ru": "Е́сли бу́дет хоро́шая пого́да, мы пое́дем на да́чу.",
+        "vi": "Nếu thời tiết đẹp, chúng ta sẽ về nhà nghỉ ngoại ô."
+      },
+      {
+        "ru": "А е́сли пойдёт дождь?",
+        "vi": "Thế nếu trời mưa thì sao?"
+      },
+      {
+        "ru": "Тогда́ оста́немся до́ма.",
+        "vi": "Thì ở nhà."
+      },
+      {
+        "ru": "Когда́ прие́дем, пойдём в лес собира́ть грибы́.",
+        "vi": "Khi đến nơi, chúng ta sẽ vào rừng hái nấm."
+      },
+      {
+        "ru": "Возьми́ сапоги́, потому́ что вчера́ шёл дождь.",
+        "vi": "Mang ủng đi, vì hôm qua trời mưa."
+      }
+    ],
+    "tasks": [
+      "Kể kế hoạch cuối tuần của bạn theo hai trường hợp: Е́сли бу́дет хоро́шая пого́да, … А е́сли пойдёт дождь, …",
+      "Đóng vai: bạn rủ một người bạn đi dã ngoại; người kia hỏi về thời tiết, bạn trả lời và khuyên nên mang gì (dùng потому́ что).",
+      "Nói 3 câu: bạn sẽ làm gì khi xong kỳ thi, khi đến Nga, khi về Việt Nam (Когда́ я…, я…)."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tin nhắn rủ bạn đi chơi",
+    "exercises": [
+      {
+        "id": "a2-19.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết tin nhắn 6–8 câu rủ một người bạn đi chơi cuối tuần: đi đâu, thời tiết dự báo thế nào, làm gì nếu trời đẹp, làm gì nếu trời mưa, nên mang gì và vì sao.",
+        "sample": "Приве́т, Ма́ша! Пое́дем в воскресе́нье на пикни́к? По прогно́зу бу́дет со́лнце, плюс два́дцать. Е́сли бу́дет тепло́, мы бу́дем купа́ться в реке́. А е́сли пойдёт дождь, пойдём в кафе́ и́ли в музе́й. Возьми́ сви́тер, потому́ что ве́чером прохла́дно. Когда́ ты прочита́ешь сообще́ние, позвони́ мне. Наде́юсь, что ты пое́дешь с на́ми!",
+        "sampleTranslation": "Chào Masha! Chủ nhật đi dã ngoại nhé? Theo dự báo trời nắng, hai mươi độ. Nếu trời ấm, mình sẽ tắm sông. Còn nếu trời mưa, mình sẽ đi quán cà phê hoặc bảo tàng. Mang áo len nhé, vì buổi tối se lạnh. Khi đọc tin nhắn này thì gọi cho mình. Hy vọng bạn sẽ đi cùng chúng mình!",
+        "criteria": [
+          "Có ít nhất 2 câu với е́сли và 1 câu với когда́, cả hai vế đều ở tương lai.",
+          "Có ít nhất 1 câu với потому́ что hoặc поэ́тому, không dùng cả hai trong một câu.",
+          "Dùng ít nhất 3 từ về thời tiết (со́лнце, дождь, тепло́, прохла́дно, гроза́…).",
+          "Có lời khuyên ở mệnh lệnh thức (возьми́, оде́нься…).",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Khi nào đến thì gọi cho mình nhé.",
+        "answers": [
+          "Когда́ прие́дешь, позвони́ мне.",
+          "Позвони́ мне, когда́ прие́дешь.",
+          "Когда́ ты прие́дешь, позвони́ мне."
+        ],
+        "traps": [
+          {
+            "answer": "Когда́ приезжа́ешь, позвони́ мне.",
+            "explain": "Việc sẽ xảy ra một lần → tương lai СВ прие́дешь."
+          },
+          {
+            "answer": "Когда́ прие́хала, позвони́ мне.",
+            "explain": "Chưa đến → tương lai прие́дешь, không phải quá khứ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: cuối tuần ở nhà nghỉ ngoại ô và đi hái nấm",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Từ mùa xuân đến mùa thu, nhiều gia đình ở các thành phố Nga dành cuối tuần ở да́ча — ngôi nhà nhỏ có vườn ở ngoại ô. Người ta trồng rau, hái quả mọng, nướng thịt, tắm sông và nghỉ ngơi giữa thiên nhiên. Vì vậy câu hỏi «Кака́я бу́дет пого́да в выходны́е?» rất quan trọng."
+      },
+      {
+        "kind": "p",
+        "text": "Mùa thu, đi rừng hái nấm (собира́ть грибы́) là thú vui quen thuộc. Người đi hái nấm mang giỏ, ủng và áo ấm, đi từ sáng sớm. Quy tắc đầu tiên mà ai cũng dặn: không chắc là nấm ăn được thì không hái."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, nấm rừng lạ cũng có thể gây ngộ độc nặng. Nếu được bạn Nga rủ đi hái nấm, hãy đi cùng người có kinh nghiệm và chỉ ăn nấm mà họ chắc chắn nhận ra."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Điểm", "Mẫu", "Ví dụ"],
+      "rows": [
+        ["е́сли + tương lai", "cả hai vế ở tương lai", "Е́сли бу́дет дождь, мы оста́немся до́ма."],
+        ["когда́ + СВ", "xong rồi mới…", "Когда́ я сдам экза́мен, я пое́ду домо́й."],
+        ["когда́ + НСВ", "cùng lúc", "Когда́ я бу́ду отдыха́ть, я бу́ду чита́ть."],
+        ["phủ định", "не бу́дет + cách 2", "е́сли не бу́дет дождя́"],
+        [
+          "nguyên nhân / kết quả",
+          ", потому́ что … / , поэ́тому …",
+          "Обеща́ют дождь, поэ́тому я возьму́ зонт."
+        ],
+        [
+          "ngữ điệu",
+          "ИК-3 ↗ ở vế trước, ИК-1 ↘ ở cuối",
+          "Е́сли бу́дет хоро́шая ↗пого́да, | мы пое́дем на ↘да́чу."
+        ]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-19.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-19.g.esli-kogda",
+        "difficulty": 1,
+        "text": "Е́сли за́втра [[0]] со́лнце, мы пое́дем на пикни́к.",
+        "translation": "Nếu mai có nắng, chúng tôi sẽ đi dã ngoại.",
+        "gaps": [
+          {
+            "answers": ["бу́дет"],
+            "options": ["бу́дет", "есть", "бы́ло"],
+            "traps": [
+              {
+                "answer": "есть",
+                "explain": "Ngày mai → tương lai бу́дет."
+              },
+              {
+                "answer": "бы́ло",
+                "explain": "бы́ло là quá khứ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-19.g.esli-kogda",
+        "difficulty": 2,
+        "text": "Когда́ я [[0]] домо́й, я напишу́ тебе́.",
+        "translation": "Khi về đến nhà, mình sẽ nhắn cho bạn.",
+        "gaps": [
+          {
+            "answers": ["приду́"],
+            "options": ["приду́", "прихожу́", "пришла́"],
+            "traps": [
+              {
+                "answer": "прихожу́",
+                "explain": "Việc tương lai, xong rồi mới nhắn → приду́."
+              },
+              {
+                "answer": "пришла́",
+                "explain": "Chưa về → tương lai приду́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t03",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-19.g.esli-kogda",
+        "difficulty": 1,
+        "text": "Е́сли пойдёт дождь, мы [[0]] до́ма.",
+        "translation": "Nếu trời mưa, chúng tôi sẽ ở nhà.",
+        "gaps": [
+          {
+            "answers": ["оста́немся"],
+            "options": ["оста́немся", "остаёмся", "оста́лись"],
+            "traps": [
+              {
+                "answer": "остаёмся",
+                "explain": "Vế chính cũng ở tương lai: оста́немся."
+              },
+              {
+                "answer": "оста́лись",
+                "explain": "оста́лись là quá khứ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-19.g.potomu-poetomu",
+        "difficulty": 1,
+        "text": "Я не пое́хала на да́чу, [[0]] была́ гроза́.",
+        "translation": "Tôi không về nhà nghỉ ngoại ô vì có giông.",
+        "gaps": [
+          {
+            "answers": ["потому́ что"],
+            "options": ["потому́ что", "поэ́тому", "е́сли"],
+            "traps": [
+              {
+                "answer": "поэ́тому",
+                "explain": "Sau chỗ trống là nguyên nhân → потому́ что."
+              },
+              {
+                "answer": "е́сли",
+                "explain": "Đây là nguyên nhân, không phải điều kiện."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-19.g.potomu-poetomu",
+        "difficulty": 1,
+        "text": "На у́лице ско́льзко, [[0]] иди́ ме́дленно.",
+        "translation": "Ngoài đường trơn, cho nên đi chậm thôi.",
+        "gaps": [
+          {
+            "answers": ["поэ́тому"],
+            "options": ["поэ́тому", "потому́ что", "когда́"],
+            "traps": [
+              {
+                "answer": "потому́ что",
+                "explain": "Sau chỗ trống là kết quả (đi chậm) → поэ́тому."
+              },
+              {
+                "answer": "когда́",
+                "explain": "Quan hệ nguyên nhân – kết quả → поэ́тому."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-19.g.esli-kogda",
+        "difficulty": 2,
+        "prompt": "Chọn câu đúng: «Nếu không mưa, chúng ta sẽ đi dạo.»",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Е́сли не бу́дет дождя́, мы пойдём гуля́ть.",
+            "correct": true,
+            "explain": "не бу́дет + cách 2 (дождя́); vế chính tương lai."
+          },
+          {
+            "text": "Е́сли не бу́дет дождь, мы пойдём гуля́ть.",
+            "correct": false,
+            "explain": "Sau не бу́дет dùng cách 2: дождя́."
+          },
+          {
+            "text": "Е́сли нет дождя́, мы пойдём гуля́ть.",
+            "correct": false,
+            "explain": "Nói về tương lai → не бу́дет дождя́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t07",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "прохла́дно, о́блачно, послеза́втра, наде́яться, собрала́, гроза́.",
+        "words": ["прохла́дно", "о́блачно", "послеза́втра", "наде́яться", "собрала́", "гроза́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Mang ô đi, vì người ta dự báo mưa.",
+        "answers": [
+          "Возьми́ зонт, потому́ что обеща́ют дождь.",
+          "Возьми́ зо́нтик, потому́ что обеща́ют дождь."
+        ],
+        "traps": [
+          {
+            "answer": "Возьми́ зонт, поэ́тому обеща́ют дождь.",
+            "explain": "Mưa là nguyên nhân → потому́ что."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "a2-19.g.esli-kogda",
+        "difficulty": 2,
+        "explain": "Việc tương lai, xong rồi mới về → СВ tương lai: сдам.",
+        "sentence": "Когда́ я сдаю́ экза́мен, я пое́ду домо́й.",
+        "errorIndex": 2,
+        "corrections": ["сдам"],
+        "translation": "Khi thi xong, tôi sẽ về nhà.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-19.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "тума́н",
+            "right": "sương mù"
+          },
+          {
+            "left": "гроза́",
+            "right": "giông"
+          },
+          {
+            "left": "я́года",
+            "right": "quả mọng"
+          },
+          {
+            "left": "приро́да",
+            "right": "thiên nhiên"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

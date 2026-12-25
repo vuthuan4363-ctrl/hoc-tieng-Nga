@@ -93,6 +93,9 @@
         "voyage",
         "moving",
         "guests",
+        "compare",
+        "forecast",
+        "message",
         "metro",
         "game-match",
         "game-listen",
@@ -698,6 +701,9 @@
               "$ref": "#/$defs/__schema1"
             },
             "plural": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "comp": {
               "$ref": "#/$defs/__schema1"
             }
           },

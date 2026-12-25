@@ -312,3 +312,14 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Văn bản TTS phải thuần Kirin.** Chú thích kiểu «(nữ)», «(nam nói)» đặt trong câu tiếng Nga sẽ bị giọng máy đọc
       thành âm lạ. `ttsIssues` nay báo lỗi khi có chữ Latin hay chữ Việt ngoài phần phiên âm `[ … ]`; chú thích như vậy
       đặt ở bản dịch hoặc ở trường `form` của ô điền.
+47. **Dạng so sánh hơn trong dữ liệu từ, và câu phức ở A2** (PR 3a-6a, 2026-12-25).
+    - **Trường `forms.comp` cho tính từ** (лу́чше, быстре́е). 24 tính từ đã học ở A1/A2 được bổ sung dạng này để thẻ tra
+      từ hiện «So sánh hơn» và bài A2-18 dùng được ngay. `build_lemmas` kiểm từng dạng bằng pymorphy3; riêng вы́ше, ни́же
+      được chấp nhận khi pymorphy3 nhận ra dạng COMP cùng gốc, vì OpenCorpora xếp chúng vào trạng từ высоко́, ни́зко.
+    - **до́лжен / должна́ / должны́ có từ gốc riêng.** OpenCorpora gộp các dạng ngắn này vào до́лжный (= thích đáng);
+      `build_lemmas` đổi từ gốc của dạng ngắn thành до́лжен để thẻ tra từ và kiểm tra từ vựng đúng nghĩa «phải».
+    - **Lời nói gián tiếp: dạy «giữ thì, chỉ đổi ngôi».** Đây là điểm người Việt làm được dễ (tiếng Việt cũng không lùi
+      thì), nhưng người đã học tiếng Anh hay lùi thì; bài nhấn mạnh điều này. Lời nhờ, dặn dạy bằng попроси́ть + nguyên
+      mẫu; что́бы + quá khứ để sang B1 cùng thức giả định.
+    - **Ngữ điệu với ли:** bài chỉ nói điều chắc chắn: câu hỏi trực tiếp dùng ИК-3 ở từ được hỏi; khi chuyển sang ли, từ
+      đó lên đầu vế và là trọng tâm, ли không có trọng âm. Không đưa mô tả đường nét chi tiết cho câu gián tiếp.
