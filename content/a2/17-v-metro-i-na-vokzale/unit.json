@@ -1,0 +1,2343 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-17",
+  "level": "a2",
+  "order": 17,
+  "titleRu": "В метро́ и на вокза́ле",
+  "titleVi": "Tàu điện ngầm và nhà ga · tiền tố в-, вы-, за-, до-, пере-",
+  "minutes": 55,
+  "art": "metro",
+  "topics": ["giao thông", "thành phố", "hỏi đường"],
+  "goals": [
+    "Đi tàu điện ngầm: vào ga, đổi tuyến, xuống đúng ga, hỏi «Вы выхо́дите на сле́дующей?».",
+    "Dùng в- (vào) và вы- (ra) với giới từ đúng: войти́ в…, вы́йти из…",
+    "Nói từ đâu: из, с + cách 2 (из метро́, с вокза́ла, со ста́нции).",
+    "Hỏi và chỉ đường với зайти́, дойти́, дое́хать до…, перейти́, пересе́сть.",
+    "Đọc đúng ъ sau tiền tố (подъе́зд, отъе́зд) và trọng âm вы́йти — выходи́ть."
+  ],
+  "vocab": [
+    {
+      "id": "vojti",
+      "ru": "войти́",
+      "ipa": "vɐjˈtʲi",
+      "vi": ["đi vào, bước vào (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vkhodit",
+      "forms": {
+        "pres1sg": "войду́",
+        "pres2sg": "войдёшь",
+        "pres3pl": "войду́т",
+        "pastM": "вошёл",
+        "pastF": "вошла́",
+        "pastPl": "вошли́"
+      },
+      "note": "в- + идти́ → войти́ (thêm о cho dễ đọc). Đi với в + cách 4: войти́ в ваго́н, в метро́.",
+      "examples": [
+        {
+          "ru": "По́езд пришёл, и мы вошли́ в ваго́н.",
+          "vi": "Tàu đến, và chúng tôi bước vào toa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vkhodit",
+      "ru": "входи́ть",
+      "ipa": "fxɐˈdʲitʲ",
+      "vi": ["đi vào (nhiều lần, nói chung)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vojti",
+      "forms": {
+        "pres1sg": "вхожу́",
+        "pres2sg": "вхо́дишь",
+        "pres3pl": "вхо́дят",
+        "pastM": "входи́л",
+        "pastF": "входи́ла",
+        "pastPl": "входи́ли"
+      },
+      "note": "Cùng gốc với вход (lối vào).",
+      "viNote": "в trước х vô thanh hoá thành [f]: [fxɐˈdʲitʲ].",
+      "examples": [
+        {
+          "ru": "Лю́ди вхо́дят в ваго́н че́рез все две́ри.",
+          "vi": "Mọi người bước vào toa qua tất cả các cửa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyjti",
+      "ru": "вы́йти",
+      "ipa": "ˈvɨjtʲɪ",
+      "vi": ["đi ra, bước ra; xuống (tàu, xe)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vykhodit",
+      "forms": {
+        "pres1sg": "вы́йду",
+        "pres2sg": "вы́йдешь",
+        "pres3pl": "вы́йдут",
+        "pastM": "вы́шел",
+        "pastF": "вы́шла",
+        "pastPl": "вы́шли"
+      },
+      "note": "Ở СВ, tiền tố вы́- luôn mang trọng âm: вы́йду, вы́шла. Đi với из + cách 2: вы́йти из метро́.",
+      "examples": [
+        {
+          "ru": "На сле́дующей ста́нции мы вы́йдем из ваго́на.",
+          "vi": "Đến ga sau chúng tôi sẽ xuống tàu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vykhodit",
+      "ru": "выходи́ть",
+      "ipa": "vɨxɐˈdʲitʲ",
+      "vi": ["đi ra; xuống (tàu, xe) (nhiều lần, nói chung)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vyjti",
+      "forms": {
+        "pres1sg": "выхожу́",
+        "pres2sg": "выхо́дишь",
+        "pres3pl": "выхо́дят",
+        "pastM": "выходи́л",
+        "pastF": "выходи́ла",
+        "pastPl": "выходи́ли"
+      },
+      "note": "Ở НСВ, вы- không nhấn: выхожу́, выхо́дишь. Cùng gốc với вы́ход (lối ra).",
+      "examples": [
+        {
+          "ru": "Вы выхо́дите на сле́дующей?",
+          "vi": "Bạn có xuống ở ga sau không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zajti",
+      "ru": "зайти́",
+      "ipa": "zɐjˈtʲi",
+      "vi": ["ghé qua, tạt vào (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "zakhodit",
+      "forms": {
+        "pres1sg": "зайду́",
+        "pres2sg": "зайдёшь",
+        "pres3pl": "зайду́т",
+        "pastM": "зашёл",
+        "pastF": "зашла́",
+        "pastPl": "зашли́"
+      },
+      "note": "за- = ghé vào một chỗ trên đường rồi đi tiếp. Зайди́ ко мне! = Ghé chỗ mình nhé!",
+      "examples": [
+        {
+          "ru": "По доро́ге домо́й я зашла́ в апте́ку.",
+          "vi": "Trên đường về nhà tôi ghé vào hiệu thuốc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zakhodit",
+      "ru": "заходи́ть",
+      "ipa": "zəxɐˈdʲitʲ",
+      "vi": ["ghé qua (nhiều lần)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "zajti",
+      "forms": {
+        "pres1sg": "захожу́",
+        "pres2sg": "захо́дишь",
+        "pres3pl": "захо́дят",
+        "pastM": "заходи́л",
+        "pastF": "заходи́ла",
+        "pastPl": "заходи́ли"
+      },
+      "note": "Заходи́те! = Mời vào! (khi mời khách đang đứng ở cửa).",
+      "examples": [
+        {
+          "ru": "Ба́бушка ча́сто захо́дит к сосе́дке.",
+          "vi": "Bà hay ghé sang nhà bà hàng xóm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dojti",
+      "ru": "дойти́",
+      "ipa": "dɐjˈtʲi",
+      "vi": ["đi (bộ) đến tận, tới được"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "дойду́",
+        "pres2sg": "дойдёшь",
+        "pres3pl": "дойду́т",
+        "pastM": "дошёл",
+        "pastF": "дошла́",
+        "pastPl": "дошли́"
+      },
+      "note": "до- đi với giới từ до + cách 2: дойти́ до вокза́ла. Chưa học cặp НСВ.",
+      "examples": [
+        {
+          "ru": "Как дойти́ до ста́нции метро́?",
+          "vi": "Đi bộ đến ga tàu điện ngầm thế nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doekhat",
+      "ru": "дое́хать",
+      "ipa": "dɐˈjexətʲ",
+      "vi": ["đi (bằng xe) đến tận, tới được"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "дое́ду",
+        "pres2sg": "дое́дешь",
+        "pres3pl": "дое́дут",
+        "pastM": "дое́хал",
+        "pastF": "дое́хала",
+        "pastPl": "дое́хали"
+      },
+      "note": "Câu hỏi đường quen thuộc: Как дое́хать до…? (bằng xe), Как дойти́ до…? (đi bộ).",
+      "viNote": "е sau nguyên âm của tiền tố đọc [je]: [dɐˈjexətʲ].",
+      "examples": [
+        {
+          "ru": "Скажи́те, пожа́луйста, как дое́хать до вокза́ла?",
+          "vi": "Xin hỏi, đi đến nhà ga bằng cách nào ạ?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perejti",
+      "ru": "перейти́",
+      "ipa": "pʲɪrʲɪjˈtʲi",
+      "vi": ["đi qua, sang (đường, bên kia)", "chuyển sang (tuyến khác)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "perekhodit",
+      "forms": {
+        "pres1sg": "перейду́",
+        "pres2sg": "перейдёшь",
+        "pres3pl": "перейду́т",
+        "pastM": "перешёл",
+        "pastF": "перешла́",
+        "pastPl": "перешли́"
+      },
+      "note": "перейти́ у́лицу (cách 4) hoặc перейти́ че́рез у́лицу. Cùng gốc với перехо́д (lối sang đường, A2-13).",
+      "examples": [
+        {
+          "ru": "Здесь мо́жно перейти́ у́лицу.",
+          "vi": "Ở đây có thể sang đường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perekhodit",
+      "ru": "переходи́ть",
+      "ipa": "pʲɪrʲɪxɐˈdʲitʲ",
+      "vi": ["đi qua, sang (nhiều lần, nói chung)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "perejti",
+      "forms": {
+        "pres1sg": "перехожу́",
+        "pres2sg": "перехо́дишь",
+        "pres3pl": "перехо́дят",
+        "pastM": "переходи́л",
+        "pastF": "переходи́ла",
+        "pastPl": "переходи́ли"
+      },
+      "examples": [
+        {
+          "ru": "Де́ти всегда́ перехо́дят у́лицу здесь.",
+          "vi": "Trẻ con lúc nào cũng sang đường ở đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peresest",
+      "ru": "пересе́сть",
+      "ipa": "pʲɪrʲɪˈsʲesʲtʲ",
+      "vi": ["chuyển sang (tàu, xe khác), đổi tàu"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "переся́ду",
+        "pres2sg": "переся́дешь",
+        "pres3pl": "переся́дут",
+        "pastM": "пересе́л",
+        "pastF": "пересе́ла",
+        "pastPl": "пересе́ли"
+      },
+      "note": "пере- + сесть. Chia như сесть: переся́ду, переся́дешь. Đi với на + cách 4: пересе́сть на авто́бус.",
+      "examples": [
+        {
+          "ru": "На э́той ста́нции мы переся́дем на другу́ю ли́нию.",
+          "vi": "Ở ga này chúng ta sẽ đổi sang tuyến khác."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peresadka",
+      "ru": "переса́дка",
+      "ipa": "pʲɪrʲɪˈsatkə",
+      "vi": ["việc đổi tàu, đổi xe; chỗ chuyển tuyến"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "переса́дки",
+        "nomPl": "переса́дки"
+      },
+      "note": "е́хать с переса́дкой = đi có đổi tàu; без переса́дки = đi thẳng.",
+      "viNote": "д trước к vô thanh hoá thành [t]: [pʲɪrʲɪˈsatkə].",
+      "examples": [
+        {
+          "ru": "Где здесь переса́дка на кра́сную ли́нию?",
+          "vi": "Chỗ đổi sang tuyến đỏ ở đâu ạ?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["переса́дка", "переса́дки", "переса́дке", "переса́дку", "переса́дкой", "переса́дке"],
+        "pl": ["переса́дки", "переса́док", "переса́дкам", "переса́дки", "переса́дками", "переса́дках"]
+      }
+    },
+    {
+      "id": "liniya",
+      "ru": "ли́ния",
+      "ipa": "ˈlʲinʲɪjə",
+      "vi": ["tuyến (tàu điện ngầm)", "đường kẻ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ли́нии",
+        "nomPl": "ли́нии"
+      },
+      "note": "Như ста́нция: cách 2, 3, 6 số ít đều là ли́нии.",
+      "examples": [
+        {
+          "ru": "Нам ну́жно на кра́сную ли́нию.",
+          "vi": "Chúng ta cần sang tuyến đỏ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["ли́ния", "ли́нии", "ли́нии", "ли́нию", "ли́нией", "ли́нии"],
+        "pl": ["ли́нии", "ли́ний", "ли́ниям", "ли́нии", "ли́ниями", "ли́ниях"]
+      }
+    },
+    {
+      "id": "eskalator",
+      "ru": "эскала́тор",
+      "ipa": "ɪskɐˈlatər",
+      "vi": ["thang cuốn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "эскала́тора",
+        "nomPl": "эскала́торы"
+      },
+      "note": "е́хать на эскала́торе, стоя́ть на эскала́торе (на + cách 6).",
+      "examples": [
+        {
+          "ru": "На эскала́торе стоя́т спра́ва.",
+          "vi": "Trên thang cuốn người ta đứng bên phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["эскала́тор", "эскала́тора", "эскала́тору", "эскала́тор", "эскала́тором", "эскала́торе"],
+        "pl": [
+          "эскала́торы",
+          "эскала́торов",
+          "эскала́торам",
+          "эскала́торы",
+          "эскала́торами",
+          "эскала́торах"
+        ]
+      }
+    },
+    {
+      "id": "platforma",
+      "ru": "платфо́рма",
+      "ipa": "plɐtˈformə",
+      "vi": ["sân ga"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "платфо́рмы",
+        "nomPl": "платфо́рмы"
+      },
+      "note": "на платфо́рме (ở sân ga), на платфо́рму (ra sân ga).",
+      "examples": [
+        {
+          "ru": "По́езд стои́т у второ́й платфо́рмы.",
+          "vi": "Tàu đang đỗ ở sân ga số hai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["платфо́рма", "платфо́рмы", "платфо́рме", "платфо́рму", "платфо́рмой", "платфо́рме"],
+        "pl": ["платфо́рмы", "платфо́рм", "платфо́рмам", "платфо́рмы", "платфо́рмами", "платфо́рмах"]
+      }
+    },
+    {
+      "id": "obyavlenie",
+      "ru": "объявле́ние",
+      "ipa": "ɐbjɪˈvlʲenʲɪje",
+      "vi": ["thông báo"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "объявле́ния",
+        "nomPl": "объявле́ния"
+      },
+      "note": "Cách 6 số ít đuôi -ии: в объявле́нии.",
+      "viNote": "ъ sau tiền tố об- giữ âm [j]: [ɐbjɪˈvlʲenʲɪje].",
+      "examples": [
+        {
+          "ru": "Ты слы́шала объявле́ние?",
+          "vi": "Bạn có nghe thấy thông báo không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["объявле́ние", "объявле́ния", "объявле́нию", "объявле́ние", "объявле́нием", "объявле́нии"],
+        "pl": [
+          "объявле́ния",
+          "объявле́ний",
+          "объявле́ниям",
+          "объявле́ния",
+          "объявле́ниями",
+          "объявле́ниях"
+        ]
+      }
+    },
+    {
+      "id": "otezd",
+      "ru": "отъе́зд",
+      "ipa": "ɐtˈjest",
+      "vi": ["sự khởi hành, lúc đi (xa)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "отъе́зда"
+      },
+      "note": "Cùng gốc với е́хать; tiền tố от- = rời khỏi.",
+      "viNote": "ъ sau от- giữ âm [j]; з và д cuối từ đọc [st]: [ɐtˈjest].",
+      "examples": [
+        {
+          "ru": "До отъе́зда по́езда пять мину́т.",
+          "vi": "Còn năm phút nữa tàu chạy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["отъе́зд", "отъе́зда", "отъе́зду", "отъе́зд", "отъе́здом", "отъе́зде"]
+      }
+    },
+    {
+      "id": "proezdnoj",
+      "ru": "проездно́й",
+      "ipa": "prəjɪzʲˈnoj",
+      "vi": ["vé tháng, thẻ đi lại (tàu xe)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "проездно́го"
+      },
+      "note": "Biến cách như tính từ (ban đầu là проездно́й биле́т): У тебя́ есть проездно́й?",
+      "viNote": "Chữ д không đọc: [prəjɪzʲˈnoj].",
+      "examples": [
+        {
+          "ru": "У тебя́ есть проездно́й?",
+          "vi": "Bạn có vé tháng không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zakryvatsya",
+      "ru": "закрыва́ться",
+      "ipa": "zəkrɨˈvat͡sə",
+      "vi": ["đóng lại (cửa tự đóng)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "закрыва́юсь",
+        "pres2sg": "закрыва́ешься",
+        "pres3pl": "закрыва́ются",
+        "pastM": "закрыва́лся",
+        "pastF": "закрыва́лась",
+        "pastPl": "закрыва́лись"
+      },
+      "note": "Thông báo quen thuộc trong tàu điện ngầm trước khi tàu chạy.",
+      "examples": [
+        {
+          "ru": "Осторо́жно, две́ри закрыва́ются!",
+          "vi": "Cẩn thận, cửa đang đóng!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Đi tàu điện ngầm ra ga",
+    "situation": "Lan và Katya đi tàu điện ngầm ra nhà ga để đón tàu đi thăm bà của Katya.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn người Nga",
+        "voice": "baya"
+      },
+      {
+        "id": "passenger",
+        "name": "Же́нщина",
+        "role": "một hành khách",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "katya",
+        "ru": "Лан, я здесь, у вхо́да в метро́!",
+        "vi": "Lan ơi, mình ở đây, ở lối vào ga tàu điện ngầm!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Приве́т! Извини́, я зашла́ в апте́ку.",
+        "vi": "Chào bạn! Xin lỗi, mình vừa ghé hiệu thuốc."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Ничего́. У тебя́ есть проездно́й?",
+        "vi": "Không sao. Bạn có vé tháng không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, есть. А как нам дое́хать до вокза́ла?",
+        "vi": "Có. Thế chúng mình đi đến nhà ga thế nào?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "С переса́дкой. Снача́ла две ста́нции по си́ней ли́нии, а пото́м переся́дем на кра́сную.",
+        "vi": "Phải đổi tàu. Trước tiên đi hai ga theo tuyến xanh, rồi đổi sang tuyến đỏ."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Что сказа́ли в объявле́нии? Я не поняла́.",
+        "vi": "Thông báo vừa nói gì thế? Mình không hiểu."
+      },
+      {
+        "speaker": "katya",
+        "ru": "«Осторо́жно, две́ри закрыва́ются». Так говоря́т на ка́ждой ста́нции.",
+        "vi": "«Cẩn thận, cửa đang đóng». Ga nào người ta cũng nói vậy."
+      },
+      {
+        "speaker": "passenger",
+        "ru": "Извини́те, вы выхо́дите на сле́дующей?",
+        "vi": "Xin lỗi, các bạn có xuống ở ga sau không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, выхо́дим.",
+        "vi": "Có, chúng tôi xuống ạ."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Так, мы вы́шли. Тепе́рь нам на́до перейти́ на другу́ю ли́нию. Э́то ря́дом.",
+        "vi": "Rồi, chúng ta xuống rồi. Giờ phải chuyển sang tuyến khác. Ngay gần đây thôi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А ско́лько ещё е́хать до вокза́ла?",
+        "vi": "Thế còn đi bao lâu nữa mới đến ga?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Три ста́нции. Пото́м вы́йдем из метро́, и вокза́л бу́дет ря́дом.",
+        "vi": "Ba ga nữa. Rồi mình ra khỏi ga tàu điện, và nhà ga ở ngay gần đó."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А мы не опозда́ем? По́езд в два часа́.",
+        "vi": "Thế mình có bị muộn không? Tàu chạy lúc hai giờ."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Не опозда́ем. Мы ещё зайдём в кафе́ и ку́пим пирожки́ в доро́гу.",
+        "vi": "Không muộn đâu. Mình còn ghé quán cà phê mua bánh nướng mang đi đường nữa."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Отли́чно! Я так хочу́ есть.",
+        "vi": "Tuyệt! Mình đói quá."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "в- (vào) và вы- (ra): войти́, вы́йти; Куда́? в, на ↔ Отку́да? из, с",
+      "id": "a2-17.g.v-vy",
+      "summary": "в- = vào trong, вы- = ra ngoài. Cặp thể: войти́ — входи́ть, вы́йти — выходи́ть. Hướng vào dùng в + cách 4 (войти́ в ваго́н); hướng ra dùng из + cách 2 (вы́йти из ваго́на). Danh từ đi với на thì «từ đó» dùng с + cách 2: на ста́нцию → со ста́нции.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai cặp thể",
+          "head": ["Nghĩa", "НСВ (thói quen, nói chung)", "СВ (một lần, có kết quả)"],
+          "rows": [
+            ["vào", "входи́ть: вхожу́, вхо́дишь", "войти́: войду́, войдёшь; вошёл, вошла́"],
+            [
+              "ra, xuống (tàu, xe)",
+              "выходи́ть: выхожу́, выхо́дишь",
+              "вы́йти: вы́йду, вы́йдешь; вы́шел, вы́шла"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Trọng âm của вы-",
+          "text": "Ở СВ, вы́- luôn mang trọng âm: вы́йти, вы́йду, вы́шел, вы́шла. Ở НСВ thì không: выходи́ть, выхожу́, выхо́дишь. Quá khứ giống đực có thêm е: вы́шел (không phải «вышёл»)."
+        },
+        {
+          "kind": "table",
+          "caption": "Đi đâu ↔ từ đâu",
+          "head": ["Куда́? (cách 4, cách 3)", "Отку́да? (cách 2)"],
+          "rows": [
+            ["в метро́, в ваго́н, в магази́н", "из метро́, из ваго́на, из магази́на"],
+            ["на ста́нцию, на вокза́л, на у́лицу", "со ста́нции, с вокза́ла, с у́лицы"],
+            ["к дру́гу, к врачу́ (cách 3)", "от дру́га, от врача́"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Вы выхо́дите на сле́дующей?",
+          "text": "Trên tàu, xe đông người, muốn ra cửa thì hỏi lịch sự: «Вы выхо́дите на сле́дующей?» (Bạn có xuống ở ga sau không?). на сле́дующей = на сле́дующей ста́нции hoặc остано́вке (cách 6)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "По́езд пришёл, и мы вошли́ в ваго́н.",
+              "vi": "Tàu đến, và chúng tôi bước vào toa."
+            },
+            {
+              "ru": "Мы вы́йдем из метро́ у вокза́ла.",
+              "vi": "Chúng tôi sẽ ra khỏi ga tàu điện ở gần nhà ga."
+            },
+            {
+              "ru": "Ка́тя пришла́ с вокза́ла.",
+              "vi": "Katya từ nhà ga về."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «vào», «ra» là từ riêng; tiếng Nga gắn в-, вы- vào động từ, và giới từ phải khớp với tiền tố: войти́ в…, вы́йти из….",
+        "«Xuống tàu, xuống xe» = вы́йти (из ваго́на, из авто́буса); «lên tàu» = войти́ в ваго́н hoặc сесть в по́езд. Không dịch «xuống» thành вниз.",
+        "с trở thành со trước nhóm phụ âm khó đọc: со ста́нции. Tương tự в thành во: во вто́рник."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "за- (ghé qua), до- (đến tận), пере- (đi qua, chuyển sang)",
+      "id": "a2-17.g.za-do-pere",
+      "summary": "Ba tiền tố này học ở mức từ vựng. за- = ghé vào một chỗ trên đường (зайти́ в апте́ку, к подру́ге). до- = đi đến tận, tới được một điểm (дойти́ до ста́нции; Как дое́хать до вокза́ла?). пере- = đi qua, sang chỗ khác (перейти́ у́лицу, пересе́сть на другу́ю ли́нию).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Tiền tố, giới từ và ví dụ",
+          "head": ["Tiền tố", "Động từ", "Đi với", "Ví dụ"],
+          "rows": [
+            ["за-", "зайти́, заходи́ть", "в, на + cách 4; к + cách 3", "Я зайду́ в магази́н."],
+            ["до-", "дойти́, дое́хать", "до + cách 2", "Как дойти́ до метро́?"],
+            [
+              "пере-",
+              "перейти́, переходи́ть",
+              "cách 4 hoặc че́рез + cách 4",
+              "Перейди́те у́лицу здесь."
+            ],
+            ["пере-", "пересе́сть", "на + cách 4", "Переся́дьте на кра́сную ли́нию."]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Chọn tiền tố theo đường đi",
+          "steps": [
+            "Trên đường đi, ghé vào một chỗ rồi đi tiếp → за-: зашла́ в апте́ку.",
+            "Tới được một điểm, thường có до + cách 2 → до-: дошли́ до ста́нции.",
+            "Đi qua đường, qua cầu, hoặc chuyển sang tàu xe khác → пере-: перешли́ у́лицу, пересе́ли на авто́бус."
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Hỏi đường",
+          "text": "«Скажи́те, пожа́луйста, как дое́хать до вокза́ла?» (bằng xe) — «Как дойти́ до ста́нции метро́?» (đi bộ). Người trả lời hay dùng mệnh lệnh: Дойди́те до угла́, перейди́те у́лицу, ся́дьте на авто́бус."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "По доро́ге домо́й я зашла́ в апте́ку.",
+              "vi": "Trên đường về nhà tôi ghé vào hiệu thuốc."
+            },
+            {
+              "ru": "Мы дошли́ до ста́нции за пять мину́т.",
+              "vi": "Chúng tôi đi bộ đến ga mất năm phút."
+            },
+            {
+              "ru": "На э́той ста́нции мы переся́дем на другу́ю ли́нию.",
+              "vi": "Ở ga này chúng ta sẽ đổi sang tuyến khác."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Ghé qua, tạt vào» = зайти́ (đi bộ). Зайди́ ко мне! = Ghé chỗ mình nhé! — gần với cách nói thân mật của người Việt.",
+        "«Sang đường» = перейти́ у́лицу: không cần giới từ, у́лица ở cách 4.",
+        "Tiền tố до- đi với giới từ до: дойти́ до…, дое́хать до…. Tiền tố và giới từ giống nhau nên dễ nhớ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ъ sau tiền tố (подъе́зд, отъе́зд) và trọng âm của вы́-",
+    "id": "a2-17.pr.hard-sign",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi tiền tố tận cùng bằng phụ âm (под-, от-, об-) đứng trước е, ё, ю, я, ta viết ъ. Phụ âm cuối của tiền tố giữ cứng, rồi mới đến âm [j]: подъе́зд [pɐdˈjest], отъе́зд [ɐtˈjest], объявле́ние [ɐbjɪˈvlʲenʲɪje]. Còn ь trong gốc từ làm phụ âm đứng trước mềm đi: семья́ [sʲɪˈmʲja]."
+      },
+      {
+        "kind": "table",
+        "caption": "ъ và ь",
+        "head": ["Từ", "Đọc", "Vì sao"],
+        "rows": [
+          ["подъе́зд", "[pɐdˈjest]", "под- + -е́зд: ъ, д cứng"],
+          ["отъе́зд", "[ɐtˈjest]", "от- + -е́зд: ъ, т cứng"],
+          ["объявле́ние", "[ɐbjɪˈvlʲenʲɪje]", "об- + явл-: ъ, б cứng"],
+          ["семья́", "[sʲɪˈmʲja]", "ь trong gốc từ: м mềm"],
+          ["прие́хать", "[prʲɪˈjexətʲ]", "tiền tố tận cùng bằng nguyên âm: không cần ъ"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "вы́йти — выходи́ть",
+        "text": "Tiền tố вы́- mang trọng âm ở mọi dạng của động từ СВ: вы́йти, вы́йду, вы́шла. Ở động từ НСВ thì không: выходи́ть, выхожу́, выхо́дишь. Đây là cách nhận ra thể của động từ khi nghe."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay đọc подъе́зд thành «pô-di-ezd» (chèn nguyên âm) hoặc «pô-dzezd» (làm mềm д). Hãy đọc [d] cứng rồi nối ngay [je]: «pad-yest». Hai chữ cuối з, д đọc [st]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Мой подъе́зд — второ́й.",
+        "vi": "Cửa cầu thang của nhà tôi là cửa thứ hai."
+      },
+      {
+        "ru": "До отъе́зда пять мину́т.",
+        "vi": "Còn năm phút nữa là khởi hành."
+      },
+      {
+        "ru": "Ты слы́шала объявле́ние?",
+        "vi": "Bạn có nghe thấy thông báo không?"
+      },
+      {
+        "ru": "Мы вы́йдем на сле́дующей.",
+        "vi": "Chúng tôi sẽ xuống ở ga sau."
+      }
+    ],
+    "exercises": ["a2-17.p17", "a2-17.p18", "a2-17.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-17.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "переса́дка",
+          "right": "việc đổi tàu"
+        },
+        {
+          "left": "ли́ния",
+          "right": "tuyến tàu điện ngầm"
+        },
+        {
+          "left": "эскала́тор",
+          "right": "thang cuốn"
+        },
+        {
+          "left": "платфо́рма",
+          "right": "sân ga"
+        },
+        {
+          "left": "объявле́ние",
+          "right": "thông báo"
+        },
+        {
+          "left": "проездно́й",
+          "right": "vé tháng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.za-do-pere",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "войти́",
+          "right": "đi vào"
+        },
+        {
+          "left": "вы́йти",
+          "right": "đi ra, xuống tàu"
+        },
+        {
+          "left": "зайти́",
+          "right": "ghé qua"
+        },
+        {
+          "left": "дойти́",
+          "right": "đi bộ đến tận"
+        },
+        {
+          "left": "перейти́",
+          "right": "đi qua, sang bên kia"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 1,
+      "text": "По́езд пришёл, и мы [[0]] в ваго́н.",
+      "translation": "Tàu đến, và chúng tôi bước vào toa.",
+      "gaps": [
+        {
+          "answers": ["вошли́"],
+          "options": ["вошли́", "вы́шли", "перешли́"],
+          "traps": [
+            {
+              "answer": "вы́шли",
+              "explain": "вы́шли là đi ra. в ваго́н là vào trong → вошли́."
+            },
+            {
+              "answer": "перешли́",
+              "explain": "перешли́ là đi qua, sang bên kia."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 1,
+      "text": "На сле́дующей ста́нции мы [[0]] из ваго́на.",
+      "translation": "Đến ga sau chúng tôi sẽ xuống tàu.",
+      "gaps": [
+        {
+          "answers": ["вы́йдем"],
+          "options": ["вы́йдем", "войдём", "дойдём"],
+          "traps": [
+            {
+              "answer": "войдём",
+              "explain": "войдём là đi vào. из ваго́на là từ trong ra → вы́йдем."
+            },
+            {
+              "answer": "дойдём",
+              "explain": "дойти́ đi với до + cách 2, nghĩa là đến tận."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p05",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 1,
+      "text": "Пото́м мы вы́йдем [[0]] метро́.",
+      "translation": "Sau đó chúng tôi sẽ ra khỏi ga tàu điện ngầm.",
+      "gaps": [
+        {
+          "answers": ["из"],
+          "options": ["из", "в", "с"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "в + cách 4 là hướng vào. вы́йти (ra) đi với из."
+            },
+            {
+              "answer": "с",
+              "explain": "метро́ đi với в (в метро́), nên «từ đó» là из метро́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p06",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 2,
+      "text": "Ка́тя пришла́ [[0]] вокза́ла.",
+      "translation": "Katya từ nhà ga về.",
+      "gaps": [
+        {
+          "answers": ["с"],
+          "options": ["с", "из", "от"],
+          "traps": [
+            {
+              "answer": "из",
+              "explain": "вокза́л đi với на (на вокза́л), nên «từ đó» là с: с вокза́ла."
+            },
+            {
+              "answer": "от",
+              "explain": "от dùng với người: от дру́га."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p07",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 2,
+      "text": "Мы е́дем [[0]] ста́нции «Университе́т».",
+      "translation": "Chúng tôi đi từ ga «Đại học».",
+      "gaps": [
+        {
+          "answers": ["со"],
+          "options": ["со", "с", "из"],
+          "traps": [
+            {
+              "answer": "с",
+              "explain": "Trước nhóm phụ âm с + т khó đọc, с thành со: со ста́нции."
+            },
+            {
+              "answer": "из",
+              "explain": "ста́нция đi với на (на ста́нцию), nên «từ đó» là со ста́нции."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p08",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng quá khứ của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 2,
+      "text": "Вчера́ Лан [[0]] из метро́ и [[1]] в магази́н.",
+      "translation": "Hôm qua Lan ra khỏi ga tàu điện và ghé vào cửa hàng.",
+      "gaps": [
+        {
+          "base": "вы́йти",
+          "form": "quá khứ, она́",
+          "answers": ["вы́шла"],
+          "traps": [
+            {
+              "answer": "вы́шли",
+              "explain": "вы́шли là số nhiều. Лан là một người → вы́шла."
+            },
+            {
+              "answer": "вы́шел",
+              "explain": "вы́шел là giống đực. Лан là nữ → вы́шла."
+            }
+          ]
+        },
+        {
+          "base": "зайти́",
+          "form": "quá khứ, она́",
+          "answers": ["зашла́"],
+          "traps": [
+            {
+              "answer": "зашёл",
+              "explain": "зашёл là giống đực. Лан → зашла́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p09",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.za-do-pere",
+      "difficulty": 1,
+      "text": "По доро́ге домо́й я [[0]] в апте́ку.",
+      "translation": "Trên đường về nhà tôi ghé vào hiệu thuốc.",
+      "gaps": [
+        {
+          "answers": ["зашла́"],
+          "options": ["зашла́", "дошла́", "перешла́"],
+          "traps": [
+            {
+              "answer": "дошла́",
+              "explain": "дойти́ đi với до + cách 2 (đến tận). Ghé vào một chỗ trên đường → зашла́."
+            },
+            {
+              "answer": "перешла́",
+              "explain": "перешла́ là đi qua, sang bên kia."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p10",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.za-do-pere",
+      "difficulty": 1,
+      "text": "Скажи́те, пожа́луйста, как [[0]] до вокза́ла?",
+      "translation": "Xin hỏi, đi đến nhà ga bằng cách nào ạ?",
+      "gaps": [
+        {
+          "answers": ["дое́хать"],
+          "options": ["дое́хать", "уе́хать", "пое́хать"],
+          "traps": [
+            {
+              "answer": "уе́хать",
+              "explain": "уе́хать là rời đi. Hỏi đường tới một điểm (до + cách 2) → дое́хать."
+            },
+            {
+              "answer": "пое́хать",
+              "explain": "пое́хать là lên đường. Hỏi cách tới được một điểm (до + cách 2) → дое́хать."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p11",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.za-do-pere",
+      "difficulty": 1,
+      "text": "Здесь мо́жно [[0]] у́лицу.",
+      "translation": "Ở đây có thể sang đường.",
+      "gaps": [
+        {
+          "answers": ["перейти́"],
+          "options": ["перейти́", "дойти́", "войти́"],
+          "traps": [
+            {
+              "answer": "дойти́",
+              "explain": "дойти́ cần до + cách 2. Sang bên kia đường → перейти́."
+            },
+            {
+              "answer": "войти́",
+              "explain": "войти́ là đi vào trong."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p12",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.za-do-pere",
+      "difficulty": 2,
+      "text": "На э́той ста́нции мы [[0]] на кра́сную ли́нию.",
+      "translation": "Ở ga này chúng ta sẽ đổi sang tuyến đỏ.",
+      "gaps": [
+        {
+          "answers": ["переся́дем"],
+          "options": ["переся́дем", "вы́йдем", "войдём"],
+          "traps": [
+            {
+              "answer": "вы́йдем",
+              "explain": "вы́йти на + cách 4 không dùng cho đổi tuyến. Chuyển sang tàu khác → переся́дем."
+            },
+            {
+              "answer": "войдём",
+              "explain": "войти́ в + cách 4 là vào trong; đổi tuyến → переся́дем."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p13",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 2,
+      "prompt": "Trên tàu đông, bạn muốn hỏi người đứng ở cửa: «Bạn có xuống ở ga sau không?»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Вы выхо́дите на сле́дующей?",
+          "correct": true,
+          "explain": "Câu hỏi lịch sự quen thuộc: выхо́дите (НСВ) + на сле́дующей."
+        },
+        {
+          "text": "Вы вхо́дите на сле́дующей?",
+          "correct": false,
+          "explain": "вхо́дите là đi vào; xuống tàu là выхо́дите."
+        },
+        {
+          "text": "Вы ухо́дите на сле́дующей?",
+          "correct": false,
+          "explain": "уходи́ть là rời khỏi một nơi (như nhà ai); xuống tàu là выходи́ть."
+        },
+        {
+          "text": "Вы выхо́дите в сле́дующую?",
+          "correct": false,
+          "explain": "Xuống ở ga nào: на + cách 6 → на сле́дующей."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p14",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.za-do-pere",
+      "difficulty": 2,
+      "prompt": "Chọn câu đúng: «Chúng tôi đi bộ đến ga mất năm phút.»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мы дошли́ до ста́нции за пять мину́т.",
+          "correct": true,
+          "explain": "до- + до + cách 2: дошли́ до ста́нции."
+        },
+        {
+          "text": "Мы дошли́ в ста́нцию за пять мину́т.",
+          "correct": false,
+          "explain": "дойти́ đi với до + cách 2, không đi với в."
+        },
+        {
+          "text": "Мы зашли́ до ста́нции за пять мину́т.",
+          "correct": false,
+          "explain": "зайти́ là ghé qua, đi với в, на hoặc к."
+        },
+        {
+          "text": "Мы дошли́ до ста́нцию за пять мину́т.",
+          "correct": false,
+          "explain": "Sau до danh từ ở cách 2: до ста́нции."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p15",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 2,
+      "source": "Мы вошли́ в метро́.",
+      "task": "Nói ý ngược lại: chúng tôi đã ra khỏi ga tàu điện.",
+      "answers": ["Мы вы́шли из метро́."],
+      "traps": [
+        {
+          "answer": "Мы вы́шли в метро́.",
+          "explain": "вы́йти đi với из + cách 2: из метро́."
+        },
+        {
+          "answer": "Мы ушли́ из метро́.",
+          "explain": "Ra khỏi một toà nhà, một phương tiện → вы́йти."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p16",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-17.g.za-do-pere",
+      "difficulty": 2,
+      "source": "Ка́ждый день я захожу́ в кафе́.",
+      "task": "Nói về một lần trong tương lai: thay ка́ждый день bằng за́втра.",
+      "answers": ["За́втра я зайду́ в кафе́.", "Я зайду́ в кафе́ за́втра."],
+      "traps": [
+        {
+          "answer": "За́втра я захожу́ в кафе́.",
+          "explain": "Một lần, kết quả → СВ: зайду́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Вы выхо́дите на сле́дующей?"
+      },
+      "prompt": "Trong «выхо́дите», âm tiết nào được nhấn?",
+      "options": [
+        {
+          "text": "-хо́-",
+          "correct": true,
+          "explain": "выхо́дите: động từ НСВ, вы- không nhấn."
+        },
+        {
+          "text": "вы-",
+          "correct": false,
+          "explain": "вы́- chỉ nhấn ở động từ СВ (вы́йти, вы́йдете). Ở đây là НСВ."
+        },
+        {
+          "text": "-ди-",
+          "correct": false,
+          "explain": "Âm tiết -ди- đọc nhẹ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "вы́йти, вы́шла: СВ nhấn вы́-; выхо́дишь: НСВ không nhấn вы-. пересе́сть, переса́дка; эскала́тор, платфо́рма.",
+      "words": [
+        "вы́йти",
+        "вы́шла",
+        "выхо́дишь",
+        "войти́",
+        "пересе́сть",
+        "переса́дка",
+        "эскала́тор",
+        "платфо́рма"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Từ nào có ъ sau tiền tố?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "отъе́зд",
+          "correct": true,
+          "explain": "от- + -е́зд: tiền tố tận cùng bằng phụ âm, trước е viết ъ."
+        },
+        {
+          "text": "семья́",
+          "correct": false,
+          "explain": "семья́ có ь trong gốc từ, không có tiền tố."
+        },
+        {
+          "text": "прие́хать",
+          "correct": false,
+          "explain": "при- tận cùng bằng nguyên âm, không cần ъ."
+        },
+        {
+          "text": "вы́йти",
+          "correct": false,
+          "explain": "вы́йти không có ъ: вы- + -йти."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Xin hỏi, đi bộ đến ga tàu điện ngầm thế nào ạ?",
+      "answers": [
+        "Скажи́те, пожа́луйста, как дойти́ до метро́?",
+        "Скажи́те, пожа́луйста, как дойти́ до ста́нции метро́?",
+        "Извини́те, как дойти́ до метро́?",
+        "Извини́те, как дойти́ до ста́нции метро́?"
+      ],
+      "traps": [
+        {
+          "answer": "Скажи́те, пожа́луйста, как дое́хать до метро́?",
+          "explain": "Đi bộ → дойти́; bằng xe mới là дое́хать."
+        },
+        {
+          "answer": "Скажи́те, пожа́луйста, как дойти́ в метро́?",
+          "explain": "дойти́ đi với до + cách 2: до метро́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Cẩn thận, cửa đang đóng!",
+      "answers": ["Осторо́жно, две́ри закрыва́ются!"],
+      "traps": [
+        {
+          "answer": "Осторо́жно, две́ри закрыва́ется!",
+          "explain": "две́ри là số nhiều → закрыва́ются."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-17.g.v-vy",
+      "difficulty": 2,
+      "explain": "в ваго́н là vào trong → вошли́. вы́шли là đi ra.",
+      "sentence": "Мы вы́шли в ваго́н и се́ли.",
+      "errorIndex": 1,
+      "corrections": ["вошли́"],
+      "translation": "Chúng tôi bước vào toa và ngồi xuống.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-17.g.za-do-pere",
+      "difficulty": 2,
+      "explain": "дойти́ đi với до + cách 2: до вокза́ла. Sau khi sửa giới từ, danh từ cũng đổi: Как дойти́ до вокза́ла?",
+      "sentence": "Как дойти́ в вокза́л?",
+      "errorIndex": 2,
+      "corrections": ["до"],
+      "translation": "Đi bộ đến nhà ga thế nào?",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "На э́той ста́нции мы переся́дем на кра́сную ли́нию.",
+      "alternatives": ["Мы переся́дем на кра́сную ли́нию на э́той ста́нции."],
+      "translation": "Ở ga này chúng ta sẽ đổi sang tuyến đỏ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Лан и Ка́тя е́хали на вокза́л на метро́. Снача́ла они́ е́хали две ста́нции по си́ней ли́нии, а пото́м пересе́ли на кра́сную. Пото́м они́ вы́шли из метро́ и зашли́ в кафе́. По́езд был в два часа́, и они́ не опозда́ли.",
+      "translation": "Lan và Katya đi tàu điện ngầm ra nhà ga. Trước tiên họ đi hai ga theo tuyến xanh, rồi đổi sang tuyến đỏ. Sau đó họ ra khỏi ga tàu điện và ghé vào quán cà phê. Tàu chạy lúc hai giờ, và họ không bị muộn.",
+      "statements": [
+        {
+          "text": "Lan và Katya đi thẳng, không đổi tàu.",
+          "answer": "false",
+          "explain": "пото́м пересе́ли на кра́сную — có đổi sang tuyến đỏ."
+        },
+        {
+          "text": "Họ ghé vào quán cà phê.",
+          "answer": "true",
+          "explain": "зашли́ в кафе́."
+        },
+        {
+          "text": "Họ bị lỡ tàu.",
+          "answer": "false",
+          "explain": "они́ не опозда́ли."
+        },
+        {
+          "text": "Ở quán cà phê họ uống trà.",
+          "answer": "ni",
+          "explain": "Bài không nói họ uống gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: chỉ đường đến nhà",
+    "intro": "Một cô gái gửi tin nhắn thoại chỉ đường cho bạn tên Lena.",
+    "audio": [
+      {
+        "ru": "Ле́на, вот как дое́хать до меня́. Снача́ла дойди́ до метро́, э́то пять мину́т пешко́м. Сядь на по́езд и че́рез две ста́нции сде́лай переса́дку: перейди́ на кра́сную ли́нию. На тре́тьей ста́нции вы́йди из метро́. Перейди́ у́лицу, и ты уви́дишь мой дом. Мой подъе́зд — второ́й. Е́сли хо́чешь, зайди́ по доро́ге в магази́н и купи́ хлеб.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Lena, đây là đường đến nhà mình. Trước tiên đi bộ đến ga tàu điện ngầm, mất năm phút. Lên tàu, sau hai ga thì đổi tàu: chuyển sang tuyến đỏ. Đến ga thứ ba thì ra khỏi ga tàu điện. Sang đường, và bạn sẽ thấy nhà mình. Cửa cầu thang nhà mình là cửa thứ hai. Nếu muốn, trên đường ghé cửa hàng mua bánh mì nhé.",
+    "exercises": [
+      {
+        "id": "a2-17.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Ле́на, вот как дое́хать до меня́. Снача́ла дойди́ до метро́, э́то пять мину́т пешко́м. Сядь на по́езд и че́рез две ста́нции сде́лай переса́дку: перейди́ на кра́сную ли́нию. На тре́тьей ста́нции вы́йди из метро́. Перейди́ у́лицу, и ты уви́дишь мой дом. Мой подъе́зд — второ́й. Е́сли хо́чешь, зайди́ по доро́ге в магази́н и купи́ хлеб.",
+          "voice": "xenia"
+        },
+        "prompt": "Lena đi mấy ga rồi mới đổi tàu?",
+        "options": [
+          {
+            "text": "Hai ga",
+            "correct": true,
+            "explain": "че́рез две ста́нции сде́лай переса́дку."
+          },
+          {
+            "text": "Ba ga",
+            "correct": false,
+            "explain": "Ga thứ ba là chỗ ra khỏi ga tàu điện, sau khi đã đổi tàu."
+          },
+          {
+            "text": "Năm ga",
+            "correct": false,
+            "explain": "Năm là số phút đi bộ đến ga."
+          },
+          {
+            "text": "Không phải đổi tàu",
+            "correct": false,
+            "explain": "Có đổi: перейди́ на кра́сную ли́нию."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Ле́на, вот как дое́хать до меня́. Снача́ла дойди́ до метро́, э́то пять мину́т пешко́м. Сядь на по́езд и че́рез две ста́нции сде́лай переса́дку: перейди́ на кра́сную ли́нию. На тре́тьей ста́нции вы́йди из метро́. Перейди́ у́лицу, и ты уви́дишь мой дом. Мой подъе́зд — второ́й. Е́сли хо́чешь, зайди́ по доро́ге в магази́н и купи́ хлеб.",
+          "voice": "xenia"
+        },
+        "prompt": "Lena phải đổi sang tuyến nào?",
+        "options": [
+          {
+            "text": "Tuyến đỏ",
+            "correct": true,
+            "explain": "перейди́ на кра́сную ли́нию."
+          },
+          {
+            "text": "Tuyến xanh",
+            "correct": false,
+            "explain": "Bài không nhắc tuyến xanh."
+          },
+          {
+            "text": "Lên xe buýt",
+            "correct": false,
+            "explain": "Bài không nhắc xe buýt."
+          },
+          {
+            "text": "Bài không nói",
+            "correct": false,
+            "explain": "Bài có nói: кра́сная ли́ния."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Ле́на, вот как дое́хать до меня́. Снача́ла дойди́ до метро́, э́то пять мину́т пешко́м. Сядь на по́езд и че́рез две ста́нции сде́лай переса́дку: перейди́ на кра́сную ли́нию. На тре́тьей ста́нции вы́йди из метро́. Перейди́ у́лицу, и ты уви́дишь мой дом. Мой подъе́зд — второ́й. Е́сли хо́чешь, зайди́ по доро́ге в магази́н и купи́ хлеб.",
+          "voice": "xenia"
+        },
+        "prompt": "Lena được nhờ làm gì trên đường?",
+        "options": [
+          {
+            "text": "Ghé cửa hàng mua bánh mì",
+            "correct": true,
+            "explain": "зайди́ по доро́ге в магази́н и купи́ хлеб."
+          },
+          {
+            "text": "Ghé hiệu thuốc",
+            "correct": false,
+            "explain": "Bài nói магази́н (cửa hàng), không phải апте́ка."
+          },
+          {
+            "text": "Mua vé tháng",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          },
+          {
+            "text": "Gọi điện khi đến ga",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: đi tàu điện ngầm và hỏi đường",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý trọng âm вы́йдем / выхо́дите và âm [j] sau ъ: подъе́зд, объявле́ние.",
+    "lines": [
+      {
+        "ru": "Скажи́те, пожа́луйста, как дое́хать до вокза́ла?",
+        "vi": "Xin hỏi, đi đến nhà ga bằng cách nào ạ?"
+      },
+      {
+        "ru": "Вы выхо́дите на сле́дующей?",
+        "vi": "Bạn có xuống ở ga sau không?"
+      },
+      {
+        "ru": "Где здесь переса́дка на кра́сную ли́нию?",
+        "vi": "Chỗ đổi sang tuyến đỏ ở đâu ạ?"
+      },
+      {
+        "ru": "Мы вы́йдем из метро́ и перейдём у́лицу.",
+        "vi": "Chúng ta sẽ ra khỏi ga tàu điện rồi sang đường."
+      },
+      {
+        "ru": "По доро́ге я зайду́ в магази́н.",
+        "vi": "Trên đường mình sẽ ghé cửa hàng."
+      }
+    ],
+    "tasks": [
+      "Chỉ đường từ ký túc xá (hoặc nhà bạn) đến trường cho một người bạn, 5–7 câu, dùng mệnh lệnh: дойди́, сядь, перейди́, вы́йди, зайди́.",
+      "Đóng vai: bạn hỏi người qua đường cách đến nhà ga; người kia chỉ đường có đổi tàu.",
+      "Trên tàu đông: xin đường ra cửa, hỏi người khác có xuống ở ga sau không, cảm ơn."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: đường từ nhà đến trường",
+    "exercises": [
+      {
+        "id": "a2-17.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6–8 câu tả đường bạn đi từ nhà (hoặc ký túc xá) đến trường hay chỗ làm: đi bộ đến đâu, lên tàu xe gì, có đổi tàu không, xuống ở đâu, có ghé đâu trên đường.",
+        "sample": "Ка́ждое у́тро я выхожу́ из общежи́тия в во́семь часо́в. Снача́ла я иду́ до остано́вки и сажу́сь на авто́бус. Че́рез три остано́вки я выхожу́ и перехожу́ у́лицу. Пото́м я вхожу́ в метро́ и е́ду две ста́нции без переса́дки. По доро́ге я ча́сто захожу́ в кафе́ и покупа́ю ко́фе. Я всегда́ прихожу́ на заня́тия во́время.",
+        "sampleTranslation": "Sáng nào tôi cũng ra khỏi ký túc xá lúc tám giờ. Trước tiên tôi đi bộ đến bến xe buýt và lên xe buýt. Sau ba bến tôi xuống và sang đường. Rồi tôi vào ga tàu điện ngầm và đi hai ga, không phải đổi tàu. Trên đường tôi hay ghé quán cà phê mua cà phê. Tôi luôn đến lớp đúng giờ.",
+        "criteria": [
+          "Dùng đúng tiền tố: в- (vào), вы- (ra, xuống), за- (ghé), до- (đến tận), пере- (qua, đổi tàu).",
+          "Kể thói quen bằng НСВ: выхожу́, вхожу́, захожу́, перехожу́.",
+          "Giới từ khớp với tiền tố: войти́ в…, вы́йти из…, дойти́ до…",
+          "Có ít nhất một từ nối trình tự: снача́ла, пото́м, че́рез … остано́вки.",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Trên đường về nhà tôi sẽ ghé vào hiệu thuốc.",
+        "answers": ["По доро́ге домо́й я зайду́ в апте́ку.", "Я зайду́ в апте́ку по доро́ге домо́й."],
+        "traps": [
+          {
+            "answer": "По доро́ге домо́й я войду́ в апте́ку.",
+            "explain": "Ghé vào một chỗ trên đường → зайду́."
+          },
+          {
+            "answer": "По доро́ге домо́й я зайду́ в апте́ке.",
+            "explain": "Hướng đi: в + cách 4 → в апте́ку."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: tàu điện ngầm Moskva",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tàu điện ngầm Moskva mở cửa năm 1935. Nhiều ga nằm rất sâu dưới đất, phải đi thang cuốn khá lâu, và nhiều sảnh ga được trang trí bằng đá, tranh ghép và đèn chùm như một bảo tàng."
+      },
+      {
+        "kind": "p",
+        "text": "Trên thang cuốn, người ta đứng bên phải (спра́ва) và chừa bên trái cho người đi vội. Trên tàu, người trẻ thường nhường chỗ cho người già và phụ nữ có con nhỏ. Muốn ra cửa khi tàu đông, hãy hỏi: «Вы выхо́дите на сле́дующей?» rồi đổi chỗ với người đứng trước."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Hà Nội và Thành phố Hồ Chí Minh đã có tuyến đường sắt đô thị đầu tiên. Nhiều quy tắc giống nhau: xếp hàng, để người trong toa ra trước rồi mới bước vào, nhường ghế cho người cần."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Tiền tố", "Nghĩa", "Động từ", "Đi với"],
+      "rows": [
+        ["в-", "vào", "войти́ — входи́ть", "в, на + cách 4"],
+        ["вы-", "ra, xuống", "вы́йти — выходи́ть", "из, с + cách 2"],
+        ["за-", "ghé qua", "зайти́ — заходи́ть", "в, на + cách 4; к + cách 3"],
+        ["до-", "đến tận", "дойти́, дое́хать", "до + cách 2"],
+        ["пере-", "đi qua, đổi tàu", "перейти́ — переходи́ть, пересе́сть", "cách 4; на + cách 4"],
+        [
+          "phát âm",
+          "ъ sau tiền tố; вы́- nhấn ở СВ",
+          "подъе́зд, отъе́зд, объявле́ние",
+          "вы́йти — выхо́дишь"
+        ]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-17.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-17.g.v-vy",
+        "difficulty": 1,
+        "text": "Две́ри откры́ты, мо́жно [[0]] в ваго́н.",
+        "translation": "Cửa mở rồi, có thể vào toa.",
+        "gaps": [
+          {
+            "answers": ["войти́"],
+            "options": ["войти́", "вы́йти", "дойти́"],
+            "traps": [
+              {
+                "answer": "вы́йти",
+                "explain": "в ваго́н là vào trong → войти́."
+              },
+              {
+                "answer": "дойти́",
+                "explain": "дойти́ đi với до + cách 2."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-17.g.v-vy",
+        "difficulty": 1,
+        "text": "Мы [[0]] из метро́ у вокза́ла.",
+        "translation": "Chúng tôi ra khỏi ga tàu điện ở gần nhà ga.",
+        "gaps": [
+          {
+            "answers": ["вы́шли"],
+            "options": ["вы́шли", "вошли́", "зашли́"],
+            "traps": [
+              {
+                "answer": "вошли́",
+                "explain": "из метро́ là từ trong ra → вы́шли."
+              },
+              {
+                "answer": "зашли́",
+                "explain": "зашли́ là ghé vào; из → вы́шли."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t03",
+        "type": "gap",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-17.g.v-vy",
+        "difficulty": 2,
+        "text": "Ка́тя е́дет [[0]] рабо́ты.",
+        "translation": "Katya đang đi làm về.",
+        "gaps": [
+          {
+            "answers": ["с"],
+            "options": ["с", "из", "от"],
+            "traps": [
+              {
+                "answer": "из",
+                "explain": "рабо́та đi với на (на рабо́ту) → с рабо́ты."
+              },
+              {
+                "answer": "от",
+                "explain": "от dùng với người."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t04",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-17.g.za-do-pere",
+        "difficulty": 1,
+        "text": "Как [[0]] до ста́нции метро́?",
+        "translation": "Đi bộ đến ga tàu điện ngầm thế nào?",
+        "gaps": [
+          {
+            "answers": ["дойти́"],
+            "options": ["дойти́", "зайти́", "перейти́"],
+            "traps": [
+              {
+                "answer": "зайти́",
+                "explain": "зайти́ là ghé qua. до + cách 2 → дойти́."
+              },
+              {
+                "answer": "перейти́",
+                "explain": "перейти́ là đi qua."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t05",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-17.g.za-do-pere",
+        "difficulty": 2,
+        "text": "Здесь на́до [[0]] на авто́бус.",
+        "translation": "Ở đây phải đổi sang xe buýt.",
+        "gaps": [
+          {
+            "answers": ["пересе́сть"],
+            "options": ["пересе́сть", "перейти́", "вы́йти"],
+            "traps": [
+              {
+                "answer": "перейти́",
+                "explain": "перейти́ là đi bộ qua. Đổi sang xe khác → пересе́сть."
+              },
+              {
+                "answer": "вы́йти",
+                "explain": "вы́йти là xuống, ra. Chuyển sang xe buýt → пересе́сть на авто́бус."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t06",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng quá khứ của động từ trong ngoặc.",
+        "skill": "grammar",
+        "grammarPoint": "a2-17.g.v-vy",
+        "difficulty": 2,
+        "text": "Вчера́ я [[0]] к подру́ге, а пото́м [[1]] из до́ма в семь.",
+        "translation": "Hôm qua tôi (nữ) ghé nhà bạn, rồi đi ra khỏi nhà lúc bảy giờ.",
+        "gaps": [
+          {
+            "base": "зайти́",
+            "form": "quá khứ, я (nữ)",
+            "answers": ["зашла́"],
+            "traps": [
+              {
+                "answer": "зашёл",
+                "explain": "Người nói là nữ → зашла́."
+              }
+            ]
+          },
+          {
+            "base": "вы́йти",
+            "form": "quá khứ, я (nữ)",
+            "answers": ["вы́шла"],
+            "traps": [
+              {
+                "answer": "вы́шел",
+                "explain": "Người nói là nữ → вы́шла."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-17.g.v-vy",
+        "difficulty": 1,
+        "prompt": "Bạn có xuống ở ga sau không?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Вы выхо́дите на сле́дующей?",
+            "correct": true,
+            "explain": "выходи́ть + на сле́дующей."
+          },
+          {
+            "text": "Вы вхо́дите на сле́дующей?",
+            "correct": false,
+            "explain": "вхо́дите là đi vào."
+          },
+          {
+            "text": "Вы выхо́дите из сле́дующей?",
+            "correct": false,
+            "explain": "Ở ga nào: на + cách 6."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "вы́йти (СВ) nhưng выхожу́ (НСВ); отъе́зд; переса́дка; эскала́тор; объявле́ние.",
+        "words": ["вы́йти", "выхожу́", "отъе́зд", "переса́дка", "эскала́тор", "объявле́ние"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Cẩn thận, cửa đang đóng!",
+        "answers": ["Осторо́жно, две́ри закрыва́ются!"],
+        "traps": [
+          {
+            "answer": "Осторо́жно, две́ри закрыва́ется!",
+            "explain": "две́ри số nhiều → закрыва́ются."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-17.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "переса́дка",
+            "right": "việc đổi tàu"
+          },
+          {
+            "left": "платфо́рма",
+            "right": "sân ga"
+          },
+          {
+            "left": "отъе́зд",
+            "right": "sự khởi hành"
+          },
+          {
+            "left": "ли́ния",
+            "right": "tuyến tàu"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "motion": [
+    {
+      "id": "a2-17.m01",
+      "route": "enter",
+      "mode": "foot",
+      "text": "По́езд пришёл, и мы [[0]] в ваго́н.",
+      "translation": "Tàu đến, và chúng tôi bước vào toa.",
+      "verb": "vojti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "вошли́",
+          "correct": true,
+          "explain": "Đi vào trong toa → вошли́."
+        },
+        {
+          "text": "вы́шли",
+          "correct": false,
+          "explain": "вы́шли là đi ra."
+        },
+        {
+          "text": "перешли́",
+          "correct": false,
+          "explain": "перешли́ là đi qua, sang bên kia."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m02",
+      "route": "exit",
+      "mode": "foot",
+      "text": "На сле́дующей ста́нции мы [[0]] из ваго́на.",
+      "translation": "Đến ga sau chúng tôi sẽ xuống tàu.",
+      "verb": "vyjti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "вы́йдем",
+          "correct": true,
+          "explain": "Từ trong toa ra ngoài → вы́йдем."
+        },
+        {
+          "text": "войдём",
+          "correct": false,
+          "explain": "войдём là đi vào."
+        },
+        {
+          "text": "дойдём",
+          "correct": false,
+          "explain": "дойдём là đi đến tận, cần до + cách 2."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m03",
+      "route": "exit",
+      "mode": "foot",
+      "text": "Я всегда́ [[0]] из метро́ на э́той ста́нции.",
+      "translation": "Tôi lúc nào cũng ra khỏi tàu điện ngầm ở ga này.",
+      "verb": "vykhodit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "выхожу́",
+          "correct": true,
+          "explain": "Thói quen (всегда́), đi ra → НСВ: выхожу́."
+        },
+        {
+          "text": "вы́йду",
+          "correct": false,
+          "explain": "вы́йду là một lần trong tương lai."
+        },
+        {
+          "text": "вхожу́",
+          "correct": false,
+          "explain": "из метро́ là đi ra, không phải đi vào."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m04",
+      "route": "dropin",
+      "mode": "foot",
+      "text": "По доро́ге домо́й я [[0]] в апте́ку.",
+      "translation": "Trên đường về nhà tôi ghé vào hiệu thuốc.",
+      "verb": "zajti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "зашла́",
+          "correct": true,
+          "explain": "Ghé vào một chỗ trên đường → зашла́."
+        },
+        {
+          "text": "дошла́",
+          "correct": false,
+          "explain": "дошла́ là đi đến tận, cần до + cách 2."
+        },
+        {
+          "text": "перешла́",
+          "correct": false,
+          "explain": "перешла́ là đi qua, sang bên kia."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m05",
+      "route": "dropin",
+      "mode": "foot",
+      "text": "За́втра по́сле рабо́ты я [[0]] к тебе́.",
+      "translation": "Mai tan làm mình sẽ ghé chỗ bạn.",
+      "verb": "zajti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "зайду́",
+          "correct": true,
+          "explain": "Một lần, tương lai, ghé qua → зайду́."
+        },
+        {
+          "text": "захожу́",
+          "correct": false,
+          "explain": "захожу́ là thói quen."
+        },
+        {
+          "text": "дойду́",
+          "correct": false,
+          "explain": "дойти́ đi với до + cách 2, không đi với к."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m06",
+      "route": "dropin",
+      "mode": "foot",
+      "text": "Ка́ждый ве́чер ба́бушка [[0]] к сосе́дке.",
+      "translation": "Tối nào bà cũng ghé sang nhà bà hàng xóm.",
+      "verb": "zakhodit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "захо́дит",
+          "correct": true,
+          "explain": "Thói quen, ghé qua → НСВ: захо́дит."
+        },
+        {
+          "text": "зайдёт",
+          "correct": false,
+          "explain": "зайдёт là một lần trong tương lai."
+        },
+        {
+          "text": "перехо́дит",
+          "correct": false,
+          "explain": "перехо́дит là đi qua (đường)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m07",
+      "route": "reach",
+      "mode": "foot",
+      "text": "Скажи́те, пожа́луйста, как [[0]] до ста́нции метро́?",
+      "translation": "Xin hỏi, đi bộ đến ga tàu điện ngầm thế nào ạ?",
+      "verb": "dojti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "дойти́",
+          "correct": true,
+          "explain": "Đi bộ đến tận một điểm, có до + cách 2 → дойти́."
+        },
+        {
+          "text": "зайти́",
+          "correct": false,
+          "explain": "зайти́ là ghé qua."
+        },
+        {
+          "text": "войти́",
+          "correct": false,
+          "explain": "войти́ là đi vào trong."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m08",
+      "route": "reach",
+      "mode": "vehicle",
+      "text": "Мы [[0]] до вокза́ла о́чень бы́стро.",
+      "translation": "Chúng tôi đi xe đến nhà ga rất nhanh.",
+      "verb": "doekhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "дое́хали",
+          "correct": true,
+          "explain": "Bằng xe, tới được nhà ga → дое́хали."
+        },
+        {
+          "text": "дошли́",
+          "correct": false,
+          "explain": "дошли́ là đi bộ; hình vẽ là đi bằng xe."
+        },
+        {
+          "text": "уе́хали",
+          "correct": false,
+          "explain": "уе́хали là rời đi; до вокза́ла là đến tận nhà ga."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m09",
+      "route": "cross",
+      "mode": "foot",
+      "text": "Здесь мо́жно [[0]] у́лицу.",
+      "translation": "Ở đây có thể sang đường.",
+      "verb": "perejti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "перейти́",
+          "correct": true,
+          "explain": "Đi qua đường, sang bên kia → перейти́."
+        },
+        {
+          "text": "дойти́",
+          "correct": false,
+          "explain": "дойти́ cần до + cách 2."
+        },
+        {
+          "text": "войти́",
+          "correct": false,
+          "explain": "войти́ là đi vào trong."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m10",
+      "route": "cross",
+      "mode": "vehicle",
+      "text": "На э́той ста́нции мы [[0]] на кра́сную ли́нию.",
+      "translation": "Ở ga này chúng ta sẽ đổi sang tuyến đỏ.",
+      "verb": "peresest",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "переся́дем",
+          "correct": true,
+          "explain": "Chuyển sang tàu, tuyến khác → переся́дем."
+        },
+        {
+          "text": "вы́йдем",
+          "correct": false,
+          "explain": "вы́йдем là xuống, ra; đổi tuyến là переся́дем."
+        },
+        {
+          "text": "войдём",
+          "correct": false,
+          "explain": "войдём là đi vào."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m11",
+      "route": "cross",
+      "mode": "foot",
+      "text": "Де́ти всегда́ [[0]] у́лицу здесь.",
+      "translation": "Trẻ con lúc nào cũng sang đường ở đây.",
+      "verb": "perekhodit",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "перехо́дят",
+          "correct": true,
+          "explain": "Thói quen (всегда́), đi qua → НСВ: перехо́дят."
+        },
+        {
+          "text": "перейду́т",
+          "correct": false,
+          "explain": "перейду́т là một lần trong tương lai."
+        },
+        {
+          "text": "захо́дят",
+          "correct": false,
+          "explain": "захо́дят là ghé vào."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-17.m12",
+      "route": "enter",
+      "mode": "foot",
+      "text": "Лю́ди [[0]] в ваго́н че́рез все две́ри.",
+      "translation": "Mọi người bước vào toa qua tất cả các cửa.",
+      "verb": "vkhodit",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "вхо́дят",
+          "correct": true,
+          "explain": "Nói chung, nhiều người, đi vào → НСВ: вхо́дят."
+        },
+        {
+          "text": "войду́т",
+          "correct": false,
+          "explain": "войду́т là một lần trong tương lai."
+        },
+        {
+          "text": "выхо́дят",
+          "correct": false,
+          "explain": "в ваго́н là đi vào, không phải đi ra."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

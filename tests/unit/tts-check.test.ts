@@ -23,6 +23,13 @@ describe('ttsIssues — văn bản đưa vào TTS', () => {
     expect(r.map((x) => x.kind)).toEqual(['yo']);
     expect(r[0]!.message).toContain('ещё');
   });
+  it('báo chữ Latin hoặc tiếng Việt lẫn trong văn bản TTS', () => {
+    const issues = ttsIssues('Вчера́ я (nữ) зашла́ к подру́ге.');
+    expect(issues.map((i) => i.kind)).toEqual(['latin']);
+    expect(issues[0]!.word).toBe('nữ');
+    expect(ttsIssues('Я пишу́ SMS.').some((i) => i.kind === 'latin')).toBe(true);
+    expect(ttsIssues('Его́ зову́т [ɪˈvan] Ива́н.').some((i) => i.kind === 'latin')).toBe(false);
+  });
   it('báo dấu trọng âm đặt sau phụ âm', () => {
     const r = ttsIssues('мол\u0301око', YO);
     expect(r.some((x) => x.kind === 'misplaced')).toBe(true);

@@ -1,6 +1,7 @@
 /**
  * Kiểm tra văn bản đưa vào TTS (Silero): mọi từ tiếng Nga nhiều âm tiết phải có dấu trọng âm
- * (U+0301) hoặc ё, từ cần ё phải viết ё, và dấu trọng âm phải đứng ngay sau một nguyên âm.
+ * (U+0301) hoặc ё, từ cần ё phải viết ё, dấu trọng âm phải đứng ngay sau một nguyên âm, và không có
+ * chữ Latin hay tiếng Việt lẫn vào (giọng máy sẽ đọc thành tiếng lạ, ví dụ «(nữ)» trong câu bài tập).
  * Thiếu những điều này giọng máy sẽ đọc sai trọng âm — lỗi khó phát hiện khi nghe lướt.
  *
  * Dùng trong `npm run validate:content` (báo lỗi) và `npm run build:audio` (từ chối sinh audio).
@@ -16,7 +17,7 @@ import {
 
 export interface TtsIssue {
   word: string;
-  kind: 'stress' | 'yo' | 'misplaced';
+  kind: 'stress' | 'yo' | 'misplaced' | 'latin';
   message: string;
 }
 
@@ -33,6 +34,13 @@ export function ttsIssues(text: string, yo: Record<string, string> = {}): TtsIss
   const out: TtsIssue[] = [];
   // Bỏ các đoạn phiên âm [ … ] (không đọc).
   const s = nfc(text).replace(/\[[^\]]*\]/g, ' ');
+  const latin = s.match(/[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]+/u);
+  if (latin)
+    out.push({
+      word: latin[0],
+      kind: 'latin',
+      message: `văn bản TTS có chữ Latin hoặc tiếng Việt: «${latin[0]}»`,
+    });
   let prev = '';
   for (const m of s.matchAll(RU_WORD_RE)) {
     const w = m[0];
