@@ -379,3 +379,27 @@ Mỗi mục: quyết định — lý do — hệ quả.
       trên `<html>` (cả trong đoạn script đầu `index.html`, trước khi vẽ trang); mọi CSS trước đây dùng
       `prefers-reduced-motion` nay dựa vào thuộc tính này, nên lựa chọn trong app áp dụng cho mọi hiệu ứng.
     - **Chuyển câu**: câu mới mờ và trượt vào 14 px trong 180 ms, chỉ khi `data-motion="full"`.
+
+51. **Bàn phím chữ Nga trên màn hình** (PR UX2-3, 2026-12-25).
+    - **Bố cục** giống bàn phím tiếng Nga của điện thoại: hai hàng 11 phím (йцукенгшщзх, фывапролджэ), hàng ba
+      ⇧ + 9 chữ + xoá lùi, hàng cuối ё, ъ, dấu trọng âm, dấu cách, Enter. Phím cao 48 px. **Chiều rộng không đạt
+      44 px trên điện thoại**: 11 phím trên khổ 375 px chỉ còn khoảng 27–29 px mỗi phím (bàn phím tiếng Nga của
+      chính điện thoại cũng cỡ này). Mức này trên ngưỡng 24 px của WCAG 2.2 AA (tiêu chí 2.5.8), có khoảng cách giữa
+      các phím; e2e kiểm cao ≥ 44 px và rộng ≥ 24 px. Muốn rộng 44 px thì phải chia bàn phím thành 5–6 hàng, không
+      còn giống ЙЦУКЕН nữa, nên không làm.
+    - **Ba chế độ** trong Cài đặt: tự động (mặc định), luôn hiện khi gõ, chỉ khi bấm nút. Chỉ ô được chọn gần nhất
+      tự mở bàn phím, để bài có nhiều chỗ trống không hiện nhiều bàn phím. Bàn phím không đóng khi ô mất focus (đóng
+      lúc người học đang bấm «Kiểm tra» sẽ làm nút nhảy chỗ); đóng bằng nút, Esc, hoặc khi chọn ô khác.
+    - **Nhận ra máy đã có bàn phím Nga**: khi sự kiện `beforeinput` do bàn phím của máy sinh ra có chữ Kirin (bàn
+      phím ảo chèn chữ thẳng vào giá trị nên không sinh sự kiện; chế độ gõ Latin chỉ sinh chữ Latin; dán và kéo thả
+      không tính), hoặc trên Chrome / Edge máy tính `navigator.keyboard.getLayoutMap()` cho phím Q ra «й». App lưu
+      cờ `ruLayoutDetected` trong cài đặt (có trong file sao lưu); ở chế độ tự động, từ đó bàn phím chỉ mở khi bấm
+      nút. Cờ đặt lại được trong Cài đặt. Không gửi gì ra ngoài.
+    - **Màn hình cảm ứng**: khi bàn phím ảo sẽ mở, ô nhập đặt `inputmode="none"` để bàn phím của máy không bật lên
+      che màn hình. Người có bàn phím Nga trên điện thoại bấm nút bàn phím để tắt bàn phím ảo; ô nhập được chọn lại để
+      bàn phím của máy hiện ra, và lần gõ chữ Kirin đầu tiên sẽ đặt cờ ở trên.
+    - **Ô tìm từ điển** gõ cả tiếng Việt lẫn tiếng Nga: dùng `RuInput` ở chế độ `mixed`, không gõ phiên âm Latin
+      (sẽ đổi chữ Việt thành Kirin) và bàn phím chỉ mở khi bấm nút. Các ô gõ tiếng Nga khác (bài tập, thi thử, trò
+      chơi, thẻ ôn) đã dùng `RuInput` từ trước.
+    - **Bảng quy tắc gõ phiên âm** hiện cạnh ô nhập khi bật chế độ này; unit test kiểm bảng khớp với bộ chuyển thật
+      và đủ 33 chữ.
