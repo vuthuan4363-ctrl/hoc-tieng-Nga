@@ -1,10 +1,39 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #20 đã gộp; PR 3a-5b (A2-16, A2-17: động từ chuyển động có tiền tố) đang mở
+## Trạng thái: PR #2 đến #21 đã gộp; PR 3a-6a (A2-18…A2-20: so sánh, câu phức, lời nói gián tiếp) đang mở
 
 ## PR đang làm
 
-### PR 3a-5b: động từ chuyển động có tiền tố (nhánh `claude/a2-prefix-1798161879`)
+### PR 3a-6a: so sánh, câu phức, lời nói gián tiếp (nhánh `claude/a2-complex-1798178231`)
+
+- [x] **A2-18 «Что лу́чше?»**: so sánh hơn (-ее, dạng riêng лу́чше, ху́же, бо́льше…; чем + cùng cách hoặc cách 2;
+      гора́здо, намно́го; на + cách 4 = hơn bao nhiêu) và so sánh nhất (са́мый, лу́чший, бо́льше всего́, лу́чше всех);
+      20 từ, hội thoại chọn mua laptop (ba giọng nữ), phát âm trọng âm dạng so sánh hơn, 25 bài luyện, nghe Hà Nội và
+      Moskva, văn hoá giá cả ở Nga (ký hiệu ₽, giá cố định và mặc cả ở chợ); minh hoạ `compare`; 91 đoạn audio.
+- [x] **Trường `forms.comp`** cho tính từ, có trên thẻ tra từ («So sánh hơn»); thêm cho 24 tính từ đã học ở A1/A2;
+      `build_lemmas` kiểm bằng pymorphy3. DECISIONS mục 47.
+- [x] **A2-19 «Е́сли бу́дет хоро́шая пого́да»**: е́сли, когда́ + tương lai (СВ = xong rồi mới…, НСВ = cùng lúc),
+      не бу́дет + cách 2, потому́ что / поэ́тому (không dùng cả hai trong một câu); ИК-3 ở vế phụ đứng trước;
+      20 từ, hội thoại cuối tuần ở nhà nghỉ ngoại ô, nghe bản tin dự báo thời tiết, văn hoá đi hái nấm (kèm lời dặn an
+      toàn); minh hoạ `forecast`; 82 đoạn audio.
+- [x] **A2-20 «Что она́ сказа́ла?»**: lời nói gián tiếp với что (đổi ngôi, giữ thì), câu hỏi gián tiếp với từ để hỏi
+      và với ли, попроси́ть + nguyên mẫu; ИК-3 ở từ được hỏi, ли không nhấn; 18 từ, hội thoại chuyển lời cô giáo, nghe
+      tin nhắn thoại, văn hoá tin nhắn thoại và gọi thầy cô bằng tên — phụ danh; minh hoạ `message`; 84 đoạn audio.
+- [x] **Bảng tra A2**: hai mục mới «So sánh hơn và so sánh nhất» và «Câu phức: е́сли, когда́, потому́ что, lời nói
+      gián tiếp».
+- [x] `build_lemmas`: dạng ngắn до́лжен / должна́ / должны́ có từ gốc до́лжен (OpenCorpora gộp vào до́лжный).
+- [x] Whisper kiểm 257 đoạn audio mới: 254 đạt (98,8 %); 3 bị báo đều là từ đơn đọc riêng (я́года nghe thành «ягда»,
+      ли thành «лит», про́ще thành «короче»), hiện ở `#/admin/audio`.
+- [x] e2e đầy đủ (375 px và 1280 px): 252 qua, gồm smoke mới cho a2-18, a2-19, a2-20.
+- **Audio:** PR thêm 257 file (2,88 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 1 930 file
+  19,7 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 87 MB.
+
+**Bước tiếp theo:** 3a-6b — A2-21…A2-24 theo `docs/PLAN-A2.md`. Commons: đợt 3 chạy lúc 11:52 UTC 25/12 (trừ khi chủ
+dự án tự chạy `npm run verify:commons:local` trên máy mình).
+
+## PR đã gộp
+
+### PR 3a-5b: động từ chuyển động có tiền tố (nhánh `claude/a2-prefix-1798161879`, PR #21, đã gộp)
 
 - [x] **A2-16 «Ко мне пришли́ го́сти»**: по-, при-, у- + идти́ / е́хать (cặp thể прийти́ — приходи́ть, уйти́ — уходи́ть,
       прие́хать — приезжа́ть, уе́хать — уезжа́ть); к / от + người, у / к / от; пошла́ ↔ ходи́ла ↔ ушла́ ↔ пришла́;
@@ -29,12 +58,6 @@
 - [x] e2e đầy đủ (375 px và 1280 px): 242 qua; thêm A2-16, A2-17 vào test smoke (4 test, qua).
 - **Audio:** PR thêm 193 file mới hoặc sinh lại (2,06 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 1 673 file
   16,8 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 82 MB.
-
-**Bước tiếp theo:** 3a-6 — A2-18 «Что лу́чше?» (so sánh hơn, nhất), A2-19 «Е́сли бу́дет хоро́шая пого́да» (е́сли, когда́ +
-tương lai СВ), A2-20 «Что она́ сказа́ла?» (lời nói gián tiếp). Commons: đợt 3 chạy lúc 11:52 UTC 25/12 (trừ khi chủ dự
-án tự chạy `npm run verify:commons:local` trên máy mình).
-
-## PR đã gộp
 
 ### PR 3a-5a: động từ chuyển động không tiền tố (nhánh `claude/a2-motion-1798136195`, PR #20, đã gộp)
 

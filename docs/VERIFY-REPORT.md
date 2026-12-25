@@ -109,14 +109,14 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 
 | Nhóm     |     File |      Đạt |      Tỉ lệ |
 | -------- | -------: | -------: | ---------: |
-| a0       |      371 |      351 |     94.6 % |
-| a1       |     2313 |     2281 |     98.6 % |
-| a2       |     1672 |     1644 |     98.3 % |
+| a0       |      370 |      350 |     94.6 % |
+| a1       |     2312 |     2280 |     98.6 % |
+| a2       |     1928 |     1897 |     98.4 % |
 | b1       |       23 |       22 |     95.7 % |
 | common   |       41 |       40 |     97.6 % |
-| **Tổng** | **4420** | **4338** | **98.1 %** |
+| **Tổng** | **4674** | **4589** | **98.2 %** |
 
-### File Whisper vẫn nghe lệch (82)
+### File Whisper vẫn nghe lệch (85)
 
 Được đánh dấu ở `#/admin/audio` (bộ lọc «Máy báo lệch»). Phần lớn là từ đơn ngắn — Whisper nghe từ rời kém hơn câu, nên lệch không có nghĩa chắc chắn là đọc sai; cần người nghe hoặc thay bằng bản thu người thật.
 
@@ -132,6 +132,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | певи́ца                     | Бегите!                                              |     0.33 | `1xbrl97a8yb.mp3` |
 | щи                         | Чи?                                                  |     0.50 | `1r7x946prf4.mp3` |
 | яйцо́                       | И то...                                              |     0.50 | `14vk5klb0z.mp3`  |
+| про́ще                      | Короче...                                            |     0.55 | `yuhkcpd7v0.mp3`  |
 | печь                       | Бич!                                                 |     0.57 | `1tm4l4713xa.mp3` |
 | вход                       | Фот.                                                 |     0.57 | `tf9zrdecxd.mp3`  |
 | том                        | Тум!                                                 |     0.67 | `1rw4dum9lcf.mp3` |
@@ -168,6 +169,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | ру́ку                       | В руку.                                              |     0.80 | `1kqda35ghvw.mp3` |
 | уда́ча                      | Удачи!                                               |     0.80 | `1la5n18wam6.mp3` |
 | за                         | Зай!                                                 |     0.80 | `2bsaffj49io.mp3` |
+| ли                         | ЛИТ                                                  |     0.80 | `m0mn7p60ya.mp3`  |
 | Я родила́сь седьмо́го ию́ля.  | Я родилась с 7 июля.                                 |     0.83 | `21v05x25faz.mp3` |
 | Вот щи.                    | Вот си.                                              |     0.83 | `1fl61vcn15x.mp3` |
 | по-кита́йски                | Как китайский?                                       |     0.83 | `6gdymnt8l.mp3`   |
@@ -201,6 +203,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | нога́                       | Нагай!                                               |     0.89 | `1sn0j6iukll.mp3` |
 | факульте́т                  | Вокультет.                                           |     0.89 | `9y3bf95u8j.mp3`  |
 | сы́тый                      | Сити                                                 |     0.89 | `22v79f4h7w2.mp3` |
+| я́года                      | Ягда!                                                |     0.89 | `2d0hzefybpr.mp3` |
 | по доро́ге                  | Ко дороге?                                           |     0.89 | `3gagmrim63.mp3`  |
 | стать                      | Тать!                                                |     0.89 | `8x02cannli.mp3`  |
 | жила́                       | Желаю!                                               |     0.89 | `eoq29n6lvf.mp3`  |
@@ -235,6 +238,6 @@ Câu luyện ngữ điệu (trường `ik` trong phần Phát âm) được ch�
 
 ## 5. Bản thu người thật (Wikimedia Commons / Lingua Libre)
 
-Từ đầu mục một từ có audio giọng máy: 1049. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
+Từ đầu mục một từ có audio giọng máy: 1107. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
 
 Điều kiện nhận: giấy phép từng file là CC0 / CC BY / CC BY-SA; mục Wiktionary chứa file có đúng trọng âm của nội dung (không nhận file của từ đồng tự khác trọng âm); Whisper nghe đúng từ; dài 0,3–4 giây. Tác giả, giấy phép, nguồn của từng file: `content/audio/human.json` (mục `commons`) và trang «Giới thiệu & bản quyền».
