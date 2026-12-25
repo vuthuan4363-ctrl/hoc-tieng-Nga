@@ -126,6 +126,8 @@ Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đ
       script tự dừng.
 - [ ] **Đợt 2 (24/12/2026 23:10 UTC, `--max-files=20`): 0 file** — 429 cả 5 lần ngay từ yêu cầu đầu. Nếu vẫn 429 thì cách (a)
       (`npm run verify:commons:local` trên máy của chủ dự án) là đường chắc chắn nhất.
+- [ ] **Đợt 3 (25/12/2026 11:53 UTC, `--max-files=20`): 0 file** — vẫn 429 cả 5 lần, tự dừng khoảng 12:45 UTC. Agent
+      không hẹn thêm đợt; việc tải bản thu Commons chuyển sang cách (a) trên máy của chủ dự án (QUESTIONS mục 15).
 
 ### PR «Kiểm chứng nội dung tự động» (nhánh `claude/charming-archimedes-xbrk6d`, PR #17, đã gộp)
 
