@@ -5,6 +5,7 @@
 import type { Exercise, Level, Unit } from '../../content/schema';
 import { addToDay, dayKey, emptyDay, XP } from './activity';
 import type { Verdict } from './grading';
+import { claimQuests } from './motivationStore';
 import { skillOfExercise } from './report';
 import { exerciseCardId, grammarCardId, newCard, reviewCard, wordCardId, type Grade } from './srs';
 import { getStore, notifyProgress } from './store';
@@ -24,7 +25,10 @@ async function bumpToday(delta: Partial<Omit<DayActivity, 'day'>>): Promise<void
   const s = getStore();
   const k = dayKey(new Date());
   const cur = (await s.getActivity(k)) ?? emptyDay(k);
-  await s.putActivity(addToDay(cur, delta));
+  const next = addToDay(cur, delta);
+  // Nhiệm vụ hằng ngày vừa hoàn thành → cộng XP nhỏ (UX2-4).
+  const done = await claimQuests(s, next);
+  await s.putActivity(done ? addToDay(next, { xp: done * XP.quest }) : next);
 }
 
 export function emptyUnitProgress(unitId: string, level: Level): UnitProgress {
@@ -72,7 +76,7 @@ export async function markPartDone(unit: Unit, part: UnitPart): Promise<UnitProg
   if (first) p.done = [...p.done, part];
   p.updatedAt = Date.now();
   await s.putUnit(p);
-  if (first) await bumpToday({ xp: XP.unitPart });
+  if (first) await bumpToday({ xp: XP.unitPart, parts: 1 });
   if (part === 'vocab')
     await addWordCards(
       unit.vocab.map((v) => v.id),
@@ -110,6 +114,7 @@ export async function recordExercise(
   await bumpToday({
     xp,
     exercises: 1,
+    ...(o.verdict === 'correct' && ex.type !== 'writing' ? { correct: 1 } : {}),
     ...(skill ? { skills: { [skill]: [Math.max(0, Math.min(1, o.score)), 1] } } : {}),
   });
   const existing = await s.getMistake(ex.id);
@@ -190,6 +195,6 @@ export async function addStudySeconds(seconds: number): Promise<void> {
 
 /** Ghi một lượt chơi: cộng XP và thời gian học vào hôm nay. */
 export async function recordGame(xp: number, seconds: number): Promise<void> {
-  await bumpToday({ xp, seconds });
+  await bumpToday({ xp, seconds, games: 1 });
   notifyProgress();
 }
