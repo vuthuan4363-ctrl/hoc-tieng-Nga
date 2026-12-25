@@ -41,6 +41,7 @@ FORM_GRAMMEMES = {
     "fem": ({"femn", "sing", "nomn"}, "ADJF"),
     "neut": ({"neut", "sing", "nomn"}, "ADJF"),
     "plural": ({"plur", "nomn"}, "ADJF"),
+    "comp": ({"COMP"}, "ADJF"),
 }
 # Từ gốc cổ mà OpenCorpora dùng làm dạng từ điển, khác dạng hiện đại ghi trong nội dung.
 LEMMA_ALIASES = {"счастие": "счастье"}
@@ -173,6 +174,12 @@ def main() -> int:
                     tense = "futr" if "perf" in p.tag else "pres"
                     f = p.inflect(PERSON_FORMS[field] | {tense})
                     got = f.word if f else None
+            if got is None and field == "comp" and p is not None:
+                # pymorphy3 xếp một số dạng so sánh hơn vào trạng từ (вы́ше → высоко́, ни́же → низко́), nên bảng
+                # dạng của tính từ không có. Chấp nhận khi chính dạng đó được phân tích là COMP của từ cùng gốc.
+                stem = key(lemma)[:4]
+                if any("COMP" in q.tag and key(q.normal_form)[:4] == stem for q in morph.parse(plain(value))):
+                    got = plain(value)
             ok = None if got is None else key(got) == key(value)
             if ok is False and field in FORM_GRAMMEMES:
                 # Chấp nhận biến thể chuẩn khác mà pymorphy3 cũng có trong bảng dạng (учители / учителя́).

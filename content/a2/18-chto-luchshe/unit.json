@@ -1,0 +1,1880 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-18",
+  "level": "a2",
+  "order": 18,
+  "titleRu": "Что лу́чше?",
+  "titleVi": "Cái nào tốt hơn? · so sánh hơn và so sánh nhất",
+  "minutes": 50,
+  "art": "compare",
+  "topics": ["mua sắm", "thành phố", "thời tiết"],
+  "goals": [
+    "So sánh hai đồ vật khi mua sắm: ле́гче, быстре́е, доро́же, лу́чше.",
+    "Dùng đúng «, чем + cùng cách» hoặc cách 2 (быстре́е телефо́на).",
+    "Nói «hơn nhiều», «hơn bao nhiêu»: гора́здо лу́чше, доро́же на де́сять ты́сяч.",
+    "Nói «nhất» bằng са́мый, лу́чший, бо́льше всего́.",
+    "Đọc đúng trọng âm của dạng so sánh hơn: быстре́е nhưng краси́вее."
+  ],
+  "vocab": [
+    {
+      "id": "bystryj",
+      "ru": "бы́стрый",
+      "ipa": "ˈbɨstrɨj",
+      "vi": ["nhanh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "бы́страя",
+        "neut": "бы́строе",
+        "plural": "бы́стрые",
+        "comp": "быстре́е"
+      },
+      "note": "Trạng từ: бы́стро (đã học). So sánh hơn của cả hai đều là быстре́е.",
+      "examples": [
+        {
+          "ru": "Э́тот ноутбу́к быстре́е, чем тот.",
+          "vi": "Chiếc laptop này nhanh hơn chiếc kia."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "medlennyj",
+      "ru": "ме́дленный",
+      "ipa": "ˈmʲedlʲɪnːɨj",
+      "vi": ["chậm"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ме́дленная",
+        "neut": "ме́дленное",
+        "plural": "ме́дленные",
+        "comp": "ме́дленнее"
+      },
+      "note": "Trái nghĩa: бы́стрый. Trạng từ: ме́дленно (nói chậm: говори́те ме́дленнее, пожа́луйста).",
+      "examples": [
+        {
+          "ru": "Ста́рый телефо́н ме́дленнее но́вого.",
+          "vi": "Điện thoại cũ chậm hơn điện thoại mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prostoj",
+      "ru": "просто́й",
+      "ipa": "prɐˈstoj",
+      "vi": ["đơn giản, dễ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "проста́я",
+        "neut": "просто́е",
+        "plural": "просты́е",
+        "comp": "про́ще"
+      },
+      "note": "So sánh hơn bất quy tắc: про́ще.",
+      "examples": [
+        {
+          "ru": "Э́та моде́ль про́ще и деше́вле.",
+          "vi": "Mẫu này đơn giản hơn và rẻ hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "slozhnyj",
+      "ru": "сло́жный",
+      "ipa": "ˈsloʐnɨj",
+      "vi": ["phức tạp, khó"],
+      "pos": "adj",
+      "forms": {
+        "fem": "сло́жная",
+        "neut": "сло́жное",
+        "plural": "сло́жные",
+        "comp": "сложне́е"
+      },
+      "note": "Trái nghĩa: просто́й.",
+      "examples": [
+        {
+          "ru": "Ру́сская грамма́тика сложне́е, чем вьетна́мская.",
+          "vi": "Ngữ pháp tiếng Nga phức tạp hơn ngữ pháp tiếng Việt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "populyarnyj",
+      "ru": "популя́рный",
+      "ipa": "pəpʊˈlʲarnɨj",
+      "vi": ["phổ biến, được ưa chuộng"],
+      "pos": "adj",
+      "forms": {
+        "fem": "популя́рная",
+        "neut": "популя́рное",
+        "plural": "популя́рные",
+        "comp": "популя́рнее"
+      },
+      "examples": [
+        {
+          "ru": "Кака́я моде́ль са́мая популя́рная?",
+          "vi": "Mẫu nào được ưa chuộng nhất?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "samyj",
+      "ru": "са́мый",
+      "ipa": "ˈsamɨj",
+      "vi": ["nhất (đứng trước tính từ)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "са́мая",
+        "neut": "са́мое",
+        "plural": "са́мые"
+      },
+      "note": "са́мый + tính từ, cả hai hoà hợp với danh từ: са́мая краси́вая у́лица, в са́мом це́нтре.",
+      "examples": [
+        {
+          "ru": "Москва́ — са́мый большо́й го́род Росси́и.",
+          "vi": "Moskva là thành phố lớn nhất nước Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chem",
+      "ru": "чем",
+      "ipa": "t͡ɕem",
+      "vi": ["hơn (so với)"],
+      "pos": "conj",
+      "note": "Trước чем luôn có dấu phẩy. Sau чем dùng cùng cách với vế thứ nhất: в Москве́ — в Ха́ное.",
+      "examples": [
+        {
+          "ru": "В Москве́ холодне́е, чем в Ха́ное.",
+          "vi": "Ở Moskva lạnh hơn ở Hà Nội."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gorazdo",
+      "ru": "гора́здо",
+      "ipa": "ɡɐˈrazdə",
+      "vi": ["hơn nhiều, … hơn hẳn"],
+      "pos": "adv",
+      "note": "Chỉ đi với so sánh hơn: гора́здо лу́чше. Không nói «о́чень лу́чше».",
+      "examples": [
+        {
+          "ru": "Э́тот телефо́н гора́здо лу́чше.",
+          "vi": "Chiếc điện thoại này tốt hơn hẳn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "namnogo",
+      "ru": "намно́го",
+      "ipa": "nɐˈmnoɡə",
+      "vi": ["hơn nhiều"],
+      "pos": "adv",
+      "note": "Nghĩa như гора́здо, dùng trong khẩu ngữ nhiều hơn.",
+      "examples": [
+        {
+          "ru": "Ле́том в Ха́ное намно́го жа́рче.",
+          "vi": "Mùa hè ở Hà Nội nóng hơn nhiều."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tot",
+      "ru": "тот",
+      "ipa": "tot",
+      "vi": ["kia, đó (chỉ vật ở xa)"],
+      "pos": "pron",
+      "forms": {
+        "fem": "та",
+        "neut": "то",
+        "plural": "те"
+      },
+      "note": "э́тот (này) — тот (kia). Chia như э́тот: того́, тому́, тем, о том.",
+      "examples": [
+        {
+          "ru": "Мне нра́вится не э́та, а та су́мка.",
+          "vi": "Tôi thích không phải cái túi này mà là cái kia."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "noutbuk",
+      "ru": "ноутбу́к",
+      "ipa": "nəʊtˈbuk",
+      "vi": ["máy tính xách tay, laptop"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ноутбу́ка",
+        "nomPl": "ноутбу́ки"
+      },
+      "viNote": "о và у đọc liền, không thành hai âm tiết riêng: [nəʊtˈbuk]; б trước к đọc [p].",
+      "examples": [
+        {
+          "ru": "Мне ну́жно купи́ть но́вый ноутбу́к для учёбы.",
+          "vi": "Tôi cần mua một chiếc laptop mới để học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["ноутбу́к", "ноутбу́ка", "ноутбу́ку", "ноутбу́к", "ноутбу́ком", "ноутбу́ке"],
+        "pl": ["ноутбу́ки", "ноутбу́ков", "ноутбу́кам", "ноутбу́ки", "ноутбу́ками", "ноутбу́ках"]
+      }
+    },
+    {
+      "id": "kamera",
+      "ru": "ка́мера",
+      "ipa": "ˈkamʲɪrə",
+      "vi": ["máy ảnh, camera"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ка́меры",
+        "nomPl": "ка́меры"
+      },
+      "examples": [
+        {
+          "ru": "У э́того телефо́на ка́мера лу́чше.",
+          "vi": "Điện thoại này có camera tốt hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["ка́мера", "ка́меры", "ка́мере", "ка́меру", "ка́мерой", "ка́мере"],
+        "pl": ["ка́меры", "ка́мер", "ка́мерам", "ка́меры", "ка́мерами", "ка́мерах"]
+      }
+    },
+    {
+      "id": "model",
+      "ru": "моде́ль",
+      "ipa": "mɐˈdɛlʲ",
+      "vi": ["mẫu (sản phẩm)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "моде́ли",
+        "nomPl": "моде́ли"
+      },
+      "viNote": "д trước е ở đây đọc cứng: [mɐˈdɛlʲ], như nhiều từ mượn.",
+      "examples": [
+        {
+          "ru": "Э́то но́вая моде́ль?",
+          "vi": "Đây là mẫu mới à?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["моде́ль", "моде́ли", "моде́ли", "моде́ль", "моде́лью", "моде́ли"],
+        "pl": ["моде́ли", "моде́лей", "моде́лям", "моде́ли", "моде́лями", "моде́лях"]
+      }
+    },
+    {
+      "id": "kachestvo",
+      "ru": "ка́чество",
+      "ipa": "ˈkat͡ɕɪstvə",
+      "vi": ["chất lượng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "ка́чества"
+      },
+      "examples": [
+        {
+          "ru": "Цена́ ни́же, но и ка́чество ху́же.",
+          "vi": "Giá thấp hơn, nhưng chất lượng cũng kém hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["ка́чество", "ка́чества", "ка́честву", "ка́чество", "ка́чеством", "ка́честве"]
+      }
+    },
+    {
+      "id": "skidka",
+      "ru": "ски́дка",
+      "ipa": "ˈskʲitkə",
+      "vi": ["sự giảm giá"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ски́дки",
+        "nomPl": "ски́дки"
+      },
+      "note": "со ски́дкой = được giảm giá.",
+      "viNote": "д trước к đọc [t]: [ˈskʲitkə].",
+      "examples": [
+        {
+          "ru": "Сего́дня на все ноутбу́ки ски́дка.",
+          "vi": "Hôm nay tất cả laptop đều giảm giá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["ски́дка", "ски́дки", "ски́дке", "ски́дку", "ски́дкой", "ски́дке"],
+        "pl": ["ски́дки", "ски́док", "ски́дкам", "ски́дки", "ски́дками", "ски́дках"]
+      }
+    },
+    {
+      "id": "sravnit",
+      "ru": "сравни́ть",
+      "ipa": "srɐvˈnʲitʲ",
+      "vi": ["so sánh (một lần, xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "sravnivat",
+      "forms": {
+        "pres1sg": "сравню́",
+        "pres2sg": "сравни́шь",
+        "pres3pl": "сравня́т",
+        "pastM": "сравни́л",
+        "pastF": "сравни́ла",
+        "pastPl": "сравни́ли"
+      },
+      "note": "сравни́ть что с чем: сравни́ть Москву́ с Ха́ноем (с + cách 5).",
+      "examples": [
+        {
+          "ru": "Дава́й сравни́м э́ти две моде́ли.",
+          "vi": "Mình so sánh hai mẫu này đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sravnivat",
+      "ru": "сра́внивать",
+      "ipa": "ˈsravnʲɪvətʲ",
+      "vi": ["so sánh (quá trình, nhiều lần)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "sravnit",
+      "forms": {
+        "pres1sg": "сра́вниваю",
+        "pres2sg": "сра́вниваешь",
+        "pres3pl": "сра́внивают",
+        "pastM": "сра́внивал",
+        "pastF": "сра́внивала",
+        "pastPl": "сра́внивали"
+      },
+      "examples": [
+        {
+          "ru": "Я всегда́ сра́вниваю це́ны.",
+          "vi": "Tôi luôn so sánh giá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vybrat",
+      "ru": "вы́брать",
+      "ipa": "ˈvɨbrətʲ",
+      "vi": ["chọn (một lần, xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vybirat",
+      "forms": {
+        "pres1sg": "вы́беру",
+        "pres2sg": "вы́берешь",
+        "pres3pl": "вы́берут",
+        "pastM": "вы́брал",
+        "pastF": "вы́брала",
+        "pastPl": "вы́брали"
+      },
+      "note": "Như вы́йти: ở СВ, вы́- luôn mang trọng âm (вы́беру, вы́брала).",
+      "examples": [
+        {
+          "ru": "Я вы́брала э́тот ноутбу́к.",
+          "vi": "Tôi đã chọn chiếc laptop này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vybirat",
+      "ru": "выбира́ть",
+      "ipa": "vɨbʲɪˈratʲ",
+      "vi": ["chọn (quá trình, lựa chọn)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vybrat",
+      "forms": {
+        "pres1sg": "выбира́ю",
+        "pres2sg": "выбира́ешь",
+        "pres3pl": "выбира́ют",
+        "pastM": "выбира́л",
+        "pastF": "выбира́ла",
+        "pastPl": "выбира́ли"
+      },
+      "examples": [
+        {
+          "ru": "Ка́тя до́лго выбира́ла пода́рок.",
+          "vi": "Katya chọn quà rất lâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "naoborot",
+      "ru": "наоборо́т",
+      "ipa": "nəɐbɐˈrot",
+      "vi": ["ngược lại"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я ду́мала, что тут доро́же, а тут, наоборо́т, деше́вле.",
+          "vi": "Tôi tưởng ở đây đắt hơn, nhưng ngược lại, ở đây rẻ hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Chọn mua laptop",
+    "situation": "Lan cần một chiếc laptop để học. Lan và Katya vào cửa hàng điện tử so sánh hai mẫu.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn người Nga",
+        "voice": "baya"
+      },
+      {
+        "id": "seller",
+        "name": "Продавщи́ца",
+        "role": "nhân viên bán hàng",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "seller",
+        "ru": "Здра́вствуйте! Вам помо́чь?",
+        "vi": "Xin chào! Tôi giúp gì được ạ?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, мне ну́жно купи́ть ноутбу́к для учёбы. Како́й лу́чше?",
+        "vi": "Vâng, tôi cần một chiếc laptop để học. Nên mua chiếc nào ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Посмотри́те на э́ти две моде́ли. Э́тот ноутбу́к ле́гче и быстре́е.",
+        "vi": "Chị xem hai mẫu này. Chiếc này nhẹ hơn và nhanh hơn."
+      },
+      {
+        "speaker": "katya",
+        "ru": "А ско́лько он сто́ит?",
+        "vi": "Thế nó giá bao nhiêu ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "Пятьдеся́т ты́сяч. А тот деше́вле — со́рок ты́сяч, но он тяжеле́е.",
+        "vi": "Năm mươi nghìn. Còn chiếc kia rẻ hơn, bốn mươi nghìn, nhưng nặng hơn."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А у како́го ка́мера лу́чше?",
+        "vi": "Thế chiếc nào camera tốt hơn ạ?"
+      },
+      {
+        "speaker": "seller",
+        "ru": "У пе́рвого. Э́то са́мая популя́рная моде́ль в на́шем магази́не.",
+        "vi": "Chiếc thứ nhất. Đây là mẫu bán chạy nhất ở cửa hàng chúng tôi."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Лан, по-мо́ему, лёгкий ноутбу́к гора́здо удо́бнее. Ты ка́ждый день е́здишь в университе́т.",
+        "vi": "Lan à, mình nghĩ laptop nhẹ tiện hơn hẳn. Bạn ngày nào cũng đi đến trường mà."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, но он доро́же на де́сять ты́сяч.",
+        "vi": "Ừ, nhưng nó đắt hơn mười nghìn."
+      },
+      {
+        "speaker": "seller",
+        "ru": "Сего́дня на него́ ски́дка — де́сять проце́нтов.",
+        "vi": "Hôm nay chiếc này được giảm giá mười phần trăm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Пра́вда? Тогда́ э́то не так до́рого. Я вы́беру пе́рвый.",
+        "vi": "Thật ạ? Thế thì không đắt lắm. Tôi sẽ chọn chiếc thứ nhất."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Пра́вильно. Лу́чше плати́ть немно́го бо́льше, но купи́ть хоро́шую вещь.",
+        "vi": "Đúng đấy. Thà trả thêm một chút nhưng mua được đồ tốt."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "So sánh hơn: быстре́е, лу́чше; чем hoặc cách 2",
+      "id": "a2-18.g.comparative",
+      "summary": "Dạng so sánh hơn thường thêm -ее vào gốc tính từ: бы́стрый → быстре́е, интере́сный → интере́снее. Một số từ hay dùng có dạng riêng: лу́чше, ху́же, бо́льше, ме́ньше, доро́же, деше́вле, про́ще. Dạng này không đổi theo giống, số, cách. So với ai, cái gì: «, чем + cùng cách» hoặc cách 2 không có чем.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Dạng đều: gốc + -ее",
+          "head": ["Tính từ", "So sánh hơn", "Ghi chú"],
+          "rows": [
+            ["бы́стрый, тёплый, холо́дный", "быстре́е, тепле́е, холодне́е", "từ ngắn: thường nhấn -е́е"],
+            ["сло́жный, тру́дный, дли́нный", "сложне́е, трудне́е, длинне́е", "từ ngắn: thường nhấn -е́е"],
+            [
+              "интере́сный, краси́вый, удо́бный",
+              "интере́снее, краси́вее, удо́бнее",
+              "từ dài: giữ trọng âm gốc"
+            ],
+            ["ме́дленный, популя́рный", "ме́дленнее, популя́рнее", "từ dài: giữ trọng âm gốc"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Dạng riêng cần thuộc",
+          "head": ["Tính từ", "So sánh hơn"],
+          "rows": [
+            ["хоро́ший / плохо́й", "лу́чше / ху́же"],
+            ["большо́й / ма́ленький", "бо́льше / ме́ньше"],
+            ["дорого́й / дешёвый", "доро́же / деше́вле"],
+            ["лёгкий / просто́й", "ле́гче / про́ще"],
+            ["высо́кий / ни́зкий", "вы́ше / ни́же"],
+            ["молодо́й / коро́ткий / ти́хий", "моло́же / коро́че / ти́ше"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "So với cái gì: hai cách",
+          "head": ["Cách nói", "Ví dụ", "Khi nào"],
+          "rows": [
+            [", чем + cùng cách", "Ноутбу́к быстре́е, чем телефо́н.", "luôn dùng được"],
+            ["cách 2, không có чем", "Ноутбу́к быстре́е телефо́на.", "khi vế thứ nhất ở cách 1"],
+            [", чем + giới từ", "В Москве́ холодне́е, чем в Ха́ное.", "có giới từ → chỉ dùng чем"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "гора́здо, намно́го — không phải о́чень",
+          "text": "Muốn nói «hơn nhiều» thì dùng гора́здо hoặc намно́го: гора́здо лу́чше, намно́го деше́вле. Không nói «о́чень лу́чше». Hơn bao nhiêu: на + cách 4: доро́же на де́сять ты́сяч, ста́рше на два го́да."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Э́тот ноутбу́к ле́гче и быстре́е.",
+              "vi": "Chiếc laptop này nhẹ hơn và nhanh hơn."
+            },
+            {
+              "ru": "Сестра́ ста́рше меня́ на три го́да.",
+              "vi": "Chị gái hơn tôi ba tuổi."
+            },
+            {
+              "ru": "Говори́те, пожа́луйста, ме́дленнее.",
+              "vi": "Xin hãy nói chậm hơn."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt thêm «hơn» sau tính từ (nhanh hơn); tiếng Nga đổi đuôi tính từ: быстре́е. «Hơn» trong «nhanh hơn laptop» là чем hoặc cách 2.",
+        "Dạng so sánh hơn không hoà hợp: э́тот ноутбу́к быстре́е, э́та моде́ль быстре́е, э́ти моде́ли быстре́е — giống như tính từ tiếng Việt không đổi.",
+        "«Đắt hơn mười nghìn» = доро́же на де́сять ты́сяч: con số đứng sau на, không đứng ngay sau tính từ như tiếng Việt."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "So sánh nhất: са́мый + tính từ; лу́чший",
+      "id": "a2-18.g.superlative",
+      "summary": "So sánh nhất thường dùng са́мый đứng trước tính từ. Cả са́мый và tính từ đều hoà hợp với danh từ về giống, số, cách: са́мый большо́й го́род, са́мая популя́рная моде́ль, в са́мом це́нтре. лу́чший (tốt nhất) tự mang nghĩa «nhất». «… nhất trong tất cả» = бо́льше всего́ / лу́чше всех.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "са́мый hoà hợp như tính từ",
+          "head": ["Giống, số", "Ví dụ"],
+          "rows": [
+            ["giống đực", "са́мый бы́стрый ноутбу́к"],
+            ["giống cái", "са́мая популя́рная моде́ль"],
+            ["giống trung", "са́мое вку́сное моро́женое"],
+            ["số nhiều", "са́мые дешёвые телефо́ны"],
+            ["cách 6", "в са́мом большо́м магази́не"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "лу́чший — tốt nhất",
+          "text": "лу́чший đã có nghĩa «tốt nhất», không thêm са́мый: моя́ лу́чшая подру́га (bạn thân nhất của tôi). Với động từ, «nhất» là всего́ (so với mọi thứ) hoặc всех (so với mọi người): Мне бо́льше всего́ нра́вится зима́. Ка́тя поёт лу́чше всех."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Москва́ — са́мый большо́й го́род Росси́и.",
+              "vi": "Moskva là thành phố lớn nhất nước Nga."
+            },
+            {
+              "ru": "Э́то са́мая популя́рная моде́ль в на́шем магази́не.",
+              "vi": "Đây là mẫu bán chạy nhất ở cửa hàng chúng tôi."
+            },
+            {
+              "ru": "Мне бо́льше всего́ нра́вится ле́то.",
+              "vi": "Tôi thích mùa hè nhất."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «lớn nhất» đặt «nhất» sau tính từ; tiếng Nga đặt са́мый trước và chia cả hai: в са́мом большо́м го́роде.",
+        "«Bạn thân nhất» = лу́чший друг / лу́чшая подру́га, không phải «са́мый хоро́ший друг» (nói vậy vẫn hiểu nhưng kém tự nhiên)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm của dạng so sánh hơn",
+    "id": "a2-18.pr.comp-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở tính từ ngắn (hai âm tiết), trọng âm thường chuyển sang đuôi -е́е: бы́стрый → быстре́е, тёплый → тепле́е, сло́жный → сложне́е. Ở tính từ dài hơn, trọng âm giữ nguyên chỗ cũ: интере́сный → интере́снее, краси́вый → краси́вее. Dạng riêng nhấn ở âm tiết đầu: лу́чше, ху́же, бо́льше, ме́ньше, доро́же, деше́вле."
+      },
+      {
+        "kind": "table",
+        "caption": "Nghe và so sánh",
+        "head": ["Tính từ", "So sánh hơn", "Trọng âm"],
+        "rows": [
+          ["бы́стрый", "быстре́е", "chuyển sang đuôi"],
+          ["тёплый", "тепле́е", "chuyển sang đuôi; ё thành е"],
+          ["краси́вый", "краси́вее", "giữ nguyên"],
+          ["дорого́й", "доро́же", "chuyển lên gốc"],
+          ["дешёвый", "деше́вле", "chuyển; ё thành е"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Đuôi -ее có hai nguyên âm е liền nhau, đều phải đọc: быстре́е [bɨˈstrʲeje], không nuốt mất е cuối. Khi đuôi không nhấn, hai е đọc nhẹ, gần [ɪjɪ]: краси́вее [krɐˈsʲivʲɪjɪ]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Говори́те, пожа́луйста, ме́дленнее.",
+        "vi": "Xin hãy nói chậm hơn."
+      },
+      {
+        "ru": "Сего́дня тепле́е, чем вчера́.",
+        "vi": "Hôm nay ấm hơn hôm qua."
+      },
+      {
+        "ru": "Э́та моде́ль краси́вее, но доро́же.",
+        "vi": "Mẫu này đẹp hơn nhưng đắt hơn."
+      },
+      {
+        "ru": "Ле́гче сказа́ть, чем сде́лать.",
+        "vi": "Nói thì dễ hơn làm."
+      }
+    ],
+    "exercises": ["a2-18.p17", "a2-18.p18", "a2-18.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-18.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ноутбу́к",
+          "right": "laptop"
+        },
+        {
+          "left": "ка́мера",
+          "right": "camera"
+        },
+        {
+          "left": "моде́ль",
+          "right": "mẫu sản phẩm"
+        },
+        {
+          "left": "ка́чество",
+          "right": "chất lượng"
+        },
+        {
+          "left": "ски́дка",
+          "right": "giảm giá"
+        },
+        {
+          "left": "наоборо́т",
+          "right": "ngược lại"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p02",
+      "type": "match",
+      "instruction": "Nối tính từ với dạng so sánh hơn.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "хоро́ший",
+          "right": "лу́чше"
+        },
+        {
+          "left": "плохо́й",
+          "right": "ху́же"
+        },
+        {
+          "left": "большо́й",
+          "right": "бо́льше"
+        },
+        {
+          "left": "дорого́й",
+          "right": "доро́же"
+        },
+        {
+          "left": "просто́й",
+          "right": "про́ще"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 1,
+      "text": "Э́тот ноутбу́к [[0]], чем тот.",
+      "translation": "Chiếc laptop này nhanh hơn chiếc kia.",
+      "gaps": [
+        {
+          "answers": ["быстре́е"],
+          "options": ["быстре́е", "бы́стрый", "са́мый бы́стрый"],
+          "traps": [
+            {
+              "answer": "бы́стрый",
+              "explain": "Có чем phía sau → cần dạng so sánh hơn: быстре́е."
+            },
+            {
+              "answer": "са́мый бы́стрый",
+              "explain": "са́мый là so sánh nhất (nhất); ở đây so hai cái → быстре́е."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 1,
+      "text": "Э́та моде́ль [[0]], но доро́же.",
+      "translation": "Mẫu này tốt hơn nhưng đắt hơn.",
+      "gaps": [
+        {
+          "answers": ["лу́чше"],
+          "options": ["лу́чше", "хоро́шее", "хороше́е"],
+          "traps": [
+            {
+              "answer": "хоро́шее",
+              "explain": "хоро́шее là tính từ giống trung, không phải so sánh hơn."
+            },
+            {
+              "answer": "хороше́е",
+              "explain": "хоро́ший có dạng riêng: лу́чше."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 2,
+      "text": "Ноутбу́к быстре́е [[0]].",
+      "translation": "Laptop nhanh hơn điện thoại.",
+      "gaps": [
+        {
+          "answers": ["телефо́на"],
+          "options": ["телефо́на", "телефо́н", "телефо́ном"],
+          "traps": [
+            {
+              "answer": "телефо́н",
+              "explain": "Không có чем thì vế được so sánh ở cách 2: телефо́на."
+            },
+            {
+              "answer": "телефо́ном",
+              "explain": "Cách 5 không dùng để so sánh. Cách 2: телефо́на."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p06",
+      "type": "gap",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 2,
+      "text": "В Москве́ холодне́е, чем [[0]].",
+      "translation": "Ở Moskva lạnh hơn ở Hà Nội.",
+      "gaps": [
+        {
+          "answers": ["в Ха́ное"],
+          "options": ["в Ха́ное", "Ха́ноя", "Ха́ной"],
+          "traps": [
+            {
+              "answer": "Ха́ноя",
+              "explain": "Vế thứ nhất có giới từ (в Москве́) → dùng чем + cùng giới từ: в Ха́ное."
+            },
+            {
+              "answer": "Ха́ной",
+              "explain": "Sau чем dùng cùng cách với vế thứ nhất: в Москве́ — в Ха́ное."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 2,
+      "text": "Э́тот телефо́н [[0]] лу́чше.",
+      "translation": "Chiếc điện thoại này tốt hơn hẳn.",
+      "gaps": [
+        {
+          "answers": ["гора́здо"],
+          "options": ["гора́здо", "о́чень", "са́мый"],
+          "traps": [
+            {
+              "answer": "о́чень",
+              "explain": "Với so sánh hơn không dùng о́чень. Nói гора́здо лу́чше hoặc намно́го лу́чше."
+            },
+            {
+              "answer": "са́мый",
+              "explain": "са́мый đi với tính từ thường để tạo so sánh nhất, không đi với лу́чше."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p08",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 2,
+      "text": "Сестра́ ста́рше меня́ [[0]] три го́да.",
+      "translation": "Chị gái hơn tôi ba tuổi.",
+      "gaps": [
+        {
+          "answers": ["на"],
+          "options": ["на", "в", "за"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Hơn bao nhiêu: на + cách 4 (на три го́да)."
+            },
+            {
+              "answer": "за",
+              "explain": "за + cách 4 là «trong (bao lâu)». Hơn bao nhiêu → на."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p09",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.superlative",
+      "difficulty": 1,
+      "text": "Москва́ — [[0]] большо́й го́род Росси́и.",
+      "translation": "Moskva là thành phố lớn nhất nước Nga.",
+      "gaps": [
+        {
+          "answers": ["са́мый"],
+          "options": ["са́мый", "са́мая", "бо́льше"],
+          "traps": [
+            {
+              "answer": "са́мая",
+              "explain": "са́мый hoà hợp với го́род (giống đực) → са́мый."
+            },
+            {
+              "answer": "бо́льше",
+              "explain": "бо́льше là so sánh hơn. «Lớn nhất» → са́мый большо́й."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p10",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.superlative",
+      "difficulty": 1,
+      "text": "Э́то [[0]] популя́рная моде́ль.",
+      "translation": "Đây là mẫu được ưa chuộng nhất.",
+      "gaps": [
+        {
+          "answers": ["са́мая"],
+          "options": ["са́мая", "са́мый", "са́мое"],
+          "traps": [
+            {
+              "answer": "са́мый",
+              "explain": "моде́ль là giống cái → са́мая."
+            },
+            {
+              "answer": "са́мое",
+              "explain": "моде́ль là giống cái → са́мая."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p11",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.superlative",
+      "difficulty": 2,
+      "text": "Мы живём в [[0]] це́нтре го́рода.",
+      "translation": "Chúng tôi sống ngay ở trung tâm thành phố.",
+      "gaps": [
+        {
+          "answers": ["са́мом"],
+          "options": ["са́мом", "са́мый", "са́мой"],
+          "traps": [
+            {
+              "answer": "са́мый",
+              "explain": "Sau в (ở đâu) danh từ ở cách 6: в це́нтре → в са́мом це́нтре."
+            },
+            {
+              "answer": "са́мой",
+              "explain": "це́нтр là giống đực: в са́мом це́нтре."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p12",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.superlative",
+      "difficulty": 2,
+      "text": "Ка́тя — моя́ [[0]] подру́га.",
+      "translation": "Katya là bạn thân nhất của tôi.",
+      "gaps": [
+        {
+          "answers": ["лу́чшая"],
+          "options": ["лу́чшая", "лу́чше", "са́мая лу́чше"],
+          "traps": [
+            {
+              "answer": "лу́чше",
+              "explain": "лу́чше là so sánh hơn (tốt hơn). Đứng trước danh từ → tính từ лу́чшая."
+            },
+            {
+              "answer": "са́мая лу́чше",
+              "explain": "Không ghép са́мая với лу́чше. Nói лу́чшая подру́га."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p13",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 2,
+      "prompt": "Chọn câu đúng: «Hôm nay ấm hơn hôm qua.»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Сего́дня тепле́е, чем вчера́.",
+          "correct": true,
+          "explain": "тепле́е + , чем + вчера́."
+        },
+        {
+          "text": "Сего́дня тепле́е вчера́.",
+          "correct": false,
+          "explain": "вчера́ là trạng từ, không có cách 2. Phải dùng чем."
+        },
+        {
+          "text": "Сего́дня о́чень тепле́е, чем вчера́.",
+          "correct": false,
+          "explain": "Không dùng о́чень với so sánh hơn."
+        },
+        {
+          "text": "Сего́дня тёплый, чем вчера́.",
+          "correct": false,
+          "explain": "Có чем thì cần so sánh hơn: тепле́е."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p14",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.superlative",
+      "difficulty": 2,
+      "prompt": "Chọn câu đúng: «Tôi thích mùa hè nhất.»",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Мне бо́льше всего́ нра́вится ле́то.",
+          "correct": true,
+          "explain": "«nhất» với động từ: бо́льше всего́."
+        },
+        {
+          "text": "Мне са́мый нра́вится ле́то.",
+          "correct": false,
+          "explain": "са́мый chỉ đứng trước tính từ, không đi với động từ."
+        },
+        {
+          "text": "Мне бо́льше нра́вится ле́то всего́.",
+          "correct": false,
+          "explain": "Giữ бо́льше всего́ đi liền nhau, trước động từ."
+        },
+        {
+          "text": "Мне лу́чший нра́вится ле́то.",
+          "correct": false,
+          "explain": "лу́чший là tính từ, cần danh từ đi kèm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p15",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 2,
+      "source": "Мой телефо́н ста́рый. Твой телефо́н но́вый.",
+      "task": "Viết thành một câu: điện thoại của bạn mới hơn điện thoại của tôi (dùng чем).",
+      "answers": ["Твой телефо́н нове́е, чем мой.", "Твой телефо́н нове́е, чем мой телефо́н."],
+      "traps": [
+        {
+          "answer": "Твой телефо́н нове́е мой.",
+          "explain": "Không có чем thì vế sau ở cách 2: моего́. Hoặc dùng чем мой."
+        },
+        {
+          "answer": "Твой телефо́н но́вый, чем мой.",
+          "explain": "Có чем thì cần so sánh hơn: нове́е."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p16",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 2,
+      "source": "Ноутбу́к быстре́е, чем телефо́н.",
+      "task": "Viết lại không dùng чем.",
+      "answers": ["Ноутбу́к быстре́е телефо́на."],
+      "traps": [
+        {
+          "answer": "Ноутбу́к быстре́е телефо́н.",
+          "explain": "Không có чем → cách 2: телефо́на."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Сего́дня тепле́е, чем вчера́."
+      },
+      "prompt": "Trong «тепле́е», âm tiết nào được nhấn?",
+      "options": [
+        {
+          "text": "-ле́-",
+          "correct": true,
+          "explain": "тепле́е: trọng âm chuyển sang đuôi -е́е."
+        },
+        {
+          "text": "те-",
+          "correct": false,
+          "explain": "тёплый nhấn ở gốc, nhưng тепле́е nhấn ở đuôi."
+        },
+        {
+          "text": "-е (cuối)",
+          "correct": false,
+          "explain": "е cuối đọc nhẹ; trọng âm ở е thứ nhất của -е́е."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "Từ ngắn nhấn -е́е (быстре́е, тепле́е); từ dài giữ trọng âm gốc (краси́вее, интере́снее); dạng riêng nhấn âm tiết đầu (лу́чше, доро́же, деше́вле, про́ще).",
+      "words": [
+        "быстре́е",
+        "тепле́е",
+        "краси́вее",
+        "интере́снее",
+        "лу́чше",
+        "доро́же",
+        "деше́вле",
+        "про́ще"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Từ nào nhấn ở đuôi -е́е?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "сложне́е",
+          "correct": true,
+          "explain": "сло́жный có hai âm tiết → trọng âm chuyển sang đuôi: сложне́е."
+        },
+        {
+          "text": "краси́вее",
+          "correct": false,
+          "explain": "краси́вый là từ dài → giữ trọng âm gốc: краси́вее."
+        },
+        {
+          "text": "популя́рнее",
+          "correct": false,
+          "explain": "Từ dài → giữ trọng âm gốc: популя́рнее."
+        },
+        {
+          "text": "удо́бнее",
+          "correct": false,
+          "explain": "Giữ trọng âm gốc: удо́бнее."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Chiếc laptop này nhẹ hơn và nhanh hơn.",
+      "answers": ["Э́тот ноутбу́к ле́гче и быстре́е."],
+      "traps": [
+        {
+          "answer": "Э́тот ноутбу́к лёгкий и бы́стрый.",
+          "explain": "Câu tiếng Việt có «hơn» → ле́гче и быстре́е."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Xin hãy nói chậm hơn.",
+      "answers": [
+        "Говори́те, пожа́луйста, ме́дленнее.",
+        "Говори́те ме́дленнее, пожа́луйста.",
+        "Пожа́луйста, говори́те ме́дленнее."
+      ],
+      "traps": [
+        {
+          "answer": "Говори́те, пожа́луйста, ме́дленно.",
+          "explain": "«Chậm hơn» → ме́дленнее."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-18.g.comparative",
+      "difficulty": 2,
+      "explain": "Không dùng о́чень với so sánh hơn: гора́здо лу́чше hoặc намно́го лу́чше.",
+      "sentence": "Э́тот телефо́н о́чень лу́чше.",
+      "errorIndex": 2,
+      "corrections": ["гора́здо", "намно́го"],
+      "translation": "Chiếc điện thoại này tốt hơn hẳn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-18.g.superlative",
+      "difficulty": 2,
+      "explain": "са́мый hoà hợp với моде́ль (giống cái): са́мая популя́рная моде́ль.",
+      "sentence": "Э́то са́мый популя́рная моде́ль.",
+      "errorIndex": 2,
+      "corrections": ["са́мая"],
+      "translation": "Đây là mẫu được ưa chuộng nhất.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Ле́том в Ха́ное намно́го жа́рче, чем в Москве́.",
+      "alternatives": ["В Ха́ное ле́том намно́го жа́рче, чем в Москве́."],
+      "translation": "Mùa hè ở Hà Nội nóng hơn nhiều so với ở Moskva.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-18.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Лан и Ка́тя пошли́ в магази́н. Пе́рвый ноутбу́к ле́гче и быстре́е, но доро́же на де́сять ты́сяч. Второ́й деше́вле, но тяжеле́е. На пе́рвый была́ ски́дка, и Лан вы́брала его́.",
+      "translation": "Lan và Katya đi đến cửa hàng. Chiếc laptop thứ nhất nhẹ hơn và nhanh hơn nhưng đắt hơn mười nghìn. Chiếc thứ hai rẻ hơn nhưng nặng hơn. Chiếc thứ nhất được giảm giá, và Lan đã chọn nó.",
+      "statements": [
+        {
+          "text": "Chiếc laptop thứ hai nặng hơn.",
+          "answer": "true",
+          "explain": "Второ́й деше́вле, но тяжеле́е."
+        },
+        {
+          "text": "Chiếc thứ nhất rẻ hơn.",
+          "answer": "false",
+          "explain": "Chiếc thứ nhất доро́же на де́сять ты́сяч."
+        },
+        {
+          "text": "Lan chọn chiếc thứ nhất.",
+          "answer": "true",
+          "explain": "Лан вы́брала его́ (пе́рвый)."
+        },
+        {
+          "text": "Katya cũng mua một chiếc laptop.",
+          "answer": "ni",
+          "explain": "Bài không nói Katya mua gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Hà Nội hay Moskva?",
+    "intro": "Một cô gái người Việt sống ở Moskva so sánh hai thành phố.",
+    "audio": [
+      {
+        "ru": "Я из Ха́ноя, но уже́ два го́да живу́ в Москве́. Меня́ ча́сто спра́шивают, како́й го́род лу́чше. Тру́дно сказа́ть! В Москве́ живёт бо́льше люде́й, а зимо́й здесь гора́здо холодне́е. Зато́ ле́том в Ха́ное намно́го жа́рче. Метро́ в Москве́ ста́рше и удо́бнее. А еда́, по-мо́ему, вкусне́е в Ха́ное. Но са́мое ва́жное — в ка́ждом го́роде у меня́ есть друзья́.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Tôi là người Hà Nội, nhưng đã sống ở Moskva hai năm. Người ta hay hỏi tôi thành phố nào tốt hơn. Khó nói lắm! Moskva đông dân hơn, còn mùa đông ở đây lạnh hơn hẳn. Bù lại mùa hè ở Hà Nội nóng hơn nhiều. Tàu điện ngầm ở Moskva lâu đời hơn và tiện hơn. Còn đồ ăn, theo tôi, ngon hơn ở Hà Nội. Nhưng điều quan trọng nhất là ở thành phố nào tôi cũng có bạn bè.",
+    "exercises": [
+      {
+        "id": "a2-18.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Я из Ха́ноя, но уже́ два го́да живу́ в Москве́. Меня́ ча́сто спра́шивают, како́й го́род лу́чше. Тру́дно сказа́ть! В Москве́ живёт бо́льше люде́й, а зимо́й здесь гора́здо холодне́е. Зато́ ле́том в Ха́ное намно́го жа́рче. Метро́ в Москве́ ста́рше и удо́бнее. А еда́, по-мо́ему, вкусне́е в Ха́ное. Но са́мое ва́жное — в ка́ждом го́роде у меня́ есть друзья́.",
+          "voice": "xenia"
+        },
+        "prompt": "Theo cô gái, ở đâu mùa đông lạnh hơn hẳn?",
+        "options": [
+          {
+            "text": "Ở Moskva",
+            "correct": true,
+            "explain": "а зимо́й здесь гора́здо холодне́е — здесь là ở Moskva."
+          },
+          {
+            "text": "Ở Hà Nội",
+            "correct": false,
+            "explain": "Hà Nội nóng hơn vào mùa hè."
+          },
+          {
+            "text": "Như nhau",
+            "correct": false,
+            "explain": "Bài nói гора́здо холодне́е — lạnh hơn hẳn."
+          },
+          {
+            "text": "Bài không nói",
+            "correct": false,
+            "explain": "Bài có nói: зимо́й здесь гора́здо холодне́е."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я из Ха́ноя, но уже́ два го́да живу́ в Москве́. Меня́ ча́сто спра́шивают, како́й го́род лу́чше. Тру́дно сказа́ть! В Москве́ живёт бо́льше люде́й, а зимо́й здесь гора́здо холодне́е. Зато́ ле́том в Ха́ное намно́го жа́рче. Метро́ в Москве́ ста́рше и удо́бнее. А еда́, по-мо́ему, вкусне́е в Ха́ное. Но са́мое ва́жное — в ка́ждом го́роде у меня́ есть друзья́.",
+          "voice": "xenia"
+        },
+        "prompt": "Cô gái thấy đồ ăn ở đâu ngon hơn?",
+        "options": [
+          {
+            "text": "Ở Hà Nội",
+            "correct": true,
+            "explain": "еда́, по-мо́ему, вкусне́е в Ха́ное."
+          },
+          {
+            "text": "Ở Moskva",
+            "correct": false,
+            "explain": "Ở Moskva tàu điện ngầm tiện hơn, không phải đồ ăn."
+          },
+          {
+            "text": "Không thành phố nào",
+            "correct": false,
+            "explain": "Bài nói вкусне́е в Ха́ное."
+          },
+          {
+            "text": "Bài không nói",
+            "correct": false,
+            "explain": "Bài có nói về đồ ăn."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я из Ха́ноя, но уже́ два го́да живу́ в Москве́. Меня́ ча́сто спра́шивают, како́й го́род лу́чше. Тру́дно сказа́ть! В Москве́ живёт бо́льше люде́й, а зимо́й здесь гора́здо холодне́е. Зато́ ле́том в Ха́ное намно́го жа́рче. Метро́ в Москве́ ста́рше и удо́бнее. А еда́, по-мо́ему, вкусне́е в Ха́ное. Но са́мое ва́жное — в ка́ждом го́роде у меня́ есть друзья́.",
+          "voice": "xenia"
+        },
+        "prompt": "Theo cô gái, điều gì quan trọng nhất?",
+        "options": [
+          {
+            "text": "Ở thành phố nào cũng có bạn bè",
+            "correct": true,
+            "explain": "са́мое ва́жное — в ка́ждом го́роде у меня́ есть друзья́."
+          },
+          {
+            "text": "Thời tiết",
+            "correct": false,
+            "explain": "Thời tiết được so sánh, nhưng không phải điều quan trọng nhất."
+          },
+          {
+            "text": "Tàu điện ngầm",
+            "correct": false,
+            "explain": "Tàu điện ngầm được so sánh, nhưng không phải điều quan trọng nhất."
+          },
+          {
+            "text": "Đồ ăn",
+            "correct": false,
+            "explain": "Đồ ăn được so sánh, nhưng không phải điều quan trọng nhất."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: so sánh và chọn",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý trọng âm: быстре́е, тепле́е nhưng краси́вее, интере́снее; và dấu phẩy trước чем đọc thành chỗ ngắt nhỏ.",
+    "lines": [
+      {
+        "ru": "Э́тот ноутбу́к ле́гче и быстре́е.",
+        "vi": "Chiếc laptop này nhẹ hơn và nhanh hơn."
+      },
+      {
+        "ru": "А тот деше́вле, но тяжеле́е.",
+        "vi": "Còn chiếc kia rẻ hơn nhưng nặng hơn."
+      },
+      {
+        "ru": "Кака́я моде́ль са́мая популя́рная?",
+        "vi": "Mẫu nào được ưa chuộng nhất?"
+      },
+      {
+        "ru": "В Москве́ зимо́й гора́здо холодне́е, чем в Ха́ное.",
+        "vi": "Mùa đông ở Moskva lạnh hơn hẳn ở Hà Nội."
+      },
+      {
+        "ru": "Мне бо́льше всего́ нра́вится ле́то.",
+        "vi": "Tôi thích mùa hè nhất."
+      }
+    ],
+    "tasks": [
+      "So sánh hai chiếc điện thoại (của bạn và của bạn bè): cái nào mới hơn, nhẹ hơn, đắt hơn, camera tốt hơn. 4–5 câu.",
+      "So sánh thành phố quê bạn với Moskva (hoặc một thành phố khác): thời tiết, kích thước, đồ ăn, giao thông.",
+      "Đóng vai: bạn ở cửa hàng, hỏi nhân viên mẫu nào rẻ nhất, mẫu nào bán chạy nhất, rồi chọn một mẫu và giải thích vì sao."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: thành phố của tôi và Moskva",
+    "exercises": [
+      {
+        "id": "a2-18.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6–8 câu so sánh thành phố quê bạn với một thành phố ở Nga (Moskva hoặc thành phố khác): kích thước, thời tiết theo mùa, đồ ăn, giao thông. Kết thúc bằng điều bạn thích nhất.",
+        "sample": "Я из Ха́ноя. В Москве́ живёт бо́льше люде́й, чем в Ха́ное. Зимо́й в Москве́ гора́здо холодне́е, а ле́том в Ха́ное намно́го жа́рче. В Москве́ метро́ быстре́е и удо́бнее, чем авто́бус. Еда́ в Ха́ное, по-мо́ему, вкусне́е и деше́вле. Зато́ в Москве́ бо́льше теа́тров и музе́ев. Бо́льше всего́ мне нра́вятся па́рки в Москве́.",
+        "sampleTranslation": "Tôi là người Hà Nội. Moskva đông dân hơn Hà Nội. Mùa đông ở Moskva lạnh hơn hẳn, còn mùa hè ở Hà Nội nóng hơn nhiều. Ở Moskva tàu điện ngầm nhanh hơn và tiện hơn xe buýt. Đồ ăn ở Hà Nội, theo tôi, ngon hơn và rẻ hơn. Bù lại ở Moskva có nhiều nhà hát và bảo tàng hơn. Tôi thích nhất là các công viên ở Moskva.",
+        "criteria": [
+          "Có ít nhất 4 dạng so sánh hơn, trong đó ít nhất 2 dạng riêng (лу́чше, бо́льше, ме́ньше, деше́вле…).",
+          "Dùng đúng чем hoặc cách 2; có giới từ thì dùng чем (в Москве́ — чем в Ха́ное).",
+          "Có гора́здо hoặc намно́го, không viết «о́чень» trước so sánh hơn.",
+          "Có một câu so sánh nhất (са́мый … hoặc бо́льше всего́).",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 45,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Mẫu này đẹp hơn nhưng đắt hơn.",
+        "answers": ["Э́та моде́ль краси́вее, но доро́же."],
+        "traps": [
+          {
+            "answer": "Э́та моде́ль краси́вая, но дорога́я.",
+            "explain": "Câu có «hơn» → краси́вее, доро́же."
+          },
+          {
+            "answer": "Э́та моде́ль краси́вее, но дороже́е.",
+            "explain": "дорого́й có dạng riêng: доро́же."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: giá cả và mua sắm ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga giá viết theo kiểu: số nghìn cách nhau bằng khoảng trắng, phần lẻ sau dấu phẩy, ký hiệu rúp ₽ đặt sau số: 1 500 ₽, 49 990 ₽. Ký hiệu ₽ được Ngân hàng Trung ương Nga chọn năm 2013; trên bảng giá cũng hay gặp chữ viết tắt của рубль."
+      },
+      {
+        "kind": "p",
+        "text": "Trong cửa hàng, siêu thị và trung tâm thương mại, giá là cố định, người mua thường không mặc cả. Muốn mua rẻ hơn thì người ta so sánh giá ở nhiều cửa hàng, chờ đợt giảm giá (ски́дка) hoặc dùng thẻ thành viên. Ở chợ thì có thể hỏi: «А деше́вле мо́жно?»."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Người Việt viết 1.500 hoặc 1,500 tuỳ chỗ; người Nga viết 1 500 cho số nghìn và dùng dấu phẩy cho phần thập phân: 2,5 килогра́мма. Đọc nhầm dấu có thể làm sai giá gấp nghìn lần."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Điểm", "Mẫu", "Ví dụ"],
+      "rows": [
+        ["so sánh hơn (đều)", "gốc + -ее", "быстре́е, интере́снее"],
+        ["so sánh hơn (riêng)", "cần thuộc", "лу́чше, ху́же, бо́льше, ме́ньше, доро́же, деше́вле"],
+        ["so với", ", чем + cùng cách / cách 2", "быстре́е, чем телефо́н = быстре́е телефо́на"],
+        ["hơn nhiều; hơn bao nhiêu", "гора́здо, намно́го; на + cách 4", "доро́же на де́сять ты́сяч"],
+        ["so sánh nhất", "са́мый + tính từ (hoà hợp)", "в са́мом це́нтре; лу́чшая подру́га"],
+        ["nhất (với động từ)", "бо́льше всего́, лу́чше всех", "Мне бо́льше всего́ нра́вится ле́то."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-18.t01",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-18.g.comparative",
+        "difficulty": 1,
+        "text": "Э́тот ноутбу́к ле́гче, [[0]] тот.",
+        "translation": "Chiếc laptop này nhẹ hơn chiếc kia.",
+        "gaps": [
+          {
+            "answers": ["чем"],
+            "options": ["чем", "как", "что"],
+            "traps": [
+              {
+                "answer": "как",
+                "explain": "как nghĩa là «như», không dùng để so sánh hơn. «Hơn» → чем."
+              },
+              {
+                "answer": "что",
+                "explain": "«Hơn» → чем."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-18.g.comparative",
+        "difficulty": 1,
+        "text": "Моя́ сестра́ [[0]] меня́.",
+        "translation": "Em gái tôi nhỏ tuổi hơn tôi.",
+        "gaps": [
+          {
+            "answers": ["мла́дше"],
+            "options": ["мла́дше", "мла́дшая", "са́мая мла́дшая"],
+            "traps": [
+              {
+                "answer": "мла́дшая",
+                "explain": "Có меня́ (cách 2) phía sau → cần so sánh hơn: мла́дше."
+              },
+              {
+                "answer": "са́мая мла́дшая",
+                "explain": "So hai người → so sánh hơn мла́дше."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-18.g.comparative",
+        "difficulty": 2,
+        "text": "Ле́том в Ха́ное [[0]] жа́рче, чем в Москве́.",
+        "translation": "Mùa hè ở Hà Nội nóng hơn nhiều so với ở Moskva.",
+        "gaps": [
+          {
+            "answers": ["намно́го"],
+            "options": ["намно́го", "о́чень", "са́мый"],
+            "traps": [
+              {
+                "answer": "о́чень",
+                "explain": "Không dùng о́чень với so sánh hơn."
+              },
+              {
+                "answer": "са́мый",
+                "explain": "са́мый chỉ đi với tính từ thường."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t04",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-18.g.superlative",
+        "difficulty": 1,
+        "text": "Э́то [[0]] дешёвый телефо́н в магази́не.",
+        "translation": "Đây là chiếc điện thoại rẻ nhất trong cửa hàng.",
+        "gaps": [
+          {
+            "answers": ["са́мый"],
+            "options": ["са́мый", "деше́вле", "са́мое"],
+            "traps": [
+              {
+                "answer": "деше́вле",
+                "explain": "«Rẻ nhất» → са́мый дешёвый."
+              },
+              {
+                "answer": "са́мое",
+                "explain": "телефо́н giống đực → са́мый."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t05",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-18.g.superlative",
+        "difficulty": 2,
+        "text": "Мы бы́ли в [[0]] большо́м магази́не го́рода.",
+        "translation": "Chúng tôi đã ở cửa hàng lớn nhất thành phố.",
+        "gaps": [
+          {
+            "answers": ["са́мом"],
+            "options": ["са́мом", "са́мый", "са́мой"],
+            "traps": [
+              {
+                "answer": "са́мый",
+                "explain": "в + cách 6: в са́мом большо́м магази́не."
+              },
+              {
+                "answer": "са́мой",
+                "explain": "магази́н giống đực → са́мом."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-18.g.comparative",
+        "difficulty": 2,
+        "prompt": "Chọn câu đúng: «Moskva lạnh hơn Hà Nội vào mùa đông.»",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Зимо́й в Москве́ холодне́е, чем в Ха́ное.",
+            "correct": true,
+            "explain": "Có giới từ в → dùng чем + в Ха́ное."
+          },
+          {
+            "text": "Зимо́й в Москве́ холодне́е Ха́ноя.",
+            "correct": false,
+            "explain": "Có giới từ thì không dùng cách 2; phải dùng чем в Ха́ное."
+          },
+          {
+            "text": "Зимо́й в Москве́ холо́дный, чем в Ха́ное.",
+            "correct": false,
+            "explain": "Cần so sánh hơn: холодне́е."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t07",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "быстре́е, сложне́е (từ ngắn: -е́е); краси́вее, ме́дленнее (giữ gốc); доро́же, деше́вле (dạng riêng).",
+        "words": ["быстре́е", "краси́вее", "доро́же", "деше́вле", "сложне́е", "ме́дленнее"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t08",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Laptop nhanh hơn điện thoại.",
+        "answers": ["Ноутбу́к быстре́е телефо́на.", "Ноутбу́к быстре́е, чем телефо́н."],
+        "traps": [
+          {
+            "answer": "Ноутбу́к быстре́е телефо́н.",
+            "explain": "Không có чем → cách 2: телефо́на."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t09",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "a2-18.g.superlative",
+        "difficulty": 2,
+        "explain": "«Bạn thân nhất» = лу́чшая подру́га; bỏ са́мая, và dùng tính từ лу́чшая thay cho лу́чше.",
+        "sentence": "Ка́тя — моя́ са́мая лу́чше подру́га.",
+        "errorIndex": 3,
+        "corrections": ["лу́чшая"],
+        "translation": "Katya là bạn thân nhất của tôi.",
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-18.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "ски́дка",
+            "right": "giảm giá"
+          },
+          {
+            "left": "ка́чество",
+            "right": "chất lượng"
+          },
+          {
+            "left": "вы́брать",
+            "right": "chọn"
+          },
+          {
+            "left": "сравни́ть",
+            "right": "so sánh"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

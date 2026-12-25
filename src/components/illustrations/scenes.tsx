@@ -1377,6 +1377,35 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
     </>
   ),
   /** A2-17: sân ga tàu điện ngầm, đoàn tàu trong đường hầm, biển chỉ lối. */
+  compare: (id) => (
+    <>
+      <Sky id={id} />
+      <g transform="translate(0 16)">
+        <path d="M0 246 H400 V370 H0z" fill="#E9EDFF" />
+        <path d="M170 262 L200 120 L230 262z" fill="#1A1F4D" />
+        <rect x="150" y="252" width="100" height="14" rx="7" fill="#1A1F4D" />
+        <path
+          d="M80 136 L320 104"
+          stroke={`url(#${id}-gold)`}
+          stroke-width="10"
+          stroke-linecap="round"
+        />
+        <circle cx="200" cy="120" r="12" fill={`url(#${id}-gold)`} />
+        <g stroke="#1A1F4D" stroke-width="3" fill="none">
+          <path d="M80 136 L52 196 M80 136 L108 196" />
+          <path d="M320 104 L292 164 M320 104 L348 164" />
+        </g>
+        <path d="M40 196 H120 Q80 222 40 196z" fill={`url(#${id}-gold)`} />
+        <path d="M280 164 H360 Q320 190 280 164z" fill={`url(#${id}-gold)`} />
+        <rect x="54" y="160" width="52" height="34" rx="4" fill="#FFFFFF" />
+        <rect x="60" y="165" width="40" height="24" rx="2" fill="#5670F5" />
+        <rect x="46" y="192" width="68" height="6" rx="3" fill="#E9EDFF" />
+        <rect x="300" y="134" width="40" height="28" rx="4" fill="#FFFFFF" />
+        <rect x="305" y="138" width="30" height="20" rx="2" fill={`url(#${id}-red)`} />
+        <rect x="294" y="160" width="52" height="5" rx="2.5" fill="#E9EDFF" />
+      </g>
+    </>
+  ),
   metro: (id) => (
     <>
       <Sky id={id} top="#22308F" bottom="#3D5BF0" />
