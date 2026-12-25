@@ -498,7 +498,8 @@ details.more > summary {
 .unitArt {
   display: block;
   width: 100%;
-  height: 128px;
+  /* Đủ cao để thấy trọn «vùng chính» của mọi hình (FOCUS trong scenes.tsx, cao tối đa 172 trên 400). */
+  height: 156px;
   border-radius: var(--r-lg);
   border-bottom: 5px solid var(--lvl);
   margin-bottom: var(--sp-2);

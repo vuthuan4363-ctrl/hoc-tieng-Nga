@@ -1,10 +1,29 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #22 đã gộp; PR 3a-6b (A2-21…A2-24: thời gian, tiểu sử, động từ -ся, ôn tập A2) đang mở
+## Trạng thái: PR #2 đến #23 đã gộp (A2 đủ 24 Unit); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
-### PR 3a-6b: thời gian, tiểu sử, động từ -ся, ôn tập A2 (nhánh `claude/a2-final-1798185554`)
+### Đợt UX 2.0 (kế hoạch: `docs/PLAN-UX2.md`)
+
+Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба́зовый. Mỗi mục là một PR nhỏ, theo thứ tự:
+
+1. [x] **UX2-1 Sửa lỗi nhỏ** (PR mở, chờ duyệt): hình minh hoạ không còn bị cắt (vùng chính theo từng hình, trang
+       ẩn `#/admin/art`, e2e cả 60 hình ở 4 khung); tiêu đề tab không giữ tên bài cũ; nhãn bài nối cặp theo loại cặp
+       (trường `kind`); xem trước Unit đang khoá. Vẽ lại hình A2-24 không có cờ (DECISIONS mục 49).
+2. [ ] **UX2-2 Bài tập sống động hơn**: chạm chữ Nga để nghe, âm thanh và rung khi đúng / sai (tắt được), hiệu ứng
+       chuyển câu, phím tắt.
+3. [ ] **UX2-3 Bàn phím Kirin** cho mọi ô gõ tiếng Nga, gõ phiên âm Latin, tự ẩn khi máy có bàn phím Nga.
+4. [ ] **UX2-4 Động lực hằng ngày**: 3 nhiệm vụ mỗi ngày, huy hiệu, đóng băng chuỗi đổi bằng XP, màn hình ăn mừng,
+       trang Thành tích.
+5. [ ] **UX2-5 Chấm phát âm offline**: so sánh phương án, ghi vào DECISIONS (5a), rồi mới làm (5b).
+6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
+
+Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; cần chủ dự án chọn nguồn văn bản Толсто́й).
+
+## PR đã gộp
+
+### PR 3a-6b: thời gian, tiểu sử, động từ -ся, ôn tập A2 (nhánh `claude/a2-final-1798185554`, PR #23, đã gộp)
 
 - [x] **A2-21 «Запи́сь к врачу́»**: че́рез + cách 4 / cách 4 + наза́д, на + cách 4 (dự định) và за + cách 4 (mất bao
       lâu để xong), с + cách 2 … до + cách 2; 20 từ, hội thoại đặt lịch khám ở phòng khám (hai giọng nữ), phát âm số
@@ -30,12 +49,6 @@
 - [x] e2e đầy đủ (375 px và 1280 px): 260 qua, gồm smoke mới cho a2-21…a2-24.
 - **Audio:** PR thêm 359 file (4,01 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 2 289 file
   23,7 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 92 MB.
-
-**Bước tiếp theo:** 3a-7 (thư viện đọc A2) cần chủ dự án chọn nguồn văn bản Толсто́й (PLAN-A2 mục 9, câu 3); có thể
-làm trước thi thử Ба́зовый (PLAN-A2 mục 6). Commons: đợt 3 chạy lúc 11:52 UTC 25/12 (trừ khi chủ dự án tự chạy
-`npm run verify:commons:local` trên máy mình).
-
-## PR đã gộp
 
 ### PR 3a-6a: so sánh, câu phức, lời nói gián tiếp (nhánh `claude/a2-complex-1798178231`, PR #22, đã gộp)
 

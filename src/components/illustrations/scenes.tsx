@@ -1376,7 +1376,7 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       </g>
     </>
   ),
-  /** A2-17: sân ga tàu điện ngầm, đoàn tàu trong đường hầm, biển chỉ lối. */
+  /** A2-23: buổi phỏng vấn, hai người hai bên bàn, tờ CV. */
   interview: (id) => (
     <>
       <Sky id={id} top="#5670F5" bottom="#A9B6FF" />
@@ -1403,31 +1403,42 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       </g>
     </>
   ),
+  /** A2-24: hai đất nước — mái vòm củ hành và nón lá, nối bằng đường bay. Không vẽ cờ (DESIGN.md mục 1). */
   countries: (id) => (
     <>
       <Sky id={id} top="#5670F5" bottom="#A9B6FF" />
-      <path d="M0 262 H400 V370 H0z" fill="#E9EDFF" />
-      <g transform="translate(40 52) scale(0.8)">
-        <rect x="40" y="60" width="140" height="96" rx="6" fill="#FFFFFF" />
-        <rect x="40" y="92" width="140" height="32" fill="#3D5BF0" />
-        <rect x="40" y="124" width="140" height="32" rx="0" fill="#D5283A" />
-        <rect x="40" y="60" width="4" height="200" fill="#1B2154" />
-        <rect x="220" y="60" width="140" height="96" rx="6" fill={`url(#${id}-red)`} />
-        <path
-          d="M290 78 L297 99 L319 99 L301 112 L308 133 L290 120 L272 133 L279 112 L261 99 L283 99z"
-          fill={`url(#${id}-gold)`}
-        />
-        <rect x="356" y="60" width="4" height="200" fill="#1B2154" />
-        <path
-          d="M184 108 Q200 88 216 108"
-          stroke="#1B2154"
-          stroke-width="6"
-          fill="none"
-          stroke-linecap="round"
-        />
-        <circle cx="184" cy="108" r="8" fill="#3D5BF0" />
-        <circle cx="216" cy="108" r="8" fill="#D5283A" />
+      <path d="M0 250 H400 V320 H0z" fill="#E9EDFF" />
+      <path d="M0 250 Q60 238 120 250 T240 250 T400 248 V262 H0z" fill="#C9D1FF" />
+      <rect x="58" y="160" width="74" height="92" fill="#FFFFFF" />
+      <rect x="58" y="160" width="16" height="92" fill="#DCE2FF" />
+      <rect x="86" y="196" width="18" height="30" rx="9" fill="#3D5BF0" opacity=".6" />
+      <path
+        d="M95 96 C122 124 128 146 118 160 H72 C62 146 68 124 95 96z"
+        fill={`url(#${id}-gold)`}
+      />
+      <rect x="93" y="80" width="4" height="18" fill={`url(#${id}-gold)`} />
+      <path d="M250 196 L304 150 L358 196z" fill={`url(#${id}-gold)`} />
+      <path d="M262 196 Q304 210 346 196" stroke="#C78A00" stroke-width="4" fill="none" />
+      <path
+        d="M304 150 L292 196 M304 150 L316 196"
+        stroke="#C78A00"
+        stroke-width="2"
+        opacity=".5"
+      />
+      <g fill={`url(#${id}-red)`}>
+        <path d="M304 210 C292 226 292 240 304 250 C316 240 316 226 304 210z" />
+        <path d="M282 222 C280 238 288 248 302 250 C296 238 292 228 282 222z" />
+        <path d="M326 222 C328 238 320 248 306 250 C312 238 316 228 326 222z" />
       </g>
+      <path
+        d="M140 140 Q200 70 250 140"
+        stroke="#FFFFFF"
+        stroke-width="4"
+        stroke-dasharray="10 8"
+        fill="none"
+        stroke-linecap="round"
+      />
+      <path d="M196 94 l18 6 l-18 6 l4 -6z" fill="#FFFFFF" />
     </>
   ),
   space: (id) => (
@@ -1599,6 +1610,7 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       </g>
     </>
   ),
+  /** A2-17: sân ga tàu điện ngầm, đoàn tàu trong đường hầm, biển chỉ lối. */
   metro: (id) => (
     <>
       <Sky id={id} top="#22308F" bottom="#3D5BF0" />
@@ -1811,3 +1823,71 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
 };
 
 export default ART;
+
+/**
+ * Vùng chính của từng hình theo chiều dọc [y trên, y dưới] trên khung 400 × 320: nhân vật, vật thể chính.
+ * Illustration.tsx dời khung nhìn để vùng này luôn hiện trọn; test e2e kiểm tra ở mọi khung thật.
+ * Cao tối đa 172: dải nhìn thấy ở khung thấp nhất (thẻ Hôm nay trên điện thoại, 343 × 150) cao khoảng 175.
+ */
+export const FOCUS: Record<ArtName, readonly [number, number]> = {
+  dome: [58, 230],
+  alphabet: [70, 238],
+  family: [72, 236],
+  cafe: [78, 230],
+  station: [92, 250],
+  school: [70, 242],
+  winter: [100, 262],
+  food: [110, 255],
+  city: [85, 255],
+  market: [100, 258],
+  nature: [70, 240],
+  greeting: [70, 242],
+  desk: [66, 228],
+  home: [70, 240],
+  morning: [52, 224],
+  speech: [60, 232],
+  shop: [85, 252],
+  clock: [70, 242],
+  leisure: [70, 242],
+  dorm: [85, 255],
+  bus: [88, 258],
+  books: [95, 262],
+  hobby: [52, 224],
+  clinic: [60, 232],
+  weather: [45, 217],
+  birthday: [70, 242],
+  clothes: [70, 242],
+  room: [80, 252],
+  university: [70, 242],
+  work: [95, 255],
+  portrait: [65, 237],
+  suitcase: [75, 247],
+  gifts: [95, 262],
+  friends: [85, 257],
+  map: [60, 232],
+  phone: [75, 247],
+  stall: [80, 250],
+  neighbors: [70, 242],
+  newyear: [70, 242],
+  chores: [95, 240],
+  summer: [90, 258],
+  recipe: [75, 247],
+  skills: [70, 242],
+  commute: [85, 257],
+  voyage: [80, 252],
+  moving: [80, 252],
+  guests: [85, 257],
+  compare: [110, 282],
+  forecast: [78, 222],
+  message: [60, 232],
+  appointment: [85, 230],
+  space: [100, 272],
+  interview: [100, 270],
+  countries: [80, 252],
+  metro: [70, 242],
+  'game-match': [85, 257],
+  'game-listen': [100, 272],
+  'game-stress': [75, 245],
+  'game-cases': [95, 245],
+  'game-motion': [85, 245],
+};

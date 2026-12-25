@@ -15,6 +15,7 @@
  *
  * Thoát với mã 1 nếu có lỗi. `--strict` coi cảnh báo là lỗi.
  */
+import { matchKind } from '../src/lib/explain';
 import { englishIn } from '../src/lib/lang-check';
 import { englishWords } from './lib/english';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -505,6 +506,12 @@ function checkExercise(ex: Exercise, file: string, path: string) {
       const r = ex.pairs.map((p) => p.right.trim().toLowerCase());
       if (new Set(l).size !== l.length || new Set(r).size !== r.length)
         err(file, path, 'cặp nối bị trùng');
+      // Lời hướng dẫn và nhãn cột phải khớp loại cặp: «nghĩa» chỉ dùng khi cột phải là tiếng Việt.
+      const kind = matchKind(ex);
+      if (/(?<!(?:trái|đồng) )nghĩa/i.test(ex.instruction ?? '') && kind !== 'meaning')
+        warn(file, path, `lời hướng dẫn nói «nghĩa» nhưng bài nối cặp loại «${kind}»`);
+      if (kind === 'meaning' && ex.pairs.every((p) => /[а-яё]/i.test(p.right)))
+        warn(file, path, 'bài nối cặp loại «meaning» nhưng cột phải toàn chữ Nga');
       break;
     }
     case 'reading-tf':

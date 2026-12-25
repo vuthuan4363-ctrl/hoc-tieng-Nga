@@ -1,0 +1,29 @@
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--sp-5);
+}
+.name {
+  font-size: var(--fs-md);
+  margin: 0 0 var(--sp-2);
+}
+.frames {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+.frame {
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+.frame > div {
+  max-width: 100%;
+}
+.art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-md);
+}

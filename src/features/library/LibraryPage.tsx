@@ -140,11 +140,14 @@ function StoryPage({ id }: { id: string }) {
     const [found, read] = await Promise.all([findStory(id), loadLibraryProgress(store)]);
     return found ? { ...found, best: read[id]?.best ?? null } : null;
   }, [id]);
+  // Dữ liệu cũ (truyện trước) còn giữ trong lúc tải truyện mới: không dùng cho tiêu đề và nội dung.
+  const stale = st.status === 'ok' && !!st.data && st.data.info.id !== id;
   useEffect(() => {
-    if (st.status === 'ok' && st.data) document.title = `${st.data.info.titleVi} · Thư viện đọc`;
-  }, [st]);
+    if (st.status === 'ok' && st.data && !stale)
+      document.title = `${st.data.info.titleVi} · Thư viện đọc`;
+  }, [st, stale]);
 
-  if (st.status === 'loading') return <Loading />;
+  if (st.status === 'loading' || stale) return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
   if (!st.data)
     return (
