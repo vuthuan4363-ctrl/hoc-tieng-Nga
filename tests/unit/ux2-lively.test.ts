@@ -145,6 +145,7 @@ describe('chạm chữ Nga để nghe', () => {
       tapTexts(mk({ type: 'listen-choose', audio: { ru: 'да' }, options: [opt('да')] })),
     ).toEqual([]);
     expect(tapForm('«Приве́т!»')).toBe('Приве́т');
+    expect(tapForm('е́здить (мы)')).toBe('е́здить');
   });
 });
 

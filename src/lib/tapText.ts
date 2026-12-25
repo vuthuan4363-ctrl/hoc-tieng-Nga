@@ -33,9 +33,15 @@ export function speakable(text: string): boolean {
   return letters.length >= 2 && cyr.length / letters.length >= 0.9;
 }
 
-/** Bỏ dấu câu dính ở đầu / cuối (ô chữ «Москве́.» trong bài xếp câu đọc là «Москве́»). */
+/**
+ * Dạng để đọc: bỏ phần gợi ý trong ngoặc tròn («е́здить (мы)» đọc là «е́здить») và dấu câu dính ở đầu / cuối
+ * (ô chữ «Москве́.» trong bài xếp câu đọc là «Москве́»).
+ */
 export function tapForm(text: string): string {
-  return text.trim().replace(/^[«"(—–-]+|[.,!?;:»")—–-]+$/gu, '');
+  return text
+    .replace(/\s*\([^)]*\)/gu, '')
+    .trim()
+    .replace(/^[«"(—–-]+|[.,!?;:»")—–-]+$/gu, '');
 }
 
 /** Cột phải của bài nối cặp là tiếng Nga khi mọi mục bên phải đều có chữ Kirin. */
