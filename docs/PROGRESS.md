@@ -24,8 +24,10 @@
 - [x] **Bảng tra A2**: hai mục mới «Thời gian: че́рез, наза́д, на, за, с… до…, năm» và «Động từ -ся».
 - [x] Lexicon: че́рез, наза́д (A2) và поступи́ть (B1) chuyển vào Unit; thêm tên riêng và số thứ tự dùng trong A2-22
       vào lexicon A2. DECISIONS mục 48.
-- [ ] Whisper kiểm audio mới.
-- [ ] e2e đầy đủ (375 px và 1280 px).
+- [x] Whisper kiểm 354 đoạn audio của bốn Unit mới: 347 đạt (98,0 %); 7 bị báo đều là từ đơn đọc riêng (отде́л nghe
+      thành «поддел», сторона́ / сто́рону / сто́роны, у́зкий thành «уски», часть thành «честь», побере́жье thành
+      «кабережье»), hiện ở `#/admin/audio`. Toàn bộ kho: 4 936 / 5 028 đạt (98,2 %).
+- [x] e2e đầy đủ (375 px và 1280 px): 260 qua, gồm smoke mới cho a2-21…a2-24.
 - **Audio:** PR thêm 359 file (4,01 MB). Tổng theo cấp: A0 387 file 2,3 MB · A1 2 324 file 20,5 MB · A2 2 289 file
   23,7 MB · B1 28 file 0,1 MB · chung 41 file 0,35 MB. `.git` khoảng 92 MB.
 

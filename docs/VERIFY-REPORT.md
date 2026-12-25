@@ -110,13 +110,13 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | Nhóm     |     File |      Đạt |      Tỉ lệ |
 | -------- | -------: | -------: | ---------: |
 | a0       |      370 |      350 |     94.6 % |
-| a1       |     2312 |     2280 |     98.6 % |
-| a2       |     1928 |     1897 |     98.4 % |
-| b1       |       23 |       22 |     95.7 % |
+| a1       |     2310 |     2278 |     98.6 % |
+| a2       |     2285 |     2247 |     98.3 % |
+| b1       |       22 |       21 |     95.5 % |
 | common   |       41 |       40 |     97.6 % |
-| **Tổng** | **4674** | **4589** | **98.2 %** |
+| **Tổng** | **5028** | **4936** | **98.2 %** |
 
-### File Whisper vẫn nghe lệch (85)
+### File Whisper vẫn nghe lệch (92)
 
 Được đánh dấu ở `#/admin/audio` (bộ lọc «Máy báo lệch»). Phần lớn là từ đơn ngắn — Whisper nghe từ rời kém hơn câu, nên lệch không có nghĩa chắc chắn là đọc sai; cần người nghe hoặc thay bằng bản thu người thật.
 
@@ -145,9 +145,11 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | пол                        | Бол!                                                 |     0.67 | `23s5jltfjnp.mp3` |
 | по                         | А                                                    |     0.67 | `2digz9ntcx.mp3`  |
 | це́лый                      | Силе!                                                |     0.67 | `27a2iq9cwf3.mp3` |
+| у́зкий                      | Уски.                                                |     0.67 | `jr30fcuu92.mp3`  |
 | по-ру́сски                  | Погрузки.                                            |     0.71 | `1fvc5rii47f.mp3` |
 | слы́шать                    | Слышите?                                             |     0.71 | `2bz6p4hn8bp.mp3` |
 | се́ссия                     | Сысье!                                               |     0.73 | `1cx4pvob35x.mp3` |
+| отде́л                      | Поддел.                                              |     0.73 | `1n4pl319qjw.mp3` |
 | то́же                       | Ложи.                                                |     0.75 | `19c0dcade1b.mp3` |
 | пить                       | Бить!                                                |     0.75 | `bnfbt56qsz.mp3`  |
 | путь                       | Пути!                                                |     0.75 | `1cpfcm8ui4v.mp3` |
@@ -170,10 +172,12 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | уда́ча                      | Удачи!                                               |     0.80 | `1la5n18wam6.mp3` |
 | за                         | Зай!                                                 |     0.80 | `2bsaffj49io.mp3` |
 | ли                         | ЛИТ                                                  |     0.80 | `m0mn7p60ya.mp3`  |
+| часть                      | Честь!                                               |     0.80 | `yyxv3gqnyn.mp3`  |
 | Я родила́сь седьмо́го ию́ля.  | Я родилась с 7 июля.                                 |     0.83 | `21v05x25faz.mp3` |
 | Вот щи.                    | Вот си.                                              |     0.83 | `1fl61vcn15x.mp3` |
 | по-кита́йски                | Как китайский?                                       |     0.83 | `6gdymnt8l.mp3`   |
 | хоте́ть                     | Хотите?                                              |     0.83 | `6vua3r2dm2.mp3`  |
+| сторона́                    | Трана!                                               |     0.83 | `1kjyyoim2ru.mp3` |
 | Нет, лёгкие.               | Нет лёвки.                                           |     0.84 | `2bkl3qish8r.mp3` |
 | отдохну́ть                  | Поддохнуть.                                          |     0.84 | `1dx2vf8ypnc.mp3` |
 | отправля́ть                 | Вправлять!                                           |     0.84 | `1ivutxbr6yi.mp3` |
@@ -185,6 +189,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | рад                        | Брат!                                                |     0.86 | `lo86dn0hw.mp3`   |
 | ест                        | Есть!                                                |     0.86 | `tkd9dkj91p.mp3`  |
 | е́зжу                       | Ежу!                                                 |     0.86 | `1aabz9g01k6.mp3` |
+| сто́роны                    | Второны                                              |     0.86 | `a2pknv0pli.mp3`  |
 | литр                       | Лит.                                                 |     0.86 | `emmk97qui9.mp3`  |
 | вниз                       | Вис!                                                 |     0.86 | `ifr29re45d.mp3`  |
 | поку́пка                    | Кокупка                                              |     0.86 | `nn7w81bn84.mp3`  |
@@ -192,6 +197,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | та́почки                    | Капочки!                                             |     0.86 | `t6nu8b8otg.mp3`  |
 | Там мост.                  | Дом мост                                             |     0.88 | `1eqn1o8gqmi.mp3` |
 | В суббо́ту у Лан новосе́лье. | Суббота у Ланна Василья                              |     0.88 | `18lrqgpkhmo.mp3` |
+| сто́рону                    | В сторону.                                           |     0.88 | `1a039fj7ycf.mp3` |
 | А что э́то?                 | Что это?                                             |     0.88 | `1csov89w0zo.mp3` |
 | матрёшка                   | Матрюшка?                                            |     0.88 | `1zp5zoecdbm.mp3` |
 | прихо́жая                   | Прихожее.                                            |     0.88 | `guzvu5e7s.mp3`   |
@@ -207,6 +213,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | по доро́ге                  | Ко дороге?                                           |     0.89 | `3gagmrim63.mp3`  |
 | стать                      | Тать!                                                |     0.89 | `8x02cannli.mp3`  |
 | жила́                       | Желаю!                                               |     0.89 | `eoq29n6lvf.mp3`  |
+| побере́жье                  | Кабережье                                            |     0.89 | `p7evqxouk.mp3`   |
 
 ## 4. Ngữ điệu ИК (Praat / parselmouth)
 
@@ -238,6 +245,6 @@ Câu luyện ngữ điệu (trường `ik` trong phần Phát âm) được ch�
 
 ## 5. Bản thu người thật (Wikimedia Commons / Lingua Libre)
 
-Từ đầu mục một từ có audio giọng máy: 1107. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
+Từ đầu mục một từ có audio giọng máy: 1191. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
 
 Điều kiện nhận: giấy phép từng file là CC0 / CC BY / CC BY-SA; mục Wiktionary chứa file có đúng trọng âm của nội dung (không nhận file của từ đồng tự khác trọng âm); Whisper nghe đúng từ; dài 0,3–4 giây. Tác giả, giấy phép, nguồn của từng file: `content/audio/human.json` (mục `commons`) và trang «Giới thiệu & bản quyền».
