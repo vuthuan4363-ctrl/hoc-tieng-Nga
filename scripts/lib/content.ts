@@ -2,6 +2,7 @@
  * Nạp toàn bộ nội dung trong /content, kiểm tra schema, và cung cấp các hàm duyệt
  * dùng chung cho validate, build-content, build-audio, collect-tokens.
  */
+import { tapTexts } from '../../src/lib/tapText';
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import type { z } from 'zod';
@@ -291,6 +292,11 @@ export function fillGaps(text: string, answers: string[]): string {
   return text.replace(/\[\[(\d+)\]\]/g, (_, i: string) => answers[Number(i)] ?? '');
 }
 
+/** Mọi chữ chạm được để nghe trong bài tập (src/lib/tapText.ts), đọc bằng giọng mặc định. */
+function tapAudio(ex: Exercise): { text: string }[] {
+  return tapTexts(ex).map((text) => ({ text }));
+}
+
 function exerciseAudio(ex: Exercise): { text: string; voice?: Voice }[] {
   const out: { text: string; voice?: Voice }[] = [];
   switch (ex.type) {
@@ -406,7 +412,11 @@ export function collectAudio(c: ContentSet, { dedupe = true } = {}): AudioItem[]
         text: fillGaps(m.text, [m.options.find((o) => o.correct)!.text]),
       })),
     );
-    for (const { ex } of unitExercises(u)) add(L, `${file}#${ex.id}`, exerciseAudio(ex));
+    for (const { ex } of unitExercises(u)) {
+      add(L, `${file}#${ex.id}`, exerciseAudio(ex));
+      // «Chạm chữ Nga để nghe»: lựa chọn, ô chữ, từ trong bài tập.
+      add(L, `${file}#${ex.id}.tap`, tapAudio(ex));
+    }
   }
   for (const { data: l, file } of c.lexicons)
     for (const e of l.entries) add(l.level, `${file}#${e.id}`, entryAudio(e));
@@ -429,7 +439,10 @@ export function collectAudio(c: ContentSet, { dedupe = true } = {}): AudioItem[]
       `${file}#paragraphs`,
       st.paragraphs.map((x) => ({ text: x.ru, voice: x.voice ?? st.voice })),
     );
-    for (const { ex } of storyExercises(st)) add(st.level, `${file}#${ex.id}`, exerciseAudio(ex));
+    for (const { ex } of storyExercises(st)) {
+      add(st.level, `${file}#${ex.id}`, exerciseAudio(ex));
+      add(st.level, `${file}#${ex.id}.tap`, tapAudio(ex));
+    }
   }
   if (c.demo)
     for (const ex of c.demo.data.exercises)

@@ -137,26 +137,66 @@ test('Giảm chuyển động: theo hệ thống, luôn giảm, luôn bật', as
   await expect(html).toHaveAttribute('data-motion', 'full');
 });
 
+/**
+ * Ghi lại những file audio thật sự được phát (HTMLMediaElement.play). Không đếm lượt tải mp3: app tải trước
+ * audio của Unit ở nền, nên số lượt tải không cho biết người học có nghe gì không.
+ */
+async function recordPlayed(page: Page) {
+  await page.addInitScript(() => {
+    const w = window as unknown as { played: string[] };
+    w.played = [];
+    const orig = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
+      w.played.push(this.currentSrc || this.src);
+      return orig.call(this);
+    };
+  });
+}
+const played = (page: Page) =>
+  page.evaluate(() => (window as unknown as { played: string[] }).played.slice());
+
 test('chạm chữ Nga trong bài nối cặp thì phát audio có sẵn; tắt trong Cài đặt thì thôi', async ({
   page,
 }) => {
+  await recordPlayed(page);
   await gotoApp(page, '/');
   await markUnitsPassed(
     page,
     ['a0-01', 'a0-02', 'a0-03', 'a0-04', 'a0-05', 'a0-06'].map((id) => ({ id, level: 'a0' })),
   );
-  const audio = recordAudio(page);
   await gotoApp(page, '/unit/a1-01/practice');
   await page.getByRole('button', { name: 'Bắt đầu' }).first().click();
   const dialog = page.getByRole('dialog');
   await dialog.getByRole('button', { name: 'Здра́вствуйте!' }).click();
-  await expect.poll(() => audio.length).toBeGreaterThan(0);
+  await expect.poll(async () => (await played(page)).length).toBe(1);
+  expect((await played(page))[0]).toMatch(/\/audio\/a1\/.+\.mp3$/);
 
   await setToggle(page, 'Chạm chữ Nga để nghe', false);
-  const n = audio.length;
   await gotoApp(page, '/unit/a1-01/practice');
   await page.getByRole('button', { name: 'Bắt đầu' }).first().click();
   await page.getByRole('dialog').getByRole('button', { name: 'Здра́вствуйте!' }).click();
   await page.waitForTimeout(500);
-  expect(audio.length).toBe(n);
+  // Cùng một trang (chỉ đổi hash): vẫn chỉ có một lần phát, từ lần chạm đầu.
+  expect(await played(page)).toHaveLength(1);
+});
+
+test('lựa chọn trắc nghiệm trước đây chưa có audio nay phát file đóng gói sẵn, không dùng giọng của trình duyệt', async ({
+  page,
+}) => {
+  await recordPlayed(page);
+  await page.addInitScript(() => {
+    const w = window as unknown as { spoken: number };
+    w.spoken = 0;
+    if ('speechSynthesis' in window)
+      speechSynthesis.speak = () => {
+        w.spoken++;
+      };
+  });
+  await gotoApp(page, '/unit/a1-03/summary');
+  await page.getByRole('button', { name: 'Bắt đầu' }).first().click();
+  const dialog = page.getByRole('dialog');
+  await dialog.getByText('больши́е', { exact: true }).click();
+  await expect.poll(async () => (await played(page)).length).toBe(1);
+  expect((await played(page))[0]).toMatch(/\/audio\/a1\/.+\.mp3$/);
+  expect(await page.evaluate(() => (window as unknown as { spoken: number }).spoken)).toBe(0);
 });

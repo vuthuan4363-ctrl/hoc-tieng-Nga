@@ -18,6 +18,7 @@ import { t } from '../../lib/i18n';
 import { isRuVowel, stressedVowelIndex, stripStress } from '../../lib/russian';
 import { CheckButton } from './chrome';
 import { Feedback } from './Feedback';
+import { matchRightIsRu } from '../../lib/tapText';
 import { useTapAudio } from './tapAudio';
 import { seededShuffle, verdictOf, type ExProps } from './shared';
 import s from './Exercise.module.css';
@@ -47,7 +48,7 @@ export function MatchExercise({ ex, onDone }: ExProps<Match>) {
   const kind = matchKind(ex);
   const labels = MATCH_LABELS[kind];
   // Cột phải là chữ Nga (cặp cứng ↔ mềm, НСВ ↔ СВ…) thì đánh dấu lang để đọc đúng.
-  const rightLang = ex.pairs.every((p) => /[а-яё]/i.test(p.right)) ? 'ru' : undefined;
+  const rightLang = matchRightIsRu(ex.pairs) ? 'ru' : undefined;
 
   const pickRight = (r: number) => {
     if (left === null) {

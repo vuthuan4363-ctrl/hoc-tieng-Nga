@@ -8,6 +8,7 @@ import {
   type KeyLike,
 } from '../../src/features/exercises/hotkeys';
 import { speakable, tapAllowed } from '../../src/features/exercises/tapAudio';
+import { tapForm, tapTexts } from '../../src/lib/tapText';
 import { answerFeedback, TONES, VIBRATION } from '../../src/lib/feedback';
 
 const key = (k: string, mods: Partial<KeyLike> = {}): KeyLike => ({
@@ -87,6 +88,11 @@ describe('chạm chữ Nga để nghe', () => {
     expect(speakable('nhà')).toBe(false);
     expect(speakable('đọc giống hệt nhau: кот')).toBe(false);
     expect(speakable('')).toBe(false);
+    // Chữ cái lẻ và nhãn có chữ số không đọc.
+    expect(speakable('ы')).toBe(false);
+    expect(speakable('Ё')).toBe(false);
+    expect(speakable('ИК-1')).toBe(false);
+    expect(speakable('да')).toBe(true);
   });
   it('tắt ở bài nghe, bài đánh trọng âm và trắc nghiệm có audio', () => {
     const base = { id: 'x', instruction: 'i', skill: 'grammar', difficulty: 1 };
@@ -99,6 +105,46 @@ describe('chạm chữ Nga để nghe', () => {
       expect(tapAllowed(mk({ type }))).toBe(false);
     expect(tapAllowed(mk({ type: 'match', pairs: [] }))).toBe(true);
     expect(tapAllowed(mk({ type: 'order-words', sentence: 'а' }))).toBe(true);
+  });
+  it('liệt kê đúng những chữ chạm được để nghe (để sinh audio lúc build)', () => {
+    const base = { id: 'x', instruction: 'i', skill: 'grammar', difficulty: 1 };
+    const mk = (e: object) => ({ ...base, ...e }) as unknown as Exercise;
+    const opt = (text: string) => ({ text, correct: false });
+    expect(
+      tapTexts(
+        mk({ type: 'mcq', prompt: 'p', options: [opt('Да.'), opt('ы'), opt('[да]'), opt('Нет')] }),
+      ),
+    ).toEqual(['Да', 'Нет']);
+    expect(tapTexts(mk({ type: 'order-words', sentence: 'Я живу́ в Москве́.' }))).toEqual([
+      'живу́',
+      'Москве́',
+    ]);
+    expect(
+      tapTexts(
+        mk({
+          type: 'match',
+          pairs: [
+            { left: 'дом', right: 'nhà' },
+            { left: 'кот', right: 'mèo' },
+          ],
+        }),
+      ),
+    ).toEqual(['дом', 'кот']);
+    expect(
+      tapTexts(
+        mk({
+          type: 'match',
+          pairs: [
+            { left: 'я', right: 'меня́' },
+            { left: 'ты', right: 'тебя́' },
+          ],
+        }),
+      ),
+    ).toEqual(['ты', 'меня́', 'тебя́']);
+    expect(
+      tapTexts(mk({ type: 'listen-choose', audio: { ru: 'да' }, options: [opt('да')] })),
+    ).toEqual([]);
+    expect(tapForm('«Приве́т!»')).toBe('Приве́т');
   });
 });
 
