@@ -403,3 +403,18 @@ Mỗi mục: quyết định — lý do — hệ quả.
       chơi, thẻ ôn) đã dùng `RuInput` từ trước.
     - **Bảng quy tắc gõ phiên âm** hiện cạnh ô nhập khi bật chế độ này; unit test kiểm bảng khớp với bộ chuyển thật
       và đủ 33 chữ.
+
+52. **Audio cho mọi chữ chạm được trong bài tập; bỏ giọng đọc có sẵn của máy** (PR audio lựa chọn, 2026-12-25, theo
+    trả lời của chủ dự án ở QUESTIONS mục 16).
+    - `src/lib/tapText.ts` là nơi duy nhất quyết định chữ nào chạm được để nghe: lựa chọn trắc nghiệm, hai dạng ở bài
+      chọn thể, cột trái (và cột phải nếu là tiếng Nga) của bài nối cặp, ô chữ của bài xếp câu, từ trong bài sửa lỗi.
+      App và script sinh audio (`collectAudio`, nhóm `<bài>.tap`) cùng dùng hàm này, nên chữ nào chạm được thì có file.
+    - Không đọc: chữ cái lẻ, phiên âm trong ngoặc vuông, câu có chỗ trống, nhãn có chữ số («ИК-1»). Phần gợi ý trong
+      ngoặc tròn được bỏ khi đọc («е́здить (мы)» → «е́здить»), dấu câu dính ở đầu / cuối cũng vậy.
+    - 1 425 file mới, giọng nữ kseniya (Silero), MP3 32 kbps: A0 18 file (57 KB), A1 589 file (2,4 MB), A2 818 file
+      (3,7 MB). File nằm trong danh mục audio của từng Unit, nên được tải và cache offline cùng Unit.
+    - Whisper (small, rồi medium cho file bị báo): 1 276 / 1 349 khoá audio mới đạt (94,6 %, thấp hơn mức chung
+      97,5 % vì phần lớn là từ đơn rất ngắn). 73 khoá bị báo: chủ yếu là từ một âm tiết (Что, Кто, час, по…) và
+      lựa chọn sai cố ý (У ты, с я, Ха́ное). Các file này hiện ở `#/admin/audio` để người duyệt nghe lại.
+    - **Bỏ hẳn Web Speech** trong «Chạm chữ Nga để nghe» (cả giọng cài sẵn trên máy): toàn bộ audio là một giọng nữ
+      thống nhất. Chữ không có file thì không phát. Mục 50 (giọng `localService`) không còn áp dụng.
