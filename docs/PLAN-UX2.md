@@ -196,8 +196,8 @@ lý do ở DECISIONS mục 49.
 
 | PR    | Nội dung                    | Trạng thái |
 | ----- | --------------------------- | ---------- |
-| UX2-1 | Sửa lỗi nhỏ                 | PR mở      |
-| UX2-2 | Bài tập sống động hơn       | chưa làm   |
+| UX2-1 | Sửa lỗi nhỏ                 | đã gộp #24 |
+| UX2-2 | Bài tập sống động hơn       | PR mở      |
 | UX2-3 | Bàn phím Kirin              | chưa làm   |
 | UX2-4 | Động lực hằng ngày          | chưa làm   |
 | UX2-5 | Chấm phát âm offline (a, b) | chưa làm   |

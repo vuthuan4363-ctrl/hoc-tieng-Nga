@@ -359,3 +359,23 @@ Mỗi mục: quyết định — lý do — hệ quả.
       trình đọc màn hình đổi theo loại. Bốn bài A0 ghi `kind` rõ ràng.
     - **Unit khoá cho xem trước** mục tiêu, thời lượng, chủ điểm và từ mới (chữ, nghĩa, nút nghe); không có bài tập,
       các phần khác vẫn khoá. Từ Lộ trình, Unit khoá mở trang xem trước thay vì vào thẳng bài kiểm tra.
+
+50. **Bài tập sống động hơn** (PR UX2-2, 2026-12-25).
+    - **Âm phản hồi sinh bằng Web Audio**, không thêm file: đúng là hai nốt đi lên, sai là hai nốt đi xuống, gần đúng
+      là một nốt; âm lượng 0,08. Rung 15–30 ms qua `navigator.vibrate`; Safari trên iPhone không hỗ trợ nên ở đó
+      không rung. Hai công tắc riêng trong Cài đặt, mặc định bật.
+    - **Chạm chữ Nga để nghe** (`src/features/exercises/tapAudio.ts`): chỉ dùng file đóng gói sẵn, tra qua danh mục
+      audio từng cấp (`data/<cấp>/audio.json`, đã có trong cache offline). Chữ chưa có file thì chỉ dùng giọng Web
+      Speech có `localService = true`: giọng đọc trực tuyến của trình duyệt (ví dụ giọng Google trên Chrome) sẽ
+      gửi văn bản ra ngoài, trái mục 2.2 của CLAUDE.md. Không có giọng Nga trên máy thì không phát. Tắt ở bài nghe,
+      bài đánh trọng âm, trắc nghiệm có audio (phát âm sẽ lộ đáp án) và bài thi thử (giữ điều kiện như phòng thi).
+      Không đọc phiên âm trong ngoặc vuông, câu có chỗ trống, hay chữ có dưới 90% chữ cái Kirin.
+    - **Phím tắt dùng chung ở `ExerciseRunner`** (`hotkeys.ts`), không viết riêng cho từng dạng bài: phần tử đánh dấu
+      `data-choice` (1–9), `data-hotkey="enter"` (nút «Kiểm tra» / «Tiếp tục») và `data-hotkey="replay"` (nút nghe
+      câu). Khi focus đang ở một nút, liên kết hay ô chọn, Enter / Space để trình duyệt xử lý như bình thường; khi đang
+      gõ thì số và Enter thuộc về ô nhập, nghe lại bằng Ctrl + Space. Bài đúng / sai nhiều nhận định và bài chọn thể
+      nhiều chỗ trống chỉ nhận phím số khi có một nhận định / một chỗ trống, để phím 1–9 không bị mơ hồ.
+    - **Cài đặt «Chuyển động và hiệu ứng»** (theo hệ thống / giảm / luôn bật). App đặt `data-motion="reduce" | "full"`
+      trên `<html>` (cả trong đoạn script đầu `index.html`, trước khi vẽ trang); mọi CSS trước đây dùng
+      `prefers-reduced-motion` nay dựa vào thuộc tính này, nên lựa chọn trong app áp dụng cho mọi hiệu ứng.
+    - **Chuyển câu**: câu mới mờ và trượt vào 14 px trong 180 ms, chỉ khi `data-motion="full"`.
