@@ -1,0 +1,2316 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "a2-16",
+  "level": "a2",
+  "order": 16,
+  "titleRu": "Ко мне пришли́ го́сти",
+  "titleVi": "Khách đến nhà · tiền tố по-, при-, у- với идти́, е́хать",
+  "minutes": 55,
+  "art": "guests",
+  "topics": ["nhà ở", "bạn bè", "giao tiếp"],
+  "goals": [
+    "Đón khách: mời vào, mời cởi áo, đưa dép; tiễn khách và chào khi ra về.",
+    "Dùng при- (đến) và у- (rời đi) với идти́, е́хать: пришла́, ушёл, прие́хал, уе́хала.",
+    "Chọn đúng thể: прийти́ (một lần) hay приходи́ть (thói quen).",
+    "Dùng по- để nói kế hoạch và việc ai đó đã đi chưa về: пойду́, пошла́, пое́дем.",
+    "Nói đến nhà ai, ở nhà ai, từ nhà ai: к + cách 3, у + cách 2, от + cách 2."
+  ],
+  "vocab": [
+    {
+      "id": "prijti",
+      "ru": "прийти́",
+      "ipa": "prʲɪjˈtʲi",
+      "vi": ["đến, tới nơi (đi bộ, một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "prikhodit",
+      "forms": {
+        "pres1sg": "приду́",
+        "pres2sg": "придёшь",
+        "pres3pl": "приду́т",
+        "pastM": "пришёл",
+        "pastF": "пришла́",
+        "pastPl": "пришли́"
+      },
+      "note": "при- + идти́ → прийти́ (СВ). Quá khứ như шёл: пришёл, пришла́. Tương lai: приду́, придёшь.",
+      "viNote": "Viết и + й: прийти́ [prʲɪjˈtʲi]. Không viết «придти́».",
+      "examples": [
+        {
+          "ru": "Ма́ша придёт в семь часо́в.",
+          "vi": "Masha sẽ đến lúc bảy giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prikhodit",
+      "ru": "приходи́ть",
+      "ipa": "prʲɪxɐˈdʲitʲ",
+      "vi": ["đến, tới (nhiều lần, thói quen)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "prijti",
+      "forms": {
+        "pres1sg": "прихожу́",
+        "pres2sg": "прихо́дишь",
+        "pres3pl": "прихо́дят",
+        "pastM": "приходи́л",
+        "pastF": "приходи́ла",
+        "pastPl": "приходи́ли"
+      },
+      "note": "при- + ходи́ть → приходи́ть (НСВ). Ngôi я: д đổi thành ж → прихожу́. Приходи́те ещё! = Lần sau lại đến chơi nhé!",
+      "examples": [
+        {
+          "ru": "Па́па прихо́дит домо́й в семь часо́в.",
+          "vi": "Bố về đến nhà lúc bảy giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ujti",
+      "ru": "уйти́",
+      "ipa": "ʊjˈtʲi",
+      "vi": ["rời đi, đi khỏi (đi bộ, một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "ukhodit",
+      "forms": {
+        "pres1sg": "уйду́",
+        "pres2sg": "уйдёшь",
+        "pres3pl": "уйду́т",
+        "pastM": "ушёл",
+        "pastF": "ушла́",
+        "pastPl": "ушли́"
+      },
+      "note": "у- + идти́ → уйти́ (СВ). Он ушёл = anh ấy đã đi khỏi, bây giờ không ở đây.",
+      "examples": [
+        {
+          "ru": "Ка́тя уже́ ушла́ домо́й.",
+          "vi": "Katya đã về nhà rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ukhodit",
+      "ru": "уходи́ть",
+      "ipa": "ʊxɐˈdʲitʲ",
+      "vi": ["rời đi, đi khỏi (nhiều lần; đang chuẩn bị đi)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "ujti",
+      "forms": {
+        "pres1sg": "ухожу́",
+        "pres2sg": "ухо́дишь",
+        "pres3pl": "ухо́дят",
+        "pastM": "уходи́л",
+        "pastF": "уходи́ла",
+        "pastPl": "уходи́ли"
+      },
+      "note": "Уже́ ухо́дишь? = Bạn sắp về rồi à? (hiện tại НСВ cho việc sắp làm ngay).",
+      "examples": [
+        {
+          "ru": "Ты уже́ ухо́дишь? Остава́йся ещё!",
+          "vi": "Bạn về rồi à? Ở lại thêm đi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "priekhat",
+      "ru": "прие́хать",
+      "ipa": "prʲɪˈjexətʲ",
+      "vi": ["đến, tới nơi (bằng xe, một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "priezzhat",
+      "forms": {
+        "pres1sg": "прие́ду",
+        "pres2sg": "прие́дешь",
+        "pres3pl": "прие́дут",
+        "pastM": "прие́хал",
+        "pastF": "прие́хала",
+        "pastPl": "прие́хали"
+      },
+      "note": "при- + е́хать → прие́хать (СВ). Chia như е́хать: прие́ду, прие́дешь.",
+      "viNote": "е sau nguyên âm của tiền tố đọc [je]: [prʲɪˈjexətʲ].",
+      "examples": [
+        {
+          "ru": "Брат прие́дет в воскресе́нье.",
+          "vi": "Anh trai sẽ đến vào Chủ nhật."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "priezzhat",
+      "ru": "приезжа́ть",
+      "ipa": "prʲɪjɪˈʐːatʲ",
+      "vi": ["đến, tới (bằng xe, nhiều lần)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "priekhat",
+      "forms": {
+        "pres1sg": "приезжа́ю",
+        "pres2sg": "приезжа́ешь",
+        "pres3pl": "приезжа́ют",
+        "pastM": "приезжа́л",
+        "pastF": "приезжа́ла",
+        "pastPl": "приезжа́ли"
+      },
+      "note": "Khi có tiền tố, е́здить đổi thành -езжа́ть: приезжа́ть, уезжа́ть. Chia như чита́ть: приезжа́ю, приезжа́ешь.",
+      "viNote": "Hai chữ з và ж đứng liền đọc như một [ʐː] dài: [prʲɪjɪˈʐːatʲ].",
+      "examples": [
+        {
+          "ru": "Ба́бушка ча́сто приезжа́ет к нам.",
+          "vi": "Bà hay đến chơi nhà chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uekhat",
+      "ru": "уе́хать",
+      "ipa": "ʊˈjexətʲ",
+      "vi": ["rời đi, đi xa (bằng xe, một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "uezzhat",
+      "forms": {
+        "pres1sg": "уе́ду",
+        "pres2sg": "уе́дешь",
+        "pres3pl": "уе́дут",
+        "pastM": "уе́хал",
+        "pastF": "уе́хала",
+        "pastPl": "уе́хали"
+      },
+      "note": "у- + е́хать → уе́хать (СВ): đã rời đi bằng xe, bây giờ không ở đây.",
+      "examples": [
+        {
+          "ru": "Он вчера́ уе́хал в Москву́.",
+          "vi": "Hôm qua anh ấy đã đi Moskva."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uezzhat",
+      "ru": "уезжа́ть",
+      "ipa": "ʊjɪˈʐːatʲ",
+      "vi": ["rời đi, đi xa (bằng xe, nhiều lần)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "uekhat",
+      "forms": {
+        "pres1sg": "уезжа́ю",
+        "pres2sg": "уезжа́ешь",
+        "pres3pl": "уезжа́ют",
+        "pastM": "уезжа́л",
+        "pastF": "уезжа́ла",
+        "pastPl": "уезжа́ли"
+      },
+      "examples": [
+        {
+          "ru": "Ле́том мы всегда́ уезжа́ем на да́чу.",
+          "vi": "Mùa hè chúng tôi luôn về nhà nghỉ ở quê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pojti",
+      "ru": "пойти́",
+      "ipa": "pɐjˈtʲi",
+      "vi": ["đi, lên đường (đi bộ; bắt đầu đi)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пойду́",
+        "pres2sg": "пойдёшь",
+        "pres3pl": "пойду́т",
+        "pastM": "пошёл",
+        "pastF": "пошла́",
+        "pastPl": "пошли́"
+      },
+      "note": "по- + идти́ = bắt đầu đi. Пойдём! = Đi thôi! (rủ cùng đi bộ). Chưa học cặp НСВ của từ này.",
+      "viNote": "Cùng nhóm với пое́хать (A2-10): по- + е́хать = lên đường bằng xe.",
+      "examples": [
+        {
+          "ru": "Ма́ма пошла́ в магази́н.",
+          "vi": "Mẹ đã đi ra cửa hàng (bây giờ chưa về)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "provozhat",
+      "ru": "провожа́ть",
+      "ipa": "prəvɐˈʐatʲ",
+      "vi": ["tiễn (khách, người đi xa)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "provodit",
+      "forms": {
+        "pres1sg": "провожа́ю",
+        "pres2sg": "провожа́ешь",
+        "pres3pl": "провожа́ют",
+        "pastM": "провожа́л",
+        "pastF": "провожа́ла",
+        "pastPl": "провожа́ли"
+      },
+      "note": "Trái nghĩa: встреча́ть (đón). провожа́ть до + cách 2: до остано́вки.",
+      "examples": [
+        {
+          "ru": "Мы всегда́ провожа́ем госте́й до две́ри.",
+          "vi": "Chúng tôi luôn tiễn khách ra tận cửa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "provodit",
+      "ru": "проводи́ть",
+      "ipa": "prəvɐˈdʲitʲ",
+      "vi": ["tiễn (một lần, xong)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "provozhat",
+      "forms": {
+        "pres1sg": "провожу́",
+        "pres2sg": "прово́дишь",
+        "pres3pl": "прово́дят",
+        "pastM": "проводи́л",
+        "pastF": "проводи́ла",
+        "pastPl": "проводи́ли"
+      },
+      "note": "Ngôi я: д đổi thành ж → провожу́. Ở B1 sẽ gặp một nghĩa khác: проводи́ть вре́мя (НСВ, trải qua thời gian).",
+      "examples": [
+        {
+          "ru": "Я тебя́ провожу́ до остано́вки.",
+          "vi": "Mình sẽ tiễn bạn ra bến xe buýt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zvonok",
+      "ru": "звоно́к",
+      "ipa": "zvɐˈnok",
+      "vi": ["tiếng chuông (cửa)", "cuộc gọi điện thoại"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "звонка́",
+        "nomPl": "звонки́"
+      },
+      "note": "Ở các dạng khác mất о và trọng âm xuống đuôi: звонка́, звонко́м. Cùng gốc với звони́ть.",
+      "examples": [
+        {
+          "ru": "Звоно́к! Наве́рное, э́то Ма́ша.",
+          "vi": "Chuông cửa! Chắc là Masha."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "cases": {
+        "sg": ["звоно́к", "звонка́", "звонку́", "звоно́к", "звонко́м", "звонке́"],
+        "pl": ["звонки́", "звонко́в", "звонка́м", "звонки́", "звонка́ми", "звонка́х"]
+      }
+    },
+    {
+      "id": "prikhozhaya",
+      "ru": "прихо́жая",
+      "ipa": "prʲɪˈxoʐəjə",
+      "vi": ["phòng ngoài, tiền sảnh (chỗ để giày, treo áo)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "прихо́жей"
+      },
+      "note": "Biến cách như tính từ, giống гости́ная: в прихо́жей.",
+      "examples": [
+        {
+          "ru": "Моё пальто́ виси́т в прихо́жей.",
+          "vi": "Áo khoác của tôi treo ở phòng ngoài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tapochki",
+      "ru": "та́почки",
+      "ipa": "ˈtapət͡ɕkʲɪ",
+      "vi": ["dép đi trong nhà"],
+      "pos": "noun",
+      "gender": "pl",
+      "forms": {
+        "genPl": "та́почек"
+      },
+      "note": "Thường dùng ở số nhiều. Вот та́почки! = Dép đây (mời khách đi).",
+      "examples": [
+        {
+          "ru": "Вот твои́ та́почки.",
+          "vi": "Dép của bạn đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razdevatsya",
+      "ru": "раздева́ться",
+      "ipa": "rəzdʲɪˈvat͡sə",
+      "vi": ["cởi áo khoác (khi vào nhà)", "cởi quần áo"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "раздева́юсь",
+        "pres2sg": "раздева́ешься",
+        "pres3pl": "раздева́ются",
+        "pastM": "раздева́лся",
+        "pastF": "раздева́лась",
+        "pastPl": "раздева́лись"
+      },
+      "note": "Lời mời quen thuộc khi khách đến: Раздева́йся! (ты), Раздева́йтесь! (вы).",
+      "examples": [
+        {
+          "ru": "Проходи́те, раздева́йтесь!",
+          "vi": "Mời vào, cởi áo khoác ra đi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ostavatsya",
+      "ru": "остава́ться",
+      "ipa": "ɐstɐˈvat͡sə",
+      "vi": ["ở lại"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "остаю́сь",
+        "pres2sg": "остаёшься",
+        "pres3pl": "остаю́тся",
+        "pastM": "остава́лся",
+        "pastF": "остава́лась",
+        "pastPl": "остава́лись"
+      },
+      "note": "Hiện tại mất -ва-: остаю́сь, остаёшься (như дава́ть → даю́). Mệnh lệnh: Остава́йся!",
+      "examples": [
+        {
+          "ru": "Остава́йся ещё! Ещё ра́но.",
+          "vi": "Ở lại thêm đi! Còn sớm mà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pora",
+      "ru": "пора́",
+      "ipa": "pɐˈra",
+      "vi": ["đến lúc, đã đến giờ"],
+      "pos": "pred",
+      "note": "Мне пора́ = Tôi phải đi rồi (lời chào khi sắp về). Пора́ + động từ nguyên thể: Пора́ идти́.",
+      "examples": [
+        {
+          "ru": "Уже́ по́здно, мне пора́.",
+          "vi": "Muộn rồi, mình phải đi đây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vovremya",
+      "ru": "во́время",
+      "ipa": "ˈvovrʲɪmʲə",
+      "vi": ["đúng giờ, kịp lúc"],
+      "pos": "adv",
+      "note": "Viết liền một từ, trọng âm ở во́-. Đừng nhầm với вре́мя (thời gian).",
+      "examples": [
+        {
+          "ru": "Ка́тя всегда́ прихо́дит во́время.",
+          "vi": "Katya lúc nào cũng đến đúng giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dobro_pozhalovat",
+      "ru": "добро́ пожа́ловать",
+      "ipa": "dɐˈbro pɐˈʐaləvətʲ",
+      "vi": ["chào mừng, hoan nghênh"],
+      "pos": "phrase",
+      "note": "Добро́ пожа́ловать + в, на + cách 4.",
+      "examples": [
+        {
+          "ru": "Добро́ пожа́ловать в мой но́вый дом!",
+          "vi": "Chào mừng đến ngôi nhà mới của mình!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "schastlivogo_puti",
+      "ru": "счастли́вого пути́",
+      "ipa": "ɕːɪˈslʲivəvə pʊˈtʲi",
+      "vi": ["thượng lộ bình an, đi đường may mắn"],
+      "pos": "phrase",
+      "note": "Lời chúc khi tiễn người đi xa.",
+      "viNote": "т trong счастли́вый không đọc: [ɕːɪˈslʲivəvə].",
+      "examples": [
+        {
+          "ru": "До свида́ния! Счастли́вого пути́!",
+          "vi": "Tạm biệt! Thượng lộ bình an!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Tiệc tân gia ở nhà Lan",
+    "situation": "Thứ Bảy, Lan mời bạn bè đến căn hộ mới. Chuông cửa reo.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "nữ sinh viên Việt Nam, chủ nhà",
+        "voice": "kseniya"
+      },
+      {
+        "id": "katya",
+        "name": "Ка́тя",
+        "role": "bạn người Nga",
+        "voice": "baya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn của Katya",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "katya",
+        "ru": "Приве́т, Лан! С новосе́льем!",
+        "vi": "Chào Lan! Mừng nhà mới!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ка́тя, приве́т! Добро́ пожа́ловать! Проходи́, раздева́йся. Вот та́почки.",
+        "vi": "Katya, chào bạn! Chào mừng bạn! Vào đi, cởi áo khoác ra. Dép đây."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Спаси́бо. Ой, кака́я больша́я прихо́жая!",
+        "vi": "Cảm ơn. Ôi, phòng ngoài rộng thế!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "А где Ма́ша? Она́ не пришла́?",
+        "vi": "Thế Masha đâu? Bạn ấy không đến à?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Она́ пошла́ в магази́н купи́ть торт. Она́ ско́ро придёт.",
+        "vi": "Bạn ấy đi ra cửa hàng mua bánh. Bạn ấy sẽ đến ngay thôi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А твой брат прие́дет?",
+        "vi": "Thế anh trai bạn có đến không?"
+      },
+      {
+        "speaker": "katya",
+        "ru": "Нет, он вчера́ уе́хал в Москву́. Он прие́дет то́лько в воскресе́нье.",
+        "vi": "Không, hôm qua anh ấy đi Moskva rồi. Chủ nhật anh ấy mới về."
+      },
+      {
+        "speaker": "lan",
+        "ru": "О, звоно́к! Э́то, наве́рное, Ма́ша.",
+        "vi": "Ồ, chuông cửa! Chắc là Masha."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Приве́т, де́вочки! Извини́те, я опозда́ла. Но я пришла́ с то́ртом!",
+        "vi": "Chào các bạn! Xin lỗi, mình đến muộn. Nhưng mình mang bánh đến này!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ничего́! Хорошо́, что ты пришла́. Проходи́те в гости́ную.",
+        "vi": "Không sao! May quá bạn đã đến. Mời các bạn vào phòng khách."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ой, уже́ де́сять часо́в. Мне пора́.",
+        "vi": "Ôi, đã mười giờ rồi. Mình phải về đây."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Уже́ ухо́дишь? Остава́йся ещё!",
+        "vi": "Bạn về rồi à? Ở lại thêm đi!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Не могу́. За́втра я ра́но уе́ду к ба́бушке.",
+        "vi": "Không được. Sáng mai mình phải đi sớm về nhà bà."
+      },
+      {
+        "speaker": "katya",
+        "ru": "Я то́же пойду́. Ма́ша, пойдём вме́сте!",
+        "vi": "Mình cũng về đây. Masha, đi cùng nhé!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я вас провожу́ до остано́вки.",
+        "vi": "Để mình tiễn các bạn ra bến xe buýt."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Спаси́бо за ве́чер! Всё бы́ло о́чень вку́сно.",
+        "vi": "Cảm ơn bạn vì buổi tối nhé! Món nào cũng ngon."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо, что пришли́! Приходи́те ещё!",
+        "vi": "Cảm ơn các bạn đã đến! Lần sau lại đến chơi nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Tiền tố при- (đến) và у- (rời đi) với идти́, е́хать",
+      "id": "a2-16.g.pri-u",
+      "summary": "Thêm tiền tố vào động từ chuyển động thì hướng đi rõ hơn, và động từ có cặp thể. при- = đến nơi, у- = rời khỏi. Tiền tố + động từ một hướng (идти́, е́хать) → СВ: прийти́, уйти́, прие́хать, уе́хать. Tiền tố + động từ nhiều hướng (ходи́ть, е́здить) → НСВ: приходи́ть, уходи́ть, приезжа́ть, уезжа́ть.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bốn cặp thể",
+          "head": ["Nghĩa", "НСВ (thói quen, quá trình)", "СВ (một lần, có kết quả)"],
+          "rows": [
+            [
+              "đến (đi bộ)",
+              "приходи́ть: прихожу́, прихо́дишь",
+              "прийти́: приду́, придёшь; пришёл, пришла́"
+            ],
+            ["rời đi (đi bộ)", "уходи́ть: ухожу́, ухо́дишь", "уйти́: уйду́, уйдёшь; ушёл, ушла́"],
+            [
+              "đến (bằng xe)",
+              "приезжа́ть: приезжа́ю, приезжа́ешь",
+              "прие́хать: прие́ду, прие́дешь; прие́хал"
+            ],
+            ["rời đi (bằng xe)", "уезжа́ть: уезжа́ю, уезжа́ешь", "уе́хать: уе́ду, уе́дешь; уе́хал"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Hai chỗ dễ sai",
+          "text": "1) е́здить có tiền tố đổi thành -езжа́ть: приезжа́ть, уезжа́ть. 2) идти́ có tiền tố thành -йти: прийти́, уйти́; quá khứ giữ -шёл, -шла: пришёл, ушла́; tương lai -йду hoặc -ду: уйду́, приду́."
+        },
+        {
+          "kind": "table",
+          "caption": "Ở đâu, đi đâu, từ đâu: với người và với nơi chốn",
+          "head": ["", "Где? (ở)", "Куда́? (đến)", "Отку́да? (từ)"],
+          "rows": [
+            ["người: у, к, от", "у подру́ги (cách 2)", "к подру́ге (cách 3)", "от подру́ги (cách 2)"],
+            [
+              "nơi chốn: в, на",
+              "в шко́ле, на рабо́те (cách 6)",
+              "в шко́лу, на рабо́ту (cách 4)",
+              "из шко́лы, с рабо́ты (cách 2, học kỹ ở A2-17)"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ко мне приходи́ла Ма́ша",
+          "text": "Quá khứ НСВ của động từ có при-, у- có thể nói chuyến đi đã xong, kết quả không còn: Вчера́ ко мне приходи́ла Ма́ша = hôm qua Masha đến chơi (giờ đã về). So sánh: Ко мне пришла́ Ма́ша = Masha đã đến (bây giờ đang ở đây)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ма́ша пришла́ с то́ртом.",
+              "vi": "Masha đến, mang theo bánh."
+            },
+            {
+              "ru": "Он вчера́ уе́хал в Москву́.",
+              "vi": "Hôm qua anh ấy đi Moskva rồi."
+            },
+            {
+              "ru": "Ба́бушка ча́сто приезжа́ет к нам.",
+              "vi": "Bà hay đến chơi nhà chúng tôi."
+            },
+            {
+              "ru": "Я пришла́ от подру́ги.",
+              "vi": "Tôi vừa từ nhà bạn về."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng các từ riêng «đến», «rời», «đi khỏi»; tiếng Nga ghép tiền tố vào cùng một gốc: прийти́ (при- = đến), уйти́ (у- = rời đi), và đổi gốc theo cách đi: -йти (đi bộ), -е́хать (bằng xe).",
+        "«Đến nhà bạn» = прийти́ к подру́ге (к + cách 3). Với người không dùng в: không nói «в подру́гу».",
+        "«Anh ấy về rồi» khi chủ nhà nói về khách = Он ушёл (đã đi khỏi đây), không dùng пришёл."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Tiền tố по-: bắt đầu đi, lên đường — пойти́, пое́хать",
+      "id": "a2-16.g.po",
+      "summary": "по- + идти́, е́хать = bắt đầu đi, lên đường (СВ). Dùng để nói kế hoạch (Я пойду́ в кино́), rủ nhau đi (Пойдём!, Пое́хали!), hoặc kể ai đó đã đi đâu và chưa về (Ма́ма пошла́ в магази́н).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Tương lai và quá khứ",
+          "head": ["", "пойти́ (đi bộ)", "пое́хать (bằng xe)"],
+          "rows": [
+            ["я", "пойду́", "пое́ду"],
+            ["ты", "пойдёшь", "пое́дешь"],
+            ["мы", "пойдём", "пое́дем"],
+            ["quá khứ", "пошёл, пошла́, пошли́", "пое́хал, пое́хала, пое́хали"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Bốn câu, bốn ý (Masha và cửa hàng)",
+          "head": ["Câu", "Nghĩa", "Bây giờ Masha ở đâu?"],
+          "rows": [
+            ["Ма́ша пошла́ в магази́н.", "Masha đã đi ra cửa hàng.", "trên đường hoặc ở cửa hàng"],
+            ["Ма́ша ходи́ла в магази́н.", "Masha đã đi cửa hàng (rồi về).", "đã về, ở đây"],
+            ["Ма́ша ушла́.", "Masha đã đi khỏi.", "không ở đây"],
+            ["Ма́ша пришла́.", "Masha đã đến.", "ở đây"]
+          ]
+        },
+        {
+          "kind": "diagram",
+          "caption": "Chọn tiền tố theo điểm nhìn",
+          "steps": [
+            "Người đó bắt đầu đi, lên đường → по-: пошла́, пое́хала.",
+            "Người đó tới nơi, có mặt ở đây → при-: пришла́, прие́хала.",
+            "Người đó rời khỏi đây, không còn ở đây → у-: ушла́, уе́хала."
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Пойдём! Пое́хали!",
+          "text": "Пойдём! = Đi thôi! (rủ nhau đi bộ). Пое́хали! = Ta đi thôi! (lên xe, khởi hành). Пое́хали! cũng là câu nổi tiếng của Ю́рий Гага́рин khi tên lửa rời bệ phóng năm 1961."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я то́же пойду́.",
+              "vi": "Mình cũng đi đây (mình cũng về)."
+            },
+            {
+              "ru": "За́втра мы пое́дем на мо́ре.",
+              "vi": "Ngày mai chúng tôi sẽ đi biển."
+            },
+            {
+              "ru": "Ма́ша, пойдём вме́сте!",
+              "vi": "Masha, đi cùng nhé!"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Mẹ đi chợ rồi» (chưa về) = Ма́ма пошла́ на ры́нок. «Mẹ đi chợ về rồi» = Ма́ма ходи́ла на ры́нок. Tiếng Việt thêm «rồi», «về»; tiếng Nga đổi động từ.",
+        "Tương lai «sẽ đi» của động từ chuyển động thường dùng пойти́, пое́хать: Я пойду́ в кино́, không cần бу́ду идти́.",
+        "«Đi thôi!» = Пойдём! (đi bộ) hoặc Пое́хали! (bằng xe). Идём! cũng dùng được, nhưng Пойдём! là lời rủ quen thuộc nhất."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "[j] ở chỗ nối tiền tố: прийти́, уйти́, прие́хать",
+    "id": "a2-16.pr.prefix-j",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi tiền tố tận cùng bằng nguyên âm (при-, у-, по-) ghép với идти́, chữ и đầu gốc thành й: прийти́, уйти́, пойти́. Ghép với е́хать, chữ е sau nguyên âm đọc [je]: прие́хать [prʲɪˈjexətʲ], уе́хать [ʊˈjexətʲ]. Nối liền hai âm tiết bằng [j], không ngắt hơi."
+      },
+      {
+        "kind": "table",
+        "caption": "Đọc chỗ nối",
+        "head": ["Từ", "Đọc", "Ghi chú"],
+        "rows": [
+          ["прийти́", "[prʲɪjˈtʲi]", "viết и + й"],
+          ["уйти́", "[ʊjˈtʲi]", "у- + -йти"],
+          ["приду́", "[prʲɪˈdu]", "tương lai không có й"],
+          ["прие́хать", "[prʲɪˈjexətʲ]", "е sau nguyên âm = [je]"],
+          ["уе́хать", "[ʊˈjexətʲ]", "không ngắt giữa у và е"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "info",
+        "title": "Tiền tố tận cùng bằng phụ âm",
+        "text": "Nếu tiền tố tận cùng bằng phụ âm, giữa nó và е phải viết ъ để giữ âm [j]: подъе́зд [pɐdˈjest] (đã gặp ở A0). Phần này sẽ luyện kỹ ở A2-17."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt dễ đọc прие́хать thành hai âm rời «pri – e-khat» hoặc nuốt mất [j]. Hãy đọc như «pri-ye-khat», trọng âm ở [je]. Với пришла́ và ушла́: phân biệt rõ âm đầu [prʲɪ] và [ʊ], vì nghĩa ngược nhau."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Ма́ша придёт в семь.",
+        "vi": "Masha sẽ đến lúc bảy giờ."
+      },
+      {
+        "ru": "Она́ пришла́, а он ушёл.",
+        "vi": "Cô ấy đến, còn anh ấy đã về."
+      },
+      {
+        "ru": "Брат прие́хал, а сестра́ уе́хала.",
+        "vi": "Anh trai đã đến, còn chị gái đã đi."
+      },
+      {
+        "ru": "Мне пора́, я пойду́.",
+        "vi": "Mình phải đi rồi, mình về đây."
+      }
+    ],
+    "exercises": ["a2-16.p17", "a2-16.p18", "a2-16.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "a2-16.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "звоно́к",
+          "right": "tiếng chuông cửa"
+        },
+        {
+          "left": "прихо́жая",
+          "right": "phòng ngoài"
+        },
+        {
+          "left": "та́почки",
+          "right": "dép đi trong nhà"
+        },
+        {
+          "left": "пора́",
+          "right": "đến lúc"
+        },
+        {
+          "left": "во́время",
+          "right": "đúng giờ"
+        },
+        {
+          "left": "счастли́вого пути́",
+          "right": "thượng lộ bình an"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "прийти́",
+          "right": "đến nơi (đi bộ)"
+        },
+        {
+          "left": "уйти́",
+          "right": "rời đi (đi bộ)"
+        },
+        {
+          "left": "прие́хать",
+          "right": "đến nơi (bằng xe)"
+        },
+        {
+          "left": "уе́хать",
+          "right": "rời đi (bằng xe)"
+        },
+        {
+          "left": "пойти́",
+          "right": "bắt đầu đi, lên đường"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 1,
+      "text": "Ура́, ты [[0]]! Проходи́, раздева́йся.",
+      "translation": "A, bạn đến rồi! Vào đi, cởi áo khoác ra.",
+      "gaps": [
+        {
+          "answers": ["пришла́"],
+          "options": ["пришла́", "ушла́", "пошла́"],
+          "traps": [
+            {
+              "answer": "ушла́",
+              "explain": "ушла́ là đã đi khỏi. Khách vừa tới nơi → пришла́."
+            },
+            {
+              "answer": "пошла́",
+              "explain": "пошла́ là bắt đầu đi, lên đường. Khách đã có mặt → пришла́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 1,
+      "text": "Ма́ши здесь нет, она́ уже́ [[0]] домо́й.",
+      "translation": "Masha không có ở đây, bạn ấy đã về nhà rồi.",
+      "gaps": [
+        {
+          "answers": ["ушла́"],
+          "options": ["ушла́", "пришла́", "ходи́ла"],
+          "traps": [
+            {
+              "answer": "пришла́",
+              "explain": "пришла́ là đã đến (đang ở đây). «здесь нет» → ушла́."
+            },
+            {
+              "answer": "ходи́ла",
+              "explain": "ходи́ла là đi rồi quay về. Masha không còn ở đây → ушла́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 1,
+      "text": "Брат вчера́ [[0]] в Москву́. Его́ здесь нет.",
+      "translation": "Anh trai hôm qua đã đi Moskva. Anh ấy không có ở đây.",
+      "gaps": [
+        {
+          "answers": ["уе́хал"],
+          "options": ["уе́хал", "прие́хал", "е́здил"],
+          "traps": [
+            {
+              "answer": "прие́хал",
+              "explain": "прие́хал là đã đến nơi. «Его́ здесь нет» → уе́хал (rời đi bằng xe)."
+            },
+            {
+              "answer": "е́здил",
+              "explain": "е́здил là đi rồi về. Anh ấy chưa về → уе́хал."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p06",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng quá khứ của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 2,
+      "text": "Вчера́ ко мне [[0]] Ка́тя, а в де́сять она́ [[1]] домо́й.",
+      "translation": "Hôm qua Katya đến chỗ tôi, đến mười giờ thì bạn ấy về nhà.",
+      "gaps": [
+        {
+          "base": "прийти́",
+          "form": "quá khứ, она́",
+          "answers": ["пришла́"],
+          "traps": [
+            {
+              "answer": "пришёл",
+              "explain": "пришёл là giống đực. Ка́тя là nữ → пришла́."
+            },
+            {
+              "answer": "прийти́ла",
+              "explain": "Quá khứ của прийти́ không có -ти́л-: пришла́."
+            }
+          ]
+        },
+        {
+          "base": "уйти́",
+          "form": "quá khứ, она́",
+          "answers": ["ушла́"],
+          "traps": [
+            {
+              "answer": "ушёл",
+              "explain": "ушёл là giống đực. она́ → ушла́."
+            },
+            {
+              "answer": "уйла́",
+              "explain": "Quá khứ của уйти́: ушёл, ушла́, ушли́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p07",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của động từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 2,
+      "text": "Ка́ждый ве́чер па́па [[0]] домо́й в семь, а за́втра он [[1]] в де́вять.",
+      "translation": "Tối nào bố cũng về đến nhà lúc bảy giờ, còn mai bố sẽ về lúc chín giờ.",
+      "gaps": [
+        {
+          "base": "приходи́ть",
+          "form": "ngôi он",
+          "answers": ["прихо́дит"],
+          "traps": [
+            {
+              "answer": "прихо́дет",
+              "explain": "Nhóm 2 (-ить): ngôi он có đuôi -ит → прихо́дит."
+            },
+            {
+              "answer": "придёт",
+              "explain": "Ка́ждый ве́чер là thói quen → НСВ: прихо́дит."
+            }
+          ]
+        },
+        {
+          "base": "прийти́",
+          "form": "ngôi он, tương lai",
+          "answers": ["придёт"],
+          "traps": [
+            {
+              "answer": "прийдёт",
+              "explain": "Tương lai của прийти́ không có й: придёт."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p08",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 2,
+      "text": "Ба́бушка ча́сто [[0]] к нам в го́сти.",
+      "translation": "Bà hay đến nhà chúng tôi chơi.",
+      "gaps": [
+        {
+          "answers": ["приезжа́ет"],
+          "options": ["приезжа́ет", "прие́дет", "прие́хала"],
+          "traps": [
+            {
+              "answer": "прие́дет",
+              "explain": "ча́сто là thói quen → НСВ: приезжа́ет."
+            },
+            {
+              "answer": "прие́хала",
+              "explain": "прие́хала là một lần, đã đến. ча́сто → приезжа́ет."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p09",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 2,
+      "text": "Ка́ждое у́тро я [[0]] из до́ма в во́семь.",
+      "translation": "Sáng nào tôi cũng ra khỏi nhà lúc tám giờ.",
+      "gaps": [
+        {
+          "answers": ["ухожу́"],
+          "options": ["ухожу́", "уйду́", "прихожу́"],
+          "traps": [
+            {
+              "answer": "уйду́",
+              "explain": "уйду́ là một lần, tương lai. Thói quen → ухожу́."
+            },
+            {
+              "answer": "прихожу́",
+              "explain": "из до́ма = từ nhà đi ra → rời đi: ухожу́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p10",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.po",
+      "difficulty": 1,
+      "text": "Ма́ма [[0]] в магази́н. Она́ ско́ро придёт.",
+      "translation": "Mẹ đã đi ra cửa hàng. Mẹ sẽ về ngay.",
+      "gaps": [
+        {
+          "answers": ["пошла́"],
+          "options": ["пошла́", "пришла́", "ходи́ла"],
+          "traps": [
+            {
+              "answer": "пришла́",
+              "explain": "пришла́ là đã đến nơi. Mẹ chưa về → пошла́."
+            },
+            {
+              "answer": "ходи́ла",
+              "explain": "ходи́ла là đi rồi về. «Она́ ско́ро придёт» → mẹ chưa về → пошла́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.po",
+      "difficulty": 2,
+      "prompt": "Ngày mai chúng tôi sẽ đi biển (bằng xe).",
+      "multiple": false,
+      "options": [
+        {
+          "text": "За́втра мы пое́дем на мо́ре.",
+          "correct": true,
+          "explain": "Kế hoạch, lên đường bằng xe → пое́дем."
+        },
+        {
+          "text": "За́втра мы пойдём на мо́ре.",
+          "correct": false,
+          "explain": "пойдём là đi bộ. Đi biển thường bằng xe → пое́дем."
+        },
+        {
+          "text": "За́втра мы е́здим на мо́ре.",
+          "correct": false,
+          "explain": "е́здим là thói quen ở hiện tại. Kế hoạch ngày mai → пое́дем."
+        },
+        {
+          "text": "За́втра мы прие́хали на мо́ре.",
+          "correct": false,
+          "explain": "прие́хали là quá khứ; за́втра cần tương lai."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p12",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.po",
+      "difficulty": 2,
+      "prompt": "Chủ nhà nói: «Masha đã về rồi (không còn ở đây)».",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Ма́ша уже́ ушла́.",
+          "correct": true,
+          "explain": "Đã đi khỏi, không còn ở đây → ушла́."
+        },
+        {
+          "text": "Ма́ша уже́ пришла́.",
+          "correct": false,
+          "explain": "пришла́ = đã đến, đang ở đây."
+        },
+        {
+          "text": "Ма́ша уже́ ходи́ла.",
+          "correct": false,
+          "explain": "ходи́ла = đi rồi quay về; câu này không có đích nên vô nghĩa."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p13",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 2,
+      "prompt": "Bạn đến nhà Katya. Câu nào đúng?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Я иду́ к Ка́те.",
+          "correct": true,
+          "explain": "Đến nhà ai: к + cách 3 → к Ка́те."
+        },
+        {
+          "text": "Я иду́ в Ка́тю.",
+          "correct": false,
+          "explain": "в + cách 4 dùng với nơi chốn, không dùng với người."
+        },
+        {
+          "text": "Я иду́ у Ка́ти.",
+          "correct": false,
+          "explain": "у + cách 2 trả lời câu Где? (ở nhà ai), không phải Куда́?"
+        },
+        {
+          "text": "Я иду́ к Ка́тя.",
+          "correct": false,
+          "explain": "Sau к danh từ ở cách 3: Ка́те."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p14",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 2,
+      "text": "Я пришла́ [[0]] подру́ги в де́сять часо́в.",
+      "translation": "Tôi từ nhà bạn về lúc mười giờ.",
+      "gaps": [
+        {
+          "answers": ["от"],
+          "options": ["от", "к", "у"],
+          "traps": [
+            {
+              "answer": "к",
+              "explain": "к + cách 3 = đến chỗ ai. Từ chỗ ai về → от + cách 2."
+            },
+            {
+              "answer": "у",
+              "explain": "у + cách 2 = ở chỗ ai (Где?). Từ chỗ ai → от."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p15",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 1,
+      "source": "Ма́ша пришла́.",
+      "task": "Nói ý ngược lại: Masha đã đi khỏi.",
+      "answers": ["Ма́ша ушла́."],
+      "traps": [
+        {
+          "answer": "Ма́ша пошла́.",
+          "explain": "пошла́ là bắt đầu đi tới đâu đó. Ý ngược với «đến» là «rời đi»: ушла́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p16",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 3,
+      "source": "Ка́ждый год ба́бушка приезжа́ет к нам.",
+      "task": "Nói về một lần trong tương lai: thêm в э́том году́ thay ка́ждый год.",
+      "answers": ["В э́том году́ ба́бушка прие́дет к нам.", "Ба́бушка прие́дет к нам в э́том году́."],
+      "traps": [
+        {
+          "answer": "В э́том году́ ба́бушка приезжа́ет к нам.",
+          "explain": "Một lần, kết quả → СВ, tương lai: прие́дет."
+        },
+        {
+          "answer": "В э́том году́ ба́бушка прие́хает к нам.",
+          "explain": "Chia như е́хать: прие́дет."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Она́ ушла́."
+      },
+      "prompt": "Bạn nghe thấy câu nào?",
+      "options": [
+        {
+          "text": "Она́ ушла́. (Cô ấy đã đi khỏi.)",
+          "correct": true,
+          "explain": "Âm đầu [ʊ]: ушла́."
+        },
+        {
+          "text": "Она́ пришла́. (Cô ấy đã đến.)",
+          "correct": false,
+          "explain": "пришла́ bắt đầu bằng [prʲɪ]. Câu bạn nghe bắt đầu bằng [ʊ]."
+        },
+        {
+          "text": "Она́ пошла́. (Cô ấy đã lên đường.)",
+          "correct": false,
+          "explain": "пошла́ bắt đầu bằng [pɐ]. Câu bạn nghe bắt đầu bằng [ʊ]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "Động từ -йти nhấn ở đuôi: прийти́, приду́, пришла́. прие́хать, уе́хать nhấn ở [je]. приезжа́ть nhấn -жа́-. прихожу́ nhưng прихо́дишь: trọng âm dời lên gốc.",
+      "words": [
+        "прийти́",
+        "приду́",
+        "пришла́",
+        "прие́хать",
+        "уе́хать",
+        "приезжа́ть",
+        "прихо́дишь",
+        "звоно́к"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Chọn cách viết đúng: «đến (đi bộ, СВ)».",
+      "multiple": false,
+      "options": [
+        {
+          "text": "прийти́",
+          "correct": true,
+          "explain": "при- + -йти: viết и rồi й."
+        },
+        {
+          "text": "придти́",
+          "correct": false,
+          "explain": "Cách viết cũ, nay không dùng. Chuẩn hiện nay: прийти́."
+        },
+        {
+          "text": "пойти́",
+          "correct": false,
+          "explain": "пойти́ là từ khác: bắt đầu đi, lên đường."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bạn về rồi à? Ở lại thêm đi! (nói với bạn thân)",
+      "answers": ["Уже́ ухо́дишь? Остава́йся ещё!", "Ты уже́ ухо́дишь? Остава́йся ещё!"],
+      "traps": [
+        {
+          "answer": "Уже́ уйдёшь? Остава́йся ещё!",
+          "explain": "Đang chuẩn bị đi ngay lúc này → hiện tại НСВ: ухо́дишь."
+        },
+        {
+          "answer": "Уже́ ухо́дишь? Остаёшься ещё!",
+          "explain": "Lời mời, khuyên → mệnh lệnh: Остава́йся!"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p21",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 1,
+      "prompt": "Muộn rồi, mình phải về đây.",
+      "answers": ["Уже́ по́здно, мне пора́.", "По́здно, мне пора́."],
+      "traps": [
+        {
+          "answer": "Уже́ по́здно, я пора́.",
+          "explain": "пора́ đi với cách 3: мне пора́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 2,
+      "explain": "«Его́ здесь нет» → anh ấy đã rời đi: уе́хал. прие́хал là đã đến nơi.",
+      "sentence": "Брат прие́хал в Москву́, его́ здесь нет.",
+      "errorIndex": 1,
+      "corrections": ["уе́хал"],
+      "translation": "Anh trai đã đi Moskva, anh ấy không có ở đây.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "a2-16.g.pri-u",
+      "difficulty": 2,
+      "explain": "Ка́ждое воскресе́нье là thói quen → НСВ: приезжа́ет. прие́дет là một lần trong tương lai.",
+      "sentence": "Ка́ждое воскресе́нье ба́бушка прие́дет к нам.",
+      "errorIndex": 2,
+      "corrections": ["приезжа́ет"],
+      "translation": "Chủ nhật nào bà cũng đến nhà chúng tôi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p24",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Я вас провожу́ до остано́вки.",
+      "alternatives": ["Я провожу́ вас до остано́вки."],
+      "translation": "Để mình tiễn các bạn ra bến xe buýt.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.p25",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В суббо́ту к Лан пришли́ го́сти. Ка́тя пришла́ во́время, а Ма́ша опозда́ла: она́ ходи́ла в магази́н и купи́ла торт. Брат Ка́ти не пришёл, потому́ что он уе́хал в Москву́. В де́сять часо́в де́вочки ушли́, и Лан проводи́ла их до остано́вки.",
+      "translation": "Thứ Bảy khách đến nhà Lan. Katya đến đúng giờ, còn Masha đến muộn: bạn ấy đi cửa hàng mua bánh. Anh trai Katya không đến vì anh ấy đi Moskva rồi. Lúc mười giờ các cô gái ra về, và Lan tiễn họ ra bến xe buýt.",
+      "statements": [
+        {
+          "text": "Katya đến muộn.",
+          "answer": "false",
+          "explain": "Ка́тя пришла́ во́время — Katya đến đúng giờ; người đến muộn là Masha."
+        },
+        {
+          "text": "Anh trai Katya đã đi Moskva.",
+          "answer": "true",
+          "explain": "он уе́хал в Москву́."
+        },
+        {
+          "text": "Lan tiễn các bạn ra bến xe buýt.",
+          "answer": "true",
+          "explain": "Лан проводи́ла их до остано́вки."
+        },
+        {
+          "text": "Masha mua bánh sô-cô-la.",
+          "answer": "ni",
+          "explain": "Bài chỉ nói Masha mua bánh, không nói bánh gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Masha kể về tiệc tân gia",
+    "intro": "Masha kể lại buổi tối thứ Bảy ở nhà Lan.",
+    "audio": [
+      {
+        "ru": "В суббо́ту я ходи́ла к Лан на новосе́лье. Снача́ла я пошла́ в магази́н и купи́ла торт, поэ́тому я пришла́ по́здно. Ка́тя уже́ была́ там. Её брат не пришёл: он уе́хал в Москву́ и прие́дет то́лько в воскресе́нье. Мы до́лго пи́ли чай и разгова́ривали. В де́сять часо́в мы с Ка́тей ушли́, и Лан проводи́ла нас до остано́вки.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Thứ Bảy mình đến nhà Lan dự tiệc tân gia. Trước đó mình đi ra cửa hàng mua bánh, nên mình đến muộn. Katya đã ở đó rồi. Anh trai Katya không đến: anh ấy đi Moskva và Chủ nhật mới về. Bọn mình uống trà và nói chuyện rất lâu. Mười giờ mình với Katya ra về, và Lan tiễn bọn mình ra bến xe buýt.",
+    "exercises": [
+      {
+        "id": "a2-16.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "В суббо́ту я ходи́ла к Лан на новосе́лье. Снача́ла я пошла́ в магази́н и купи́ла торт, поэ́тому я пришла́ по́здно. Ка́тя уже́ была́ там. Её брат не пришёл: он уе́хал в Москву́ и прие́дет то́лько в воскресе́нье. Мы до́лго пи́ли чай и разгова́ривали. В де́сять часо́в мы с Ка́тей ушли́, и Лан проводи́ла нас до остано́вки.",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao Masha đến muộn?",
+        "options": [
+          {
+            "text": "Vì bạn ấy đi mua bánh trước",
+            "correct": true,
+            "explain": "Снача́ла я пошла́ в магази́н и купи́ла торт, поэ́тому я пришла́ по́здно."
+          },
+          {
+            "text": "Vì bạn ấy bị lỡ xe buýt",
+            "correct": false,
+            "explain": "Bài không nhắc đến xe buýt bị lỡ."
+          },
+          {
+            "text": "Vì bạn ấy đến từ Moskva",
+            "correct": false,
+            "explain": "Người đi Moskva là anh trai Katya."
+          },
+          {
+            "text": "Vì bạn ấy quên địa chỉ",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "В суббо́ту я ходи́ла к Лан на новосе́лье. Снача́ла я пошла́ в магази́н и купи́ла торт, поэ́тому я пришла́ по́здно. Ка́тя уже́ была́ там. Её брат не пришёл: он уе́хал в Москву́ и прие́дет то́лько в воскресе́нье. Мы до́лго пи́ли чай и разгова́ривали. В де́сять часо́в мы с Ка́тей ушли́, и Лан проводи́ла нас до остано́вки.",
+          "voice": "xenia"
+        },
+        "prompt": "Anh trai Katya bao giờ về?",
+        "options": [
+          {
+            "text": "Chủ nhật",
+            "correct": true,
+            "explain": "он прие́дет то́лько в воскресе́нье."
+          },
+          {
+            "text": "Thứ Bảy",
+            "correct": false,
+            "explain": "Thứ Bảy là ngày tiệc; anh ấy không đến."
+          },
+          {
+            "text": "Mười giờ tối",
+            "correct": false,
+            "explain": "Mười giờ là lúc Masha và Katya ra về."
+          },
+          {
+            "text": "Bài không nói",
+            "correct": false,
+            "explain": "Bài có nói: в воскресе́нье."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 3,
+        "audio": {
+          "ru": "В суббо́ту я ходи́ла к Лан на новосе́лье. Снача́ла я пошла́ в магази́н и купи́ла торт, поэ́тому я пришла́ по́здно. Ка́тя уже́ была́ там. Её брат не пришёл: он уе́хал в Москву́ и прие́дет то́лько в воскресе́нье. Мы до́лго пи́ли чай и разгова́ривали. В де́сять часо́в мы с Ка́тей ушли́, и Лан проводи́ла нас до остано́вки.",
+          "voice": "xenia"
+        },
+        "prompt": "«Я ходи́ла к Лан» cho biết điều gì?",
+        "options": [
+          {
+            "text": "Masha đã đến nhà Lan và đã về",
+            "correct": true,
+            "explain": "ходи́ла: chuyến đi đã xong, đi rồi về."
+          },
+          {
+            "text": "Masha đang trên đường đến nhà Lan",
+            "correct": false,
+            "explain": "Đang trên đường là иду́ к Лан."
+          },
+          {
+            "text": "Masha vẫn đang ở nhà Lan",
+            "correct": false,
+            "explain": "Nếu vẫn ở đó thì không kể bằng ходи́ла."
+          },
+          {
+            "text": "Masha sẽ đến nhà Lan",
+            "correct": false,
+            "explain": "Tương lai là пойду́ к Лан."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: đón và tiễn khách",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý nối [j] trong прие́хать, уе́хать và phân biệt пришла́ / ушла́.",
+    "lines": [
+      {
+        "ru": "Проходи́, раздева́йся. Вот та́почки.",
+        "vi": "Vào đi, cởi áo khoác ra. Dép đây."
+      },
+      {
+        "ru": "Хорошо́, что ты пришла́!",
+        "vi": "May quá bạn đã đến!"
+      },
+      {
+        "ru": "Уже́ ухо́дишь? Остава́йся ещё!",
+        "vi": "Bạn về rồi à? Ở lại thêm đi!"
+      },
+      {
+        "ru": "Мне пора́. Спаси́бо за ве́чер!",
+        "vi": "Mình phải về đây. Cảm ơn vì buổi tối nhé!"
+      },
+      {
+        "ru": "Спаси́бо, что пришли́! Приходи́те ещё!",
+        "vi": "Cảm ơn các bạn đã đến! Lần sau lại đến chơi nhé!"
+      }
+    ],
+    "tasks": [
+      "Đóng vai chủ nhà: mở cửa đón hai người bạn, mời vào, đưa dép, hỏi một người bạn khác bao giờ đến.",
+      "Đóng vai khách: xin phép về, cảm ơn chủ nhà, chào tạm biệt (Мне пора́…, Спаси́бо за…).",
+      "Kể 5–6 câu về một lần có khách đến nhà bạn: ai đến, ai đến muộn, ai về sớm (пришёл, опозда́л, ушёл, уе́хал)."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tin nhắn mời và kể lại buổi tối",
+    "exercises": [
+      {
+        "id": "a2-16.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Viết 6–8 câu kể về một buổi tối có khách đến nhà: ai đến, lúc mấy giờ, ai không đến và vì sao, khi nào khách ra về, bạn tiễn họ đến đâu.",
+        "sample": "В пя́тницу ко мне пришли́ друзья́. Ле́на пришла́ во́время, в шесть часо́в, а Макси́м опозда́л. Мой брат не пришёл: он уе́хал к ба́бушке. Мы до́лго пи́ли чай и разгова́ривали. В де́вять часо́в Ле́на сказа́ла: «Мне пора́». Я проводи́ла её до остано́вки. Макси́м ушёл в де́сять. Ве́чер был о́чень весёлый!",
+        "sampleTranslation": "Thứ Sáu bạn bè đến nhà tôi. Lena đến đúng giờ, lúc sáu giờ, còn Maksim đến muộn. Anh trai tôi không đến: anh ấy đi về nhà bà. Chúng tôi uống trà và nói chuyện rất lâu. Chín giờ Lena nói: «Mình phải về». Tôi tiễn cô ấy ra bến xe buýt. Maksim về lúc mười giờ. Buổi tối rất vui!",
+        "criteria": [
+          "Dùng đúng при- (đến) và у- (rời đi): пришёл, ушла́, уе́хал.",
+          "Đi bộ dùng -йти, bằng xe dùng -е́хать.",
+          "Đến nhà ai: к + cách 3; ở nhà ai: у + cách 2; từ nhà ai: от + cách 2.",
+          "Quá khứ hợp giống với chủ ngữ: пришёл / пришла́ / пришли́.",
+          "Ít nhất 6 câu."
+        ],
+        "minWords": 40,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Ngày mai em gái tôi sẽ đến (bằng xe) nhà tôi.",
+        "answers": [
+          "За́втра ко мне прие́дет сестра́.",
+          "За́втра сестра́ прие́дет ко мне.",
+          "Сестра́ прие́дет ко мне за́втра.",
+          "За́втра ко мне приезжа́ет сестра́."
+        ],
+        "traps": [
+          {
+            "answer": "За́втра ко мне прие́хала сестра́.",
+            "explain": "за́втра cần tương lai: прие́дет."
+          },
+          {
+            "answer": "За́втра сестра́ прие́дет в меня́.",
+            "explain": "Đến nhà ai: к + cách 3 → ко мне."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đón và tiễn khách kiểu Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, khách vào nhà thường cởi giày và áo khoác ở phòng ngoài. Chủ nhà mời: «Проходи́те, раздева́йтесь!» và đưa cho khách та́почки. Khách hiếm khi đến tay không: thường mang bánh, hoa hoặc một món quà nhỏ."
+      },
+      {
+        "kind": "p",
+        "text": "Theo một mê tín còn khá phổ biến, người ta không chào nhau và không đưa đồ qua ngưỡng cửa: hãy bước hẳn vào nhà rồi mới bắt tay. Khi khách ra về, chủ nhà thường tiễn đến tận cửa, có khi ra đến bến xe, và chúc: «Счастли́вого пути́!»."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, khách cũng thường cởi giày trước khi vào nhà, và chủ nhà cũng hay tiễn khách ra tận cổng. Khi về, người Việt hay nói «Thôi, cháu xin phép về ạ»; người Nga nói ngắn: «Мне пора́»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Tiền tố", "Nghĩa", "СВ (một lần)", "НСВ (thói quen)"],
+      "rows": [
+        ["при-", "đến nơi", "прийти́, прие́хать: пришла́, прие́хал", "приходи́ть, приезжа́ть"],
+        ["у-", "rời đi", "уйти́, уе́хать: ушла́, уе́хал", "уходи́ть, уезжа́ть"],
+        ["по-", "bắt đầu đi, lên đường", "пойти́, пое́хать: пойду́, пошла́", "—"],
+        ["người", "Где? Куда́? Отку́да?", "у + cách 2, к + cách 3", "от + cách 2"],
+        ["phát âm", "[j] ở chỗ nối", "прийти́ [prʲɪjˈtʲi]", "прие́хать [prʲɪˈjexətʲ]"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "a2-16.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-16.g.pri-u",
+        "difficulty": 1,
+        "text": "Ура́, го́сти [[0]]!",
+        "translation": "A, khách đến rồi!",
+        "gaps": [
+          {
+            "answers": ["пришли́"],
+            "options": ["пришли́", "ушли́", "пошли́"],
+            "traps": [
+              {
+                "answer": "ушли́",
+                "explain": "ушли́ là đã đi khỏi. Khách vừa tới → пришли́."
+              },
+              {
+                "answer": "пошли́",
+                "explain": "пошли́ là bắt đầu đi, lên đường."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-16.g.pri-u",
+        "difficulty": 1,
+        "text": "Ле́на уже́ [[0]], её здесь нет.",
+        "translation": "Lena đã đi khỏi, cô ấy không có ở đây.",
+        "gaps": [
+          {
+            "answers": ["ушла́"],
+            "options": ["ушла́", "пришла́", "ходи́ла"],
+            "traps": [
+              {
+                "answer": "пришла́",
+                "explain": "пришла́ là đang ở đây. «её здесь нет» → ушла́."
+              },
+              {
+                "answer": "ходи́ла",
+                "explain": "ходи́ла là đi rồi quay về."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t03",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-16.g.po",
+        "difficulty": 1,
+        "text": "Па́па [[0]] в магази́н, он ско́ро придёт.",
+        "translation": "Bố đã đi ra cửa hàng, bố sẽ về ngay.",
+        "gaps": [
+          {
+            "answers": ["пошёл"],
+            "options": ["пошёл", "пришёл", "ходи́л"],
+            "traps": [
+              {
+                "answer": "пришёл",
+                "explain": "Bố chưa về → пошёл."
+              },
+              {
+                "answer": "ходи́л",
+                "explain": "ходи́л là đi rồi đã về."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t04",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-16.g.pri-u",
+        "difficulty": 2,
+        "text": "Ка́ждое ле́то мы [[0]] на да́чу.",
+        "translation": "Mùa hè nào chúng tôi cũng về nhà nghỉ ở quê.",
+        "gaps": [
+          {
+            "answers": ["уезжа́ем"],
+            "options": ["уезжа́ем", "уе́дем", "уе́хали"],
+            "traps": [
+              {
+                "answer": "уе́дем",
+                "explain": "Thói quen (ка́ждое ле́то) → НСВ: уезжа́ем."
+              },
+              {
+                "answer": "уе́хали",
+                "explain": "уе́хали là một lần, đã xong."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t05",
+        "type": "inflect",
+        "instruction": "Viết đúng dạng quá khứ của động từ trong ngoặc.",
+        "skill": "grammar",
+        "grammarPoint": "a2-16.g.pri-u",
+        "difficulty": 2,
+        "text": "Вчера́ ко мне [[0]] брат, а сего́дня он [[1]] домо́й.",
+        "translation": "Hôm qua anh trai đến nhà tôi (bằng xe), còn hôm nay anh ấy đã về nhà.",
+        "gaps": [
+          {
+            "base": "прие́хать",
+            "form": "quá khứ, он",
+            "answers": ["прие́хал"],
+            "traps": [
+              {
+                "answer": "приезжа́л",
+                "explain": "Một lần, kết quả (bây giờ ở đây) → СВ: прие́хал."
+              }
+            ]
+          },
+          {
+            "base": "уе́хать",
+            "form": "quá khứ, он",
+            "answers": ["уе́хал"],
+            "traps": [
+              {
+                "answer": "уезжа́л",
+                "explain": "Một lần, đã rời đi → СВ: уе́хал."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t06",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "a2-16.g.pri-u",
+        "difficulty": 1,
+        "prompt": "Bạn đến nhà bà. Câu nào đúng?",
+        "multiple": false,
+        "options": [
+          {
+            "text": "Я е́ду к ба́бушке.",
+            "correct": true,
+            "explain": "Đến nhà ai: к + cách 3."
+          },
+          {
+            "text": "Я е́ду у ба́бушки.",
+            "correct": false,
+            "explain": "у ба́бушки trả lời câu Где?"
+          },
+          {
+            "text": "Я е́ду в ба́бушку.",
+            "correct": false,
+            "explain": "Với người không dùng в."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t07",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "a2-16.g.pri-u",
+        "difficulty": 2,
+        "source": "Ма́ша ухо́дит в во́семь.",
+        "task": "Nói về một lần trong tương lai: thêm за́втра.",
+        "answers": ["За́втра Ма́ша уйдёт в во́семь.", "Ма́ша уйдёт за́втра в во́семь."],
+        "traps": [
+          {
+            "answer": "За́втра Ма́ша уйду́т в во́семь.",
+            "explain": "Ngôi он, она́: уйдёт."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t08",
+        "type": "stress",
+        "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+        "skill": "pronunciation",
+        "difficulty": 2,
+        "explain": "прийти́, пришла́ nhấn đuôi; уе́хать nhấn [je]; приезжа́ть nhấn -жа́-; провожу́; звонка́ (trọng âm xuống đuôi).",
+        "words": ["прийти́", "пришла́", "уе́хать", "приезжа́ть", "провожу́", "звонка́"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Cảm ơn các bạn đã đến!",
+        "answers": ["Спаси́бо, что пришли́!", "Спаси́бо, что вы пришли́!"],
+        "traps": [
+          {
+            "answer": "Спаси́бо, что пришёл!",
+            "explain": "Nói với nhiều người → пришли́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "a2-16.t10",
+        "type": "match",
+        "instruction": "Nối từ với nghĩa.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "pairs": [
+          {
+            "left": "пора́",
+            "right": "đến lúc"
+          },
+          {
+            "left": "во́время",
+            "right": "đúng giờ"
+          },
+          {
+            "left": "провожа́ть",
+            "right": "tiễn"
+          },
+          {
+            "left": "остава́ться",
+            "right": "ở lại"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "motion": [
+    {
+      "id": "a2-16.m01",
+      "route": "arrive",
+      "mode": "foot",
+      "text": "Ура́, ты [[0]]! Проходи́!",
+      "translation": "A, bạn đến rồi! Vào đi!",
+      "verb": "prijti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "пришла́",
+          "correct": true,
+          "explain": "Đã đến nơi, đang ở đây → пришла́."
+        },
+        {
+          "text": "ушла́",
+          "correct": false,
+          "explain": "ушла́ là đã đi khỏi."
+        },
+        {
+          "text": "пошла́",
+          "correct": false,
+          "explain": "пошла́ là bắt đầu đi, chưa tới nơi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m02",
+      "route": "leave",
+      "mode": "foot",
+      "text": "Ма́ши здесь нет, она́ уже́ [[0]].",
+      "translation": "Masha không có ở đây, bạn ấy đi mất rồi.",
+      "verb": "ujti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "ушла́",
+          "correct": true,
+          "explain": "Đã rời khỏi đây → ушла́."
+        },
+        {
+          "text": "пришла́",
+          "correct": false,
+          "explain": "пришла́ là đã đến, đang ở đây."
+        },
+        {
+          "text": "ходи́ла",
+          "correct": false,
+          "explain": "ходи́ла là đi rồi quay về."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m03",
+      "route": "setoff",
+      "mode": "foot",
+      "text": "Ма́ма [[0]] в магази́н, она́ ско́ро придёт.",
+      "translation": "Mẹ đã đi ra cửa hàng, mẹ sẽ về ngay.",
+      "verb": "pojti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "пошла́",
+          "correct": true,
+          "explain": "Bắt đầu đi, chưa về → пошла́."
+        },
+        {
+          "text": "пришла́",
+          "correct": false,
+          "explain": "пришла́ là đã đến nơi."
+        },
+        {
+          "text": "ходи́ла",
+          "correct": false,
+          "explain": "ходи́ла là đã đi rồi về; mẹ chưa về."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m04",
+      "route": "arrive",
+      "mode": "vehicle",
+      "text": "Вчера́ ве́чером брат [[0]] к нам, и сейча́с он у нас.",
+      "translation": "Tối qua anh trai đến nhà chúng tôi, và bây giờ anh ấy đang ở đây.",
+      "verb": "priekhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "прие́хал",
+          "correct": true,
+          "explain": "Đến nơi bằng xe, đang ở đây → прие́хал."
+        },
+        {
+          "text": "е́хал",
+          "correct": false,
+          "explain": "е́хал là đang trên đường, chưa nói đã tới."
+        },
+        {
+          "text": "е́здил",
+          "correct": false,
+          "explain": "е́здил là đi rồi về."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m05",
+      "route": "leave",
+      "mode": "vehicle",
+      "text": "Брат [[0]], его́ здесь бо́льше нет.",
+      "translation": "Anh trai đã đi rồi, anh ấy không còn ở đây nữa.",
+      "verb": "uekhat",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "уе́хал",
+          "correct": true,
+          "explain": "Rời đi bằng xe → уе́хал."
+        },
+        {
+          "text": "прие́хал",
+          "correct": false,
+          "explain": "прие́хал là đã đến, đang ở đây."
+        },
+        {
+          "text": "е́здил",
+          "correct": false,
+          "explain": "е́здил là đi rồi quay về."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m06",
+      "route": "habit",
+      "mode": "foot",
+      "text": "Ка́ждый ве́чер па́па [[0]] домо́й в семь часо́в.",
+      "translation": "Tối nào bố cũng về đến nhà lúc bảy giờ.",
+      "verb": "prikhodit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "прихо́дит",
+          "correct": true,
+          "explain": "Thói quen, đến nơi → НСВ: прихо́дит."
+        },
+        {
+          "text": "придёт",
+          "correct": false,
+          "explain": "придёт là một lần trong tương lai."
+        },
+        {
+          "text": "идёт",
+          "correct": false,
+          "explain": "идёт là đang trên đường lúc này."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m07",
+      "route": "habit",
+      "mode": "foot",
+      "text": "Ка́ждое у́тро я [[0]] из до́ма в во́семь.",
+      "translation": "Sáng nào tôi cũng ra khỏi nhà lúc tám giờ.",
+      "verb": "ukhodit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "ухожу́",
+          "correct": true,
+          "explain": "Thói quen, rời khỏi nhà → НСВ: ухожу́."
+        },
+        {
+          "text": "уйду́",
+          "correct": false,
+          "explain": "уйду́ là một lần trong tương lai."
+        },
+        {
+          "text": "прихожу́",
+          "correct": false,
+          "explain": "из до́ма là rời đi, không phải đến."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m08",
+      "route": "habit",
+      "mode": "vehicle",
+      "text": "Ба́бушка ча́сто [[0]] к нам в го́сти.",
+      "translation": "Bà hay đến nhà chúng tôi chơi.",
+      "verb": "priezzhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "приезжа́ет",
+          "correct": true,
+          "explain": "Thói quen, đến bằng xe → приезжа́ет."
+        },
+        {
+          "text": "прие́дет",
+          "correct": false,
+          "explain": "прие́дет là một lần trong tương lai."
+        },
+        {
+          "text": "е́дет",
+          "correct": false,
+          "explain": "е́дет là đang trên đường lúc này."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m09",
+      "route": "setoff",
+      "mode": "vehicle",
+      "text": "За́втра мы [[0]] на мо́ре.",
+      "translation": "Ngày mai chúng tôi sẽ đi biển.",
+      "verb": "poehat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "пое́дем",
+          "correct": true,
+          "explain": "Kế hoạch, lên đường bằng xe → пое́дем."
+        },
+        {
+          "text": "е́здим",
+          "correct": false,
+          "explain": "е́здим là thói quen ở hiện tại."
+        },
+        {
+          "text": "е́здили",
+          "correct": false,
+          "explain": "е́здили là quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m10",
+      "route": "arrive",
+      "mode": "foot",
+      "text": "Я [[0]] к тебе́ в семь часо́в, хорошо́?",
+      "translation": "Mình sẽ đến chỗ bạn lúc bảy giờ nhé?",
+      "verb": "prijti",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "приду́",
+          "correct": true,
+          "explain": "Một lần, tương lai, đến nơi → приду́."
+        },
+        {
+          "text": "прихожу́",
+          "correct": false,
+          "explain": "прихожу́ là thói quen."
+        },
+        {
+          "text": "уйду́",
+          "correct": false,
+          "explain": "уйду́ là sẽ rời đi; к тебе́ là đến chỗ bạn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "a2-16.m11",
+      "route": "leave",
+      "mode": "foot",
+      "text": "Ты уже́ [[0]]? Остава́йся ещё!",
+      "translation": "Bạn về rồi à? Ở lại thêm đi!",
+      "verb": "ukhodit",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "ухо́дишь",
+          "correct": true,
+          "explain": "Đang chuẩn bị rời đi ngay lúc này → hiện tại НСВ: ухо́дишь."
+        },
+        {
+          "text": "прихо́дишь",
+          "correct": false,
+          "explain": "прихо́дишь là đến."
+        },
+        {
+          "text": "пойдёшь",
+          "correct": false,
+          "explain": "пойдёшь là sẽ đi (tương lai); ở đây là ngay bây giờ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

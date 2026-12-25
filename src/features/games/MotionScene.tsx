@@ -1,6 +1,7 @@
 /**
  * Hình minh hoạ đường đi cho trò «Động từ chuyển động»: kiểu đường đi (một hướng, đi rồi về, nhiều lần,
- * qua lại) × cách di chuyển (đi bộ, xe, máy bay, tàu thuyền, chạy, mang, dẫn, chở). SVG phẳng tự vẽ,
+ * qua lại; với tiền tố: lên đường, đến, rời đi, vào, ra, ghé qua, đến tận, đi qua) × cách di chuyển
+ * (đi bộ, xe, máy bay, tàu thuyền, chạy, mang, dẫn, chở). SVG phẳng tự vẽ,
  * dùng màu theo theme (currentColor + biến CSS) nên đọc được ở cả chế độ sáng và tối.
  * Nội dung hình được mô tả bằng lời ngay dưới hình (MOTION_LABEL), nên SVG để aria-hidden.
  */
@@ -14,6 +15,14 @@ export const ROUTE_LABEL: Record<MotionRoute, string> = {
   round: 'Đi tới rồi quay về: chuyến đi đã xong',
   habit: 'Lặp lại nhiều lần: thói quen',
   around: 'Đi qua lại, không có đích',
+  setoff: 'Vừa rời nhà, bắt đầu lên đường',
+  arrive: 'Đã tới đích, có mặt ở nơi đến',
+  leave: 'Rời khỏi chỗ này, không còn ở đây',
+  enter: 'Đi từ ngoài vào trong toà nhà',
+  exit: 'Đi từ trong toà nhà ra ngoài',
+  dropin: 'Trên đường đi, ghé vào một chỗ rồi đi tiếp',
+  reach: 'Đi đến tận một điểm rồi dừng',
+  cross: 'Đi qua đường, sang bên kia',
 };
 
 export const MODE_LABEL: Record<MotionMode, string> = {
@@ -94,6 +103,17 @@ const ICON: Record<MotionMode, JSX.Element> = {
   ),
 };
 
+/** Toà nhà có cửa (vào trong, ra ngoài, ghé qua): x, y là góc trên trái, w × h là kích thước. */
+function building(x: number, y: number, w: number, h: number) {
+  const dw = Math.min(26, w / 3);
+  return (
+    <g>
+      <rect x={x} y={y} width={w} height={h} rx="4" class={g.sceneHome} />
+      <rect x={x + (w - dw) / 2} y={y + h - 34} width={dw} height="34" rx="2" class={g.sceneFill} />
+    </g>
+  );
+}
+
 /** Ngôi nhà (điểm xuất phát) và lá cờ (đích). */
 const HOME = <path d="M26 96 l14 -14 l14 14 v16 h-28z" class={g.sceneHome} />;
 const GOAL = (
@@ -153,6 +173,96 @@ export function MotionScene({ route, mode }: { route: MotionRoute; mode: MotionM
             marker-end={end}
           />
           {icon(196, 14)}
+        </>
+      );
+      break;
+    case 'setoff':
+      body = (
+        <>
+          {HOME}
+          {GOAL}
+          <path d="M62 100 H136" class={g.scenePath} marker-end={end} />
+          <path d="M150 100 H266" class={g.scenePathFaint} />
+          <path d="M58 58 h-10 M60 70 h-14 M58 82 h-10" class={g.sceneStroke} />
+          {icon(66, 46)}
+        </>
+      );
+      break;
+    case 'arrive':
+      body = (
+        <>
+          <circle cx="284" cy="90" r="34" class={g.sceneArea} />
+          {GOAL}
+          <path d="M24 100 H244" class={g.scenePath} marker-end={end} />
+          {icon(190, 46)}
+        </>
+      );
+      break;
+    case 'leave':
+      body = (
+        <>
+          <circle cx="40" cy="96" r="34" class={g.sceneArea} />
+          {HOME}
+          <path d="M76 100 H300" class={g.scenePath} marker-end={end} />
+          {icon(236, 46)}
+        </>
+      );
+      break;
+    case 'enter':
+      body = (
+        <>
+          {building(196, 34, 100, 84)}
+          <path d="M24 106 H224" class={g.scenePath} marker-end={end} />
+          {icon(104, 52)}
+        </>
+      );
+      break;
+    case 'exit':
+      body = (
+        <>
+          {building(24, 34, 100, 84)}
+          <path d="M84 106 H296" class={g.scenePath} marker-end={end} />
+          {icon(196, 52)}
+        </>
+      );
+      break;
+    case 'dropin':
+      body = (
+        <>
+          {HOME}
+          {GOAL}
+          {building(138, 22, 54, 44)}
+          <path
+            d="M62 104 H128 C150 104 150 70 165 70 C180 70 180 104 202 104 H266"
+            class={g.scenePath}
+            marker-end={end}
+          />
+          {icon(210, 60)}
+        </>
+      );
+      break;
+    case 'reach':
+      body = (
+        <>
+          {HOME}
+          <path d="M238 60 V118" class={g.sceneStroke} />
+          <rect x="228" y="52" width="20" height="14" rx="3" class={g.sceneFill} />
+          <path d="M62 100 H230" class={g.scenePath} marker-end={end} />
+          <path d="M248 100 H300" class={g.scenePathFaint} />
+          {icon(150, 46)}
+        </>
+      );
+      break;
+    case 'cross':
+      body = (
+        <>
+          <rect x="128" y="20" width="64" height="126" class={g.sceneArea} />
+          <path
+            d="M136 40 h48 M136 62 h48 M136 84 h48 M136 106 h48 M136 128 h48"
+            class={g.sceneZebra}
+          />
+          <path d="M40 100 H282" class={g.scenePath} marker-end={end} />
+          {icon(232, 46)}
         </>
       );
       break;

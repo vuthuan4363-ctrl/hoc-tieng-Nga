@@ -63,6 +63,8 @@ export const ART_NAMES = [
   'commute',
   'voyage',
   'moving',
+  'guests',
+  'metro',
   'game-match',
   'game-listen',
   'game-stress',
@@ -517,7 +519,21 @@ export const dialogueLineSchema = z
  * Một tình huống của trò «Động từ chuyển động» (CLAUDE.md mục 7): hình minh hoạ đường đi
  * (`route` × `mode`) và một câu có chỗ trống [[0]]; người học chọn động từ đúng.
  */
-export const MOTION_ROUTES = ['one', 'round', 'habit', 'around'] as const;
+export const MOTION_ROUTES = [
+  'one',
+  'round',
+  'habit',
+  'around',
+  // Động từ có tiền tố (A2-16, A2-17).
+  'setoff',
+  'arrive',
+  'leave',
+  'enter',
+  'exit',
+  'dropin',
+  'reach',
+  'cross',
+] as const;
 export const MOTION_MODES = [
   'foot',
   'vehicle',
@@ -531,7 +547,11 @@ export const MOTION_MODES = [
 export const motionRoundSchema = z
   .object({
     id,
-    /** one: một hướng, đang đi tới đích; round: đi rồi về; habit: nhiều lần; around: qua lại, không có đích. */
+    /**
+     * one: một hướng, đang đi tới đích; round: đi rồi về; habit: nhiều lần; around: qua lại, không có đích.
+     * Có tiền tố: setoff по- (lên đường), arrive при- (đến nơi), leave у- (rời đi), enter в- (vào trong),
+     * exit вы- (ra ngoài), dropin за- (ghé qua), reach до- (đến tận), cross пере- (đi qua, sang bên kia).
+     */
     route: z.enum(MOTION_ROUTES),
     /** Cách di chuyển, vẽ thành biểu tượng ở điểm xuất phát. */
     mode: z.enum(MOTION_MODES),

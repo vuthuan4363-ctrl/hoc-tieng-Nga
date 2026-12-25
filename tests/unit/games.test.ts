@@ -5,6 +5,7 @@ import a002 from '../../content/a0/02-syr-mir-mjod/unit.json';
 import a213 from '../../content/a2/13-kuda-ty-idyosh/unit.json';
 import a214 from '../../content/a2/14-puteshestvie/unit.json';
 import a215 from '../../content/a2/15-pereezd/unit.json';
+import a216 from '../../content/a2/16-ko-mne-prishli-gosti/unit.json';
 import {
   CASE_INFO,
   accusativeNote,
@@ -175,7 +176,7 @@ describe('Chuỗi cách', () => {
 });
 
 describe('Động từ chuyển động', () => {
-  const motionUnits = [a213, a214, a215] as unknown as Unit[];
+  const motionUnits = [a213, a214, a215, a216] as unknown as Unit[];
   const learned = (id: string) => ({ ...emptyUnitProgress(id, 'a2'), done: ['vocab' as const] });
 
   it('chỉ lấy tình huống của Unit đã học, câu điền sẵn đáp án, ôn tập trỏ về động từ', () => {
@@ -200,8 +201,8 @@ describe('Động từ chuyển động', () => {
 
   it('lọc theo độ khó: dễ ⊂ vừa ⊂ khó, và không lẫn từ thường', () => {
     const all = [
-      ...learnedWords(motionUnits, ['a2-13', 'a2-14', 'a2-15'].map(learned)),
-      ...learnedMotion(motionUnits, ['a2-13', 'a2-14', 'a2-15'].map(learned)),
+      ...learnedWords(motionUnits, ['a2-13', 'a2-14', 'a2-15', 'a2-16'].map(learned)),
+      ...learnedMotion(motionUnits, ['a2-13', 'a2-14', 'a2-15', 'a2-16'].map(learned)),
     ];
     const easy = eligible(all, 'motion', 'easy');
     const medium = eligible(all, 'motion', 'medium');
@@ -210,7 +211,7 @@ describe('Động từ chuyển động', () => {
     expect(medium.every((w) => w.motion!.difficulty <= 2)).toBe(true);
     expect(easy.length).toBeLessThan(medium.length);
     expect(medium.length).toBeLessThan(hard.length);
-    expect(hard.length).toBe(31);
+    expect(hard.length).toBe(42);
     expect(easy.length).toBeGreaterThanOrEqual(6);
     // Trò khác không nhận tình huống làm «từ».
     expect(eligible(all, 'match', 'hard').some((w) => w.motion)).toBe(false);
