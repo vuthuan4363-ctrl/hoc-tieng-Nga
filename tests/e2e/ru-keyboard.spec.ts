@@ -41,7 +41,7 @@ test('tự mở khi bấm vào ô gõ; phím ЙЦУКЕН, chữ hoa, ё, xoá, 
   const size = await kb.getByRole('button', { name: 'й', exact: true }).boundingBox();
   expect(size!.height).toBeGreaterThanOrEqual(44);
   expect(size!.width).toBeGreaterThanOrEqual(24);
-  await expectNoSeriousA11y(page);
+  await expectNoSeriousA11y(page, 'ru-keyboard-open');
 
   await box.press('Escape');
   await expect(kb).toBeHidden();
