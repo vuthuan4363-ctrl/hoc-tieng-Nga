@@ -447,3 +447,63 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Sao lưu:** mọi dữ liệu mới nằm trong `meta`, vốn đã có trong file sao lưu, nên không cần tăng phiên bản sao
       lưu; bản sao lưu cũ không có các khoá này thì dùng giá trị mặc định (có unit test).
     - JS lần tải đầu: 87,7 KB / 200 KB gzip (trước 85,5 KB; chip chuỗi ngày ở thanh trên nay tính cả ngày dự trữ).
+
+54. **Chấm phát âm offline: so sánh phương án (UX2-5a, chỉ nghiên cứu, chưa thêm vào app)** (2026-12-25).
+
+    **Cách đo.** Script `scripts/research/minimal_pairs_asr.py` lấy đủ 39 cặp tối thiểu trong bài tập của app (рот / кот,
+    мы́ло / ми́ло, лук / люк, шар / жар…). Cả 78 từ đã có audio giọng máy kseniya trong app. Mỗi file được chép lại bằng
+    từng mô hình, chạy trên CPU của máy chủ phiên này, rồi tính ba chỉ số:
+    - (1) chép lại đúng từ;
+    - (2) không chép thành từ kia trong cặp;
+    - (3) chọn bắt buộc «W hay O»: bản chép gần từ nào hơn, đã coi nguyên âm không nhấn о/а, е/и/я như nhau. Chỉ số
+      này gần nhất với cách app sẽ chấm một bài cặp tối thiểu.
+
+    | Phương án                                              | Giấy phép (thư viện / mô hình) | Tải về (int8)                                           | (1) đúng từ        | (2) không nhầm cặp | (3) chọn W/O       | Thời gian 78 file |
+    | ------------------------------------------------------ | ------------------------------ | ------------------------------------------------------- | ------------------ | ------------------ | ------------------ | ----------------- |
+    | Vosk small-ru (Zipformer2, k2/icefall) qua sherpa-onnx | Apache-2.0 / Apache-2.0        | 26,7 MB                                                 | 65/78 (83 %)       | 73/78              | 66/78 (85 %)       | 2,8 giây          |
+    | Whisper base (faster-whisper int8)                     | MIT / MIT                      | ≈ 77 MB (ONNX int8: bộ mã hoá 23 MB + bộ giải mã 54 MB) | 39/78 (50 %)       | 72/78              | 55/78 (71 %)       | 45 giây           |
+    | Whisper tiny (faster-whisper int8)                     | MIT / MIT                      | ≈ 41 MB (ONNX int8: 10 MB + 31 MB)                      | 29–30/78 (37–38 %) | 74/78              | 51–52/78 (65–67 %) | 25 giây           |
+
+    Nguồn dung lượng và giấy phép: danh sách file của `alphacep/vosk-model-small-ru` (model card ghi apache-2.0, WER
+    9,8 % trên Common Voice ru) và `onnx-community/whisper-tiny`, `onnx-community/whisper-base` trên Hugging Face.
+    Thư viện `sherpa-onnx` (k2-fsa) giấy phép Apache-2.0. Thời gian đo bằng bản Python trên CPU máy chủ, chỉ để so
+    sánh các mô hình với nhau; trong trình duyệt (WebAssembly) sẽ chậm hơn. Chạy hai lần: Vosk và Whisper base ra
+    cùng kết quả, Whisper tiny lệch 1 file giữa hai lần.
+
+    **Nhận xét.**
+    - Whisper hay «sửa» thành từ có nghĩa thường gặp: кот → вот / пот, лук → бук. Nó cũng là mô hình lớn hơn nhiều mà
+      vẫn kém hơn ở từ đơn ngắn, đúng dạng app cần chấm.
+    - Vosk small-ru nhỏ nhất, nhanh nhất, đúng nhiều nhất. Phần sai chủ yếu là:
+      - nguyên âm không nhấn cuối từ (мы́ло → «мыла»). Đó là cách đọc đúng (аканье), nên khi chấm phải gộp nguyên âm
+        không nhấn như chỉ số (3);
+      - кот → «вот»;
+      - шар → «жар».
+    - `vosk-browser` (Kaldi, mô hình small-ru-0.22 khoảng 45 MB) không thử được: mô hình đó tải từ alphacephei.com,
+      host này không mở trong mạng của phiên. Bản Zipformer trên Hugging Face mới hơn, nhỏ hơn và chạy bằng sherpa-onnx.
+
+    **Giới hạn của phép đo (ghi rõ, không đoán).**
+    - Mới đo trên **giọng máy chuẩn**, chưa đo trên giọng người Việt nói tiếng Nga. Phiên này không thu được giọng người.
+      Độ chính xác với người học chắc chắn thấp hơn.
+    - Cần chủ dự án hoặc người học thử tự thu khoảng 50–100 từ / câu, gồm cả câu cố ý đọc sai, để đo lại trước khi bật
+      cho mọi người.
+    - **iPhone / Safari: chưa thử trên máy thật.**
+      - sherpa-onnx có bản WebAssembly chạy một luồng. Bản demo chính thức của dự án chạy Zipformer ngay trong trình duyệt,
+        «một luồng, không cần máy chủ». Vì vậy không cần SharedArrayBuffer, không cần header COOP/COEP (GitHub Pages
+        không đặt được), và về lý thuyết chạy được trên Safari iOS.
+      - Whisper qua whisper.cpp cần đa luồng (COOP/COEP) mới đủ nhanh. Qua transformers.js thì WebGPU trên Safari iOS
+        chưa ổn định nên phải lùi về WebAssembly, chậm.
+      - Playwright của phiên chỉ có Chromium, nên chưa chạy thử bằng WebKit.
+
+    **Đề xuất cho UX2-5b** (chờ chủ dự án duyệt):
+    - Dùng **sherpa-onnx (WebAssembly, một luồng) + Vosk small-ru Zipformer int8**.
+    - Mô hình khoảng 27 MB cộng phần WebAssembly của sherpa-onnx (sẽ đo khi đóng gói), tự host trong `public/asr/`
+      trên Pages và Yandex. Chỉ tải khi người dùng bấm bật, lưu trong Cache API riêng, không nằm trong precache của
+      service worker. Có nút xoá mô hình.
+    - Âm thanh chỉ xử lý trong trình duyệt.
+    - Cách chấm:
+      - ở phần Nói và bài cặp tối thiểu, so chữ nhận được với câu mẫu, đã gộp nguyên âm không nhấn;
+      - đánh dấu từ nghe chưa rõ;
+      - hiện là **gợi ý** («Máy nghe được: …»), không phải điểm;
+      - khi bản chép không gần câu mẫu cũng không gần phương án sai thì hiện «chưa chắc».
+    - Repo hiện khoảng 98 MB; thêm khoảng 30–40 MB vẫn xa ngưỡng 500 MB. File lớn nhất (25 MB) dưới giới hạn
+      100 MB / file của GitHub.

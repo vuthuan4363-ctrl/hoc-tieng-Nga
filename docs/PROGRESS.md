@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #27 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-3 và audio lựa chọn xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #28 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-4 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
@@ -21,10 +21,12 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
    - [x] **PR «audio cho lựa chọn bài tập»** (PR #27, đã gộp; QUESTIONS mục 16): 1 425 file giọng nữ kseniya
          (6,2 MB), Whisper đạt 94,6 % (73 khoá bị báo, hiện ở `#/admin/audio`); bỏ giọng có sẵn của máy
          (DECISIONS mục 52).
-4. [x] **UX2-4 Động lực hằng ngày** (PR mở, chờ duyệt): 3 nhiệm vụ mỗi ngày (thẻ ở trang chủ), 12 huy hiệu SVG
+4. [x] **UX2-4 Động lực hằng ngày** (PR #28, đã gộp): 3 nhiệm vụ mỗi ngày (thẻ ở trang chủ), 12 huy hiệu SVG
        có ngày đạt, đổi 200 XP lấy ngày đóng băng dự trữ (tối đa 2), màn hình ăn mừng khi xong Unit / cấp, trang
        Thành tích `#/achievements` (DECISIONS mục 53).
-5. [ ] **UX2-5 Chấm phát âm offline**: so sánh phương án, ghi vào DECISIONS (5a), rồi mới làm (5b).
+5. [ ] **UX2-5 Chấm phát âm offline**: 5a xong (PR mở): so sánh đo thật trên 39 cặp tối thiểu, đề xuất sherpa-onnx +
+       Vosk small-ru (DECISIONS mục 54). **Chờ chủ dự án duyệt** rồi mới làm 5b; nên có 50–100 bản tự thu giọng
+       người Việt để đo lại.
 6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
 
 Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm).
