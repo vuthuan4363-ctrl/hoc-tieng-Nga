@@ -1,0 +1,97 @@
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--sp-3);
+  counter-reset: step;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--sp-3);
+  align-items: start;
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--pri);
+  color: var(--on-pri);
+  font-weight: 700;
+}
+
+.key {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 var(--sp-2);
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--bg);
+  font-weight: 600;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.layout {
+  display: grid;
+  gap: var(--sp-4);
+  align-items: start;
+}
+
+@media (min-width: 720px) {
+  .layout {
+    grid-template-columns: 1fr 180px;
+  }
+
+  .sketch {
+    width: 160px;
+  }
+}
+
+.sketch {
+  justify-self: center;
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+  color: var(--ink);
+}
+
+.sketch .frame {
+  fill: var(--card);
+  stroke: var(--mute);
+  stroke-width: 3;
+}
+
+.sketch .bar {
+  fill: var(--bg);
+}
+
+.sketch .line {
+  fill: var(--line);
+}
+
+.sketch .target {
+  fill: none;
+  stroke: var(--gold-ink);
+  stroke-width: 4;
+}
+
+.sketch .icon {
+  fill: none;
+  stroke: var(--pri);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sketch .dot {
+  fill: var(--pri);
+}

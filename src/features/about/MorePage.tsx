@@ -7,6 +7,7 @@ import {
   LibraryBig,
   NotebookPen,
   Settings,
+  Smartphone,
   Trophy,
 } from 'lucide-preact';
 import { href } from '../../app/router';
@@ -55,6 +56,12 @@ const ITEMS = [
     label: 'Cài đặt',
     sub: 'Giao diện, mục tiêu ngày, sao lưu, chuyển máy',
     icon: Settings,
+  },
+  {
+    path: '/install',
+    label: 'Cài app',
+    sub: 'Thêm vào màn hình chính, học offline',
+    icon: Smartphone,
   },
   {
     path: '/about',

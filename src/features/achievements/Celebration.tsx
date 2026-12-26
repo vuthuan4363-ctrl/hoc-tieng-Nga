@@ -4,12 +4,13 @@
  */
 import { createPortal } from 'preact/compat';
 import { useEffect, useRef } from 'preact/hooks';
-import { X } from 'lucide-preact';
+import { Smartphone, X } from 'lucide-preact';
 import type { Unit } from '../../../content/schema';
 import { href } from '../../app/router';
 import { BadgeArt } from '../../components/BadgeArt';
 import { LinkButton } from '../../components/ui';
 import { nextUnit, unitStatuses } from '../../lib/course';
+import { takeInstallOffer } from '../../lib/install';
 import { BADGES } from '../../lib/motivation';
 import { useSettings, useStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
@@ -29,7 +30,15 @@ export function Celebration({ unit, onClose }: { unit: Unit; onClose: () => void
       !!level &&
       level.units.length > 0 &&
       level.units.every((u) => statuses.get(u.id) === 'passed');
-    return { levelDone, level, next: nextUnit(a.catalog, a.units), newly: a.badges.newly };
+    // Lời mời cài app: một lần duy nhất, sau Unit đầu tiên học xong (UX2-6).
+    const offerInstall = await takeInstallOffer(store);
+    return {
+      levelDone,
+      level,
+      next: nextUnit(a.catalog, a.units),
+      newly: a.badges.newly,
+      offerInstall,
+    };
   }, [unit.id]);
   const box = useRef<HTMLDivElement>(null);
 
@@ -63,7 +72,7 @@ export function Celebration({ unit, onClose }: { unit: Unit; onClose: () => void
 
   const ready = st.status === 'ok';
   useEffect(() => {
-    if (ready) box.current?.querySelector<HTMLElement>('a[href]')?.focus();
+    if (ready) box.current?.querySelector<HTMLElement>('a[data-primary]')?.focus();
   }, [ready]);
 
   const data = ready ? st.data : null;
@@ -118,8 +127,21 @@ export function Celebration({ unit, onClose }: { unit: Unit; onClose: () => void
             </ul>
           </>
         )}
+        {data?.offerInstall && (
+          <section class={s.installOffer} aria-labelledby="install-offer-h">
+            <h3 id="install-offer-h">
+              <Smartphone size={20} aria-hidden="true" /> Cài app lên màn hình chính?
+            </h3>
+            <p>Mở nhanh bằng một chạm và học được cả khi không có mạng. Không cần kho ứng dụng.</p>
+            <div>
+              <LinkButton small href={href('/install')} onClick={onClose}>
+                Xem cách cài
+              </LinkButton>
+            </div>
+          </section>
+        )}
         <div class={s.actions}>
-          <LinkButton variant="primary" href={nextHref} onClick={onClose}>
+          <LinkButton variant="primary" href={nextHref} onClick={onClose} data-primary>
             Học tiếp
           </LinkButton>
           <LinkButton variant="secondary" href={href('/achievements')} onClick={onClose}>

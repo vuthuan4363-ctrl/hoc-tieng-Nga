@@ -197,3 +197,21 @@
     opacity: 0;
   }
 }
+
+.installOffer {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--pri-soft);
+  text-align: left;
+}
+.installOffer h3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.installOffer p {
+  margin: 0;
+}

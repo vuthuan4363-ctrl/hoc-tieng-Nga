@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #29 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-4 và 5a xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #30 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-4 và 5a xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
@@ -31,7 +31,9 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
 5. [ ] **UX2-5 Chấm phát âm offline**: 5a xong (PR #29, đã gộp; DECISIONS mục 54). 5b **đã duyệt**, đang làm:
        sherpa-onnx + Vosk small-ru, tự host, chỉ tải khi bấm bật, có nút xoá; hiện là «gợi ý», nhãn «Thử nghiệm»,
        không chấm điểm cứng, không tính vào điểm qua Unit.
-6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
+6. [x] **UX2-6 Hướng dẫn cài như app** (PR mở; DECISIONS mục 57): trang `#/install` tách iPhone/iPad, Android, máy
+       khác, có nút «Cài đặt app» khi trình duyệt hỗ trợ; mời một lần trong màn «Hoàn thành Unit!» đầu tiên; mở lại
+       từ Cài đặt, Giới thiệu, trang Thêm. Chưa kiểm trên máy thật.
 
 Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm).
 

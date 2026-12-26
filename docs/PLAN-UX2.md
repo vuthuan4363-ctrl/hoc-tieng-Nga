@@ -191,6 +191,7 @@ lý do ở DECISIONS mục 49.
     menu ⋮;
   - **trình duyệt khác:** hướng dẫn chung.
 - Mở lại được từ Cài đặt và trang Giới thiệu. Lần đã hiện lưu trong IndexedDB.
+- Đã làm: DECISIONS mục 57.
 
 ## Theo dõi
 
@@ -201,4 +202,4 @@ lý do ở DECISIONS mục 49.
 | UX2-3 | Bàn phím Kirin              | đã gộp #26 |
 | UX2-4 | Động lực hằng ngày          | đã gộp #28 |
 | UX2-5 | Chấm phát âm offline (a, b) | 5a: PR mở  |
-| UX2-6 | Hướng dẫn cài như app       | chưa làm   |
+| UX2-6 | Hướng dẫn cài như app       | PR mở      |

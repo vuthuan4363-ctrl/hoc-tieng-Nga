@@ -1,7 +1,8 @@
 import type { ComponentType } from 'preact';
 import { useRef, useState } from 'preact/hooks';
 import type { PageProps } from '../../app/routes';
-import { Button, Card, Note } from '../../components/ui';
+import { href } from '../../app/router';
+import { Button, Card, LinkButton, Note } from '../../components/ui';
 import {
   BackupError,
   decodeTransfer,
@@ -490,6 +491,18 @@ export default function SettingsPage(_: PageProps) {
             checked={s.showTranslation}
             onChange={(showTranslation) => set({ showTranslation })}
           />
+        </section>
+      </Card>
+      <Card>
+        <section aria-labelledby="install-h" class="stack">
+          <h2 id="install-h">Cài app lên màn hình chính</h2>
+          <p class={p.sub}>
+            Mở nhanh bằng một chạm, chạy toàn màn hình, học được cả khi không có mạng. Không qua kho
+            ứng dụng, không cần tài khoản.
+          </p>
+          <div>
+            <LinkButton href={href('/install')}>Xem cách cài</LinkButton>
+          </div>
         </section>
       </Card>
       <ReminderSection />
