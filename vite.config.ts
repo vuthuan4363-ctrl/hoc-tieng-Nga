@@ -46,7 +46,8 @@ export default defineConfig({
       workbox: {
         // Chỉ precache "vỏ" ứng dụng. Nội dung và audio từng cấp được cache riêng khi dùng.
         globPatterns: ['**/*.{js,css,html,woff2,svg,png,webmanifest}'],
-        globIgnores: ['data/**', 'audio/**'],
+        // asr/**: mô hình chấm phát âm chỉ tải khi người học bấm bật (Cache API riêng, DECISIONS mục 56).
+        globIgnores: ['data/**', 'audio/**', 'asr/**'],
         navigateFallback: null,
         cleanupOutdatedCaches: true,
         runtimeCaching: [
@@ -97,6 +98,8 @@ export default defineConfig({
       },
     }),
   ],
+  // Worker chấm phát âm (ONNX Runtime Web) là module ES; chỉ tải khi người học bật tính năng.
+  worker: { format: 'es' },
   build: {
     target: 'es2020',
     sourcemap: false,

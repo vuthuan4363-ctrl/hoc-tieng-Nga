@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #28 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-4 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #29 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-4 và 5a xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
@@ -24,9 +24,10 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
 4. [x] **UX2-4 Động lực hằng ngày** (PR #28, đã gộp): 3 nhiệm vụ mỗi ngày (thẻ ở trang chủ), 12 huy hiệu SVG
        có ngày đạt, đổi 200 XP lấy ngày đóng băng dự trữ (tối đa 2), màn hình ăn mừng khi xong Unit / cấp, trang
        Thành tích `#/achievements` (DECISIONS mục 53).
-5. [ ] **UX2-5 Chấm phát âm offline**: 5a xong (PR mở): so sánh đo thật trên 39 cặp tối thiểu, đề xuất sherpa-onnx +
-       Vosk small-ru (DECISIONS mục 54). **Chờ chủ dự án duyệt** rồi mới làm 5b; nên có 50–100 bản tự thu giọng
-       người Việt để đo lại.
+5. [x] **UX2-5 Chấm phát âm offline**: 5a xong (PR #29, đã gộp; DECISIONS mục 54). 5b xong (PR mở; DECISIONS
+       mục 56): - Vosk small-ru chạy bằng ONNX Runtime Web, một luồng, tự host. Chỉ tải (≈ 42 MB) khi bấm bật trong Cài đặt,
+       lưu ở Cache API riêng, có nút xoá. - Sau khi ghi âm ở phần Nói, hiện «Gợi ý của máy · Thử nghiệm»: máy nghe được gì, từ nào chưa rõ. Không chấm
+       điểm, không tính vào điểm qua Unit. - Chưa đo trên giọng người Việt, chưa thử trên iPhone thật (QUESTIONS mục 17 về ThirdPartyNotices).
 6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
 
 Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm).

@@ -180,6 +180,8 @@ lý do ở DECISIONS mục 49.
 - Công tắc «Chấm phát âm (tải mô hình … MB)» trong Cài đặt và ở phần Nói; có thanh tải, có nút xoá mô hình.
 - Mô hình được cache riêng, không nằm trong precache của service worker.
 - Ghi giấy phép mô hình và thư viện vào `CREDITS.md`.
+- Chủ dự án đã duyệt (26/12/2026): hiển thị là «gợi ý» kèm nhãn «Thử nghiệm», không chấm điểm cứng, không tính
+  vào điểm qua Unit. Đã làm: DECISIONS mục 56.
 
 ## UX2-6. Hướng dẫn cài như app
 
@@ -194,11 +196,11 @@ lý do ở DECISIONS mục 49.
 
 ## Theo dõi
 
-| PR    | Nội dung                    | Trạng thái |
-| ----- | --------------------------- | ---------- |
-| UX2-1 | Sửa lỗi nhỏ                 | đã gộp #24 |
-| UX2-2 | Bài tập sống động hơn       | đã gộp #25 |
-| UX2-3 | Bàn phím Kirin              | đã gộp #26 |
-| UX2-4 | Động lực hằng ngày          | đã gộp #28 |
-| UX2-5 | Chấm phát âm offline (a, b) | 5a: PR mở  |
-| UX2-6 | Hướng dẫn cài như app       | chưa làm   |
+| PR    | Nội dung                    | Trạng thái         |
+| ----- | --------------------------- | ------------------ |
+| UX2-1 | Sửa lỗi nhỏ                 | đã gộp #24         |
+| UX2-2 | Bài tập sống động hơn       | đã gộp #25         |
+| UX2-3 | Bàn phím Kirin              | đã gộp #26         |
+| UX2-4 | Động lực hằng ngày          | đã gộp #28         |
+| UX2-5 | Chấm phát âm offline (a, b) | 5a: #29; 5b: PR mở |
+| UX2-6 | Hướng dẫn cài như app       | chưa làm           |
