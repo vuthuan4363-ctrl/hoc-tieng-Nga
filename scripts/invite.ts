@@ -83,7 +83,13 @@ function fail(msg: string): never {
   process.exit(1);
 }
 
-const STATUS_VI = { ok: 'còn hiệu lực', expired: 'hết hạn', revoked: 'đã thu hồi', unknown: '?' };
+const STATUS_VI = {
+  ok: 'còn hiệu lực',
+  expired: 'hết hạn',
+  revoked: 'đã thu hồi',
+  unknown: '?',
+  moved: 'đã chuyển máy',
+};
 
 async function cmdNew() {
   const note = arg('note') ?? '';

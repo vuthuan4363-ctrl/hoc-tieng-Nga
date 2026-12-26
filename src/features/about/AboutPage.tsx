@@ -75,8 +75,8 @@ export default function AboutPage() {
             bất cứ lúc nào trong Cài đặt.
           </li>
           <li>
-            Ngoài bộ đếm (khi bạn đồng ý), ứng dụng không gọi tên miền bên ngoài nào: font, âm
-            thanh, dữ liệu đều đóng gói sẵn.
+            Ngoài bộ đếm (khi bạn đồng ý) và máy chủ kích hoạt mã mời (nếu người quản lý bật), ứng
+            dụng không gọi tên miền bên ngoài nào: font, âm thanh, dữ liệu đều đóng gói sẵn.
           </li>
           <li>
             Có thể <a href={href('/install')}>cài app lên màn hình chính</a> ngay từ trình duyệt,

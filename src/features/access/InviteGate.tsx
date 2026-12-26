@@ -13,6 +13,7 @@ import {
   normalizeCode,
   type InviteStatus,
 } from '../../lib/access/invite';
+import { activate, markChecked, type ServerError } from '../../lib/access/activation';
 import { extractToken, isExpired, looksLikeToken, verifyInvite } from '../../lib/access/token';
 import { loadSiteConfig } from '../../lib/siteConfig';
 import { track } from '../../lib/analytics';
@@ -22,10 +23,32 @@ const REASON: Record<Exclude<InviteStatus, 'ok'>, string> = {
   expired:
     'Mã đã hết hạn, liên hệ người quản lý. Tiến độ học vẫn còn nguyên: có mã mới thì nhập vào đây để học tiếp.',
   revoked:
-    'Mã mời trên máy này không còn hiệu lực. Tiến độ học vẫn còn nguyên: nhập mã mới để học tiếp.',
+    'Mã đã bị thu hồi, liên hệ người quản lý. Tiến độ học vẫn còn nguyên: có mã mới thì nhập vào đây để học tiếp.',
   unknown:
     'Mã mời trên máy này không còn hiệu lực. Tiến độ học vẫn còn nguyên: nhập mã mới để học tiếp.',
+  moved:
+    'Mã của bạn đã được dùng trên thiết bị khác, hoặc người quản lý đã gỡ khoá máy này. Tiến độ học vẫn còn nguyên. Liên hệ người quản lý nếu bạn cần học tiếp trên máy này.',
 };
+
+const ACTIVATION_ERROR: Record<ServerError | 'network', string> = {
+  network:
+    'Không kết nối được máy chủ kích hoạt. Lần đầu nhập mã cần Internet: bạn kiểm tra mạng rồi bấm «Vào học» lại nhé.',
+  'other-device':
+    'Mã đã được dùng trên thiết bị khác. Mỗi mã chỉ dùng được trên một máy. Nếu đây là máy mới của bạn, nhờ người quản lý «gỡ khoá thiết bị» rồi nhập lại.',
+  released:
+    'Mã đã được dùng trên thiết bị khác. Mỗi mã chỉ dùng được trên một máy. Nếu đây là máy mới của bạn, nhờ người quản lý «gỡ khoá thiết bị» rồi nhập lại.',
+  revoked: 'Mã đã bị thu hồi, liên hệ người quản lý.',
+  expired: 'Mã đã hết hạn, liên hệ người quản lý.',
+  'bad-signature': 'Mã không hợp lệ: không phải do người quản lý của web này tạo, hoặc đã bị sửa.',
+  'bad-request': 'Máy chủ kích hoạt không nhận yêu cầu. Bạn thử lại sau ít phút nhé.',
+};
+
+/** Đang mở trong trình duyệt gắn sẵn của Zalo, Facebook…: bộ nhớ riêng, mở sang trình duyệt khác là «máy khác». */
+const inApp = () => /Zalo|FBAN|FBAV|FB_IAB|Instagram|Line\//i.test(navigator.userAgent);
+const iosBrowser = () =>
+  /iPhone|iPad|iPod/.test(navigator.userAgent) &&
+  !(navigator as Navigator & { standalone?: boolean }).standalone &&
+  !matchMedia('(display-mode: standalone)').matches;
 
 /** Hiện mã cũ theo nhóm NGA-XXXX-XXXX khi đã đủ ký tự; mã ký số và link thì giữ nguyên. */
 function pretty(v: string) {
@@ -59,13 +82,17 @@ export function InviteGate({
   const [busy, setBusy] = useState(false);
   const [now, setNow] = useState(Date.now());
   const [contact, setContact] = useState('');
+  const [oneDevice, setOneDevice] = useState(false);
   const input = useRef<HTMLInputElement>(null);
   const tries = getTries();
   const waitSec = tries && tries.until > now ? Math.ceil((tries.until - now) / 1000) : 0;
 
   useEffect(() => {
     document.title = 'Nhập mã mời · Học tiếng Nga';
-    void loadSiteConfig().then((c) => setContact(c.contact));
+    void loadSiteConfig().then((c) => {
+      setContact(c.contact);
+      setOneDevice(!!c.activation.url);
+    });
     input.current?.focus();
   }, []);
   // Đếm ngược thời gian chờ sau nhiều lần sai (chỉ cập nhật chữ, không chặn gì khác).
@@ -144,12 +171,27 @@ export function InviteGate({
         setMsg('Mã đã hết hạn, liên hệ người quản lý.');
         return;
       }
+      // Có máy chủ kích hoạt: gắn mã với trình duyệt này (lần đầu cần mạng).
+      const bind = !!c.activation.url && !v.claims.noActivation;
+      if (bind) {
+        const ans = await activate(c.activation.url, v.fields);
+        if (!ans.ok) {
+          setMsg(ACTIVATION_ERROR[ans.error]);
+          return;
+        }
+        markChecked();
+      }
       setTries(null);
       setAccess({
         id: v.claims.id,
         expires: v.claims.expires ?? undefined,
         at: Date.now(),
-        signed: { token, note: v.claims.note, noActivation: v.claims.noActivation },
+        signed: {
+          token,
+          note: v.claims.note,
+          noActivation: v.claims.noActivation,
+          activated: bind,
+        },
       });
       track('Nhập mã mời');
       onUnlock();
@@ -170,6 +212,18 @@ export function InviteGate({
           Học tiếng Nga đang mở cho nhóm học viên được mời. Mở link mời bạn nhận được, hoặc dán link
           hay mã vào ô dưới đây. Chỉ cần nhập một lần trên mỗi máy.
         </p>
+        {oneDevice && inApp() && (
+          <p class={s.notice} role="note">
+            Bạn đang mở trong Zalo hoặc ứng dụng nhắn tin. Mỗi mã chỉ dùng được ở một nơi, nên hãy
+            bấm nút «…» và chọn «Mở bằng trình duyệt» trước, rồi mới bấm «Vào học».
+          </p>
+        )}
+        {oneDevice && !inApp() && iosBrowser() && (
+          <p class={s.notice} role="note">
+            Trên iPhone, iPad: nếu định cài app lên màn hình chính, hãy cài trước (nút Chia sẻ →
+            «Thêm vào MH chính»), rồi mở app và nhập mã trong đó. Mỗi mã chỉ dùng được ở một nơi.
+          </p>
+        )}
         {reason && (
           <p class={s.notice} role="status">
             {REASON[reason]}
@@ -181,7 +235,11 @@ export function InviteGate({
         <input
           ref={input}
           id="invite-code"
-          class={s.input}
+          class={
+            /[a-z/:]/.test(code) || looksLikeToken(extractToken(code))
+              ? `${s.input} ${s.inputLong}`
+              : s.input
+          }
           value={code}
           onInput={(e) => setCode((e.target as HTMLInputElement).value)}
           onBlur={() => setCode(pretty(code))}

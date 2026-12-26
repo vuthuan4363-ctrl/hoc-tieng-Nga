@@ -152,3 +152,10 @@
   font-weight: 700;
   color: var(--pri);
 }
+
+/* Mã ký số và link phân biệt hoa/thường: hiện đúng như đã dán (DECISIONS mục 63). */
+.inputLong {
+  font: 600 var(--fs-md) / 1 var(--font-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}

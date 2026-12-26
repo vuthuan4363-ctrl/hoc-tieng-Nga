@@ -36,10 +36,51 @@ export default function PrivacyPage() {
             lưu và chuyển máy bằng QR không mang theo phần này.
           </li>
           <li>
+            Mã thiết bị: một chuỗi ngẫu nhiên do trình duyệt tự tạo, chỉ dùng khi người quản lý bật
+            máy chủ kích hoạt (xem dưới). Không suy ra được tên, máy hay vị trí của bạn.
+          </li>
+          <li>
             Bản ghi âm giọng nói và chấm phát âm: chỉ nằm trong bộ nhớ của tab đang mở, không lưu,
             không gửi đi.
           </li>
         </ul>
+      </Card>
+      <Card>
+        <h2>Kích hoạt mã mời</h2>
+        {cfg?.activation.url ? (
+          <>
+            <p>
+              Mỗi mã mời chỉ dùng được trên một thiết bị. Để kiểm tra, app gọi đúng một máy chủ:{' '}
+              <strong>{new URL(cfg.activation.url).host}</strong>, lúc bạn nhập mã lần đầu, và khi
+              có mạng thì tối đa 6 giờ một lần.
+            </p>
+            <h3>Gửi đi</h3>
+            <ul>
+              <li>Mã mời (không kèm ghi chú «Bản dành cho»).</li>
+              <li>Mã thiết bị ngẫu nhiên ở trên (không gửi với mã «không cần kích hoạt»).</li>
+            </ul>
+            <h3>Máy chủ lưu</h3>
+            <ul>
+              <li>
+                Mã nhận dạng của mã mời, mã thiết bị, lúc kích hoạt, và đã thu hồi hay chưa. Chỉ
+                vậy.
+              </li>
+              <li>
+                Không lưu IP, tên, email, tiến độ hay bất cứ gì bạn gõ. Máy chủ nhìn thấy địa chỉ IP
+                của bạn khi kết nối, như mọi trang web, nhưng không ghi lại; nhật ký yêu cầu đã tắt.
+              </li>
+            </ul>
+            <p>
+              Không kết nối được máy chủ thì bạn vẫn học bình thường; chỉ lần đầu nhập mã là cần
+              mạng.
+            </p>
+          </>
+        ) : (
+          <p>
+            Người quản lý chưa bật máy chủ kích hoạt: mã mời được kiểm tra ngay trên máy bạn, không
+            gửi đi đâu.
+          </p>
+        )}
       </Card>
       <Card>
         <h2>Đếm ẩn danh</h2>
@@ -48,7 +89,8 @@ export default function PrivacyPage() {
           {host ? (
             <>
               Khi bạn đồng ý, app gửi số liệu tới đúng một máy chủ: <strong>{host}</strong> (Umami
-              Cloud). Không có máy chủ nào khác được gọi.
+              Cloud). Ngoài máy chủ này và máy chủ kích hoạt mã (nếu được bật), không có máy chủ nào
+              khác được gọi.
             </>
           ) : (
             <>Người quản lý chưa bật bộ đếm: app không gửi gì đi.</>

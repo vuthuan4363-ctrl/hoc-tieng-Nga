@@ -898,3 +898,16 @@ Mỗi mục: quyết định — lý do — hệ quả.
         khoá thiết bị».
       - Lộ khoá quản lý thì ai cũng tạo được mã. Khi đó phải tạo khoá mới và thay khoá công khai; mọi mã cũ ký bằng khoá
         cũ sẽ mất hiệu lực.
+    - **Chi tiết khi làm PR 2.**
+      - Mã đã phát trước khi bật máy chủ: máy người học tự gọi `/activate` ở lần kiểm tra đầu tiên có mạng, nên máy nào
+        kiểm tra trước thì giữ mã. Ghi rõ ở docs/ADMIN.md mục 6.6.
+      - Mã «không cần kích hoạt»: `/check` gửi không kèm mã thiết bị, máy chủ chỉ trả lời đã thu hồi hay chưa.
+      - Máy chủ mất dữ liệu (ví dụ tạo lại D1): `/check` của máy đang dùng mã sẽ gắn lại mã với chính máy đó, thay vì
+        khoá người đang học hợp lệ.
+      - Lỗi mạng, máy chủ trả lời sai dạng, hay đồng hồ lệch đều **không** khoá người học. Chỉ ba câu trả lời rõ ràng
+        («đã thu hồi», «hết hạn», «thiết bị khác / đã gỡ khoá») mới khoá.
+      - Cổng mã mời nhắc mở bằng trình duyệt khi đang ở trong Zalo, Messenger…, và trên iPhone nhắc cài app trước rồi
+        mới nhập mã (chỉ hiện khi đã bật máy chủ).
+      - Kiểm thử: lõi máy chủ chạy với D1 giả lập bằng `node:sqlite` cả trong unit test lẫn e2e (Playwright chuyển yêu
+        cầu tới `https://kich-hoat.example.test` vào lõi đó), nên e2e thử cả hai thiết bị, gỡ khoá, thu hồi thật.
+      - Phần nối với Yandex Cloud **chưa viết**; chỉ làm khi thử ở Nga (docs/ADMIN.md mục 6.4) thất bại.
