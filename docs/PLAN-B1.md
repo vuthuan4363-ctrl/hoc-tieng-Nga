@@ -1,7 +1,7 @@
-# Kế hoạch Giai đoạn 3b — cấp B1 (ТРКИ-1, Пе́рвый у́ровень) — CHỜ DUYỆT
+# Kế hoạch Giai đoạn 3b — cấp B1 (ТРКИ-1, Пе́рвый у́ровень) — ĐÃ DUYỆT (2026-12-26)
 
 > Tài liệu kế hoạch, **chưa có code**. Giai đoạn 3 theo CLAUDE.md mục 12 gồm A2 và B1. A2 đã xong theo
-> `docs/PLAN-A2.md` (3a); tài liệu này là phần **3b = B1**. Câu hỏi cần anh trả lời nằm ở mục 10.
+> `docs/PLAN-A2.md` (3a); tài liệu này là phần **3b = B1**. Chủ dự án duyệt theo đề xuất; quyết định ghi ở mục 10.
 
 ## 1. Điểm xuất phát (đo trên `main` ngày 2026-12-26)
 
@@ -316,7 +316,20 @@ lượng audio. **Mỗi PR chờ anh gộp rồi mới làm PR sau.**
   - kho `.git` hiện khoảng 145 MB; dự kiến khoảng **220–230 MB** sau B1, vẫn dưới mức 500 MB;
   - mô hình và dữ liệu cho công cụ soát chỉ nằm trong `.cache/` (đã `.gitignore`), không commit.
 
-## 10. Câu hỏi cho anh
+## 10. Quyết định của chủ dự án (2026-12-26): duyệt theo đề xuất
+
+1. 30 Unit, mỗi Unit tối đa 25 từ; `unitsPlanned` của B1 = 30.
+2. Đưa vào B1 cả ba phần ⁺: động từ vị trí, tính từ ngắn, nhận biết phân từ bị động ngắn (phân từ đầy đủ vẫn ở B2).
+   Sẽ sửa CURRICULUM.md trong PR nội dung đầu tiên của B1.
+3. Thứ tự: 3a-9 («Hội thoại nhập vai»), rồi 3b-0 (công cụ soát), rồi nội dung B1. Mỗi PR chờ gộp rồi mới làm PR sau.
+4. Thư viện B1 dùng 4 tác phẩm ở mục 5: «Аку́ла», «Прыжо́к», «Воро́на и Лиси́ца», «То́лстый и то́нкий».
+5. Có làm dạng bài `cloze-text` (PR 3b-9).
+6. Chưa có người duyệt bản ngữ. Làm đủ 8.2, và xuất sẵn danh sách mẫu của từng khối để duyệt sau. Ngưỡng duyệt mẫu là
+   dưới 2 lỗi nặng trên 100 câu.
+7. Dùng LanguageTool (LGPL 2.1) và opus-mt (Apache 2.0), chỉ chạy lúc build, không đóng gói vào app. Nếu host nào bị
+   chặn, tôi báo đúng host cần mở.
+
+### Câu hỏi ban đầu
 
 1. **Số Unit:** 30 Unit × ~25 từ (đề xuất, giữ giới hạn 25 từ mỗi Unit), hay ít Unit hơn với nhiều từ hơn mỗi Unit?
 2. **Ba phần ngữ pháp thêm** (đánh dấu ⁺ ở mục 3): động từ vị trí, tính từ ngắn, nhận biết phân từ bị động ngắn. Đưa
