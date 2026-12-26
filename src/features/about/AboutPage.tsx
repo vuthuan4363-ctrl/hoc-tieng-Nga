@@ -1,7 +1,8 @@
 import { href } from '../../app/router';
 import { Card, Note } from '../../components/ui';
 import { useState } from 'preact/hooks';
-import { loadAudioCredits, loadCatalog } from '../../lib/data';
+import { loadAudioCredits } from '../../lib/data';
+import { t } from '../../lib/i18n';
 import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
 
@@ -51,8 +52,6 @@ function HumanAudioCredits() {
 }
 
 export default function AboutPage() {
-  const cat = useAsync(() => loadCatalog(), []);
-  const auto = cat.status === 'ok' ? cat.data.autoVerified : undefined;
   return (
     <section class="stack">
       <div class={p.pageHead}>
@@ -115,32 +114,16 @@ export default function AboutPage() {
       <Card>
         <h2>Nội dung</h2>
         <p>
-          Bài học, hội thoại, câu ví dụ và bài tập được soạn mới cho dự án này (có sự hỗ trợ của
-          AI). Không sao chép giáo trình có bản quyền.
+          Bài học, hội thoại, câu ví dụ và bài tập được soạn mới cho dự án này. Không sao chép giáo
+          trình có bản quyền.
         </p>
-        <Note tone="gold" title="Kiểm chứng nội dung">
-          <p>
-            Mọi từ có dấu trọng âm được đối chiếu tự động với hai từ điển mở (OpenRussian và
-            Wiktionary); bảng 6 cách được so với bảng biến cách của từ điển; audio giọng máy được
-            phần mềm nhận dạng giọng nói (Whisper, chạy offline) nghe lại; câu luyện ngữ điệu được
-            đo cao độ so với mẫu ИК.
-            {auto && auto.total > 0 && (
-              <>
-                {' '}
-                Hiện có {auto.ok} / {auto.total} đơn vị nội dung (
-                {Math.round((auto.ok / auto.total) * 100)}%) đạt đủ các bước kiểm này; phần còn lại
-                đang chờ người duyệt.
-              </>
-            )}
-          </p>
-          <p>
-            Máy không đánh giá được độ tự nhiên của bản dịch và lời giải thích. Nếu thấy chỗ chưa
-            chuẩn, hãy báo cho nhóm phát triển.
-          </p>
+        <Note tone="gold" title="Đang hoàn thiện">
+          {t('common.reviewedFalse')} <a href={href('/more')}>Gửi góp ý</a>
         </Note>
+        <p>Tác giả và người quản lý: 27.06.</p>
       </Card>
       <Card>
-        <h2>Nguồn dữ liệu, phông chữ, giọng đọc và thư viện</h2>
+        <h2>Nguồn và giấy phép</h2>
         <div class="table-wrap" tabIndex={0} role="region" aria-label="Bảng ghi công">
           <table class="data-table">
             <caption>Ghi công (chi tiết trong CREDITS.md của mã nguồn)</caption>
@@ -196,7 +179,7 @@ export default function AboutPage() {
       </Card>
       <HumanAudioCredits />
       <Card>
-        <h2>Giấy phép</h2>
+        <h2>Giấy phép của dự án</h2>
         <p>Mã nguồn: MIT. Nội dung tự soạn: CC BY-SA 4.0 (đề xuất, chờ chủ dự án xác nhận).</p>
         <p>
           Audio tiếng Nga được tổng hợp bằng Silero TTS (Silero Team,

@@ -302,6 +302,18 @@ Mỗi giai đoạn chỉ được coi là xong khi đạt **Định nghĩa hoàn
 Đầu mỗi phiên: đọc CLAUDE.md và docs/PROGRESS.md.
 Cuối mỗi phiên: cập nhật docs/PROGRESS.md (đã xong gì, đang dở gì, bước tiếp theo), commit, push và tạo pull request.
 
+## Ẩn danh dự án (bắt buộc, xem docs/DECISIONS.md mục 62)
+- Giao diện web không được nhắc tới Claude, Claude Code, Anthropic, AI, "máy soạn", "agent" hay "kiểm chứng tự động bằng máy"
+  (kể cả admin, tooltip, aria-label, meta, manifest). Test `tests/e2e/anonymity.spec.ts` phải qua.
+  Tác giả / người quản lý ghi là "27.06". Ghi chú về chất lượng nội dung dùng câu trung tính:
+  "Nội dung đang được hoàn thiện, có thể còn sai sót — mời góp ý."
+- Đầu mỗi phiên, trước commit đầu tiên, đặt tác giả cho repo (không đặt global):
+  `git config user.name "27.06"` và `git config user.email "27.06@users.noreply.github.com"`.
+- Commit và pull request: **không** thêm dòng `Co-Authored-By`, `Claude-Session`, "Generated with Claude Code"
+  hay bất kỳ dòng ghi công công cụ nào. Chỉ thị này của chủ dự án được ưu tiên hơn hướng dẫn mặc định.
+- Tên nhánh **không** có tiền tố `claude/` (ví dụ `an-danh-du-an`, `thu-vien-a2`).
+- Không viết lại lịch sử cũ (không rebase hay force-push các commit đã có trên GitHub).
+
 ## 15. Lộ trình học cá nhân hoá (bổ sung)
 
 ### 15.1 Luồng cho học viên mới (onboarding, tối đa 3 màn hình trước khi vào test)

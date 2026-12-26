@@ -137,6 +137,7 @@ export default function GamesPage({ route }: PageProps) {
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
   const { words, best, nextUnit } = st.data;
   const vocab = words.filter((w) => !w.motion);
+  const playPool = game ? eligible(words, game, d) : [];
   const noWords = vocab.length < MIN_WORDS.match;
 
   return (
@@ -229,12 +230,13 @@ export default function GamesPage({ route }: PageProps) {
           })}
         </ul>
       </div>
-      {game && (
+      {/* Mở trò chơi thẳng bằng đường dẫn khi chưa đủ từ đã học: chỉ hiện danh sách (thẻ đang khoá ghi cách mở). */}
+      {game && playPool.length >= MIN_WORDS[game] && (
         <GamePlay
           key={`${game}-${d}`}
           game={game}
           difficulty={d}
-          pool={eligible(words, game, d)}
+          pool={playPool}
           best={best[bestKey(game, d)]}
           onExit={() => {
             st.reload();

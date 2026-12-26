@@ -41,7 +41,7 @@ function ItemRow({
               đã duyệt trong mã nguồn{item.reviewer ? ` (${item.reviewer})` : ''}
             </Badge>
           )}
-          {item.auto?.ok && <Badge tone="ok">đã kiểm chứng tự động</Badge>}
+          {item.auto?.ok && <Badge tone="ok">đạt kiểm tra lúc build</Badge>}
           {decision && (
             <Badge tone={decision.status === 'approved' ? 'ok' : 'warn'}>
               {decision.status === 'approved' ? 'duyệt' : 'cần sửa'}
@@ -56,7 +56,7 @@ function ItemRow({
           {item.path && ` › ${item.path}`}
         </span>
         {item.auto && !item.auto.ok && (
-          <ul class={p.sub} aria-label="Máy chưa kiểm chứng được">
+          <ul class={p.sub} aria-label="Chưa đạt kiểm tra lúc build">
             {item.auto.notes.slice(0, 4).map((n) => (
               <li key={n}>{n}</li>
             ))}
@@ -125,7 +125,7 @@ export default function ReviewAdminPage() {
   const shown = items.filter((it) => {
     const d = decisions.get(it.id);
     if (filter === 'all') return true;
-    // «Chờ duyệt» = máy chưa kiểm chứng được, chưa ai duyệt; «Đã kiểm tự động» = máy đã kiểm đủ.
+    // «Chờ duyệt» = chưa đạt kiểm tra lúc build, chưa ai duyệt; «Đạt kiểm tra lúc build» = đạt đủ.
     if (filter === 'pending') return !it.reviewed && !d && !it.auto?.ok;
     if (filter === 'auto') return !!it.auto?.ok;
     return d?.status === filter;
@@ -158,13 +158,12 @@ export default function ReviewAdminPage() {
           quản lý mã nguồn để chạy <code>npm run apply:review -- review-….json</code>.
         </p>
       </div>
-      <Note tone="gold" title="Kiểm chứng tự động và duyệt bằng người">
-        Mỗi đơn vị được máy kiểm lúc build: trọng âm đối chiếu hai từ điển mở (OpenRussian,
-        Wiktionary), bảng 6 cách đối chiếu bảng biến cách, audio giọng máy được Whisper nghe lại,
-        câu ngữ điệu được đo cao độ. Đơn vị đạt đủ được gắn «đã kiểm chứng tự động» và không còn
-        tính là chờ duyệt. Máy không kiểm được độ tự nhiên của bản dịch và lời giải thích, nên người
-        duyệt vẫn có thể duyệt mọi đơn vị ở đây (trường <code>reviewed</code>, <code>reviewer</code>
-        ).
+      <Note tone="gold" title="Kiểm tra lúc build và duyệt bằng người">
+        Lúc build, mỗi đơn vị được đối chiếu: trọng âm với hai từ điển mở (OpenRussian, Wiktionary),
+        bảng 6 cách với bảng biến cách, audio được nghe lại bằng phần mềm nhận dạng giọng nói, câu
+        ngữ điệu được đo cao độ. Đơn vị đạt đủ được gắn «đạt kiểm tra lúc build» và không còn tính
+        là chờ duyệt. Độ tự nhiên của bản dịch và lời giải thích cần người duyệt, nên mọi đơn vị vẫn
+        duyệt được ở đây (trường <code>reviewed</code>, <code>reviewer</code>).
       </Note>
       <Card>
         <label class={p.fieldLabel} for="reviewer">
@@ -178,7 +177,7 @@ export default function ReviewAdminPage() {
           onBlur={() => void store.setMeta('reviewerName', name)}
         />
         <p class={p.sub}>
-          {items.length} đơn vị · {items.filter((i) => i.auto?.ok).length} đã kiểm chứng tự động ·{' '}
+          {items.length} đơn vị · {items.filter((i) => i.auto?.ok).length} đạt kiểm tra lúc build ·{' '}
           {items.filter((i) => i.reviewed).length} đã duyệt trong mã nguồn · {decisions.size} đánh
           dấu trên máy này
         </p>
@@ -194,7 +193,7 @@ export default function ReviewAdminPage() {
           {(
             [
               ['pending', 'Chờ duyệt'],
-              ['auto', 'Đã kiểm tự động'],
+              ['auto', 'Đạt kiểm tra lúc build'],
               ['approved', 'Đã duyệt'],
               ['needs-fix', 'Cần sửa'],
               ['all', 'Tất cả'],

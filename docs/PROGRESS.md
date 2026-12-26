@@ -4,6 +4,20 @@
 
 ## PR đang làm
 
+### PR «Ẩn danh dự án» (nhánh `an-danh-du-an`, xếp chồng trên PR #35)
+
+- [x] Giao diện không còn nhắc công cụ soạn hay AI.
+  - Tác giả và người quản lý ghi «27.06».
+  - Trang Giới thiệu: giữ ghi công bắt buộc (mục «Nguồn và giấy phép»), ghi chú trung tính «Nội dung đang được hoàn
+    thiện, có thể còn sai sót — mời góp ý.»
+  - `#/admin/review` dùng «đạt kiểm tra lúc build».
+- [x] e2e `anonymity.spec.ts` quét mọi trang và dữ liệu đóng gói.
+  - Sửa lỗi có từ trước mà test này phát hiện: mở thẳng `#/games?g=…` khi chưa đủ từ thì trang lỗi.
+- [x] Quy trình git mới (DECISIONS mục 62, CLAUDE.md):
+  - tác giả và người commit là 27.06;
+  - không thêm dòng ghi công công cụ;
+  - tên nhánh không có `claude/`.
+
 ### PR «Quản lý truy cập và thống kê» (nhánh `claude/access-stats-1798267222`)
 
 Chủ dự án yêu cầu ngày 2026-12-26, ưu tiên trước mọi việc khác. Ba phần, mỗi phần một commit. Hướng dẫn cho người
