@@ -112,3 +112,14 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     đó. **Đề xuất:** chủ dự án tải tệp ThirdPartyNotices.txt đúng phiên bản 1.31.1 và đặt vào
     `public/licenses/onnxruntime-ThirdPartyNotices.txt`; tôi sẽ thêm đường dẫn vào CREDITS. Trong lúc chờ, CREDITS
     ghi rõ là còn thiếu.
+
+18. **Ấn bản gốc của 3 truyện Толсто́й** (PR 3a-7, 26/12/2026). Văn bản «Ко́сточка», «Котёнок» lấy từ trang
+    «Первая русская книга для чтения (Толстой)» (bản lưu oldid=5803600) và «Лев и соба́чка» từ «Вторая русская книга
+    для чтения (Толстой)» (oldid=5753941) trên ru.wikisource.org. Cả hai trang **không ghi ấn bản gốc** (trường
+    «Источник» để trống), văn bản ở chính tả hiện đại. Trang riêng «Лев и собачка (Толстой)» ghi nguồn là РВБ (bộ 22
+    tập 1978–1985), nên tôi **không** lấy từ trang đó. Tác phẩm của Толсто́й (mất 1910) đã hết bản quyền; còn thiếu
+    bước đối chiếu với một bản in trước 1917 để biết văn bản trên Wikisource có khớp nguyên bản không. Wikisource có
+    bản quét «Сочинения графа Л. Н. Толстого» (1880, 11 phần) nhưng chưa có mục lục, chưa soát chữ, và chưa rõ phần
+    nào chứa «Русские книги для чтения». **Đề xuất:** người duyệt có bản in cũ (hoặc bản quét «Новая азбука» /
+    «Русские книги для чтения» 1875) so lại 3 truyện, ghi ấn bản đã so vào trường `source.edition`. Trong lúc chờ,
+    trang truyện và CREDITS ghi đúng hiện trạng: lấy từ Wikisource, trang không ghi ấn bản gốc.

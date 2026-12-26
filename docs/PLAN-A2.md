@@ -167,7 +167,7 @@ báo dung lượng audio từng cấp.
 | 3a-4 | A2-09…A2-12 (thể động từ, mệnh lệnh, khuyết thiếu)                                                    |                                |
 | 3a-5 | A2-13…A2-17 (chuyển động) + trò chơi «Động từ chuyển động»                                            | khối khó nhất, có thể tách đôi |
 | 3a-6 | A2-18…A2-24 (so sánh, câu phức, thời gian, -ся, ôn tập)                                               | 7 Unit, có thể tách đôi        |
-| 3a-7 | 10 truyện A2 (7 tự soạn, 3 Толсто́й)                                                                   | cần nguồn văn bản (câu 3)      |
+| 3a-7 | 10 truyện A2 (7 tự soạn, 3 Толсто́й)                                                                   | PR mở (2026-12-26)             |
 | 3a-8 | Thi thử Базовый + chế độ «thi như thật» (cho cả A1)                                                   | PR mở (2026-12-26)             |
 | 3a-9 | Trò chơi «Hội thoại nhập vai», rà ngân hàng xếp lớp A2, kiểm tra cuối giai đoạn                       | Định nghĩa hoàn thành (mục 13) |
 
@@ -183,7 +183,8 @@ báo dung lượng audio từng cấp.
 
 1. Tiền tố chuyển động: chia như mục 3 (A2 phần thường dùng nhất, B1 hệ thống đầy đủ). Đã sửa CURRICULUM.md.
 2. 24 Unit.
-3. Nguồn văn bản Толсто́й: chưa chọn; sẽ hỏi lại trước PR 3a-7. PR 3a-1…3a-6 không phụ thuộc câu này.
+3. Nguồn văn bản Толсто́й: ru.wikisource.org (chủ dự án mở host, 2026-12-26). Hai trang nguồn không ghi ấn bản gốc;
+   xem DECISIONS mục 64, QUESTIONS câu 18.
 4. Có làm trò chơi «Chuỗi cách» (PR 3a-3).
 5. Bắt đầu bằng PR 3a-1 (thư viện đọc).
 

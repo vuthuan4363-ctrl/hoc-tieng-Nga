@@ -1,8 +1,22 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #34 đã gộp (A2 đủ 24 Unit, UX 2.0, thi thử Ба́зовый xong); đang làm «Quản lý truy cập và thống kê»
+## Trạng thái: PR #2 đến #40 đã gộp (A2 đủ 24 Unit, UX 2.0, thi thử Ба́зовый, mã mời ký số, máy chủ kích hoạt); đang làm thư viện đọc A2 (3a-7)
 
 ## PR đang làm
+
+### PR 3a-7 «Thư viện đọc A2» (nhánh `thu-vien-a2`)
+
+- [x] 7 truyện tự soạn `content/library/a2/` (mở sau A2-04, 08, 12, 15, 17, 20, 24), giọng nữ, có trọng âm, bản
+      dịch, ghi chú, chú giải, 5 câu hỏi đọc hiểu mỗi truyện.
+- [x] 3 truyện Толсто́й («Ко́сточка», «Котёнок», «Лев и соба́чка») từ ru.wikisource.org, giữ nguyên câu chữ, thêm
+      trọng âm và ё; ghi nguồn ở trang truyện, trang Giới thiệu và CREDITS.md (DECISIONS mục 64).
+- [x] Schema: `source.url` tuỳ chọn; câu nguồn trên trang truyện ghi đúng hiện trạng.
+- [x] 112 mục từ mới trong `content/lexicon/a2.json`; verify:stress sửa 5 trọng âm (дари́ть, зонта́, лю́бит,
+      прогло́тит, то́тчас).
+- [x] Audio MP3 32 kbps, kiểm Whisper (`content/audio/asr.json`).
+- [x] e2e thư viện A2 (375/1280), ảnh trước/sau `docs/screenshots/thu-vien-a2/`.
+- [ ] Người duyệt: đối chiếu 3 truyện Толсто́й với bản in trước 1917 (QUESTIONS câu 18).
+- Tiếp theo (sau khi gộp): `docs/PLAN-B1.md`, chỉ tài liệu, chờ duyệt.
 
 - Đã duyệt (2026-12-26): đổi 200 XP lấy 1 ngày đóng băng, tối đa 2 (DECISIONS mục 53). Mã đã làm đúng mức này.
 

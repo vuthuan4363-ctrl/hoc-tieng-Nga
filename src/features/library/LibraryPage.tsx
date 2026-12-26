@@ -100,7 +100,8 @@ function LibraryList() {
                       </a>
                     </h3>
                     <p style={{ margin: 0 }}>
-                      <strong>{s.titleVi}.</strong> {s.summary}
+                      <strong>{/[.!?…]$/.test(s.titleVi) ? s.titleVi : `${s.titleVi}.`}</strong>{' '}
+                      {s.summary}
                     </p>
                     <p class={x.meta}>
                       <span>{s.minutes} phút</span>
@@ -259,8 +260,15 @@ function Story({
       />
       {src.kind === 'public-domain' ? (
         <Note tone="info" title="Nguồn">
-          <span lang="ru">{src.author}</span>, «<span lang="ru">{src.work}</span>». Văn bản theo ấn
-          bản {src.edition} ({src.year}), đã hết bản quyền. {src.note}
+          <span lang="ru">{src.author}</span>, «<span lang="ru">{src.work}</span>», in lần đầu năm{' '}
+          {src.year}; tác phẩm đã hết bản quyền. Văn bản lấy từ {src.edition}.
+          {src.url ? (
+            <>
+              {' '}
+              Địa chỉ: <span class={x.url}>{src.url}</span>.
+            </>
+          ) : null}{' '}
+          {src.note}
         </Note>
       ) : (
         <Note tone="info" title="Nguồn">

@@ -60,3 +60,45 @@ test('Đọc truyện: nghe, bản dịch, tra từ, câu hỏi đọc hiểu, g
     page.getByRole('listitem').filter({ hasText: 'Thư gửi mẹ' }).getByText('Đã đọc'),
   ).toBeVisible();
 });
+
+test('Thư viện A2: 10 truyện; truyện Толсто́й ghi nguồn Wikisource, audio thư mục A2', async ({
+  page,
+}) => {
+  const audio: string[] = [];
+  page.on('request', (r) => {
+    const u = new URL(r.url());
+    if (u.pathname.includes('/audio/')) audio.push(u.pathname);
+  });
+  await gotoApp(page, '/library');
+  await expect(page.getByRole('listitem').filter({ hasText: 'Hạt mận' })).toBeVisible();
+  for (const t of [
+    'Món quà cho cô giáo',
+    'Năm mới ở ký túc xá',
+    'Công việc đầu tiên',
+    'Sư tử và chú chó nhỏ',
+  ])
+    await expect(page.getByRole('listitem').filter({ hasText: t })).toBeVisible();
+
+  await gotoApp(page, '/library/lib-lev-i-sobachka');
+  await expect(page.locator('main h1')).toContainText('Лев');
+  await page.waitForLoadState('networkidle');
+  await expectNoSeriousA11y(page, 'story-pd');
+  await expect(page.getByText(/in lần đầu năm 1875/).first()).toBeVisible();
+  await expect(page.getByText(/oldid=5753941/).first()).toBeVisible();
+  await expect(page.getByText(/trang không ghi ấn bản gốc/).first()).toBeVisible();
+
+  await page
+    .getByRole('list', { name: 'Nội dung truyện' })
+    .getByRole('listitem')
+    .first()
+    .getByRole('button')
+    .first()
+    .click();
+  await expect.poll(() => audio.length).toBeGreaterThan(0);
+  expect(audio.every((p) => p.includes('/audio/a2/') || p.includes('/audio/human/'))).toBe(true);
+
+  // Từ trong chú giải tra được ngay cả khi không có trong từ điển chính.
+  await page.locator('main ol button[lang="ru"]', { hasText: 'звери́н' }).first().click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.keyboard.press('Escape');
+});

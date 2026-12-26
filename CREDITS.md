@@ -11,6 +11,18 @@ Thông tin giấy phép thư viện npm lấy từ trường `license` trong `pa
 | Bài học, hội thoại, câu ví dụ, bài tập, giải thích, bảng tra (`content/`) | Soạn mới cho dự án, có sự hỗ trợ của AI; **chưa có người duyệt** (`reviewed: false`)      | Đề xuất CC BY-SA 4.0 — chờ chủ dự án xác nhận (`docs/QUESTIONS.md`) |
 | Danh sách chủ điểm, khung ngữ pháp theo cấp                               | Tham khảo khung CEFR và cấu trúc kỳ thi ТРКИ; **không** chép nội dung, bài thi hay đáp án | —                                                                   |
 
+### Tác phẩm hết bản quyền trong thư viện đọc
+
+| Tác phẩm                                                                   | Dùng ở                                       | Văn bản lấy từ                                                                                                                                          | Tình trạng bản quyền                |
+| -------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| Лев Толстой, «Косточка» (in lần đầu 1875, «Русские книги для чтения»)      | `content/library/a2/lib-kostochka.json`      | ru.wikisource.org, trang «Первая русская книга для чтения (Толстой)», bản lưu https://ru.wikisource.org/w/index.php?oldid=5803600 (lấy ngày 2026-12-26) | Hết bản quyền: tác giả mất năm 1910 |
+| Лев Толстой, «Котёнок» (in lần đầu 1875, «Русские книги для чтения»)       | `content/library/a2/lib-kotyonok.json`       | ru.wikisource.org, như trên, oldid=5803600                                                                                                              | Hết bản quyền: tác giả mất năm 1910 |
+| Лев Толстой, «Лев и собачка» (in lần đầu 1875, «Русские книги для чтения») | `content/library/a2/lib-lev-i-sobachka.json` | ru.wikisource.org, trang «Вторая русская книга для чтения (Толстой)», bản lưu https://ru.wikisource.org/w/index.php?oldid=5753941 (lấy ngày 2026-12-26) | Hết bản quyền: tác giả mất năm 1910 |
+
+Hai trang Wikisource trên **không ghi ấn bản gốc** (trường «Источник» để trống), văn bản ở chính tả hiện đại.
+Dự án chỉ thêm dấu trọng âm, chữ ё và chia đoạn dài; không sửa câu chữ. Chưa đối chiếu với một bản in trước 1917
+(xem `docs/QUESTIONS.md`). Bản dịch tiếng Việt, chú giải và câu hỏi do dự án tự soạn.
+
 Không dùng nội dung, audio, hình ảnh hay đáp án của bất kỳ giáo trình có bản quyền nào.
 
 ## 2. Dữ liệu ngôn ngữ (dùng lúc build)

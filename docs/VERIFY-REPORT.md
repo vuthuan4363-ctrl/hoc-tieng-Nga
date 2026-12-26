@@ -10,25 +10,31 @@ Xét mọi dạng viết từ hai âm tiết trở lên, không có ё (từ m�
 
 | Kết quả                                                                       |  Số dạng |  Tỉ lệ |
 | ----------------------------------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                                             |     6388 | 96.9 % |
-| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       15 |  0.2 % |
-| Khớp nguồn duy nhất có từ này                                                 |      171 |  2.6 % |
+| Khớp cả hai nguồn                                                             |     6922 | 96.7 % |
+| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       17 |  0.2 % |
+| Khớp nguồn duy nhất có từ này                                                 |      187 |  2.6 % |
 | Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        2 |  0.0 % |
-| Lệch, chờ sửa theo nguồn                                                      |        0 |  0.0 % |
+| Lệch, chờ sửa theo nguồn                                                      |        5 |  0.1 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa)                             |        0 |  0.0 % |
-| Không có trong nguồn nào                                                      |        5 |  0.1 % |
+| Không có trong nguồn nào                                                      |       13 |  0.2 % |
 | Trích trong «…», lệch nguồn: xem tay (thường là cách đọc sai nêu để cảnh báo) |        1 |  0.0 % |
 | Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        8 |  0.1 % |
 | Không dấu có chủ đích (sau не́, hư từ)                                         |        4 |  0.1 % |
-| **Tổng**                                                                      | **6594** |        |
+| **Tổng**                                                                      | **7159** |        |
 
-**Tỉ lệ khớp nguồn** trên 6581 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.9 %**; riêng khớp cả hai nguồn: **97.3 %**.
+**Tỉ lệ khớp nguồn** trên 7146 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.7 %**; riêng khớp cả hai nguồn: **97.1 %**.
 
-### Lệch, chờ sửa theo nguồn (chạy với --apply) (0)
+### Lệch, chờ sửa theo nguồn (chạy với --apply) (5)
 
-Không có.
+| Trước     | Sau       | OpenRussian | Wiktionary | Ở đâu (ví dụ)                                                            |
+| --------- | --------- | ----------- | ---------- | ------------------------------------------------------------------------ |
+| Да́рить    | дари́ть    | дари́ть      | дари́ть     | content/library/a2/lib-novyj-god-v-obshchezhitii.json#paragraphs[3].note |
+| зо́нта     | зонта́     | зонта́       | зонта́      | content/library/a2/lib-prognoz-pogody.json#questions[1].options[1].text  |
+| люби́т     | лю́бит     | лю́бит       | лю́бит      | content/library/a2/lib-na-katke.json#questions[0].options[1].text        |
+| проглоти́т | прогло́тит | прогло́тит   | прогло́тит  | content/library/a2/lib-kostochka.json#paragraphs[3].ru                   |
+| тотча́с    | то́тчас    | то́тчас      | то́тчас     | content/lexicon/a2.json#entries[156].ru                                  |
 
-### Đã sửa theo nguồn (36)
+### Đã sửa theo nguồn (41)
 
 Mọi nguồn có từ này đều thống nhất một trọng âm khác nội dung. Đã thay trong mọi file nội dung và sinh lại audio.
 
@@ -70,6 +76,11 @@ Mọi nguồn có từ này đều thống nhất một trọng âm khác nội 
 | ужа́с        | у́жас        | у́жас        | у́жас        | content/lexicon/a2.json#entries[66].ru                                    |
 | ужа́са       | у́жаса       | у́жаса       | у́жаса       | content/lexicon/a2.json#entries[66].forms.genSg                           |
 | хороше́е     | хоро́шее     | хоро́шее     | хоро́шее     | content/a2/18-chto-luchshe/unit.json#practice[3].gaps[0].options[2]       |
+| Да́рить      | дари́ть      | дари́ть      | дари́ть      | content/library/a2/lib-novyj-god-v-obshchezhitii.json#paragraphs[3].note  |
+| зо́нта       | зонта́       | зонта́       | зонта́       | content/library/a2/lib-prognoz-pogody.json#questions[1].options[1].text   |
+| люби́т       | лю́бит       | лю́бит       | лю́бит       | content/library/a2/lib-na-katke.json#questions[0].options[1].text         |
+| проглоти́т   | прогло́тит   | прогло́тит   | прогло́тит   | content/library/a2/lib-kostochka.json#paragraphs[3].ru                    |
+| тотча́с      | то́тчас      | то́тчас      | то́тчас      | content/lexicon/a2.json#entries[156].ru                                   |
 
 ### Biến thể (hai nguồn khác nhau; dạy cả hai) (2)
 
@@ -101,14 +112,22 @@ Không có.
 | жда́ем     | —           | —          | content/a1/17-na-vokzale/unit.json#practice[24].options[1].text       |
 | торопи́тся | торо́пится   | торо́пится  | content/a2/13-kuda-ty-idyosh/unit.json#practice[18].options[1].text   |
 
-### Không có trong nguồn nào (5)
+### Không có trong nguồn nào (13)
 
 | Dạng viết  | Ở đâu (ví dụ)                                                         |
 | ---------- | --------------------------------------------------------------------- |
+| А́на        | content/lexicon/a2.json#entries[126].ru                               |
+| Му́рка      | content/lexicon/a2.json#entries[127].ru                               |
+| Му́ркой     | content/library/a2/lib-koshka-v-chemodane.json#paragraphs[0].ru       |
 | Никола́евна | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt             |
+| Серге́евна  | content/lexicon/a2.json#entries[129].ru                               |
 | и́канье     | content/a0/05-moloko-i-voda/unit.json#titleVi                         |
+| мяу́чит     | content/library/a2/lib-kotyonok.json#paragraphs[1].ru                 |
 | ошиби́лась  | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1] |
+| подскака́л  | content/library/a2/lib-kotyonok.json#paragraphs[9].ru                 |
 | популя́рнее | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp              |
+| смотре́нье  | content/library/a2/lib-lev-i-sobachka.json#paragraphs[0].ru           |
+| съеде́нье   | content/library/a2/lib-lev-i-sobachka.json#paragraphs[1].ru           |
 | шумне́е     | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp      |
 
 ## 2. Bảng 6 cách
@@ -203,12 +222,12 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | -------- | -------: | -------: | ---------: |
 | a0       |      346 |      331 |     95.7 % |
 | a1       |     2713 |     2654 |     97.8 % |
-| a2       |     3144 |     3066 |     97.5 % |
+| a2       |     3477 |     3388 |     97.4 % |
 | b1       |       22 |       21 |     95.5 % |
 | common   |       41 |       40 |     97.6 % |
-| **Tổng** | **6266** | **6112** | **97.5 %** |
+| **Tổng** | **6599** | **6434** | **97.5 %** |
 
-### File Whisper vẫn nghe lệch (154)
+### File Whisper vẫn nghe lệch (165)
 
 Được đánh dấu ở `#/admin/audio` (bộ lọc «Máy báo lệch»). Phần lớn là từ đơn ngắn — Whisper nghe từ rời kém hơn câu, nên lệch không có nghĩa chắc chắn là đọc sai; cần người nghe hoặc thay bằng bản thu người thật.
 
@@ -225,6 +244,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | щи                         | Чи?                                                  |     0.50 | `1r7x946prf4.mp3` |
 | пьём                       | Диум!                                                |     0.50 | `124xhytixu4.mp3` |
 | яйцо́                       | И то...                                              |     0.50 | `14vk5klb0z.mp3`  |
+| фо                         | КО!                                                  |     0.50 | `ikq7tsuxd3.mp3`  |
 | про́ще                      | Короче...                                            |     0.55 | `yuhkcpd7v0.mp3`  |
 | с я                        | Сьяк!                                                |     0.57 | `1srqqh4ef6m.mp3` |
 | печь                       | Бич!                                                 |     0.57 | `1tm4l4713xa.mp3` |
@@ -247,6 +267,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | це́лый                      | Силе!                                                |     0.67 | `27a2iq9cwf3.mp3` |
 | вёз                        | Лёс!                                                 |     0.67 | `9bskag4ob0.mp3`  |
 | у́зкий                      | Уски.                                                |     0.67 | `jr30fcuu92.mp3`  |
+| по́зже                      | Божи!                                                |     0.67 | `kkagswgwvk.mp3`  |
 | Пти́цы                      | Чицы                                                 |     0.67 | `u7qtw763uk.mp3`  |
 | дала́                       | Да ладно.                                            |     0.67 | `yuwmnsv8te.mp3`  |
 | По                         | А.                                                   |     0.67 | `z84l1u7whk.mp3`  |
@@ -255,6 +276,8 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | фи́льму                     | Фирму.                                               |     0.73 | `zlhvlfwc74.mp3`  |
 | се́ссия                     | Сысье!                                               |     0.73 | `1cx4pvob35x.mp3` |
 | отде́л                      | Поддел.                                              |     0.73 | `1n4pl319qjw.mp3` |
+| кто́-то                     | Тоста!                                               |     0.73 | `cm49tfl34p.mp3`  |
+| то́тчас                     | Точис!                                               |     0.73 | `kqb6zzzupm.mp3`  |
 | бе́гают                     | Бегут.                                               |     0.73 | `s3r9tf457p.mp3`  |
 | то́же                       | Ложи.                                                |     0.75 | `19c0dcade1b.mp3` |
 | У ты                       | О, ты!                                               |     0.75 | `1u2by543mwf.mp3` |
@@ -265,6 +288,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | путь                       | Пути!                                                |     0.75 | `1cpfcm8ui4v.mp3` |
 | цена́                       | Сына!                                                |     0.75 | `1htoeb016ml.mp3` |
 | уме́ю                       | Умил.                                                |     0.75 | `aekzys33op.mp3`  |
+| ведь                       | Вить!                                                |     0.75 | `i81q8htncd.mp3`  |
 | Там пар.                   | Кампор                                               |     0.77 | `19i6l1vr4xa.mp3` |
 | Там сад.                   | Камсад                                               |     0.77 | `1ylardui2e9.mp3` |
 | дава́ть                     | Давайте.                                             |     0.77 | `hbw265u4wy.mp3`  |
@@ -294,8 +318,10 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | ру́ку                       | В руку.                                              |     0.80 | `1kqda35ghvw.mp3` |
 | уда́ча                      | Удачи!                                               |     0.80 | `1la5n18wam6.mp3` |
 | за                         | Зай!                                                 |     0.80 | `2bsaffj49io.mp3` |
+| съесть                     | Есть!                                                |     0.80 | `38hkmorbq7.mp3`  |
 | помо́й                      | Камой.                                               |     0.80 | `hlgzrlvjun.mp3`  |
 | ли                         | ЛИТ                                                  |     0.80 | `m0mn7p60ya.mp3`  |
+| ни                         | Нет.                                                 |     0.80 | `n1jnawtjn8.mp3`  |
 | до́ме                       | В доме.                                              |     0.80 | `rnpktt9j4t.mp3`  |
 | часть                      | Честь!                                               |     0.80 | `yyxv3gqnyn.mp3`  |
 | Я родила́сь седьмо́го ию́ля.  | Я родилась с 7 июля.                                 |     0.83 | `21v05x25faz.mp3` |
@@ -304,6 +330,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | стене́                      | В стене!                                             |     0.83 | `2doy8f14njq.mp3` |
 | по-кита́йски                | Как китайский?                                       |     0.83 | `6gdymnt8l.mp3`   |
 | хоте́ть                     | Хотите?                                              |     0.83 | `6vua3r2dm2.mp3`  |
+| что́-то                     | Тот-то                                               |     0.83 | `1dnch05w76j.mp3` |
 | сторона́                    | Трана!                                               |     0.83 | `1kjyyoim2ru.mp3` |
 | придти́                     | Прийти                                               |     0.83 | `29gnxwr8lb5.mp3` |
 | семьёй                     | Семьюй                                               |     0.83 | `2bbvy89kmad.mp3` |
@@ -329,6 +356,8 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | сто́роны                    | Второны                                              |     0.86 | `a2pknv0pli.mp3`  |
 | литр                       | Лит.                                                 |     0.86 | `emmk97qui9.mp3`  |
 | вниз                       | Вис!                                                 |     0.86 | `ifr29re45d.mp3`  |
+| Откры́тку                   | Крытку.                                              |     0.86 | `j21h1n4gd5.mp3`  |
+| А́на                        | Анна!                                                |     0.86 | `kqkkyoydqt.mp3`  |
 | позвоню́                    | Козвоню!                                             |     0.86 | `mm11t8evqi.mp3`  |
 | поку́пка                    | Кокупка                                              |     0.86 | `nn7w81bn84.mp3`  |
 | под                        | ПАТЬ!                                                |     0.86 | `qm69eax5qr.mp3`  |
@@ -354,6 +383,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | шко́ле                      | Коля.                                                |     0.89 | `25e4c3pow0t.mp3` |
 | факульте́т                  | Вокультет.                                           |     0.89 | `9y3bf95u8j.mp3`  |
 | тобо́й                      | Абой!                                                |     0.89 | `1ew0piafq1y.mp3` |
+| като́к                      | Аток!                                                |     0.89 | `1qe5trp7vmc.mp3` |
 | уме́ет                      | Умит!                                                |     0.89 | `1wqn7bc9bhn.mp3` |
 | да́ли                       | Далее.                                               |     0.89 | `1xyoy0wejpe.mp3` |
 | сы́тый                      | Сити                                                 |     0.89 | `22v79f4h7w2.mp3` |

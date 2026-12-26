@@ -806,9 +806,15 @@ export const storySourceSchema = z.discriminatedUnion('kind', [
       author: ru,
       /** Tên tác phẩm gốc, tiếng Nga. */
       work: ru,
-      /** Ấn bản đã lấy văn bản (cũng phải hết bản quyền), tiếng Việt hoặc Latin. */
+      /**
+       * Nơi lấy văn bản: ấn bản (cũng phải hết bản quyền) hoặc trang lưu trữ văn bản hết bản quyền, ghi đúng như trang
+       * nguồn cho biết. Tiếng Việt hoặc Latin.
+       */
       edition: z.string().min(1),
+      /** Năm in lần đầu của tác phẩm. */
       year: z.number().int().min(1700).max(1960),
+      /** Địa chỉ cố định của bản đã lấy (ví dụ bản lưu oldid trên Wikisource). Chỉ hiển thị dạng chữ, app không gọi tới. */
+      url: z.string().url().optional(),
       /** Đã sửa gì so với ấn bản: chuyển chính tả cũ sang mới, rút gọn, thêm trọng âm… */
       note: z.string().min(1),
     })
