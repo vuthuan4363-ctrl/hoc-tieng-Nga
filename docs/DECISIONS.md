@@ -805,3 +805,96 @@ Mỗi mục: quyết định — lý do — hệ quả.
         cụ đã dùng.
       - Bản thân file hướng dẫn cho agent tên là `CLAUDE.md`, vì công cụ đọc đúng tên file này.
       - Việc ẩn danh chỉ áp dụng cho giao diện web và các commit / PR từ nay.
+
+63. **Mã mời ký số và máy chủ kích hoạt nhỏ: so sánh dịch vụ, thiết kế** (2026-12-26; chủ dự án yêu cầu, thay cho cách
+    cấp mã ở mục 59. Viết **trước** khi làm. Chia hai PR: «Mã mời ký số và trang quản lý», rồi «Kích hoạt qua máy chủ»).
+    - **Vì sao đổi:**
+      - Cách ở mục 59 lưu bản băm trong repo, nên mỗi lần tạo hay thu hồi mã đều phải qua PR.
+      - Một mã nhập được trên bao nhiêu máy cũng được, nên không chặn được việc chia sẻ mã.
+      - Chủ dự án muốn tự tạo mã trên một trang web và chặn chia sẻ mã.
+    - **So sánh dịch vụ cho máy chủ kích hoạt.** Yêu cầu: miễn phí; ưu tiên truy cập được từ Nga; lưu được một bảng nhỏ
+      và gắn mã với thiết bị một cách nguyên tử (hai máy nhập cùng lúc thì chỉ một máy được); triển khai được từ GitHub
+      Actions với khoá để trong GitHub Secrets; người không biết code tự tạo tài khoản được.
+
+      | Dịch vụ                                    | Chi phí                                                                                                                  | Truy cập từ Nga                                                                                                                                                                                                     | Lưu trữ / nguyên tử                                                                                                | Tạo tài khoản                                                                                          |
+      | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+      | **Cloudflare Workers + D1**                | Gói Free, không cần thẻ                                                                                                  | **Rủi ro**: từ 09/06/2025 nhà mạng Nga bóp băng thông tới Cloudflare, chỉ ~16 KB đầu của mỗi kết nối đi qua (Cloudflare tự công bố). Mỗi lần kích hoạt chỉ trao đổi vài KB nên _có thể_ vẫn qua. **Phải thử thật.** | D1 (SQLite) ghi tuần tự, `INSERT … ON CONFLICT` là nguyên tử. KV thì không dùng được (nhất quán chậm tới ~60 giây) | Email, không thẻ                                                                                       |
+      | Yandex Cloud Functions + YDB serverless    | Free tier mỗi tháng: 1 triệu lần gọi hàm; YDB 1 triệu thao tác và 1 GB (theo trang ưu đãi, chưa đối chiếu trang billing) | Tốt (máy chủ ở Nga); từ Việt Nam truy cập bình thường                                                                                                                                                               | YDB có giao dịch tuần tự hoá                                                                                       | Cần tài khoản thanh toán (thẻ). **Chưa rõ** thẻ Việt Nam có được chấp nhận không. API YDB phức tạp hơn |
+      | Deno Deploy, Vercel, Netlify (hàm + KV/DB) | Có gói miễn phí                                                                                                          | Không có số liệu riêng. Theo các bài viết về đợt bóp băng thông 2025, Hetzner, DigitalOcean, OVH cũng bị ảnh hưởng, nên các nhà cung cấp nước ngoài đều có rủi ro tương tự                                          | Tuỳ dịch vụ, thường phải ghép thêm một DB bên ngoài                                                                | Email                                                                                                  |
+      | VK Cloud, Selectel, Timeweb (Nga)          | Trả phí, thanh toán kiểu Nga                                                                                             | Tốt                                                                                                                                                                                                                 | Tuỳ                                                                                                                | Khó với người ở Việt Nam                                                                               |
+
+      Nguồn: blog Cloudflare «Russian Internet users are unable to access the open Internet» (2025); trang free tier của
+      Yandex Cloud (`yandex.cloud/ru/docs/billing/concepts/serverless-free-tier`, trang ưu đãi `yandex.cloud/ru-kz/all-offers`);
+      trang giới hạn D1 và Durable Objects của Cloudflare. Các con số có thể thay đổi, nên kiểm tra lại khi tạo tài khoản.
+
+    - **Đề xuất: Cloudflare Workers + D1, có phương án dự phòng làm sẵn.**
+      - **Lý do chọn:**
+        - Không cần thẻ.
+        - Người không biết code tự làm được.
+        - Thử được toàn bộ logic ngay trong môi trường làm việc: D1 là SQLite, Node 22 có sẵn `node:sqlite`.
+        - Triển khai bằng GitHub Actions.
+      - **Điểm yếu:** truy cập từ Nga chưa chắc chắn. Vì vậy:
+        1. Có quy trình nhờ một người ở Nga thử (mở `/health`, rồi kích hoạt một mã thử) **trước khi** bật cho mọi người
+           (docs/ADMIN.md).
+        2. Lõi máy chủ (`server/activation/core.ts`) viết theo chuẩn Web (Request/Response) và tách lớp lưu trữ, nên
+           chuyển sang Yandex Cloud Functions + YDB chỉ cần thêm một lớp nối khoảng 100 dòng, không đụng tới web.
+        3. Dự phòng ngay trong mã mời: khi tạo mã có thể chọn «Không cần kích hoạt qua máy chủ», dành cho người ở nơi
+           không kết nối được máy chủ. Mã này vẫn ký số và có hạn dùng, nhưng không gắn với thiết bị, nên không chặn được
+           chia sẻ. Đây là lựa chọn có ý thức của người quản lý cho từng mã.
+    - **Thiết kế mã mời ký số (PR 1).**
+      - **Khoá quản lý:**
+        - Là cặp khoá Ed25519, tạo ngay trong trình duyệt của chủ dự án ở `#/admin/invites`.
+        - Khoá bí mật chỉ nằm ở localStorage của trình duyệt đó. Có nút xuất file để cất.
+        - Khoá công khai được ghi vào `public/config/site.json` (`invitePublicKey`) bằng một PR hoặc sửa trực tiếp trên
+          GitHub. Khoá công khai không phải bí mật.
+      - **Nội dung mã:**
+        - Phiên bản và cờ (ví dụ «không cần kích hoạt»).
+        - Mã định danh ngẫu nhiên 6 byte.
+        - Hạn dùng: số ngày tính từ 2025-01-01, 0 = vĩnh viễn; hết hiệu lực sau 23:59 giờ Việt Nam của ngày đó.
+        - Ghi chú (tối đa 40 byte).
+        - Chữ ký Ed25519 trên các trường trên. Ghi chú được ký qua **bản băm SHA-256**, để máy chủ kiểm tra chữ ký mà
+          không cần nhận ghi chú.
+        - Mã mã hoá base64url (dài khoảng 100 ký tự), nên chủ yếu gửi bằng link `#/invite/<mã>` hoặc sao chép–dán.
+        - Ô nhập ở cổng nhận được cả mã, cả link dán vào, cả mã cũ dạng `NGA-XXXX-XXXX`.
+        - Trên web có khoá công khai để kiểm tra; mã có chữ ký giả hoặc bị sửa một ký tự đều bị từ chối.
+      - **Thư viện:** `@noble/ed25519` (MIT, không phụ thuộc gì, dùng SHA-512 của Web Crypto). Không dùng Ed25519 của
+        Web Crypto vì iOS dưới 17 và Chrome dưới 137 chưa có.
+      - **Hết hạn:** kiểm tra theo đồng hồ máy, không cần mạng. Màn hình hiện «Mã đã hết hạn, liên hệ người quản lý»,
+        tiến độ học giữ nguyên. Từ PR 2, máy chủ cũng kiểm tra hạn theo đồng hồ của nó.
+      - **Mã cũ** (mục 59, bản băm trong `public/config/invites.json`): vẫn dùng được, không gắn thiết bị, quản lý bằng
+        `npm run invite:*` như trước. Lưu ý: repo hiện chỉ có **một** mã cũ (`i09d2fc`). Mã vĩnh viễn thứ hai của chủ dự
+        án tạo bằng trang quản lý mới.
+      - **Danh sách mã** (ghi chú, ngày tạo, hạn, mã đầy đủ để sao chép lại) chỉ lưu trên trình duyệt của người quản lý
+        và nằm trong file xuất. Không có trong repo, không gửi lên máy chủ.
+      - **«Bản dành cho: <ghi chú>»:** hiện ở trang Cài đặt và chân trang, đọc từ mã đã lưu trên máy người học.
+    - **Thiết kế kích hoạt (PR 2).**
+      - **Kích hoạt:**
+        - Máy người học tạo một mã thiết bị ngẫu nhiên 16 byte (localStorage).
+        - Lần đầu nhập mã: gửi `POST /activate` với các trường đã ký (không kèm ghi chú) và mã thiết bị.
+        - Máy chủ kiểm tra chữ ký, hạn và trạng thái thu hồi, rồi gắn mã với thiết bị bằng một câu SQL nguyên tử.
+        - Máy khác nhập cùng mã thì nhận «Mã đã được dùng trên thiết bị khác».
+      - **Kiểm tra lại:**
+        - Sau khi kích hoạt, web học offline như thường.
+        - Khi có mạng, tối đa 6 giờ một lần (lúc mở web hoặc khi có mạng trở lại), gửi `POST /check`.
+        - Kết quả «đã thu hồi», «hết hạn» hay «đã gỡ khỏi máy này» sẽ khoá máy, tiến độ giữ nguyên.
+        - Không gọi được máy chủ thì vẫn cho học.
+      - **Lệnh quản lý** (trạng thái, gỡ khoá thiết bị, thu hồi ngay):
+        - Ký bằng khoá quản lý, kèm thời điểm. Máy chủ chỉ nhận lệnh lệch không quá 5 phút, để không dùng lại được.
+        - Không có khoá quản lý thì không gọi được.
+      - **Máy chủ chỉ lưu:** mã định danh, mã thiết bị ngẫu nhiên, thời điểm kích hoạt, thời điểm thu hồi.
+        - Không lưu IP, tên, email, ghi chú, hạn dùng.
+        - Tắt nhật ký (`observability`) của Worker.
+        - Cloudflare vẫn thấy IP ở tầng mạng như mọi máy chủ web; điều này được ghi rõ ở trang Quyền riêng tư.
+      - **Ngoại lệ «không gọi tên miền ngoài»:** máy chủ kích hoạt là ngoại lệ thứ hai, sau bộ đếm (mục 60).
+        - Chỉ gọi đúng địa chỉ trong `site.json` (`activation.url`).
+        - Test e2e chặn mọi địa chỉ khác.
+        - Chưa cấu hình `activation.url` thì mã ký số chỉ được kiểm tra offline, chưa chặn được chia sẻ.
+    - **Giới hạn (ghi rõ trong PR):**
+      - Chặn được việc dùng chung **một mã** trên nhiều máy.
+      - Repo và trang web là công khai: người rành kỹ thuật vẫn đọc được nội dung từ mã nguồn, hoặc sửa localStorage để vượt
+        cổng. Đây là rào cho người dùng thường, không phải DRM.
+      - Xoá dữ liệu trình duyệt, đổi trình duyệt, hay trên iPhone mở link trong Zalo rồi Safari rồi app trên màn hình chính
+        đều là «thiết bị khác», vì mỗi nơi có bộ nhớ riêng. Cổng mã mời hướng dẫn mở đúng nơi; người quản lý có nút «Gỡ
+        khoá thiết bị».
+      - Lộ khoá quản lý thì ai cũng tạo được mã. Khi đó phải tạo khoá mới và thay khoá công khai; mọi mã cũ ký bằng khoá
+        cũ sẽ mất hiệu lực.

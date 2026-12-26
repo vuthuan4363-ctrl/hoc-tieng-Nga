@@ -1,0 +1,94 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  align-items: center;
+  margin-top: var(--sp-3);
+}
+
+.error {
+  margin: var(--sp-2) 0 0;
+  color: var(--bad);
+}
+
+.warnText {
+  margin: var(--sp-2) 0 0;
+  color: var(--bad-deep);
+  font-weight: 600;
+}
+
+.inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+  margin-top: var(--sp-3);
+}
+
+.mono,
+.out {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.out {
+  display: block;
+  width: 100%;
+  margin: var(--sp-1) 0 var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: inherit;
+  resize: vertical;
+}
+
+.made:focus {
+  outline: none;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: var(--sp-2) var(--sp-3) var(--sp-2) 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table th {
+  white-space: nowrap;
+}
+
+.table td:last-child {
+  white-space: nowrap;
+}
+
+.state {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: var(--r-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.stOk {
+  background: var(--ok-soft);
+  color: var(--ok-deep);
+}
+
+.stOff {
+  background: var(--bad-soft);
+  color: var(--bad-deep);
+}
+
+.stIdle {
+  border: 1px solid var(--line);
+}

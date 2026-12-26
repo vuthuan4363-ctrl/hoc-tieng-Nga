@@ -1,4 +1,4 @@
-/** Trang Quyền riêng tư: liệt kê đầy đủ dữ liệu lưu trên máy và dữ liệu được đếm ẩn danh (DECISIONS mục 59, 60). */
+/** Trang Quyền riêng tư: liệt kê đầy đủ dữ liệu lưu trên máy và dữ liệu được đếm ẩn danh (DECISIONS mục 59, 60, 63). */
 import { href } from '../../app/router';
 import { Card } from '../../components/ui';
 import { useAsync } from '../../lib/useAsync';
@@ -29,9 +29,11 @@ export default function PrivacyPage() {
             được trong <a href={href('/settings')}>Cài đặt</a>.
           </li>
           <li>
-            Mã mời đã nhập: trình duyệt chỉ ghi mã nhận dạng công khai của mã (không ghi mã) và ngày
-            hết hạn, để lần sau vào thẳng. File sao lưu và chuyển máy bằng QR không mang theo phần
-            này.
+            Mã mời đã nhập, để lần sau vào thẳng kể cả khi không có mạng. Với mã cũ dạng
+            NGA-XXXX-XXXX: chỉ mã nhận dạng công khai (không ghi mã) và ngày hết hạn. Với mã nhận
+            qua link mời: chính mã đó, gồm hạn dùng và ghi chú của người quản lý (thường là tên gọi,
+            hiện ở dòng «Bản dành cho»). Ghi chú chỉ nằm trên máy này, không gửi đi đâu. File sao
+            lưu và chuyển máy bằng QR không mang theo phần này.
           </li>
           <li>
             Bản ghi âm giọng nói và chấm phát âm: chỉ nằm trong bộ nhớ của tab đang mở, không lưu,

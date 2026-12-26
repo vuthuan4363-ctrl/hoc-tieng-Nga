@@ -79,6 +79,7 @@ const PAGES = [
   '/admin/audio',
   '/admin/art',
   '/admin/stats',
+  '/admin/invites',
   '/privacy',
   '/khong-co-trang-nay',
   ...UNIT_PARTS.map((p) => `/unit/a1-01/${p}`),

@@ -21,6 +21,7 @@ import {
 import { Logo } from '../components/Logo';
 import { StatChips } from '../components/StatChips';
 import { t } from '../lib/i18n';
+import { accessNote } from '../lib/access/access';
 import { OfflineReadyBar, UpdateBar, useBottomNavHeight } from './PwaPrompt';
 import { href, type Route } from './router';
 import s from './Layout.module.css';
@@ -167,6 +168,7 @@ export function Layout({
       </header>
       <main id="main" class={s.main} ref={mainRef} tabIndex={-1}>
         {children}
+        <EditionFooter />
       </main>
       <nav class={s.bottomNav} aria-label={t('nav.main')} ref={bottomNav}>
         <ul>
@@ -187,5 +189,16 @@ export function Layout({
         </ul>
       </nav>
     </div>
+  );
+}
+
+/** «Bản dành cho: <ghi chú>» của mã mời trên máy này (DECISIONS mục 63); mã không có ghi chú thì không hiện. */
+function EditionFooter() {
+  const note = accessNote();
+  if (!note) return null;
+  return (
+    <footer class={s.edition}>
+      Bản dành cho: <span>{note}</span>
+    </footer>
   );
 }

@@ -171,6 +171,14 @@ export interface AccessRecord {
   id: string;
   expires?: string;
   at: number;
+  /** Mã ký số (DECISIONS mục 63); không có = mã cũ dạng NGA-XXXX-XXXX (mục 59). */
+  signed?: {
+    /** Mã đầy đủ, để kiểm tra lại chữ ký khi khoá công khai đổi, và (PR 2) gửi các trường đã ký lên máy chủ. */
+    token: string;
+    /** Ghi chú của người quản lý («Bản dành cho: …»). */
+    note: string;
+    noActivation: boolean;
+  };
 }
 
 export interface TriesRecord {

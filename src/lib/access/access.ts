@@ -14,6 +14,8 @@ import {
   type InviteStatus,
   type TriesRecord,
 } from './invite';
+import { loadSiteConfig } from '../siteConfig';
+import { verifyInvite } from './token';
 
 function read<T>(key: string): T | null {
   try {
@@ -70,6 +72,7 @@ export async function loadInvites(): Promise<InviteFile> {
 export async function recheckAccess(): Promise<Exclude<InviteStatus, 'ok'> | null> {
   const r = getAccess();
   if (!r) return null;
+  if (r.signed) return recheckSigned(r.signed.token);
   let file: InviteFile;
   try {
     file = await loadInvites();
@@ -85,4 +88,20 @@ export async function recheckAccess(): Promise<Exclude<InviteStatus, 'ok'> | nul
   }
   setAccess(null);
   return st;
+}
+
+/** «Bản dành cho: …» trên máy này (ghi chú của mã ký số); rỗng với mã cũ. */
+export const accessNote = (): string => getAccess()?.signed?.note ?? '';
+
+/**
+ * Mã ký số: kiểm tra lại chữ ký với khoá công khai hiện hành. Khoá đổi (người quản lý tạo khoá mới vì lộ khoá cũ)
+ * thì mã ký bằng khoá cũ mất hiệu lực. Không đọc được cấu hình, hay cấu hình chưa có khoá, thì giữ nguyên.
+ */
+async function recheckSigned(token: string): Promise<Exclude<InviteStatus, 'ok'> | null> {
+  const c = await loadSiteConfig();
+  if (!c.invitePublicKey) return null;
+  const v = await verifyInvite(token, c.invitePublicKey);
+  if (v.ok) return null;
+  setAccess(null);
+  return 'revoked';
 }
