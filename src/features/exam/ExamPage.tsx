@@ -4,13 +4,8 @@
  * Route: #/exam/<cấp> và #/exam/<cấp>/speaking.
  */
 import { useState } from 'preact/hooks';
-import {
-  LEVELS,
-  type ExamFile,
-  type ExamSection,
-  type ExamSectionId,
-  type Level,
-} from '../../../content/schema';
+import { LEVELS } from '../../../content/schema/constants';
+import type { ExamFile, ExamSection, ExamSectionId, Level } from '../../../content/schema';
 import type { PageProps } from '../../app/routes';
 import { href } from '../../app/router';
 import { AudioButton } from '../../components/AudioButton';

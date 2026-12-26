@@ -2,7 +2,7 @@
  * Trang ẩn #/admin/art: xem mọi hình minh hoạ ở các khung thật của app (đầu Unit trên điện thoại và máy tính,
  * thẻ Hôm nay, thẻ trò chơi) để kiểm tra không cắt mất nhân vật. Test e2e dùng trang này.
  */
-import { ART_NAMES } from '../../../content/schema';
+import { ART_NAMES } from '../../../content/schema/constants';
 import { Illustration } from '../../components/Illustration';
 import p from '../pages.module.css';
 import a from './ArtAdminPage.module.css';

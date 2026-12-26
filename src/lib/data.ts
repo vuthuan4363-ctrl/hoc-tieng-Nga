@@ -102,6 +102,18 @@ export interface Lexicon {
   morph: Map<string, MorphParse[]>;
 }
 
+/**
+ * Chỉ từ điển (chưa có bảng dạng từ): đủ để duyệt và tìm theo từ gốc. Trang Từ điển vẽ ngay với phần này,
+ * còn bảng dạng từ (morph.json, lớn hơn nhiều) tải sau, để trang hiện nhanh trên máy và mạng chậm.
+ */
+export async function loadDictionaryOnly(): Promise<Lexicon> {
+  if (lexiconP) return lexiconP;
+  const c = await loadCatalog();
+  const all = await loadDictEntries(levelsWith(c, 'dict.json'));
+  if (!all.length) throw new Error('Không tải được từ điển');
+  return { entries: new Map(all.map((e) => [e.id, e])), all, morph: new Map() };
+}
+
 let lexiconP: Promise<Lexicon> | null = null;
 let partialLexicon = false;
 

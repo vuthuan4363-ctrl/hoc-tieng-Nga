@@ -1,6 +1,8 @@
 /**
  * Học offline theo Unit: mở Unit thì tải nền audio của riêng Unit đó (không tải cả cấp),
  * trừ khi người dùng bật «tiết kiệm dữ liệu» hoặc đang offline — khi đó hiện nút tải thủ công.
+ * Việc tải nền chỉ bắt đầu sau khi trang đã tải xong và trình duyệt rảnh, để không giành mạng với
+ * nội dung bài đang hiện (trên mạng chậm, tải hàng chục file audio cùng lúc làm trang hiện chậm hẳn).
  */
 import { CheckCircle2, Download } from 'lucide-preact';
 import { useEffect, useState } from 'preact/hooks';
@@ -10,6 +12,21 @@ import { downloadUnit, isUnitCached, saveDataOn, unitFiles } from '../../lib/dat
 import p from '../pages.module.css';
 
 type State = 'checking' | 'idle' | 'busy' | 'done' | 'error';
+
+/** Chờ trang tải xong rồi chờ lúc trình duyệt rảnh (tối đa 3 giây). */
+function afterPageSettles(): Promise<void> {
+  return new Promise((resolve) => {
+    const idle = () => {
+      const w = window as Window & {
+        requestIdleCallback?: (f: () => void, o?: { timeout: number }) => number;
+      };
+      if (w.requestIdleCallback) w.requestIdleCallback(() => resolve(), { timeout: 3000 });
+      else window.setTimeout(resolve, 500);
+    };
+    if (document.readyState === 'complete') idle();
+    else window.addEventListener('load', idle, { once: true });
+  });
+}
 
 function mb(bytes: number): string {
   return `${(bytes / 1e6).toLocaleString('vi-VN', { maximumFractionDigits: 1, minimumFractionDigits: 1 })} MB`;
@@ -41,6 +58,8 @@ export function OfflineUnit({ level, group }: { level: Level; group: string }) {
         setBytes(info.bytes);
         if (cached) return setState('done');
         if (saveDataOn() || !navigator.onLine) return setState('idle');
+        await afterPageSettles();
+        if (!alive) return;
         await run();
       } catch {
         if (alive) setState('idle');

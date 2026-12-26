@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #30 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-4 và 5a xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #33 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-5 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
@@ -35,6 +35,10 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
    - Sau khi ghi âm ở phần Nói, hiện «Gợi ý của máy · Thử nghiệm»: máy nghe được gì, từ nào chưa rõ. Không chấm điểm,
      không tính vào điểm qua Unit.
    - Chưa đo trên giọng người Việt, chưa thử trên iPhone thật; QUESTIONS mục 17 (ThirdPartyNotices của ONNX Runtime).
+   - [x] **PR sửa Lighthouse** (PR #33, đã gộp): CI trên main đỏ từ 3 lần gộp gần nhất vì điểm hiệu năng 89 (dưới 90).
+         Nguyên nhân chính: 5 file trong `src/` import giá trị từ `content/schema` nên Zod (≈ 98 KB) vào bundle; nay
+         hằng số nằm ở `content/schema/constants.ts`, có test chặn. JS lần tải đầu 89,5 → 62,6 KB. Trang Từ điển tải
+         bảng dạng từ sau khi hiện (89 → 93–97); tải nền audio Unit đợi trang tải xong.
 6. [x] **UX2-6 Hướng dẫn cài như app** (PR mở; DECISIONS mục 57): trang `#/install` tách iPhone/iPad, Android, máy
        khác, có nút «Cài đặt app» khi trình duyệt hỗ trợ; mời một lần trong màn «Hoàn thành Unit!» đầu tiên; mở lại
        từ Cài đặt, Giới thiệu, trang Thêm. Chưa kiểm trên máy thật.

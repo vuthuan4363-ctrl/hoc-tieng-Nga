@@ -2,7 +2,8 @@
  * Bản cài đặt Planner (CLAUDE.md mục 15.3–15.5). Thuần: không đọc đồng hồ, không đụng
  * IndexedDB hay giao diện — mọi thứ đi vào qua tham số. Thiết kế: docs/PLANNER.md.
  */
-import { LEVELS, type CatalogLevel, type Level } from '../../../content/schema';
+import { LEVELS } from '../../../content/schema/constants';
+import type { CatalogLevel, Level } from '../../../content/schema';
 import type { UnitPart } from '../storage/types';
 import { addDays, addMonths, diffDays, formatVi, fromMs, numVi, toMs } from './dates';
 import {
