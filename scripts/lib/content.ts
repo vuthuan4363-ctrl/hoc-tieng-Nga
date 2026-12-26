@@ -412,6 +412,12 @@ export function collectAudio(c: ContentSet, { dedupe = true } = {}): AudioItem[]
         text: fillGaps(m.text, [m.options.find((o) => o.correct)!.text]),
       })),
     );
+    // Trò «Hội thoại nhập vai»: câu của nhân vật kia và mọi câu trả lời người học có thể chọn.
+    for (const sc of u.roleplay ?? [])
+      add(L, `${file}#${sc.id}`, [
+        ...sc.turns.map((t) => ({ text: t.ru, voice: sc.partner.voice })),
+        ...sc.turns.flatMap((t) => t.choices.map((x) => ({ text: x.ru, voice: sc.voice }))),
+      ]);
     for (const { ex } of unitExercises(u)) {
       add(L, `${file}#${ex.id}`, exerciseAudio(ex));
       // «Chạm chữ Nga để nghe»: lựa chọn, ô chữ, từ trong bài tập.

@@ -941,3 +941,24 @@ Mỗi mục: quyết định — lý do — hệ quả.
       độ khó văn bản) chỉ để đánh dấu, chỗ máy nghi ngờ được đánh dấu rõ. Chưa có người duyệt bản ngữ; tạm thời một
       người Việt sống ở Nga đọc mẫu khi có thể. Ngưỡng dưới 2 lỗi nặng trên 100 câu; nhật ký ở `docs/REVIEW-LOG.md`.
       Các công cụ này không đóng gói vào app, app lúc chạy không gọi máy chủ nào.
+
+66. **Trò chơi «Hội thoại nhập vai»: kịch bản rẽ nhánh nằm trong Unit** (PR 3a-9, 2026-12-26).
+    - **Dữ liệu:** trường `roleplay` của Unit (giống `motion`), nên kịch bản đi qua đúng các bước kiểm tra sẵn có:
+      trọng âm, từ đã học, chuỗi tiếng Anh lọt vào giao diện, audio, cache offline, trạng thái `reviewed`.
+      Mỗi kịch bản có người nói cùng (tên, vai, giọng) và các lượt; mỗi lựa chọn mang nhãn `best` / `ok` / `wrong`,
+      lời giải thích tiếng Việt và lượt tiếp theo (`next`).
+    - **validate:content** kiểm tra: id duy nhất, lượt bắt đầu tồn tại, mỗi lượt hỏi có ≥ 2 lựa chọn và ≥ 1 câu hay
+      nhất, lựa chọn `best`/`ok` phải có `next`, mọi lượt tới được từ lượt đầu, có lượt kết thúc và lượt nào cũng đi
+      tới được kết thúc, giọng người học khác giọng người nói cùng.
+    - **Cách chơi:** chọn sai mà không có nhánh riêng thì chọn lại ở lượt đó (câu sai bị gạch). Câu «tạm được» vẫn đi
+      tiếp, nhưng giải thích chỉ ra cách nói tự nhiên hơn; một số câu tạm được dẫn sang nhánh khác (ví dụ không nhắc giờ
+      yên lặng thì nửa đêm phải sang gõ cửa). Điểm tính theo lần chọn đầu ở mỗi lượt; màn kết quả liệt kê câu hay nhất
+      ở các lượt chọn sai, không có nút thêm vào ôn tập (câu dài, không phải mục từ).
+    - **Độ khó:** dễ hiện bản dịch cả câu nói lẫn lựa chọn; vừa ẩn bản dịch (nút «Xem nghĩa»); khó chỉ cho nghe câu
+      của người nói cùng (nút «Hiện chữ»), lựa chọn chỉ bằng tiếng Nga.
+    - **4 kịch bản đầu**, mỗi kịch bản mở khi học xong phần Từ mới của Unit chứa nó, chỉ dùng từ đã có trong từ điển tới
+      cấp đó (thêm 4 mục từ: жаль, случи́ться, бо́лее, что́-нибудь): ký túc xá (A2-07, tiệc của hàng xóm), nhà ga
+      (A2-17, mua vé tàu), quán cà phê (A2-18, gọi món theo lời khuyên), phòng khám (A2-21, gọi điện đặt lịch). Hai
+      giọng nữ khác nhau cho hai người nói (người học: kseniya; người nói cùng: xenia hoặc baya).
+    - **Ngân hàng xếp lớp A2** (40 câu, 10 mỗi kỹ năng) đã rà lại: mọi từ ở phần từ vựng đều được dạy trong Unit A1–A2
+      (забы́ть học cùng cặp thể với забыва́ть ở A2-10), câu ngữ pháp đều thuộc phạm vi đã dạy ở A2.

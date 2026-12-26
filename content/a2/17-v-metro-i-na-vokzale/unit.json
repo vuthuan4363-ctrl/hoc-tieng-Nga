@@ -2338,6 +2338,139 @@
       "reviewer": null
     }
   ],
+  "roleplay": [
+    {
+      "id": "a2-17.rp-bilet",
+      "titleRu": "Биле́т на по́езд",
+      "titleVi": "Mua vé tàu",
+      "setting": "Bạn là Lan, đang ở quầy bán vé của nhà ga. Bạn muốn mua vé tàu đi Kazan cho ngày mai.",
+      "partner": {
+        "name": "Касси́р",
+        "role": "nhân viên bán vé ở nhà ga",
+        "voice": "baya"
+      },
+      "voice": "kseniya",
+      "start": "t1",
+      "turns": [
+        {
+          "id": "t1",
+          "ru": "Здра́вствуйте! Куда́ вы е́дете?",
+          "vi": "Xin chào! Chị đi đâu ạ?",
+          "choices": [
+            {
+              "ru": "Здра́вствуйте! Мне ну́жен биле́т до Каза́ни на за́втра.",
+              "vi": "Chào chị! Tôi cần một vé đi Kazan cho ngày mai.",
+              "verdict": "best",
+              "explain": "Đủ thông tin trong một câu: «до Каза́ни» (до + cách 2) và «на за́втра» (vé cho ngày nào).",
+              "next": "t2"
+            },
+            {
+              "ru": "Каза́нь.",
+              "vi": "Kazan.",
+              "verdict": "ok",
+              "explain": "Người bán vé hiểu, nhưng câu cụt quá. Nên chào và nói đủ: «Мне ну́жен биле́т до Каза́ни».",
+              "next": "t2"
+            },
+            {
+              "ru": "Мне ну́жен биле́т в Каза́ни.",
+              "vi": "Tôi cần một vé ở Kazan.",
+              "verdict": "wrong",
+              "explain": "«В Каза́ни» (cách 6) trả lời «где?» — ở đâu. Đi tới đâu thì nói «до Каза́ни» hoặc «в Каза́нь»."
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "ru": "На за́втра есть по́езд в во́семь утра́ и в де́вять ве́чера. Како́й вам?",
+          "vi": "Ngày mai có chuyến tám giờ sáng và chuyến chín giờ tối. Chị lấy chuyến nào?",
+          "choices": [
+            {
+              "ru": "В де́вять ве́чера, пожа́луйста. Ско́лько сто́ит биле́т?",
+              "vi": "Chuyến chín giờ tối ạ. Vé bao nhiêu tiền?",
+              "verdict": "best",
+              "explain": "Giờ + «утра́ / ве́чера» (cách 2): «в де́вять ве́чера». Hỏi giá luôn cho nhanh.",
+              "next": "t3"
+            },
+            {
+              "ru": "В во́семь утра́, пожа́луйста.",
+              "vi": "Chuyến tám giờ sáng ạ.",
+              "verdict": "best",
+              "explain": "Đúng cách nói giờ: «в во́семь утра́».",
+              "next": "m1"
+            },
+            {
+              "ru": "В де́вять ве́чером.",
+              "vi": "Vào chín giờ buổi tối.",
+              "verdict": "wrong",
+              "explain": "Sau số giờ dùng cách 2: «в де́вять ве́чера». «Ве́чером» là trạng từ («vào buổi tối»), không đứng sau số giờ."
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "ru": "Извини́те, на по́езд в во́семь утра́ биле́тов уже́ нет. Есть то́лько на ве́чер.",
+          "vi": "Xin lỗi, chuyến sáng hết vé rồi. Chỉ còn vé chuyến tối thôi.",
+          "choices": [
+            {
+              "ru": "Хорошо́, тогда́ на ве́чер. Ско́лько сто́ит биле́т?",
+              "vi": "Vâng, vậy tôi lấy chuyến tối. Vé bao nhiêu tiền?",
+              "verdict": "best",
+              "explain": "«Тогда́» — «vậy thì»: nhận phương án khác một cách tự nhiên.",
+              "next": "t3"
+            },
+            {
+              "ru": "Ну, хорошо́…",
+              "vi": "Ừm, thôi được…",
+              "verdict": "ok",
+              "explain": "Nghe như miễn cưỡng, và bạn chưa nói rõ có mua vé tối không. Nên nói «Хорошо́, тогда́ на ве́чер».",
+              "next": "t3"
+            },
+            {
+              "ru": "Хорошо́, тогда́ на вчера́.",
+              "vi": "Vâng, vậy cho hôm qua.",
+              "verdict": "wrong",
+              "explain": "Không thể mua vé cho «вчера́» (hôm qua). Bạn muốn chuyến tối: «на ве́чер»."
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "ru": "Две ты́сячи пятьсо́т рубле́й. Ваш па́спорт, пожа́луйста.",
+          "vi": "Hai nghìn năm trăm rúp. Cho tôi xem hộ chiếu.",
+          "choices": [
+            {
+              "ru": "Вот, пожа́луйста. А на како́й платфо́рме бу́дет по́езд?",
+              "vi": "Đây ạ. Tàu sẽ ở sân ga nào ạ?",
+              "verdict": "best",
+              "explain": "Đưa giấy tờ kèm «Вот, пожа́луйста», rồi hỏi thêm điều bạn cần biết.",
+              "next": "t4"
+            },
+            {
+              "ru": "Вот.",
+              "vi": "Đây.",
+              "verdict": "ok",
+              "explain": "Được, nhưng thêm «пожа́луйста» thì lịch sự hơn: «Вот, пожа́луйста».",
+              "next": "t4"
+            },
+            {
+              "ru": "Вот, пожа́луйста. А когда́ по́езд пришёл в Каза́нь?",
+              "vi": "Đây ạ. Tàu đã đến Kazan lúc nào?",
+              "verdict": "wrong",
+              "explain": "Tàu chưa chạy nên phải dùng tương lai: «Когда́ по́езд придёт в Каза́нь?». «Пришёл» là quá khứ."
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "ru": "Слу́шайте объявле́ние на вокза́ле. Счастли́вого пути́!",
+          "vi": "Chị nghe thông báo ở nhà ga nhé. Chúc thượng lộ bình an!",
+          "choices": []
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
   "reviewed": false,
   "reviewer": null
 }

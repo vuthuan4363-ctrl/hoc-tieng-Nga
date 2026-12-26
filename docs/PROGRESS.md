@@ -1,16 +1,26 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #41 đã gộp (A2 đủ 24 Unit và thư viện đọc A2, thi thử Ба́зовый, mã mời ký số); kế hoạch B1 đã duyệt (2026-12-26)
+## Trạng thái: PR #2 đến #42 đã gộp (A2 đủ 24 Unit và thư viện đọc A2, thi thử Ба́зовый, mã mời ký số); kế hoạch B1 đã duyệt (2026-12-26)
 
 ## PR đang làm
 
-### PR «Kế hoạch B1» (nhánh `ke-hoach-b1`, chỉ tài liệu)
+### PR 3a-9 «Hội thoại nhập vai» (nhánh `hoi-thoai-nhap-vai`)
+
+- [x] Schema `roleplay` trong Unit, validate cấu trúc rẽ nhánh, audio hai giọng nữ, minh hoạ `game-roleplay`
+      (DECISIONS mục 66).
+- [x] Trò chơi thứ sáu ở trang Trò chơi: ba mức khó, chọn sai thì chọn lại, có giải thích cho mọi lựa chọn.
+- [x] 4 kịch bản: ký túc xá (A2-07), nhà ga (A2-17), quán cà phê (A2-18), phòng khám (A2-21); 4 mục từ mới.
+- [x] Rà ngân hàng xếp lớp A2 với nội dung Unit; verify:stress và Whisper không báo lỗi mới.
+- [x] Unit test `tests/unit/roleplay.test.ts`, e2e trò chơi (375/1280, axe), ảnh `docs/screenshots/hoi-thoai-nhap-vai/`.
+- [x] Mang theo 2 commit ghi quyết định duyệt kế hoạch B1 (PLAN-B1 mục 10, DECISIONS mục 65) chưa vào #42.
+- Tiếp theo (sau khi PR này gộp): 3b-0 (công cụ soát: LanguageTool, kho câu, dịch ngược opus-mt, `REVIEW-LOG.md`).
+
+### PR «Kế hoạch B1» (PR #42, đã gộp)
 
 - [x] `docs/PLAN-B1.md`: 30 Unit theo chủ điểm ТРКИ-1, phạm vi ngữ pháp, ~800 từ mới (tổng ~2 300), thư viện đọc B1
       (8 tự soạn, 4 hết bản quyền), thi thử ТРКИ-1 (số câu, thời gian là ước tính), 11 PR dự kiến.
 - [x] Mục 8: hai lớp soát chất lượng (kiểm chéo tự động lúc build; người bản ngữ duyệt mẫu có ngưỡng).
 - [x] Chủ dự án duyệt theo đề xuất (2026-12-26): PLAN-B1 mục 10, DECISIONS mục 65.
-- Tiếp theo (sau khi PR này gộp): 3a-9 («Hội thoại nhập vai»), 3b-0 (công cụ soát), rồi nội dung B1.
 
 ### PR 3a-7 «Thư viện đọc A2» (PR #41, đã gộp)
 

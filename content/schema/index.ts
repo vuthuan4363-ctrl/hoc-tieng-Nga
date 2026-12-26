@@ -517,6 +517,55 @@ export const motionRoundSchema = z
   })
   .strict();
 export type MotionRound = z.infer<typeof motionRoundSchema>;
+
+/**
+ * Trò «Hội thoại nhập vai» (CLAUDE.md mục 7): hội thoại rẽ nhánh trong một tình huống đời sống.
+ * Người học đóng một vai, nghe câu của nhân vật kia rồi chọn câu trả lời; mỗi lựa chọn có lời giải thích.
+ * - `best`: câu hay nhất ở tình huống này; `ok`: dùng được nhưng kém tự nhiên hoặc kém lịch sự hơn;
+ *   `wrong`: sai ngữ pháp, sai nghĩa hoặc không hợp tình huống.
+ * - `next` trỏ tới lượt tiếp theo. Lựa chọn `wrong` không có `next` thì người học chọn lại ở lượt đó.
+ * - Lượt không có lựa chọn là lượt kết thúc.
+ */
+export const ROLEPLAY_VERDICTS = ['best', 'ok', 'wrong'] as const;
+export const roleplayChoiceSchema = z
+  .object({
+    ru,
+    vi,
+    verdict: z.enum(ROLEPLAY_VERDICTS),
+    /** Vì sao hay, vì sao kém, vì sao sai — hiện sau khi chọn. */
+    explain: vi,
+    next: id.optional(),
+  })
+  .strict();
+export const roleplayTurnSchema = z
+  .object({
+    id,
+    /** Câu của nhân vật kia. */
+    ru,
+    vi,
+    choices: z.array(roleplayChoiceSchema).max(4).default([]),
+  })
+  .strict();
+export const roleplaySceneSchema = z
+  .object({
+    id,
+    titleRu: ru,
+    titleVi: vi,
+    /** Bối cảnh và vai của người học, một hai câu tiếng Việt. */
+    setting: vi,
+    partner: z
+      .object({ name: ru, /** Vai của nhân vật kia, tiếng Việt. */ role: vi, voice: voiceSchema })
+      .strict(),
+    /** Giọng đọc câu trả lời của người học (khác giọng nhân vật kia). */
+    voice: voiceSchema,
+    start: id,
+    turns: z.array(roleplayTurnSchema).min(3),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type RoleplayChoice = z.infer<typeof roleplayChoiceSchema>;
+export type RoleplayTurn = z.infer<typeof roleplayTurnSchema>;
+export type RoleplayScene = z.infer<typeof roleplaySceneSchema>;
 export type MotionRoute = (typeof MOTION_ROUTES)[number];
 export type MotionMode = (typeof MOTION_MODES)[number];
 
@@ -614,6 +663,8 @@ export const unitSchema = z
     }),
     /** Tình huống cho trò «Động từ chuyển động» (chỉ các Unit về động từ chuyển động). */
     motion: z.array(motionRoundSchema).optional(),
+    /** Kịch bản cho trò «Hội thoại nhập vai» (Unit có tình huống giao tiếp phù hợp). */
+    roleplay: z.array(roleplaySceneSchema).optional(),
     ...reviewSchema.shape,
   })
   .strict();
