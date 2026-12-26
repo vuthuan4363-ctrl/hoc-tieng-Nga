@@ -62,6 +62,8 @@ export function Button({
 
 interface LinkButtonProps extends JSX.HTMLAttributes<HTMLAnchorElement> {
   href: string;
+  target?: string;
+  rel?: string;
   variant?: BtnVariant;
   small?: boolean;
   big?: boolean;

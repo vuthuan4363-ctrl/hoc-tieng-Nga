@@ -32,6 +32,8 @@ import { PART_LABELS } from './parts';
 import { OfflineUnit } from './OfflineUnit';
 import { Recorder } from './Recorder';
 import { noBreakHyphens } from '../../lib/nobr';
+import { partClosed, partDone, partOpened } from '../../lib/analytics';
+import { Feedback } from '../feedback/Feedback';
 
 interface PartProps {
   unit: Unit;
@@ -440,6 +442,9 @@ function Summary({ unit, progress, locked }: PartProps) {
         }}
       />
       {celebrate && <Celebration unit={unit} onClose={() => setCelebrate(false)} />}
+      <Card>
+        <Feedback unitId={unit.id} where={`Unit ${unit.id}, phần Tổng kết`} collapsed />
+      </Card>
     </div>
   );
 }
@@ -540,6 +545,13 @@ export default function UnitPage({ route }: PageProps) {
   useEffect(() => {
     if (titleVi) document.title = `${PART_LABELS[part]} · ${titleVi} · Học tiếng Nga`;
   }, [titleVi, part]);
+  // Bộ đếm ẩn danh: bắt đầu / bỏ dở từng phần (rời phần chưa xong = bỏ dở).
+  const openId =
+    fresh && st.status === 'ok' && st.data.status !== 'locked' ? st.data.unit.id : null;
+  useEffect(() => {
+    if (openId) partOpened(openId, part);
+  }, [openId, part]);
+  useEffect(() => () => partClosed(), []);
   // Thanh 11 phần trên điện thoại là một hàng vuốt ngang: đưa phần đang học vào giữa tầm nhìn.
   const tocRef = useRef<HTMLOListElement>(null);
   useEffect(() => {
@@ -560,6 +572,7 @@ export default function UnitPage({ route }: PageProps) {
 
   const done = async () => {
     await markPartDone(unit, part);
+    partDone(unit.id, part);
     const nx = UNIT_PARTS[idx + 1];
     if (nx) navigate(`/unit/${unit.id}/${nx}`);
   };

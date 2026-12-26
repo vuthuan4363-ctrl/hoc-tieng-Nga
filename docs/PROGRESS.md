@@ -1,10 +1,38 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #33 đã gộp (A2 đủ 24 Unit, UX 2.0 xong); đang làm thi thử Ба́зовый (PLAN-A2 3a-8)
+## Trạng thái: PR #2 đến #34 đã gộp (A2 đủ 24 Unit, UX 2.0, thi thử Ба́зовый xong); đang làm «Quản lý truy cập và thống kê»
 
 ## PR đang làm
 
-### PR 3a-8: thi thử Ба́зовый và chế độ «thi như thật» (nhánh `claude/a2-exam-1798330000`)
+### PR «Quản lý truy cập và thống kê» (nhánh `claude/access-stats-1798267222`)
+
+Chủ dự án yêu cầu ngày 2026-12-26, ưu tiên trước mọi việc khác. Ba phần, mỗi phần một commit. Hướng dẫn cho người
+không biết code: `docs/ADMIN.md`.
+
+- [x] **Phần 1, mã mời** (DECISIONS mục 59): rào nhẹ trước mọi trang, kể cả `#/admin/*`.
+  - Repo chỉ lưu bản băm PBKDF2-SHA-256 có muối, kèm ngày hết hạn và ngày thu hồi.
+  - Lệnh `invite:new` / `invite:list` / `invite:revoke`; ghi chú chỉ lưu ở `.invites.local.json` (đã .gitignore).
+  - Có link mời tự điền; giới hạn số lần thử sai; mã thu hồi hoặc hết hạn → phải nhập mã mới, tiến độ giữ nguyên.
+  - Thêm `noindex` và `robots.txt` chặn công cụ tìm kiếm.
+  - Một mã của chủ dự án đã tạo (chỉ gửi trong chat).
+  - Mã mới và mã thu hồi chỉ có hiệu lực sau khi gộp và triển khai lại.
+- [x] **Phần 2, bộ đếm ẩn danh** (DECISIONS mục 60): Umami Cloud vùng EU, gửi thẳng API, không tải script ngoài.
+  - Hỏi đồng ý sau mã mời; đổi được trong Cài đặt.
+  - Tắt hẳn khi múi giờ hoặc ngôn ngữ thuộc Nga, khi bật DNT/GPC, và ở bản Yandex.
+  - Gộp sự kiện, tối đa 6 lần gửi mỗi phiên; offline thì bỏ.
+  - Trang `#/privacy` liệt kê đủ dữ liệu được đếm; `#/admin/stats` hướng dẫn đọc số liệu.
+  - Chưa bật: chờ chủ dự án tạo tài khoản và điền `websiteId`, `host` vào `public/config/site.json`.
+- [x] **Phần 3, góp ý** (DECISIONS mục 61): form ở trang Thêm và cuối mỗi Unit. Tạo link `mailto:` (khi có email) hoặc
+      trang tạo Issue GitHub điền sẵn, kèm mã Unit và phiên bản app.
+- Kiểm thử:
+  - `invite.spec.ts`, `invite-offline.spec.ts`, `analytics.spec.ts`, `feedback.spec.ts`;
+  - fixture chặn request ngoài chỉ cho đúng một máy chủ đếm giả, và chỉ trong test bộ đếm.
+- Lighthouse đo thêm màn hình mã mời, bỏ mục SEO `is-crawlable` (chặn lập chỉ mục là có chủ ý).
+- Bước tiếp theo (sau khi gộp):
+  - chủ dự án tạo tài khoản Umami và điền email góp ý (nếu muốn);
+  - rồi 3a-7 (thư viện đọc A2, cần cho phép ru.wikisource.org).
+
+### PR 3a-8: thi thử Ба́зовый và chế độ «thi như thật» (PR #34, đã gộp)
 
 - [x] Đề `content/exam/a2.json` (`#/exam/a2`), tự soạn, `reviewed: false`, chỉ dùng từ có trong từ điển tới A2:
   - từ vựng–ngữ pháp 69 câu (61 trắc nghiệm + 8 chia dạng), mỗi câu gắn một điểm ngữ pháp của A2-01…A2-24;

@@ -7,6 +7,7 @@
 import { loadCatalog } from './data';
 import { audioKey } from './hash';
 import { stripStress } from './russian';
+import { coarseDevice, track } from './analytics';
 
 export type AudioBucket = string; // 'a0'…'c2' | 'common'
 
@@ -78,6 +79,7 @@ export function requestId(req: PlayRequest): string {
 }
 
 let cancelCurrent: (() => void) | null = null;
+let audioErrors = 0;
 let generation = 0;
 
 export function stopAudio(): void {
@@ -139,6 +141,12 @@ export async function play(req: PlayRequest): Promise<boolean> {
   if (!fileOk) {
     current = null;
     ok = await speakFallback(req);
+    // Bộ đếm ẩn danh (nếu đã đồng ý): loại lỗi, loại máy, trình duyệt; không gửi câu đang đọc.
+    if (gen === generation && audioErrors++ < 3)
+      track('Lỗi audio', {
+        loai: ok ? 'không phát được file, đã đọc bằng giọng máy' : 'không phát được',
+        ...coarseDevice(),
+      });
   }
   if (gen === generation) {
     cancelCurrent = null;

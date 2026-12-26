@@ -38,6 +38,7 @@ import type { LearnerProfile, PlacementResult, PlacementSkill } from '../../lib/
 import { useAsync } from '../../lib/useAsync';
 import { LV, SKILL_VI } from './labels';
 import s from './Plan.module.css';
+import { track } from '../../lib/analytics';
 
 /** Thứ tự đáp án cố định theo id câu (đáp án đúng trong dữ liệu luôn đứng đầu). */
 export function shuffledOptions(q: PlacementItem): PlacementItem['options'] {
@@ -116,6 +117,7 @@ function Test({
       updatedAt: t,
     };
     await savePlanner({ ...data.state, profile }, { kind: 'placement-taken', result: r });
+    track('Xong test xếp lớp', { cap: r.overall.level, so_cau: sess.answers.length });
   };
 
   const start = () => {

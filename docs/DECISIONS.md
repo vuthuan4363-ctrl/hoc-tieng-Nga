@@ -631,3 +631,142 @@ Mỗi mục: quyết định — lý do — hệ quả.
       - Câu sai nhóm theo điểm ngữ pháp, nhóm nhiều câu lên trước. Đề A1 chưa gắn điểm ngữ pháp nên nhóm theo phần.
       - Kết quả lưu vào meta `examHistory:<cấp>` (20 lần gần nhất, nằm trong file sao lưu, không đổi phiên bản sao
         lưu) và cập nhật điểm cao nhất từng phần (`exam:<cấp>`).
+
+59. **Mã mời: rào nhẹ trước mọi trang** (PR «Quản lý truy cập và thống kê», phần 1, 2026-12-26; chủ dự án yêu cầu).
+    - **Cách chạy:**
+      - Lần đầu mở web chỉ hiện màn hình «Nhập mã mời» (`src/app/Root.tsx`, `src/features/access/`), ở mọi đường
+        dẫn, kể cả `#/admin/*`.
+      - Trước khi nhập đúng mã, app học (bài học, audio, service worker) chưa được gắn vào trang. Chỉ có JS khung, font
+        và hai file cấu hình nhỏ được tải.
+      - Mã đúng được ghi vào localStorage (`htn-access`: mã nhận dạng công khai, ngày hết hạn). Lần sau vào thẳng,
+        kể cả offline. Nằm ngoài IndexedDB nên file sao lưu và chuyển máy bằng QR không mang theo: máy mới phải nhập
+        mã, tiến độ học không bị ảnh hưởng.
+      - Mỗi lần mở web, nếu có mạng, app tải lại `config/invites.json` (không qua bộ nhớ đệm, không nằm trong
+        precache). Mã đã thu hồi hoặc không còn trong danh sách → về màn hình mã mời, kèm lời báo «tiến độ vẫn còn
+        nguyên». Hết hạn được kiểm tra cả khi offline (ngày hết hạn lưu kèm).
+      - Link mời `#/invite/<mã>` điền sẵn mã rồi xoá mã khỏi thanh địa chỉ và lịch sử trình duyệt.
+      - Sai 5 lần liên tiếp thì phải chờ 30 giây; mỗi lần sai thêm, thời gian chờ gấp đôi, tối đa 15 phút. Lưu ở
+        localStorage nên tải lại trang vẫn phải chờ.
+      - Gõ bằng bàn phím Nga vẫn nhận: chữ Kirin trông giống Latin (А, В, Е, К, М, Н, Р, С, Т, Х…) được đổi về Latin.
+    - **Lưu mã:**
+      - Repo chỉ có bản băm PBKDF2-HMAC-SHA-256 (muối 16 byte, 100 000 vòng) của mã trong `public/config/invites.json`,
+        cùng ngày tạo, ngày hết hạn, ngày thu hồi.
+      - Dùng một muối chung cho cả file (thay vì muối riêng từng mã), để trình duyệt chỉ băm một lần cho mỗi lần thử.
+        Nhiều vòng lặp làm việc dò mã từ bản băm công khai tốn thời gian hơn SHA-256 một vòng.
+      - Mã: `NGA-XXXX-XXXX`, 8 ký tự từ 31 chữ và số dễ đọc (bỏ 0, O, 1, I, L), khoảng 8,5 × 10¹¹ khả năng.
+      - Mã dạng chữ và ghi chú chỉ nằm trong `.invites.local.json` (đã .gitignore) trên máy chạy lệnh. Phiên làm việc
+        trên đám mây mất file này khi kết thúc; vẫn thu hồi được bằng mã đầy đủ hoặc mã nhận dạng.
+    - **Lệnh:** `npm run invite:new -- --note "…" [--expires NĂM-THÁNG-NGÀY] [--count N]`, `invite:list`,
+      `invite:revoke -- <mã | 4 ký tự cuối | mã nhận dạng>` (`scripts/invite.ts`; hướng dẫn: `docs/ADMIN.md`).
+    - **Giới hạn (nói rõ với chủ dự án):**
+      - Đây là rào nhẹ. Web là trang tĩnh và repo đang công khai, nên người rành kỹ thuật vẫn vượt qua được: sửa
+        localStorage, đọc mã nguồn, hoặc tải thẳng file dữ liệu và audio theo đường dẫn. Rào này chỉ chặn người vô
+        tình có link.
+      - Mã mới và mã thu hồi chỉ có hiệu lực sau khi commit `invites.json` và web được triển khai lại.
+      - Lần đầu nhập mã cần có mạng.
+    - **Không cho công cụ tìm kiếm lập chỉ mục:** `<meta name="robots" content="noindex, nofollow">` và `robots.txt`
+      `Disallow: /`. Lighthouse bỏ mục SEO `is-crawlable` (chặn lập chỉ mục là có chủ ý). Lighthouse đo thêm màn hình mã
+      mời, rồi ghi trạng thái «đã nhập mã» vào trình duyệt đo để đo các trang của app.
+    - **Kiểm thử:**
+      - e2e dùng danh sách mã thử (bản băm sinh lúc chạy test, `tests/e2e/access.ts`), thay cho file thật bằng
+        `context.route`. Mặc định trình duyệt test đã nhập mã.
+      - `invite.spec.ts` kiểm tra:
+        - chưa có mã thì không vào được trang nào, không tải dữ liệu hay audio, không cài service worker;
+        - mã đúng, mã sai, mã hết hạn, mã thu hồi;
+        - link mời; giới hạn số lần thử; dòng liên hệ.
+      - `invite-offline.spec.ts`: offline sau khi nhập mã.
+
+60. **Bộ đếm ẩn danh, chỉ khi người học đồng ý** (PR «Quản lý truy cập và thống kê», phần 2, 2026-12-26; chủ dự án
+    yêu cầu, thay đổi có chủ ý so với mục 2.2 của CLAUDE.md «không gọi tên miền ngoài»: đây là ngoại lệ **duy nhất**).
+    - **So sánh dịch vụ** (yêu cầu: không cookie, không lưu IP, không định danh, có gói miễn phí, máy chủ ở EU). Các
+      trang umami.is và docs.umami.is không truy cập được từ môi trường làm việc (DNS bị chặn). Vì vậy thông tin về Umami
+      lấy từ **mã nguồn** (github.com/umami-software/umami, nhánh master), còn gói giá lấy từ kết quả tìm kiếm.
+      **Chủ dự án cần xem lại giá và giới hạn trên trang chính thức khi tạo tài khoản.**
+
+      | Dịch vụ                  | Cookie / định danh                                                                                                                                         | Gói miễn phí                                                                                                   | Máy chủ                                 | Sự kiện có thuộc tính                   | Cách gửi                                                            |
+      | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------- | ------------------------------------------------------------------- |
+      | **Umami Cloud** (chọn)   | Không cookie. Mã phiên = băm(website, IP, trình duyệt, muối đổi hằng tháng). IP chỉ dùng để băm và suy ra quốc gia, không lưu thành trường (theo mã nguồn) | Có (gói Hobby; theo tìm kiếm khoảng 100 000 sự kiện/tháng, giữ 6 tháng; nguồn khác ghi số khác → cần kiểm tra) | Chọn vùng **EU** hoặc Mỹ khi đăng ký    | Có (`name` + `data`)                    | API JSON `POST /api/send`, `/api/batch`; không cần tải script ngoài |
+      | GoatCounter              | Không cookie; băm IP+trình duyệt+muối, giữ trong bộ nhớ 8 giờ                                                                                              | Miễn phí cho dùng phi thương mại                                                                               | Không tìm được thông tin vị trí máy chủ | Sự kiện chỉ là tên, không có thuộc tính | Script hoặc pixel                                                   |
+      | Plausible                | Không cookie                                                                                                                                               | Không (chỉ dùng thử)                                                                                           | EU                                      | Có                                      | Script                                                              |
+      | Cloudflare Web Analytics | Không cookie                                                                                                                                               | Có                                                                                                             | Công ty Mỹ, mạng toàn cầu               | Không có sự kiện tuỳ chỉnh              | Script beacon của Cloudflare                                        |
+
+      Chọn **Umami Cloud, vùng EU**: duy nhất đáp ứng đủ «miễn phí + EU + sự kiện có giá trị». App gửi thẳng tới API
+      bằng `fetch`, không tải script nào từ máy chủ ngoài: chỉ có dữ liệu đi, không có mã ngoài chạy trong app.
+
+    - **Cấu hình:**
+      - `public/config/site.json` → `analytics.websiteId` và `analytics.host` (bắt buộc `https://`).
+      - Để trống (như hiện tại) thì không hỏi, không gửi gì.
+      - `disabledHosts`: tên miền luôn tắt bộ đếm (mặc định `yandexcloud.net`, bản đặt tại Nga).
+      - File đọc lúc chạy, không cần build lại; chỉ cần commit và triển khai.
+    - **Khi nào được đếm:**
+      - Hỏi «Đồng ý / Không» **một lần** ngay sau màn hình mã mời. Đổi lại được trong Cài đặt.
+      - Không bao giờ hỏi và không gửi khi:
+        - múi giờ thuộc Nga (27 múi giờ IANA có mã RU trong `zone1970.tab`, gồm `Europe/Simferopol`);
+        - ngôn ngữ trình duyệt là `ru` hoặc `ru-RU`;
+        - trình duyệt bật Do Not Track hoặc Global Privacy Control;
+        - chạy ở tên miền trong `disabledHosts`.
+      - Lựa chọn lưu ở localStorage (`htn-analytics`), không nằm trong file sao lưu.
+    - **Dữ liệu gửi:**
+      - **Lượt xem:**
+        - đường dẫn đã lọc: chỉ giữ phần định danh nội dung như `/unit/a1-03/vocab`; bỏ query (ô tìm từ điển…);
+          `#/invite/…` và đường dẫn lạ thành `/khac`;
+        - tên miền giới thiệu (không gửi đường dẫn);
+        - cỡ màn hình, ngôn ngữ trình duyệt;
+        - chế độ trình duyệt hay đã cài như app (sự kiện «Mở web»);
+        - quốc gia, thiết bị, hệ điều hành, trình duyệt: máy chủ Umami tự suy ra.
+      - **Sự kiện:** tên tiếng Việt + giá trị chung (danh sách đầy đủ ở `#/admin/stats` và trang Quyền riêng tư):
+        - nhập mã mời (không kèm mã);
+        - test xếp lớp (cấp);
+        - mục tiêu (cấp đầu → đích, số tháng);
+        - bắt đầu / xong / bỏ dở phần Unit. Bỏ dở = rời phần đó hoặc ẩn trang khi chưa bấm xong;
+        - câu làm sai (mã câu);
+        - trò chơi;
+        - bật chấm phát âm, đổi bàn phím Nga, nghe liên tục;
+        - lỗi audio, lỗi trang (tên loại lỗi, loại máy, trình duyệt; không gửi thông báo lỗi, vì có thể chứa nội dung).
+      - **Không gửi:** nội dung người học gõ, ghi âm, tiến độ theo từng người, mã mời, mã định danh nào do app tạo.
+        `credentials: 'omit'`, `referrerPolicy: 'no-referrer'`.
+    - **Cách gửi:**
+      - Gộp trong bộ nhớ (tối đa 200 sự kiện), gửi lần đầu sau 5 giây, rồi 2 phút một lần, và khi ẩn trang.
+      - Tối đa 6 lần gửi mỗi phiên, vượt thì bỏ.
+      - Offline thì bỏ cả lô, không lưu để gửi sau.
+      - Dùng `/api/batch`; máy chủ trả 404/405 thì gửi từng sự kiện tới `/api/send`.
+    - **Giới hạn:**
+      - Máy chủ Umami vẫn thấy IP như mọi request HTTP (dùng để băm và suy ra quốc gia). Mã phiên băm đổi mỗi tháng,
+        nên trong một tháng các lượt của cùng một máy/trình duyệt gom được thành một «phiên» trên bảng điều khiển.
+        Đó là định danh ngắn hạn do máy chủ tạo, app không gửi mã nào.
+      - Số liệu chỉ gồm người đã đồng ý.
+      - Người ở Nga dùng bản GitHub Pages với múi giờ hoặc ngôn ngữ khác vẫn có thể được hỏi.
+    - **Kiểm thử:**
+      - `tests/unit/analytics.test.ts`: điều kiện bật/tắt, lọc đường dẫn, giá trị sự kiện.
+      - `tests/e2e/analytics.spec.ts`:
+        - fixture chặn request chỉ cho **đúng một** máy chủ giả và chỉ hai đường dẫn API;
+        - trước khi đồng ý không gửi gì;
+        - từ chối thì không gửi;
+        - offline thì bỏ;
+        - múi giờ Moskva, ngôn ngữ ru-RU và cấu hình trống thì không hỏi, không gửi;
+        - không kèm mã mời hay chữ người học gõ.
+      - Mọi test khác chạy với cấu hình thật (trống) và vẫn yêu cầu không có request ra ngoài.
+
+61. **Góp ý bằng link, không máy chủ** (PR «Quản lý truy cập và thống kê», phần 3, 2026-12-26; chủ dự án yêu cầu).
+    - **Nơi đặt:**
+      - Form ngắn ở trang Thêm.
+      - Cuối mỗi Unit, phần Tổng kết, sau nút «Góp ý về bài này».
+    - **Nội dung form:**
+      - Loại: lỗi nội dung / lỗi phát âm / đề xuất / khác.
+      - Nội dung: tối đa 1 500 ký tự, để link không quá dài.
+      - Tự kèm mã Unit, nơi góp ý và phiên bản app. Không kèm dữ liệu cá nhân, tiến độ hay mã mời.
+    - **Cách gửi:**
+      - Có `feedbackEmail` trong `public/config/site.json` → nút «Gửi qua email» mở link `mailto:` điền sẵn tiêu đề
+        và nội dung.
+      - Có `githubRepo` → nút «Gửi qua GitHub» mở `https://github.com/<repo>/issues/new?title=…&body=…` ở tab mới.
+      - App không tự gửi gì, không gọi máy chủ nào: người học xem lại rồi tự bấm gửi trong ứng dụng email hoặc trên
+        GitHub.
+      - Email để trống, chủ dự án tự điền. `githubRepo` mặc định là repo của dự án.
+    - **Giới hạn:**
+      - Gửi qua email thì người nhận thấy địa chỉ email của người gửi.
+      - Issue GitHub là công khai và cần tài khoản GitHub. Form ghi rõ cả hai điều này.
+      - Máy không có ứng dụng email thì link `mailto:` không mở được gì.
+    - **Kiểm thử:**
+      - `tests/unit/feedback.test.ts`: mã hoá link.
+      - `tests/e2e/feedback.spec.ts`: href điền sẵn, chặn gửi khi chưa viết, form cuối Unit kèm mã Unit. Fixture chặn
+        request ngoài xác nhận không có request nào.

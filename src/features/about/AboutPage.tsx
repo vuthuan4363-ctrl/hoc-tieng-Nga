@@ -62,14 +62,22 @@ export default function AboutPage() {
       <Card>
         <h2>Quyền riêng tư</h2>
         <ul>
-          <li>Không tài khoản, không cookie theo dõi, không thống kê truy cập.</li>
+          <li>
+            Không tài khoản, không cookie theo dõi, không thu thập dữ liệu cá nhân. Vào web cần mã
+            mời (rào nhẹ, chỉ để giới hạn người dùng thử).
+          </li>
+          <li>
+            Đếm ẩn danh chỉ khi bạn đồng ý (đổi trong Cài đặt), gửi tới đúng một máy chủ đếm; không
+            gửi nội dung bạn gõ, ghi âm hay tiến độ của riêng bạn.{' '}
+            <a href={href('/privacy')}>Xem đầy đủ những gì được đếm</a>.
+          </li>
           <li>
             Tiến độ chỉ lưu trong trình duyệt của bạn (IndexedDB). Bạn có thể xuất, nhập hoặc xoá
             bất cứ lúc nào trong Cài đặt.
           </li>
           <li>
-            Ứng dụng không gọi bất kỳ tên miền bên ngoài nào: font, âm thanh, dữ liệu đều đóng gói
-            sẵn.
+            Ngoài bộ đếm (khi bạn đồng ý), ứng dụng không gọi tên miền bên ngoài nào: font, âm
+            thanh, dữ liệu đều đóng gói sẵn.
           </li>
           <li>
             Có thể <a href={href('/install')}>cài app lên màn hình chính</a> ngay từ trình duyệt,

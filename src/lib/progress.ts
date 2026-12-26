@@ -10,6 +10,7 @@ import { skillOfExercise } from './report';
 import { exerciseCardId, grammarCardId, newCard, reviewCard, wordCardId, type Grade } from './srs';
 import { getStore, notifyProgress } from './store';
 import type { DayActivity, StoredCard, UnitPart, UnitProgress } from './storage/types';
+import { track } from './analytics';
 
 export interface ExerciseOutcome {
   exercise: Exercise;
@@ -118,6 +119,8 @@ export async function recordExercise(
     ...(skill ? { skills: { [skill]: [Math.max(0, Math.min(1, o.score)), 1] } } : {}),
   });
   await saveMistake(o, ctx, now);
+  // Bộ đếm ẩn danh: chỉ mã câu (không gửi câu người học đã gõ).
+  if (o.verdict === 'wrong') track('Câu làm sai', { cau: ex.id });
   notifyProgress();
 }
 

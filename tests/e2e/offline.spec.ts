@@ -1,7 +1,17 @@
 import { test as base, expect } from '@playwright/test';
+import { setupAccess } from './access';
 
 /** Học offline sau lần tải đầu: cần service worker thật, nên không chặn SW như các test khác. */
-const test = base.extend({});
+const test = base.extend<{ access: undefined }>({
+  // Đã nhập mã mời (danh sách mã thử), như các test khác.
+  access: [
+    async ({ context }, use) => {
+      await setupAccess(context);
+      await use(undefined);
+    },
+    { auto: true },
+  ],
+});
 test.use({ serviceWorkers: 'allow' });
 
 test('chạy offline sau lần tải đầu (vỏ app + Unit đã mở)', async ({ page, context, baseURL }) => {

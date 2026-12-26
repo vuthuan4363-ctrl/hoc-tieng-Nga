@@ -18,6 +18,8 @@ const Progress = lazyPage<PageProps>(() => import('../features/progress/Progress
 const Achievements = lazyPage<PageProps>(() => import('../features/achievements/AchievementsPage'));
 const Demo = lazyPage<PageProps>(() => import('../features/demo/DemoPage'));
 const About = lazyPage<PageProps>(() => import('../features/about/AboutPage'));
+const Privacy = lazyPage<PageProps>(() => import('../features/about/PrivacyPage'));
+const AdminStats = lazyPage<PageProps>(() => import('../features/admin/StatsAdminPage'));
 const More = lazyPage<PageProps>(() => import('../features/about/MorePage'));
 const AdminReview = lazyPage<PageProps>(() => import('../features/admin/ReviewAdminPage'));
 const AdminAudio = lazyPage<PageProps>(() => import('../features/admin/AudioAdminPage'));
@@ -61,6 +63,7 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
   about: (p) => <About {...p} />,
   install: (p) => <Install {...p} />,
   more: (p) => <More {...p} />,
+  privacy: (p) => <Privacy {...p} />,
   admin: (p) =>
     p.route.segments[1] === 'review' ? (
       <AdminReview {...p} />
@@ -68,6 +71,8 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
       <AdminAudio {...p} />
     ) : p.route.segments[1] === 'art' ? (
       <AdminArt {...p} />
+    ) : p.route.segments[1] === 'stats' ? (
+      <AdminStats {...p} />
     ) : (
       <NotFound {...p} />
     ),
@@ -105,5 +110,6 @@ export const ROUTE_TITLES: Record<string, string> = {
   about: 'Giới thiệu & bản quyền',
   install: 'Cài app',
   more: 'Thêm',
+  privacy: 'Quyền riêng tư',
   admin: 'Duyệt nội dung',
 };
