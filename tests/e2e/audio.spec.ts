@@ -146,15 +146,15 @@ test('#/admin/audio: hiện kết quả kiểm tự động (Whisper, ngữ đi�
   await expectNoSeriousA11y(page, 'admin-audio-auto');
 });
 
-test('#/admin/review: đơn vị đã kiểm chứng tự động không còn trong «Chờ duyệt»', async ({
+test('#/admin/review: đơn vị đạt kiểm tra lúc build không còn trong «Chờ duyệt»', async ({
   page,
 }) => {
   await gotoApp(page, '/admin/review');
   // Người dùng chạm vào nhãn của lựa chọn (radio nằm trong nhãn).
-  await page.locator('label', { hasText: 'Đã kiểm tự động' }).click();
-  await expect(page.getByLabel('Đã kiểm tự động')).toBeChecked();
+  await page.locator('label', { hasText: 'Đạt kiểm tra lúc build' }).click();
+  await expect(page.getByLabel('Đạt kiểm tra lúc build')).toBeChecked();
   const first = page.locator('main ul li').first();
-  await expect(first.getByText('đã kiểm chứng tự động')).toBeVisible();
+  await expect(first.getByText('đạt kiểm tra lúc build', { exact: true })).toBeVisible();
   const id = (await first
     .locator('span')
     .filter({ hasText: ' · content/' })
@@ -164,6 +164,8 @@ test('#/admin/review: đơn vị đã kiểm chứng tự động không còn tr
   await page.locator('label', { hasText: 'Chờ duyệt' }).click();
   await expect(page.getByLabel('Chờ duyệt')).toBeChecked();
   await expect(page.getByText(`${id} · content/`, { exact: false })).toHaveCount(0);
-  // Đơn vị máy chưa kiểm được ghi rõ lý do.
-  await expect(page.getByRole('list', { name: 'Máy chưa kiểm chứng được' }).first()).toBeVisible();
+  // Đơn vị chưa đạt ghi rõ lý do.
+  await expect(
+    page.getByRole('list', { name: 'Chưa đạt kiểm tra lúc build' }).first(),
+  ).toBeVisible();
 });

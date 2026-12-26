@@ -770,3 +770,38 @@ Mỗi mục: quyết định — lý do — hệ quả.
       - `tests/unit/feedback.test.ts`: mã hoá link.
       - `tests/e2e/feedback.spec.ts`: href điền sẵn, chặn gửi khi chưa viết, form cuối Unit kèm mã Unit. Fixture chặn
         request ngoài xác nhận không có request nào.
+
+62. **Ẩn danh dự án** (2026-12-26; chủ dự án yêu cầu).
+    - **Giao diện:**
+      - Không nhắc tới Claude, Claude Code, Anthropic, AI, «máy soạn», «agent» hay «kiểm chứng tự động bằng máy» ở bất
+        kỳ trang nào, kể cả Giới thiệu, Quyền riêng tư, các trang admin, tooltip, `aria-label`, thẻ meta và manifest.
+      - Tác giả và người quản lý ghi là **27.06**: trang Giới thiệu, `<meta name="author">`, `package.json`.
+    - **Ghi công:**
+      - Trang Giới thiệu giữ đủ ghi công bắt buộc, viết trung tính, mục đổi tên thành «Nguồn và giấy phép»: phông chữ,
+        Silero TTS, OpenCorpora/pymorphy3, OpenRussian, Wiktionary, bản thu Wikimedia Commons / Lingua Libre, thư viện.
+      - Ghi công Wikisource sẽ thêm khi có văn bản lấy từ đó (3a-7).
+    - **Ghi chú về nội dung:**
+      - Thay ghi chú «soạn với sự hỗ trợ…» và khung «Kiểm chứng nội dung» bằng một câu trung tính: «Nội dung đang được
+        hoàn thiện, có thể còn sai sót — mời góp ý.»
+      - Dữ liệu vẫn giữ trường `reviewed` / `reviewer` để theo dõi việc duyệt (mục 10 của CLAUDE.md). Chỉ cách diễn
+        đạt trên giao diện thay đổi.
+      - Trang `#/admin/review` gọi các bước đối chiếu lúc build là «đạt kiểm tra lúc build».
+    - **Kiểm thử:** `tests/e2e/anonymity.spec.ts`.
+      - Tải hẳn từng trang (mọi loại trang, đủ 11 phần một Unit, mọi truyện, admin, màn hình mã mời và hỏi đồng ý),
+        quét chữ hiển thị và các thuộc tính `aria-label`, `title`, `alt`, `placeholder`, thẻ meta.
+      - Quét cả toàn bộ `dist/data`, `index.html` và manifest.
+      - Báo lỗi nếu có Claude, Anthropic, AI, «máy soạn», agent. «AI» chỉ bắt chữ hoa viết riêng, để chữ «ai» tiếng
+        Việt vẫn dùng được.
+      - Test này phát hiện một lỗi có từ trước: mở thẳng `#/games?g=…` khi chưa đủ từ đã học thì trang lỗi. Đã sửa:
+        chỉ hiện danh sách, thẻ khoá ghi cách mở.
+    - **Quy trình git từ nay:**
+      - Không thêm dòng ghi công công cụ (`Co-Authored-By`, `Claude-Session`, «Generated with …») vào commit hay PR.
+      - Tên nhánh không có tiền tố `claude/`.
+      - Tác giả và người commit: `27.06 <27.06@users.noreply.github.com>`, đặt trong `.git/config` của repo, không đặt
+        global. Container trên đám mây là tạm thời, nên mỗi phiên đặt lại (xem CLAUDE.md).
+      - Không viết lại lịch sử cũ: các commit, nhánh và PR trước vẫn giữ nguyên tên và dòng ghi công.
+    - **Giới hạn:**
+      - Repo công khai: lịch sử git, tên nhánh cũ, mô tả các PR trước và tài liệu trong `docs/` vẫn còn nhắc tới công
+        cụ đã dùng.
+      - Bản thân file hướng dẫn cho agent tên là `CLAUDE.md`, vì công cụ đọc đúng tên file này.
+      - Việc ẩn danh chỉ áp dụng cho giao diện web và các commit / PR từ nay.

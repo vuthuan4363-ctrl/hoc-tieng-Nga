@@ -41,7 +41,7 @@ export const vi = {
     minutes: '{n} phút',
     notFound: 'Không tìm thấy trang này.',
     goHome: 'Về trang chủ',
-    reviewedFalse: 'Nội dung đang chờ giáo viên duyệt',
+    reviewedFalse: 'Nội dung đang được hoàn thiện, có thể còn sai sót — mời góp ý.',
   },
   ex: {
     correct: 'Chính xác!',
