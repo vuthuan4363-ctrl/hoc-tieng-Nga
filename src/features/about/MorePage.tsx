@@ -7,6 +7,7 @@ import {
   LibraryBig,
   NotebookPen,
   Settings,
+  ShieldCheck,
   Smartphone,
   Trophy,
 } from 'lucide-preact';
@@ -62,6 +63,12 @@ const ITEMS = [
     label: 'Cài app',
     sub: 'Thêm vào màn hình chính, học offline',
     icon: Smartphone,
+  },
+  {
+    path: '/privacy',
+    label: 'Quyền riêng tư',
+    sub: 'Dữ liệu lưu trên máy, những gì được đếm ẩn danh',
+    icon: ShieldCheck,
   },
   {
     path: '/about',

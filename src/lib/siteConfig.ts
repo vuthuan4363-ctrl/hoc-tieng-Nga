@@ -62,6 +62,16 @@ export function parseSiteConfig(x: unknown): SiteConfig {
 
 let current: Promise<SiteConfig> | null = null;
 
+/** Bản đã lưu lần trước (đồng bộ, không gọi mạng); null nếu chưa có. */
+export function cachedSiteConfig(): SiteConfig | null {
+  try {
+    const raw = localStorage.getItem(CACHE_KEY);
+    return raw ? parseSiteConfig(JSON.parse(raw)) : null;
+  } catch {
+    return null;
+  }
+}
+
 export function loadSiteConfig(): Promise<SiteConfig> {
   current ??= fetch('./config/site.json', { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))

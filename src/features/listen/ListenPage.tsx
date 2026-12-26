@@ -23,6 +23,7 @@ import { useStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
 import x from './Listen.module.css';
+import { track as count } from '../../lib/analytics';
 
 const MODES: [PodcastMode, string][] = [
   ['dialogue', 'Hội thoại'],
@@ -88,6 +89,14 @@ function Player({ units }: { units: Unit[] }) {
   const [showVi, setShowVi] = useState(true);
   const [idx, setIdx] = useState(0);
   const [playing, setPlaying] = useState(false);
+  // Bộ đếm ẩn danh: một lần mỗi lần mở trang, khi bắt đầu nghe liên tục (chế độ nghe).
+  const counted = useRef(false);
+  useEffect(() => {
+    if (playing && !counted.current) {
+      counted.current = true;
+      count('Nghe liên tục', { che_do: mode });
+    }
+  }, [playing, mode]);
   const [skipped, setSkipped] = useState(0);
   const [dl, setDl] = useState<string | null>(null);
 

@@ -3,10 +3,14 @@
  * - Chưa có mã (hoặc mã hết hạn) → chỉ hiện InviteGate. App (bài học, audio, service worker) chưa được gắn vào trang.
  * - Có mã → vào thẳng, kể cả offline. Trong nền, tải lại danh sách mã để biết mã có bị thu hồi chưa.
  * - Link mời `#/invite/<mã>`: điền sẵn mã, rồi xoá mã khỏi thanh địa chỉ.
+ * - Sau mã mời: hỏi đồng ý đếm ẩn danh một lần, chỉ khi bộ đếm đã được cấu hình và không bị tắt (DECISIONS mục 60).
  */
 import { useEffect, useState } from 'preact/hooks';
 import { localAccess, recheckAccess } from '../lib/access/access';
 import type { InviteStatus } from '../lib/access/invite';
+import { blockReason, currentEnv, getConsent, initAnalytics } from '../lib/analytics';
+import { cachedSiteConfig } from '../lib/siteConfig';
+import { ConsentScreen } from '../features/access/ConsentScreen';
 import { InviteGate } from '../features/access/InviteGate';
 import { App } from './App';
 
@@ -33,8 +37,31 @@ function initial(): Locked | null {
   return { reason: st === 'expired' ? 'expired' : undefined, prefill };
 }
 
+/** Sau khi qua mã mời: đã trả lời câu hỏi đếm ẩn danh thì vào app ngay; chưa thì đọc cấu hình rồi mới quyết định. */
+function useConsentStep(open: boolean): ['app' | 'ask' | 'wait', () => void] {
+  // Lần trước đã biết bộ đếm bị tắt (chưa cấu hình, Nga, DNT…) thì vào app ngay, không chờ đọc cấu hình.
+  const [step, setStep] = useState<'app' | 'ask' | 'wait'>(() => {
+    if (getConsent() !== null) return 'app';
+    const c = cachedSiteConfig();
+    return c && blockReason(c, currentEnv()) ? 'app' : 'wait';
+  });
+  useEffect(() => {
+    if (!open) return;
+    let alive = true;
+    void initAnalytics().then((reason) => {
+      if (alive && step === 'wait') setStep(reason || getConsent() !== null ? 'app' : 'ask');
+    });
+    return () => {
+      alive = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [open]);
+  return [step, () => setStep('app')];
+}
+
 export function Root() {
   const [locked, setLocked] = useState<Locked | null>(initial);
+  const [step, consentDone] = useConsentStep(!locked);
 
   useEffect(() => {
     if (locked) return;
@@ -57,5 +84,7 @@ export function Root() {
         onUnlock={() => setLocked(null)}
       />
     );
+  if (step === 'ask') return <ConsentScreen onDone={consentDone} />;
+  if (step === 'wait') return null;
   return <App />;
 }

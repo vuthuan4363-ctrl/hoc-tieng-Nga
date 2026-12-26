@@ -1,12 +1,34 @@
 /**
  * Fixture chung: mọi request ra ngoài origin đều bị CHẶN và ghi lại; cuối mỗi test, danh sách phải rỗng.
  * Đây là kiểm tra tự động cho yêu cầu "lúc chạy không gọi bất kỳ tên miền bên ngoài nào" (mục 2.2).
+ *
+ * Ngoại lệ duy nhất (DECISIONS mục 60): test bộ đếm đặt `test.use({ counterHost: 'https://…' })`. Khi đó request
+ * tới đúng máy chủ đó, đúng đường dẫn `/api/send` hoặc `/api/batch`, được trả lời giả và ghi vào `counted`
+ * (kèm trạng thái đồng ý lúc gửi); mọi địa chỉ khác vẫn bị chặn như thường.
  */
 import AxeBuilder from '@axe-core/playwright';
 import { test as base, expect, type Page } from '@playwright/test';
 import { setupAccess } from './access';
 
-export const test = base.extend<{ external: string[]; unlocked: boolean; access: undefined }>({
+export interface Counted {
+  method: string;
+  path: string;
+  body: unknown;
+}
+
+export const test = base.extend<{
+  external: string[];
+  unlocked: boolean;
+  access: undefined;
+  counterHost: string | null;
+  counted: Counted[];
+}>({
+  counterHost: [null, { option: true }],
+  // Playwright bắt buộc tham số đầu là mẫu destructuring, kể cả khi không dùng fixture nào.
+  // eslint-disable-next-line no-empty-pattern
+  counted: async ({}, use) => {
+    await use([]);
+  },
   /** Mặc định trình duyệt đã nhập mã mời; test màn hình mã mời đặt `test.use({ unlocked: false })`. */
   unlocked: [true, { option: true }],
   access: [
@@ -17,13 +39,32 @@ export const test = base.extend<{ external: string[]; unlocked: boolean; access:
     { auto: true },
   ],
   external: [
-    async ({ context, baseURL }, use) => {
+    async ({ context, baseURL, counterHost, counted }, use) => {
       const origin = new URL(baseURL!).origin;
       const external: string[] = [];
       await context.route('**/*', (route) => {
-        const url = route.request().url();
+        const req = route.request();
+        const url = req.url();
         if (url.startsWith(origin) || url.startsWith('data:') || url.startsWith('blob:'))
           return route.fallback();
+        if (
+          counterHost &&
+          /^\/api\/(send|batch)$/.test(url.slice(counterHost.length)) &&
+          url.startsWith(counterHost)
+        ) {
+          const cors = {
+            'access-control-allow-origin': origin,
+            'access-control-allow-methods': 'POST',
+            'access-control-allow-headers': 'content-type',
+          };
+          if (req.method() !== 'OPTIONS')
+            counted.push({
+              method: req.method(),
+              path: url.slice(counterHost.length),
+              body: JSON.parse(req.postData() ?? 'null'),
+            });
+          return route.fulfill({ status: 200, headers: cors, json: {} });
+        }
         external.push(url);
         return route.abort('blockedbyclient');
       });

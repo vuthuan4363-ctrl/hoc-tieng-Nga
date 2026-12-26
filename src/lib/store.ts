@@ -7,6 +7,7 @@ import { useContext, useEffect, useState } from 'preact/hooks';
 import { IdbProgressStore } from './storage/idb-store';
 import { MemoryProgressStore } from './storage/memory-store';
 import { DEFAULT_SETTINGS, type ProgressStore, type Settings } from './storage/types';
+import { track } from './analytics';
 
 let store: ProgressStore | null = null;
 export let storageIsPersistent = true;
@@ -146,6 +147,9 @@ export async function loadSettings(opts: { startup?: boolean } = {}): Promise<Se
 }
 
 export async function updateSettings(patch: Partial<Settings>): Promise<void> {
+  if (patch.asr === true && !settings.asr) track('Bật chấm phát âm');
+  if (patch.ruKeyboard && patch.ruKeyboard !== settings.ruKeyboard)
+    track('Đổi bàn phím Nga', { che_do: patch.ruKeyboard });
   const next = { ...settings, ...patch };
   settings = next;
   applySettingsToDocument(settings);

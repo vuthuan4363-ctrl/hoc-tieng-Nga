@@ -44,6 +44,7 @@ import { useAsync } from '../../lib/useAsync';
 import { EXAMS, LV, PRIORITIES } from './labels';
 import p from '../pages.module.css';
 import s from './Plan.module.css';
+import { goalEvent, track } from '../../lib/analytics';
 
 type MonthsOpt = 1 | 2 | 3 | 4 | 5 | 6 | 12;
 const MONTHS: MonthsOpt[] = [1, 2, 3, 4, 5, 6, 12];
@@ -97,6 +98,7 @@ function GoalForm({ data }: { data: PlanData }) {
       // Mục tiêu mới (hoặc đổi thời hạn theo tháng) tính từ hôm nay.
       const g = editing && goal === data.state.goal ? goal : { ...goal, createdAt: Date.now() };
       await applyGoal(g, data);
+      track('Chọn mục tiêu', goalEvent(g, data.ctx.today));
       navigate('/path');
     } catch (e) {
       setError(

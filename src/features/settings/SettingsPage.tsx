@@ -26,6 +26,7 @@ import { ConfirmRestore } from './backupUi';
 import { QrSequence, qrSvg } from './QrSequence';
 import { ReminderSection } from './ReminderSection';
 import { AsrSettings } from '../asr/AsrSettings';
+import { CounterStatus } from '../about/CounterStatus';
 
 /**
  * Đường dẫn ngắn hơn ngưỡng này thì dùng một mã QR (quét được bằng app camera thường). Dài hơn thì chia
@@ -505,6 +506,12 @@ export default function SettingsPage(_: PageProps) {
           <div>
             <LinkButton href={href('/install')}>Xem cách cài</LinkButton>
           </div>
+        </section>
+      </Card>
+      <Card>
+        <section aria-labelledby="privacy-h" class="stack">
+          <h2 id="privacy-h">Quyền riêng tư</h2>
+          <CounterStatus withLink />
         </section>
       </Card>
       <ReminderSection />

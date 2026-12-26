@@ -5,6 +5,7 @@ import { ErrorState, Loading } from '../components/ui';
 import { t } from '../lib/i18n';
 import { listenInstallPrompt } from '../lib/install';
 import { addStudySeconds } from '../lib/progress';
+import { pageview } from '../lib/analytics';
 import type { ProgressStore } from '../lib/storage/types';
 import { StoreContext, initStore, loadSettings, storageIsPersistent } from '../lib/store';
 import { Layout } from './Layout';
@@ -66,6 +67,9 @@ export function App() {
 
   // Đổi trang: cập nhật tiêu đề, cuộn lên đầu và chuyển focus tới nội dung chính (cho trình đọc màn hình).
   const section = route.segments[0] ?? '';
+  // Lượt xem trang cho bộ đếm ẩn danh (chỉ gửi khi người học đã đồng ý; đường dẫn đã bỏ query).
+  const viewKey = route.segments.join('/');
+  useEffect(() => pageview({ segments: viewKey.split('/') }), [viewKey]);
   // useLayoutEffect chạy trước useEffect của trang con, nên trang con có thể đặt tiêu đề chi tiết hơn.
   useLayoutEffect(() => {
     document.title = `${ROUTE_TITLES[section] ?? t('appName')} · ${t('appName')}`;

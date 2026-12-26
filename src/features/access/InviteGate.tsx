@@ -14,6 +14,7 @@ import {
   type InviteStatus,
 } from '../../lib/access/invite';
 import { loadSiteConfig } from '../../lib/siteConfig';
+import { track } from '../../lib/analytics';
 import s from './Access.module.css';
 
 const REASON: Record<Exclude<InviteStatus, 'ok'>, string> = {
@@ -90,6 +91,8 @@ export function InviteGate({
       if (status === 'ok' && entry) {
         setTries(null);
         setAccess({ id: entry.id, expires: entry.expires, at: Date.now() });
+        // Chỉ được gửi nếu người học đồng ý ở bước sau; không kèm mã.
+        track('Nhập mã mời');
         onUnlock();
         return;
       }

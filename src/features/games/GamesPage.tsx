@@ -47,6 +47,7 @@ import { Burst } from '../exercises/Burst';
 import { CasesGame, ListenGame, MatchGame, MotionGame, StressGame, type GameResult } from './games';
 import r from '../exercises/Exercise.module.css';
 import g from './Games.module.css';
+import { track } from '../../lib/analytics';
 
 const INFO: Record<GameId, { title: string; lead: string; art: ArtName; unit?: string }> = {
   match: {
@@ -128,6 +129,9 @@ export default function GamesPage({ route }: PageProps) {
   const [diff, setDiff] = useState<Difficulty>(() => (isDiff(qd) ? qd : 'easy'));
   const game = isGame(qg) ? qg : null;
   const d = isDiff(qd) ? qd : diff;
+  useEffect(() => {
+    if (game) track('Chơi trò chơi', { tro_choi: game, do_kho: d });
+  }, [game, d]);
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
