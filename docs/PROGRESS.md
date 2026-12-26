@@ -31,7 +31,7 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
 5. [ ] **UX2-5 Chấm phát âm offline**: 5a xong (PR #29, đã gộp; DECISIONS mục 54). 5b **đã duyệt**, đang làm:
        sherpa-onnx + Vosk small-ru, tự host, chỉ tải khi bấm bật, có nút xoá; hiện là «gợi ý», nhãn «Thử nghiệm»,
        không chấm điểm cứng, không tính vào điểm qua Unit.
-6. [x] **UX2-6 Hướng dẫn cài như app** (PR mở; DECISIONS mục 57): trang `#/install` tách iPhone/iPad, Android, máy
+6. [x] **UX2-6 Hướng dẫn cài như app** (PR mở; DECISIONS mục 56): trang `#/install` tách iPhone/iPad, Android, máy
        khác, có nút «Cài đặt app» khi trình duyệt hỗ trợ; mời một lần trong màn «Hoàn thành Unit!» đầu tiên; mở lại
        từ Cài đặt, Giới thiệu, trang Thêm. Chưa kiểm trên máy thật.
 

@@ -191,7 +191,7 @@ lý do ở DECISIONS mục 49.
     menu ⋮;
   - **trình duyệt khác:** hướng dẫn chung.
 - Mở lại được từ Cài đặt và trang Giới thiệu. Lần đã hiện lưu trong IndexedDB.
-- Đã làm: DECISIONS mục 57.
+- Đã làm: DECISIONS mục 56.
 
 ## Theo dõi
 
