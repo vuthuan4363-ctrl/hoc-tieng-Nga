@@ -524,7 +524,69 @@ Mỗi mục: quyết định — lý do — hệ quả.
       có Unit ghi «Nội dung đang được bổ sung».
     - Test: `tests/unit/activity.test.ts` (6 test mới) và `tests/e2e/day-activity.spec.ts` (3 test × 2 khổ).
 
-56. **Hướng dẫn cài app lên màn hình chính** (UX2-6, 2026-12-26).
+56. **Chấm phát âm thử nghiệm: Vosk small-ru chạy bằng ONNX Runtime Web, chỉ gợi ý** (UX2-5b, 2026-12-26; chủ dự án
+    duyệt phương án ở mục 54).
+    - **Đổi so với đề xuất ở mục 54: không dùng bản WebAssembly của sherpa-onnx.**
+      - Gói npm `sherpa-onnx` 2.0.4 là bản dựng cho Node.js: hệ tệp gắn cứng với Node (NODERAWFS, `require("path")`),
+        báo lỗi ngay khi chạy trong trình duyệt.
+      - Bản dựng cho trình duyệt của dự án chỉ có trong các bản phát hành trên GitHub hoặc các demo; phiên làm việc
+        không được đọc các kho đó, và tự dựng thì phải cài toàn bộ bộ công cụ Emscripten.
+      - Thay vào đó: cùng mô hình (Vosk small-ru Zipformer int8), chạy bằng **onnxruntime-web 1.31.1** (MIT,
+        Microsoft). Phần trích đặc trưng và giải mã viết mới bằng TypeScript (`src/lib/asr/`):
+        - Fbank 80 dải mel kiểu Kaldi, đúng cấu hình sherpa-onnx dùng cho mô hình này. Đối chiếu với kaldi-native-fbank
+          trên audio của app: sai khác lớn nhất 0,0003, trung bình 3,5·10⁻⁶.
+        - Giải mã tham lam (greedy) cho transducer: decoder ngữ cảnh 2 token, bỏ blank và `<unk>`.
+      - Chạy lại 78 file cặp tối thiểu trên Node với onnxruntime-web cho bản chép giống hệt bản sherpa-onnx đã đo ở
+        mục 54 (кот → «вот», мы́ло → «мыла», шар → «жар»…).
+    - **Chạy trong trình duyệt:**
+      - Worker module, WebAssembly một luồng: không cần SharedArrayBuffer, không cần header COOP/COEP. Đã kiểm bằng
+        Chromium trên một máy chủ không gửi các header này.
+      - Lõi `.wasm` lấy từ Cache API của app và đưa thẳng cho ONNX Runtime (`env.wasm.wasmBinary`), nên thư viện
+        không tự tải gì từ mạng. Test e2e chặn mọi request ra ngoài origin vẫn qua.
+      - Trên máy chủ phiên: nạp mô hình khoảng 3,7 giây, nghe một câu ngắn khoảng 0,3 giây. Trên điện thoại sẽ chậm
+        hơn, **chưa đo trên máy thật**.
+    - **Tải và lưu:**
+      - Mô hình ở `public/asr/vosk-small-ru/` (26,7 MB, giữ nguyên tệp gốc, revision cố định, kiểm sha256 bằng
+        `scripts/fetch-asr-model.sh` và unit test).
+      - Lõi ONNX Runtime (14,8 MB) là asset có hash của bản build.
+      - Tổng **≈ 42 MB**, chỉ tải khi người học bấm «Bật và tải mô hình» trong Cài đặt. Có thanh tiến độ, nút «Huỷ»,
+        tải tiếp được nếu đứt. Mỗi tệp được kiểm sha256 trước khi lưu.
+      - Lưu trong Cache API `htn-asr-v1`, **không** nằm trong precache của service worker (`globIgnores: asr/**`;
+        tệp `.wasm` vốn không khớp mẫu precache). Nút «Xoá mô hình» xoá hẳn bộ nhớ đệm này.
+      - JS lần tải đầu không đổi (89,5 KB gzip). Worker (≈ 80 KB) chỉ chạy khi có bản ghi cần nghe.
+    - **Cách hiển thị** (theo duyệt của chủ dự án):
+      - Sau khi ghi âm ở phần Nói, nếu đã bật, hiện hộp «Gợi ý của máy» có nhãn **«Thử nghiệm»**, gồm:
+        - «Máy nghe được: «…»»;
+        - từng từ của câu mẫu: khớp (xanh) hoặc **nghe chưa rõ** (gạch sóng, có chữ ẩn cho trình đọc màn hình);
+        - một câu nhận xét.
+      - **Không có điểm, không có «sai»**, không ghi vào tiến độ, không tính vào điểm qua Unit. Hộp luôn ghi: máy có
+        thể nghe nhầm, nhất là với giọng chưa quen.
+      - So sánh (`src/lib/asr/score.ts`):
+        - bỏ trọng âm, ё → е, bỏ dấu câu;
+        - gộp nguyên âm hay bị giảm (о → а; е, я, э → и) ở cả hai phía, để đọc giảm đúng («мыла» cho мы́ло) vẫn
+          khớp;
+        - căn từ bằng quy hoạch động;
+        - từ chỉ «khớp» khi giống hệt sau khi gộp **và** máy đủ chắc (xác suất token thấp nhất ≥ 0,5);
+        - không nghe ra từ nào khớp thì báo «máy chưa nghe rõ».
+      - Chưa bật thì phần Nói chỉ có một dòng mời bật kèm liên kết tới Cài đặt.
+    - **Quyền riêng tư:** âm thanh đi từ trang vào worker trong cùng tab; không lưu, không gửi đi đâu.
+    - **Giới hạn còn lại (ghi rõ):**
+      - chưa đo trên giọng người Việt;
+      - chưa thử trên iPhone / Safari thật (Playwright của phiên chỉ có Chromium);
+      - tệp ThirdPartyNotices của ONNX Runtime chưa có trong repo (QUESTIONS mục 17).
+    - **Test:**
+      - `tests/unit/asr.test.ts`: Fbank khớp số liệu kaldi-native-fbank, giải mã với mô hình giả, ghép token, so sánh
+        câu;
+      - `tests/unit/node/asr-files.test.ts`: kích thước, sha256 của mô hình và lõi ONNX Runtime;
+      - `tests/e2e/asr.spec.ts` (2 test × 2 khổ):
+        - micro giả của Chromium phát câu «Э́то банк.»;
+        - tải mô hình, ghi âm, máy nghe «это банк» và khớp hết;
+        - ở câu mẫu khác máy báo «chưa rõ»;
+        - xoá mô hình thì bộ nhớ đệm bị xoá hẳn;
+        - chưa bật thì không có gợi ý.
+    - Repo tăng khoảng 27 MB (mô hình); tổng vẫn xa ngưỡng 500 MB.
+
+57. **Hướng dẫn cài app lên màn hình chính** (UX2-6, 2026-12-26).
     - **Trang `#/install`** «Cài app lên màn hình chính». Mở sẵn phần đúng với máy đang dùng (đoán từ User-Agent, chỉ đọc
       trên máy; iPadOS tự xưng Macintosh nên nhận thêm bằng màn hình cảm ứng), người học đổi được:
       - **iPhone, iPad:** Safari → nút Chia sẻ (có ghi chú: trên iOS mới nút có thể nằm trong menu «•••») → «Thêm vào MH

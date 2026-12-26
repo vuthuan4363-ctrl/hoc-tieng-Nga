@@ -20,5 +20,6 @@
     "noEmit": true,
     "types": ["vite/client", "vite-plugin-pwa/client"]
   },
-  "include": ["src", "content/schema", "tests/unit"]
+  "include": ["src", "content/schema", "tests/unit"],
+  "exclude": ["tests/unit/node"]
 }

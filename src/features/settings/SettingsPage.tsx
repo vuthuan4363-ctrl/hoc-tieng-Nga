@@ -25,6 +25,7 @@ import p from '../pages.module.css';
 import { ConfirmRestore } from './backupUi';
 import { QrSequence, qrSvg } from './QrSequence';
 import { ReminderSection } from './ReminderSection';
+import { AsrSettings } from '../asr/AsrSettings';
 
 /**
  * Đường dẫn ngắn hơn ngưỡng này thì dùng một mã QR (quét được bằng app camera thường). Dài hơn thì chia
@@ -493,6 +494,7 @@ export default function SettingsPage(_: PageProps) {
           />
         </section>
       </Card>
+      <AsrSettings />
       <Card>
         <section aria-labelledby="install-h" class="stack">
           <h2 id="install-h">Cài app lên màn hình chính</h2>
