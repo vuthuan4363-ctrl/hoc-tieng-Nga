@@ -31,6 +31,7 @@ const Listen = lazyPage<PageProps>(() => import('../features/listen/ListenPage')
 const Library = lazyPage<PageProps>(() => import('../features/library/LibraryPage'));
 const Report = lazyPage<PageProps>(() => import('../features/report/ReportPage'));
 const Exam = lazyPage<PageProps>(() => import('../features/exam/ExamPage'));
+const Install = lazyPage<PageProps>(() => import('../features/install/InstallPage'));
 const NotFound = lazyPage<PageProps>(() => import('./NotFound'));
 
 /** Bảng route: đoạn đầu của đường dẫn → trang. */
@@ -58,6 +59,7 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
   achievements: (p) => <Achievements {...p} />,
   demo: (p) => <Demo {...p} />,
   about: (p) => <About {...p} />,
+  install: (p) => <Install {...p} />,
   more: (p) => <More {...p} />,
   admin: (p) =>
     p.route.segments[1] === 'review' ? (
@@ -101,6 +103,7 @@ export const ROUTE_TITLES: Record<string, string> = {
   achievements: 'Thành tích',
   demo: 'Các dạng bài tập',
   about: 'Giới thiệu & bản quyền',
+  install: 'Cài app',
   more: 'Thêm',
   admin: 'Duyệt nội dung',
 };

@@ -193,14 +193,15 @@ lý do ở DECISIONS mục 49.
     menu ⋮;
   - **trình duyệt khác:** hướng dẫn chung.
 - Mở lại được từ Cài đặt và trang Giới thiệu. Lần đã hiện lưu trong IndexedDB.
+- Đã làm: DECISIONS mục 57.
 
 ## Theo dõi
 
-| PR    | Nội dung                    | Trạng thái         |
-| ----- | --------------------------- | ------------------ |
-| UX2-1 | Sửa lỗi nhỏ                 | đã gộp #24         |
-| UX2-2 | Bài tập sống động hơn       | đã gộp #25         |
-| UX2-3 | Bàn phím Kirin              | đã gộp #26         |
-| UX2-4 | Động lực hằng ngày          | đã gộp #28         |
-| UX2-5 | Chấm phát âm offline (a, b) | 5a: #29; 5b: PR mở |
-| UX2-6 | Hướng dẫn cài như app       | chưa làm           |
+| PR    | Nội dung                    | Trạng thái       |
+| ----- | --------------------------- | ---------------- |
+| UX2-1 | Sửa lỗi nhỏ                 | đã gộp #24       |
+| UX2-2 | Bài tập sống động hơn       | đã gộp #25       |
+| UX2-3 | Bàn phím Kirin              | đã gộp #26       |
+| UX2-4 | Động lực hằng ngày          | đã gộp #28       |
+| UX2-5 | Chấm phát âm offline (a, b) | 5a: #29; 5b: #31 |
+| UX2-6 | Hướng dẫn cài như app       | PR mở            |

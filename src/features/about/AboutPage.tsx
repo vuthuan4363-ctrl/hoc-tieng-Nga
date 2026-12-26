@@ -1,3 +1,4 @@
+import { href } from '../../app/router';
 import { Card, Note } from '../../components/ui';
 import { useState } from 'preact/hooks';
 import { loadAudioCredits, loadCatalog } from '../../lib/data';
@@ -69,6 +70,10 @@ export default function AboutPage() {
           <li>
             Ứng dụng không gọi bất kỳ tên miền bên ngoài nào: font, âm thanh, dữ liệu đều đóng gói
             sẵn.
+          </li>
+          <li>
+            Có thể <a href={href('/install')}>cài app lên màn hình chính</a> ngay từ trình duyệt,
+            không qua kho ứng dụng; sau lần mở đầu, app chạy được khi không có mạng.
           </li>
           <li>
             Bản ghi âm giọng nói chỉ nằm trong bộ nhớ của tab đang mở, không được lưu hay gửi đi.

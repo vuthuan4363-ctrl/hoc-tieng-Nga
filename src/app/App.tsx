@@ -3,6 +3,7 @@ import { WordPopup } from '../components/WordPopup';
 import { loadHumanAudio } from '../lib/audio';
 import { ErrorState, Loading } from '../components/ui';
 import { t } from '../lib/i18n';
+import { listenInstallPrompt } from '../lib/install';
 import { addStudySeconds } from '../lib/progress';
 import type { ProgressStore } from '../lib/storage/types';
 import { StoreContext, initStore, loadSettings, storageIsPersistent } from '../lib/store';
@@ -49,6 +50,8 @@ export function App() {
   const first = useRef(true);
 
   useEffect(() => {
+    // Sự kiện cài app của trình duyệt có thể đến rất sớm: bắt ngay, chỉ dùng khi người học bấm «Cài đặt app».
+    listenInstallPrompt();
     initStore()
       .then(async (s) => {
         await loadSettings({ startup: true });

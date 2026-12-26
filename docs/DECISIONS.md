@@ -585,3 +585,26 @@ Mỗi mục: quyết định — lý do — hệ quả.
         - xoá mô hình thì bộ nhớ đệm bị xoá hẳn;
         - chưa bật thì không có gợi ý.
     - Repo tăng khoảng 27 MB (mô hình); tổng vẫn xa ngưỡng 500 MB.
+
+57. **Hướng dẫn cài app lên màn hình chính** (UX2-6, 2026-12-26).
+    - **Trang `#/install`** «Cài app lên màn hình chính». Mở sẵn phần đúng với máy đang dùng (đoán từ User-Agent, chỉ đọc
+      trên máy; iPadOS tự xưng Macintosh nên nhận thêm bằng màn hình cảm ứng), người học đổi được:
+      - **iPhone, iPad:** Safari → nút Chia sẻ (có ghi chú: trên iOS mới nút có thể nằm trong menu «•••») → «Thêm vào MH
+        chính» → Thêm;
+      - **Android:** Chrome → menu ⋮ → «Cài đặt ứng dụng» hoặc «Thêm vào màn hình chính» → xác nhận;
+      - **Máy khác:** Chrome/Edge trên máy tính, Safari trên Mac (Thêm vào Dock), trình duyệt khác.
+      - Hình phác điện thoại tự vẽ bằng SVG, khoanh chỗ cần bấm (chỉ trang trí, các bước đã đủ bằng chữ).
+      - Ghi chú: cài thẳng từ trình duyệt, không qua kho ứng dụng, không tài khoản; trên iPhone app đã cài và Safari
+        giữ tiến độ riêng, nên nhắc dùng Sao lưu.
+    - **Nút «Cài đặt app»** chỉ hiện khi trình duyệt phát sự kiện `beforeinstallprompt` (Chrome, Edge…). App bắt sự kiện
+      ngay lúc khởi động, chặn thanh cài tự bật của trình duyệt, chỉ mở hộp cài khi người học bấm. Safari không có sự
+      kiện này nên chỉ có các bước.
+    - **Lời mời một lần:** trong màn «Hoàn thành Unit!» của lần đầu đạt bài kiểm tra cuối Unit có thêm khung «Cài app lên
+      màn hình chính?» với nút «Xem cách cài». Cờ `meta.installOfferShown` (ngày giờ) ghi vào IndexedDB ngay khi mời,
+      nên không mời lại dù đóng ngay; cờ nằm trong file sao lưu. Không mời nếu app đã chạy dạng cài đặt
+      (`display-mode: standalone` hoặc `navigator.standalone`). Nút được focus vẫn là «Học tiếp».
+    - **Mở lại được** từ Cài đặt (thẻ «Cài app lên màn hình chính»), trang Giới thiệu (mục Quyền riêng tư) và trang Thêm.
+    - **Test:** `tests/unit/install.test.ts` (nhận dạng máy, mời một lần, không mời khi đã cài);
+      `tests/e2e/install.spec.ts` (lời mời sau Unit đầu tiên, đổi loại máy, ba lối mở lại; axe).
+    - **Chưa kiểm** trên iPhone và Android thật: phiên chỉ có Chromium trên máy chủ. Tên mục menu ghi theo giao diện
+      tiếng Việt phổ biến của Safari/Chrome và có ghi chú «tên mục khác nhau tuỳ phiên bản».
