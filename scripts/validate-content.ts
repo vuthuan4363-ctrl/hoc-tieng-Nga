@@ -185,6 +185,13 @@ for (const { file, data: e } of c.exams) {
   for (const { ex, path } of examExercises(e)) {
     claim(ex.id, file, path);
     if (!ex.id.startsWith(`${e.id}.`)) warn(file, path, `id bài tập nên bắt đầu bằng "${e.id}."`);
+    // Điểm ngữ pháp dùng để gom câu sai ở trang kết quả «thi như thật» và đưa vào ôn tập.
+    if (ex.grammarPoint) {
+      const owner = c.units.find((u) => u.data.grammar.some((g) => g.id === ex.grammarPoint));
+      if (!owner) err(file, path, `grammarPoint "${ex.grammarPoint}" không có trong Unit nào`);
+      else if (LEVELS.indexOf(owner.data.level) > LEVELS.indexOf(e.level))
+        err(file, path, `grammarPoint "${ex.grammarPoint}" thuộc cấp cao hơn bài thi`);
+    }
   }
   e.sections.forEach((sec, i) => {
     const path = `sections[${i}]`;

@@ -30,9 +30,12 @@ export function Feedback({ verdict, messages = [], explain, expected, bucket, in
   const chrome = useChrome();
   const sheet = !inline && !!chrome.footer;
   const cont = useRef<HTMLButtonElement>(null);
+  const hidden = !!chrome.deferred;
   useEffect(() => {
-    if (sheet) cont.current?.focus();
-  }, [sheet]);
+    if (sheet && !hidden) cont.current?.focus();
+  }, [sheet, hidden]);
+  // «Thi như thật»: chưa cho biết đúng sai cho tới khi nộp phần.
+  if (hidden) return null;
   const title =
     verdict === 'correct' ? t('ex.correct') : verdict === 'almost' ? t('ex.almost') : t('ex.wrong');
   const Icon = ICON[verdict];

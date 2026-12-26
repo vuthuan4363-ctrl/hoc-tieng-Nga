@@ -783,6 +783,15 @@ export const examFileSchema = z
   .strict();
 export type ExamFile = z.infer<typeof examFileSchema>;
 
+/** Điểm ngữ pháp mà câu trong đề kiểm tra (thêm vào lúc build: trang kết quả gom câu sai theo điểm). */
+export interface ExamPointInfo {
+  title: string;
+  unitId: string;
+  unitTitle: string;
+}
+/** Bài thi thử như app tải về (`public/data/<cấp>/exam.json`). */
+export type ExamData = ExamFile & { points?: Record<string, ExamPointInfo> };
+
 /* ------------------------------------------------------------------ */
 /* Thư viện đọc (content/library/<cấp>/<id>.json)                      */
 /* ------------------------------------------------------------------ */

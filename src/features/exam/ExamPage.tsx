@@ -1,33 +1,33 @@
 /**
  * Thi thử cuối cấp theo định dạng ТРКИ (CLAUDE.md mục 4.4): năm phần — từ vựng–ngữ pháp, đọc,
- * nghe chấm tự động; viết và nói tự chấm theo tiêu chí. Không đếm ngược (mục 7): thời gian chỉ là gợi ý.
- * Route: #/exam/<cấp> và #/exam/<cấp>/speaking.
+ * nghe chấm tự động; viết và nói tự chấm theo tiêu chí. Mặc định là luyện từng phần, không đồng hồ;
+ * bật «Thi như thật» (RealExam.tsx) thì làm lần lượt năm phần, có đồng hồ ẩn được.
+ * Route: #/exam/<cấp>, #/exam/<cấp>/real và #/exam/<cấp>/speaking.
  */
-import { useState } from 'preact/hooks';
 import { LEVELS } from '../../../content/schema/constants';
 import type { ExamFile, ExamSection, ExamSectionId, Level } from '../../../content/schema';
 import type { PageProps } from '../../app/routes';
-import { href } from '../../app/router';
-import { AudioButton } from '../../components/AudioButton';
+import { href, navigate } from '../../app/router';
 import { RuText } from '../../components/RuText';
-import {
-  Badge,
-  Button,
-  Card,
-  ErrorState,
-  LinkButton,
-  Loading,
-  Note,
-  PageHead,
-} from '../../components/ui';
+import { Badge, Card, ErrorState, LinkButton, Loading, Note, PageHead } from '../../components/ui';
 import { loadExam } from '../../lib/data';
-import { examKey, recordSection, selfScore, summarize, type ExamResult } from '../../lib/exam';
+import {
+  examHistoryKey,
+  examKey,
+  recordSection,
+  spokenDuration,
+  summarize,
+  summarizeAttempt,
+  type ExamAttempt,
+  type ExamResult,
+} from '../../lib/exam';
 import { notifyProgress, useProgressVersion, useStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
 import { ExerciseRunner } from '../exercises/ExerciseRunner';
 import { OfflineUnit } from '../lessons/OfflineUnit';
-import { Recorder } from '../lessons/Recorder';
 import p from '../pages.module.css';
+import { RealExam } from './RealExam';
+import { SpeakingTasks } from './SpeakingTasks';
 import x from './Exam.module.css';
 
 const SECTION_HINT: Record<ExamSectionId, string> = {
@@ -45,11 +45,12 @@ export default function ExamPage({ route }: PageProps) {
   const sub = route.segments[2];
   const st = useAsync(async () => {
     if (!LEVELS.includes(level)) return null;
-    const [exam, result] = await Promise.all([
+    const [exam, result, history] = await Promise.all([
       loadExam(level).catch(() => null),
       store.getMeta<ExamResult>(examKey(level)),
+      store.getMeta<ExamAttempt[]>(examHistoryKey(level)),
     ]);
-    return exam ? { exam, result } : null;
+    return exam ? { exam, result, history: history ?? [] } : null;
   }, [level, version]);
 
   if (st.status === 'loading') return <Loading />;
@@ -64,7 +65,8 @@ export default function ExamPage({ route }: PageProps) {
       </section>
     );
 
-  const { exam, result } = st.data;
+  const { exam, result, history } = st.data;
+  const real = sub === 'real';
   const save = async (id: ExamSectionId, percent: number) => {
     const cur = await store.getMeta<ExamResult>(examKey(level));
     await store.setMeta(examKey(level), recordSection(cur, id, percent));
@@ -91,6 +93,47 @@ export default function ExamPage({ route }: PageProps) {
       <PageHead title={<RuText text={exam.titleRu} />} lead={exam.titleVi} />
       <p>{exam.description}</p>
       <OfflineUnit level={level} group={`${level}-exam`} />
+      <Card>
+        <label class={x.modeToggle}>
+          <input
+            type="checkbox"
+            checked={real}
+            onChange={() => navigate(real ? `/exam/${level}` : `/exam/${level}/real`)}
+          />
+          <span>
+            <strong>Thi như thật</strong>
+            <span class={p.sub}>
+              Làm lần lượt năm phần, có đồng hồ (ẩn được), chưa xem đáp án cho tới khi nộp từng
+              phần. Không cộng XP.
+            </span>
+          </span>
+        </label>
+      </Card>
+      {real ? (
+        <RealExam exam={exam} level={level} />
+      ) : (
+        <PracticeMode exam={exam} level={level} result={result} sum={sum} onSave={save} />
+      )}
+      <History exam={exam} history={history} />
+    </section>
+  );
+}
+
+function PracticeMode({
+  exam,
+  level,
+  result,
+  sum,
+  onSave,
+}: {
+  exam: ExamFile;
+  level: Level;
+  result: ExamResult | undefined;
+  sum: ReturnType<typeof summarize>;
+  onSave: (id: ExamSectionId, percent: number) => Promise<void>;
+}) {
+  return (
+    <>
       <Note tone="info" title={`Đạt: mỗi phần từ ${exam.passPercent}% trở lên`}>
         Làm từng phần theo thứ tự nào cũng được, làm lại bao nhiêu lần cũng được; app giữ điểm cao
         nhất. Thời gian ghi ở mỗi phần chỉ để bạn tự canh, không có đồng hồ đếm ngược.
@@ -154,12 +197,42 @@ export default function ExamPage({ route }: PageProps) {
               intro={sec.intro}
               passPercent={exam.passPercent}
               best={result?.[sec.id]?.best ?? null}
-              onComplete={(pct) => void save(sec.id, pct)}
+              onComplete={(pct) => void onSave(sec.id, pct)}
             />
           )}
         </div>
       ))}
-    </section>
+    </>
+  );
+}
+
+/** Các lần «thi như thật» gần nhất (mới nhất trước). */
+function History({ exam, history }: { exam: ExamFile; history: ExamAttempt[] }) {
+  if (!history.length) return null;
+  return (
+    <Card>
+      <h2 class={x.h2}>Các lần thi như thật</h2>
+      <ul class={x.history}>
+        {history.map((a) => {
+          const s = summarizeAttempt(a);
+          return (
+            <li key={a.at}>
+              <span>
+                {new Date(a.at).toLocaleDateString('vi-VN', {
+                  day: 'numeric',
+                  month: 'numeric',
+                  year: 'numeric',
+                })}{' '}
+                <span class="muted">· {spokenDuration(s.seconds)}</span>
+              </span>
+              <Badge tone={s.passedAll ? 'ok' : 'warn'}>
+                Đạt {s.passed}/{exam.sections.length} phần
+              </Badge>
+            </li>
+          );
+        })}
+      </ul>
+    </Card>
   );
 }
 
@@ -174,11 +247,6 @@ function SpeakingPage({
   best: number | undefined;
   onSave: (percent: number) => Promise<void>;
 }) {
-  const [checks, setChecks] = useState(() =>
-    section.speaking.map((t) => t.criteria.map(() => false)),
-  );
-  const [shown, setShown] = useState<boolean[]>(() => section.speaking.map(() => false));
-  const [saved, setSaved] = useState<number | null>(null);
   const level = exam.level;
   return (
     <section class={`stack ${x.page}`}>
@@ -186,93 +254,19 @@ function SpeakingPage({
         <a href={href(`/exam/${level}`)}>Thi thử {level.toUpperCase()}</a> › {section.title}
       </p>
       <PageHead title={`Thi thử ${level.toUpperCase()} · Phần nói`} lead={section.intro} />
-      {section.speaking.map((task, i) => (
-        <Card key={task.id}>
-          <div class="stack" style={{ gap: 'var(--sp-3)' }}>
-            <h2 class={x.h2}>Nhiệm vụ {i + 1}</h2>
-            <p>{task.prompt}</p>
-            {task.question && (
-              <div class={x.question}>
-                <AudioButton
-                  text={task.question.ru}
-                  voice={task.question.voice}
-                  bucket={level}
-                  label={`Nghe câu hỏi: ${task.question.ru}`}
-                />
-                <RuText text={task.question.ru} lang="ru" />
-              </div>
-            )}
-            <Recorder
-              reference={
-                task.sample[0]
-                  ? { text: task.sample[0].ru, voice: task.sample[0].voice, bucket: level }
-                  : undefined
-              }
-            />
-            {shown[i] ? (
-              <div class="stack" style={{ gap: 'var(--sp-2)' }}>
-                <h3 class={x.h3}>Câu trả lời mẫu</h3>
-                {task.sample.map((s) => (
-                  <div key={s.ru} class={x.question}>
-                    <AudioButton text={s.ru} voice={s.voice} bucket={level} />
-                    <div>
-                      <RuText as="p" text={s.ru} lang="ru" />
-                      <p class={p.sub}>{s.vi}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <Button onClick={() => setShown(shown.map((v, j) => (j === i ? true : v)))}>
-                Xem câu trả lời mẫu
-              </Button>
-            )}
-            <fieldset class={x.criteria}>
-              <legend>Tự chấm: đánh dấu tiêu chí bạn đã đạt</legend>
-              {task.criteria.map((c, k) => (
-                <label key={c}>
-                  <input
-                    type="checkbox"
-                    checked={checks[i]![k]}
-                    onChange={() =>
-                      setChecks(
-                        checks.map((row, j) =>
-                          j === i ? row.map((v, m) => (m === k ? !v : v)) : row,
-                        ),
-                      )
-                    }
-                  />
-                  <RuText text={c} />
-                </label>
-              ))}
-            </fieldset>
-          </div>
-        </Card>
-      ))}
-      <Card>
-        <div class="stack" style={{ gap: 'var(--sp-3)' }}>
-          <p>
-            Điểm tự chấm hiện tại: <strong>{selfScore(checks)}%</strong> (cần {exam.passPercent}%
-            {best != null ? ` · điểm cao nhất trước đây: ${best}%` : ''})
+      <SpeakingTasks
+        level={level}
+        section={section}
+        passPercent={exam.passPercent}
+        best={best}
+        onSave={onSave}
+        after={(saved) => (
+          <p role="status">
+            Đã lưu {saved}% — {saved >= exam.passPercent ? 'đạt' : 'chưa đạt'}.{' '}
+            <a href={href(`/exam/${level}`)}>Về bài thi thử</a>
           </p>
-          <Button
-            variant="primary"
-            big
-            onClick={() => {
-              const pct = selfScore(checks);
-              void onSave(pct).then(() => setSaved(pct));
-            }}
-          >
-            Lưu kết quả phần nói
-          </Button>
-          {saved != null && (
-            <p role="status">
-              Đã lưu {saved}% — {saved >= exam.passPercent ? 'đạt' : 'chưa đạt'}.{' '}
-              <a href={href(`/exam/${level}`)}>Về bài thi thử</a>
-            </p>
-          )}
-        </div>
-      </Card>
+        )}
+      />
     </section>
   );
 }

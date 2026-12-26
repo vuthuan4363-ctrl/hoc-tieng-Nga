@@ -101,7 +101,6 @@ export async function recordExercise(
     given.unitId === null && given.source === 'unit'
       ? { ...given, unitId: unitIdOfExercise(o.exercise.id) }
       : given;
-  const s = getStore();
   const now = Date.now();
   const ex = o.exercise;
   const xp =
@@ -118,6 +117,21 @@ export async function recordExercise(
     ...(o.verdict === 'correct' && ex.type !== 'writing' ? { correct: 1 } : {}),
     ...(skill ? { skills: { [skill]: [Math.max(0, Math.min(1, o.score)), 1] } } : {}),
   });
+  await saveMistake(o, ctx, now);
+  notifyProgress();
+}
+
+/**
+ * Sổ lỗi sai và lịch ôn của một câu: sai thì ghi vào sổ, đưa điểm ngữ pháp và chính câu đó vào
+ * FSRS; đúng thì đánh dấu đã sửa. Không cộng XP (dùng chung cho «thi như thật»).
+ */
+async function saveMistake(
+  o: ExerciseOutcome,
+  ctx: { unitId: string | null; source: 'unit' | 'demo' },
+  now: number,
+): Promise<void> {
+  const s = getStore();
+  const ex = o.exercise;
   const existing = await s.getMistake(ex.id);
   // Bài viết tự chấm không đưa vào sổ lỗi sai.
   if (o.score < 1 && ex.type !== 'writing') {
@@ -151,7 +165,22 @@ export async function recordExercise(
   } else if (existing && !existing.fixed) {
     await s.putMistake({ ...existing, fixed: true, lastAt: now });
   }
-  notifyProgress();
+}
+
+/**
+ * «Đưa vào ôn tập» ở trang kết quả thi như thật: các câu sai vào Sổ lỗi sai và hàng đợi FSRS,
+ * không cộng XP, không tính là ngày có học (bài thi như thật không gắn với chuỗi ngày).
+ */
+export async function reviewExamMistakes(items: ExerciseOutcome[]): Promise<number> {
+  const now = Date.now();
+  let n = 0;
+  for (const o of items) {
+    if (o.score >= 1 || o.exercise.type === 'writing') continue;
+    await saveMistake(o, { unitId: unitIdOfExercise(o.exercise.id), source: 'unit' }, now);
+    n++;
+  }
+  if (n) notifyProgress();
+  return n;
 }
 
 export async function recordScore(

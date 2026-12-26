@@ -32,6 +32,8 @@ import {
   type AudioIndexGroup,
   type Catalog,
   type DictEntry,
+  type ExamData,
+  type ExamPointInfo,
   type Level,
   type LevelAudioManifest,
   type MorphTable,
@@ -187,7 +189,20 @@ for (const info of c.levels) {
   const ref = c.references.find((r) => r.data.level === L);
   if (ref) list.push(write(`${L}/reference.json`, ref.data));
   const exam = c.exams.find((e) => e.data.level === L);
-  if (exam) list.push(write(`${L}/exam.json`, exam.data));
+  if (exam) {
+    // Tên điểm ngữ pháp của các câu trong đề: trang kết quả «thi như thật» gom câu sai theo điểm
+    // mà không phải tải mọi Unit.
+    const points: Record<string, ExamPointInfo> = {};
+    for (const { ex } of examExercises(exam.data)) {
+      const id = ex.grammarPoint;
+      if (!id || points[id]) continue;
+      const u = c.units.find((x) => x.data.grammar.some((g) => g.id === id));
+      const g = u?.data.grammar.find((x) => x.id === id);
+      if (u && g) points[id] = { title: g.title, unitId: u.data.id, unitTitle: u.data.titleRu };
+    }
+    const data: ExamData = { ...exam.data, points };
+    list.push(write(`${L}/exam.json`, data));
+  }
   const stories = c.stories.filter((x) => x.data.level === L);
   for (const st of stories) list.push(write(`${L}/${st.data.id}.json`, st.data));
 

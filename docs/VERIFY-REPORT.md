@@ -202,13 +202,13 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | Nhóm     |     File |      Đạt |      Tỉ lệ |
 | -------- | -------: | -------: | ---------: |
 | a0       |      346 |      331 |     95.7 % |
-| a1       |     2714 |     2654 |     97.8 % |
-| a2       |     3087 |     3009 |     97.5 % |
+| a1       |     2713 |     2654 |     97.8 % |
+| a2       |     3144 |     3066 |     97.5 % |
 | b1       |       22 |       21 |     95.5 % |
 | common   |       41 |       40 |     97.6 % |
-| **Tổng** | **6210** | **6055** | **97.5 %** |
+| **Tổng** | **6266** | **6112** | **97.5 %** |
 
-### File Whisper vẫn nghe lệch (155)
+### File Whisper vẫn nghe lệch (154)
 
 Được đánh dấu ở `#/admin/audio` (bộ lọc «Máy báo lệch»). Phần lớn là từ đơn ngắn — Whisper nghe từ rời kém hơn câu, nên lệch không có nghĩa chắc chắn là đọc sai; cần người nghe hoặc thay bằng bản thu người thật.
 
@@ -363,7 +363,6 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | сосе́дкой                   | С соседкой.                                          |     0.89 | `3hy95td7tq.mp3`  |
 | стать                      | Тать!                                                |     0.89 | `8x02cannli.mp3`  |
 | жила́                       | Желаю!                                               |     0.89 | `eoq29n6lvf.mp3`  |
-| Ха́ное                      | Ханэ!                                                |     0.89 | `l5nxhpjrxg.mp3`  |
 | свое́й                      | Свои.                                                |     0.89 | `ms5fs2zxho.mp3`  |
 | сосе́днем                   | С соседним.                                          |     0.89 | `muczgw5457.mp3`  |
 | побере́жье                  | Кабережье                                            |     0.89 | `p7evqxouk.mp3`   |

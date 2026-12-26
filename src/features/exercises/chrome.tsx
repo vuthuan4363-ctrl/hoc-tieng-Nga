@@ -15,6 +15,13 @@ export interface ExerciseChrome {
   /** Nút «Tiếp tục» trong thẻ phản hồi. */
   onContinue?: () => void;
   continueLabel?: string;
+  /**
+   * «Thi như thật»: không hiện đúng/sai sau mỗi câu. Nút chính chỉ lưu câu trả lời và sang câu
+   * sau; thẻ phản hồi không hiện (đáp án xem ở trang kết quả sau khi nộp phần).
+   */
+  deferred?: boolean;
+  /** Nhãn nút chính thay cho «Kiểm tra». */
+  checkLabel?: string;
 }
 
 export const ChromeContext = createContext<ExerciseChrome>({ footer: null });
@@ -39,7 +46,7 @@ export function CheckButton({
   onClick: () => void;
   label?: string;
 }) {
-  const { footer } = useChrome();
+  const { footer, checkLabel } = useChrome();
   return (
     <ToFooter>
       <Button
@@ -50,7 +57,7 @@ export function CheckButton({
         onClick={onClick}
         data-hotkey="enter"
       >
-        {label ?? t('common.check')}
+        {label ?? checkLabel ?? t('common.check')}
       </Button>
     </ToFooter>
   );

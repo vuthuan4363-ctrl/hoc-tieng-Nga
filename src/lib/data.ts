@@ -9,7 +9,7 @@ import type {
   CatalogStory,
   DemoFile,
   DictEntry,
-  ExamFile,
+  ExamData,
   Exercise,
   Level,
   LevelAudioManifest,
@@ -51,7 +51,7 @@ export const loadDemo = () => getJson<DemoFile>('data/common/demo.json');
 export const loadReviewIndex = () => getJson<ReviewItem[]>('data/common/review-index.json');
 export const loadAudioIndex = () => getJson<AudioIndexGroup[]>('data/common/audio-index.json');
 export const loadAudioCredits = () => getJson<AudioCredit[]>('data/common/audio-credits.json');
-export const loadExam = (level: Level) => getJson<ExamFile>(`data/${level}/exam.json`);
+export const loadExam = (level: Level) => getJson<ExamData>(`data/${level}/exam.json`);
 export const loadStory = (level: Level, id: string) =>
   getJson<StoryFile>(`data/${level}/${id}.json`);
 
