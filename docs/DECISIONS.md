@@ -434,7 +434,7 @@ Mỗi mục: quyết định — lý do — hệ quả.
       app sau khi cập nhật, không phải ngày đạt thật. Huy hiệu đã ghi thì giữ, kể cả khi nhập lại bản sao lưu cũ hơn.
       Huy hiệu chưa đạt hiện «còn thiếu bao nhiêu» và thanh tiến độ.
     - **Ngày đóng băng dự trữ:** giữ quy tắc cũ (mỗi tuần 1 ngày miễn phí). Thêm: đổi 200 XP lấy 1 ngày dự trữ, giữ
-      tối đa 2 (meta `streakFreeze`). `computeStreak` nhận thêm tham số dự trữ: phủ ngày bỏ lỡ khi tuần đó đã dùng
+      tối đa 2 (meta `streakFreeze`). **Chủ dự án đã duyệt mức này (2026-12-26).** `computeStreak` nhận thêm tham số dự trữ: phủ ngày bỏ lỡ khi tuần đó đã dùng
       ngày miễn phí, chỉ khi người học đã quay lại học sau khoảng bỏ lỡ, chỉ phủ ngày bỏ lỡ **sau** ngày đổi (không
       mua để cứu chuỗi cũ), và khoảng bỏ lỡ dài nhất được phủ là 4 ngày. Ngày dự trữ đã dùng được ghi lại ngay để
       không bị trừ hai lần. Đổi XP không làm giảm tổng XP ở thanh trên; trang Thành tích hiện riêng «XP có thể đổi»
