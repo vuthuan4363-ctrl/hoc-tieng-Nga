@@ -37,7 +37,7 @@ test('mã sai báo nhẹ nhàng; mã đúng vào học và lần sau vào thẳn
   await expect(page.getByRole('alert')).toContainText('Mã chưa đúng');
   await input.fill('abc');
   await page.getByRole('button', { name: 'Vào học' }).click();
-  await expect(page.getByRole('alert')).toContainText('ví dụ NGA-7K3P-Q9WX');
+  await expect(page.getByRole('alert')).toContainText('Dán cả link mời');
   // Chữ thường, không gạch nối vẫn nhận.
   await input.fill(TEST_CODES.ok.toLowerCase().replace(/-/g, ' '));
   await page.getByRole('button', { name: 'Vào học' }).click();

@@ -23,6 +23,7 @@ const AdminStats = lazyPage<PageProps>(() => import('../features/admin/StatsAdmi
 const More = lazyPage<PageProps>(() => import('../features/about/MorePage'));
 const AdminReview = lazyPage<PageProps>(() => import('../features/admin/ReviewAdminPage'));
 const AdminAudio = lazyPage<PageProps>(() => import('../features/admin/AudioAdminPage'));
+const AdminInvites = lazyPage<PageProps>(() => import('../features/admin/InviteAdminPage'));
 const AdminArt = lazyPage<PageProps>(() => import('../features/admin/ArtAdminPage'));
 const Games = lazyPage<PageProps>(() => import('../features/games/GamesPage'));
 const Onboarding = lazyPage<PageProps>(() => import('../features/plan/OnboardingPage'));
@@ -73,6 +74,8 @@ const TABLE: Record<string, (p: PageProps) => preact.JSX.Element> = {
       <AdminArt {...p} />
     ) : p.route.segments[1] === 'stats' ? (
       <AdminStats {...p} />
+    ) : p.route.segments[1] === 'invites' ? (
+      <AdminInvites {...p} />
     ) : (
       <NotFound {...p} />
     ),

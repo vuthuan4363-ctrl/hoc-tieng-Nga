@@ -4,6 +4,25 @@
  */
 import type { BrowserContext } from '@playwright/test';
 import { hashCode, type InviteFile } from '../../src/lib/access/invite';
+import { signInvite, type InviteClaims } from '../../src/lib/access/token';
+
+/**
+ * Khoá quản lý dùng riêng cho test (DECISIONS mục 63). Web lúc test nhận khoá công khai này qua `config/site.json`.
+ * Không phải khoá thật: khoá thật chỉ nằm trên trình duyệt của chủ dự án.
+ */
+export const TEST_ADMIN_SECRET = 'dGVzdC1hZG1pbi1rZXktZG8tbm90LXVzZS0xMjM0NTY';
+export const TEST_ADMIN_PUBLIC = 'OUMBJhmW9aqjmDxtrXCmeKTzJq3ENVPrLDlbv33iNl0';
+
+/** Tạo mã ký số cho test. */
+export async function testToken(
+  c: Partial<Omit<InviteClaims, 'id'>> & { secret?: string } = {},
+): Promise<{ token: string; id: string }> {
+  return signInvite(c.secret ?? TEST_ADMIN_SECRET, {
+    expires: c.expires === undefined ? null : c.expires,
+    note: c.note ?? '',
+    noActivation: c.noActivation ?? false,
+  });
+}
 
 export const TEST_CODES = {
   ok: 'NGA-TEST-CQDE',
@@ -50,6 +69,12 @@ export async function setupAccess(
   await context.route('**/config/invites.json', (route) =>
     route.fulfill({ json: file, headers: { 'cache-control': 'no-store' } }),
   );
+  // Cấu hình thật của bản build, thêm khoá công khai của test.
+  await context.route('**/config/site.json', async (route) => {
+    const res = await route.fetch();
+    const json = { ...((await res.json()) as object), invitePublicKey: TEST_ADMIN_PUBLIC };
+    await route.fulfill({ json, headers: { 'cache-control': 'no-store' } });
+  });
   if (unlocked)
     await context.addInitScript((id) => {
       if (!localStorage.getItem('htn-access'))

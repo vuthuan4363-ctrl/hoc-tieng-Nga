@@ -3,6 +3,7 @@ import { useRef, useState } from 'preact/hooks';
 import type { PageProps } from '../../app/routes';
 import { href } from '../../app/router';
 import { Button, Card, LinkButton, Note } from '../../components/ui';
+import { accessNote } from '../../lib/access/access';
 import {
   BackupError,
   decodeTransfer,
@@ -363,6 +364,12 @@ export default function SettingsPage(_: PageProps) {
               Chỉ dùng để chào bạn ở trang Hôm nay. Không gửi đi đâu, không cần tên thật.
             </span>
           </div>
+          {accessNote() && (
+            <p class={p.sub}>
+              Bản dành cho: <strong>{accessNote()}</strong> (ghi chú của người quản lý trong mã mời
+              bạn đã nhập).
+            </p>
+          )}
         </section>
       </Card>
       <Card>

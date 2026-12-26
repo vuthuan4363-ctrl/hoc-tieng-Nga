@@ -13,20 +13,23 @@ import {
   normalizeCode,
   type InviteStatus,
 } from '../../lib/access/invite';
+import { extractToken, isExpired, looksLikeToken, verifyInvite } from '../../lib/access/token';
 import { loadSiteConfig } from '../../lib/siteConfig';
 import { track } from '../../lib/analytics';
 import s from './Access.module.css';
 
 const REASON: Record<Exclude<InviteStatus, 'ok'>, string> = {
-  expired: 'Mã mời trên máy này đã hết hạn. Tiến độ học vẫn còn nguyên: nhập mã mới để học tiếp.',
+  expired:
+    'Mã đã hết hạn, liên hệ người quản lý. Tiến độ học vẫn còn nguyên: có mã mới thì nhập vào đây để học tiếp.',
   revoked:
     'Mã mời trên máy này không còn hiệu lực. Tiến độ học vẫn còn nguyên: nhập mã mới để học tiếp.',
   unknown:
     'Mã mời trên máy này không còn hiệu lực. Tiến độ học vẫn còn nguyên: nhập mã mới để học tiếp.',
 };
 
-/** Hiện mã theo nhóm NGA-XXXX-XXXX khi đã đủ ký tự, còn đang gõ thì giữ nguyên. */
+/** Hiện mã cũ theo nhóm NGA-XXXX-XXXX khi đã đủ ký tự; mã ký số và link thì giữ nguyên. */
 function pretty(v: string) {
+  if (looksLikeToken(extractToken(v))) return v.trim();
   const b = normalizeCode(v);
   return b ? formatCode(b) : v;
 }
@@ -75,10 +78,15 @@ export function InviteGate({
   const submit = async (e: Event) => {
     e.preventDefault();
     if (busy || waitSec) return;
+    const token = extractToken(code);
+    if (looksLikeToken(token)) {
+      await submitSigned(token);
+      return;
+    }
     const body = normalizeCode(code);
     if (!body) {
       setMsg(
-        `Mã gồm ${CODE_LENGTH} chữ và số sau «NGA-», ví dụ NGA-7K3P-Q9WX. Bạn kiểm tra lại giúp nhé.`,
+        `Dán cả link mời bạn nhận được, hoặc gõ mã dạng NGA-XXXX-XXXX (${CODE_LENGTH} chữ và số sau «NGA-»). Bạn kiểm tra lại giúp nhé.`,
       );
       input.current?.focus();
       return;
@@ -100,13 +108,51 @@ export function InviteGate({
       setNow(Date.now());
       setMsg(
         status === 'expired'
-          ? 'Mã này đã hết hạn. Bạn xin người quản lý mã mới nhé.'
+          ? 'Mã đã hết hạn, liên hệ người quản lý.'
           : status === 'revoked'
             ? 'Mã này đã bị thu hồi. Bạn xin người quản lý mã mới nhé.'
             : 'Mã chưa đúng. Bạn kiểm tra lại từng chữ (không có chữ O, I, L và số 0, 1).',
       );
     } catch {
       setMsg('Chưa kiểm tra được mã vì không có mạng. Lần đầu nhập mã cần kết nối Internet.');
+    } finally {
+      setBusy(false);
+      input.current?.focus();
+    }
+  };
+
+  /** Mã ký số (DECISIONS mục 63): kiểm tra chữ ký bằng khoá công khai trong cấu hình web. */
+  const submitSigned = async (token: string) => {
+    setBusy(true);
+    setMsg(null);
+    try {
+      const c = await loadSiteConfig();
+      const v = c.invitePublicKey
+        ? await verifyInvite(token, c.invitePublicKey)
+        : ({ ok: false, problem: 'bad-signature' } as const);
+      if (!v.ok) {
+        setTries(nextTries(getTries()));
+        setNow(Date.now());
+        setMsg(
+          v.problem === 'malformed'
+            ? 'Mã bị thiếu hoặc thừa ký tự. Bạn dán lại cả link mời giúp nhé.'
+            : 'Mã không hợp lệ: không phải do người quản lý của web này tạo, hoặc đã bị sửa.',
+        );
+        return;
+      }
+      if (isExpired(v.claims.expires)) {
+        setMsg('Mã đã hết hạn, liên hệ người quản lý.');
+        return;
+      }
+      setTries(null);
+      setAccess({
+        id: v.claims.id,
+        expires: v.claims.expires ?? undefined,
+        at: Date.now(),
+        signed: { token, note: v.claims.note, noActivation: v.claims.noActivation },
+      });
+      track('Nhập mã mời');
+      onUnlock();
     } finally {
       setBusy(false);
       input.current?.focus();
@@ -121,8 +167,8 @@ export function InviteGate({
         </span>
         <h1 class={s.title}>Nhập mã mời</h1>
         <p class={s.lead}>
-          Học tiếng Nga đang mở cho nhóm học viên được mời. Nhập mã mời bạn nhận được để bắt đầu.
-          Chỉ cần nhập một lần trên mỗi máy.
+          Học tiếng Nga đang mở cho nhóm học viên được mời. Mở link mời bạn nhận được, hoặc dán link
+          hay mã vào ô dưới đây. Chỉ cần nhập một lần trên mỗi máy.
         </p>
         {reason && (
           <p class={s.notice} role="status">
@@ -139,14 +185,14 @@ export function InviteGate({
           value={code}
           onInput={(e) => setCode((e.target as HTMLInputElement).value)}
           onBlur={() => setCode(pretty(code))}
-          placeholder="NGA-XXXX-XXXX"
+          placeholder="Dán link hoặc mã mời"
           autocomplete="off"
-          autocapitalize="characters"
+          autocapitalize="none"
           spellcheck={false}
           inputMode="text"
           aria-invalid={msg ? 'true' : undefined}
           aria-describedby={msg ? 'invite-msg' : undefined}
-          maxLength={20}
+          maxLength={2000}
         />
         {msg && (
           <p id="invite-msg" class={s.error} role="alert">

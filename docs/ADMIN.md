@@ -1,7 +1,7 @@
 # Hướng dẫn quản lý (cho người không biết code)
 
 Tài liệu này dành cho chủ dự án: cấp mã mời, bật bộ đếm ẩn danh, nhận góp ý, xem số liệu.
-Lý do và giới hạn kỹ thuật ở `docs/DECISIONS.md` mục 59 (mã mời), 60 (bộ đếm), 61 (góp ý).
+Lý do và giới hạn kỹ thuật ở `docs/DECISIONS.md` mục 59 và 63 (mã mời), 60 (bộ đếm), 61 (góp ý).
 
 > **Mã mời chỉ là rào nhẹ.** Web là trang tĩnh và repo đang công khai, nên người rành kỹ thuật vẫn có thể vượt
 > qua (sửa bộ nhớ trình duyệt, đọc mã nguồn, tải thẳng file bài học). Rào này chỉ để người vô tình có link không
@@ -11,63 +11,94 @@ Lý do và giới hạn kỹ thuật ở `docs/DECISIONS.md` mục 59 (mã mời
 
 ## 1. Mã mời
 
-### 1.1 Cách nhanh nhất: nhắn cho Claude
+Từ PR «Mã mời ký số và trang quản lý» (DECISIONS mục 63), bạn **tự tạo mã ngay trên web**, không cần pull request.
+Mỗi mã được «ký» bằng khoá quản lý của bạn. Web chỉ có khoá công khai để kiểm tra chữ ký, nên không ai tự bịa ra mã
+được. Mã do bạn tạo có thể vĩnh viễn hoặc có hạn.
 
-Trong một phiên Claude Code với repo này, bạn chỉ cần nhắn, ví dụ:
+### 1.1 Lần đầu: tạo khoá quản lý (làm một lần)
 
-- «tạo 5 mã mời cho lớp K12»
-- «tạo 1 mã mời cho chị Lan, hết hạn 30/6/2027»
-- «thu hồi mã …WXYZ» (4 ký tự cuối) hoặc «thu hồi mã NGA-7K3P-Q9WX»
-- «liệt kê mã mời»
+1. Mở web, nhập mã mời của bạn như mọi học viên.
+2. Mở trang `#/admin/invites`: gõ thêm `#/admin/invites` vào sau địa chỉ web, ví dụ
+   `https://vuthuan4363-ctrl.github.io/hoc-tieng-Nga/#/admin/invites`. Trang này không có trong menu.
+3. Mở mục **«Lần đầu: tạo khoá quản lý»**, bấm **«Tạo khoá quản lý»**.
+4. Bấm **«Sao chép khoá công khai»**. Đây là một chuỗi 43 ký tự, không phải bí mật.
+5. Trên GitHub, mở file `public/config/site.json`, bấm biểu tượng bút chì và dán chuỗi đó vào giữa hai dấu ngoặc
+   kép của dòng `"invitePublicKey": ""`. Bấm «Commit changes». Hoặc gửi chuỗi đó trong phiên làm việc để được làm
+   giúp qua một pull request.
+6. Quay lại trang, bấm **«Tiếp tục»**, rồi bấm **«Xuất file khoá và danh sách mã»**. Cất file `khoa-quan-ly-….json`
+   vào nơi an toàn, ví dụ ổ USB hoặc kho mật khẩu. **Mất file này mà trình duyệt cũng bị xoá thì không tạo thêm mã
+   được.**
 
-Claude sẽ:
+Mã tạo ra chỉ dùng được sau khi bước 5 đã có hiệu lực trên web (GitHub Actions triển khai xong, khoảng vài phút).
 
-1. chạy lệnh ở mục 1.2;
-2. gửi bạn **mã và link mời ngay trong chat**. Link mời dạng `https://…/#/invite/NGA-7K3P-Q9WX`; người nhận bấm
-   là mã được điền sẵn;
-3. commit file `public/config/invites.json` (chỉ có bản băm, không có mã) và mở pull request.
+> **Giữ kín khoá quản lý.** Ai có khoá (hoặc file xuất) đều tạo được mã. Không gửi khoá qua Zalo hay email, không
+> mở trang quản lý trên máy của người khác. Khoá chỉ lưu trong trình duyệt bạn đang dùng, không có trong repo,
+> không gửi đi đâu.
 
-**Mã mới chỉ dùng được sau khi bạn gộp (merge) pull request và web được triển khai lại** (GitHub Actions tự làm,
-khoảng vài phút). Mã bị thu hồi cũng chỉ hết tác dụng sau bước này.
+### 1.2 Tạo mã cho một người
 
-Claude **không lưu mã ở đâu khác**. Bạn tự lưu mã ở nơi an toàn: ghi chú điện thoại, bảng tính riêng…
-Ghi chú kèm mã («lớp K12», «chị Lan») chỉ nằm trong file `.invites.local.json` trên máy chạy lệnh. File này không
-bao giờ được đưa lên GitHub, và mất khi phiên Claude trên đám mây kết thúc.
+1. Mở `#/admin/invites`. Nếu trang hỏi khoá: dán khoá, hoặc bấm «Mở file khoá…» và chọn file đã cất.
+2. Chọn **hạn dùng**: 1 / 2 / 3 / 4 / 5 tháng (mặc định 3 tháng), **Tự chọn ngày**, hoặc **Vĩnh viễn**. Mã vĩnh viễn
+   chỉ nên dùng cho chính bạn.
+3. Gõ **ghi chú**, ví dụ «chị Lan». Ghi chú hiện ở máy người học dòng «Bản dành cho: chị Lan» và nằm trong link
+   mời. Chỉ ghi tên gọi, không ghi số điện thoại hay email.
+4. Bấm **«Tạo mã»**. Trang hiện link mời và mã.
+   - **«Sao chép»**: chép link mời để dán vào tin nhắn.
+   - **«Chia sẻ (Zalo…)»**: trên điện thoại, mở bảng chia sẻ của máy để chọn Zalo. Máy không có bảng chia sẻ (máy
+     tính) thì trang chép sẵn lời mời kèm link để bạn dán vào Zalo.
+   - **«Sao chép mã»**: chép riêng mã, khi người học muốn tự dán vào ô «Mã mời».
 
-### 1.2 Tự chạy lệnh (nếu bạn có máy đã cài Node.js)
+Mã dài khoảng 100 ký tự nên không gõ tay được; luôn gửi link hoặc sao chép–dán.
 
-```bash
-npm run invite:new -- --note "lớp K12" --count 5
-```
+### 1.3 Danh sách mã
 
-```bash
-npm run invite:new -- --note "chị Lan" --expires 2027-06-30
-```
+Bảng «Danh sách mã» có ghi chú, ngày tạo, hạn, trạng thái và nút «Sao chép link» để gửi lại.
+
+- Danh sách chỉ lưu trên trình duyệt này và trong file xuất. Sau mỗi lần tạo mã, nên xuất file lại.
+- Mở trang trên máy khác: bấm «Mở file khoá…» và chọn file xuất. Danh sách được gộp vào.
+- Trạng thái «đã kích hoạt / chưa kích hoạt» và các nút «Gỡ khoá thiết bị», «Thu hồi ngay» có từ PR «Kích hoạt qua
+  máy chủ» (mục 1.6).
+
+### 1.4 Khi hết hạn
+
+Đến hạn, mã tự hết hiệu lực, kể cả khi máy không có mạng. Người học thấy «Mã đã hết hạn, liên hệ người quản lý».
+**Tiến độ học vẫn giữ nguyên.** Muốn cho học tiếp, bạn tạo mã mới và gửi lại; người học dán mã mới là học tiếp.
+
+### 1.5 Lộ khoá quản lý
+
+1. Ở `#/admin/invites`, bấm «Khoá trang», rồi mở mục «Tạo khoá mới (khi lộ khoá cũ)» và tạo khoá mới.
+2. Thay `invitePublicKey` trong `public/config/site.json` bằng khoá công khai mới (như bước 5 ở mục 1.1).
+3. Sau khi web triển khai xong, **mọi mã ký bằng khoá cũ mất hiệu lực** ở lần mở web tiếp theo có mạng. Tạo và gửi
+   lại mã cho từng người. Tiến độ của họ vẫn giữ nguyên.
+
+### 1.6 Chặn dùng chung mã giữa nhiều máy
+
+Xem mục 6 (máy chủ kích hoạt), có từ PR «Kích hoạt qua máy chủ».
+
+### 1.7 Mã cũ dạng `NGA-XXXX-XXXX`
+
+Mã tạo bằng cách cũ (DECISIONS mục 59) vẫn dùng được như trước: nhập tay được, không gắn với máy nào. Danh sách nằm
+ở `public/config/invites.json`, chỉ có bản băm. Hiện chỉ có **một** mã cũ, mã nhận dạng `i09d2fc`. Muốn thu hồi mã
+cũ thì vẫn dùng lệnh:
 
 ```bash
 npm run invite:list
 ```
 
 ```bash
-npm run invite:revoke -- WXYZ
+npm run invite:revoke -- i09d2fc
 ```
 
-- `--note`: ghi chú để bạn nhớ mã cho ai (chỉ lưu trên máy bạn).
-- `--expires`: ngày hết hạn dạng NĂM-THÁNG-NGÀY. Hết hạn lúc 23:59 ngày đó, giờ Việt Nam. Bỏ trống = không hết hạn.
-- `--count`: số mã cần tạo (1–100).
-- `invite:revoke` nhận mã đầy đủ, 4 ký tự cuối (chỉ trên máy đã tạo mã) hoặc mã nhận dạng như `i3f9a1c` (xem
-  bằng `invite:list`).
+rồi commit `public/config/invites.json` qua pull request. Không nên tạo thêm mã cũ: dùng trang quản lý.
 
-Sau đó commit `public/config/invites.json`, đưa lên GitHub và gộp vào nhánh `main`.
+### 1.8 Người học sẽ thấy gì
 
-### 1.3 Người học sẽ thấy gì
-
-- Lần đầu mở web: màn hình «Nhập mã mời». Nhập đúng thì vào học, lần sau vào thẳng, kể cả khi không có mạng.
-- Nhập sai: báo nhẹ nhàng. Sai 5 lần liên tiếp thì phải chờ 30 giây (thời gian chờ tăng dần, tối đa 15 phút).
-- Mã hết hạn hoặc bị thu hồi: lần sau mở web (khi có mạng), trình duyệt đó phải nhập mã mới. **Tiến độ học vẫn
-  giữ nguyên.**
-- Chuyển máy bằng QR hoặc file sao lưu vẫn chạy như cũ. Máy mới cũng phải nhập mã (dùng lại mã cũ được nếu mã
-  còn hiệu lực).
+- Lần đầu mở web: màn hình «Nhập mã mời». Mở link mời rồi bấm «Vào học», hoặc dán link hay mã vào ô. Lần sau vào
+  thẳng, kể cả khi không có mạng.
+- Mã sai hoặc bị sửa: «Mã không hợp lệ». Sai 5 lần liên tiếp thì phải chờ 30 giây (thời gian chờ tăng dần, tối đa
+  15 phút).
+- Mã hết hạn: «Mã đã hết hạn, liên hệ người quản lý». **Tiến độ học giữ nguyên.**
+- Trang Cài đặt và chân mỗi trang ghi «Bản dành cho: <ghi chú>», nếu mã có ghi chú.
 - Dòng «Chưa có mã? Liên hệ người quản lý: …» chỉ hiện khi bạn điền `contact` (mục 2).
 
 ---
@@ -88,7 +119,8 @@ Web đọc file này mỗi lần mở, nên **không cần build lại**, chỉ 
     "websiteId": "",
     "host": "",
     "disabledHosts": ["yandexcloud.net"]
-  }
+  },
+  "invitePublicKey": ""
 }
 ```
 
@@ -100,6 +132,7 @@ Web đọc file này mỗi lần mở, nên **không cần build lại**, chỉ 
 | `siteUrls`                              | Địa chỉ các bản web, dùng để in link mời. Thêm địa chỉ bản Yandex khi có | Link mời chỉ in phần `#/invite/…` |
 | `analytics.websiteId`, `analytics.host` | Mã site và máy chủ Umami (mục 3)                                         | Không hỏi, không đếm gì           |
 | `analytics.disabledHosts`               | Tên miền luôn tắt bộ đếm (mặc định: bản đặt tại Nga)                     | —                                 |
+| `invitePublicKey`                       | Khoá công khai của người quản lý, lấy ở `#/admin/invites` (mục 1.1)      | Chỉ nhận mã cũ `NGA-XXXX-XXXX`    |
 
 Email để trống: bạn tự điền khi muốn.
 

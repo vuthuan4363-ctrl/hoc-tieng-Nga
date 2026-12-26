@@ -25,6 +25,11 @@ export interface SiteConfig {
   /** Địa chỉ web, dùng để in link mời. */
   siteUrls: string[];
   analytics: AnalyticsConfig;
+  /**
+   * Khoá công khai Ed25519 của người quản lý (base64url, 43 ký tự), lấy ở trang #/admin/invites. Web dùng nó để kiểm tra
+   * chữ ký của mã mời (DECISIONS mục 63). Trống thì chỉ nhận mã cũ dạng NGA-XXXX-XXXX.
+   */
+  invitePublicKey: string;
 }
 
 export const DEFAULT_SITE_CONFIG: SiteConfig = {
@@ -33,6 +38,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   githubRepo: '',
   siteUrls: [],
   analytics: { provider: 'umami', websiteId: '', host: '', disabledHosts: [] },
+  invitePublicKey: '',
 };
 
 const CACHE_KEY = 'htn-site-config';
@@ -57,6 +63,9 @@ export function parseSiteConfig(x: unknown): SiteConfig {
       host: /^https:\/\/[^/\s]+/.test(str(a.host)) ? str(a.host).replace(/\/+$/, '') : '',
       disabledHosts: list(a.disabledHosts),
     },
+    invitePublicKey: /^[A-Za-z0-9_-]{43}$/.test(str(o.invitePublicKey))
+      ? str(o.invitePublicKey)
+      : '',
   };
 }
 

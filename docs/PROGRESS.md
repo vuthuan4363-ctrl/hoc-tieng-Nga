@@ -4,6 +4,23 @@
 
 ## PR đang làm
 
+### PR «Mã mời ký số và trang quản lý» (nhánh `ma-moi-ky-so`, xếp chồng trên `an-danh-du-an`)
+
+- [x] DECISIONS mục 63: so sánh dịch vụ máy chủ kích hoạt (đề xuất Cloudflare Workers + D1, có dự phòng), thiết kế.
+- [x] Mã mời ký số Ed25519 (`src/lib/access/token.ts`, `@noble/ed25519`).
+  - Có hạn dùng và ghi chú.
+  - Chữ ký giả hay mã bị sửa đều bị từ chối.
+- [x] Trang `#/admin/invites`:
+  - khoá quản lý chỉ lưu trên trình duyệt người quản lý, có xuất / nhập file;
+  - tạo mã với hạn 1–5 tháng, tự chọn ngày, vĩnh viễn; ghi chú;
+  - nút sao chép, chia sẻ; danh sách mã.
+- [x] Cổng mã mời:
+  - nhận link, mã dài, link bị ngắt dòng và mã cũ `NGA-XXXX-XXXX`;
+  - hết hạn thì «Mã đã hết hạn, liên hệ người quản lý», tiến độ giữ nguyên.
+- [x] «Bản dành cho: <ghi chú>» ở chân trang và trang Cài đặt. Cập nhật trang Quyền riêng tư và docs/ADMIN.md mục 1.
+- [ ] Chủ dự án tạo khoá quản lý và điền `invitePublicKey` vào `public/config/site.json`.
+- [ ] PR sau: máy chủ kích hoạt (gắn mã với 1 thiết bị, gỡ khoá, thu hồi ngay).
+
 ### PR «Ẩn danh dự án» (nhánh `an-danh-du-an`, xếp chồng trên PR #35)
 
 - [x] Giao diện không còn nhắc công cụ soạn hay AI.

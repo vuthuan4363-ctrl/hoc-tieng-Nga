@@ -153,6 +153,19 @@
   outline: none;
 }
 
+.edition {
+  margin-top: var(--sp-7);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.edition span {
+  font-weight: 600;
+}
+
 /* ---------- Thanh điều hướng đáy (điện thoại) ---------- */
 .bottomNav {
   position: fixed;
