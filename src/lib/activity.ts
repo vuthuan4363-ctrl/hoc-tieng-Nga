@@ -48,6 +48,7 @@ export function addToDay(a: DayActivity, delta: Partial<Omit<DayActivity, 'day'>
     if (v) extra[k] = v;
   }
   return {
+    ...(a.v ? { v: a.v } : {}),
     ...(skills ? { skills } : {}),
     ...extra,
     day: a.day,
@@ -59,9 +60,19 @@ export function addToDay(a: DayActivity, delta: Partial<Omit<DayActivity, 'day'>
   };
 }
 
-/** Một ngày được tính là "có học" khi có XP hoặc ít nhất 60 giây. */
+/**
+ * Một ngày được tính là "có học" chỉ khi có hoạt động thật: ít nhất một câu trả lời (bài tập, thẻ
+ * ôn, lượt chơi), một phần bài học đã học xong (không tính màn «Mục tiêu»), hoặc ít nhất 1 phút
+ * học được đồng hồ học đếm. Chỉ mở bài rồi thoát không được tính.
+ *
+ * XP không còn là tiêu chí: XP nhiệm vụ hằng ngày không chứng tỏ có học. Riêng bản ghi cũ (không có
+ * `v`, ghi trước bản sửa này) chỉ có XP từ việc học thật nên vẫn được giữ để không làm đứt chuỗi cũ.
+ */
 export function isActive(a: DayActivity | undefined): boolean {
-  return !!a && (a.xp > 0 || a.seconds >= 60);
+  if (!a) return false;
+  if (a.exercises > 0 || a.reviews > 0 || (a.games ?? 0) > 0 || (a.parts ?? 0) > 0) return true;
+  if (a.seconds >= 60) return true;
+  return a.v === undefined && a.xp > 0;
 }
 
 export interface StreakInfo {

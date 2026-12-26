@@ -191,6 +191,11 @@ export interface DayActivity {
   parts?: number;
   /** Số lượt chơi trò chơi. */
   games?: number;
+  /**
+   * 2 = bản ghi có đủ bộ đếm hoạt động (exercises, reviews, parts, games), ghi từ bản sửa cách tính
+   * ngày học. Không có = bản ghi cũ: XP khi đó chỉ đến từ việc học thật.
+   */
+  v?: 2;
 }
 
 /** Ghi chú của người duyệt nội dung (trang #/admin/review). */
