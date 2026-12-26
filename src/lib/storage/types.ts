@@ -43,6 +43,11 @@ export interface Settings {
   ruKeyboard: RuKeyboardMode;
   /** App đã nhận ra máy có bàn phím tiếng Nga (người học gõ chữ Kirin bằng bàn phím của máy). */
   ruLayoutDetected: boolean;
+  /**
+   * Chấm phát âm thử nghiệm ở phần Nói: máy nghe bản ghi âm (ngay trên máy) rồi gợi ý từ nào nghe
+   * chưa rõ. Chỉ bật được sau khi tải mô hình; không tính vào điểm.
+   */
+  asr: boolean;
 }
 
 export type RuKeyboardMode = 'auto' | 'always' | 'button';
@@ -65,6 +70,7 @@ export const DEFAULT_SETTINGS: Settings = {
   tapToHear: true,
   ruKeyboard: 'auto',
   ruLayoutDetected: false,
+  asr: false,
 };
 
 export type UnitPart =

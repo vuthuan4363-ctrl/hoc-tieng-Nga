@@ -1,13 +1,16 @@
 /**
  * Ghi âm giọng người học (MediaRecorder), phát lại cạnh audio mẫu và vẽ dạng sóng để so sánh.
  * Âm thanh chỉ nằm trong bộ nhớ của tab — không lưu, không gửi đi đâu.
- * Nhận dạng giọng nói không làm: chưa có cách chạy hoàn toàn trong trình duyệt mà không cần máy chủ (docs/DECISIONS.md).
+ * Nếu người học đã bật «Chấm phát âm (thử nghiệm)» trong Cài đặt, máy nghe bản ghi ngay trong trình
+ * duyệt rồi đưa gợi ý (DECISIONS mục 56); không chấm điểm.
  */
 import { Mic, Play, Square } from 'lucide-preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { AudioButton } from '../../components/AudioButton';
 import { Button } from '../../components/ui';
 import { audioUrl, type PlayRequest } from '../../lib/audio';
+import { useSettings } from '../../lib/store';
+import { SpeechHint, type HintState } from '../asr/SpeechHint';
 import p from '../pages.module.css';
 
 const MAX_SECONDS = 30;
@@ -89,6 +92,8 @@ export function Recorder({ reference }: { reference?: PlayRequest }) {
   const [err, setErr] = useState<string | null>(null);
   const [secs, setSecs] = useState(0);
   const playerRef = useRef<HTMLAudioElement>(null);
+  const { asr } = useSettings();
+  const [hint, setHint] = useState<HintState | null>(null);
 
   useEffect(() => () => void (url && URL.revokeObjectURL(url)), [url]);
 
@@ -121,8 +126,37 @@ export function Recorder({ reference }: { reference?: PlayRequest }) {
       <p class="muted">Trình duyệt này không hỗ trợ ghi âm. Bạn vẫn có thể nghe mẫu và đọc theo.</p>
     );
 
+  /** Chấm phát âm thử nghiệm: chỉ chạy khi đã bật, mọi xử lý ở ngay trên máy. */
+  const listen = async (buf: ArrayBuffer) => {
+    setHint({ status: 'working' });
+    try {
+      const [{ asrReady }, { recognize }, { to16kMono }, { compareSpeech }] = await Promise.all([
+        import('../../lib/asr/model'),
+        import('../../lib/asr/engine'),
+        import('../../lib/asr/audio16k'),
+        import('../../lib/asr/score'),
+      ]);
+      if (!(await asrReady())) {
+        setHint({
+          status: 'error',
+          message: 'Mô hình chấm phát âm chưa có trên máy này. Hãy tải lại trong Cài đặt.',
+        });
+        return;
+      }
+      const words = await recognize(await to16kMono(buf));
+      setHint({
+        status: 'done',
+        heard: words.map((w) => w.text).join(' '),
+        hint: reference ? compareSpeech(reference.text, words) : null,
+      });
+    } catch {
+      setHint({ status: 'error', message: 'Máy chưa nghe được bản ghi này. Hãy thử ghi lại.' });
+    }
+  };
+
   const start = async () => {
     setErr(null);
+    setHint(null);
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       const r = new MediaRecorder(stream);
@@ -134,7 +168,9 @@ export function Recorder({ reference }: { reference?: PlayRequest }) {
         if (url) URL.revokeObjectURL(url);
         setUrl(URL.createObjectURL(blob));
         setRec(null);
-        setMine(await peaks(await blob.arrayBuffer()));
+        const buf = await blob.arrayBuffer();
+        setMine(await peaks(buf.slice(0)));
+        if (asr) void listen(buf);
       };
       setSecs(0);
       r.start();
@@ -170,6 +206,7 @@ export function Recorder({ reference }: { reference?: PlayRequest }) {
       )}
       {err && <p role="alert">{err}</p>}
       {url && <audio ref={playerRef} src={url} preload="auto" />}
+      {hint && <SpeechHint state={hint} />}
       {(ref || mine) && (
         <div class="stack" style={{ gap: 'var(--sp-2)' }}>
           <Wave data={ref} label="Dạng sóng giọng mẫu" />

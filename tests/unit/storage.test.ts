@@ -94,6 +94,7 @@ describe('backup', () => {
       tapToHear: true,
       ruKeyboard: 'auto' as const,
       ruLayoutDetected: false,
+      asr: false,
     },
     meta: {},
     units: [],
