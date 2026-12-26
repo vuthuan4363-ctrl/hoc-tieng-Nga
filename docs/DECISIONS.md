@@ -746,3 +746,27 @@ Mỗi mục: quyết định — lý do — hệ quả.
         - múi giờ Moskva, ngôn ngữ ru-RU và cấu hình trống thì không hỏi, không gửi;
         - không kèm mã mời hay chữ người học gõ.
       - Mọi test khác chạy với cấu hình thật (trống) và vẫn yêu cầu không có request ra ngoài.
+
+61. **Góp ý bằng link, không máy chủ** (PR «Quản lý truy cập và thống kê», phần 3, 2026-12-26; chủ dự án yêu cầu).
+    - **Nơi đặt:**
+      - Form ngắn ở trang Thêm.
+      - Cuối mỗi Unit, phần Tổng kết, sau nút «Góp ý về bài này».
+    - **Nội dung form:**
+      - Loại: lỗi nội dung / lỗi phát âm / đề xuất / khác.
+      - Nội dung: tối đa 1 500 ký tự, để link không quá dài.
+      - Tự kèm mã Unit, nơi góp ý và phiên bản app. Không kèm dữ liệu cá nhân, tiến độ hay mã mời.
+    - **Cách gửi:**
+      - Có `feedbackEmail` trong `public/config/site.json` → nút «Gửi qua email» mở link `mailto:` điền sẵn tiêu đề
+        và nội dung.
+      - Có `githubRepo` → nút «Gửi qua GitHub» mở `https://github.com/<repo>/issues/new?title=…&body=…` ở tab mới.
+      - App không tự gửi gì, không gọi máy chủ nào: người học xem lại rồi tự bấm gửi trong ứng dụng email hoặc trên
+        GitHub.
+      - Email để trống, chủ dự án tự điền. `githubRepo` mặc định là repo của dự án.
+    - **Giới hạn:**
+      - Gửi qua email thì người nhận thấy địa chỉ email của người gửi.
+      - Issue GitHub là công khai và cần tài khoản GitHub. Form ghi rõ cả hai điều này.
+      - Máy không có ứng dụng email thì link `mailto:` không mở được gì.
+    - **Kiểm thử:**
+      - `tests/unit/feedback.test.ts`: mã hoá link.
+      - `tests/e2e/feedback.spec.ts`: href điền sẵn, chặn gửi khi chưa viết, form cuối Unit kèm mã Unit. Fixture chặn
+        request ngoài xác nhận không có request nào.

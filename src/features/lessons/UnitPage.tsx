@@ -33,6 +33,7 @@ import { OfflineUnit } from './OfflineUnit';
 import { Recorder } from './Recorder';
 import { noBreakHyphens } from '../../lib/nobr';
 import { partClosed, partDone, partOpened } from '../../lib/analytics';
+import { Feedback } from '../feedback/Feedback';
 
 interface PartProps {
   unit: Unit;
@@ -441,6 +442,9 @@ function Summary({ unit, progress, locked }: PartProps) {
         }}
       />
       {celebrate && <Celebration unit={unit} onClose={() => setCelebrate(false)} />}
+      <Card>
+        <Feedback unitId={unit.id} where={`Unit ${unit.id}, phần Tổng kết`} collapsed />
+      </Card>
     </div>
   );
 }

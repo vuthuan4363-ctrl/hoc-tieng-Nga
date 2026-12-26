@@ -13,6 +13,8 @@ import {
 } from 'lucide-preact';
 import { href } from '../../app/router';
 import p from '../pages.module.css';
+import { Feedback } from '../feedback/Feedback';
+import { Card } from '../../components/ui';
 
 const ITEMS = [
   {
@@ -97,6 +99,9 @@ export default function MorePage() {
           </li>
         ))}
       </ul>
+      <Card>
+        <Feedback where="trang Thêm" />
+      </Card>
     </section>
   );
 }
