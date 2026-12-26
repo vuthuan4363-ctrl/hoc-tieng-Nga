@@ -39,7 +39,7 @@
   - nhận link, mã dài, link bị ngắt dòng và mã cũ `NGA-XXXX-XXXX`;
   - hết hạn thì «Mã đã hết hạn, liên hệ người quản lý», tiến độ giữ nguyên.
 - [x] «Bản dành cho: <ghi chú>» ở chân trang và trang Cài đặt. Cập nhật trang Quyền riêng tư và docs/ADMIN.md mục 1.
-- [ ] Chủ dự án tạo khoá quản lý và gửi khoá công khai; sẽ điền `invitePublicKey` vào `public/config/site.json`.
+- [x] Chủ dự án tạo khoá quản lý; đã điền khoá công khai vào `invitePublicKey` (`public/config/site.json`).
 - [x] PR sau: máy chủ kích hoạt, nhánh `kich-hoat-may-chu` (mục trên).
 
 ### PR «Ẩn danh dự án» (nhánh `an-danh-du-an`, xếp chồng trên PR #35)
