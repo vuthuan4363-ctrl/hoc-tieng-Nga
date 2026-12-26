@@ -168,7 +168,7 @@ báo dung lượng audio từng cấp.
 | 3a-5 | A2-13…A2-17 (chuyển động) + trò chơi «Động từ chuyển động»                                            | khối khó nhất, có thể tách đôi |
 | 3a-6 | A2-18…A2-24 (so sánh, câu phức, thời gian, -ся, ôn tập)                                               | 7 Unit, có thể tách đôi        |
 | 3a-7 | 10 truyện A2 (7 tự soạn, 3 Толсто́й)                                                                   | cần nguồn văn bản (câu 3)      |
-| 3a-8 | Thi thử Базовый + chế độ «thi như thật» (cho cả A1)                                                   |                                |
+| 3a-8 | Thi thử Базовый + chế độ «thi như thật» (cho cả A1)                                                   | PR mở (2026-12-26)             |
 | 3a-9 | Trò chơi «Hội thoại nhập vai», rà ngân hàng xếp lớp A2, kiểm tra cuối giai đoạn                       | Định nghĩa hoàn thành (mục 13) |
 
 - **Tổng:** khoảng **9 PR**, có thể thành 10–11 nếu tách đôi 3a-5 hoặc 3a-6.

@@ -42,6 +42,10 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     chính thức hiện hành của Bộ Giáo dục Nga, nên con số này chỉ là ước lượng và có thể chỉnh trong file. Bài thi thử
     là đề tự soạn theo cấu trúc năm phần, ngắn hơn đề thật; chủ dự án có muốn bổ sung số câu cho sát thời lượng thi
     thật không?
+    _Bổ sung 26/12/2026 (đề A2, `a2.json`):_ cũng đặt 66%. Số câu và thời gian từng phần (50/45/35/50/25 phút) là ước
+    tính. Phiên làm việc không mở được các bản mô tả định dạng ТРКИ Ба́зовый đăng công khai (máy chủ của các trường
+    không nằm trong danh sách mạng được phép), nên chưa đối chiếu. Nếu chủ dự án có bản mô tả chính thức, tôi sẽ chỉnh
+    số câu và thời gian cho khớp.
 13. **Nguồn văn bản truyện Толсто́й cho thư viện đọc A2** (`docs/PLAN-A2.md` mục 5, 9). Các câu khác của kế hoạch A2 đã
     được duyệt (DECISIONS mục 37). Còn câu này: mạng phiên làm việc không mở được ru.wikisource.org hay archive.org;
     chủ dự án chọn cho phép một host, hay thay 3 truyện bằng truyện tự soạn. Cần trả lời trước PR 3a-7.

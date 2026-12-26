@@ -608,3 +608,26 @@ Mỗi mục: quyết định — lý do — hệ quả.
       `tests/e2e/install.spec.ts` (lời mời sau Unit đầu tiên, đổi loại máy, ba lối mở lại; axe).
     - **Chưa kiểm** trên iPhone và Android thật: phiên chỉ có Chromium trên máy chủ. Tên mục menu ghi theo giao diện
       tiếng Việt phổ biến của Safari/Chrome và có ghi chú «tên mục khác nhau tuỳ phiên bản».
+
+58. **Thi thử Ба́зовый và chế độ «thi như thật»** (PLAN-A2 3a-8, 2026-12-26).
+    - **Đề A2** (`content/exam/a2.json`):
+      - tự soạn theo năm phần của ТРКИ, không chép đề thật;
+      - mỗi câu từ vựng–ngữ pháp có `grammarPoint` trỏ về điểm ngữ pháp của một Unit A2. `validate:content` báo lỗi nếu
+        điểm đó không tồn tại hoặc thuộc cấp cao hơn;
+      - `build:content` thêm vào `exam.json` bảng `points` (tên điểm, Unit), để trang kết quả hiện tên và liên kết mà
+        không phải tải mọi Unit.
+    - **Thi như thật** (`#/exam/<cấp>/real`, A1 và A2):
+      - Tuỳ chọn, mặc định tắt (ô chọn ở trang đề). Cách luyện từng phần cũ vẫn giữ nguyên.
+      - Làm lần lượt năm phần. Mỗi phần có đồng hồ «đã làm / còn», ẩn được (`role="timer"`, `aria-live="off"`
+        để trình đọc màn hình không đọc mỗi giây). Hết giờ gợi ý chỉ hiện một dòng nhắc, không khoá bài, không đếm
+        ngược gây áp lực (CLAUDE.md mục 7).
+      - Ba phần chấm tự động không báo đúng/sai cho tới khi nộp phần (`deferred` trong ChromeContext: Feedback ẩn,
+        trả lời xong sang câu sau). Phần viết vẫn tự chấm từng bài như cũ. Phần nói tự chấm theo tiêu chí
+        (component `SpeakingTasks` dùng chung với cách luyện từng phần).
+      - Nộp sớm có hộp hỏi lại; câu chưa làm tính sai. «Tạm dừng» giữ câu đang làm trong bộ nhớ trang; rời trang thì
+        mất lượt thi đang làm (ghi rõ ở màn hình bắt đầu). Chọn cách này vì đơn giản, không phải lưu trạng thái dở.
+      - Không cộng XP, không tính ngày học khi đang thi. Câu sai chỉ vào Sổ lỗi sai và FSRS khi người học bấm «Đưa vào
+        ôn tập» (`reviewExamMistakes`; dùng chung `saveMistake` với `recordExercise`).
+      - Câu sai nhóm theo điểm ngữ pháp, nhóm nhiều câu lên trước. Đề A1 chưa gắn điểm ngữ pháp nên nhóm theo phần.
+      - Kết quả lưu vào meta `examHistory:<cấp>` (20 lần gần nhất, nằm trong file sao lưu, không đổi phiên bản sao
+        lưu) và cập nhật điểm cao nhất từng phần (`exam:<cấp>`).
