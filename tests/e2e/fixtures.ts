@@ -4,8 +4,18 @@
  */
 import AxeBuilder from '@axe-core/playwright';
 import { test as base, expect, type Page } from '@playwright/test';
+import { setupAccess } from './access';
 
-export const test = base.extend<{ external: string[] }>({
+export const test = base.extend<{ external: string[]; unlocked: boolean; access: undefined }>({
+  /** Mặc định trình duyệt đã nhập mã mời; test màn hình mã mời đặt `test.use({ unlocked: false })`. */
+  unlocked: [true, { option: true }],
+  access: [
+    async ({ context, unlocked }, use) => {
+      await setupAccess(context, { unlocked });
+      await use(undefined);
+    },
+    { auto: true },
+  ],
   external: [
     async ({ context, baseURL }, use) => {
       const origin = new URL(baseURL!).origin;

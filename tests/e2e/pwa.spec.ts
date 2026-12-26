@@ -1,10 +1,20 @@
 import { closeSync, openSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { test as base, expect, type Page } from '@playwright/test';
+import { setupAccess } from './access';
 import { expectNoSeriousA11y } from './fixtures';
 
 /** Thông báo PWA: cần service worker thật. */
-const test = base.extend({});
+const test = base.extend<{ access: undefined }>({
+  // Đã nhập mã mời (danh sách mã thử), như các test khác.
+  access: [
+    async ({ context }, use) => {
+      await setupAccess(context);
+      await use(undefined);
+    },
+    { auto: true },
+  ],
+});
 test.use({ serviceWorkers: 'allow' });
 test.describe.configure({ mode: 'serial' });
 

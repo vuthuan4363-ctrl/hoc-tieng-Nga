@@ -631,3 +631,47 @@ Mỗi mục: quyết định — lý do — hệ quả.
       - Câu sai nhóm theo điểm ngữ pháp, nhóm nhiều câu lên trước. Đề A1 chưa gắn điểm ngữ pháp nên nhóm theo phần.
       - Kết quả lưu vào meta `examHistory:<cấp>` (20 lần gần nhất, nằm trong file sao lưu, không đổi phiên bản sao
         lưu) và cập nhật điểm cao nhất từng phần (`exam:<cấp>`).
+
+59. **Mã mời: rào nhẹ trước mọi trang** (PR «Quản lý truy cập và thống kê», phần 1, 2026-12-26; chủ dự án yêu cầu).
+    - **Cách chạy:**
+      - Lần đầu mở web chỉ hiện màn hình «Nhập mã mời» (`src/app/Root.tsx`, `src/features/access/`), ở mọi đường
+        dẫn, kể cả `#/admin/*`.
+      - Trước khi nhập đúng mã, app học (bài học, audio, service worker) chưa được gắn vào trang. Chỉ có JS khung, font
+        và hai file cấu hình nhỏ được tải.
+      - Mã đúng được ghi vào localStorage (`htn-access`: mã nhận dạng công khai, ngày hết hạn). Lần sau vào thẳng,
+        kể cả offline. Nằm ngoài IndexedDB nên file sao lưu và chuyển máy bằng QR không mang theo: máy mới phải nhập
+        mã, tiến độ học không bị ảnh hưởng.
+      - Mỗi lần mở web, nếu có mạng, app tải lại `config/invites.json` (không qua bộ nhớ đệm, không nằm trong
+        precache). Mã đã thu hồi hoặc không còn trong danh sách → về màn hình mã mời, kèm lời báo «tiến độ vẫn còn
+        nguyên». Hết hạn được kiểm tra cả khi offline (ngày hết hạn lưu kèm).
+      - Link mời `#/invite/<mã>` điền sẵn mã rồi xoá mã khỏi thanh địa chỉ và lịch sử trình duyệt.
+      - Sai 5 lần liên tiếp thì phải chờ 30 giây; mỗi lần sai thêm, thời gian chờ gấp đôi, tối đa 15 phút. Lưu ở
+        localStorage nên tải lại trang vẫn phải chờ.
+      - Gõ bằng bàn phím Nga vẫn nhận: chữ Kirin trông giống Latin (А, В, Е, К, М, Н, Р, С, Т, Х…) được đổi về Latin.
+    - **Lưu mã:**
+      - Repo chỉ có bản băm PBKDF2-HMAC-SHA-256 (muối 16 byte, 100 000 vòng) của mã trong `public/config/invites.json`,
+        cùng ngày tạo, ngày hết hạn, ngày thu hồi.
+      - Dùng một muối chung cho cả file (thay vì muối riêng từng mã), để trình duyệt chỉ băm một lần cho mỗi lần thử.
+        Nhiều vòng lặp làm việc dò mã từ bản băm công khai tốn thời gian hơn SHA-256 một vòng.
+      - Mã: `NGA-XXXX-XXXX`, 8 ký tự từ 31 chữ và số dễ đọc (bỏ 0, O, 1, I, L), khoảng 8,5 × 10¹¹ khả năng.
+      - Mã dạng chữ và ghi chú chỉ nằm trong `.invites.local.json` (đã .gitignore) trên máy chạy lệnh. Phiên làm việc
+        trên đám mây mất file này khi kết thúc; vẫn thu hồi được bằng mã đầy đủ hoặc mã nhận dạng.
+    - **Lệnh:** `npm run invite:new -- --note "…" [--expires NĂM-THÁNG-NGÀY] [--count N]`, `invite:list`,
+      `invite:revoke -- <mã | 4 ký tự cuối | mã nhận dạng>` (`scripts/invite.ts`; hướng dẫn: `docs/ADMIN.md`).
+    - **Giới hạn (nói rõ với chủ dự án):**
+      - Đây là rào nhẹ. Web là trang tĩnh và repo đang công khai, nên người rành kỹ thuật vẫn vượt qua được: sửa
+        localStorage, đọc mã nguồn, hoặc tải thẳng file dữ liệu và audio theo đường dẫn. Rào này chỉ chặn người vô
+        tình có link.
+      - Mã mới và mã thu hồi chỉ có hiệu lực sau khi commit `invites.json` và web được triển khai lại.
+      - Lần đầu nhập mã cần có mạng.
+    - **Không cho công cụ tìm kiếm lập chỉ mục:** `<meta name="robots" content="noindex, nofollow">` và `robots.txt`
+      `Disallow: /`. Lighthouse bỏ mục SEO `is-crawlable` (chặn lập chỉ mục là có chủ ý). Lighthouse đo thêm màn hình mã
+      mời, rồi ghi trạng thái «đã nhập mã» vào trình duyệt đo để đo các trang của app.
+    - **Kiểm thử:**
+      - e2e dùng danh sách mã thử (bản băm sinh lúc chạy test, `tests/e2e/access.ts`), thay cho file thật bằng
+        `context.route`. Mặc định trình duyệt test đã nhập mã.
+      - `invite.spec.ts` kiểm tra:
+        - chưa có mã thì không vào được trang nào, không tải dữ liệu hay audio, không cài service worker;
+        - mã đúng, mã sai, mã hết hạn, mã thu hồi;
+        - link mời; giới hạn số lần thử; dòng liên hệ.
+      - `invite-offline.spec.ts`: offline sau khi nhập mã.
