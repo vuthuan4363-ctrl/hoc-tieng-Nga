@@ -132,3 +132,9 @@ Bản thu người thật (`public/audio/human/`) được dùng thay cho giọn
 | prettier                                                                                                                                         | 3.10.3    | MIT                                                                                                         |
 | ffmpeg (libmp3lame) — mã hoá mp3 lúc build, cài từ hệ điều hành                                                                                  | —         | LGPL/GPL (công cụ, không phân phối)                                                                         |
 | wordlist-english (danh sách SCOWL mức 10–35 của Kevin Atkinson) — kiểm tra không lọt chữ tiếng Anh ra giao diện, chỉ dùng trong validate và test | 1.2.1     | Gói: MIT; danh sách SCOWL: giấy phép kiểu MIT/BSD của SCOWL (xem `node_modules/wordlist-english/Copyright`) |
+
+## 7. Dịch vụ bên ngoài lúc chạy
+
+- **Umami Cloud** (umami.is): bộ đếm ẩn danh, **chỉ khi chủ dự án bật trong `public/config/site.json` và người học
+  đồng ý** (DECISIONS mục 60). App không đóng gói hay tải mã nào của Umami; chỉ gửi số liệu tới API của dịch vụ.
+  Mã nguồn máy chủ Umami: github.com/umami-software/umami (giấy phép MIT). Hiện chưa bật.
