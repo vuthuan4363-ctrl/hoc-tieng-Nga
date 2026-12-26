@@ -1,0 +1,214 @@
+{
+  "$schema": "../../schema/json/story.schema.json",
+  "id": "lib-v-metro",
+  "level": "a2",
+  "order": 5,
+  "titleRu": "Я потеря́лась в метро́",
+  "titleVi": "Mình bị lạc trong tàu điện ngầm",
+  "summary": "Tuần đầu ở Moskva, Lan mải đọc sách trên tàu điện ngầm và phải tìm đường quay lại.",
+  "after": "a2-17",
+  "minutes": 7,
+  "source": {
+    "kind": "self"
+  },
+  "voice": "xenia",
+  "paragraphs": [
+    {
+      "ru": "В пе́рвую неде́лю в Москве́ я ещё пло́хо зна́ла го́род. Одна́жды мне на́до бы́ло пое́хать в посо́льство. Я вы́шла из общежи́тия ра́но у́тром и вошла́ в метро́.",
+      "vi": "Tuần đầu ở Moskva, mình còn chưa thạo đường. Một hôm mình phải lên đại sứ quán. Mình ra khỏi ký túc xá từ sáng sớm và xuống tàu điện ngầm.",
+      "note": "Вы́йти из (ra khỏi) và войти́ в (đi vào) — A2-17."
+    },
+    {
+      "ru": "На ста́нции «Университе́т» я се́ла в по́езд. Мне на́до бы́ло е́хать пять ста́нций, а пото́м сде́лать переса́дку. Снача́ла я счита́ла ста́нции, но пото́м начала́ чита́ть кни́гу… и забы́ла счита́ть.",
+      "vi": "Ở ga «Đại học», mình lên tàu. Mình phải đi năm ga, rồi chuyển tuyến. Lúc đầu mình còn đếm ga, nhưng rồi mình giở sách ra đọc… và quên luôn việc đếm."
+    },
+    {
+      "ru": "Когда́ я подняла́ глаза́, по́езд стоя́л на како́й-то ста́нции. Я вы́шла из ваго́на и посмотре́ла на схе́му. Я прое́хала свою́ ста́нцию!",
+      "vi": "Khi mình ngẩng lên, tàu đang đỗ ở một ga nào đó. Mình bước ra khỏi toa và nhìn sơ đồ. Mình đã đi quá ga cần xuống rồi!"
+    },
+    {
+      "ru": "Я уви́дела же́нщину в фо́рме и спроси́ла, как дое́хать до посо́льства. «Перейди́те на другу́ю сто́рону платфо́рмы, — сказа́ла она́. — Поезжа́йте обра́тно две ста́нции, там бу́дет переса́дка».",
+      "vi": "Mình thấy một chị mặc đồng phục và hỏi chị ấy đường đến đại sứ quán. «Em sang phía bên kia sân ga, — chị ấy nói. — Đi ngược lại hai ga, ở đó em chuyển tuyến».",
+      "note": "Дое́хать до + cách 2: đi (bằng xe) đến tận nơi; перейти́ на: đi sang (bên kia) — A2-17."
+    },
+    {
+      "ru": "Я перешла́ на другу́ю сто́рону и на э́тот раз внима́тельно слу́шала назва́ния ста́нций. Пото́м я сде́лала переса́дку и дое́хала до ну́жной ста́нции.",
+      "vi": "Mình sang bên kia, và lần này chăm chú nghe tên từng ga. Sau đó mình chuyển tuyến và đến được đúng ga cần xuống."
+    },
+    {
+      "ru": "В посо́льство я пришла́ на полчаса́ по́зже. Но охра́нник то́лько улыбну́лся: «Ничего́. В пе́рвый раз все теря́ются».",
+      "vi": "Mình đến đại sứ quán muộn nửa tiếng. Nhưng anh bảo vệ chỉ mỉm cười: «Không sao đâu. Lần đầu ai cũng lạc cả»."
+    },
+    {
+      "ru": "Тепе́рь я е́зжу на метро́ ка́ждый день и зна́ю схе́му почти́ наизу́сть. В по́езде я бо́льше не чита́ю, я слу́шаю назва́ния ста́нций. Ну, иногда́ чита́ю. Но о́чень внима́тельно!",
+      "vi": "Giờ ngày nào mình cũng đi tàu điện ngầm và thuộc sơ đồ gần như lòng bàn tay. Trên tàu mình không đọc sách nữa, mình nghe tên ga. À, thỉnh thoảng vẫn đọc. Nhưng rất cẩn thận!"
+    }
+  ],
+  "glossary": [
+    {
+      "ru": "переса́дка",
+      "vi": "chuyển tuyến"
+    },
+    {
+      "ru": "наизу́сть",
+      "vi": "thuộc lòng"
+    },
+    {
+      "ru": "почти́",
+      "vi": "gần như"
+    },
+    {
+      "ru": "полчаса́",
+      "vi": "nửa tiếng"
+    },
+    {
+      "ru": "подняла́ глаза́",
+      "vi": "ngẩng lên (nghĩa đen: nâng mắt lên)"
+    },
+    {
+      "ru": "спроси́ла",
+      "vi": "hỏi (quá khứ, nữ)"
+    },
+    {
+      "ru": "на другу́ю сто́рону",
+      "vi": "sang phía bên kia"
+    }
+  ],
+  "questions": [
+    {
+      "id": "lib-v-metro.q01",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 1,
+      "prompt": "Куда́ е́хала Лан?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В посо́льство.",
+          "correct": true,
+          "explain": "Мне на́до бы́ло пое́хать в посо́льство."
+        },
+        {
+          "text": "В университе́т.",
+          "correct": false,
+          "explain": "«Университе́т» là tên ga Lan lên tàu."
+        },
+        {
+          "text": "В библиоте́ку.",
+          "correct": false,
+          "explain": "Truyện không nhắc thư viện."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-v-metro.q02",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Почему́ Лан прое́хала свою́ ста́нцию?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Она́ чита́ла кни́гу и забы́ла счита́ть ста́нции.",
+          "correct": true,
+          "explain": "Пото́м начала́ чита́ть кни́гу… и забы́ла счита́ть."
+        },
+        {
+          "text": "Она́ спала́ в по́езде.",
+          "correct": false,
+          "explain": "Lan không ngủ; cô đọc sách."
+        },
+        {
+          "text": "По́езд не останови́лся.",
+          "correct": false,
+          "explain": "Truyện không nói như vậy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-v-metro.q03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Что сказа́ла же́нщина в фо́рме?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Е́хать обра́тно две ста́нции.",
+          "correct": true,
+          "explain": "Поезжа́йте обра́тно две ста́нции, там бу́дет переса́дка."
+        },
+        {
+          "text": "Вы́йти из метро́ и взять такси́.",
+          "correct": false,
+          "explain": "Chị nhân viên chỉ đường đi bằng tàu điện ngầm."
+        },
+        {
+          "text": "Е́хать да́льше пять ста́нций.",
+          "correct": false,
+          "explain": "Lan phải đi ngược lại (обра́тно), không đi tiếp."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-v-metro.q04",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В посо́льство я пришла́ на полчаса́ по́зже. Но охра́нник то́лько улыбну́лся: «Ничего́. В пе́рвый раз все теря́ются».",
+      "translation": "Mình đến đại sứ quán muộn nửa tiếng. Nhưng anh bảo vệ chỉ mỉm cười: «Không sao đâu. Lần đầu ai cũng lạc cả».",
+      "statements": [
+        {
+          "text": "Lan đến muộn nửa tiếng.",
+          "answer": "true",
+          "explain": "Я пришла́ на полчаса́ по́зже."
+        },
+        {
+          "text": "Anh bảo vệ rất tức giận.",
+          "answer": "false",
+          "explain": "Anh ấy chỉ mỉm cười: улыбну́лся."
+        },
+        {
+          "text": "Lan phải chờ hai tiếng ở đại sứ quán.",
+          "answer": "ni",
+          "explain": "Truyện không nói Lan chờ bao lâu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-v-metro.q05",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các sự việc theo đúng thứ tự trong truyện.",
+      "skill": "reading",
+      "difficulty": 1,
+      "items": [
+        "Лан се́ла в по́езд.",
+        "Лан начала́ чита́ть кни́гу.",
+        "Лан посмотре́ла на схе́му.",
+        "Лан перешла́ на другу́ю сто́рону платфо́рмы."
+      ],
+      "translation": [
+        "Lan lên tàu.",
+        "Lan bắt đầu đọc sách.",
+        "Lan nhìn sơ đồ.",
+        "Lan sang phía bên kia sân ga."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

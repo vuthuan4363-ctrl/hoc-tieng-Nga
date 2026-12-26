@@ -1,0 +1,202 @@
+{
+  "$schema": "../../schema/json/story.schema.json",
+  "id": "lib-koshka-v-chemodane",
+  "level": "a2",
+  "order": 4,
+  "titleRu": "Ко́шка в чемода́не",
+  "titleVi": "Con mèo trong vali",
+  "summary": "Kỳ nghỉ ở nhà bà của Katya kết thúc, nhưng trong hành lý của Lan lại có thêm một hành khách.",
+  "after": "a2-15",
+  "minutes": 7,
+  "source": {
+    "kind": "self"
+  },
+  "voice": "kseniya",
+  "paragraphs": [
+    {
+      "ru": "Ле́том мы с Ка́тей е́здили к её ба́бушке в Каза́нь. Мы е́хали на по́езде всю ночь. Ба́бушка живёт одна́ в ста́ром до́ме с больши́м са́дом и с ко́шкой Му́ркой.",
+      "vi": "Mùa hè, mình với Katya đi thăm bà của Katya ở Kazan. Bọn mình đi tàu suốt đêm. Bà sống một mình trong ngôi nhà cũ có khu vườn rộng và con mèo Murka.",
+      "note": "Е́здили (đi rồi về) khác е́хали (đang trên đường đi một chiều) — A2-13."
+    },
+    {
+      "ru": "Неде́лю мы отдыха́ли: пла́вали в реке́, ходи́ли в музе́и, е́ли пироги́ ба́бушки. Му́рка всё вре́мя ходи́ла за мной. Ка́тя смея́лась: «Она́ тебя́ лю́бит!»",
+      "vi": "Bọn mình nghỉ ngơi cả tuần: bơi ở sông, đi thăm bảo tàng, ăn bánh nướng bà làm. Murka cứ lẽo đẽo theo mình suốt. Katya cười: «Nó quý cậu đấy!»"
+    },
+    {
+      "ru": "В после́дний день мы собира́ли ве́щи. Я положи́ла в чемода́н оде́жду, кни́ги и пода́рки для друзе́й. Чемода́н стоя́л откры́тый, а я была́ на ку́хне и пила́ чай.",
+      "vi": "Ngày cuối, bọn mình thu dọn đồ đạc. Mình xếp vào vali quần áo, sách và quà cho bạn bè. Vali để mở, còn mình đang ở trong bếp uống trà."
+    },
+    {
+      "ru": "Пото́м я закры́ла чемода́н, и мы пое́хали на вокза́л. Ба́бушка нас провожа́ла. «А где Му́рка?» — сказа́ла она́. Мы не зна́ли. Мо́жет быть, в саду́?",
+      "vi": "Sau đó mình đóng vali, rồi bọn mình ra ga. Bà tiễn bọn mình. «Ơ, Murka đâu rồi?» — bà nói. Bọn mình không biết. Có lẽ ở ngoài vườn?"
+    },
+    {
+      "ru": "В по́езде я везла́ чемода́н к своему́ ме́сту, и вдруг он сказа́л: «Мя́у!» Я откры́ла его́. Там сиде́ла Му́рка и смотре́ла на меня́ больши́ми глаза́ми.",
+      "vi": "Trên tàu, mình đang kéo vali về chỗ ngồi thì bỗng nó kêu: «Meo!» Mình mở ra. Murka ngồi trong đó, tròn mắt nhìn mình.",
+      "note": "Везти́ чемода́н: kéo / chở vali (có bánh xe) — A2-15."
+    },
+    {
+      "ru": "Что де́лать? По́езд уже́ е́хал. Ка́тя позвони́ла ба́бушке. Ба́бушка до́лго смея́лась, а пото́м сказа́ла: «Ничего́. Пусть Му́рка живёт у вас до ле́та».",
+      "vi": "Làm sao bây giờ? Tàu đã chạy rồi. Katya gọi cho bà. Bà cười mãi, rồi bảo: «Không sao. Cứ để Murka ở với các cháu đến mùa hè»."
+    },
+    {
+      "ru": "Тепе́рь Му́рка живёт в на́шей ко́мнате в общежи́тии. Ка́ждое у́тро она́ спит на моём чемода́не. На вся́кий слу́чай: вдруг мы опя́ть куда́-нибудь пое́дем?",
+      "vi": "Giờ Murka sống trong phòng bọn mình ở ký túc xá. Sáng nào nó cũng nằm ngủ trên vali của mình. Phòng khi bọn mình lại đi đâu đó thì sao?"
+    }
+  ],
+  "glossary": [
+    {
+      "ru": "собира́ли ве́щи",
+      "vi": "thu dọn hành lý"
+    },
+    {
+      "ru": "провожа́ла",
+      "vi": "tiễn (quá khứ, nữ)"
+    },
+    {
+      "ru": "на вся́кий слу́чай",
+      "vi": "phòng khi, để chắc ăn"
+    },
+    {
+      "ru": "смея́лась",
+      "vi": "cười (quá khứ, nữ)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "lib-koshka-v-chemodane.q01",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 1,
+      "prompt": "Где живёт ба́бушка Ка́ти?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В Каза́ни.",
+          "correct": true,
+          "explain": "Мы е́здили к её ба́бушке в Каза́нь."
+        },
+        {
+          "text": "В Москве́.",
+          "correct": false,
+          "explain": "Lan và Katya sống ở Moskva; bà ở Kazan."
+        },
+        {
+          "text": "В общежи́тии.",
+          "correct": false,
+          "explain": "Bà sống trong ngôi nhà cũ có vườn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-koshka-v-chemodane.q02",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Почему́ Му́рка была́ в чемода́не?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Чемода́н стоя́л откры́тый.",
+          "correct": true,
+          "explain": "Чемода́н стоя́л откры́тый, а я была́ на ку́хне и пила́ чай."
+        },
+        {
+          "text": "Ка́тя положи́ла её туда́.",
+          "correct": false,
+          "explain": "Không ai đặt Murka vào; nó tự chui vào vali đang mở."
+        },
+        {
+          "text": "Ба́бушка подари́ла её Лан.",
+          "correct": false,
+          "explain": "Bà cũng đang đi tìm Murka."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-koshka-v-chemodane.q03",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Неде́лю мы отдыха́ли: пла́вали в реке́, ходи́ли в музе́и, е́ли пироги́ ба́бушки.",
+      "translation": "Bọn mình nghỉ ngơi cả tuần: bơi ở sông, đi thăm bảo tàng, ăn bánh nướng bà làm.",
+      "statements": [
+        {
+          "text": "Họ ở chỗ bà một tuần.",
+          "answer": "true",
+          "explain": "Неде́лю мы отдыха́ли."
+        },
+        {
+          "text": "Họ bơi ở biển.",
+          "answer": "false",
+          "explain": "Họ bơi ở sông: в реке́."
+        },
+        {
+          "text": "Bà dạy Lan làm bánh nướng.",
+          "answer": "ni",
+          "explain": "Truyện chỉ nói họ ăn bánh của bà."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-koshka-v-chemodane.q04",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Что сказа́ла ба́бушка по телефо́ну?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Пусть Му́рка живёт у вас до ле́та.",
+          "correct": true,
+          "explain": "Bà để Murka ở lại với hai cô đến mùa hè."
+        },
+        {
+          "text": "Верни́тесь в Каза́нь.",
+          "correct": false,
+          "explain": "Bà không bảo hai cô quay lại."
+        },
+        {
+          "text": "Ко́шке нельзя́ е́хать в по́езде.",
+          "correct": false,
+          "explain": "Truyện không có chi tiết này."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-koshka-v-chemodane.q05",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các sự việc theo đúng thứ tự trong truyện.",
+      "skill": "reading",
+      "difficulty": 1,
+      "items": [
+        "Лан положи́ла ве́щи в чемода́н.",
+        "Ба́бушка провожа́ла их на вокза́ле.",
+        "В по́езде чемода́н сказа́л «Мя́у!».",
+        "Ка́тя позвони́ла ба́бушке."
+      ],
+      "translation": [
+        "Lan xếp đồ vào vali.",
+        "Bà tiễn họ ở ga.",
+        "Trên tàu vali kêu «Meo!».",
+        "Katya gọi điện cho bà."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

@@ -164,6 +164,19 @@ export default function AboutPage() {
                 <td>CC0 / CC BY / CC BY-SA, ghi theo từng file</td>
               </tr>
               <tr>
+                <td>
+                  <span lang="ru">Лев Толсто́й</span>, «<span lang="ru">Ко́сточка</span>», «
+                  <span lang="ru">Котёнок</span>», «<span lang="ru">Лев и соба́чка</span>» (in lần
+                  đầu năm 1875)
+                </td>
+                <td>
+                  Thư viện đọc A2. Văn bản lấy từ ru.wikisource.org (bản lưu oldid 5803600 và
+                  5753941; trang không ghi ấn bản gốc), thêm trọng âm và chữ ё; bản dịch, chú giải,
+                  câu hỏi tự soạn
+                </td>
+                <td>Hết bản quyền (tác giả mất năm 1910)</td>
+              </tr>
+              <tr>
                 <td>ts-fsrs</td>
                 <td>Lịch ôn tập ngắt quãng</td>
                 <td>MIT</td>

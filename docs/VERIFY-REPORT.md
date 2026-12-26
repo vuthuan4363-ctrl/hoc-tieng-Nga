@@ -10,25 +10,31 @@ Xét mọi dạng viết từ hai âm tiết trở lên, không có ё (từ m�
 
 | Kết quả                                                                       |  Số dạng |  Tỉ lệ |
 | ----------------------------------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                                             |     6388 | 96.9 % |
-| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       15 |  0.2 % |
-| Khớp nguồn duy nhất có từ này                                                 |      171 |  2.6 % |
+| Khớp cả hai nguồn                                                             |     6922 | 96.7 % |
+| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       17 |  0.2 % |
+| Khớp nguồn duy nhất có từ này                                                 |      187 |  2.6 % |
 | Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        2 |  0.0 % |
-| Lệch, chờ sửa theo nguồn                                                      |        0 |  0.0 % |
+| Lệch, chờ sửa theo nguồn                                                      |        5 |  0.1 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa)                             |        0 |  0.0 % |
-| Không có trong nguồn nào                                                      |        5 |  0.1 % |
+| Không có trong nguồn nào                                                      |       13 |  0.2 % |
 | Trích trong «…», lệch nguồn: xem tay (thường là cách đọc sai nêu để cảnh báo) |        1 |  0.0 % |
 | Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        8 |  0.1 % |
 | Không dấu có chủ đích (sau не́, hư từ)                                         |        4 |  0.1 % |
-| **Tổng**                                                                      | **6594** |        |
+| **Tổng**                                                                      | **7159** |        |
 
-**Tỉ lệ khớp nguồn** trên 6581 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.9 %**; riêng khớp cả hai nguồn: **97.3 %**.
+**Tỉ lệ khớp nguồn** trên 7146 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.7 %**; riêng khớp cả hai nguồn: **97.1 %**.
 
-### Lệch, chờ sửa theo nguồn (chạy với --apply) (0)
+### Lệch, chờ sửa theo nguồn (chạy với --apply) (5)
 
-Không có.
+| Trước     | Sau       | OpenRussian | Wiktionary | Ở đâu (ví dụ)                                                            |
+| --------- | --------- | ----------- | ---------- | ------------------------------------------------------------------------ |
+| Да́рить    | дари́ть    | дари́ть      | дари́ть     | content/library/a2/lib-novyj-god-v-obshchezhitii.json#paragraphs[3].note |
+| зо́нта     | зонта́     | зонта́       | зонта́      | content/library/a2/lib-prognoz-pogody.json#questions[1].options[1].text  |
+| люби́т     | лю́бит     | лю́бит       | лю́бит      | content/library/a2/lib-na-katke.json#questions[0].options[1].text        |
+| проглоти́т | прогло́тит | прогло́тит   | прогло́тит  | content/library/a2/lib-kostochka.json#paragraphs[3].ru                   |
+| тотча́с    | то́тчас    | то́тчас      | то́тчас     | content/lexicon/a2.json#entries[156].ru                                  |
 
-### Đã sửa theo nguồn (36)
+### Đã sửa theo nguồn (41)
 
 Mọi nguồn có từ này đều thống nhất một trọng âm khác nội dung. Đã thay trong mọi file nội dung và sinh lại audio.
 
@@ -70,6 +76,11 @@ Mọi nguồn có từ này đều thống nhất một trọng âm khác nội 
 | ужа́с        | у́жас        | у́жас        | у́жас        | content/lexicon/a2.json#entries[66].ru                                    |
 | ужа́са       | у́жаса       | у́жаса       | у́жаса       | content/lexicon/a2.json#entries[66].forms.genSg                           |
 | хороше́е     | хоро́шее     | хоро́шее     | хоро́шее     | content/a2/18-chto-luchshe/unit.json#practice[3].gaps[0].options[2]       |
+| Да́рить      | дари́ть      | дари́ть      | дари́ть      | content/library/a2/lib-novyj-god-v-obshchezhitii.json#paragraphs[3].note  |
+| зо́нта       | зонта́       | зонта́       | зонта́       | content/library/a2/lib-prognoz-pogody.json#questions[1].options[1].text   |
+| люби́т       | лю́бит       | лю́бит       | лю́бит       | content/library/a2/lib-na-katke.json#questions[0].options[1].text         |
+| проглоти́т   | прогло́тит   | прогло́тит   | прогло́тит   | content/library/a2/lib-kostochka.json#paragraphs[3].ru                    |
+| тотча́с      | то́тчас      | то́тчас      | то́тчас      | content/lexicon/a2.json#entries[156].ru                                   |
 
 ### Biến thể (hai nguồn khác nhau; dạy cả hai) (2)
 
@@ -101,14 +112,22 @@ Không có.
 | жда́ем     | —           | —          | content/a1/17-na-vokzale/unit.json#practice[24].options[1].text       |
 | торопи́тся | торо́пится   | торо́пится  | content/a2/13-kuda-ty-idyosh/unit.json#practice[18].options[1].text   |
 
-### Không có trong nguồn nào (5)
+### Không có trong nguồn nào (13)
 
 | Dạng viết  | Ở đâu (ví dụ)                                                         |
 | ---------- | --------------------------------------------------------------------- |
+| А́на        | content/lexicon/a2.json#entries[126].ru                               |
+| Му́рка      | content/lexicon/a2.json#entries[127].ru                               |
+| Му́ркой     | content/library/a2/lib-koshka-v-chemodane.json#paragraphs[0].ru       |
 | Никола́евна | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt             |
+| Серге́евна  | content/lexicon/a2.json#entries[129].ru                               |
 | и́канье     | content/a0/05-moloko-i-voda/unit.json#titleVi                         |
+| мяу́чит     | content/library/a2/lib-kotyonok.json#paragraphs[1].ru                 |
 | ошиби́лась  | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1] |
+| подскака́л  | content/library/a2/lib-kotyonok.json#paragraphs[9].ru                 |
 | популя́рнее | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp              |
+| смотре́нье  | content/library/a2/lib-lev-i-sobachka.json#paragraphs[0].ru           |
+| съеде́нье   | content/library/a2/lib-lev-i-sobachka.json#paragraphs[1].ru           |
 | шумне́е     | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp      |
 
 ## 2. Bảng 6 cách

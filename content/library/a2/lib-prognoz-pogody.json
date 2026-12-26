@@ -1,0 +1,205 @@
+{
+  "$schema": "../../schema/json/story.schema.json",
+  "id": "lib-prognoz-pogody",
+  "level": "a2",
+  "order": 6,
+  "titleRu": "Прогно́з пого́ды",
+  "titleVi": "Dự báo thời tiết",
+  "summary": "Dự báo hứa một ngày thứ Bảy nắng đẹp, nên Lan đi chơi nhà vườn mà không mang ô.",
+  "after": "a2-20",
+  "minutes": 7,
+  "source": {
+    "kind": "self"
+  },
+  "voice": "baya",
+  "paragraphs": [
+    {
+      "ru": "В пя́тницу Ка́тя спроси́ла, пое́ду ли я с ней на да́чу. Я сказа́ла, что пое́ду, е́сли бу́дет хоро́шая пого́да.",
+      "vi": "Thứ Sáu, Katya hỏi mình có đi nhà vườn với cậu ấy không. Mình bảo sẽ đi, nếu trời đẹp.",
+      "note": "Спроси́ла, пое́ду ли я: câu hỏi gián tiếp với ли (A2-20). Е́сли бу́дет: sau е́сли dùng thì tương lai (A2-19)."
+    },
+    {
+      "ru": "Ве́чером я посмотре́ла прогно́з пого́ды. Там сказа́ли, что в суббо́ту бу́дет со́лнечно и тепло́, плюс два́дцать два гра́дуса. Я позвони́ла Ка́те и сказа́ла, что е́ду.",
+      "vi": "Buổi tối mình xem dự báo thời tiết. Họ nói thứ Bảy trời nắng và ấm, hai mươi hai độ. Mình gọi cho Katya, bảo là mình đi."
+    },
+    {
+      "ru": "В суббо́ту у́тром мы встре́тились на вокза́ле. Не́бо бы́ло се́рое. Ка́тя спроси́ла, взяла́ ли я зонт. Я отве́тила, что не взяла́, потому́ что в прогно́зе обеща́ли со́лнце.",
+      "vi": "Sáng thứ Bảy, bọn mình gặp nhau ở ga. Trời xám xịt. Katya hỏi mình có mang ô không. Mình đáp là không, vì dự báo hứa trời nắng."
+    },
+    {
+      "ru": "Когда́ мы прие́хали на да́чу, пошёл дождь. Си́льный, холо́дный дождь! Мы побежа́ли в дом. «Ну, где твоё со́лнце?» — спроси́ла Ка́тя.",
+      "vi": "Bọn mình vừa đến nhà vườn thì trời đổ mưa. Mưa to, lạnh buốt! Bọn mình chạy vào nhà. «Nào, nắng của cậu đâu?» — Katya hỏi.",
+      "note": "Пошёл дождь: trời bắt đầu mưa (nghĩa đen: «mưa đã đi»)."
+    },
+    {
+      "ru": "Мы не могли́ рабо́тать в саду́, поэ́тому затопи́ли печь, пи́ли чай и игра́ли в ка́рты. Ка́тя рассказа́ла, что её де́душка постро́ил э́тот дом сам, когда́ был молоды́м.",
+      "vi": "Không làm vườn được, bọn mình nhóm lò sưởi, uống trà và chơi bài. Katya kể rằng ông cậu ấy tự tay dựng ngôi nhà này hồi còn trẻ."
+    },
+    {
+      "ru": "Ве́чером дождь ко́нчился, и вы́шло со́лнце. Мы пошли́ в лес и нашли́ мно́го грибо́в. Ка́тя сказа́ла, что по́сле дождя́ всегда́ быва́ет мно́го грибо́в.",
+      "vi": "Đến chiều tối, mưa tạnh và mặt trời ló ra. Bọn mình vào rừng và hái được rất nhiều nấm. Katya bảo sau mưa bao giờ nấm cũng nhiều."
+    },
+    {
+      "ru": "Когда́ мы верну́лись в Москву́, я посмотре́ла прогно́з на воскресе́нье. Там бы́ло напи́сано: «Со́лнечно». Я засмея́лась и положи́ла зонт в су́мку.",
+      "vi": "Về đến Moskva, mình xem dự báo cho Chủ nhật. Trên đó ghi: «Trời nắng». Mình phì cười và bỏ ô vào túi."
+    }
+  ],
+  "glossary": [
+    {
+      "ru": "да́ча",
+      "vi": "nhà vườn ngoại ô"
+    },
+    {
+      "ru": "грибы́",
+      "vi": "nấm"
+    },
+    {
+      "ru": "печь",
+      "vi": "lò sưởi (bằng củi)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "lib-prognoz-pogody.q01",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 1,
+      "prompt": "Что обеща́ли в прогно́зе на суббо́ту?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Со́лнце и тепло́.",
+          "correct": true,
+          "explain": "В суббо́ту бу́дет со́лнечно и тепло́, плюс два́дцать два гра́дуса."
+        },
+        {
+          "text": "Дождь.",
+          "correct": false,
+          "explain": "Mưa là thời tiết thật, không phải dự báo."
+        },
+        {
+          "text": "Снег.",
+          "correct": false,
+          "explain": "Truyện không nhắc tuyết."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-prognoz-pogody.q02",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Почему́ Лан не взяла́ зонт?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В прогно́зе обеща́ли со́лнце.",
+          "correct": true,
+          "explain": "Потому́ что в прогно́зе обеща́ли со́лнце."
+        },
+        {
+          "text": "У неё нет зонта́.",
+          "correct": false,
+          "explain": "Cuối truyện Lan bỏ ô vào túi: cô có ô."
+        },
+        {
+          "text": "Ка́тя сказа́ла, что зонт не ну́жен.",
+          "correct": false,
+          "explain": "Katya còn hỏi Lan có mang ô không."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-prognoz-pogody.q03",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Мы не могли́ рабо́тать в саду́, поэ́тому затопи́ли печь, пи́ли чай и игра́ли в ка́рты.",
+      "translation": "Không làm vườn được, bọn mình nhóm lò sưởi, uống trà và chơi bài.",
+      "statements": [
+        {
+          "text": "Họ làm vườn cả ngày.",
+          "answer": "false",
+          "explain": "Мы не могли́ рабо́тать в саду́."
+        },
+        {
+          "text": "Họ uống trà.",
+          "answer": "true",
+          "explain": "Пи́ли чай."
+        },
+        {
+          "text": "Katya thắng khi chơi bài.",
+          "answer": "ni",
+          "explain": "Truyện không nói ai thắng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-prognoz-pogody.q04",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "Кто постро́ил дом на да́че?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "Де́душка Ка́ти.",
+          "correct": true,
+          "explain": "Её де́душка постро́ил э́тот дом сам."
+        },
+        {
+          "text": "Ба́бушка Ка́ти.",
+          "correct": false,
+          "explain": "Người dựng nhà là ông của Katya."
+        },
+        {
+          "text": "Па́па Ка́ти.",
+          "correct": false,
+          "explain": "Người dựng nhà là ông của Katya."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lib-prognoz-pogody.q05",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng theo truyện.",
+      "skill": "reading",
+      "difficulty": 3,
+      "prompt": "Почему́ Лан засмея́лась в конце́?",
+      "multiple": false,
+      "options": [
+        {
+          "text": "В прогно́зе опя́ть бы́ло «со́лнечно», но она́ уже́ не ве́рит.",
+          "correct": true,
+          "explain": "Lan bỏ ô vào túi dù dự báo ghi «Со́лнечно»."
+        },
+        {
+          "text": "Ка́тя рассказа́ла смешну́ю исто́рию.",
+          "correct": false,
+          "explain": "Lan cười khi đọc dự báo."
+        },
+        {
+          "text": "Она́ нашла́ зонт.",
+          "correct": false,
+          "explain": "Lan chỉ bỏ ô vào túi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

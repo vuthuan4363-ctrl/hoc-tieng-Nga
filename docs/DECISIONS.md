@@ -911,3 +911,22 @@ Mỗi mục: quyết định — lý do — hệ quả.
       - Kiểm thử: lõi máy chủ chạy với D1 giả lập bằng `node:sqlite` cả trong unit test lẫn e2e (Playwright chuyển yêu
         cầu tới `https://kich-hoat.example.test` vào lõi đó), nên e2e thử cả hai thiết bị, gỡ khoá, thu hồi thật.
       - Phần nối với Yandex Cloud **chưa viết**; chỉ làm khi thử ở Nga (docs/ADMIN.md mục 6.4) thất bại.
+
+64. **Thư viện đọc A2: 7 truyện tự soạn, 3 truyện Толсто́й từ Wikisource** (PR 3a-7, 2026-12-26; chủ dự án chọn nguồn
+    ru.wikisource.org).
+    - **Truyện tự soạn:** mỗi khối Unit một truyện (mở sau A2-04, 08, 12, 15, 17, 20, 24), nhân vật quen thuộc (Лан,
+      Ка́тя, Ни́на Петро́вна), mỗi truyện 160–190 từ, ôn lại ngữ pháp của khối đó (cách 2–6, thể, động từ chuyển
+      động có tiền tố, câu điều kiện, lời nói gián tiếp, -ся). Giọng nữ (kseniya, xenia, baya).
+    - **Truyện Толсто́й:** «Ко́сточка», «Котёнок» (trang «Первая русская книга для чтения»), «Лев и соба́чка» («Вторая
+      русская книга для чтения»). Giữ nguyên câu chữ; chỉ thêm trọng âm, chữ ё, chia đoạn dài. Chú giải dài hơn truyện
+      tự soạn vì văn bản dùng từ cổ (по́дле, услыха́ли, ба́рин…). Mở muộn (sau A2-21, A2-22, A2-24) để người học đã
+      có đủ ngữ pháp.
+    - **Ghi nguồn đúng hiện trạng:** hai trang Wikisource không ghi ấn bản gốc. Trang riêng «Лев и собачка (Толстой)»
+      ghi nguồn là bộ 22 tập (1978–1985), nên không lấy từ trang đó. Schema thêm trường tuỳ chọn `source.url` (bản lưu
+      oldid cố định, chỉ hiện dạng chữ, app không gọi tới). Câu nguồn trên trang truyện đổi thành «…, in lần đầu năm
+      1875; tác phẩm đã hết bản quyền. Văn bản lấy từ …», không còn ghi «theo ấn bản …» khi không biết ấn bản. Việc
+      đối chiếu với bản in trước 1917 để lại cho người duyệt (QUESTIONS câu 18).
+    - **Lấy văn bản:** đọc trang bằng `action=raw` (API `api.php` của Wikisource trả 429 cho phiên này), vài giây một
+      yêu cầu, User-Agent dự án như mọi lần gọi Wikimedia khác. App lúc chạy không gọi Wikisource.
+    - **Từ điển:** thêm 112 mục từ A2 thông dụng và tên riêng (ве́рить, держа́ть, коне́ц, перево́д, зверь, хозя́ин…) vào
+      `content/lexicon/a2.json`; từ hiếm hay từ cổ chỉ nằm trong chú giải của truyện.
