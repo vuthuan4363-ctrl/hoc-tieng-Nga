@@ -2,15 +2,24 @@
  * Logic thuần cho trò chơi (CLAUDE.md mục 7): chỉ dùng từ của những bài người học đã học,
  * có ba mức độ khó. Không phụ thuộc giao diện để có unit test.
  */
-import type { Cases, Entry, Level, MotionRound, Unit } from '../../content/schema';
+import type {
+  Cases,
+  Entry,
+  Level,
+  MotionRound,
+  RoleplayChoice,
+  RoleplayScene,
+  RoleplayTurn,
+  Unit,
+} from '../../content/schema';
 import { gradeText, type TextGrade } from './grading';
 import { countVowels, stressedVowelIndex, stripStress } from './russian';
 import type { UnitProgress } from './storage/types';
 
-export type GameId = 'match' | 'listen' | 'stress' | 'cases' | 'motion';
+export type GameId = 'match' | 'listen' | 'stress' | 'cases' | 'motion' | 'roleplay';
 export type Difficulty = 'easy' | 'medium' | 'hard';
 
-export const GAME_IDS: GameId[] = ['match', 'listen', 'stress', 'cases', 'motion'];
+export const GAME_IDS: GameId[] = ['match', 'listen', 'stress', 'cases', 'motion', 'roleplay'];
 
 export interface GameWord {
   id: string;
@@ -23,6 +32,8 @@ export interface GameWord {
   cases?: Cases;
   /** Tình huống của «Động từ chuyển động» (khi đó `ru` là câu đã điền đáp án, `vi` là bản dịch). */
   motion?: MotionRound;
+  /** Kịch bản «Hội thoại nhập vai» (khi đó `ru`, `vi` là tên kịch bản). */
+  roleplay?: RoleplayScene;
   /** id mục từ để thêm vào ôn tập, khi khác `id` (tình huống → động từ đúng). */
   entryId?: string;
 }
@@ -34,6 +45,7 @@ export const MIN_WORDS: Record<GameId, number> = {
   stress: 4,
   cases: 3,
   motion: 4,
+  roleplay: 1,
 };
 
 /** Cấu hình theo độ khó. */
@@ -99,8 +111,9 @@ const isSingle = (w: GameWord) => !/[\s-]/.test(stripStress(w.ru));
  * - Chuỗi cách: danh từ có bảng cách số ít (dễ, vừa) hoặc số nhiều (khó).
  */
 export function eligible(all: GameWord[], game: GameId, d: Difficulty): GameWord[] {
-  // Tình huống «Động từ chuyển động» chỉ dành cho trò đó; các trò khác chỉ dùng từ.
-  const words = game === 'motion' ? all : all.filter((w) => !w.motion);
+  // Tình huống «Động từ chuyển động» và kịch bản nhập vai chỉ dành cho trò của chúng; các trò khác chỉ dùng từ.
+  if (game === 'roleplay') return all.filter((w) => !!w.roleplay);
+  const words = game === 'motion' ? all : all.filter((w) => !w.motion && !w.roleplay);
   switch (game) {
     case 'match': {
       if (d !== 'easy') return words;
@@ -161,6 +174,79 @@ export function learnedMotion(units: Unit[], progress: UnitProgress[]): GameWord
         entryId: m.verb,
       })),
     );
+}
+
+/* ------------------------- Hội thoại nhập vai ------------------------- */
+
+/**
+ * Hội thoại nhập vai theo độ khó:
+ * - dễ: hiện bản dịch câu của nhân vật kia và của các lựa chọn;
+ * - vừa: ẩn bản dịch, bấm để xem;
+ * - khó: ẩn cả chữ câu của nhân vật kia (nghe trước, bấm để xem chữ), lựa chọn chỉ có tiếng Nga.
+ */
+export const ROLEPLAY = {
+  easy: { showTranslation: true, hideText: false },
+  medium: { showTranslation: false, hideText: false },
+  hard: { showTranslation: false, hideText: true },
+} as const;
+
+/** Kịch bản của các Unit đã học, dạng GameWord để dùng chung kỷ lục, «hay sai», màn kết quả. */
+export function learnedRoleplay(units: Unit[], progress: UnitProgress[]): GameWord[] {
+  const byId = new Map(progress.map((p) => [p.unitId, p]));
+  return units
+    .filter((u) => unitLearned(byId.get(u.id)))
+    .flatMap((u) =>
+      (u.roleplay ?? []).map((sc): GameWord => ({
+        id: sc.id,
+        ru: sc.titleRu,
+        vi: sc.titleVi,
+        unitId: u.id,
+        level: u.level,
+        roleplay: sc,
+      })),
+    );
+}
+
+export function roleplayTurn(sc: RoleplayScene, id: string): RoleplayTurn {
+  const t = sc.turns.find((x) => x.id === id);
+  if (!t) throw new Error(`Kịch bản ${sc.id} không có lượt ${id}`);
+  return t;
+}
+
+/** Một lần chọn trong lượt chơi. */
+export interface RoleplayPick {
+  turn: string;
+  choice: RoleplayChoice;
+}
+
+/**
+ * Điểm một lượt chơi: mỗi lượt cần trả lời tính một câu, đúng khi lần chọn **đầu tiên** ở lượt đó là `best` hoặc `ok`.
+ * Chọn sai rồi chọn lại vẫn tính là sai ở lượt đó.
+ */
+export function roleplayScore(
+  sc: RoleplayScene,
+  picks: RoleplayPick[],
+): {
+  correct: number;
+  total: number;
+  /** Lượt chọn sai lần đầu, kèm câu hay nhất ở lượt đó — để luyện lại. */
+  missed: { turn: string; best: RoleplayChoice }[];
+} {
+  const first = new Map<string, RoleplayChoice>();
+  for (const p of picks) if (!first.has(p.turn)) first.set(p.turn, p.choice);
+  let correct = 0;
+  const missed: string[] = [];
+  for (const [turn, c] of first)
+    if (c.verdict === 'wrong') missed.push(turn);
+    else correct++;
+  return {
+    correct,
+    total: first.size,
+    missed: missed.map((turn) => ({
+      turn,
+      best: roleplayTurn(sc, turn).choices.find((c) => c.verdict === 'best')!,
+    })),
+  };
 }
 
 /* ------------------------------ Chuỗi cách ------------------------------ */
