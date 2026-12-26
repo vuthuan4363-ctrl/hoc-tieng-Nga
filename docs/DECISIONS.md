@@ -930,3 +930,14 @@ Mỗi mục: quyết định — lý do — hệ quả.
       yêu cầu, User-Agent dự án như mọi lần gọi Wikimedia khác. App lúc chạy không gọi Wikisource.
     - **Từ điển:** thêm 112 mục từ A2 thông dụng và tên riêng (ве́рить, держа́ть, коне́ц, перево́д, зверь, хозя́ин…) vào
       `content/lexicon/a2.json`; từ hiếm hay từ cổ chỉ nằm trong chú giải của truyện.
+
+65. **Kế hoạch B1 (ТРКИ-1) được duyệt theo đề xuất** (2026-12-26; chủ dự án duyệt `docs/PLAN-B1.md`).
+    - 30 Unit trong 8 khối, tối đa 25 từ mỗi Unit, mục tiêu cộng dồn ~2 300 từ.
+    - B1 có thêm động từ vị trí, tính từ ngắn và **nhận biết** phân từ bị động ngắn; phân từ đầy đủ giữ ở B2.
+    - Thứ tự PR: 3a-9, 3b-0 (công cụ soát), 3b-1…3b-10.
+    - Thư viện B1: 8 bài tự soạn và 4 tác phẩm hết bản quyền (Толсто́й, Крыло́в, Че́хов). Kiểm trường «Источник»
+      trên Wikisource trước khi chọn trang.
+    - Soát chất lượng hai lớp (PLAN-B1 mục 8): kiểm chéo tự động lúc build (LanguageTool, kho câu mở, dịch ngược opus-mt,
+      độ khó văn bản) chỉ để đánh dấu, chỗ máy nghi ngờ được đánh dấu rõ. Chưa có người duyệt bản ngữ; tạm thời một
+      người Việt sống ở Nga đọc mẫu khi có thể. Ngưỡng dưới 2 lỗi nặng trên 100 câu; nhật ký ở `docs/REVIEW-LOG.md`.
+      Các công cụ này không đóng gói vào app, app lúc chạy không gọi máy chủ nào.

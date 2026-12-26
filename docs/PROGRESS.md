@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #41 đã gộp (A2 đủ 24 Unit và thư viện đọc A2, thi thử Ба́зовый, mã mời ký số); kế hoạch B1 chờ duyệt
+## Trạng thái: PR #2 đến #41 đã gộp (A2 đủ 24 Unit và thư viện đọc A2, thi thử Ба́зовый, mã mời ký số); kế hoạch B1 đã duyệt (2026-12-26)
 
 ## PR đang làm
 
@@ -9,8 +9,8 @@
 - [x] `docs/PLAN-B1.md`: 30 Unit theo chủ điểm ТРКИ-1, phạm vi ngữ pháp, ~800 từ mới (tổng ~2 300), thư viện đọc B1
       (8 tự soạn, 4 hết bản quyền), thi thử ТРКИ-1 (số câu, thời gian là ước tính), 11 PR dự kiến.
 - [x] Mục 8: hai lớp soát chất lượng (kiểm chéo tự động lúc build; người bản ngữ duyệt mẫu có ngưỡng).
-- [ ] Chờ chủ dự án trả lời 7 câu hỏi ở mục 10 rồi mới code.
-- Đề xuất thứ tự sau khi duyệt: 3a-9 («Hội thoại nhập vai»), 3b-0 (công cụ soát), rồi nội dung B1.
+- [x] Chủ dự án duyệt theo đề xuất (2026-12-26): PLAN-B1 mục 10, DECISIONS mục 65.
+- Tiếp theo (sau khi PR này gộp): 3a-9 («Hội thoại nhập vai»), 3b-0 (công cụ soát), rồi nội dung B1.
 
 ### PR 3a-7 «Thư viện đọc A2» (PR #41, đã gộp)
 
