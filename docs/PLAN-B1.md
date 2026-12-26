@@ -324,8 +324,11 @@ lượng audio. **Mỗi PR chờ anh gộp rồi mới làm PR sau.**
 3. Thứ tự: 3a-9 («Hội thoại nhập vai»), rồi 3b-0 (công cụ soát), rồi nội dung B1. Mỗi PR chờ gộp rồi mới làm PR sau.
 4. Thư viện B1 dùng 4 tác phẩm ở mục 5: «Аку́ла», «Прыжо́к», «Воро́на и Лиси́ца», «То́лстый и то́нкий».
 5. Có làm dạng bài `cloze-text` (PR 3b-9).
-6. Chưa có người duyệt bản ngữ. Làm đủ 8.2, và xuất sẵn danh sách mẫu của từng khối để duyệt sau. Ngưỡng duyệt mẫu là
-   dưới 2 lỗi nặng trên 100 câu.
+6. Chưa có người duyệt bản ngữ. Tạm thời:
+   - dựa vào kiểm chéo tự động (8.2) và **đánh dấu rõ** những chỗ máy nghi ngờ;
+   - một người Việt sống ở Nga (người thân của chủ dự án) đọc mẫu khi có thể, bằng chế độ «Duyệt mẫu»;
+   - giữ ngưỡng dưới 2 lỗi nặng trên 100 câu;
+   - ghi nhật ký mỗi lần duyệt vào `docs/REVIEW-LOG.md`.
 7. Dùng LanguageTool (LGPL 2.1) và opus-mt (Apache 2.0), chỉ chạy lúc build, không đóng gói vào app. Nếu host nào bị
    chặn, tôi báo đúng host cần mở.
 

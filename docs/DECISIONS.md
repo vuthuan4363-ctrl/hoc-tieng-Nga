@@ -938,5 +938,6 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - Thư viện B1: 8 bài tự soạn và 4 tác phẩm hết bản quyền (Толсто́й, Крыло́в, Че́хов). Kiểm trường «Источник»
       trên Wikisource trước khi chọn trang.
     - Soát chất lượng hai lớp (PLAN-B1 mục 8): kiểm chéo tự động lúc build (LanguageTool, kho câu mở, dịch ngược opus-mt,
-      độ khó văn bản) chỉ để đánh dấu; người bản ngữ duyệt mẫu khi có người, ngưỡng dưới 2 lỗi nặng trên 100 câu.
+      độ khó văn bản) chỉ để đánh dấu, chỗ máy nghi ngờ được đánh dấu rõ. Chưa có người duyệt bản ngữ; tạm thời một
+      người Việt sống ở Nga đọc mẫu khi có thể. Ngưỡng dưới 2 lỗi nặng trên 100 câu; nhật ký ở `docs/REVIEW-LOG.md`.
       Các công cụ này không đóng gói vào app, app lúc chạy không gọi máy chủ nào.
