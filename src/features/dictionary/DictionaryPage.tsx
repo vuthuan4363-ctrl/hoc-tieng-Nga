@@ -9,7 +9,7 @@ import type { CatalogUnit, DictEntry, Level } from '../../../content/schema';
 import type { PageProps } from '../../app/routes';
 import { EntryDetails } from '../../components/WordPopup';
 import { Button, Card, ErrorState, Loading, Segmented } from '../../components/ui';
-import { loadCatalog, loadLexicon } from '../../lib/data';
+import { loadCatalog, loadDictionaryOnly, loadLexicon, type Lexicon } from '../../lib/data';
 import { searchDictionary, type SearchHit } from '../../lib/search';
 import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
@@ -91,10 +91,27 @@ export default function DictionaryPage({ route }: PageProps) {
   const [open, setOpen] = useState<string | null>(null);
   const [level, setLevel] = useState<Level | null>(null);
   const [group, setGroup] = useState<string | null>(null);
+  // Vẽ ngay với từ điển; bảng dạng từ (tìm theo dạng biến đổi) tải sau khi trang đã hiện.
   const lex = useAsync(async () => {
-    const [l, c] = await Promise.all([loadLexicon(), loadCatalog()]);
+    const [l, c] = await Promise.all([loadDictionaryOnly(), loadCatalog()]);
     return { ...l, units: c.levels.flatMap((x) => x.units) };
   }, []);
+  const [morph, setMorph] = useState<Lexicon['morph'] | null>(null);
+  const ready = lex.status === 'ok';
+  useEffect(() => {
+    if (!ready) return;
+    let alive = true;
+    const go = () =>
+      void loadLexicon()
+        .then((l) => alive && setMorph(l.morph))
+        .catch(() => {});
+    const w = window as Window & { requestIdleCallback?: (f: () => void, o?: object) => number };
+    if (w.requestIdleCallback) w.requestIdleCallback(go, { timeout: 1500 });
+    else window.setTimeout(go, 200);
+    return () => {
+      alive = false;
+    };
+  }, [ready]);
   const qParam = route.query.get('q') ?? '';
   // Chỉ đồng bộ khi ?q= trên URL thật sự đổi (bấm liên kết «Tra từ điển»). Nếu chạy cả lần đầu, effect
   // này đến sau khi người dùng đã kịp gõ và xoá mất chữ vừa gõ (máy chậm hay gặp).
@@ -105,9 +122,15 @@ export default function DictionaryPage({ route }: PageProps) {
     setQ(qParam);
   }, [qParam]);
 
-  const data = lex.status === 'ok' ? lex.data : null;
+  const data = useMemo(
+    () => (lex.status === 'ok' ? (morph ? { ...lex.data, morph } : lex.data) : null),
+    [lex, morph],
+  );
   const hits = useMemo(() => (data ? searchDictionary(q, data) : []), [q, data]);
-  useEffect(() => setOpen(hits.length === 1 ? hits[0]!.entry.id : null), [hits]);
+  // Chỉ đặt lại mục đang mở khi danh sách kết quả thật sự đổi (không phải khi bảng dạng từ vừa tải xong).
+  const hitKey = hits.map((h) => h.entry.id).join('|');
+  const onlyHit = hits.length === 1 ? hits[0]!.entry.id : null;
+  useEffect(() => setOpen(onlyHit), [hitKey, onlyHit]);
 
   const levels = useMemo(
     () => (data ? ([...new Set(data.all.map((e) => e.level))] as Level[]).sort() : []),

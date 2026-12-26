@@ -28,13 +28,17 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
      - chỉ mở bài, bấm «Bắt đầu học» rồi thoát không còn được tính là đã học và không cộng chuỗi ngày. Ngày học cần
        ≥ 1 câu trả lời, thẻ ôn, lượt chơi hoặc phần bài học xong, hoặc ≥ 1 phút học;
      - «Lộ trình của bạn» ở trang chủ hiện đủ A0–C2.
-5. [x] **UX2-5 Chấm phát âm offline**: 5a xong (PR #29, đã gộp; DECISIONS mục 54). 5b xong (PR #31 mở; DECISIONS
+5. [x] **UX2-5 Chấm phát âm offline**: 5a xong (PR #29, đã gộp; DECISIONS mục 54). 5b xong (PR #31, đã gộp; DECISIONS
        mục 56).
    - Vosk small-ru chạy bằng ONNX Runtime Web, một luồng, tự host. Chỉ tải (≈ 42 MB) khi bấm bật trong Cài đặt, lưu
      ở Cache API riêng, có nút xoá.
    - Sau khi ghi âm ở phần Nói, hiện «Gợi ý của máy · Thử nghiệm»: máy nghe được gì, từ nào chưa rõ. Không chấm điểm,
      không tính vào điểm qua Unit.
    - Chưa đo trên giọng người Việt, chưa thử trên iPhone thật; QUESTIONS mục 17 (ThirdPartyNotices của ONNX Runtime).
+   - [x] **PR sửa Lighthouse** (PR mở): CI trên main đỏ từ 3 lần gộp gần nhất vì điểm hiệu năng 89 (dưới 90).
+         Nguyên nhân chính: 5 file trong `src/` import giá trị từ `content/schema` nên Zod (≈ 98 KB) vào bundle; nay
+         hằng số nằm ở `content/schema/constants.ts`, có test chặn. JS lần tải đầu 89,5 → 62,6 KB. Trang Từ điển tải
+         bảng dạng từ sau khi hiện (89 → 93–97); tải nền audio Unit đợi trang tải xong.
 6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
 
 Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm).

@@ -7,7 +7,8 @@
  * nhất của hậu nghiệm hiện tại, luân phiên kỹ năng ít được hỏi nhất. Dừng khi đủ chắc chắn,
  * hết câu hoặc hết giờ. Thiết kế: docs/PLANNER.md.
  */
-import { LEVELS, type Level } from '../../../content/schema';
+import { LEVELS } from '../../../content/schema/constants';
+import type { Level } from '../../../content/schema';
 import type { PlacementEngine, PlacementQuestionRef, PlacementSession } from './planner';
 import type { PlacementAnswer, PlacementResult, PlacementSkill, SkillEstimate } from './types';
 
