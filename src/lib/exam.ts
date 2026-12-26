@@ -63,3 +63,112 @@ export function selfScore(checks: boolean[][]): number {
 export function examComplete(r: ExamResult | undefined): boolean {
   return !!r && EXAM_SECTIONS.every((s) => r[s]);
 }
+
+/* ------------------------------------------------------------------ */
+/* Chế độ «thi như thật» (PLAN-A2 mục 6): làm lần lượt 5 phần, có đồng hồ ẩn được, không hiện đáp án
+ * cho tới khi nộp phần, không gắn với XP hay chuỗi ngày. Lịch sử các lần thi nằm trong meta
+ * `examHistory:<cấp>` nên đi theo file sao lưu (trường tuỳ chọn, không đổi BACKUP_VERSION). */
+
+export interface AttemptSection {
+  percent: number;
+  /** Thời gian đã dùng (giây). */
+  seconds: number;
+}
+
+export interface ExamAttempt {
+  /** Lúc nộp phần cuối (ms). */
+  at: number;
+  /** Ngưỡng đạt lúc thi (đề có thể đổi ngưỡng sau này). */
+  passPercent: number;
+  sections: Partial<Record<ExamSectionId, AttemptSection>>;
+}
+
+export const examHistoryKey = (level: Level) => `examHistory:${level}`;
+/** Giữ tối đa bấy nhiêu lần thi gần nhất. */
+export const HISTORY_MAX = 20;
+
+/** Thêm một lần thi vào đầu lịch sử (mới nhất trước), cắt bớt lần cũ. */
+export function addAttempt(
+  history: ExamAttempt[] | undefined,
+  a: ExamAttempt,
+  max = HISTORY_MAX,
+): ExamAttempt[] {
+  return [a, ...(history ?? [])].slice(0, max);
+}
+
+export interface AttemptSummary {
+  passed: number;
+  total: number;
+  passedAll: boolean;
+  /** Tổng thời gian (giây). */
+  seconds: number;
+}
+
+export function summarizeAttempt(a: ExamAttempt): AttemptSummary {
+  let passed = 0;
+  let total = 0;
+  let seconds = 0;
+  for (const id of EXAM_SECTIONS) {
+    const s = a.sections[id];
+    if (!s) continue;
+    total++;
+    seconds += s.seconds;
+    if (s.percent >= a.passPercent) passed++;
+  }
+  return { passed, total, passedAll: passed === EXAM_SECTIONS.length, seconds };
+}
+
+/** «12:05» cho đồng hồ; quá một giờ thì «1:02:05». Số âm tính là 0. */
+export function formatClock(totalSeconds: number): string {
+  const t = Math.max(0, Math.floor(totalSeconds));
+  const h = Math.floor(t / 3600);
+  const m = Math.floor((t % 3600) / 60);
+  const s = t % 60;
+  const mm = h ? String(m).padStart(2, '0') : String(m);
+  return `${h ? `${h}:` : ''}${mm}:${String(s).padStart(2, '0')}`;
+}
+
+/** «12 phút», «1 phút 05 giây» — để đọc (trình đọc màn hình, trang kết quả). */
+export function spokenDuration(totalSeconds: number): string {
+  const t = Math.max(0, Math.round(totalSeconds));
+  const m = Math.floor(t / 60);
+  const s = t % 60;
+  if (!m) return `${s} giây`;
+  return s ? `${m} phút ${String(s).padStart(2, '0')} giây` : `${m} phút`;
+}
+
+export interface MistakeItem<E> {
+  exercise: E;
+  section: ExamSectionId;
+}
+
+export interface MistakeGroup<E> {
+  /** id điểm ngữ pháp, hoặc `section:<phần>` khi câu không gắn điểm ngữ pháp. */
+  key: string;
+  grammarPoint: string | null;
+  section: ExamSectionId;
+  items: MistakeItem<E>[];
+}
+
+/**
+ * Gom câu sai theo điểm ngữ pháp; câu không gắn điểm ngữ pháp (đọc, nghe…) gom theo phần.
+ * Thứ tự: nhóm nhiều câu sai trước, cùng số câu thì theo thứ tự xuất hiện trong đề.
+ */
+export function groupMistakes<E extends { grammarPoint?: string }>(
+  items: MistakeItem<E>[],
+): MistakeGroup<E>[] {
+  const map = new Map<string, MistakeGroup<E> & { first: number }>();
+  items.forEach((it, i) => {
+    const gp = it.exercise.grammarPoint ?? null;
+    const key = gp ?? `section:${it.section}`;
+    let g = map.get(key);
+    if (!g) {
+      g = { key, grammarPoint: gp, section: it.section, items: [], first: i };
+      map.set(key, g);
+    }
+    g.items.push(it);
+  });
+  return [...map.values()]
+    .sort((a, b) => b.items.length - a.items.length || a.first - b.first)
+    .map((g) => ({ key: g.key, grammarPoint: g.grammarPoint, section: g.section, items: g.items }));
+}

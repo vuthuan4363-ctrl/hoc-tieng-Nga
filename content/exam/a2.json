@@ -1,0 +1,3438 @@
+{
+  "$schema": "../schema/json/exam.schema.json",
+  "id": "a2-exam",
+  "level": "a2",
+  "titleRu": "Ба́зовый у́ровень",
+  "titleVi": "Thi thử cuối cấp A2",
+  "description": "Bài thi thử tự soạn theo cấu trúc năm phần của kỳ thi ТРКИ cấp Ба́зовый: từ vựng – ngữ pháp, đọc, nghe, viết, nói. Không phải đề thi thật và không chép đề thi thật; số câu và thời gian là ước tính, ít hơn bài thi thật. Ba phần đầu chấm tự động, phần viết và nói bạn tự chấm theo tiêu chí.",
+  "passPercent": 66,
+  "sections": [
+    {
+      "id": "lexgram",
+      "title": "Từ vựng – Ngữ pháp",
+      "minutes": 50,
+      "intro": "Chọn hoặc viết dạng đúng. Các câu phủ toàn bộ ngữ pháp A2: sáu cách số ít và số nhiều, thể động từ, động từ chuyển động, so sánh, câu phức, lời nói gián tiếp.",
+      "exercises": [
+        {
+          "id": "a2-exam.lg01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 1,
+          "prompt": "У Ни́ны нет …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "маши́ны",
+              "correct": true,
+              "explain": "нет + cách 2: маши́на → маши́ны."
+            },
+            {
+              "text": "маши́на",
+              "correct": false,
+              "explain": "Sau нет không dùng cách 1."
+            },
+            {
+              "text": "маши́ну",
+              "correct": false,
+              "explain": "маши́ну là cách 4."
+            },
+            {
+              "text": "маши́не",
+              "correct": false,
+              "explain": "маши́не là cách 3 hoặc 6."
+            }
+          ],
+          "grammarPoint": "a2-01.g.gen-endings",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "По́сле … мы пошли́ в кафе́.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "заня́тия",
+              "correct": true,
+              "explain": "по́сле + cách 2: заня́тие → заня́тия."
+            },
+            {
+              "text": "заня́тие",
+              "correct": false,
+              "explain": "Đây là cách 1 (hoặc 4); по́сле cần cách 2."
+            },
+            {
+              "text": "заня́тием",
+              "correct": false,
+              "explain": "Cách 5 đi với с, над, под…, không đi với по́сле."
+            },
+            {
+              "text": "заня́тии",
+              "correct": false,
+              "explain": "Cách 6 đi với в, на, о."
+            }
+          ],
+          "grammarPoint": "a2-01.g.gen-preps",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg03",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Я купи́л сувени́р для …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "ма́мы",
+              "correct": true,
+              "explain": "для + cách 2: ма́ма → ма́мы."
+            },
+            {
+              "text": "ма́ме",
+              "correct": false,
+              "explain": "Cách 3 dùng khi không có для: купи́л ма́ме."
+            },
+            {
+              "text": "ма́му",
+              "correct": false,
+              "explain": "ма́му là cách 4."
+            },
+            {
+              "text": "ма́мой",
+              "correct": false,
+              "explain": "ма́мой là cách 5."
+            }
+          ],
+          "grammarPoint": "a2-01.g.gen-preps",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg04",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Вчера́ я позвони́л …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "бра́ту",
+              "correct": true,
+              "explain": "звони́ть кому́? — cách 3: брат → бра́ту."
+            },
+            {
+              "text": "бра́та",
+              "correct": false,
+              "explain": "Người Việt hay nghĩ «gọi ai» là cách 4, nhưng звони́ть đi với cách 3."
+            },
+            {
+              "text": "бра́том",
+              "correct": false,
+              "explain": "Cách 5 cần с: с бра́том."
+            },
+            {
+              "text": "бра́те",
+              "correct": false,
+              "explain": "Cách 6 cần giới từ о, в, на."
+            }
+          ],
+          "grammarPoint": "a2-02.g.dat-verbs",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg05",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "На день рожде́ния Ни́на подари́ла … кольцо́.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "сестре́",
+              "correct": true,
+              "explain": "подари́ть кому́ (cách 3) что (cách 4): сестра́ → сестре́."
+            },
+            {
+              "text": "сестру́",
+              "correct": false,
+              "explain": "сестру́ là cách 4; ở đây cách 4 là кольцо́."
+            },
+            {
+              "text": "сестры́",
+              "correct": false,
+              "explain": "сестры́ là cách 2."
+            },
+            {
+              "text": "сестро́й",
+              "correct": false,
+              "explain": "сестро́й là cách 5."
+            }
+          ],
+          "grammarPoint": "a2-02.g.dat-endings",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg06",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Врач сове́тует … бо́льше гуля́ть.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "мне",
+              "correct": true,
+              "explain": "сове́товать кому́ — cách 3: я → мне."
+            },
+            {
+              "text": "меня́",
+              "correct": false,
+              "explain": "меня́ là cách 2 hoặc 4."
+            },
+            {
+              "text": "мной",
+              "correct": false,
+              "explain": "мной là cách 5."
+            },
+            {
+              "text": "я",
+              "correct": false,
+              "explain": "я là cách 1, chủ ngữ."
+            }
+          ],
+          "grammarPoint": "a2-02.g.dat-verbs",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg07",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 1,
+          "prompt": "Мой брат увлека́ется …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "пла́ванием",
+              "correct": true,
+              "explain": "увлека́ться чем — cách 5: пла́вание → пла́ванием."
+            },
+            {
+              "text": "пла́вание",
+              "correct": false,
+              "explain": "Đây là cách 1; увлека́ться cần cách 5."
+            },
+            {
+              "text": "пла́вания",
+              "correct": false,
+              "explain": "пла́вания là cách 2."
+            },
+            {
+              "text": "пла́ванию",
+              "correct": false,
+              "explain": "пла́ванию là cách 3."
+            }
+          ],
+          "grammarPoint": "a2-03.g.ins-verbs",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg08",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "В де́тстве она́ мечта́ла стать …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "балери́ной",
+              "correct": true,
+              "explain": "стать кем — cách 5: балери́на → балери́ной."
+            },
+            {
+              "text": "балери́на",
+              "correct": false,
+              "explain": "Sau стать không dùng cách 1."
+            },
+            {
+              "text": "балери́ну",
+              "correct": false,
+              "explain": "балери́ну là cách 4."
+            },
+            {
+              "text": "балери́не",
+              "correct": false,
+              "explain": "балери́не là cách 3 hoặc 6."
+            }
+          ],
+          "grammarPoint": "a2-03.g.ins-verbs",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg09",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Вчера́ я познако́милась с …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "но́вой сосе́дкой",
+              "correct": true,
+              "explain": "с + cách 5: tính từ -ой, danh từ -ой."
+            },
+            {
+              "text": "но́вая сосе́дка",
+              "correct": false,
+              "explain": "Đây là cách 1."
+            },
+            {
+              "text": "но́вую сосе́дку",
+              "correct": false,
+              "explain": "Đây là cách 4."
+            },
+            {
+              "text": "но́вой сосе́дке",
+              "correct": false,
+              "explain": "Đuôi -е của danh từ là cách 3 hoặc 6; sau с cần -ой."
+            }
+          ],
+          "grammarPoint": "a2-03.g.ins-endings",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg10",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Ко́шка спит под …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "крова́тью",
+              "correct": true,
+              "explain": "под (ở đâu) + cách 5: крова́ть (giống cái, -ь) → крова́тью."
+            },
+            {
+              "text": "крова́ть",
+              "correct": false,
+              "explain": "под + cách 4 là «chui vào gầm» (hướng), còn «nằm dưới» dùng cách 5."
+            },
+            {
+              "text": "крова́ти",
+              "correct": false,
+              "explain": "крова́ти là cách 2, 3 hoặc 6."
+            },
+            {
+              "text": "крова́тей",
+              "correct": false,
+              "explain": "крова́тей là cách 2 số nhiều."
+            }
+          ],
+          "grammarPoint": "a2-04.g.ins-place",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg11",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Мы до́лго говори́ли о …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "на́шем но́вом преподава́теле",
+              "correct": true,
+              "explain": "о + cách 6: на́шем, но́вом, -е."
+            },
+            {
+              "text": "наш но́вый преподава́тель",
+              "correct": false,
+              "explain": "Đây là cách 1."
+            },
+            {
+              "text": "на́шего но́вого преподава́теля",
+              "correct": false,
+              "explain": "Đây là cách 2 hoặc 4."
+            },
+            {
+              "text": "на́шим но́вым преподава́телем",
+              "correct": false,
+              "explain": "Đây là cách 5."
+            }
+          ],
+          "grammarPoint": "a2-04.g.prep-full",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg12",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 1,
+          "prompt": "Ты меня́ по́мнишь? Я ча́сто ду́маю о …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "тебе́",
+              "correct": true,
+              "explain": "о + cách 6: ты → о тебе́."
+            },
+            {
+              "text": "тебя́",
+              "correct": false,
+              "explain": "тебя́ là cách 2 hoặc 4."
+            },
+            {
+              "text": "тобо́й",
+              "correct": false,
+              "explain": "тобо́й là cách 5."
+            },
+            {
+              "text": "ты",
+              "correct": false,
+              "explain": "ты là cách 1."
+            }
+          ],
+          "grammarPoint": "a2-05.g.pron-cases",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg13",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Где Ива́н? Я давно́ не ви́дел …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "его́",
+              "correct": true,
+              "explain": "ви́деть кого́ — cách 4: он → его́."
+            },
+            {
+              "text": "ему́",
+              "correct": false,
+              "explain": "ему́ là cách 3."
+            },
+            {
+              "text": "им",
+              "correct": false,
+              "explain": "им là cách 5 (hoặc cách 3 số nhiều)."
+            },
+            {
+              "text": "он",
+              "correct": false,
+              "explain": "он là cách 1."
+            }
+          ],
+          "grammarPoint": "a2-05.g.pron-cases",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg14",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Макси́м о́чень лю́бит … сестру́.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "свою́",
+              "correct": true,
+              "explain": "Em gái của chính Макси́м (chủ ngữ) → свой, cách 4 giống cái: свою́."
+            },
+            {
+              "text": "его́",
+              "correct": false,
+              "explain": "его́ сестру́ = em gái của một người đàn ông khác, không phải của Макси́м."
+            },
+            {
+              "text": "своя́",
+              "correct": false,
+              "explain": "своя́ là cách 1; ở đây cần cách 4."
+            },
+            {
+              "text": "свое́й",
+              "correct": false,
+              "explain": "свое́й là cách 2, 3, 5 hoặc 6."
+            }
+          ],
+          "grammarPoint": "a2-05.g.svoy-sam",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg15",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "На ры́нке я купи́л пять …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "помидо́ров",
+              "correct": true,
+              "explain": "Sau 5 trở lên: cách 2 số nhiều — помидо́р → помидо́ров."
+            },
+            {
+              "text": "помидо́ра",
+              "correct": false,
+              "explain": "Cách 2 số ít chỉ sau 2, 3, 4."
+            },
+            {
+              "text": "помидо́ры",
+              "correct": false,
+              "explain": "Cách 1 số nhiều không đứng sau số đếm."
+            },
+            {
+              "text": "помидо́р",
+              "correct": false,
+              "explain": "Dạng cách 1 số ít chỉ sau 1 (оди́н помидо́р)."
+            }
+          ],
+          "grammarPoint": "a2-06.g.num-noun",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg16",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Да́йте, пожа́луйста, два …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "огурца́",
+              "correct": true,
+              "explain": "Sau 2, 3, 4: cách 2 số ít — огуре́ц → огурца́ (rơi е)."
+            },
+            {
+              "text": "огурцо́в",
+              "correct": false,
+              "explain": "Cách 2 số nhiều dùng sau 5 trở lên."
+            },
+            {
+              "text": "огурцы́",
+              "correct": false,
+              "explain": "Cách 1 số nhiều không đứng sau два."
+            },
+            {
+              "text": "огуре́ц",
+              "correct": false,
+              "explain": "Chỉ sau оди́н."
+            }
+          ],
+          "grammarPoint": "a2-06.g.num-noun",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg17",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "До́ма ма́ло … , на́до купи́ть.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "я́блок",
+              "correct": true,
+              "explain": "ма́ло + cách 2 số nhiều: я́блоко → я́блок (đuôi rỗng)."
+            },
+            {
+              "text": "я́блоку",
+              "correct": false,
+              "explain": "я́блоку là cách 3 số ít."
+            },
+            {
+              "text": "я́блоки",
+              "correct": false,
+              "explain": "Cách 1 số nhiều không đứng sau ма́ло."
+            },
+            {
+              "text": "я́блока",
+              "correct": false,
+              "explain": "Cách 2 số ít; với ма́ло + vật đếm được cần số nhiều."
+            }
+          ],
+          "grammarPoint": "a2-06.g.gen-pl",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg18",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Ле́на ча́сто звони́т свои́м …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "друзья́м",
+              "correct": true,
+              "explain": "звони́ть кому́ — cách 3 số nhiều: друзья́ → друзья́м."
+            },
+            {
+              "text": "друзе́й",
+              "correct": false,
+              "explain": "друзе́й là cách 2 hoặc 4 số nhiều."
+            },
+            {
+              "text": "друзья́х",
+              "correct": false,
+              "explain": "друзья́х là cách 6 số nhiều."
+            },
+            {
+              "text": "друзья́ми",
+              "correct": false,
+              "explain": "друзья́ми là cách 5 số nhiều."
+            }
+          ],
+          "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg19",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Вчера́ я гуля́ла в па́рке с …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "подру́гами",
+              "correct": true,
+              "explain": "с + cách 5 số nhiều: -ами."
+            },
+            {
+              "text": "подру́г",
+              "correct": false,
+              "explain": "подру́г là cách 2 hoặc 4 số nhiều."
+            },
+            {
+              "text": "подру́гам",
+              "correct": false,
+              "explain": "подру́гам là cách 3 số nhiều."
+            },
+            {
+              "text": "подру́гах",
+              "correct": false,
+              "explain": "подру́гах là cách 6 số nhiều."
+            }
+          ],
+          "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg20",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "На пра́здник мы пригласи́ли всех …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "ро́дственников",
+              "correct": true,
+              "explain": "Danh từ chỉ người: cách 4 số nhiều = cách 2 số nhiều → ро́дственников."
+            },
+            {
+              "text": "ро́дственники",
+              "correct": false,
+              "explain": "Cách 1 số nhiều; với người, cách 4 số nhiều mượn dạng cách 2."
+            },
+            {
+              "text": "ро́дственникам",
+              "correct": false,
+              "explain": "Cách 3 số nhiều."
+            },
+            {
+              "text": "ро́дственниках",
+              "correct": false,
+              "explain": "Cách 6 số nhiều."
+            }
+          ],
+          "grammarPoint": "a2-08.g.acc-pl",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg21",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Пе́ред Но́вым го́дом мы всегда́ покупа́ем …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "мандари́ны",
+              "correct": true,
+              "explain": "Vật (không phải người, con vật): cách 4 số nhiều = cách 1 số nhiều."
+            },
+            {
+              "text": "мандари́нов",
+              "correct": false,
+              "explain": "Dạng cách 2 chỉ dùng cho cách 4 của người và con vật."
+            },
+            {
+              "text": "мандари́нам",
+              "correct": false,
+              "explain": "Cách 3 số nhiều."
+            },
+            {
+              "text": "мандари́нами",
+              "correct": false,
+              "explain": "Cách 5 số nhiều."
+            }
+          ],
+          "grammarPoint": "a2-08.g.acc-pl",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg22",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Вчера́ я … кни́гу, тепе́рь могу́ дать её тебе́.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "прочита́л",
+              "correct": true,
+              "explain": "Đã đọc xong, có kết quả (sách đọc xong rồi) → thể СВ."
+            },
+            {
+              "text": "чита́л",
+              "correct": false,
+              "explain": "НСВ chỉ nói «đã đọc» như một quá trình, không nhấn kết quả đọc xong."
+            },
+            {
+              "text": "чита́ю",
+              "correct": false,
+              "explain": "Hiện tại không hợp với вчера́."
+            },
+            {
+              "text": "прочита́ю",
+              "correct": false,
+              "explain": "Tương lai không hợp với вчера́."
+            }
+          ],
+          "grammarPoint": "a2-09.g.aspect-past",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg23",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Ра́ньше я ча́сто … ба́бушке.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "звони́л",
+              "correct": true,
+              "explain": "Hành động lặp lại (ча́сто) → thể НСВ."
+            },
+            {
+              "text": "позвони́л",
+              "correct": false,
+              "explain": "СВ chỉ một lần có kết quả, không đi với ча́сто."
+            },
+            {
+              "text": "позвоню́",
+              "correct": false,
+              "explain": "Tương lai không hợp với ра́ньше."
+            },
+            {
+              "text": "звоню́",
+              "correct": false,
+              "explain": "Hiện tại không hợp với ра́ньше."
+            }
+          ],
+          "grammarPoint": "a2-09.g.aspect-once-many",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg24",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Мы це́лый день … кварти́ру и о́чень уста́ли.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "убира́ли",
+              "correct": true,
+              "explain": "це́лый день → nhấn quá trình kéo dài → НСВ."
+            },
+            {
+              "text": "убра́ли",
+              "correct": false,
+              "explain": "СВ nhấn kết quả; với «cả ngày» người Nga dùng НСВ."
+            },
+            {
+              "text": "убира́ем",
+              "correct": false,
+              "explain": "уста́ли ở quá khứ, nên động từ đầu cũng ở quá khứ."
+            },
+            {
+              "text": "уберём",
+              "correct": false,
+              "explain": "Tương lai không hợp với уста́ли."
+            }
+          ],
+          "grammarPoint": "a2-09.g.aspect-past",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg25",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Не волну́йся, ве́чером я обяза́тельно … тебе́.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "позвоню́",
+              "correct": true,
+              "explain": "Một lần, có kết quả trong tương lai → СВ: позвоню́."
+            },
+            {
+              "text": "звоню́",
+              "correct": false,
+              "explain": "Hiện tại, không hợp với ве́чером ở tương lai."
+            },
+            {
+              "text": "позвони́л",
+              "correct": false,
+              "explain": "Quá khứ."
+            },
+            {
+              "text": "бу́ду позвони́ть",
+              "correct": false,
+              "explain": "бу́ду chỉ đi với НСВ; dạng này sai."
+            }
+          ],
+          "grammarPoint": "a2-10.g.future-aspect",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg26",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Сле́дующим ле́том мы … в мо́ре ка́ждый день.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "бу́дем купа́ться",
+              "correct": true,
+              "explain": "Lặp lại trong tương lai (ка́ждый день) → tương lai НСВ: бу́ду + nguyên mẫu."
+            },
+            {
+              "text": "купа́лись",
+              "correct": false,
+              "explain": "Quá khứ không hợp với сле́дующим ле́том."
+            },
+            {
+              "text": "купа́ться",
+              "correct": false,
+              "explain": "Nguyên mẫu đứng một mình không làm vị ngữ ở đây."
+            }
+          ],
+          "grammarPoint": "a2-10.g.future-aspect",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg27",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 1,
+          "prompt": "Ма́ма говори́т сы́ну: «… посу́ду, пожа́луйста!»",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Помо́й",
+              "correct": true,
+              "explain": "Mệnh lệnh của помы́ть (ты): помо́ю → помо́й."
+            },
+            {
+              "text": "Помы́л",
+              "correct": false,
+              "explain": "Đây là quá khứ."
+            },
+            {
+              "text": "Помы́ть",
+              "correct": false,
+              "explain": "Nguyên mẫu, không phải mệnh lệnh."
+            },
+            {
+              "text": "Помо́ет",
+              "correct": false,
+              "explain": "Tương lai ngôi 3."
+            }
+          ],
+          "grammarPoint": "a2-11.g.imperative",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg28",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Пожа́луйста, не … Ни́не об э́том.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "расска́зывай",
+              "correct": true,
+              "explain": "Phủ định trong mệnh lệnh (không làm) → НСВ: не расска́зывай."
+            },
+            {
+              "text": "расскажи́",
+              "correct": false,
+              "explain": "Với «đừng làm» người ta dùng НСВ; не + СВ thường là lời cảnh báo «kẻo lỡ…»."
+            },
+            {
+              "text": "рассказа́ть",
+              "correct": false,
+              "explain": "Nguyên mẫu."
+            },
+            {
+              "text": "расска́зываешь",
+              "correct": false,
+              "explain": "Hiện tại ngôi 2, không phải mệnh lệnh."
+            }
+          ],
+          "grammarPoint": "a2-11.g.imperative-aspect",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg29",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Снача́ла почи́сти свёклу, пото́м … её.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "наре́жь",
+              "correct": true,
+              "explain": "Chuỗi bước trong công thức, mỗi bước một lần → mệnh lệnh СВ: наре́жь."
+            },
+            {
+              "text": "ре́зал",
+              "correct": false,
+              "explain": "Quá khứ."
+            },
+            {
+              "text": "наре́зать",
+              "correct": false,
+              "explain": "Nguyên mẫu."
+            },
+            {
+              "text": "наре́жешь",
+              "correct": false,
+              "explain": "Tương lai ngôi 2; cần mệnh lệnh như почи́сти."
+            }
+          ],
+          "grammarPoint": "a2-11.g.imperative",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg30",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Я … пла́вать, но сего́дня бассе́йн не рабо́тает.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "уме́ю",
+              "correct": true,
+              "explain": "уме́ть = biết làm (kỹ năng đã học)."
+            },
+            {
+              "text": "могу́",
+              "correct": false,
+              "explain": "мочь = có thể trong hoàn cảnh này; ở đây nói về kỹ năng."
+            },
+            {
+              "text": "мо́жно",
+              "correct": false,
+              "explain": "мо́жно = được phép, không có chủ ngữ я."
+            },
+            {
+              "text": "смогу́",
+              "correct": false,
+              "explain": "Tương lai «sẽ có thể», không hợp với kỹ năng hiện có."
+            }
+          ],
+          "grammarPoint": "a2-12.g.moch-umet",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg31",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "В библиоте́ке нельзя́ … гро́мко.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "говори́ть",
+              "correct": true,
+              "explain": "нельзя́ + НСВ = cấm làm."
+            },
+            {
+              "text": "сказа́ть",
+              "correct": false,
+              "explain": "нельзя́ + СВ = không thể làm được, không phải lệnh cấm."
+            },
+            {
+              "text": "говорю́",
+              "correct": false,
+              "explain": "Sau нельзя́ cần nguyên mẫu."
+            },
+            {
+              "text": "говори́",
+              "correct": false,
+              "explain": "Mệnh lệnh không đứng sau нельзя́."
+            }
+          ],
+          "grammarPoint": "a2-12.g.modal-aspect",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg32",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 1,
+          "prompt": "Ка́ждую суббо́ту я … в спортза́л.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "хожу́",
+              "correct": true,
+              "explain": "Đi nhiều lần, thói quen → động từ nhiều hướng ходи́ть."
+            },
+            {
+              "text": "иду́",
+              "correct": false,
+              "explain": "идти́ = đang đi một chiều lúc này."
+            },
+            {
+              "text": "шёл",
+              "correct": false,
+              "explain": "Quá khứ, đang trên đường đi."
+            }
+          ],
+          "grammarPoint": "a2-13.g.habit",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg33",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Вчера́ мы … в зоопа́рк.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "ходи́ли",
+              "correct": true,
+              "explain": "Đã đi và đã về (một chuyến khứ hồi) → ходи́ли."
+            },
+            {
+              "text": "шли",
+              "correct": false,
+              "explain": "шли = đang trên đường đi, không nói hết chuyến."
+            },
+            {
+              "text": "идём",
+              "correct": false,
+              "explain": "Hiện tại không hợp với вчера́."
+            }
+          ],
+          "grammarPoint": "a2-13.g.past",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg34",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Сейча́с мы … на самолёте в Москву́.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "лети́м",
+              "correct": true,
+              "explain": "Đang bay một chiều, lúc này → лете́ть: лети́м."
+            },
+            {
+              "text": "лета́ем",
+              "correct": false,
+              "explain": "лета́ть = bay nhiều lần hoặc bay nói chung."
+            },
+            {
+              "text": "лете́ли",
+              "correct": false,
+              "explain": "Quá khứ không hợp với сейча́с."
+            }
+          ],
+          "grammarPoint": "a2-14.g.verbs",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg35",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Мой оте́ц — лётчик, он ча́сто … в Сиби́рь.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "лета́ет",
+              "correct": true,
+              "explain": "Nhiều lần (ча́сто) → лета́ть."
+            },
+            {
+              "text": "лети́т",
+              "correct": false,
+              "explain": "лете́ть = đang bay một chiều lúc này."
+            },
+            {
+              "text": "плывёт",
+              "correct": false,
+              "explain": "плыть = bơi, đi bằng tàu thuỷ; lái máy bay thì bay."
+            }
+          ],
+          "grammarPoint": "a2-14.g.multi",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg36",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Ма́ма … сы́на в шко́лу на маши́не.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "везёт",
+              "correct": true,
+              "explain": "Chở bằng xe → везти́."
+            },
+            {
+              "text": "несёт",
+              "correct": false,
+              "explain": "нести́ = mang trên tay, đi bộ."
+            },
+            {
+              "text": "ведёт",
+              "correct": false,
+              "explain": "вести́ = dẫn đi bộ."
+            }
+          ],
+          "grammarPoint": "a2-15.g.choose",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg37",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Па́па … дочь в де́тский сад пешко́м.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "ведёт",
+              "correct": true,
+              "explain": "Dẫn người đi bộ → вести́."
+            },
+            {
+              "text": "везёт",
+              "correct": false,
+              "explain": "везти́ cần xe."
+            },
+            {
+              "text": "несёт",
+              "correct": false,
+              "explain": "нести́ = bế, mang trên tay."
+            }
+          ],
+          "grammarPoint": "a2-15.g.choose",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg38",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Ма́ши нет, она́ уже́ … на рабо́ту.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "ушла́",
+              "correct": true,
+              "explain": "у- = rời khỏi nơi này: ушла́ = đã đi khỏi."
+            },
+            {
+              "text": "пришла́",
+              "correct": false,
+              "explain": "при- = đến nơi; nếu đã đến thì Ма́ша phải ở đây."
+            },
+            {
+              "text": "шла",
+              "correct": false,
+              "explain": "шла = đang trên đường, không nói đã rời đi."
+            }
+          ],
+          "grammarPoint": "a2-16.g.pri-u",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg39",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 1,
+          "prompt": "Когда́ го́сти … , мы се́ли за стол.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "пришли́",
+              "correct": true,
+              "explain": "при- = đến nơi."
+            },
+            {
+              "text": "ушли́",
+              "correct": false,
+              "explain": "Khách đi rồi thì không cùng ngồi vào bàn."
+            },
+            {
+              "text": "шли",
+              "correct": false,
+              "explain": "Đang trên đường."
+            }
+          ],
+          "grammarPoint": "a2-16.g.pri-u",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg40",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Уже́ по́здно, я … домо́й.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "пойду́",
+              "correct": true,
+              "explain": "по- + идти́ = bắt đầu đi, sẽ đi (một lần)."
+            },
+            {
+              "text": "хожу́",
+              "correct": false,
+              "explain": "Thói quen, nhiều lần."
+            },
+            {
+              "text": "ходи́л",
+              "correct": false,
+              "explain": "Quá khứ, đã đi và về."
+            }
+          ],
+          "grammarPoint": "a2-16.g.po",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg41",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Он … из ко́мнаты в коридо́р.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "вы́шел",
+              "correct": true,
+              "explain": "вы- + из = ra khỏi."
+            },
+            {
+              "text": "вошёл",
+              "correct": false,
+              "explain": "в- = đi vào; «из ко́мнаты» cần вы́-."
+            },
+            {
+              "text": "зашёл",
+              "correct": false,
+              "explain": "за- = ghé vào trên đường."
+            }
+          ],
+          "grammarPoint": "a2-17.g.v-vy",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg42",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "По доро́ге домо́й я … в магази́н за хле́бом.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "зашёл",
+              "correct": true,
+              "explain": "за- = ghé vào trên đường đi."
+            },
+            {
+              "text": "перешёл",
+              "correct": false,
+              "explain": "пере- = đi qua (đường, sông)."
+            },
+            {
+              "text": "дошёл",
+              "correct": false,
+              "explain": "до- = đi tới (một điểm), dùng với до."
+            }
+          ],
+          "grammarPoint": "a2-17.g.za-do-pere",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg43",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Скажи́те, пожа́луйста, как … до вокза́ла?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "дое́хать",
+              "correct": true,
+              "explain": "до- + до чего́ = đi tới nơi."
+            },
+            {
+              "text": "вы́йти",
+              "correct": false,
+              "explain": "вы́йти = ra khỏi; не đi với до."
+            },
+            {
+              "text": "войти́",
+              "correct": false,
+              "explain": "войти́ = vào, đi với в."
+            }
+          ],
+          "grammarPoint": "a2-17.g.za-do-pere",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg44",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 1,
+          "prompt": "Москва́ … , чем Петербу́рг.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "бо́льше",
+              "correct": true,
+              "explain": "So sánh hơn + чем: большо́й → бо́льше."
+            },
+            {
+              "text": "больша́я",
+              "correct": false,
+              "explain": "Tính từ nguyên cấp không đi với чем."
+            },
+            {
+              "text": "са́мая больша́я",
+              "correct": false,
+              "explain": "Cao nhất (са́мый), không phải so sánh hai thứ."
+            }
+          ],
+          "grammarPoint": "a2-18.g.comparative",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg45",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Мой брат вы́ше …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "меня́",
+              "correct": true,
+              "explain": "So sánh hơn không có чем → vật so sánh ở cách 2: я → меня́."
+            },
+            {
+              "text": "я",
+              "correct": false,
+              "explain": "Không có чем thì không dùng cách 1."
+            },
+            {
+              "text": "мне",
+              "correct": false,
+              "explain": "мне là cách 3."
+            }
+          ],
+          "grammarPoint": "a2-18.g.comparative",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg46",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Э́то … популя́рная моде́ль в на́шем магази́не.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "са́мая",
+              "correct": true,
+              "explain": "Cao nhất: са́мый hợp giống với моде́ль (giống cái)."
+            },
+            {
+              "text": "са́мый",
+              "correct": false,
+              "explain": "моде́ль giống cái → са́мая."
+            },
+            {
+              "text": "бо́льше",
+              "correct": false,
+              "explain": "бо́льше là so sánh hơn, không đứng trước tính từ như vậy."
+            }
+          ],
+          "grammarPoint": "a2-18.g.superlative",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg47",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Е́сли за́втра … дождь, мы не пое́дем на да́чу.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "бу́дет",
+              "correct": true,
+              "explain": "Điều kiện ở tương lai → е́сли + tương lai: бу́дет."
+            },
+            {
+              "text": "был",
+              "correct": false,
+              "explain": "Quá khứ không hợp với за́втра."
+            },
+            {
+              "text": "есть",
+              "correct": false,
+              "explain": "Trong tiếng Nga, sau е́сли nói về tương lai phải dùng thì tương lai."
+            }
+          ],
+          "grammarPoint": "a2-19.g.esli-kogda",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg48",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Я не пошёл на заня́тие, … заболе́л.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "потому́ что",
+              "correct": true,
+              "explain": "Vế sau là nguyên nhân → потому́ что."
+            },
+            {
+              "text": "поэ́тому",
+              "correct": false,
+              "explain": "поэ́тому dẫn kết quả: «nên»."
+            },
+            {
+              "text": "е́сли",
+              "correct": false,
+              "explain": "е́сли = nếu, không phải nguyên nhân."
+            }
+          ],
+          "grammarPoint": "a2-19.g.potomu-poetomu",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg49",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "На у́лице ско́льзко, … на́до идти́ осторо́жно.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "поэ́тому",
+              "correct": true,
+              "explain": "Vế sau là kết quả → поэ́тому."
+            },
+            {
+              "text": "потому́ что",
+              "correct": false,
+              "explain": "потому́ что dẫn nguyên nhân: «vì»."
+            },
+            {
+              "text": "когда́",
+              "correct": false,
+              "explain": "когда́ = khi, không nối nguyên nhân – kết quả."
+            }
+          ],
+          "grammarPoint": "a2-19.g.potomu-poetomu",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg50",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Ни́на сказа́ла, … за́втра не придёт.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "что",
+              "correct": true,
+              "explain": "Lời kể gián tiếp của câu trần thuật → что."
+            },
+            {
+              "text": "ли",
+              "correct": false,
+              "explain": "ли dùng khi kể lại câu hỏi có/không."
+            },
+            {
+              "text": "е́сли",
+              "correct": false,
+              "explain": "е́сли = nếu, không dùng để kể lại lời nói."
+            }
+          ],
+          "grammarPoint": "a2-20.g.reported-chto",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg51",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Преподава́тель спроси́л, гото́вы … мы к экза́мену.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "ли",
+              "correct": true,
+              "explain": "Kể lại câu hỏi có/không → từ được hỏi + ли."
+            },
+            {
+              "text": "что",
+              "correct": false,
+              "explain": "что dùng cho câu trần thuật, không cho câu hỏi có/không."
+            },
+            {
+              "text": "е́сли",
+              "correct": false,
+              "explain": "Người Việt hay dịch «liệu/có… không» thành е́сли; tiếng Nga chuẩn dùng ли."
+            }
+          ],
+          "grammarPoint": "a2-20.g.reported-question",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg52",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Врач придёт … полчаса́.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "че́рез",
+              "correct": true,
+              "explain": "че́рез + khoảng thời gian = sau (tính từ bây giờ)."
+            },
+            {
+              "text": "наза́д",
+              "correct": false,
+              "explain": "наза́д = cách đây, chỉ quá khứ; đứng sau cụm thời gian."
+            },
+            {
+              "text": "на",
+              "correct": false,
+              "explain": "на + thời gian = dự kiến kéo dài bao lâu."
+            }
+          ],
+          "grammarPoint": "a2-21.g.cherez-nazad",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg53",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Я прие́хал в Москву́ два го́да …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "наза́д",
+              "correct": true,
+              "explain": "Khoảng thời gian + наза́д = cách đây."
+            },
+            {
+              "text": "че́рез",
+              "correct": false,
+              "explain": "че́рез đứng trước cụm thời gian và chỉ tương lai."
+            },
+            {
+              "text": "по́сле",
+              "correct": false,
+              "explain": "по́сле + cách 2 của sự kiện, không đứng sau."
+            }
+          ],
+          "grammarPoint": "a2-21.g.cherez-nazad",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg54",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Я записа́лся к врачу́ … пя́тницу.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "на",
+              "correct": true,
+              "explain": "записа́ться на + ngày/giờ (cách 4): на пя́тницу."
+            },
+            {
+              "text": "в",
+              "correct": false,
+              "explain": "в пя́тницу = vào thứ sáu (khi nào); với записа́ться dùng на."
+            },
+            {
+              "text": "за",
+              "correct": false,
+              "explain": "за + thời gian = trong vòng bao lâu (làm xong)."
+            }
+          ],
+          "grammarPoint": "a2-21.g.na-za-s-do",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg55",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Я написа́л докла́д … два дня!",
+          "multiple": false,
+          "options": [
+            {
+              "text": "за",
+              "correct": true,
+              "explain": "за + khoảng thời gian = làm xong trong bao lâu (với СВ)."
+            },
+            {
+              "text": "на",
+              "correct": false,
+              "explain": "на + thời gian = định kéo dài bao lâu (уе́хать на два дня)."
+            },
+            {
+              "text": "в",
+              "correct": false,
+              "explain": "в không đi với два дня theo nghĩa này."
+            }
+          ],
+          "grammarPoint": "a2-21.g.na-za-s-do",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg56",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Я роди́лся в две ты́сячи пя́том …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "году́",
+              "correct": true,
+              "explain": "в + năm: cách 6 — в … году́ (đuôi -у́)."
+            },
+            {
+              "text": "год",
+              "correct": false,
+              "explain": "Sau в khi nói năm cần cách 6: году́."
+            },
+            {
+              "text": "го́да",
+              "correct": false,
+              "explain": "го́да là cách 2: dùng khi có ngày tháng: пя́того ма́я … го́да."
+            }
+          ],
+          "grammarPoint": "a2-22.g.years",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg57",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "По́сле шко́лы она́ … в университе́т.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "поступи́ла",
+              "correct": true,
+              "explain": "поступи́ть в университе́т = vào (thi đỗ vào) đại học."
+            },
+            {
+              "text": "око́нчила",
+              "correct": false,
+              "explain": "око́нчить = tốt nghiệp; sau phổ thông thì vào đại học."
+            },
+            {
+              "text": "вы́росла",
+              "correct": false,
+              "explain": "вы́расти = lớn lên, không đi với в университе́т."
+            }
+          ],
+          "grammarPoint": "a2-22.g.life-story",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg58",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "За́втра собесе́дование, и я о́чень …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "волну́юсь",
+              "correct": true,
+              "explain": "волнова́ться (hồi hộp) luôn có -ся: я волну́юсь."
+            },
+            {
+              "text": "волну́ется",
+              "correct": false,
+              "explain": "Đây là ngôi 3 (он/она́); chủ ngữ là я."
+            },
+            {
+              "text": "волнова́лся",
+              "correct": false,
+              "explain": "Quá khứ không hợp với «ngày mai… và tôi rất…» ở hiện tại."
+            }
+          ],
+          "grammarPoint": "a2-23.g.sya-forms",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg59",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Мой брат интересу́ется …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "исто́рией",
+              "correct": true,
+              "explain": "интересова́ться чем — cách 5: исто́рия → исто́рией."
+            },
+            {
+              "text": "исто́рию",
+              "correct": false,
+              "explain": "Cách 4; không có -ся mới dùng cách 4."
+            },
+            {
+              "text": "исто́рии",
+              "correct": false,
+              "explain": "Cách 2, 3 hoặc 6."
+            }
+          ],
+          "grammarPoint": "a2-23.g.sya-cases",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg60",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "prompt": "Хано́й нахо́дится на се́вере …",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Вьетна́ма",
+              "correct": true,
+              "explain": "на се́вере чего́ — cách 2: Вьетна́м → Вьетна́ма."
+            },
+            {
+              "text": "Вьетна́м",
+              "correct": false,
+              "explain": "Cách 1; sau danh từ се́вере cần cách 2."
+            },
+            {
+              "text": "Вьетна́ме",
+              "correct": false,
+              "explain": "Cách 6; в Вьетна́ме = ở Việt Nam, không đi sau се́вере."
+            }
+          ],
+          "grammarPoint": "a2-24.g.cases-review",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg61",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng.",
+          "skill": "grammar",
+          "difficulty": 3,
+          "prompt": "В о́тпуске мы ка́ждый день … на пляж, а в после́дний день … в го́ры.",
+          "multiple": false,
+          "options": [
+            {
+              "text": "ходи́ли … пое́хали",
+              "correct": true,
+              "explain": "ка́ждый день → ходи́ть (nhiều lần); một chuyến mới bắt đầu → пое́хали."
+            },
+            {
+              "text": "шли … е́здили",
+              "correct": false,
+              "explain": "шли = đang trên đường (một lần), không đi với ка́ждый день."
+            },
+            {
+              "text": "пошли́ … ходи́ли",
+              "correct": false,
+              "explain": "пошли́ = một lần, không hợp với ка́ждый день."
+            }
+          ],
+          "grammarPoint": "a2-24.g.aspect-motion-review",
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg62",
+          "type": "inflect",
+          "instruction": "Viết dạng đúng của từ trong ngoặc.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "grammarPoint": "a2-02.g.dat-endings",
+          "text": "Я подари́ла [[0]] шарф.",
+          "translation": "Tôi tặng bố chiếc khăn quàng.",
+          "gaps": [
+            {
+              "base": "оте́ц",
+              "form": "cách 3",
+              "answers": ["отцу́"],
+              "traps": [
+                {
+                  "answer": "оте́цу",
+                  "explain": "оте́ц rơi е khi biến đổi: отца́, отцу́."
+                },
+                {
+                  "answer": "отца́",
+                  "explain": "отца́ là cách 2 hoặc 4; tặng ai cần cách 3."
+                }
+              ]
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg63",
+          "type": "inflect",
+          "instruction": "Viết dạng đúng của từ trong ngoặc.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "grammarPoint": "a2-03.g.ins-verbs",
+          "text": "Ма́ма горди́тся [[0]].",
+          "translation": "Mẹ tự hào về con trai.",
+          "gaps": [
+            {
+              "base": "сын",
+              "form": "cách 5",
+              "answers": ["сы́ном"],
+              "traps": [
+                {
+                  "answer": "сы́на",
+                  "explain": "горди́ться cần cách 5, không phải cách 4."
+                },
+                {
+                  "answer": "сы́ну",
+                  "explain": "сы́ну là cách 3."
+                }
+              ]
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg64",
+          "type": "inflect",
+          "instruction": "Viết dạng đúng của từ trong ngoặc.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "grammarPoint": "a2-06.g.gen-pl",
+          "text": "В магази́не не́сколько но́вых [[0]].",
+          "translation": "Trong cửa hàng có vài chiếc máy ảnh mới.",
+          "gaps": [
+            {
+              "base": "ка́мера",
+              "form": "cách 2 số nhiều",
+              "answers": ["ка́мер"],
+              "traps": [
+                {
+                  "answer": "ка́меров",
+                  "explain": "Danh từ giống cái -а: cách 2 số nhiều đuôi rỗng — ка́мер."
+                },
+                {
+                  "answer": "ка́меры",
+                  "explain": "не́сколько cần cách 2 số nhiều."
+                }
+              ]
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg65",
+          "type": "inflect",
+          "instruction": "Viết dạng đúng của từ trong ngoặc.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "grammarPoint": "a2-07.g.pl-dat-ins-prep",
+          "text": "Мы ча́сто говори́м о [[0]].",
+          "translation": "Chúng tôi hay nói về những người hàng xóm.",
+          "gaps": [
+            {
+              "base": "сосе́ди",
+              "form": "cách 6 số nhiều",
+              "answers": ["сосе́дях"],
+              "traps": [
+                {
+                  "answer": "сосе́дах",
+                  "explain": "сосе́ди mềm → -ях: сосе́дях."
+                },
+                {
+                  "answer": "сосе́дей",
+                  "explain": "сосе́дей là cách 2 hoặc 4."
+                }
+              ]
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg66",
+          "type": "inflect",
+          "instruction": "Viết dạng đúng của từ trong ngoặc.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "grammarPoint": "a2-09.g.aspect-past",
+          "text": "Вчера́ я [[0]] все слова́ и тепе́рь зна́ю их.",
+          "translation": "Hôm qua tôi đã học thuộc hết các từ và giờ đã biết chúng.",
+          "gaps": [
+            {
+              "base": "вы́учить",
+              "form": "quá khứ, giống đực",
+              "answers": ["вы́учил"],
+              "traps": [
+                {
+                  "answer": "учи́л",
+                  "explain": "Có kết quả (giờ đã biết) → СВ вы́учил."
+                }
+              ]
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg67",
+          "type": "inflect",
+          "instruction": "Viết dạng đúng của từ trong ngoặc.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "grammarPoint": "a2-11.g.imperative",
+          "text": "[[0]], пожа́луйста, сюда́!",
+          "translation": "Mời (anh/chị) ngồi đây!",
+          "gaps": [
+            {
+              "base": "сесть",
+              "form": "mệnh lệnh, вы",
+              "answers": ["Ся́дьте"],
+              "traps": [
+                {
+                  "answer": "Сади́тесь",
+                  "explain": "Đây cũng là câu mời ngồi rất tự nhiên (НСВ), nhưng đề yêu cầu dạng của сесть."
+                },
+                {
+                  "answer": "Се́сти",
+                  "explain": "Không có dạng này; mệnh lệnh của сесть: сядь, ся́дьте."
+                }
+              ]
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg68",
+          "type": "inflect",
+          "instruction": "Viết dạng đúng của từ trong ngoặc.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "grammarPoint": "a2-18.g.comparative",
+          "text": "Э́тот ноутбу́к [[0]], чем тот.",
+          "translation": "Chiếc laptop này rẻ hơn chiếc kia.",
+          "gaps": [
+            {
+              "base": "дешёвый",
+              "form": "so sánh hơn",
+              "answers": ["деше́вле"],
+              "traps": [
+                {
+                  "answer": "дешёвее",
+                  "explain": "So sánh hơn của дешёвый bất quy tắc: деше́вле."
+                },
+                {
+                  "answer": "бо́лее дешёвый",
+                  "explain": "Đúng ngữ pháp nhưng đề yêu cầu một từ: деше́вле."
+                }
+              ]
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.lg69",
+          "type": "inflect",
+          "instruction": "Viết dạng đúng của từ trong ngoặc.",
+          "skill": "grammar",
+          "difficulty": 2,
+          "grammarPoint": "a2-10.g.future-aspect",
+          "text": "Ле́том мы [[0]] в Сиби́рь.",
+          "translation": "Mùa hè chúng tôi sẽ đi Siberi.",
+          "gaps": [
+            {
+              "base": "пое́хать",
+              "form": "tương lai, мы",
+              "answers": ["пое́дем"],
+              "traps": [
+                {
+                  "answer": "пое́хаем",
+                  "explain": "Không có dạng này; пое́хать chia như е́хать: пое́ду, пое́дем."
+                },
+                {
+                  "answer": "бу́дем пое́хать",
+                  "explain": "бу́ду chỉ đi với НСВ."
+                }
+              ]
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "speaking": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "reading",
+      "title": "Đọc",
+      "minutes": 45,
+      "intro": "Đọc bốn văn bản (thông báo, thư, tiểu sử, tin nhắn) và trả lời câu hỏi.",
+      "exercises": [
+        {
+          "id": "a2-exam.r01",
+          "type": "reading-tf",
+          "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+          "skill": "reading",
+          "difficulty": 2,
+          "text": "Дороги́е студе́нты! В на́шем общежи́тии но́вые пра́вила. По́сле оди́ннадцати часо́в ве́чера в коридо́ре должна́ быть тишина́: нельзя́ гро́мко разгова́ривать и слу́шать му́зыку. Стира́ть бельё мо́жно в суббо́ту и в воскресе́нье. Му́сор на́до выноси́ть ка́ждый ве́чер. Е́сли вы хоти́те пригласи́ть госте́й, скажи́те об э́том вахтёру и возьми́те для них про́пуск. Го́сти должны́ уйти́ до десяти́ часо́в ве́чера. Спаси́бо за поря́док!",
+          "translation": "Các bạn sinh viên thân mến! Ký túc xá của chúng ta có nội quy mới. Sau 11 giờ đêm, hành lang phải yên tĩnh: không được nói chuyện to và nghe nhạc. Giặt đồ được phép vào thứ bảy và chủ nhật. Phải đổ rác mỗi tối. Nếu bạn muốn mời khách, hãy báo người trực và lấy thẻ ra vào cho khách. Khách phải về trước 10 giờ tối. Cảm ơn các bạn đã giữ nề nếp!",
+          "statements": [
+            {
+              "text": "Sau 23 giờ không được nói chuyện to ở hành lang.",
+              "answer": "true",
+              "explain": "По́сле оди́ннадцати часо́в … нельзя́ гро́мко разгова́ривать."
+            },
+            {
+              "text": "Chỉ được giặt đồ vào thứ bảy.",
+              "answer": "false",
+              "explain": "Стира́ть мо́жно в суббо́ту и в воскресе́нье — cả chủ nhật."
+            },
+            {
+              "text": "Phải đổ rác mỗi tối.",
+              "answer": "true",
+              "explain": "Му́сор на́до выноси́ть ка́ждый ве́чер."
+            },
+            {
+              "text": "Khách phải về trước 22 giờ.",
+              "answer": "true",
+              "explain": "Го́сти должны́ уйти́ до десяти́ часо́в ве́чера."
+            },
+            {
+              "text": "Ký túc xá vừa mở phòng tập thể thao mới.",
+              "answer": "ni",
+              "explain": "Thông báo không nói gì về phòng tập."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r02",
+          "type": "mcq",
+          "instruction": "Đọc lại thông báo của ký túc xá và chọn đáp án đúng.",
+          "skill": "reading",
+          "difficulty": 2,
+          "prompt": "Muốn mời khách, sinh viên cần làm gì?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Báo người trực và lấy thẻ ra vào cho khách",
+              "correct": true,
+              "explain": "скажи́те вахтёру и возьми́те для них про́пуск."
+            },
+            {
+              "text": "Gọi điện cho thầy hiệu trưởng",
+              "correct": false,
+              "explain": "Thông báo không nhắc tới hiệu trưởng."
+            },
+            {
+              "text": "Chờ đến thứ bảy",
+              "correct": false,
+              "explain": "Thứ bảy là ngày giặt đồ, không liên quan đến khách."
+            },
+            {
+              "text": "Không cần làm gì",
+              "correct": false,
+              "explain": "Phải báo вахтёр và lấy про́пуск."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r03",
+          "type": "mcq",
+          "instruction": "Đọc lại thông báo của ký túc xá và chọn đáp án đúng.",
+          "skill": "reading",
+          "difficulty": 2,
+          "prompt": "Thông báo này viết cho ai?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Sinh viên sống trong ký túc xá",
+              "correct": true,
+              "explain": "Дороги́е студе́нты! В на́шем общежи́тии…"
+            },
+            {
+              "text": "Khách du lịch",
+              "correct": false,
+              "explain": "Khách chỉ được nhắc tới như người được mời."
+            },
+            {
+              "text": "Giáo viên của trường",
+              "correct": false,
+              "explain": "Thông báo gửi студе́нты."
+            },
+            {
+              "text": "Người trực ký túc xá",
+              "correct": false,
+              "explain": "вахтёр là người sinh viên phải báo khi có khách."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r04",
+          "type": "reading-tf",
+          "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+          "skill": "reading",
+          "difficulty": 2,
+          "text": "Приве́т, Ка́тя! Извини́, что до́лго не писа́ла. В суббо́ту у нас был перее́зд в но́вую кварти́ру. Она́ бо́льше, чем ста́рая, и университе́т тепе́рь ря́дом, поэ́тому я хожу́ на заня́тия пешко́м, а ра́ньше е́здила на маршру́тке. Перее́зд был тру́дный. Гру́зчики несли́ ве́щи по ле́стнице на пя́тый эта́ж, потому́ что лифт не рабо́тал. На́ши кни́ги и цветы́ па́па вёз на маши́не. Я уже́ познако́милась с сосе́дкой. Её зову́т Ве́ра, она́ рабо́тает в библиоте́ке. В сле́дующую суббо́ту у нас бу́дет новосе́лье. Приходи́! Твоя́ Ле́на.",
+          "translation": "Chào Katya! Xin lỗi vì lâu rồi mình không viết thư. Thứ bảy vừa rồi nhà mình chuyển sang căn hộ mới. Căn này rộng hơn căn cũ, và trường giờ ở ngay gần: bây giờ mình đi bộ đến lớp, trước kia phải đi xe buýt nhỏ. Chuyển nhà vất vả lắm. Mấy anh bốc vác khiêng đồ theo cầu thang lên tầng năm vì thang máy hỏng. Bố chở sách và hoa của nhà mình bằng ô tô. Mình đã làm quen với chị hàng xóm. Chị ấy tên là Vera, làm ở thư viện. Thứ bảy tới nhà mình làm tiệc tân gia. Bạn đến nhé! Lena của bạn.",
+          "statements": [
+            {
+              "text": "Căn hộ mới rộng hơn căn cũ.",
+              "answer": "true",
+              "explain": "Она́ бо́льше, чем ста́рая."
+            },
+            {
+              "text": "Bây giờ Lena đi xe buýt nhỏ đến lớp.",
+              "answer": "false",
+              "explain": "Тепе́рь я хожу́ пешко́м — xe buýt nhỏ là trước kia (ра́ньше)."
+            },
+            {
+              "text": "Hôm chuyển nhà thang máy không hoạt động.",
+              "answer": "true",
+              "explain": "лифт не рабо́тал."
+            },
+            {
+              "text": "Hàng xóm mới của Lena là sinh viên.",
+              "answer": "false",
+              "explain": "Ве́ра рабо́тает в библиоте́ке."
+            },
+            {
+              "text": "Lena sẽ làm tiệc tân gia vào thứ bảy tới.",
+              "answer": "true",
+              "explain": "В сле́дующую суббо́ту у нас бу́дет новосе́лье."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r05",
+          "type": "mcq",
+          "instruction": "Đọc lại thư của Lena và chọn đáp án đúng.",
+          "skill": "reading",
+          "difficulty": 2,
+          "prompt": "Bố của Lena đã làm gì?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Chở sách và hoa bằng ô tô",
+              "correct": true,
+              "explain": "На́ши кни́ги и цветы́ па́па вёз на маши́не."
+            },
+            {
+              "text": "Khiêng đồ lên tầng năm",
+              "correct": false,
+              "explain": "Đó là việc của гру́зчики."
+            },
+            {
+              "text": "Sửa thang máy",
+              "correct": false,
+              "explain": "Thư không nói ai sửa thang máy."
+            },
+            {
+              "text": "Mua đồ đạc mới",
+              "correct": false,
+              "explain": "Thư không nhắc chuyện mua đồ."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r06",
+          "type": "mcq",
+          "instruction": "Đọc lại thư của Lena và chọn đáp án đúng.",
+          "skill": "reading",
+          "difficulty": 2,
+          "prompt": "Lena viết thư chủ yếu để làm gì?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Kể chuyện chuyển nhà và mời Katya đến dự tân gia",
+              "correct": true,
+              "explain": "Thư kể về перее́зд và kết thúc bằng Приходи́!"
+            },
+            {
+              "text": "Nhờ Katya giúp chuyển nhà",
+              "correct": false,
+              "explain": "Việc chuyển nhà đã xong (у нас был перее́зд)."
+            },
+            {
+              "text": "Hỏi đường đến trường đại học",
+              "correct": false,
+              "explain": "Lena đã biết đường, giờ còn đi bộ đến lớp."
+            },
+            {
+              "text": "Giới thiệu thư viện nơi Vera làm việc",
+              "correct": false,
+              "explain": "Vera chỉ được nhắc qua."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r07",
+          "type": "reading-tf",
+          "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+          "skill": "reading",
+          "difficulty": 2,
+          "text": "А́нна Ива́новна родила́сь в ты́сяча девятьсо́т восьмидеся́том году́ в ма́леньком го́роде на се́вере Росси́и. В де́тстве она́ мечта́ла стать балери́ной, но ста́ла врачо́м. В девяно́сто седьмо́м году́ она́ око́нчила шко́лу и поступи́ла в университе́т в Петербу́рге. По́сле университе́та А́нна Ива́новна рабо́тала в больни́це в Москве́. Там она́ познако́милась со свои́м му́жем, он то́же врач. Два го́да наза́д они́ верну́лись в её родно́й го́род. Тепе́рь А́нна Ива́новна рабо́тает в де́тской поликли́нике, а в свобо́дное вре́мя занима́ется йо́гой и пла́ванием.",
+          "translation": "Anna Ivanovna sinh năm 1980 ở một thành phố nhỏ miền bắc nước Nga. Hồi nhỏ chị mơ làm diễn viên múa ba lê, nhưng rồi trở thành bác sĩ. Năm 1997 chị tốt nghiệp phổ thông và vào đại học ở Peterburg. Sau đại học, chị làm việc ở một bệnh viện tại Moskva. Ở đó chị quen người chồng của mình, anh cũng là bác sĩ. Hai năm trước họ trở về thành phố quê của chị. Bây giờ chị làm ở phòng khám nhi, còn lúc rảnh thì tập yoga và bơi.",
+          "statements": [
+            {
+              "text": "Anna sinh ra ở miền bắc nước Nga.",
+              "answer": "true",
+              "explain": "в ма́леньком го́роде на се́вере Росси́и."
+            },
+            {
+              "text": "Từ nhỏ Anna đã muốn làm bác sĩ.",
+              "answer": "false",
+              "explain": "В де́тстве она́ мечта́ла стать балери́ной."
+            },
+            {
+              "text": "Anna tốt nghiệp phổ thông năm 1997.",
+              "answer": "true",
+              "explain": "В девяно́сто седьмо́м году́ она́ око́нчила шко́лу."
+            },
+            {
+              "text": "Anna gặp chồng ở Peterburg.",
+              "answer": "false",
+              "explain": "Họ quen nhau ở bệnh viện tại Moskva (там = в Москве́)."
+            },
+            {
+              "text": "Anna có hai con.",
+              "answer": "ni",
+              "explain": "Văn bản không nói về con cái."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r08",
+          "type": "mcq",
+          "instruction": "Đọc lại tiểu sử của Anna Ivanovna và chọn đáp án đúng.",
+          "skill": "reading",
+          "difficulty": 2,
+          "prompt": "Bây giờ Anna làm việc ở đâu?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Ở phòng khám nhi tại thành phố quê",
+              "correct": true,
+              "explain": "Тепе́рь … рабо́тает в де́тской поликли́нике (sau khi về родно́й го́род)."
+            },
+            {
+              "text": "Ở bệnh viện tại Moskva",
+              "correct": false,
+              "explain": "Đó là trước kia, sau khi ra trường."
+            },
+            {
+              "text": "Ở trường đại học tại Peterburg",
+              "correct": false,
+              "explain": "Ở Peterburg chị chỉ đi học."
+            },
+            {
+              "text": "Ở câu lạc bộ yoga",
+              "correct": false,
+              "explain": "Yoga là việc chị làm lúc rảnh."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r09",
+          "type": "reading-tf",
+          "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+          "skill": "reading",
+          "difficulty": 2,
+          "text": "Макси́м, приве́т! Звони́ла твоя́ ма́ма. Она́ сказа́ла, что за́втра не смо́жет прие́хать к нам, потому́ что заболе́ла. Ещё она́ спроси́ла, записа́лся ли ты к врачу́. Я позвони́ла в регистрату́ру: терапе́вт принима́ет в сре́ду с двух до шести́. Твой приём в четы́ре часа́. Не забу́дь взять по́лис! Е́сли бу́дешь за́нят, позвони́ в поликли́нику и перенеси́ приём. Ма́ша.",
+          "translation": "Maxim ơi! Mẹ anh vừa gọi điện. Bác bảo ngày mai không đến nhà mình được vì bị ốm. Bác còn hỏi anh đã đăng ký khám bác sĩ chưa. Em đã gọi cho quầy đăng ký: bác sĩ đa khoa khám vào thứ tư từ 2 đến 6 giờ chiều. Lịch khám của anh lúc 4 giờ. Đừng quên mang thẻ bảo hiểm nhé! Nếu bận thì anh gọi cho phòng khám và dời lịch. Masha.",
+          "statements": [
+            {
+              "text": "Ngày mai mẹ Maxim sẽ đến.",
+              "answer": "false",
+              "explain": "за́втра не смо́жет прие́хать — bà bị ốm."
+            },
+            {
+              "text": "Mẹ Maxim hỏi Maxim đã đăng ký khám chưa.",
+              "answer": "true",
+              "explain": "она́ спроси́ла, записа́лся ли ты к врачу́."
+            },
+            {
+              "text": "Bác sĩ đa khoa khám vào thứ tư từ 14 đến 18 giờ.",
+              "answer": "true",
+              "explain": "терапе́вт принима́ет в сре́ду с двух до шести́."
+            },
+            {
+              "text": "Maxim có lịch khám lúc 2 giờ.",
+              "answer": "false",
+              "explain": "Твой приём в четы́ре часа́ — 4 giờ."
+            },
+            {
+              "text": "Maxim đang bị cảm.",
+              "answer": "ni",
+              "explain": "Tin nhắn không nói Maxim bị bệnh gì."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.r10",
+          "type": "mcq",
+          "instruction": "Đọc lại tin nhắn của Masha và chọn đáp án đúng.",
+          "skill": "reading",
+          "difficulty": 2,
+          "prompt": "Nếu bận vào giờ đó, Maxim cần làm gì?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Gọi cho phòng khám và dời lịch khám",
+              "correct": true,
+              "explain": "позвони́ в поликли́нику и перенеси́ приём."
+            },
+            {
+              "text": "Gọi điện cho mẹ",
+              "correct": false,
+              "explain": "Tin nhắn không yêu cầu điều này."
+            },
+            {
+              "text": "Đến khám vào thứ năm",
+              "correct": false,
+              "explain": "Không có lịch thứ năm."
+            },
+            {
+              "text": "Mang thẻ bảo hiểm đến quầy đăng ký trước",
+              "correct": false,
+              "explain": "по́лис cần mang khi đi khám, không phải việc khi bận."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "speaking": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "listening",
+      "title": "Nghe",
+      "minutes": 35,
+      "intro": "Nghe câu, thông báo và đoạn hội thoại ngắn rồi chọn đáp án; hai câu cuối nghe và chép lại. Có thể nghe lại hai lần như trong bài thi thật.",
+      "exercises": [
+        {
+          "id": "a2-exam.l01",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Извини́те, как дое́хать до вокза́ла? — Сади́тесь на авто́бус но́мер пять и выходи́те на тре́тьей остано́вке.",
+            "voice": "baya"
+          },
+          "prompt": "Người hỏi phải xuống xe ở đâu?",
+          "options": [
+            {
+              "text": "Ở bến thứ ba",
+              "correct": true,
+              "explain": "выходи́те на тре́тьей остано́вке."
+            },
+            {
+              "text": "Ở bến thứ năm",
+              "correct": false,
+              "explain": "Năm là số xe buýt (но́мер пять)."
+            },
+            {
+              "text": "Ở bến cuối",
+              "correct": false,
+              "explain": "Không nghe thấy «bến cuối»."
+            },
+            {
+              "text": "Ở ga tàu điện ngầm",
+              "correct": false,
+              "explain": "Họ hỏi đường tới nhà ga (вокза́л), đi bằng xe buýt."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l02",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "По́езд в Петербу́рг сего́дня стои́т на пя́той платфо́рме."
+          },
+          "prompt": "Tàu đi Peterburg đỗ ở sân ga số mấy?",
+          "options": [
+            {
+              "text": "Số 5",
+              "correct": true,
+              "explain": "на пя́той платфо́рме."
+            },
+            {
+              "text": "Số 3",
+              "correct": false,
+              "explain": "Nghe lại: пя́той = thứ năm."
+            },
+            {
+              "text": "Số 2",
+              "correct": false,
+              "explain": "Nghe lại: пя́той = thứ năm."
+            },
+            {
+              "text": "Số 7",
+              "correct": false,
+              "explain": "Nghe lại: пя́той = thứ năm."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l03",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Я хоте́ла купи́ть ноутбу́к, но он о́чень дорого́й. А на ка́меры сейча́с ски́дка, поэ́тому я купи́ла ка́меру.",
+            "voice": "xenia"
+          },
+          "prompt": "Cô ấy đã mua gì?",
+          "options": [
+            {
+              "text": "Máy ảnh",
+              "correct": true,
+              "explain": "я купи́ла ка́меру."
+            },
+            {
+              "text": "Laptop",
+              "correct": false,
+              "explain": "Laptop quá đắt nên cô không mua."
+            },
+            {
+              "text": "Cả laptop và máy ảnh",
+              "correct": false,
+              "explain": "Cô chỉ mua máy ảnh."
+            },
+            {
+              "text": "Điện thoại",
+              "correct": false,
+              "explain": "Không nhắc đến điện thoại."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l04",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "За́втра бу́дет хо́лодно и ско́льзко, а послеза́втра бу́дет тепло́."
+          },
+          "prompt": "Thời tiết ngày kia thế nào?",
+          "options": [
+            {
+              "text": "Ấm",
+              "correct": true,
+              "explain": "послеза́втра бу́дет тепло́."
+            },
+            {
+              "text": "Lạnh và trơn",
+              "correct": false,
+              "explain": "Đó là ngày mai (за́втра)."
+            },
+            {
+              "text": "Có giông",
+              "correct": false,
+              "explain": "Không nghe thấy гроза́."
+            },
+            {
+              "text": "Có sương mù",
+              "correct": false,
+              "explain": "Không nghe thấy тума́н."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l05",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Вчера́ я весь ве́чер писа́ла докла́д, но так и не написа́ла его́.",
+            "voice": "kseniya"
+          },
+          "prompt": "Cô ấy đã viết xong bài báo cáo chưa?",
+          "options": [
+            {
+              "text": "Chưa viết xong",
+              "correct": true,
+              "explain": "писа́ла (quá trình) … но так и не написа́ла (không đạt kết quả)."
+            },
+            {
+              "text": "Đã viết xong",
+              "correct": false,
+              "explain": "не написа́ла = chưa viết xong."
+            },
+            {
+              "text": "Chưa bắt đầu viết",
+              "correct": false,
+              "explain": "Cô đã viết cả buổi tối (весь ве́чер писа́ла)."
+            },
+            {
+              "text": "Đã viết xong từ tuần trước",
+              "correct": false,
+              "explain": "Không nghe thấy «tuần trước»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l06",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Ты не зна́ешь, где Серге́й? — Он уже́ ушёл домо́й.",
+            "voice": "baya"
+          },
+          "prompt": "Sergei đang ở đâu?",
+          "options": [
+            {
+              "text": "Đã về nhà",
+              "correct": true,
+              "explain": "ушёл домо́й = đã đi về nhà (không còn ở đây)."
+            },
+            {
+              "text": "Đang đến đây",
+              "correct": false,
+              "explain": "Đến nơi là пришёл / идёт сюда́."
+            },
+            {
+              "text": "Ở thư viện",
+              "correct": false,
+              "explain": "Không nhắc thư viện."
+            },
+            {
+              "text": "Đang ở cơ quan",
+              "correct": false,
+              "explain": "Anh ấy đã đi về nhà."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l07",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Ле́том мы с бра́том пое́дем на о́зеро. Возьмём пала́тку и бу́дем жить на берегу́ це́лую неде́лю."
+          },
+          "prompt": "Họ sẽ ở bên hồ bao lâu?",
+          "options": [
+            {
+              "text": "Một tuần",
+              "correct": true,
+              "explain": "це́лую неде́лю."
+            },
+            {
+              "text": "Hai ngày",
+              "correct": false,
+              "explain": "Không nghe thấy два дня."
+            },
+            {
+              "text": "Cả mùa hè",
+              "correct": false,
+              "explain": "Ле́том chỉ là thời điểm."
+            },
+            {
+              "text": "Một tháng",
+              "correct": false,
+              "explain": "Không nghe thấy ме́сяц."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l08",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Здра́вствуйте! Я хочу́ записа́ться к стомато́логу. — Пожа́луйста, на пя́тницу, на де́сять три́дцать.",
+            "voice": "xenia"
+          },
+          "prompt": "Lịch khám nha sĩ là khi nào?",
+          "options": [
+            {
+              "text": "Thứ sáu, 10 giờ 30",
+              "correct": true,
+              "explain": "на пя́тницу, на де́сять три́дцать."
+            },
+            {
+              "text": "Thứ năm, 10 giờ 30",
+              "correct": false,
+              "explain": "пя́тница = thứ sáu."
+            },
+            {
+              "text": "Thứ sáu, 13 giờ 30",
+              "correct": false,
+              "explain": "де́сять = 10."
+            },
+            {
+              "text": "Thứ hai, 10 giờ",
+              "correct": false,
+              "explain": "Nghe lại ngày và phút."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l09",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Снача́ла почи́сти и наре́жь свёклу, пото́м положи́ её в кастрю́лю и вари́ со́рок мину́т."
+          },
+          "prompt": "Sau khi gọt và thái củ dền, phải làm gì?",
+          "options": [
+            {
+              "text": "Cho vào nồi và nấu 40 phút",
+              "correct": true,
+              "explain": "положи́ её в кастрю́лю и вари́ со́рок мину́т."
+            },
+            {
+              "text": "Rán 10 phút",
+              "correct": false,
+              "explain": "Không nghe thấy жа́рить."
+            },
+            {
+              "text": "Thêm smetana",
+              "correct": false,
+              "explain": "Không nhắc smetana."
+            },
+            {
+              "text": "Nấu 4 phút",
+              "correct": false,
+              "explain": "со́рок = 40."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l10",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Мой сосе́д по ко́мнате о́чень шу́мный: он гро́мко слу́шает му́зыку и не спит до трёх часо́в но́чи. Поэ́тому я ча́сто занима́юсь в библиоте́ке.",
+            "voice": "kseniya"
+          },
+          "prompt": "Vì sao người nói hay học ở thư viện?",
+          "options": [
+            {
+              "text": "Vì bạn cùng phòng ồn ào",
+              "correct": true,
+              "explain": "сосе́д … шу́мный … поэ́тому я занима́юсь в библиоте́ке."
+            },
+            {
+              "text": "Vì thư viện gần nhà",
+              "correct": false,
+              "explain": "Không nhắc khoảng cách."
+            },
+            {
+              "text": "Vì trong phòng lạnh",
+              "correct": false,
+              "explain": "Không nhắc nhiệt độ."
+            },
+            {
+              "text": "Vì thư viện có máy tính",
+              "correct": false,
+              "explain": "Không nhắc máy tính."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l11",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Ра́ньше я ча́сто е́здила к ба́бушке в дере́вню, а тепе́рь у меня́ ма́ло вре́мени."
+          },
+          "prompt": "Điều nào đúng?",
+          "options": [
+            {
+              "text": "Trước đây cô hay về quê thăm bà, giờ ít thời gian",
+              "correct": true,
+              "explain": "ра́ньше ча́сто е́здила … тепе́рь ма́ло вре́мени."
+            },
+            {
+              "text": "Bây giờ cô hay về quê thăm bà",
+              "correct": false,
+              "explain": "тепе́рь у меня́ ма́ло вре́мени."
+            },
+            {
+              "text": "Bà cô hay lên thành phố",
+              "correct": false,
+              "explain": "Chính cô đi về làng (е́здила к ба́бушке)."
+            },
+            {
+              "text": "Cô chưa bao giờ về quê",
+              "correct": false,
+              "explain": "Trước đây cô hay về (ча́сто е́здила)."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l12",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Све́та сказа́ла, что придёт на вечери́нку в семь часо́в, но, наве́рное, опозда́ет на полчаса́.",
+            "voice": "xenia"
+          },
+          "prompt": "Có lẽ Sveta sẽ đến lúc mấy giờ?",
+          "options": [
+            {
+              "text": "7 giờ 30",
+              "correct": true,
+              "explain": "в семь … опозда́ет на полчаса́ → 7:30."
+            },
+            {
+              "text": "7 giờ",
+              "correct": false,
+              "explain": "Cô ấy nói sẽ muộn nửa tiếng."
+            },
+            {
+              "text": "6 giờ 30",
+              "correct": false,
+              "explain": "Muộn là đến sau, không phải trước."
+            },
+            {
+              "text": "8 giờ",
+              "correct": false,
+              "explain": "полчаса́ = nửa tiếng."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l13",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Скажи́те, пожа́луйста, како́й ноутбу́к лу́чше: э́тот и́ли тот? — Тот доро́же, но рабо́тает гора́здо быстре́е.",
+            "voice": "baya"
+          },
+          "prompt": "Người bán nói gì về chiếc laptop kia?",
+          "options": [
+            {
+              "text": "Đắt hơn nhưng chạy nhanh hơn nhiều",
+              "correct": true,
+              "explain": "доро́же … гора́здо быстре́е."
+            },
+            {
+              "text": "Rẻ hơn và nhanh hơn",
+              "correct": false,
+              "explain": "доро́же = đắt hơn."
+            },
+            {
+              "text": "Đắt hơn và chậm hơn",
+              "correct": false,
+              "explain": "быстре́е = nhanh hơn."
+            },
+            {
+              "text": "Giống hệt chiếc này",
+              "correct": false,
+              "explain": "Người bán nêu khác biệt về giá và tốc độ."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l14",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Я учу́сь води́ть маши́ну. Пока́ у меня́ пло́хо получа́ется, но тре́нер говори́т, что я ско́ро научу́сь."
+          },
+          "prompt": "Người nói đang học gì?",
+          "options": [
+            {
+              "text": "Lái ô tô",
+              "correct": true,
+              "explain": "учу́сь води́ть маши́ну."
+            },
+            {
+              "text": "Bơi",
+              "correct": false,
+              "explain": "Không nghe thấy пла́вать."
+            },
+            {
+              "text": "Trượt băng",
+              "correct": false,
+              "explain": "Không nghe thấy ката́ться на конька́х."
+            },
+            {
+              "text": "Nấu ăn",
+              "correct": false,
+              "explain": "Không nghe thấy гото́вить."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l15",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Е́сли за́втра не бу́дет дождя́, мы пое́дем в лес собира́ть я́годы.",
+            "voice": "kseniya"
+          },
+          "prompt": "Ngày mai họ định làm gì?",
+          "options": [
+            {
+              "text": "Nếu không mưa, vào rừng hái quả mọng",
+              "correct": true,
+              "explain": "Е́сли … не бу́дет дождя́ … в лес собира́ть я́годы."
+            },
+            {
+              "text": "Đi tắm biển dù trời mưa",
+              "correct": false,
+              "explain": "Không nhắc biển."
+            },
+            {
+              "text": "Ở nhà vì trời mưa",
+              "correct": false,
+              "explain": "Họ chỉ ở nhà nếu mưa; câu nói về kế hoạch khi không mưa."
+            },
+            {
+              "text": "Đi chợ mua quả",
+              "correct": false,
+              "explain": "Họ tự hái (собира́ть) trong rừng."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l16",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Мой де́душка роди́лся в ты́сяча девятьсо́т восьмидеся́том году́. Он всю жизнь рабо́тал на фа́брике.",
+            "voice": "xenia"
+          },
+          "prompt": "Ông của người nói sinh năm nào?",
+          "options": [
+            {
+              "text": "1980",
+              "correct": true,
+              "explain": "в ты́сяча девятьсо́т восьмидеся́том году́."
+            },
+            {
+              "text": "1918",
+              "correct": false,
+              "explain": "во́семьдесят = 80, không phải 18."
+            },
+            {
+              "text": "1990",
+              "correct": false,
+              "explain": "девяно́сто mới là 90."
+            },
+            {
+              "text": "1908",
+              "correct": false,
+              "explain": "во́семь = 8; ở đây là восьмидеся́том."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l17",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Я о́чень волну́юсь: за́втра у меня́ собесе́дование. Я хочу́ рабо́тать ги́дом и пока́зывать тури́стам Москву́."
+          },
+          "prompt": "Người nói muốn làm nghề gì?",
+          "options": [
+            {
+              "text": "Hướng dẫn viên du lịch",
+              "correct": true,
+              "explain": "рабо́тать ги́дом."
+            },
+            {
+              "text": "Giáo viên",
+              "correct": false,
+              "explain": "Không nhắc преподава́тель."
+            },
+            {
+              "text": "Tài xế",
+              "correct": false,
+              "explain": "Không nhắc води́тель."
+            },
+            {
+              "text": "Nhân viên bán hàng",
+              "correct": false,
+              "explain": "Không nhắc магази́н."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l18",
+          "type": "listen-choose",
+          "instruction": "Nghe và chọn đáp án đúng.",
+          "skill": "listening",
+          "difficulty": 2,
+          "audio": {
+            "ru": "Во Вьетна́ме на ю́ге всегда́ тепло́, а в Сиби́ри зимо́й мо́жет быть ми́нус со́рок.",
+            "voice": "baya"
+          },
+          "prompt": "Mùa đông ở Siberi có thể lạnh bao nhiêu?",
+          "options": [
+            {
+              "text": "Âm 40 độ",
+              "correct": true,
+              "explain": "ми́нус со́рок."
+            },
+            {
+              "text": "Âm 14 độ",
+              "correct": false,
+              "explain": "со́рок = 40, четы́рнадцать = 14."
+            },
+            {
+              "text": "Âm 4 độ",
+              "correct": false,
+              "explain": "со́рок = 40."
+            },
+            {
+              "text": "Dương 40 độ",
+              "correct": false,
+              "explain": "ми́нус = âm."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l19",
+          "type": "dictation",
+          "instruction": "Nghe và viết lại bằng chữ Kirin.",
+          "skill": "listening",
+          "difficulty": 2,
+          "explain": "пойду́: tương lai của пойти́; библиоте́ку ở cách 4 sau в (hướng).",
+          "audio": {
+            "ru": "За́втра я пойду́ в библиоте́ку."
+          },
+          "answers": ["За́втра я пойду́ в библиоте́ку."],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.l20",
+          "type": "dictation",
+          "instruction": "Nghe và viết lại bằng chữ Kirin.",
+          "skill": "listening",
+          "difficulty": 2,
+          "explain": "несу́т: нести́ (mang, đi bộ); ве́щи ở cách 4 số nhiều; наве́рх = lên trên (hướng).",
+          "audio": {
+            "ru": "Гру́зчики несу́т ве́щи наве́рх."
+          },
+          "answers": ["Гру́зчики несу́т ве́щи наве́рх."],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "speaking": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "writing",
+      "title": "Viết",
+      "minutes": 50,
+      "intro": "Viết hai bài ngắn, sau đó so với bài mẫu và tự chấm theo tiêu chí.",
+      "exercises": [
+        {
+          "id": "a2-exam.w01",
+          "type": "writing",
+          "instruction": "Viết theo gợi ý.",
+          "skill": "writing",
+          "difficulty": 2,
+          "prompt": "Viết thư (10–12 câu) cho một người bạn Nga kể về kỳ nghỉ hè vừa qua: bạn đã đi đâu, với ai, đi bằng gì, đã làm gì, thời tiết thế nào, điều gì làm bạn thích nhất. Cuối thư kể kế hoạch cho mùa hè năm sau.",
+          "sample": "Приве́т, Серге́й! Как дела́? Ле́том я была́ во Вьетна́ме у роди́телей. Я лете́ла туда́ на самолёте. Пото́м мы с бра́том пое́хали на мо́ре. Мы жи́ли в ма́ленькой гости́нице о́коло пля́жа. Ка́ждый день мы купа́лись и загора́ли, а ве́чером гуля́ли по на́бережной. Пого́да была́ хоро́шая, бы́ло о́чень жа́рко. Бо́льше всего́ мне понра́вилась экску́рсия на о́стров. Сле́дующим ле́том я хочу́ пое́хать на Байка́л. Е́сли ты бу́дешь свобо́ден, дава́й пое́дем вме́сте! Пиши́! Твоя́ Лан.",
+          "sampleTranslation": "Chào Sergei! Bạn khoẻ không? Hè vừa rồi mình về Việt Nam với bố mẹ. Mình bay về bằng máy bay. Sau đó mình với em trai đi biển. Bọn mình ở một khách sạn nhỏ gần bãi tắm. Ngày nào cũng tắm biển và tắm nắng, tối thì đi dạo trên bờ kè. Thời tiết đẹp, rất nóng. Mình thích nhất chuyến tham quan ra đảo. Hè năm sau mình muốn đi hồ Baikal. Nếu bạn rảnh thì mình cùng đi nhé! Viết thư cho mình nhé! Lan của bạn.",
+          "criteria": [
+            "Có lời chào và lời kết của thư.",
+            "Đủ các ý: đi đâu, với ai, bằng gì, làm gì, thời tiết, điều thích nhất, kế hoạch năm sau.",
+            "Chọn đúng thể động từ ở quá khứ (купа́лись ка́ждый день — пое́хали một lần).",
+            "Dùng đúng động từ chuyển động (лете́ла, пое́хали, гуля́ли).",
+            "Có ít nhất một câu với е́сли hoặc потому́ что / поэ́тому.",
+            "Từ tiếng Nga viết đúng chính tả."
+          ],
+          "minWords": 60,
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.w02",
+          "type": "writing",
+          "instruction": "Viết theo gợi ý.",
+          "skill": "writing",
+          "difficulty": 2,
+          "prompt": "Hôm nay cô giáo gọi điện cho bạn và nói: «За́втра заня́тия не бу́дет, я заболе́ла. Докла́ды мы бу́дем слу́шать в пя́тницу.» Cô hỏi: «Вы прочита́ли текст?» Viết tin nhắn (6–8 câu) cho một bạn cùng lớp, kể lại bằng lời gián tiếp cô đã nói và hỏi gì, rồi rủ bạn cùng chuẩn bị báo cáo.",
+          "sample": "Приве́т, И́ра! Сего́дня мне звони́ла О́льга Петро́вна. Она́ сказа́ла, что за́втра заня́тия не бу́дет, потому́ что она́ заболе́ла. Она́ сказа́ла, что докла́ды мы бу́дем слу́шать в пя́тницу. Ещё она́ спроси́ла, прочита́ли ли мы текст. Я его́ ещё не прочита́ла. Дава́й за́втра вме́сте подгото́вимся к докла́ду в библиоте́ке! Позвони́ мне ве́чером.",
+          "sampleTranslation": "Chào Ira! Hôm nay cô Olga Petrovna gọi cho mình. Cô bảo ngày mai không có buổi học vì cô bị ốm. Cô nói thứ sáu mới nghe báo cáo. Cô còn hỏi bọn mình đã đọc bài đọc chưa. Mình vẫn chưa đọc xong. Mai mình cùng chuẩn bị báo cáo ở thư viện nhé! Tối gọi cho mình nhé.",
+          "criteria": [
+            "Kể lại lời cô bằng что (сказа́ла, что …).",
+            "Kể lại câu hỏi bằng ли (спроси́ла, прочита́ли ли …).",
+            "Đổi ngôi cho đúng (я → она́, вы → мы).",
+            "Có lời rủ hoặc đề nghị (дава́й …).",
+            "Đủ 6–8 câu, từ viết đúng chính tả."
+          ],
+          "minWords": 40,
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "speaking": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "speaking",
+      "title": "Nói",
+      "minutes": 25,
+      "intro": "Nghe câu hỏi hoặc đọc tình huống, tự ghi âm câu trả lời, nghe lại và so với câu mẫu, rồi tự chấm theo tiêu chí. Bản ghi âm chỉ nằm trên máy bạn trong lúc mở trang, không được lưu hay gửi đi đâu.",
+      "exercises": [],
+      "speaking": [
+        {
+          "id": "a2-exam.s01",
+          "prompt": "Trả lời câu hỏi của giám khảo bằng 3–4 câu.",
+          "question": {
+            "ru": "Что вы де́лали в про́шлые выходны́е?",
+            "voice": "xenia"
+          },
+          "sample": [
+            {
+              "ru": "В суббо́ту у́тром я убира́ла ко́мнату и стира́ла бельё.",
+              "vi": "Sáng thứ bảy tôi dọn phòng và giặt đồ."
+            },
+            {
+              "ru": "Ве́чером мы с друзья́ми ходи́ли в кино́.",
+              "vi": "Buổi tối tôi với bạn bè đi xem phim."
+            },
+            {
+              "ru": "А в воскресе́нье я весь день гото́вилась к экза́мену.",
+              "vi": "Còn chủ nhật tôi ôn thi cả ngày."
+            }
+          ],
+          "criteria": [
+            "Trả lời 3–4 câu, không chỉ một từ.",
+            "Động từ quá khứ đúng giống của mình.",
+            "Chọn đúng thể (весь день гото́вилась — НСВ).",
+            "Phát âm rõ, đúng trọng âm."
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.s02",
+          "prompt": "Trả lời câu hỏi của giám khảo: kể kế hoạch mùa hè (4–5 câu).",
+          "question": {
+            "ru": "Куда́ вы пое́дете ле́том?",
+            "voice": "xenia"
+          },
+          "sample": [
+            {
+              "ru": "Ле́том я пое́ду домо́й, во Вьетна́м.",
+              "vi": "Mùa hè tôi sẽ về nhà, về Việt Nam."
+            },
+            {
+              "ru": "Я полечу́ на самолёте из Москвы́ в Хано́й.",
+              "vi": "Tôi sẽ bay từ Moskva về Hà Nội."
+            },
+            {
+              "ru": "Я бу́ду отдыха́ть с семьёй и встреча́ться со шко́льными друзья́ми.",
+              "vi": "Tôi sẽ nghỉ ngơi với gia đình và gặp bạn bè thời phổ thông."
+            },
+            {
+              "ru": "Е́сли бу́дет вре́мя, мы пое́дем на мо́ре.",
+              "vi": "Nếu có thời gian, cả nhà sẽ đi biển."
+            }
+          ],
+          "criteria": [
+            "Dùng đúng thì tương lai (пое́ду, бу́ду отдыха́ть).",
+            "Có động từ chuyển động phù hợp (пое́хать, полете́ть).",
+            "Có ít nhất một câu với е́сли.",
+            "Nói liền mạch 4–5 câu."
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.s03",
+          "prompt": "Tình huống: bạn gọi điện đến quầy đăng ký của phòng khám. Chào, nói bạn bị cảm, xin đăng ký khám bác sĩ đa khoa vào ngày mai, hỏi giờ khám và cần mang gì.",
+          "sample": [
+            {
+              "ru": "Здра́вствуйте! Я просты́л, у меня́ просту́да.",
+              "vi": "Xin chào! Tôi bị lạnh, bị cảm."
+            },
+            {
+              "ru": "Мо́жно записа́ться к терапе́вту на за́втра?",
+              "vi": "Tôi có thể đăng ký khám bác sĩ đa khoa vào ngày mai không?"
+            },
+            {
+              "ru": "Скажи́те, пожа́луйста, когда́ принима́ет врач?",
+              "vi": "Xin cho hỏi bác sĩ khám lúc mấy giờ?"
+            },
+            {
+              "ru": "Что ну́жно взять с собо́й?",
+              "vi": "Cần mang theo gì ạ?"
+            }
+          ],
+          "criteria": [
+            "Có lời chào và lời cảm ơn hoặc tạm biệt.",
+            "Dùng записа́ться к + cách 3 và на + thời gian.",
+            "Đặt câu hỏi lịch sự (Скажи́те, пожа́луйста…, Мо́жно…?).",
+            "Ngữ điệu câu hỏi đúng (ИК-2 với từ để hỏi, ИК-3 với câu có/không)."
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.s04",
+          "prompt": "Trả lời câu hỏi và giải thích lý do (4–5 câu).",
+          "question": {
+            "ru": "Где лу́чше жить: в большо́м го́роде и́ли в дере́вне? Почему́?",
+            "voice": "xenia"
+          },
+          "sample": [
+            {
+              "ru": "Я ду́маю, что в большо́м го́роде жить интере́снее.",
+              "vi": "Tôi thấy sống ở thành phố lớn thú vị hơn."
+            },
+            {
+              "ru": "Там бо́льше теа́тров, музе́ев и магази́нов.",
+              "vi": "Ở đó có nhiều nhà hát, bảo tàng và cửa hàng hơn."
+            },
+            {
+              "ru": "Но в дере́вне ти́ше и краси́вее.",
+              "vi": "Nhưng ở làng yên tĩnh hơn và đẹp hơn."
+            },
+            {
+              "ru": "Поэ́тому я хочу́ жить в го́роде, а отдыха́ть на да́че.",
+              "vi": "Vì vậy tôi muốn sống ở thành phố, còn nghỉ ngơi ở nhà nghỉ ngoại ô."
+            }
+          ],
+          "criteria": [
+            "Nêu rõ ý kiến của mình.",
+            "Dùng so sánh hơn (интере́снее, бо́льше, ти́ше…).",
+            "Giải thích bằng потому́ что / поэ́тому.",
+            "Nói liền mạch 4–5 câu."
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "a2-exam.s05",
+          "prompt": "Kể 8–10 câu: Việt Nam và Nga giống và khác nhau thế nào (thiên nhiên, khí hậu, thành phố, ẩm thực, ngày lễ).",
+          "sample": [
+            {
+              "ru": "Росси́я — огро́мная страна́, а Вьетна́м гора́здо ме́ньше.",
+              "vi": "Nga là một nước rộng lớn, còn Việt Nam nhỏ hơn nhiều."
+            },
+            {
+              "ru": "Во Вьетна́ме тропи́ческий кли́мат: на ю́ге всегда́ жа́рко.",
+              "vi": "Việt Nam có khí hậu nhiệt đới: miền nam lúc nào cũng nóng."
+            },
+            {
+              "ru": "А в Росси́и зимо́й о́чень хо́лодно.",
+              "vi": "Còn ở Nga mùa đông rất lạnh."
+            },
+            {
+              "ru": "В на́ших стра́нах ра́зные пра́здники, но и тут, и там лю́бят Но́вый год.",
+              "vi": "Hai nước có những ngày lễ khác nhau, nhưng ở đâu người ta cũng thích Năm mới."
+            },
+            {
+              "ru": "Вьетна́мская ку́хня отлича́ется от ру́сской, но и в Росси́и, и во Вьетна́ме лю́бят суп.",
+              "vi": "Ẩm thực Việt khác ẩm thực Nga, nhưng ở cả Nga lẫn Việt Nam người ta đều thích món canh."
+            }
+          ],
+          "criteria": [
+            "Nói đủ 8–10 câu liền mạch.",
+            "Có cả ý giống nhau và ý khác nhau.",
+            "Dùng đúng cách sau giới từ (в Росси́и, на ю́ге, от ру́сской).",
+            "Dùng so sánh hơn hoặc а / но để đối chiếu.",
+            "Phát âm và trọng âm rõ ràng."
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

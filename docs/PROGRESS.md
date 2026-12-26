@@ -1,8 +1,28 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #33 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-5 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #33 đã gộp (A2 đủ 24 Unit, UX 2.0 xong); đang làm thi thử Ба́зовый (PLAN-A2 3a-8)
 
 ## PR đang làm
+
+### PR 3a-8: thi thử Ба́зовый và chế độ «thi như thật» (nhánh `claude/a2-exam-1798330000`)
+
+- [x] Đề `content/exam/a2.json` (`#/exam/a2`), tự soạn, `reviewed: false`, chỉ dùng từ có trong từ điển tới A2:
+  - từ vựng–ngữ pháp 69 câu (61 trắc nghiệm + 8 chia dạng), mỗi câu gắn một điểm ngữ pháp của A2-01…A2-24;
+  - đọc 4 văn bản / 10 bài; nghe 18 câu chọn + 2 chính tả; viết 2 bài; nói 5 nhiệm vụ;
+  - audio giọng nữ (kseniya, xenia, baya); Whisper đạt hết 57 file mới của đề.
+- [x] Sửa 24 trọng âm trong A2 theo `verify:stress` (за́пись, у́жас, среда́, ждала́, Хано́й, се́мьдесят,
+      во́семьдесят, зонта́, поезжа́й…). Đổi lựa chọn sai хороше́е ở A2-18 (sau khi sửa trọng âm thì trùng đáp án) thành
+      лу́чшее. Thêm ghi chú «Cũng nói по́лчаса».
+- [x] Chế độ «thi như thật» cho cả A1 và A2 (`#/exam/<cấp>/real`; DECISIONS mục 58):
+  - tuỳ chọn, mặc định tắt; làm lần lượt năm phần;
+  - đồng hồ đã làm / còn lại, ẩn được; hết giờ chỉ nhắc nhẹ;
+  - không báo đúng/sai cho tới khi nộp phần; nộp sớm có hỏi lại; tạm dừng giữ câu đang làm;
+  - trang kết quả gom năm phần; câu sai nhóm theo điểm ngữ pháp, có liên kết về Unit và nút «Đưa vào ôn tập»
+    (Sổ lỗi sai + FSRS, không cộng XP);
+  - lịch sử 20 lần thi gần nhất trong IndexedDB, nằm trong file sao lưu.
+- [x] `validate:content` báo lỗi nếu điểm ngữ pháp của đề không có trong Unit nào, hoặc thuộc cấp cao hơn.
+- [x] Unit test (`exam-real.test.ts`) và e2e (`exam-real.spec.ts`, 375 và 1280).
+- Số câu, thời gian từng phần và ngưỡng 66% là ước tính: chưa mở được bản mô tả chính thức của ТРКИ (QUESTIONS mục 12).
 
 ### Đợt UX 2.0 (kế hoạch: `docs/PLAN-UX2.md`)
 
@@ -39,11 +59,11 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
          Nguyên nhân chính: 5 file trong `src/` import giá trị từ `content/schema` nên Zod (≈ 98 KB) vào bundle; nay
          hằng số nằm ở `content/schema/constants.ts`, có test chặn. JS lần tải đầu 89,5 → 62,6 KB. Trang Từ điển tải
          bảng dạng từ sau khi hiện (89 → 93–97); tải nền audio Unit đợi trang tải xong.
-6. [x] **UX2-6 Hướng dẫn cài như app** (PR mở; DECISIONS mục 57): trang `#/install` tách iPhone/iPad, Android, máy
+6. [x] **UX2-6 Hướng dẫn cài như app** (PR #32, đã gộp; DECISIONS mục 57): trang `#/install` tách iPhone/iPad, Android, máy
        khác, có nút «Cài đặt app» khi trình duyệt hỗ trợ; mời một lần trong màn «Hoàn thành Unit!» đầu tiên; mở lại
        từ Cài đặt, Giới thiệu, trang Thêm. Chưa kiểm trên máy thật.
 
-Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm).
+**Bước tiếp theo:** thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm), rồi 3a-9.
 
 ## PR đã gộp
 

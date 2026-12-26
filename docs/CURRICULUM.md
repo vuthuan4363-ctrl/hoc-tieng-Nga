@@ -142,6 +142,11 @@ và tiếng lóng phổ thông (không thô tục); chuẩn chính âm (орфо
 câu, đọc 5 văn bản/13 câu, nghe 17 câu, viết 2 bài, nói 6 nhiệm vụ), phủ nội dung A1-01…A1-24. Chỉ mô phỏng **định
 dạng**, không chép đề thi thật. Ngưỡng đạt 66% mỗi phần là ước tính (xem `docs/QUESTIONS.md`).
 
+**Thi thử Ба́зовый** (`content/exam/a2.json`, `#/exam/a2`): 5 phần (từ vựng–ngữ pháp 69 câu, mỗi câu gắn một điểm
+ngữ pháp của A2-01…A2-24; đọc 4 văn bản/10 bài; nghe 20 câu gồm 2 chính tả; viết 2 bài; nói 5 nhiệm vụ). Thời gian gợi
+ý 50/45/35/50/25 phút và ngưỡng 66% là ước tính, không phải số liệu chính thức (xem `docs/QUESTIONS.md` mục 12). Cả hai
+đề có chế độ «thi như thật» (DECISIONS mục 58).
+
 **Thư viện đọc A1** (`content/library/a1/`, `#/library`): «Письмо́ ма́ме» (sau A1-18) và «Пиро́г на день рожде́ния»
 (sau A1-24), tự soạn, chỉ dùng từ đã học tới Unit ghi ở `after`, mỗi truyện 5 câu hỏi đọc hiểu. Thư viện A2 (7 truyện
 tự soạn, 3 truyện Толсто́й) theo `docs/PLAN-A2.md` mục 5.
