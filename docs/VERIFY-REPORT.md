@@ -10,46 +10,73 @@ Xét mọi dạng viết từ hai âm tiết trở lên, không có ё (từ m�
 
 | Kết quả                                                                       |  Số dạng |  Tỉ lệ |
 | ----------------------------------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                                             |     4743 | 97.4 % |
-| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       12 |  0.2 % |
-| Khớp nguồn duy nhất có từ này                                                 |      101 |  2.1 % |
-| Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        0 |  0.0 % |
+| Khớp cả hai nguồn                                                             |     6388 | 96.9 % |
+| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       15 |  0.2 % |
+| Khớp nguồn duy nhất có từ này                                                 |      171 |  2.6 % |
+| Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        2 |  0.0 % |
 | Lệch, chờ sửa theo nguồn                                                      |        0 |  0.0 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa)                             |        0 |  0.0 % |
-| Không có trong nguồn nào                                                      |        2 |  0.0 % |
+| Không có trong nguồn nào                                                      |        5 |  0.1 % |
 | Trích trong «…», lệch nguồn: xem tay (thường là cách đọc sai nêu để cảnh báo) |        1 |  0.0 % |
-| Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        6 |  0.1 % |
+| Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        8 |  0.1 % |
 | Không dấu có chủ đích (sau не́, hư từ)                                         |        4 |  0.1 % |
-| **Tổng**                                                                      | **4869** |        |
+| **Tổng**                                                                      | **6594** |        |
 
-**Tỉ lệ khớp nguồn** trên 4858 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **100.0 %**; riêng khớp cả hai nguồn: **97.9 %**.
+**Tỉ lệ khớp nguồn** trên 6581 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.9 %**; riêng khớp cả hai nguồn: **97.3 %**.
 
 ### Lệch, chờ sửa theo nguồn (chạy với --apply) (0)
 
 Không có.
 
-### Đã sửa theo nguồn (12)
+### Đã sửa theo nguồn (36)
 
 Mọi nguồn có từ này đều thống nhất một trọng âm khác nội dung. Đã thay trong mọi file nội dung và sinh lại audio.
 
-| Trước      | Sau        | OpenRussian | Wiktionary | Ở đâu (ví dụ)                                                             |
-| ---------- | ---------- | ----------- | ---------- | ------------------------------------------------------------------------- |
-| Живопи́сью  | жи́вописью  | жи́вописью   | жи́вописью  | content/a2/03-s-kem-ty-druzhish/unit.json#dialogue.lines[7].ru            |
-| Ка́фе       | кафе́       | кафе́        | кафе́       | content/exam/a1.json#sections[1].exercises[8].text                        |
-| да́рить     | дари́ть     | дари́ть      | дари́ть     | content/a2/08-semejnyj-prazdnik/unit.json#practice[22].options[0].explain |
-| два́дцатое  | двадца́тое  | двадца́тое   | двадца́тое  | content/a1/19-kogda-u-tebya-den-rozhdeniya/unit.json#speaking.lines[1].ru |
-| живопи́си   | жи́вописи   | жи́вописи    | жи́вописи   | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[9].forms.genSg            |
-| живопи́сь   | жи́вопись   | жи́вопись    | жи́вопись   | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[9].ru                     |
-| живопи́сью  | жи́вописью  | жи́вописью   | жи́вописью  | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[3].note                   |
-| научи́шься  | нау́чишься  | нау́чишься   | нау́чишься  | content/a2/12-ya-nauchus/unit.json#dialogue.lines[10].ru                  |
-| нахо́диться | находи́ться | находи́ться  | находи́ться | content/a2/04-gde-eto-nakhoditsya/unit.json#vocab[0].ru                   |
-| сыно́вья    | сыновья́    | сыновья́     | сыновья́    | content/a2/08-semejnyj-prazdnik/unit.json#grammar[0].blocks[2].text       |
-| часе́       | ча́се       | ча́се        | ча́се       | content/a1/08-kotoryj-chas/unit.json#practice[3].options[3].text          |
-| яйца́ми     | я́йцами     | я́йцами      | я́йцами     | content/a2/06-na-rynke/unit.json#practice[2].options[3].explain           |
+| Trước       | Sau         | OpenRussian | Wiktionary  | Ở đâu (ví dụ)                                                             |
+| ----------- | ----------- | ----------- | ----------- | ------------------------------------------------------------------------- |
+| Живопи́сью   | жи́вописью   | жи́вописью   | жи́вописью   | content/a2/03-s-kem-ty-druzhish/unit.json#dialogue.lines[7].ru            |
+| Ка́фе        | кафе́        | кафе́        | кафе́        | content/exam/a1.json#sections[1].exercises[8].text                        |
+| да́рить      | дари́ть      | дари́ть      | дари́ть      | content/a2/08-semejnyj-prazdnik/unit.json#practice[22].options[0].explain |
+| два́дцатое   | двадца́тое   | двадца́тое   | двадца́тое   | content/a1/19-kogda-u-tebya-den-rozhdeniya/unit.json#speaking.lines[1].ru |
+| живопи́си    | жи́вописи    | жи́вописи    | жи́вописи    | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[9].forms.genSg            |
+| живопи́сь    | жи́вопись    | жи́вопись    | жи́вопись    | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[9].ru                     |
+| живопи́сью   | жи́вописью   | жи́вописью   | жи́вописью   | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[3].note                   |
+| научи́шься   | нау́чишься   | нау́чишься   | нау́чишься   | content/a2/12-ya-nauchus/unit.json#dialogue.lines[10].ru                  |
+| нахо́диться  | находи́ться  | находи́ться  | находи́ться  | content/a2/04-gde-eto-nakhoditsya/unit.json#vocab[0].ru                   |
+| сыно́вья     | сыновья́     | сыновья́     | сыновья́     | content/a2/08-semejnyj-prazdnik/unit.json#grammar[0].blocks[2].text       |
+| часе́        | ча́се        | ча́се        | ча́се        | content/a1/08-kotoryj-chas/unit.json#practice[3].options[3].text          |
+| яйца́ми      | я́йцами      | я́йцами      | я́йцами      | content/a2/06-na-rynke/unit.json#practice[2].options[3].explain           |
+| Запи́сь      | за́пись      | за́пись      | за́пись      | content/a2/21-zapis-k-vrachu/unit.json#titleRu                            |
+| Сна́чала     | снача́ла     | снача́ла     | снача́ла     | content/exam/a2.json#sections[2].exercises[8].audio.ru                    |
+| Ужа́с        | у́жас        | у́жас        | у́жас        | content/a2/15-pereezd/unit.json#dialogue.lines[10].ru                     |
+| Ха́ное       | хано́е       | —           | хано́е       | content/a2/18-chto-luchshe/unit.json#vocab[6].note                        |
+| Ха́ноем      | хано́ем      | —           | хано́ем      | content/a2/18-chto-luchshe/unit.json#vocab[15].note                       |
+| Ха́ной       | хано́й       | —           | хано́й       | content/a2/18-chto-luchshe/unit.json#practice[5].gaps[0].options[2]       |
+| Ха́ноя       | хано́я       | —           | хано́я       | content/a2/18-chto-luchshe/unit.json#practice[5].gaps[0].options[1]       |
+| восемьдеся́т | во́семьдесят | во́семьдесят | во́семьдесят | content/a2/22-eyo-biografiya/unit.json#writing.exercises[0].sample        |
+| жда́ла       | ждала́       | ждала́       | ждала́       | content/a2/21-zapis-k-vrachu/unit.json#vocab[10].examples[0].ru           |
+| запи́сей     | за́писей     | за́писей     | за́писей     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[1]               |
+| запи́си      | за́писи      | за́писи      | за́писи      | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].forms.genSg               |
+| запи́сь      | за́пись      | за́пись      | за́пись      | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].ru                        |
+| запи́сью     | за́писью     | за́писью     | за́писью     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.sg[4]               |
+| запи́сям     | за́писям     | за́писям     | за́писям     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[2]               |
+| запи́сями    | за́писями    | за́писями    | за́писями    | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[4]               |
+| запи́сях     | за́писях     | за́писях     | за́писях     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[5]               |
+| зо́нта       | зонта́       | зонта́       | зонта́       | content/a2/13-kuda-ty-idyosh/unit.json#practice[24].text                  |
+| пое́зжай     | поезжа́й     | поезжа́й     | поезжа́й     | content/a2/24-rossiya-i-vetnam/unit.json#dialogue.lines[9].ru             |
+| семьдеся́т   | се́мьдесят   | се́мьдесят   | се́мьдесят   | content/a2/22-eyo-biografiya/unit.json#practice[16].options[1].explain    |
+| сре́да       | среда́       | среда́       | среда́       | content/a2/21-zapis-k-vrachu/unit.json#practice[11].gaps[0].options[1]    |
+| сре́де       | среде́       | среде́       | среде́       | content/a2/21-zapis-k-vrachu/unit.json#practice[11].gaps[0].options[2]    |
+| ужа́с        | у́жас        | у́жас        | у́жас        | content/lexicon/a2.json#entries[66].ru                                    |
+| ужа́са       | у́жаса       | у́жаса       | у́жаса       | content/lexicon/a2.json#entries[66].forms.genSg                           |
+| хороше́е     | хоро́шее     | хоро́шее     | хоро́шее     | content/a2/18-chto-luchshe/unit.json#practice[3].gaps[0].options[2]       |
 
-### Biến thể (hai nguồn khác nhau; dạy cả hai) (0)
+### Biến thể (hai nguồn khác nhau; dạy cả hai) (2)
 
-Không có.
+| Nội dung | OpenRussian | Wiktionary |
+| -------- | ----------- | ---------- |
+| по́лчаса  | по́лчаса     | полчаса́    |
+| полчаса́  | по́лчаса     | полчаса́    |
 
 ### Nghi vấn (chưa sửa) (0)
 
@@ -61,23 +88,28 @@ Không có.
 | --------- | ----------- | ---------- | ------------------------------------------------------------------ |
 | купи́шь    | ку́пишь      | ку́пишь     | content/a2/10-plany-na-leto/unit.json#pronunciation.blocks[3].text |
 
-### Dạng sai cố ý trong bài tập (không sửa) (6)
+### Dạng sai cố ý trong bài tập (không sửa) (8)
 
 | Dạng viết | OpenRussian | Wiktionary | Ở đâu                                                                 |
 | --------- | ----------- | ---------- | --------------------------------------------------------------------- |
+| бежа́т     | —           | —          | content/a2/14-puteshestvie/unit.json#summary.test[5].options[2].text  |
 | бра́тем    | —           | —          | content/a2/03-s-kem-ty-druzhish/unit.json#practice[3].options[3].text |
 | вра́чем    | —           | —          | content/a2/03-s-kem-ty-druzhish/unit.json#practice[4].options[3].text |
 | го́лова    | голова́      | голова́     | content/a2/02-podarki/unit.json#practice[10].options[1].text          |
 | голо́ва    | голова́      | голова́     | content/a2/02-podarki/unit.json#practice[10].options[2].text          |
 | дава́ет    | —           | —          | content/a1/23-kto-vy-po-professii/unit.json#summary.test[8].sentence  |
 | жда́ем     | —           | —          | content/a1/17-na-vokzale/unit.json#practice[24].options[1].text       |
+| торопи́тся | торо́пится   | торо́пится  | content/a2/13-kuda-ty-idyosh/unit.json#practice[18].options[1].text   |
 
-### Không có trong nguồn nào (2)
+### Không có trong nguồn nào (5)
 
-| Dạng viết  | Ở đâu (ví dụ)                                             |
-| ---------- | --------------------------------------------------------- |
-| Никола́евна | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt |
-| и́канье     | content/a0/05-moloko-i-voda/unit.json#titleVi             |
+| Dạng viết  | Ở đâu (ví dụ)                                                         |
+| ---------- | --------------------------------------------------------------------- |
+| Никола́евна | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt             |
+| и́канье     | content/a0/05-moloko-i-voda/unit.json#titleVi                         |
+| ошиби́лась  | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1] |
+| популя́рнее | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp              |
+| шумне́е     | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp      |
 
 ## 2. Bảng 6 cách
 
@@ -85,21 +117,81 @@ Mỗi ô so với ô cùng cách, cùng số của danh từ đó trong từng n
 
 | Kết quả                                           |     Số ô |  Tỉ lệ |
 | ------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                 |     1242 | 99.5 % |
-| Khớp nguồn duy nhất có từ này                     |        6 |  0.5 % |
-| Khớp một nguồn, nguồn kia ghi khác                |        0 |  0.0 % |
+| Khớp cả hai nguồn                                 |     2166 | 97.0 % |
+| Khớp nguồn duy nhất có từ này                     |       52 |  2.3 % |
+| Khớp một nguồn, nguồn kia ghi khác                |       14 |  0.6 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa) |        0 |  0.0 % |
 | Không có trong nguồn nào                          |        0 |  0.0 % |
-| **Tổng**                                          | **1248** |        |
+| **Tổng**                                          | **2232** |        |
 
-| Mục từ | Ô                | Nội dung | Kết quả | OpenRussian | Wiktionary    |
-| ------ | ---------------- | -------- | ------- | ----------- | ------------- |
-| lyudi  | số nhiều, cách 1 | лю́ди     | one     | —           | лю́ди          |
-| lyudi  | số nhiều, cách 2 | люде́й    | one     | —           | люде́й         |
-| lyudi  | số nhiều, cách 3 | лю́дям    | one     | —           | лю́дям, лю́дямъ |
-| lyudi  | số nhiều, cách 4 | люде́й    | one     | —           | люде́й         |
-| lyudi  | số nhiều, cách 5 | людьми́   | one     | —           | людьми́        |
-| lyudi  | số nhiều, cách 6 | лю́дях    | one     | —           | лю́дях, лю́дяхъ |
+| Mục từ        | Ô                | Nội dung        | Kết quả | OpenRussian | Wiktionary             |
+| ------------- | ---------------- | --------------- | ------- | ----------- | ---------------------- |
+| lyudi         | số nhiều, cách 1 | лю́ди            | one     | —           | лю́ди                   |
+| lyudi         | số nhiều, cách 2 | люде́й           | one     | —           | люде́й                  |
+| lyudi         | số nhiều, cách 3 | лю́дям           | one     | —           | лю́дям, лю́дямъ          |
+| lyudi         | số nhiều, cách 4 | люде́й           | one     | —           | люде́й                  |
+| lyudi         | số nhiều, cách 5 | людьми́          | one     | —           | людьми́                 |
+| lyudi         | số nhiều, cách 6 | лю́дях           | one     | —           | лю́дях, лю́дяхъ          |
+| biografiya    | số ít, cách 1    | биогра́фия       | variant | биография   | биогра́фия              |
+| biografiya    | số ít, cách 2    | биогра́фии       | variant | биографии   | биогра́фии              |
+| biografiya    | số ít, cách 3    | биогра́фии       | variant | биографии   | биогра́фии              |
+| biografiya    | số ít, cách 4    | биогра́фию       | variant | биографию   | биогра́фию              |
+| biografiya    | số ít, cách 5    | биогра́фией      | variant | биографией  | биогра́фией, биогра́фиею |
+| biografiya    | số ít, cách 6    | биогра́фии       | variant | биографии   | биогра́фии              |
+| biografiya    | số nhiều, cách 1 | биогра́фии       | variant | биографии   | биогра́фии              |
+| biografiya    | số nhiều, cách 2 | биогра́фий       | variant | биографий   | биогра́фий              |
+| biografiya    | số nhiều, cách 3 | биогра́фиям      | variant | биографиям  | биогра́фиям             |
+| biografiya    | số nhiều, cách 4 | биогра́фии       | variant | биографии   | биогра́фии              |
+| biografiya    | số nhiều, cách 5 | биогра́фиями     | variant | биографиями | биогра́фиями            |
+| biografiya    | số nhiều, cách 6 | биогра́фиях      | variant | биографиях  | биогра́фиях             |
+| pozyvnoy      | số ít, cách 1    | позывно́й        | one     | —           | позывно́й               |
+| pozyvnoy      | số ít, cách 2    | позывно́го       | one     | —           | позывно́го              |
+| pozyvnoy      | số ít, cách 3    | позывно́му       | one     | —           | позывно́му              |
+| pozyvnoy      | số ít, cách 4    | позывно́й        | one     | —           | позывно́й               |
+| pozyvnoy      | số ít, cách 5    | позывны́м        | one     | —           | позывны́м               |
+| pozyvnoy      | số ít, cách 6    | позывно́м        | one     | —           | позывно́м               |
+| pozyvnoy      | số nhiều, cách 1 | позывны́е        | one     | —           | позывны́е               |
+| pozyvnoy      | số nhiều, cách 2 | позывны́х        | one     | —           | позывны́х               |
+| pozyvnoy      | số nhiều, cách 3 | позывны́м        | one     | —           | позывны́м               |
+| pozyvnoy      | số nhiều, cách 4 | позывны́е        | one     | —           | позывны́е               |
+| pozyvnoy      | số nhiều, cách 5 | позывны́ми       | one     | —           | позывны́ми              |
+| pozyvnoy      | số nhiều, cách 6 | позывны́х        | one     | —           | позывны́х               |
+| sobesedovanie | số ít, cách 1    | собесе́дование   | one     | —           | собесе́дование          |
+| sobesedovanie | số ít, cách 2    | собесе́дования   | one     | —           | собесе́дования          |
+| sobesedovanie | số ít, cách 3    | собесе́дованию   | one     | —           | собесе́дованию          |
+| sobesedovanie | số ít, cách 4    | собесе́дование   | one     | —           | собесе́дование          |
+| sobesedovanie | số ít, cách 5    | собесе́дованием  | one     | —           | собесе́дованием         |
+| sobesedovanie | số ít, cách 6    | собесе́довании   | one     | —           | собесе́довании          |
+| sobesedovanie | số nhiều, cách 1 | собесе́дования   | one     | —           | собесе́дования          |
+| sobesedovanie | số nhiều, cách 2 | собесе́дований   | one     | —           | собесе́дований          |
+| sobesedovanie | số nhiều, cách 3 | собесе́дованиям  | one     | —           | собесе́дованиям         |
+| sobesedovanie | số nhiều, cách 4 | собесе́дования   | one     | —           | собесе́дования          |
+| sobesedovanie | số nhiều, cách 5 | собесе́дованиями | one     | —           | собесе́дованиями        |
+| sobesedovanie | số nhiều, cách 6 | собесе́дованиях  | one     | —           | собесе́дованиях         |
+| grafik        | số ít, cách 1    | гра́фик          | variant | графтк      | гра́фик                 |
+| grafik        | số ít, cách 2    | гра́фика         | one     | —           | гра́фика                |
+| grafik        | số ít, cách 3    | гра́фику         | one     | —           | гра́фику                |
+| grafik        | số ít, cách 4    | гра́фик          | one     | —           | гра́фик, гра́фика        |
+| grafik        | số ít, cách 5    | гра́фиком        | one     | —           | гра́фиком               |
+| grafik        | số ít, cách 6    | гра́фике         | one     | —           | гра́фике                |
+| grafik        | số nhiều, cách 1 | гра́фики         | variant | графики     | гра́фики                |
+| grafik        | số nhiều, cách 2 | гра́фиков        | one     | —           | гра́фиков               |
+| grafik        | số nhiều, cách 3 | гра́фикам        | one     | —           | гра́фикам               |
+| grafik        | số nhiều, cách 4 | гра́фики         | one     | —           | гра́фики, гра́фиков      |
+| grafik        | số nhiều, cách 5 | гра́фиками       | one     | —           | гра́фиками              |
+| grafik        | số nhiều, cách 6 | гра́фиках        | one     | —           | гра́фиках               |
+| million       | số ít, cách 1    | миллио́н         | one     | миллио́н     | —                      |
+| million       | số ít, cách 2    | миллио́на        | one     | миллио́на    | —                      |
+| million       | số ít, cách 3    | миллио́ну        | one     | миллио́ну    | —                      |
+| million       | số ít, cách 4    | миллио́н         | one     | миллио́н     | —                      |
+| million       | số ít, cách 5    | миллио́ном       | one     | миллио́ном   | —                      |
+| million       | số ít, cách 6    | миллио́не        | one     | миллио́не    | —                      |
+| million       | số nhiều, cách 1 | миллио́ны        | one     | миллио́ны    | —                      |
+| million       | số nhiều, cách 2 | миллио́нов       | one     | миллио́нов   | —                      |
+| million       | số nhiều, cách 3 | миллио́нам       | one     | миллио́нам   | —                      |
+| million       | số nhiều, cách 4 | миллио́ны        | one     | миллио́ны    | —                      |
+| million       | số nhiều, cách 5 | миллио́нами      | one     | миллио́нами  | —                      |
+| million       | số nhiều, cách 6 | миллио́нах       | one     | миллио́нах   | —                      |
 
 <!-- verify:audio -->
 
