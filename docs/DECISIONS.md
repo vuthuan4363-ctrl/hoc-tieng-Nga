@@ -507,3 +507,19 @@ Mỗi mục: quyết định — lý do — hệ quả.
       - khi bản chép không gần câu mẫu cũng không gần phương án sai thì hiện «chưa chắc».
     - Repo hiện khoảng 98 MB; thêm khoảng 30–40 MB vẫn xa ngưỡng 500 MB. File lớn nhất (25 MB) dưới giới hạn
       100 MB / file của GitHub.
+
+55. **Ngày «có học» chỉ tính khi có hoạt động thật; Lộ trình trang chủ đủ A0–C2** (2026-12-26).
+    - **Lỗi:** chỉ mở bài, bấm «Bắt đầu học» ở màn «Mục tiêu» rồi thoát vẫn được 15 XP «học xong một phần»,
+      có khi thêm 20 XP nhiệm vụ. Vì ngày học được tính theo «có XP», chuỗi ngày được cộng dù người học chưa làm gì.
+    - **Sửa:**
+      - Màn «Mục tiêu» vẫn được đánh dấu đã xem (thanh 11 phần), nhưng không cộng XP và không tính là một phần đã
+        học.
+      - `isActive` không dựa vào XP nữa. Một ngày chỉ là «có học» khi có ≥ 1 câu trả lời bài tập, ≥ 1 thẻ ôn,
+        ≥ 1 lượt chơi, ≥ 1 phần bài học xong (từ phần «Từ mới» trở đi), hoặc đồng hồ học đếm được ≥ 1 phút. Đồng hồ
+        chỉ chạy khi tab đang hiển thị và có thao tác trong 2 phút gần nhất.
+      - Bản ghi ngày mới có dấu `v: 2`. Bản ghi cũ (không có `v`, ghi trước bản sửa) chưa có đủ bộ đếm nên vẫn tính
+        theo XP như trước, để không làm đứt chuỗi đã có. Dấu này nằm trong bản ghi `activity`, nên có trong file sao
+        lưu; file cũ nhập vào vẫn đọc được.
+    - **Lộ trình trang chủ:** trước đây dừng sau 2 cấp chưa có nội dung (tới B2). Nay hiện đủ 7 cấp A0–C2; cấp chưa
+      có Unit ghi «Nội dung đang được bổ sung».
+    - Test: `tests/unit/activity.test.ts` (6 test mới) và `tests/e2e/day-activity.spec.ts` (3 test × 2 khổ).

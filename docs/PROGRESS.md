@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #28 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-4 xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
+## Trạng thái: PR #2 đến #29 đã gộp (A2 đủ 24 Unit, UX2-1…UX2-4 và 5a xong); đang làm đợt UX 2.0 theo `docs/PLAN-UX2.md`
 
 ## PR đang làm
 
@@ -24,9 +24,13 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
 4. [x] **UX2-4 Động lực hằng ngày** (PR #28, đã gộp): 3 nhiệm vụ mỗi ngày (thẻ ở trang chủ), 12 huy hiệu SVG
        có ngày đạt, đổi 200 XP lấy ngày đóng băng dự trữ (tối đa 2), màn hình ăn mừng khi xong Unit / cấp, trang
        Thành tích `#/achievements` (DECISIONS mục 53).
-5. [ ] **UX2-5 Chấm phát âm offline**: 5a xong (PR mở): so sánh đo thật trên 39 cặp tối thiểu, đề xuất sherpa-onnx +
-       Vosk small-ru (DECISIONS mục 54). **Chờ chủ dự án duyệt** rồi mới làm 5b; nên có 50–100 bản tự thu giọng
-       người Việt để đo lại.
+   - [x] **PR sửa lỗi nhỏ** (PR mở; DECISIONS mục 55):
+     - chỉ mở bài, bấm «Bắt đầu học» rồi thoát không còn được tính là đã học và không cộng chuỗi ngày. Ngày học cần
+       ≥ 1 câu trả lời, thẻ ôn, lượt chơi hoặc phần bài học xong, hoặc ≥ 1 phút học;
+     - «Lộ trình của bạn» ở trang chủ hiện đủ A0–C2.
+5. [ ] **UX2-5 Chấm phát âm offline**: 5a xong (PR #29, đã gộp; DECISIONS mục 54). 5b **đã duyệt**, đang làm:
+       sherpa-onnx + Vosk small-ru, tự host, chỉ tải khi bấm bật, có nút xoá; hiện là «gợi ý», nhãn «Thử nghiệm»,
+       không chấm điểm cứng, không tính vào điểm qua Unit.
 6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
 
 Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm).

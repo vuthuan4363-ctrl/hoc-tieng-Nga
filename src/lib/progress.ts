@@ -24,7 +24,7 @@ export interface ExerciseOutcome {
 async function bumpToday(delta: Partial<Omit<DayActivity, 'day'>>): Promise<void> {
   const s = getStore();
   const k = dayKey(new Date());
-  const cur = (await s.getActivity(k)) ?? emptyDay(k);
+  const cur = (await s.getActivity(k)) ?? { ...emptyDay(k), v: 2 as const };
   const next = addToDay(cur, delta);
   // Nhiệm vụ hằng ngày vừa hoàn thành → cộng XP nhỏ (UX2-4).
   const done = await claimQuests(s, next);
@@ -76,7 +76,8 @@ export async function markPartDone(unit: Unit, part: UnitPart): Promise<UnitProg
   if (first) p.done = [...p.done, part];
   p.updatedAt = Date.now();
   await s.putUnit(p);
-  if (first) await bumpToday({ xp: XP.unitPart, parts: 1 });
+  // Màn «Mục tiêu» chỉ là đọc giới thiệu: không cộng XP, không tính là đã học hôm nay.
+  if (first && part !== 'goals') await bumpToday({ xp: XP.unitPart, parts: 1 });
   if (part === 'vocab')
     await addWordCards(
       unit.vocab.map((v) => v.id),
