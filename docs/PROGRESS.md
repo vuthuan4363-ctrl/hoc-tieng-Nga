@@ -31,6 +31,10 @@ Chủ dự án yêu cầu ngày 2026-12-25: làm UX 2.0 trước thi thử Ба�
 5. [ ] **UX2-5 Chấm phát âm offline**: 5a xong (PR #29, đã gộp; DECISIONS mục 54). 5b **đã duyệt**, đang làm:
        sherpa-onnx + Vosk small-ru, tự host, chỉ tải khi bấm bật, có nút xoá; hiện là «gợi ý», nhãn «Thử nghiệm»,
        không chấm điểm cứng, không tính vào điểm qua Unit.
+   - [x] **PR sửa Lighthouse** (PR mở): CI trên main đỏ từ 3 lần gộp gần nhất vì điểm hiệu năng 89 (dưới 90).
+         Nguyên nhân chính: 5 file trong `src/` import giá trị từ `content/schema` nên Zod (≈ 98 KB) vào bundle; nay
+         hằng số nằm ở `content/schema/constants.ts`, có test chặn. JS lần tải đầu 89,5 → 62,6 KB. Trang Từ điển tải
+         bảng dạng từ sau khi hiện (89 → 93–97); tải nền audio Unit đợi trang tải xong.
 6. [ ] **UX2-6 Hướng dẫn cài như app** cho iPhone / Safari và Android / Chrome.
 
 Sau đó quay lại thi thử Ба́зовый (PLAN-A2 3a-8) và thư viện đọc A2 (3a-7; nguồn Толсто́й: ru.wikisource.org theo trả lời ở QUESTIONS mục 13, cần mở host này khi làm).

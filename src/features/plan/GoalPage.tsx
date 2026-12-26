@@ -4,7 +4,8 @@
  * Chỉ cho tạo lộ trình khi toán học cho thấy hoàn thành được; nếu không, đưa ra 3 phương án.
  */
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { LEVELS, type Level } from '../../../content/schema';
+import { LEVELS } from '../../../content/schema/constants';
+import type { Level } from '../../../content/schema';
 import { href, navigate } from '../../app/router';
 import {
   Button,

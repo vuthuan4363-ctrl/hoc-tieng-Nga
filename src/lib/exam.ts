@@ -2,7 +2,8 @@
  * Kết quả bài thi thử cuối cấp (định dạng ТРКИ, 5 phần). Lưu trong meta của ProgressStore
  * nên nằm trong file sao lưu. Logic thuần để dễ kiểm thử.
  */
-import { EXAM_SECTIONS, type ExamSectionId, type Level } from '../../content/schema';
+import { EXAM_SECTIONS } from '../../content/schema/constants';
+import type { ExamSectionId, Level } from '../../content/schema';
 
 export interface ExamSectionResult {
   /** Điểm lần làm gần nhất (0–100). */
