@@ -39,11 +39,10 @@ export function pathSteps(catalog: Catalog, units: UnitProgress[]): PathStep[] {
   const st = unitStatuses(catalog, units);
   const next = nextUnit(catalog, units);
   const out: PathStep[] = [];
-  let seenEmpty = 0;
   for (const L of catalog.levels) {
     const total = L.units.length;
+    // Cấp chưa có nội dung vẫn hiện đủ (tới C2) để người học thấy cả chặng đường.
     if (total === 0) {
-      if (seenEmpty++ >= 2) break;
       out.push({
         level: L.id,
         title: L.title.replace(/^[A-C][0-2] — /, ''),
