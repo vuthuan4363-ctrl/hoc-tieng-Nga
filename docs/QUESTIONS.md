@@ -101,3 +101,10 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     trong ngoặc), giọng nữ Silero như phần còn lại, kiểm bằng Whisper, làm PR riêng ngay sau UX2-3. **Bỏ hẳn phương
     án dùng giọng đọc có sẵn của máy** (`localService`), để toàn bộ audio là một giọng nữ thống nhất. Đã làm
     (DECISIONS mục 52).
+
+17. **Tệp ThirdPartyNotices của ONNX Runtime** (UX2-5b, 26/12/2026). Tính năng thử nghiệm «Chấm phát âm» đóng gói
+    onnxruntime-web 1.31.1 (MIT). Lõi WebAssembly của nó được biên dịch kèm các thư viện bên thứ ba (danh sách nằm trong
+    tệp ThirdPartyNotices.txt ở kho mã ONNX Runtime). Gói npm không có tệp này, và phiên làm việc không được đọc kho
+    đó. **Đề xuất:** chủ dự án tải tệp ThirdPartyNotices.txt đúng phiên bản 1.31.1 và đặt vào
+    `public/licenses/onnxruntime-ThirdPartyNotices.txt`; tôi sẽ thêm đường dẫn vào CREDITS. Trong lúc chờ, CREDITS
+    ghi rõ là còn thiếu.

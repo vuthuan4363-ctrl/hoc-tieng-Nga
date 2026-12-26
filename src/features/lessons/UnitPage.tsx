@@ -322,6 +322,7 @@ function Listening({ unit, onDone }: PartProps) {
 
 function Speaking({ unit, onDone }: PartProps) {
   const sp = unit.speaking;
+  const { asr } = useSettings();
   return (
     <div class="stack">
       <Card>
@@ -330,6 +331,12 @@ function Speaking({ unit, onDone }: PartProps) {
         <p class={p.sub}>
           Bản ghi âm chỉ nằm trên máy bạn trong lúc mở trang, không được lưu hay gửi đi đâu.
         </p>
+        {!asr && (
+          <p class={p.sub}>
+            Thử nghiệm: máy có thể nghe bản ghi ngay trên máy bạn và gợi ý từ nào nói chưa rõ.{' '}
+            <a href={href('/settings')}>Bật «Chấm phát âm» trong Cài đặt</a>.
+          </p>
+        )}
       </Card>
       {sp.lines.map((x) => (
         <Card key={x.ru}>
