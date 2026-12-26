@@ -5,10 +5,14 @@
  * Ngoại lệ duy nhất (DECISIONS mục 60): test bộ đếm đặt `test.use({ counterHost: 'https://…' })`. Khi đó request
  * tới đúng máy chủ đó, đúng đường dẫn `/api/send` hoặc `/api/batch`, được trả lời giả và ghi vào `counted`
  * (kèm trạng thái đồng ý lúc gửi); mọi địa chỉ khác vẫn bị chặn như thường.
+ *
+ * Ngoại lệ thứ hai (DECISIONS mục 63): `test.use({ activation: true })` cấu hình web dùng máy chủ kích hoạt thử
+ * `ACTIVATION_URL`; chỉ đúng địa chỉ đó được trả lời (bởi lõi máy chủ thật chạy trong tiến trình test).
  */
 import AxeBuilder from '@axe-core/playwright';
 import { test as base, expect, type Page } from '@playwright/test';
 import { setupAccess } from './access';
+import { ACTIVATION_URL, newTestServer, serveActivation, type TestServer } from './activationRoute';
 
 export interface Counted {
   method: string;
@@ -22,7 +26,14 @@ export const test = base.extend<{
   access: undefined;
   counterHost: string | null;
   counted: Counted[];
+  /** Bật máy chủ kích hoạt thử (DECISIONS mục 63): `test.use({ activation: true })`. */
+  activation: boolean;
+  activationServer: TestServer | null;
 }>({
+  activation: [false, { option: true }],
+  activationServer: async ({ activation }, use) => {
+    await use(activation ? newTestServer() : null);
+  },
   counterHost: [null, { option: true }],
   // Playwright bắt buộc tham số đầu là mẫu destructuring, kể cả khi không dùng fixture nào.
   // eslint-disable-next-line no-empty-pattern
@@ -32,14 +43,17 @@ export const test = base.extend<{
   /** Mặc định trình duyệt đã nhập mã mời; test màn hình mã mời đặt `test.use({ unlocked: false })`. */
   unlocked: [true, { option: true }],
   access: [
-    async ({ context, unlocked }, use) => {
-      await setupAccess(context, { unlocked });
+    async ({ context, unlocked, activation }, use) => {
+      await setupAccess(context, {
+        unlocked,
+        activationUrl: activation ? ACTIVATION_URL : undefined,
+      });
       await use(undefined);
     },
     { auto: true },
   ],
   external: [
-    async ({ context, baseURL, counterHost, counted }, use) => {
+    async ({ context, baseURL, counterHost, counted, activationServer }, use) => {
       const origin = new URL(baseURL!).origin;
       const external: string[] = [];
       await context.route('**/*', (route) => {
@@ -47,6 +61,9 @@ export const test = base.extend<{
         const url = req.url();
         if (url.startsWith(origin) || url.startsWith('data:') || url.startsWith('blob:'))
           return route.fallback();
+        // Ngoại lệ thứ hai (DECISIONS mục 63): đúng địa chỉ máy chủ kích hoạt đã cấu hình.
+        if (activationServer && url.startsWith(`${ACTIVATION_URL}/`))
+          return serveActivation(route, activationServer);
         if (
           counterHost &&
           /^\/api\/(send|batch)$/.test(url.slice(counterHost.length)) &&

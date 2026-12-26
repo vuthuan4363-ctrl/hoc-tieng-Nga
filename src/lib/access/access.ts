@@ -15,7 +15,8 @@ import {
   type TriesRecord,
 } from './invite';
 import { loadSiteConfig } from '../siteConfig';
-import { verifyInvite } from './token';
+import { activate, check, lastCheck, markChecked, RECHECK_MS } from './activation';
+import { isExpired, verifyInvite } from './token';
 
 function read<T>(key: string): T | null {
   try {
@@ -69,10 +70,12 @@ export async function loadInvites(): Promise<InviteFile> {
  * Đối chiếu mã đã lưu với danh sách mới nhất. Không tải được (offline) thì giữ nguyên: người học vẫn vào được.
  * Trả về lý do khoá nếu mã không còn hiệu lực.
  */
-export async function recheckAccess(): Promise<Exclude<InviteStatus, 'ok'> | null> {
+export async function recheckAccess(
+  opts: { force?: boolean } = {},
+): Promise<Exclude<InviteStatus, 'ok'> | null> {
   const r = getAccess();
   if (!r) return null;
-  if (r.signed) return recheckSigned(r.signed.token);
+  if (r.signed) return recheckSigned(r, opts.force ?? false);
   let file: InviteFile;
   try {
     file = await loadInvites();
@@ -94,14 +97,48 @@ export async function recheckAccess(): Promise<Exclude<InviteStatus, 'ok'> | nul
 export const accessNote = (): string => getAccess()?.signed?.note ?? '';
 
 /**
- * Mã ký số: kiểm tra lại chữ ký với khoá công khai hiện hành. Khoá đổi (người quản lý tạo khoá mới vì lộ khoá cũ)
- * thì mã ký bằng khoá cũ mất hiệu lực. Không đọc được cấu hình, hay cấu hình chưa có khoá, thì giữ nguyên.
+ * Mã ký số:
+ * 1. Kiểm tra lại chữ ký với khoá công khai hiện hành (khoá đổi vì lộ khoá cũ thì mã cũ mất hiệu lực) và hạn dùng.
+ * 2. Có máy chủ kích hoạt: khi có mạng, tối đa mỗi 6 giờ hỏi máy chủ mã có bị thu hồi, hay đã chuyển sang máy khác
+ *    (hoặc bị gỡ khoá) không. Mã nhập trước khi bật máy chủ thì được kích hoạt lúc này.
+ * Không đọc được cấu hình hay không gọi được máy chủ thì giữ nguyên: người học vẫn học offline bình thường.
  */
-async function recheckSigned(token: string): Promise<Exclude<InviteStatus, 'ok'> | null> {
+async function recheckSigned(
+  r: AccessRecord,
+  force: boolean,
+): Promise<Exclude<InviteStatus, 'ok'> | null> {
+  const signed = r.signed!;
   const c = await loadSiteConfig();
   if (!c.invitePublicKey) return null;
-  const v = await verifyInvite(token, c.invitePublicKey);
-  if (v.ok) return null;
-  setAccess(null);
-  return 'revoked';
+  const v = await verifyInvite(signed.token, c.invitePublicKey);
+  const lock = (why: Exclude<InviteStatus, 'ok'>) => {
+    setAccess(null);
+    return why;
+  };
+  if (!v.ok) return lock('revoked');
+  if (isExpired(v.claims.expires)) return lock('expired');
+  const url = c.activation.url;
+  if (!url) return null;
+  if (!force && Date.now() - lastCheck() < RECHECK_MS) return null;
+  const needBind = !v.claims.noActivation && !signed.activated;
+  const ans = needBind
+    ? await activate(url, v.fields)
+    : await check(url, v.fields, !v.claims.noActivation);
+  if (ans.ok) {
+    markChecked();
+    if (needBind) setAccess({ ...r, signed: { ...signed, activated: true } });
+    return null;
+  }
+  switch (ans.error) {
+    case 'expired':
+      return lock('expired');
+    case 'revoked':
+    case 'bad-signature':
+      return lock('revoked');
+    case 'other-device':
+    case 'released':
+      return lock('moved');
+    default:
+      return null;
+  }
 }

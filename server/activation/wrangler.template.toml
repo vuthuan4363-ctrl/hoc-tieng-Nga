@@ -1,0 +1,17 @@
+# Mẫu cấu hình; workflow deploy-activation.yml điền __D1_ID__ và __PUBLIC_KEY__ rồi ghi ra wrangler.toml (không commit).
+name = "htn-activation"
+main = "worker.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Không lưu nhật ký yêu cầu (IP, đường dẫn…) trên Cloudflare.
+[observability]
+enabled = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "htn-activation"
+database_id = "__D1_ID__"
+
+[vars]
+ADMIN_PUBLIC_KEY = "__PUBLIC_KEY__"

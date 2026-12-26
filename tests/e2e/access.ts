@@ -63,7 +63,11 @@ export async function testInvites(): Promise<InviteFile> {
 /** Danh sách mã thử; `unlocked` thì coi như đã nhập mã TEST_CODES.ok trên trình duyệt này. */
 export async function setupAccess(
   context: BrowserContext,
-  { unlocked = true, invites }: { unlocked?: boolean; invites?: InviteFile } = {},
+  {
+    unlocked = true,
+    invites,
+    activationUrl,
+  }: { unlocked?: boolean; invites?: InviteFile; activationUrl?: string } = {},
 ) {
   const file = invites ?? (await testInvites());
   await context.route('**/config/invites.json', (route) =>
@@ -72,7 +76,11 @@ export async function setupAccess(
   // Cấu hình thật của bản build, thêm khoá công khai của test.
   await context.route('**/config/site.json', async (route) => {
     const res = await route.fetch();
-    const json = { ...((await res.json()) as object), invitePublicKey: TEST_ADMIN_PUBLIC };
+    const json = {
+      ...((await res.json()) as object),
+      invitePublicKey: TEST_ADMIN_PUBLIC,
+      ...(activationUrl ? { activation: { url: activationUrl } } : {}),
+    };
     await route.fulfill({ json, headers: { 'cache-control': 'no-store' } });
   });
   if (unlocked)

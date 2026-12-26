@@ -171,3 +171,8 @@ __pycache__/
 
 # Ghi chú và mã mời dạng chữ (chỉ trên máy chạy lệnh invite:*; KHÔNG commit)
 .invites.local.json
+
+# Máy chủ kích hoạt: workflow tự ghi file này từ wrangler.template.toml
+server/activation/wrangler.toml
+server/activation/deploy.log
+server/activation/.wrangler/

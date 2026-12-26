@@ -30,6 +30,11 @@ export interface SiteConfig {
    * chữ ký của mã mời (DECISIONS mục 63). Trống thì chỉ nhận mã cũ dạng NGA-XXXX-XXXX.
    */
   invitePublicKey: string;
+  /**
+   * Máy chủ kích hoạt mã mời (DECISIONS mục 63), ví dụ https://htn-activation.ten.workers.dev. Trống thì mã ký số
+   * chỉ được kiểm tra trên máy, chưa gắn với thiết bị.
+   */
+  activation: { url: string };
 }
 
 export const DEFAULT_SITE_CONFIG: SiteConfig = {
@@ -39,10 +44,16 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   siteUrls: [],
   analytics: { provider: 'umami', websiteId: '', host: '', disabledHosts: [] },
   invitePublicKey: '',
+  activation: { url: '' },
 };
 
 const CACHE_KEY = 'htn-site-config';
 const str = (v: unknown) => (typeof v === 'string' ? v.trim() : '');
+/** `{ url: "https://…" }` → địa chỉ không có dấu / cuối; sai dạng thì rỗng. */
+function httpsUrl(x: unknown): string {
+  const u = str((x as { url?: unknown } | null)?.url);
+  return /^https:\/\/[^/\s]+(\/[^\s]*)?$/.test(u) ? u.replace(/\/+$/, '') : '';
+}
 
 /** Đọc file cấu hình một cách khoan dung: trường sai kiểu thì dùng giá trị mặc định. */
 export function parseSiteConfig(x: unknown): SiteConfig {
@@ -66,6 +77,7 @@ export function parseSiteConfig(x: unknown): SiteConfig {
     invitePublicKey: /^[A-Za-z0-9_-]{43}$/.test(str(o.invitePublicKey))
       ? str(o.invitePublicKey)
       : '',
+    activation: { url: httpsUrl(o.activation) },
   };
 }
 

@@ -26,6 +26,7 @@ import {
   todayVN,
   type AdminKey,
 } from '../../lib/access/token';
+import { adminCall, serverHealth, type RemoteState } from '../../lib/access/activation';
 import { loadSiteConfig } from '../../lib/siteConfig';
 import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
@@ -82,6 +83,7 @@ export default function InviteAdminPage() {
         <Unlocked
           adminKey={unlocked}
           sitePk={sitePk}
+          server={cfg.data.activation.url}
           onLock={() => {
             setAdminKey(null);
             setKey(null);
@@ -265,20 +267,83 @@ function PublicKeyBox({ pk }: { pk: string }) {
 
 /* ---------------- Đã mở khoá ---------------- */
 
+type Remote = Map<string, RemoteState> | 'loading' | 'error' | null;
+
+const ACT_ERROR: Record<string, string> = {
+  network: 'Không kết nối được máy chủ kích hoạt.',
+  stale: 'Đồng hồ máy này lệch quá 5 phút so với máy chủ: chỉnh lại giờ của máy rồi thử lại.',
+  'bad-signature':
+    'Máy chủ không nhận khoá quản lý này (khoá công khai trên máy chủ khác khoá của bạn).',
+};
+
 function Unlocked({
   adminKey,
   sitePk,
+  server,
   onLock,
 }: {
   adminKey: AdminKey;
   sitePk: string;
+  server: string;
   onLock: () => void;
 }) {
   const [codes, setList] = useState<AdminCode[]>(getCodes);
   const [made, setMade] = useState<AdminCode | null>(null);
+  const [remote, setRemote] = useState<Remote>(null);
+  const [actMsg, setActMsg] = useState('');
   const save = (c: AdminCode[]) => {
     setCodes(c);
     setList(c);
+  };
+  const merge = (rows: RemoteState[], base?: Map<string, RemoteState>) => {
+    const m = new Map(base);
+    for (const r of rows) m.set(r.id, r);
+    return m;
+  };
+  const refresh = async (list = codes) => {
+    if (!server || !list.length) return;
+    setRemote('loading');
+    try {
+      setRemote(
+        merge(
+          await adminCall(
+            server,
+            adminKey.secret,
+            'status',
+            list.map((c) => c.id),
+          ),
+        ),
+      );
+      setActMsg('');
+    } catch (e) {
+      setRemote('error');
+      setActMsg(ACT_ERROR[(e as Error).message] ?? 'Máy chủ kích hoạt báo lỗi.');
+    }
+  };
+  useEffect(() => {
+    void refresh();
+    // Chỉ tải trạng thái một lần khi mở trang; có nút «Tải lại trạng thái».
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const act = async (op: 'unbind' | 'revoke', c: AdminCode) => {
+    const who = c.note ? `«${c.note}»` : 'này';
+    const ok = window.confirm(
+      op === 'revoke'
+        ? `Thu hồi ngay mã ${who}? Máy đang dùng mã sẽ bị khoá ở lần mở web tiếp theo có mạng. Không hoàn tác được.`
+        : `Gỡ khoá thiết bị cho mã ${who}? Máy đang dùng mã sẽ bị khoá ở lần kiểm tra tiếp theo; người học nhập lại mã trên máy mới là vào được.`,
+    );
+    if (!ok) return;
+    try {
+      const rows = await adminCall(server, adminKey.secret, op, [c.id]);
+      setRemote((r) => merge(rows, r instanceof Map ? r : undefined));
+      setActMsg(
+        op === 'revoke'
+          ? `Đã thu hồi mã ${who}.`
+          : `Đã gỡ khoá thiết bị của mã ${who}. Người học nhập lại mã trên máy mới là vào được.`,
+      );
+    } catch (e) {
+      setActMsg(ACT_ERROR[(e as Error).message] ?? 'Máy chủ kích hoạt báo lỗi.');
+    }
   };
   return (
     <>
@@ -295,13 +360,32 @@ function Unlocked({
       )}
       <CreateForm
         secret={adminKey.secret}
+        server={server}
         onMade={(c) => {
           save([c, ...codes]);
           setMade(c);
+          // Mã mới chắc chắn chưa kích hoạt: không cần hỏi máy chủ.
+          if (server)
+            setRemote((r) =>
+              r === 'error'
+                ? r
+                : merge(
+                    [{ id: c.id, activatedAt: null, revokedAt: null }],
+                    r instanceof Map ? r : undefined,
+                  ),
+            );
         }}
       />
       {made && <Made code={made} />}
-      <CodeList codes={codes} />
+      <CodeList
+        codes={codes}
+        server={server}
+        remote={remote}
+        onAct={(op, c) => void act(op, c)}
+        onRefresh={() => void refresh()}
+        msg={actMsg}
+      />
+      <ServerCard server={server} />
       <Card>
         <h2>Khoá quản lý</h2>
         <p>
@@ -330,8 +414,17 @@ function Unlocked({
   );
 }
 
-function CreateForm({ secret, onMade }: { secret: string; onMade: (c: AdminCode) => void }) {
+function CreateForm({
+  secret,
+  server,
+  onMade,
+}: {
+  secret: string;
+  server: string;
+  onMade: (c: AdminCode) => void;
+}) {
   const today = todayVN();
+  const [noActivation, setNoActivation] = useState(false);
   const [term, setTerm] = useState<Term>('3');
   const [date, setDate] = useState(addMonths(today, 3));
   const [note, setNote] = useState('');
@@ -351,13 +444,10 @@ function CreateForm({ secret, onMade }: { secret: string; onMade: (c: AdminCode)
       return;
     }
     setMsg(null);
-    const { token, id } = await signInvite(secret, {
-      expires,
-      note: note.trim(),
-      noActivation: false,
-    });
-    onMade({ id, token, note: note.trim(), created: today, expires, noActivation: false });
+    const { token, id } = await signInvite(secret, { expires, note: note.trim(), noActivation });
+    onMade({ id, token, note: note.trim(), created: today, expires, noActivation });
     setNote('');
+    setNoActivation(false);
   };
 
   return (
@@ -421,6 +511,23 @@ function CreateForm({ secret, onMade }: { secret: string; onMade: (c: AdminCode)
             có dấu chiếm 2–3 byte).
           </span>
         </div>
+        {server && (
+          <div class={p.field}>
+            <label class={s.check}>
+              <input
+                type="checkbox"
+                checked={noActivation}
+                onChange={(e) => setNoActivation(e.currentTarget.checked)}
+              />
+              Không cần kích hoạt qua máy chủ
+            </label>
+            <span class={p.sub}>
+              Chỉ dành cho người ở nơi không kết nối được máy chủ kích hoạt (xem docs/ADMIN.md mục
+              6.5). Mã này dùng được trên nhiều máy, nên không chặn được chia sẻ; vẫn thu hồi được
+              khi máy có mạng.
+            </span>
+          </div>
+        )}
         {msg && (
           <p class={s.error} role="alert">
             {msg}
@@ -498,16 +605,54 @@ function Made({ code }: { code: AdminCode }) {
   );
 }
 
-export function codeState(c: AdminCode, now = Date.now()): { label: string; tone: string } {
+export function codeState(
+  c: AdminCode,
+  r: RemoteState | undefined,
+  server: boolean,
+  now = Date.now(),
+): { label: string; tone: string } {
+  if (r?.revokedAt) return { label: 'Đã thu hồi', tone: s.stOff! };
   if (isExpired(c.expires, now)) return { label: 'Hết hạn', tone: s.stOff! };
-  return { label: 'Còn hạn', tone: s.stOk! };
+  if (c.noActivation) return { label: 'Còn hạn · không gắn máy', tone: s.stIdle! };
+  if (!server || !r) return { label: 'Còn hạn', tone: s.stOk! };
+  if (r.activatedAt)
+    return {
+      label: `Đã kích hoạt ${new Date(r.activatedAt).toLocaleDateString('vi-VN')}`,
+      tone: s.stOk!,
+    };
+  return { label: 'Chưa kích hoạt', tone: s.stIdle! };
 }
 
-function CodeList({ codes }: { codes: AdminCode[] }) {
+function CodeList({
+  codes,
+  server,
+  remote,
+  onAct,
+  onRefresh,
+  msg,
+}: {
+  codes: AdminCode[];
+  server: string;
+  remote: Remote;
+  onAct: (op: 'unbind' | 'revoke', c: AdminCode) => void;
+  onRefresh: () => void;
+  msg: string;
+}) {
   const [copied, setCopied] = useState('');
+  const map = remote instanceof Map ? remote : null;
   return (
     <Card>
       <h2>Danh sách mã ({codes.length})</h2>
+      {server && codes.length > 0 && (
+        <div class={s.row}>
+          <Button small onClick={onRefresh} disabled={remote === 'loading'}>
+            {remote === 'loading' ? 'Đang tải trạng thái…' : 'Tải lại trạng thái'}
+          </Button>
+        </div>
+      )}
+      <p role="status" class={msg ? s.status : s.statusEmpty}>
+        {msg}
+      </p>
       {codes.length === 0 ? (
         <p>Chưa có mã nào được tạo trên trình duyệt này.</p>
       ) : (
@@ -524,25 +669,52 @@ function CodeList({ codes }: { codes: AdminCode[] }) {
             </thead>
             <tbody>
               {codes.map((c) => {
-                const st = codeState(c);
+                // Máy chủ chưa có dòng nào cho mã này: chưa từng kích hoạt.
+                const r = map
+                  ? (map.get(c.id) ?? { id: c.id, activatedAt: null, revokedAt: null })
+                  : undefined;
+                const st = codeState(c, r, !!server);
+                const of = c.note ? ` của ${c.note}` : '';
                 return (
                   <tr key={c.id}>
                     <td>{c.note || <span class={p.sub}>(không ghi chú)</span>}</td>
-                    <td>{fmtDate(c.created)}</td>
-                    <td>{fmtDate(c.expires)}</td>
+                    <td data-label="Ngày tạo">{fmtDate(c.created)}</td>
+                    <td data-label="Hạn">{fmtDate(c.expires)}</td>
                     <td>
                       <span class={`${s.state} ${st.tone}`}>{st.label}</span>
                     </td>
                     <td>
-                      <Button
-                        small
-                        aria-label={`Sao chép link mời${c.note ? ` của ${c.note}` : ''}`}
-                        onClick={() =>
-                          void copy(inviteLink(c.token)).then((ok) => ok && setCopied(c.id))
-                        }
-                      >
-                        {copied === c.id ? 'Đã sao chép' : 'Sao chép link'}
-                      </Button>
+                      <div class={s.actions}>
+                        <Button
+                          small
+                          aria-label={`Sao chép link mời${of}`}
+                          onClick={() =>
+                            void copy(inviteLink(c.token)).then((ok) => ok && setCopied(c.id))
+                          }
+                        >
+                          {copied === c.id ? 'Đã sao chép' : 'Sao chép link'}
+                        </Button>
+                        {server && !c.noActivation && (
+                          <Button
+                            small
+                            aria-label={`Gỡ khoá thiết bị${of}`}
+                            disabled={!map || !r?.activatedAt || !!r.revokedAt}
+                            onClick={() => onAct('unbind', c)}
+                          >
+                            Gỡ khoá thiết bị
+                          </Button>
+                        )}
+                        {server && (
+                          <Button
+                            small
+                            aria-label={`Thu hồi ngay${of}`}
+                            disabled={!map || !!r?.revokedAt}
+                            onClick={() => onAct('revoke', c)}
+                          >
+                            Thu hồi ngay
+                          </Button>
+                        )}
+                      </div>
                     </td>
                   </tr>
                 );
@@ -550,6 +722,47 @@ function CodeList({ codes }: { codes: AdminCode[] }) {
             </tbody>
           </table>
         </div>
+      )}
+    </Card>
+  );
+}
+
+function ServerCard({ server }: { server: string }) {
+  const [health, setHealth] = useState<'' | 'checking' | 'ok' | 'fail'>('');
+  return (
+    <Card>
+      <h2>Máy chủ kích hoạt</h2>
+      {server ? (
+        <>
+          <p>
+            Đang dùng <code class={s.mono}>{server}</code>. Mỗi mã chỉ kích hoạt được trên một máy.
+            «Gỡ khoá thiết bị» và «Thu hồi ngay» có tác dụng ở lần máy người học kiểm tra tiếp theo
+            khi có mạng (lúc mở web, tối đa 6 giờ một lần).
+          </p>
+          <div class={s.row}>
+            <Button
+              small
+              onClick={() => {
+                setHealth('checking');
+                void serverHealth(server).then((ok) => setHealth(ok ? 'ok' : 'fail'));
+              }}
+            >
+              Kiểm tra máy chủ
+            </Button>
+          </div>
+          <p role="status" class={health && health !== 'checking' ? s.status : s.statusEmpty}>
+            {health === 'ok'
+              ? 'Máy chủ kích hoạt đang chạy.'
+              : health === 'fail'
+                ? 'Không kết nối được máy chủ kích hoạt từ máy này.'
+                : ''}
+          </p>
+        </>
+      ) : (
+        <p>
+          Chưa bật: mã chỉ được kiểm tra chữ ký và hạn dùng trên máy người học, chưa chặn được việc
+          dùng chung một mã trên nhiều máy. Cách bật: docs/ADMIN.md mục 6.
+        </p>
       )}
     </Card>
   );

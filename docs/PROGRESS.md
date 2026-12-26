@@ -4,6 +4,25 @@
 
 ## PR đang làm
 
+### PR «Kích hoạt qua máy chủ» (nhánh `kich-hoat-may-chu`, xếp chồng trên `ma-moi-ky-so`)
+
+- [x] Máy chủ kích hoạt `server/activation/` (Cloudflare Workers + D1):
+  - `/activate` gắn mã với một mã thiết bị ngẫu nhiên, nguyên tử;
+  - `/check` báo thu hồi, hết hạn, đã chuyển máy;
+  - `/admin` nhận lệnh đã ký (trạng thái, gỡ khoá thiết bị, thu hồi ngay), lệch tối đa 5 phút;
+  - chỉ lưu 4 trường, tắt nhật ký.
+- [x] Web:
+  - nhập mã lần đầu cần mạng; máy thứ hai bị từ chối;
+  - kiểm tra lại tối đa 6 giờ một lần khi có mạng; offline vẫn học;
+  - nhắc mở bằng trình duyệt khi ở trong Zalo, nhắc cài app trước trên iPhone.
+- [x] Trang `#/admin/invites`: trạng thái từng mã, «Gỡ khoá thiết bị», «Thu hồi ngay», «Kiểm tra máy chủ», ô «Không
+      cần kích hoạt qua máy chủ».
+- [x] Workflow `.github/workflows/deploy-activation.yml` (chỉ chạy khi có secrets).
+- [x] docs/ADMIN.md mục 6, trang Quyền riêng tư, DECISIONS mục 63.
+- [x] Unit test lõi máy chủ (`tests/unit/node/activation.test.ts`), e2e `tests/e2e/activation.spec.ts` (375/1280).
+- [ ] Chủ dự án: tạo tài khoản Cloudflare, thêm 2 secrets, chạy workflow (docs/ADMIN.md 6.1–6.3).
+- [ ] Nhờ người ở Nga thử (6.4), rồi mới điền `activation.url` (6.6).
+
 ### PR «Mã mời ký số và trang quản lý» (nhánh `ma-moi-ky-so`, xếp chồng trên `an-danh-du-an`)
 
 - [x] DECISIONS mục 63: so sánh dịch vụ máy chủ kích hoạt (đề xuất Cloudflare Workers + D1, có dự phòng), thiết kế.
@@ -19,7 +38,7 @@
   - hết hạn thì «Mã đã hết hạn, liên hệ người quản lý», tiến độ giữ nguyên.
 - [x] «Bản dành cho: <ghi chú>» ở chân trang và trang Cài đặt. Cập nhật trang Quyền riêng tư và docs/ADMIN.md mục 1.
 - [ ] Chủ dự án tạo khoá quản lý và điền `invitePublicKey` vào `public/config/site.json`.
-- [ ] PR sau: máy chủ kích hoạt (gắn mã với 1 thiết bị, gỡ khoá, thu hồi ngay).
+- [x] PR sau: máy chủ kích hoạt, nhánh `kich-hoat-may-chu` (mục trên).
 
 ### PR «Ẩn danh dự án» (nhánh `an-danh-du-an`, xếp chồng trên PR #35)
 

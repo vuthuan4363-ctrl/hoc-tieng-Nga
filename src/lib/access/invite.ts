@@ -32,7 +32,8 @@ export interface InviteFile {
   codes: InviteEntry[];
 }
 
-export type InviteStatus = 'ok' | 'expired' | 'revoked' | 'unknown';
+/** `moved`: mã đã gắn với thiết bị khác, hoặc người quản lý đã gỡ khoá máy này (máy chủ kích hoạt, mục 63). */
+export type InviteStatus = 'ok' | 'expired' | 'revoked' | 'unknown' | 'moved';
 
 /** Chữ Kirin trông giống chữ Latin (người học hay đang bật bàn phím Nga). */
 const CYRILLIC_LOOKALIKE: Record<string, string> = {
@@ -178,6 +179,8 @@ export interface AccessRecord {
     /** Ghi chú của người quản lý («Bản dành cho: …»). */
     note: string;
     noActivation: boolean;
+    /** Đã được máy chủ kích hoạt gắn với trình duyệt này. */
+    activated?: boolean;
   };
 }
 

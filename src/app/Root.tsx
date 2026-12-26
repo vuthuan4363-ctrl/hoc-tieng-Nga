@@ -1,7 +1,8 @@
 /**
  * Gốc của app: quyết định hiện màn hình mã mời hay app học.
  * - Chưa có mã (hoặc mã hết hạn) → chỉ hiện InviteGate. App (bài học, audio, service worker) chưa được gắn vào trang.
- * - Có mã → vào thẳng, kể cả offline. Trong nền, tải lại danh sách mã để biết mã có bị thu hồi chưa.
+ * - Có mã → vào thẳng, kể cả offline. Trong nền, tải lại danh sách mã (mã cũ) hoặc hỏi máy chủ kích hoạt
+ *   (mã ký số, DECISIONS mục 63) để biết mã có bị thu hồi hay chuyển sang máy khác chưa.
  * - Link mời `#/invite/<mã>`: điền sẵn mã, rồi xoá mã khỏi thanh địa chỉ.
  * - Sau mã mời: hỏi đồng ý đếm ẩn danh một lần, chỉ khi bộ đếm đã được cấu hình và không bị tắt (DECISIONS mục 60).
  */
@@ -66,11 +67,16 @@ export function Root() {
   useEffect(() => {
     if (locked) return;
     let alive = true;
-    void recheckAccess().then((reason) => {
-      if (alive && reason) setLocked({ reason });
-    });
+    const run = () =>
+      void recheckAccess().then((reason) => {
+        if (alive && reason) setLocked({ reason });
+      });
+    run();
+    // Có mạng trở lại (sau một thời gian học offline): kiểm tra lại, vẫn giới hạn 6 giờ một lần.
+    window.addEventListener('online', run);
     return () => {
       alive = false;
+      window.removeEventListener('online', run);
     };
     // Chỉ kiểm tra một lần mỗi lần mở web (và sau khi vừa nhập mã thì không cần).
     // eslint-disable-next-line react-hooks/exhaustive-deps
