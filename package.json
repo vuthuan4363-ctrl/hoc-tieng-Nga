@@ -44,6 +44,7 @@
     "verify:commons:local": "bash scripts/verify/commons-local.sh"
   },
   "dependencies": {
+    "@noble/ed25519": "^3.3.0",
     "idb": "^8.0.4",
     "jsqr": "^1.4.0",
     "lucide-preact": "^1.93.0",
