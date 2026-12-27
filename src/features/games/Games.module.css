@@ -315,3 +315,126 @@
 .motionGapBad {
   background: var(--bad-soft);
 }
+
+/* «Hội thoại nhập vai»: nhật ký hội thoại dạng bong bóng, lựa chọn trả lời. */
+.rpHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+.rpHead p {
+  margin: 0;
+}
+.rpTitle {
+  margin: 0;
+  font-size: var(--fs-lg);
+}
+.rpLog {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+.rpPair {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.rpBubble {
+  max-width: min(92%, 560px);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-md);
+  border: 2px solid var(--line);
+  background: var(--card);
+}
+.rpBubble p {
+  margin: 0;
+}
+.rpThem {
+  align-self: flex-start;
+  border-bottom-left-radius: var(--r-xs);
+}
+.rpMe {
+  align-self: flex-end;
+  border-bottom-right-radius: var(--r-xs);
+  background: var(--pri-soft);
+  border-color: var(--pri-soft);
+}
+.rpNow {
+  border-color: var(--pri);
+}
+.rpNow:focus {
+  outline: none;
+}
+.rpNow:focus-visible {
+  outline: 3px solid var(--pri);
+  outline-offset: 2px;
+}
+.rpWho {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--mute);
+}
+.rpLine {
+  font-size: var(--fs-ru);
+  line-height: var(--lh-ru);
+}
+.rpVi {
+  margin-top: var(--sp-1) !important;
+  color: var(--mute);
+}
+.rpReveal {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  min-height: var(--tap);
+  margin-top: var(--sp-1);
+  padding: 0 var(--sp-2);
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--pri);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.rpOpts {
+  display: grid;
+  gap: var(--sp-2);
+}
+.rpOpt {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: var(--opt-h);
+  padding: 10px 16px;
+  border-radius: var(--r-md);
+  border: 2px solid var(--line);
+  background: var(--card);
+  box-shadow: 0 3px 0 var(--line);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.rpOpt:disabled {
+  cursor: default;
+}
+.rpOptRu {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+.rpOptVi {
+  font-size: var(--fs-sm);
+  color: var(--mute);
+}
+.rpOff {
+  opacity: 0.55;
+  text-decoration: line-through;
+}
+.rpEnd {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}

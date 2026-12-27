@@ -123,7 +123,7 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     nào chứa «Русские книги для чтения». **Đề xuất:** người duyệt có bản in cũ (hoặc bản quét «Новая азбука» /
     «Русские книги для чтения» 1875) so lại 3 truyện, ghi ấn bản đã so vào trường `source.edition`. Trong lúc chờ,
     trang truyện và CREDITS ghi đúng hiện trạng: lấy từ Wikisource, trang không ghi ấn bản gốc.
-19. **Kế hoạch B1** (26/12/2026). `docs/PLAN-B1.md` mục 10 có 7 câu cần chủ dự án trả lời trước khi viết nội dung B1:
+19. ~~**Kế hoạch B1** (26/12/2026).~~ Đã trả lời: duyệt theo đề xuất (DECISIONS mục 65). `docs/PLAN-B1.md` mục 10 có 7 câu cần chủ dự án trả lời trước khi viết nội dung B1:
     số Unit, ba phần ngữ pháp thêm, thứ tự PR, tác phẩm hết bản quyền, dạng bài `cloze-text`, người duyệt bản ngữ và
     ngưỡng duyệt mẫu, công cụ soát chạy lúc build. Định dạng đề ТРКИ-1 (số câu, thời gian) vẫn là ước tính, như câu 3
     và câu 12.

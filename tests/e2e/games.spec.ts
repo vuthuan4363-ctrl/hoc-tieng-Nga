@@ -1,9 +1,9 @@
 import { expect, expectNoSeriousA11y, gotoApp, markUnitsPassed, test } from './fixtures';
 
-test('chưa học bài nào: vẫn thấy đủ 5 trò, đang khoá, có cách mở', async ({ page }) => {
+test('chưa học bài nào: vẫn thấy đủ 6 trò, đang khoá, có cách mở', async ({ page }) => {
   await gotoApp(page, '/games');
   const cards = page.getByRole('list', { name: 'Các trò chơi' }).getByRole('listitem');
-  await expect(cards).toHaveCount(5);
+  await expect(cards).toHaveCount(6);
   for (const name of ['Ghép cặp', 'Nghe và gõ', 'Săn trọng âm', 'Chuỗi cách']) {
     const card = cards.filter({ hasText: name });
     await expect(card.getByText('Đang khoá')).toBeVisible();
@@ -13,6 +13,9 @@ test('chưa học bài nào: vẫn thấy đủ 5 trò, đang khoá, có cách m
   const motion = cards.filter({ hasText: 'Động từ chuyển động' });
   await expect(motion.getByText('Đang khoá')).toBeVisible();
   await expect(motion.getByText(/Cách mở:.*Unit A2-13/)).toBeVisible();
+  const roleplay = cards.filter({ hasText: 'Hội thoại nhập vai' });
+  await expect(roleplay.getByText('Đang khoá')).toBeVisible();
+  await expect(roleplay.getByText(/Cách mở:.*Unit A2-07/)).toBeVisible();
   await expect(page.getByRole('link', { name: 'Chơi Ghép cặp' })).toHaveCount(0);
   await expectNoSeriousA11y(page, 'games-locked');
   await page.getByRole('link', { name: 'Học từ mới để mở Ghép cặp' }).click();
@@ -238,4 +241,56 @@ test('Động từ chuyển động có tiền tố: chỉ học A2-16, A2-17 th
     if (i === 0) await expectNoSeriousA11y(page, 'motion-prefix');
     await dlg.getByRole('button', { name: /Tiếp tục|Xem kết quả/ }).click();
   }
+});
+
+test.describe('Hội thoại nhập vai', () => {
+  test.beforeEach(async ({ page }) => {
+    await gotoApp(page, '/');
+    await markUnitsPassed(page, [{ id: 'a2-18', level: 'a2' }]);
+    await gotoApp(page, '/games');
+    await expect(page.getByText(/Đang dùng \d+ từ/)).toBeVisible();
+  });
+
+  test('mức dễ: có bản dịch, chọn sai thì chọn lại, đi hết hội thoại tới kết quả', async ({
+    page,
+  }) => {
+    await page.getByRole('link', { name: 'Chơi Hội thoại nhập vai' }).click();
+    await expect(page).toHaveURL(/g=roleplay&d=easy/);
+    const dlg = page.getByRole('dialog');
+    await expect(dlg.getByRole('heading', { name: /В кафе́|В кафе/ })).toBeVisible();
+    await expect(dlg.getByText('Chào buổi tối! Chị uống gì ạ?')).toBeVisible();
+    await expectNoSeriousA11y(page, 'roleplay');
+    const opts = dlg.getByRole('group', { name: 'Chọn câu trả lời' });
+    let retried = false;
+    for (let guard = 0; guard < 20; guard++) {
+      if (await dlg.getByRole('button', { name: 'Xem kết quả' }).isVisible()) break;
+      // Chọn lựa chọn cuối còn bấm được: có lúc đúng, có lúc sai — đi qua cả nhánh chọn lại.
+      await opts.getByRole('button', { disabled: false }).last().click();
+      await expect(dlg.getByRole('status').first()).toBeVisible();
+      const again = dlg.getByRole('button', { name: 'Chọn lại' });
+      if (await again.isVisible()) {
+        if (!retried) await expectNoSeriousA11y(page, 'roleplay-wrong');
+        retried = true;
+        await again.click();
+        await expect(opts.getByRole('button', { disabled: true }).first()).toBeVisible();
+      } else await dlg.getByRole('button', { name: 'Tiếp tục' }).click();
+    }
+    await dlg.getByRole('button', { name: 'Xem kết quả' }).click();
+    await expect(dlg.getByText(/Đúng \d+\/\d+/)).toBeVisible();
+    await expect(dlg.getByRole('button', { name: /vào ôn tập/ })).toHaveCount(0);
+    await dlg.getByRole('button', { name: 'Xong' }).click();
+    await expect(page.getByText(/Kỷ lục: \d+%/).first()).toBeVisible();
+  });
+
+  test('mức khó: ẩn chữ và bản dịch cho tới khi người học muốn xem', async ({ page }) => {
+    await page.getByRole('radio', { name: 'Khó' }).click();
+    await page.getByRole('link', { name: 'Chơi Hội thoại nhập vai' }).click();
+    const dlg = page.getByRole('dialog');
+    await expect(dlg.getByText('Chào buổi tối! Chị uống gì ạ?')).toHaveCount(0);
+    await dlg.getByRole('button', { name: 'Hiện chữ' }).click();
+    await expect(dlg.getByText('Что бу́дете пить?', { exact: false })).toBeVisible();
+    await dlg.getByRole('button', { name: 'Xem nghĩa' }).first().click();
+    await expect(dlg.getByText('Chào buổi tối! Chị uống gì ạ?')).toBeVisible();
+    await expectNoSeriousA11y(page, 'roleplay-hard');
+  });
 });

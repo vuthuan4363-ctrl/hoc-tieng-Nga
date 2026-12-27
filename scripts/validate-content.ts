@@ -119,6 +119,61 @@ for (const { file, data: u } of c.units)
     if (!byId.has(m.verb)) err(file, path, `verb "${m.verb}" không có trong từ điển`);
   });
 
+// Trò «Hội thoại nhập vai»: lượt nối đúng, đi được từ đầu tới mọi lượt và từ mọi lượt tới kết thúc.
+for (const { file, data: u } of c.units)
+  (u.roleplay ?? []).forEach((sc, i) => {
+    const path = `roleplay[${i}]`;
+    claim(sc.id, file, path);
+    if (!sc.id.startsWith(`${u.id}.`))
+      err(file, path, `id "${sc.id}" phải bắt đầu bằng "${u.id}."`);
+    if (sc.voice === sc.partner.voice)
+      err(file, path, 'giọng người học phải khác giọng nhân vật kia');
+    const turns = new Map(sc.turns.map((t) => [t.id, t]));
+    if (turns.size !== sc.turns.length) err(file, path, 'id lượt bị trùng');
+    if (!turns.has(sc.start)) err(file, path, `start "${sc.start}" không có trong turns`);
+    sc.turns.forEach((t, j) => {
+      const tp = `${path}.turns[${j}]`;
+      if (!t.choices.length) return;
+      if (t.choices.length < 2) err(file, tp, 'lượt có lựa chọn cần ít nhất 2 lựa chọn');
+      if (!t.choices.some((x) => x.verdict === 'best'))
+        err(file, tp, 'cần ít nhất một lựa chọn best');
+      const texts = t.choices.map((x) => normalizeAnswer(x.ru));
+      if (new Set(texts).size !== texts.length) err(file, tp, 'các lựa chọn bị trùng');
+      t.choices.forEach((x, k) => {
+        if (x.next && !turns.has(x.next))
+          err(file, `${tp}.choices[${k}]`, `next "${x.next}" không có trong turns`);
+        if (x.verdict !== 'wrong' && !x.next)
+          err(file, `${tp}.choices[${k}]`, 'lựa chọn best / ok phải có next');
+      });
+    });
+    const nexts = (id: string) =>
+      (turns.get(id)?.choices ?? []).flatMap((x) => (x.next ? [x.next] : []));
+    const reach = new Set<string>();
+    const stack = turns.has(sc.start) ? [sc.start] : [];
+    while (stack.length) {
+      const t = stack.pop()!;
+      if (reach.has(t)) continue;
+      reach.add(t);
+      stack.push(...nexts(t));
+    }
+    for (const t of sc.turns)
+      if (!reach.has(t.id)) err(file, path, `lượt "${t.id}" không đi tới được từ start`);
+    // Lượt nào tới được kết thúc (đi ngược từ các lượt không có lựa chọn).
+    const ends = new Set(sc.turns.filter((t) => !t.choices.length).map((t) => t.id));
+    if (!ends.size) err(file, path, 'cần ít nhất một lượt kết thúc (không có lựa chọn)');
+    let grew = true;
+    while (grew) {
+      grew = false;
+      for (const t of sc.turns)
+        if (!ends.has(t.id) && nexts(t.id).some((n) => ends.has(n))) {
+          ends.add(t.id);
+          grew = true;
+        }
+    }
+    for (const t of sc.turns)
+      if (!ends.has(t.id)) err(file, path, `từ lượt "${t.id}" không đi tới được kết thúc`);
+  });
+
 for (const { file, data: u } of c.units) {
   claim(u.id, file, 'id');
   for (const g of u.grammar) claim(g.id, file, `grammar.${g.id}`);

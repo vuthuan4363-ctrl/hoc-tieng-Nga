@@ -105,7 +105,8 @@
         "game-listen",
         "game-stress",
         "game-cases",
-        "game-motion"
+        "game-motion",
+        "game-roleplay"
       ]
     },
     "goals": {
@@ -548,6 +549,81 @@
           "verb",
           "difficulty",
           "options",
+          "reviewed",
+          "reviewer"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "roleplay": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/__schema0"
+          },
+          "titleRu": {
+            "$ref": "#/$defs/__schema1"
+          },
+          "titleVi": {
+            "$ref": "#/$defs/__schema2"
+          },
+          "setting": {
+            "$ref": "#/$defs/__schema2"
+          },
+          "partner": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/__schema1"
+              },
+              "role": {
+                "$ref": "#/$defs/__schema2"
+              },
+              "voice": {
+                "$ref": "#/$defs/__schema7"
+              }
+            },
+            "required": [
+              "name",
+              "role",
+              "voice"
+            ],
+            "additionalProperties": false
+          },
+          "voice": {
+            "$ref": "#/$defs/__schema7"
+          },
+          "start": {
+            "$ref": "#/$defs/__schema0"
+          },
+          "turns": {
+            "minItems": 3,
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/__schema48"
+            }
+          },
+          "reviewed": {
+            "$ref": "#/$defs/__schema8"
+          },
+          "reviewer": {
+            "$ref": "#/$defs/__schema9"
+          },
+          "reviewNote": {
+            "$ref": "#/$defs/__schema10"
+          }
+        },
+        "required": [
+          "id",
+          "titleRu",
+          "titleVi",
+          "setting",
+          "partner",
+          "voice",
+          "start",
+          "turns",
           "reviewed",
           "reviewer"
         ],
@@ -2467,6 +2543,66 @@
       "items": {
         "type": "string"
       }
+    },
+    "__schema48": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/__schema0"
+        },
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "vi": {
+          "$ref": "#/$defs/__schema2"
+        },
+        "choices": {
+          "default": [],
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/__schema49"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "ru",
+        "vi"
+      ],
+      "additionalProperties": false
+    },
+    "__schema49": {
+      "type": "object",
+      "properties": {
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "vi": {
+          "$ref": "#/$defs/__schema2"
+        },
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "best",
+            "ok",
+            "wrong"
+          ]
+        },
+        "explain": {
+          "$ref": "#/$defs/__schema2"
+        },
+        "next": {
+          "$ref": "#/$defs/__schema0"
+        }
+      },
+      "required": [
+        "ru",
+        "vi",
+        "verdict",
+        "explain"
+      ],
+      "additionalProperties": false
     }
   }
 }

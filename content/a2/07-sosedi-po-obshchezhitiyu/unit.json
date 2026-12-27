@@ -1938,6 +1938,145 @@
     "reviewed": false,
     "reviewer": null
   },
+  "roleplay": [
+    {
+      "id": "a2-07.rp-vecherinka",
+      "titleRu": "Вечери́нка у сосе́дей",
+      "titleVi": "Bữa tiệc của hàng xóm",
+      "setting": "Bạn là Lan, sống ở ký túc xá. Ngày mai bạn có bài thi, nhưng tối nay hàng xóm định mở tiệc.",
+      "partner": {
+        "name": "Све́та",
+        "role": "hàng xóm cùng tầng",
+        "voice": "xenia"
+      },
+      "voice": "kseniya",
+      "start": "t1",
+      "turns": [
+        {
+          "id": "t1",
+          "ru": "Приве́т, Лан! У нас сего́дня вечери́нка. Приходи́ к нам!",
+          "vi": "Chào Lan! Tối nay bọn mình có tiệc. Sang chơi nhé!",
+          "choices": [
+            {
+              "ru": "Спаси́бо, но за́втра у меня́ экза́мен. Мне ну́жно занима́ться.",
+              "vi": "Cảm ơn nhé, nhưng mai mình có bài thi. Mình phải học bài.",
+              "verdict": "best",
+              "explain": "Từ chối lịch sự: cảm ơn trước, rồi nói lý do. Người Nga thường làm đúng như vậy khi không nhận lời mời.",
+              "next": "t2"
+            },
+            {
+              "ru": "Нет.",
+              "vi": "Không.",
+              "verdict": "ok",
+              "explain": "Đúng ngữ pháp nhưng cộc lốc. Khi từ chối lời mời, nên cảm ơn và nói lý do: «Спаси́бо, но…».",
+              "next": "t2"
+            },
+            {
+              "ru": "Спаси́бо, я приду́ вчера́.",
+              "vi": "Cảm ơn, hôm qua mình sẽ sang.",
+              "verdict": "wrong",
+              "explain": "«Приду́» là thì tương lai, còn «вчера́» là hôm qua — hai từ không đi cùng nhau. Muốn nhận lời thì nói «Спаси́бо, я приду́!»."
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "ru": "Жаль! А мы не бу́дем тебе́ меша́ть? Мы бу́дем слу́шать му́зыку.",
+          "vi": "Tiếc thế! Bọn mình có làm phiền cậu không? Bọn mình sẽ nghe nhạc.",
+          "choices": [
+            {
+              "ru": "Пожа́луйста, не о́чень гро́мко. По́сле оди́ннадцати у нас тишина́.",
+              "vi": "Đừng to quá nhé. Sau mười một giờ ở đây phải giữ yên lặng.",
+              "verdict": "best",
+              "explain": "Bạn nhắc nhẹ và dựa vào nội quy ký túc xá — vừa lịch sự vừa rõ ràng.",
+              "next": "t3"
+            },
+            {
+              "ru": "Нет, не бу́дете.",
+              "vi": "Không, không phiền đâu.",
+              "verdict": "ok",
+              "explain": "Đúng ngữ pháp, nhưng bạn bỏ lỡ dịp nhắc giờ yên lặng — tối nay có thể sẽ ồn đến khuya.",
+              "next": "n1"
+            },
+            {
+              "ru": "Нет, вы не бу́дешь меша́ть.",
+              "vi": "Không, các cậu sẽ không làm phiền.",
+              "verdict": "wrong",
+              "explain": "Chủ ngữ «вы» đi với «бу́дете», không phải «бу́дешь» (đuôi của «ты»)."
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "ru": "Коне́чно, мы по́мним пра́вила. А мо́жно взять твой ча́йник? Наш не рабо́тает.",
+          "vi": "Tất nhiên rồi, bọn mình nhớ nội quy mà. À, cho mình mượn ấm đun nước của cậu được không? Ấm của bọn mình hỏng rồi.",
+          "choices": [
+            {
+              "ru": "Да, коне́чно. Он стои́т на ку́хне.",
+              "vi": "Được chứ. Nó ở trong bếp ấy.",
+              "verdict": "best",
+              "explain": "Đồng ý và chỉ chỗ: «на ку́хне» — на + cách 6 trả lời câu hỏi «где?» (ở đâu).",
+              "next": "t4"
+            },
+            {
+              "ru": "Мо́жно. Но пото́м ну́жно его́ помы́ть.",
+              "vi": "Được. Nhưng sau đó phải rửa đấy.",
+              "verdict": "ok",
+              "explain": "Đúng, nhưng nghe hơi khô. Thêm «пожа́луйста» thì lời nhắc thân thiện hơn.",
+              "next": "t4"
+            },
+            {
+              "ru": "Да, мой ча́йник стои́т на ку́хню.",
+              "vi": "Được, ấm của mình đứng vào bếp.",
+              "verdict": "wrong",
+              "explain": "Hỏi «где?» (ở đâu) thì dùng на + cách 6: «на ку́хне». «На ку́хню» (cách 4) trả lời «куда́?» (đi đâu)."
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "ru": "Спаси́бо, Лан! Ты хоро́шая сосе́дка. Уда́чи на экза́мене!",
+          "vi": "Cảm ơn Lan! Cậu đúng là hàng xóm tốt. Chúc thi tốt nhé!",
+          "choices": []
+        },
+        {
+          "id": "n1",
+          "ru": "Ой, Лан! Что случи́лось? Уже́ по́здно…",
+          "vi": "(Nửa đêm, bạn gõ cửa phòng Sveta.) Ôi, Lan! Có chuyện gì thế? Muộn rồi mà…",
+          "choices": [
+            {
+              "ru": "Извини́те, уже́ двена́дцать часо́в. Вы о́чень гро́мко слу́шаете му́зыку, а мне ну́жно спать.",
+              "vi": "Xin lỗi, đã mười hai giờ rồi. Các cậu nghe nhạc to quá, mà mình cần ngủ.",
+              "verdict": "best",
+              "explain": "Mở đầu bằng «Извини́те», nói rõ giờ và vấn đề — lời phàn nàn lịch sự mà người nghe khó phật ý.",
+              "next": "n2"
+            },
+            {
+              "ru": "Почему́ так гро́мко?!",
+              "vi": "Sao ồn thế?!",
+              "verdict": "ok",
+              "explain": "Người nghe hiểu, nhưng giống trách móc. Nên xin lỗi trước rồi nói rõ bạn cần gì.",
+              "next": "n2"
+            },
+            {
+              "ru": "Извини́те, вы шуми́те о́чень ти́хо.",
+              "vi": "Xin lỗi, các cậu làm ồn rất khẽ.",
+              "verdict": "wrong",
+              "explain": "«Ти́хо» nghĩa là khẽ, yên lặng — ngược với ý bạn. Cần nói «гро́мко» (to, ồn)."
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "ru": "Ой, извини́! Мы бо́льше не бу́дем шуме́ть. Споко́йной но́чи!",
+          "vi": "Ôi, xin lỗi nhé! Bọn mình sẽ không làm ồn nữa. Chúc ngủ ngon!",
+          "choices": []
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
   "reviewed": false,
   "reviewer": null
 }

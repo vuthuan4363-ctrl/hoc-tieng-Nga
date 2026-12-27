@@ -34,4 +34,8 @@ export const NON_TEXT_KEYS = new Set([
   'route',
   'mode',
   'verb',
+  // Trò «Hội thoại nhập vai»: mức đánh giá và id lượt.
+  'verdict',
+  'start',
+  'next',
 ]);

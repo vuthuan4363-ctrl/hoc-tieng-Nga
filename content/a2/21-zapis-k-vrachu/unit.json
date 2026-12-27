@@ -1875,6 +1875,166 @@
     "reviewed": false,
     "reviewer": null
   },
+  "roleplay": [
+    {
+      "id": "a2-21.rp-poliklinika",
+      "titleRu": "Звоно́к в поликли́нику",
+      "titleVi": "Gọi điện đến phòng khám",
+      "setting": "Bạn là Lan, bị cảm đã mấy ngày. Bạn gọi điện đến quầy đăng ký của phòng khám để hẹn gặp bác sĩ.",
+      "partner": {
+        "name": "Регистрату́ра",
+        "role": "nhân viên quầy đăng ký",
+        "voice": "baya"
+      },
+      "voice": "kseniya",
+      "start": "t1",
+      "turns": [
+        {
+          "id": "t1",
+          "ru": "Поликли́ника, регистрату́ра. Слу́шаю вас.",
+          "vi": "Phòng khám, quầy đăng ký xin nghe.",
+          "choices": [
+            {
+              "ru": "Здра́вствуйте! Я хочу́ записа́ться к терапе́вту.",
+              "vi": "Chào chị! Tôi muốn đặt lịch khám bác sĩ đa khoa.",
+              "verdict": "best",
+              "explain": "«Записа́ться к + cách 3»: к терапе́вту — đặt lịch gặp ai.",
+              "next": "t2"
+            },
+            {
+              "ru": "Алло́, мне ну́жен врач.",
+              "vi": "A lô, tôi cần bác sĩ.",
+              "verdict": "ok",
+              "explain": "Người nghe hiểu, nhưng chưa rõ bạn muốn đặt lịch. Nói «Я хочу́ записа́ться к терапе́вту» thì rõ hơn.",
+              "next": "t2"
+            },
+            {
+              "ru": "Здра́вствуйте! Я хочу́ записа́ться у терапе́вта.",
+              "vi": "Chào chị! Tôi muốn đặt lịch ở chỗ bác sĩ.",
+              "verdict": "wrong",
+              "explain": "«Записа́ться» đi với «к + cách 3»: «к терапе́вту», không dùng «у + cách 2»."
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "ru": "Что у вас случи́лось?",
+          "vi": "Chị bị làm sao ạ?",
+          "choices": [
+            {
+              "ru": "Я просты́ла. У меня́ боли́т го́рло уже́ три дня.",
+              "vi": "Tôi bị cảm lạnh. Tôi đau họng ba ngày rồi.",
+              "verdict": "best",
+              "explain": "Nói rõ bệnh và từ bao giờ — quầy đăng ký sẽ xếp bạn đúng bác sĩ.",
+              "next": "t3"
+            },
+            {
+              "ru": "Мне пло́хо.",
+              "vi": "Tôi thấy mệt.",
+              "verdict": "ok",
+              "explain": "Hiểu được, nhưng quá chung chung. Nên nói triệu chứng: «У меня́ боли́т го́рло».",
+              "next": "t3"
+            },
+            {
+              "ru": "Я просты́ла три дня че́рез.",
+              "vi": "Tôi bị cảm sau ba ngày nữa.",
+              "verdict": "wrong",
+              "explain": "«Че́рез» chỉ tương lai và đứng trước số: «че́рез три дня». Nói về quá khứ thì dùng «три дня наза́д»."
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "ru": "Терапе́вт принима́ет за́втра с девяти́ до двух. Когда́ вам удо́бно?",
+          "vi": "Ngày mai bác sĩ khám từ chín giờ đến hai giờ. Chị tiện lúc nào?",
+          "choices": [
+            {
+              "ru": "Мне удо́бно в де́сять часо́в.",
+              "vi": "Tôi tiện lúc mười giờ.",
+              "verdict": "best",
+              "explain": "Chọn một giờ cụ thể. Sau số 5–20 dùng cách 2 số nhiều: «де́сять часо́в».",
+              "next": "t4"
+            },
+            {
+              "ru": "А сего́дня мо́жно?",
+              "vi": "Hôm nay có được không?",
+              "verdict": "ok",
+              "explain": "Hỏi được, nhưng bạn chưa chọn giờ. Xem tiếp chị ấy trả lời thế nào.",
+              "next": "s1"
+            },
+            {
+              "ru": "Мне удо́бно в де́сять часа́.",
+              "vi": "Tôi tiện lúc mười giờ (sai cách).",
+              "verdict": "wrong",
+              "explain": "«Часа́» chỉ dùng sau 2, 3, 4 (два часа́). Sau 5–20: «де́сять часо́в»."
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "ru": "Сего́дня мо́жно то́лько сро́чно. У вас высо́кая температу́ра?",
+          "vi": "Hôm nay chỉ nhận ca khẩn cấp thôi. Chị có sốt cao không?",
+          "choices": [
+            {
+              "ru": "Нет, температу́ра не высо́кая. Тогда́ за́втра в де́сять.",
+              "vi": "Không, tôi không sốt cao. Vậy mai lúc mười giờ ạ.",
+              "verdict": "best",
+              "explain": "Trả lời câu hỏi rồi chọn giờ cụ thể với «тогда́» (vậy thì).",
+              "next": "t4"
+            },
+            {
+              "ru": "Нет. Тогда́ за́втра.",
+              "vi": "Không. Vậy thì mai.",
+              "verdict": "ok",
+              "explain": "Được, nhưng nên nói luôn giờ cụ thể để khỏi phải hỏi lại.",
+              "next": "t4"
+            },
+            {
+              "ru": "Да, у меня́ температу́ра три́дцать шесть и шесть.",
+              "vi": "Có, tôi sốt ba mươi sáu phẩy sáu độ.",
+              "verdict": "wrong",
+              "explain": "36,6 °C là nhiệt độ bình thường, không phải sốt cao — câu trả lời mâu thuẫn."
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "ru": "Хорошо́, за́втра в де́сять. Ва́ша фами́лия?",
+          "vi": "Được, mai lúc mười giờ. Họ của chị là gì?",
+          "choices": [
+            {
+              "ru": "Сейча́с скажу́. А мне ну́жно взять по́лис?",
+              "vi": "Tôi nói ngay đây. Tôi có cần mang thẻ bảo hiểm không ạ?",
+              "verdict": "best",
+              "explain": "Hỏi thêm về giấy tờ cần mang — rất hữu ích khi khám bệnh ở Nga.",
+              "next": "t5"
+            },
+            {
+              "ru": "Заче́м?",
+              "vi": "Để làm gì?",
+              "verdict": "ok",
+              "explain": "Nghe khá cộc. Quầy đăng ký luôn cần họ tên; nếu thắc mắc, nên hỏi nhẹ nhàng hơn.",
+              "next": "t5"
+            },
+            {
+              "ru": "Моя́ фами́лия за́втра в де́сять.",
+              "vi": "Họ của tôi là ngày mai lúc mười giờ.",
+              "verdict": "wrong",
+              "explain": "Chị ấy hỏi họ của bạn, không hỏi giờ khám."
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "ru": "Да, обяза́тельно возьми́те по́лис и па́спорт. До за́втра!",
+          "vi": "Có, nhớ mang thẻ bảo hiểm và hộ chiếu nhé. Hẹn mai gặp!",
+          "choices": []
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
   "reviewed": false,
   "reviewer": null
 }

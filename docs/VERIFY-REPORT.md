@@ -10,29 +10,23 @@ Xét mọi dạng viết từ hai âm tiết trở lên, không có ё (từ m�
 
 | Kết quả                                                                       |  Số dạng |  Tỉ lệ |
 | ----------------------------------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                                             |     6922 | 96.7 % |
+| Khớp cả hai nguồn                                                             |     6939 | 96.8 % |
 | Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       17 |  0.2 % |
 | Khớp nguồn duy nhất có từ này                                                 |      187 |  2.6 % |
 | Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        2 |  0.0 % |
-| Lệch, chờ sửa theo nguồn                                                      |        5 |  0.1 % |
+| Lệch, chờ sửa theo nguồn                                                      |        0 |  0.0 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa)                             |        0 |  0.0 % |
 | Không có trong nguồn nào                                                      |       13 |  0.2 % |
 | Trích trong «…», lệch nguồn: xem tay (thường là cách đọc sai nêu để cảnh báo) |        1 |  0.0 % |
 | Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        8 |  0.1 % |
 | Không dấu có chủ đích (sau не́, hư từ)                                         |        4 |  0.1 % |
-| **Tổng**                                                                      | **7159** |        |
+| **Tổng**                                                                      | **7171** |        |
 
-**Tỉ lệ khớp nguồn** trên 7146 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.7 %**; riêng khớp cả hai nguồn: **97.1 %**.
+**Tỉ lệ khớp nguồn** trên 7158 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.8 %**; riêng khớp cả hai nguồn: **97.2 %**.
 
-### Lệch, chờ sửa theo nguồn (chạy với --apply) (5)
+### Lệch, chờ sửa theo nguồn (chạy với --apply) (0)
 
-| Trước     | Sau       | OpenRussian | Wiktionary | Ở đâu (ví dụ)                                                            |
-| --------- | --------- | ----------- | ---------- | ------------------------------------------------------------------------ |
-| Да́рить    | дари́ть    | дари́ть      | дари́ть     | content/library/a2/lib-novyj-god-v-obshchezhitii.json#paragraphs[3].note |
-| зо́нта     | зонта́     | зонта́       | зонта́      | content/library/a2/lib-prognoz-pogody.json#questions[1].options[1].text  |
-| люби́т     | лю́бит     | лю́бит       | лю́бит      | content/library/a2/lib-na-katke.json#questions[0].options[1].text        |
-| проглоти́т | прогло́тит | прогло́тит   | прогло́тит  | content/library/a2/lib-kostochka.json#paragraphs[3].ru                   |
-| тотча́с    | то́тчас    | то́тчас      | то́тчас     | content/lexicon/a2.json#entries[156].ru                                  |
+Không có.
 
 ### Đã sửa theo nguồn (41)
 
@@ -221,11 +215,11 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | Nhóm     |     File |      Đạt |      Tỉ lệ |
 | -------- | -------: | -------: | ---------: |
 | a0       |      346 |      331 |     95.7 % |
-| a1       |     2713 |     2654 |     97.8 % |
-| a2       |     3477 |     3388 |     97.4 % |
+| a1       |     2712 |     2653 |     97.8 % |
+| a2       |     3553 |     3464 |     97.5 % |
 | b1       |       22 |       21 |     95.5 % |
 | common   |       41 |       40 |     97.6 % |
-| **Tổng** | **6599** | **6434** | **97.5 %** |
+| **Tổng** | **6674** | **6509** | **97.5 %** |
 
 ### File Whisper vẫn nghe lệch (165)
 

@@ -1875,6 +1875,146 @@
     "reviewed": false,
     "reviewer": null
   },
+  "roleplay": [
+    {
+      "id": "a2-18.rp-kafe",
+      "titleRu": "В кафе́",
+      "titleVi": "Ở quán cà phê",
+      "setting": "Bạn là Lan, ngồi ở một quán cà phê nhỏ. Bạn chưa biết nên gọi gì.",
+      "partner": {
+        "name": "Официа́нтка",
+        "role": "nhân viên phục vụ",
+        "voice": "xenia"
+      },
+      "voice": "kseniya",
+      "start": "t1",
+      "turns": [
+        {
+          "id": "t1",
+          "ru": "До́брый ве́чер! Что бу́дете пить?",
+          "vi": "Chào buổi tối! Chị uống gì ạ?",
+          "choices": [
+            {
+              "ru": "До́брый ве́чер! А что у вас вкусне́е: ко́фе и́ли чай?",
+              "vi": "Chào buổi tối! Ở đây cà phê hay trà ngon hơn?",
+              "verdict": "best",
+              "explain": "So sánh hơn «вкусне́е» để xin lời khuyên — cách hỏi rất tự nhiên ở quán.",
+              "next": "t2"
+            },
+            {
+              "ru": "Ко́фе.",
+              "vi": "Cà phê.",
+              "verdict": "ok",
+              "explain": "Gọi được món, nhưng nên chào lại và thêm «пожа́луйста»: «Ко́фе, пожа́луйста».",
+              "next": "t3"
+            },
+            {
+              "ru": "А что у вас са́мый вку́сный?",
+              "vi": "Ở đây món gì ngon nhất?",
+              "verdict": "wrong",
+              "explain": "«Что» là giống trung, nên tính từ cũng ở giống trung: «са́мое вку́сное»."
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "ru": "Наш ко́фе о́чень популя́рный, но чай деше́вле и, по-мо́ему, вкусне́е.",
+          "vi": "Cà phê của quán rất được ưa chuộng, nhưng trà rẻ hơn và theo tôi thì ngon hơn.",
+          "choices": [
+            {
+              "ru": "Тогда́ чай, пожа́луйста.",
+              "vi": "Vậy cho tôi trà nhé.",
+              "verdict": "best",
+              "explain": "«Тогда́» nối với lời khuyên vừa nghe; gọi món kèm «пожа́луйста».",
+              "next": "t3"
+            },
+            {
+              "ru": "Я хочу́ ко́фе, он лу́чше.",
+              "vi": "Tôi muốn cà phê, nó tốt hơn.",
+              "verdict": "ok",
+              "explain": "Đúng ngữ pháp, nhưng «он лу́чше» nghe như cãi lại người phục vụ. Tự nhiên hơn: «Я бо́льше люблю́ ко́фе».",
+              "next": "t3"
+            },
+            {
+              "ru": "Тогда́ чай, он бо́лее деше́вле.",
+              "vi": "Vậy cho trà, nó rẻ hơn hơn.",
+              "verdict": "wrong",
+              "explain": "Không dùng «бо́лее» cùng dạng so sánh -е / -ее: chỉ nói «деше́вле» hoặc «бо́лее дешёвый»."
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "ru": "Что́-нибудь ещё? Сего́дня у нас ски́дка на шокола́дный торт.",
+          "vi": "Chị dùng thêm gì không? Hôm nay bánh sô-cô-la đang giảm giá.",
+          "choices": [
+            {
+              "ru": "Да, кусо́к то́рта, пожа́луйста.",
+              "vi": "Vâng, cho tôi một miếng bánh.",
+              "verdict": "best",
+              "explain": "«Кусо́к то́рта» — một miếng bánh (кусо́к + cách 2).",
+              "next": "t4"
+            },
+            {
+              "ru": "Нет, спаси́бо. Счёт, пожа́луйста.",
+              "vi": "Thôi, cảm ơn. Cho tôi xin hoá đơn.",
+              "verdict": "best",
+              "explain": "Từ chối lịch sự và xin hoá đơn luôn: «Счёт, пожа́луйста».",
+              "next": "t5"
+            },
+            {
+              "ru": "Да, торт.",
+              "vi": "Vâng, cái bánh.",
+              "verdict": "ok",
+              "explain": "Người phục vụ có thể hiểu là bạn gọi cả chiếc bánh! Gọi một miếng thì nói «кусо́к то́рта».",
+              "next": "t4"
+            },
+            {
+              "ru": "Да, оди́н то́рта.",
+              "vi": "Vâng, một cái bánh (sai cách).",
+              "verdict": "wrong",
+              "explain": "Sau «оди́н» danh từ ở cách 1: «оди́н торт», hoặc «оди́н кусо́к то́рта»."
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "ru": "Вот ваш чай и торт. Прия́тного аппети́та!",
+          "vi": "Trà và bánh của chị đây. Chúc ngon miệng!",
+          "choices": [
+            {
+              "ru": "Спаси́бо! А мо́жно сра́зу счёт?",
+              "vi": "Cảm ơn! Cho tôi xin hoá đơn luôn được không?",
+              "verdict": "best",
+              "explain": "Cảm ơn rồi hỏi xin hoá đơn bằng «мо́жно…?» — lịch sự.",
+              "next": "t5"
+            },
+            {
+              "ru": "Хорошо́.",
+              "vi": "Được.",
+              "verdict": "ok",
+              "explain": "Đáp lời chúc ngon miệng bằng «Хорошо́» nghe lạ. Thường nói «Спаси́бо!».",
+              "next": "t5"
+            },
+            {
+              "ru": "Прия́тного аппети́та!",
+              "vi": "Chúc ngon miệng!",
+              "verdict": "wrong",
+              "explain": "Câu này người phục vụ nói với khách. Khách đáp lại bằng «Спаси́бо!»."
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "ru": "Вот счёт. С вас четы́реста рубле́й. Приходи́те ещё!",
+          "vi": "Hoá đơn đây ạ. Của chị bốn trăm rúp. Lần sau lại ghé nhé!",
+          "choices": []
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
   "reviewed": false,
   "reviewer": null
 }

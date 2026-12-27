@@ -69,6 +69,7 @@ export const ART_NAMES = [
   'game-stress',
   'game-cases',
   'game-motion',
+  'game-roleplay',
 ] as const;
 
 export const LEVELS = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const;

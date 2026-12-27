@@ -1820,6 +1820,45 @@ const ART: Record<ArtName, (id: string) => JSX.Element> = {
       <path d="M0 262 H400 V320 H0z" fill="#1F36B8" />
     </>
   ),
+  /** Trò chơi «Hội thoại nhập vai»: hai người đối diện, hai bong bóng lời thoại, một bong bóng có ba lựa chọn. */
+  'game-roleplay': (id) => (
+    <>
+      <Sky id={id} top="#2D4BE0" bottom="#8193FF" />
+      <g fill="#E9EDFF">
+        <circle cx="96" cy="166" r="24" />
+        <path d="M58 256 q4 -56 38 -56 q34 0 38 56z" />
+        <circle cx="304" cy="166" r="24" />
+        <path d="M266 256 q4 -56 38 -56 q34 0 38 56z" />
+      </g>
+      <path d="M78 156 q18 -26 40 -4 q-20 -8 -40 4z" fill="#1F36B8" opacity=".55" />
+      <path d="M284 154 q20 -24 40 0 v-10 q-20 -18 -40 10z" fill="#1F36B8" opacity=".55" />
+      <g>
+        <rect x="60" y="84" width="116" height="48" rx="16" fill={`url(#${id}-gold)`} />
+        <path d="M92 130 l-6 18 l20 -18z" fill={`url(#${id}-gold)`} />
+        <g fill="#1F36B8" opacity=".7">
+          <rect x="76" y="100" width="64" height="7" rx="3.5" />
+          <rect x="76" y="113" width="44" height="7" rx="3.5" />
+        </g>
+      </g>
+      <g>
+        <rect x="216" y="62" width="128" height="76" rx="16" fill="#E9EDFF" />
+        <path d="M306 136 l10 18 l6 -18z" fill="#E9EDFF" />
+        <g fill="#2D4BE0">
+          <rect x="230" y="74" width="100" height="14" rx="7" />
+          <rect x="230" y="93" width="100" height="14" rx="7" opacity=".55" />
+          <rect x="230" y="112" width="100" height="14" rx="7" opacity=".55" />
+        </g>
+        <path
+          d="M236 81 l4 4 l8 -8"
+          stroke="#E9EDFF"
+          stroke-width="3"
+          fill="none"
+          stroke-linecap="round"
+        />
+      </g>
+      <path d="M0 262 H400 V320 H0z" fill="#1F36B8" />
+    </>
+  ),
 };
 
 export default ART;
@@ -1890,4 +1929,5 @@ export const FOCUS: Record<ArtName, readonly [number, number]> = {
   'game-stress': [75, 245],
   'game-cases': [95, 245],
   'game-motion': [85, 245],
+  'game-roleplay': [62, 234],
 };
