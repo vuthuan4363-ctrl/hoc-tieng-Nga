@@ -7,6 +7,20 @@
 Chủ dự án yêu cầu (2026-12-27) soạn liên tục hết B1, mỗi khối một nhánh tách từ nhánh trước; gửi link compare của nhánh
 mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 71).
 
+### PR 3b-4 «B1 · Mệnh lệnh, phủ định, giả định, что́бы» (nhánh `b1-menh-lenh`, tách từ `b1-chuyen-dong-2`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 72): B1-14 «Сове́ты врача́» (thể của mệnh lệnh; не + НСВ), B1-15 «Не забу́дь!»
+      (не + СВ cảnh báo; не на́до + НСВ), B1-16 «Е́сли бы я была́…» (е́сли бы, бы trong lời ước, khuyên, nhờ), B1-17 «Я хочу́,
+      что́бы…» (что́бы + quá khứ / nguyên thể; mục đích; что́бы / что / что бы). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra
+      cuối 10 câu; chỉ giọng nữ; `reviewed: false`.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 6 trọng âm sai và 2 dạng không chuẩn trong bản nháp,
+      đã sửa trước khi sinh audio; verify:cross 5 bước 0 cảnh báo chưa xử lý (sửa 1 câu lệch bản dịch ở B1-14, ghi lý do
+      cho 16 câu dịch ngược do mô hình dịch hụt lời thoại ngắn); Whisper 8667/8879 file đạt; 11 trong 505 file mới chưa đạt, phần lớn là từ đơn (кото́м, поруче́ние, посте́ль, попа́сть, вся́кий, откро́й, неви́димой, лотере́я), «Вы́нь ключ из су́мки» bị nghe liền thành «Выключи сумки» (cách đọc nối tự nhiên); cần nghe lại ở `#/admin/audio`.
+- [x] tsc, lint, prettier, vitest (607), build đều qua; e2e 385 qua, 1 bỏ qua (375 và 1280 px).
+- [x] Khối duyệt mẫu `b1-menh-lenh` gồm B1-14…B1-17. Ảnh `docs/screenshots/b1-menh-lenh/`.
+- [ ] Văn hoá B1-14…17: 9 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- Tiếp theo: khối 3b-5, B1-18…B1-21 (công việc), nhánh `b1-cong-viec`.
+
 ### PR 3b-3b «B1 · Chuyển động có tiền tố, phần 2» (nhánh `b1-chuyen-dong-2`, tách từ `b1-chuyen-dong-1`)
 
 - [x] 2 Unit B1 đủ 11 phần (DECISIONS mục 71): B1-12 «Встре́ча выпускнико́в» (с-…-ся, раз-…-ся; съе́здить / сходи́ть /
@@ -22,7 +36,7 @@ mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 7
 - [ ] Văn hoá B1-12, 13: 5 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
 - [ ] Whisper không đạt 6 file một từ: ра́зных (nghe thành «в ра́зных»), отста́ть, отстаю́т, отстава́ть, спеши́ть, чат; cần
       người nghe ở `#/admin/audio`.
-- Tiếp theo: khối 3b-4, B1-14…B1-17 (nhánh `b1-menh-lenh`).
+- Tiếp theo: khối 3b-4 (đã làm, xem trên).
 
 ### PR 3b-3a «B1 · Chuyển động có tiền tố, phần 1» (nhánh `b1-chuyen-dong-1`, tách từ `b1-con-nguoi`)
 

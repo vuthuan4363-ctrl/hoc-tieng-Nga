@@ -1,0 +1,1932 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-16",
+  "level": "b1",
+  "order": 16,
+  "titleRu": "Е́сли бы я была́…",
+  "titleVi": "Giá mà… · câu giả định với бы",
+  "minutes": 60,
+  "art": "space",
+  "topics": ["ước mơ", "giả định", "lời khuyên"],
+  "goals": [
+    "Nói về ước mơ và điều không có thật bằng е́сли бы.",
+    "Phân biệt điều kiện có thật (е́сли + tương lai) và không có thật (е́сли бы + quá khứ).",
+    "Đề nghị, nhờ và khuyên lịch sự với бы.",
+    "Đọc бы không nhấn; lên giọng ở vế е́сли бы."
+  ],
+  "vocab": [
+    {
+      "id": "esli-by",
+      "ru": "е́сли бы",
+      "ipa": "ˈjesʲlʲɪ bɨ",
+      "vi": ["nếu như (điều không có thật)"],
+      "pos": "phrase",
+      "note": "Sau е́сли бы, động từ luôn ở dạng quá khứ, dù nói về hiện tại hay tương lai.",
+      "examples": [
+        {
+          "ru": "Е́сли бы у меня́ бы́ло вре́мя, я бы пошла́ с ва́ми.",
+          "vi": "Nếu mình có thời gian thì mình đã đi cùng các bạn rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "na-tvoyom-meste",
+      "ru": "на твоём ме́сте",
+      "ipa": "nə‿tvɐˈjom ˈmʲesʲtʲe",
+      "vi": ["nếu mình là cậu, ở vào địa vị của cậu"],
+      "pos": "phrase",
+      "note": "Lịch sự: на ва́шем ме́сте. Luôn đi với бы ở mệnh đề sau.",
+      "examples": [
+        {
+          "ru": "На твоём ме́сте я бы согласи́лась.",
+          "vi": "Nếu mình là cậu thì mình đã đồng ý."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "volshebnik",
+      "ru": "волше́бник",
+      "ipa": "vɐlˈʂɛbnʲɪk",
+      "vi": ["phù thuỷ (tốt), ông tiên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "волше́бника",
+        "nomPl": "волше́бники"
+      },
+      "note": "быть кем (cách 5): быть волше́бником.",
+      "examples": [
+        {
+          "ru": "Е́сли бы я был волше́бником, я бы останови́л вре́мя.",
+          "vi": "Nếu tôi là ông tiên, tôi sẽ dừng thời gian lại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "volshebnyj",
+      "ru": "волше́бный",
+      "ipa": "vɐlˈʂɛbnɨj",
+      "vi": ["thần kỳ, có phép màu"],
+      "pos": "adj",
+      "forms": {
+        "fem": "волше́бная",
+        "neut": "волше́бное",
+        "plural": "волше́бные"
+      },
+      "examples": [
+        {
+          "ru": "В ска́зке есть волше́бная ры́бка.",
+          "vi": "Trong truyện cổ tích có một con cá thần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rybka",
+      "ru": "ры́бка",
+      "ipa": "ˈrɨpkə",
+      "vi": ["con cá nhỏ"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "ры́бки",
+        "nomPl": "ры́бки"
+      },
+      "note": "Золота́я ры́бка: cá vàng trong truyện của Пу́шкин. Dạng nhỏ của ры́ба.",
+      "examples": [
+        {
+          "ru": "Э́то ска́зка о волше́бной ры́бке.",
+          "vi": "Đây là truyện cổ tích về con cá thần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ispolnitsya",
+      "ru": "испо́лниться",
+      "ipa": "ɪsˈpolnʲɪt͡sə",
+      "vi": ["(ước mơ) thành sự thật (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "испо́лнюсь",
+        "pres2sg": "испо́лнишься",
+        "pres3pl": "испо́лнятся",
+        "pastM": "испо́лнился",
+        "pastF": "испо́лнилась",
+        "pastPl": "испо́лнились"
+      },
+      "note": "испо́лнится, испо́лнятся. Lời chúc quen thuộc trong ngày sinh nhật.",
+      "examples": [
+        {
+          "ru": "Пусть все твои́ жела́ния испо́лнятся!",
+          "vi": "Chúc mọi điều ước của cậu thành sự thật!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozhelanie",
+      "ru": "пожела́ние",
+      "ipa": "pəʐɨˈɫanʲɪje",
+      "vi": ["lời chúc"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "пожела́ния",
+        "nomPl": "пожела́ния"
+      },
+      "note": "жела́ние: điều ước, mong muốn (A2); пожела́ние: lời chúc người khác.",
+      "examples": [
+        {
+          "ru": "Спаси́бо за тёплые пожела́ния!",
+          "vi": "Cảm ơn vì những lời chúc ấm áp!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyigrat",
+      "ru": "вы́играть",
+      "ipa": "ˈvɨɪɡrətʲ",
+      "vi": ["thắng, trúng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "вы́играю",
+        "pres2sg": "вы́играешь",
+        "pres3pl": "вы́играют",
+        "pastM": "вы́играл",
+        "pastF": "вы́играла",
+        "pastPl": "вы́играли"
+      },
+      "note": "вы́играю, вы́играешь. Trọng âm luôn ở вы́-.",
+      "examples": [
+        {
+          "ru": "Е́сли бы я вы́играла миллио́н, я бы купи́ла дом роди́телям.",
+          "vi": "Nếu trúng một triệu, mình sẽ mua nhà cho bố mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lotereya",
+      "ru": "лотере́я",
+      "ipa": "ɫətʲɪˈrʲejə",
+      "vi": ["xổ số"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "лотере́и",
+        "nomPl": "лотере́и"
+      },
+      "note": "вы́играть в лотере́ю: trúng xổ số.",
+      "examples": [
+        {
+          "ru": "Он никогда́ не игра́ет в лотере́ю.",
+          "vi": "Anh ấy không bao giờ chơi xổ số."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhalet",
+      "ru": "жале́ть",
+      "ipa": "ʐɐˈlʲetʲ",
+      "vi": ["tiếc, hối tiếc; thương (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "pozhalet",
+      "forms": {
+        "pres1sg": "жале́ю",
+        "pres2sg": "жале́ешь",
+        "pres3pl": "жале́ют",
+        "pastM": "жале́л",
+        "pastF": "жале́ла",
+        "pastPl": "жале́ли"
+      },
+      "note": "жале́ю, жале́ешь. жале́ть о (cách 6) / что…",
+      "examples": [
+        {
+          "ru": "Я не жале́ю, что прие́хала в Росси́ю.",
+          "vi": "Mình không hối tiếc vì đã sang Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozhalet",
+      "ru": "пожале́ть",
+      "ipa": "pəʐɐˈlʲetʲ",
+      "vi": ["tiếc (về sau), hối hận (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "zhalet",
+      "forms": {
+        "pres1sg": "пожале́ю",
+        "pres2sg": "пожале́ешь",
+        "pres3pl": "пожале́ют",
+        "pastM": "пожале́л",
+        "pastF": "пожале́ла",
+        "pastPl": "пожале́ли"
+      },
+      "note": "пожале́ю, пожале́ешь.",
+      "examples": [
+        {
+          "ru": "Е́сли не пое́дешь, пото́м пожале́ешь.",
+          "vi": "Nếu không đi, sau này cậu sẽ tiếc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "predstavlyat",
+      "ru": "представля́ть",
+      "ipa": "prʲɪtstɐˈvlʲatʲ",
+      "vi": ["hình dung, tưởng tượng (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "predstavit",
+      "forms": {
+        "pres1sg": "представля́ю",
+        "pres2sg": "представля́ешь",
+        "pres3pl": "представля́ют",
+        "pastM": "представля́л",
+        "pastF": "представля́ла",
+        "pastPl": "представля́ли"
+      },
+      "note": "представля́ю, представля́ешь. Thường đi với себе́: представля́ть себе́.",
+      "examples": [
+        {
+          "ru": "Я не представля́ю жизнь без му́зыки.",
+          "vi": "Mình không hình dung nổi cuộc sống không có âm nhạc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "predstavit",
+      "ru": "предста́вить",
+      "ipa": "prʲɪtˈstavʲɪtʲ",
+      "vi": ["hình dung ra, thử tưởng tượng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "predstavlyat",
+      "forms": {
+        "pres1sg": "предста́влю",
+        "pres2sg": "предста́вишь",
+        "pres3pl": "предста́вят",
+        "pastM": "предста́вил",
+        "pastF": "предста́вила",
+        "pastPl": "предста́вили"
+      },
+      "note": "предста́влю, предста́вишь. Предста́вь(те) себе́…: Thử tưởng tượng…",
+      "examples": [
+        {
+          "ru": "Предста́вь себе́, что ты живёшь на о́строве.",
+          "vi": "Hãy thử tưởng tượng cậu sống trên một hòn đảo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "fantaziya",
+      "ru": "фанта́зия",
+      "ipa": "fɐnˈtazʲɪjə",
+      "vi": ["trí tưởng tượng, điều tưởng tượng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "фанта́зии",
+        "nomPl": "фанта́зии"
+      },
+      "examples": [
+        {
+          "ru": "У тебя́ бога́тая фанта́зия!",
+          "vi": "Cậu giàu trí tưởng tượng thật!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "proshloe",
+      "ru": "про́шлое",
+      "ipa": "ˈproʂɫəje",
+      "vi": ["quá khứ"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "про́шлого"
+      },
+      "note": "Biến cách như tính từ: в про́шлом, о про́шлом.",
+      "examples": [
+        {
+          "ru": "Е́сли бы мо́жно бы́ло попа́сть в про́шлое…",
+          "vi": "Giá mà có thể quay về quá khứ…"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mashina-vremeni",
+      "ru": "маши́на вре́мени",
+      "ipa": "mɐˈʂɨnə ˈvrʲemʲɪnʲɪ",
+      "vi": ["cỗ máy thời gian"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "Е́сли бы у меня́ была́ маши́на вре́мени, я бы посмотре́ла на Москву́ ста лет наза́д.",
+          "vi": "Nếu có cỗ máy thời gian, mình sẽ xem Moskva một trăm năm trước."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otkazyvatsya",
+      "ru": "отка́зываться",
+      "ipa": "ɐtˈkazɨvət͡sə",
+      "vi": ["từ chối, khước từ (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "otkazatsya",
+      "forms": {
+        "pres1sg": "отка́зываюсь",
+        "pres2sg": "отка́зываешься",
+        "pres3pl": "отка́зываются",
+        "pastM": "отка́зывался",
+        "pastF": "отка́зывалась",
+        "pastPl": "отка́зывались"
+      },
+      "note": "отка́зываюсь, отка́зываешься. СВ: отказа́ться.",
+      "examples": [
+        {
+          "ru": "Он никогда́ не отка́зывается помо́чь.",
+          "vi": "Anh ấy không bao giờ từ chối giúp đỡ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otkazatsya",
+      "ru": "отказа́ться",
+      "ipa": "ətkɐˈzat͡sə",
+      "vi": ["từ chối (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "otkazyvatsya",
+      "forms": {
+        "pres1sg": "откажу́сь",
+        "pres2sg": "отка́жешься",
+        "pres3pl": "отка́жутся",
+        "pastM": "отказа́лся",
+        "pastF": "отказа́лась",
+        "pastPl": "отказа́лись"
+      },
+      "note": "откажу́сь, отка́жешься. отказа́ться от (cách 2) / + nguyên thể.",
+      "examples": [
+        {
+          "ru": "На твоём ме́сте я бы не отказа́лась от тако́й рабо́ты.",
+          "vi": "Nếu là cậu, mình đã không từ chối công việc như thế."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "reshitsya",
+      "ru": "реши́ться",
+      "ipa": "rʲɪˈʂɨt͡sə",
+      "vi": ["dám quyết, quyết tâm (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "решу́сь",
+        "pres2sg": "реши́шься",
+        "pres3pl": "реша́тся",
+        "pastM": "реши́лся",
+        "pastF": "реши́лась",
+        "pastPl": "реши́лись"
+      },
+      "note": "решу́сь, реши́шься. реши́ться + nguyên thể / на (cách 4).",
+      "examples": [
+        {
+          "ru": "Я до́лго не могла́ реши́ться уе́хать.",
+          "vi": "Mình đã lâu không dám quyết định ra đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "inache",
+      "ru": "ина́че",
+      "ipa": "ɪˈnat͡ɕɪ",
+      "vi": ["khác đi; nếu không thì"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Е́сли бы я зна́ла ра́ньше, я бы сде́лала ина́че.",
+          "vi": "Nếu biết sớm hơn, mình đã làm khác đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prezident",
+      "ru": "президе́нт",
+      "ipa": "prʲɪzʲɪˈdʲent",
+      "vi": ["tổng thống, chủ tịch (công ty)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "президе́нта",
+        "nomPl": "президе́нты"
+      },
+      "examples": [
+        {
+          "ru": "Е́сли бы я была́ президе́нтом компа́нии, я бы дала́ всем о́тпуск.",
+          "vi": "Nếu mình là chủ tịch công ty, mình sẽ cho mọi người nghỉ phép."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nevidimyj",
+      "ru": "неви́димый",
+      "ipa": "nʲɪˈvʲidʲɪmɨj",
+      "vi": ["vô hình, tàng hình"],
+      "pos": "adj",
+      "forms": {
+        "fem": "неви́димая",
+        "neut": "неви́димое",
+        "plural": "неви́димые"
+      },
+      "examples": [
+        {
+          "ru": "Е́сли бы я была́ неви́димой, я бы пошла́ на конце́рт без биле́та.",
+          "vi": "Nếu mình tàng hình được, mình sẽ đi xem hoà nhạc không cần vé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svoboda",
+      "ru": "свобо́да",
+      "ipa": "svɐˈbodə",
+      "vi": ["tự do"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "свобо́ды"
+      },
+      "examples": [
+        {
+          "ru": "Для меня́ свобо́да — э́то когда́ мо́жно выбира́ть.",
+          "vi": "Với mình, tự do là khi được lựa chọn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ispravit",
+      "ru": "испра́вить",
+      "ipa": "ɪsˈpravʲɪtʲ",
+      "vi": ["sửa (lỗi) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "испра́влю",
+        "pres2sg": "испра́вишь",
+        "pres3pl": "испра́вят",
+        "pastM": "испра́вил",
+        "pastF": "испра́вила",
+        "pastPl": "испра́вили"
+      },
+      "note": "испра́влю, испра́вишь.",
+      "examples": [
+        {
+          "ru": "Е́сли бы мо́жно бы́ло испра́вить оши́бки про́шлого!",
+          "vi": "Giá mà có thể sửa những sai lầm trong quá khứ!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khvatat",
+      "ru": "хвата́ть",
+      "ipa": "xvɐˈtatʲ",
+      "vi": ["đủ (НСВ; thường dùng phủ định: không đủ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "хвата́ю",
+        "pres2sg": "хвата́ешь",
+        "pres3pl": "хвата́ют",
+        "pastM": "хвата́л",
+        "pastF": "хвата́ла",
+        "pastPl": "хвата́ли"
+      },
+      "note": "Chỉ dùng ngôi 3 số ít: (кому́) не хвата́ет (чего́, cách 2). Quá khứ: не хвата́ло.",
+      "examples": [
+        {
+          "ru": "Мне всегда́ не хвата́ет вре́мени.",
+          "vi": "Mình lúc nào cũng thiếu thời gian."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Giá mà…",
+    "situation": "Một chiều thứ bảy, Lan và Linh ngồi trong phòng ký túc xá và tưởng tượng mình sẽ làm gì nếu có phép màu.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "linh",
+        "name": "Линь",
+        "role": "bạn của Lan",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "linh",
+        "ru": "Лан, что ты де́лаешь? Ты уже́ полчаса́ смо́тришь в окно́.",
+        "vi": "Lan, cậu làm gì thế? Cậu nhìn ra cửa sổ nửa tiếng rồi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Мечта́ю. Предста́вь себе́: е́сли бы я вы́играла в лотере́ю миллио́н…",
+        "vi": "Mơ mộng. Cậu thử tưởng tượng: nếu mình trúng xổ số một triệu…"
+      },
+      {
+        "speaker": "linh",
+        "ru": "Ты же никогда́ не игра́ешь в лотере́ю!",
+        "vi": "Cậu có bao giờ chơi xổ số đâu!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ну и что? Е́сли бы у меня́ бы́ли де́ньги, я бы купи́ла роди́телям но́вый дом в Хано́е.",
+        "vi": "Thì đã sao? Nếu có tiền, mình sẽ mua cho bố mẹ một ngôi nhà mới ở Hà Nội."
+      },
+      {
+        "speaker": "linh",
+        "ru": "А я бы откры́ла вьетна́мское кафе́ здесь, в Москве́. Мне всегда́ не хвата́ет на́шей еды́.",
+        "vi": "Còn mình thì sẽ mở một quán cà phê Việt ở đây, ở Moskva. Mình lúc nào cũng thèm đồ ăn quê mình."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Отли́чная иде́я! Я бы ходи́ла туда́ ка́ждый день.",
+        "vi": "Ý hay đấy! Mình sẽ ngày nào cũng đến."
+      },
+      {
+        "speaker": "linh",
+        "ru": "А е́сли бы ты была́ волше́бницей?",
+        "vi": "Thế nếu cậu là bà tiên thì sao?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Тогда́ я бы сра́зу вы́учила все языки́. Осо́бенно ру́сский!",
+        "vi": "Thế thì mình sẽ học ngay tất cả các thứ tiếng. Nhất là tiếng Nga!"
+      },
+      {
+        "speaker": "linh",
+        "ru": "А я бы останови́ла вре́мя пе́ред экза́менами.",
+        "vi": "Còn mình sẽ dừng thời gian lại trước kỳ thi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Слу́шай, а ты не жале́ешь, что прие́хала сюда́ учи́ться?",
+        "vi": "Này, cậu có tiếc vì đã sang đây học không?"
+      },
+      {
+        "speaker": "linh",
+        "ru": "Нет. Е́сли бы я не прие́хала, я бы не познако́милась с тобо́й.",
+        "vi": "Không. Nếu mình không sang thì đã không quen cậu."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Как ми́ло! Но иногда́ я ду́маю: е́сли бы я вы́брала друго́й университе́т, всё бы́ло бы ина́че.",
+        "vi": "Dễ thương thế! Nhưng đôi khi mình nghĩ: nếu mình chọn trường khác thì mọi chuyện đã khác."
+      },
+      {
+        "speaker": "linh",
+        "ru": "На твоём ме́сте я бы не ду́мала об э́том. Про́шлое не испра́вишь.",
+        "vi": "Là cậu thì mình sẽ không nghĩ về chuyện đó. Quá khứ đâu sửa được."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ты права́. Я бы хоте́ла то́лько одного́: сдать все экза́мены на пять.",
+        "vi": "Cậu nói đúng. Mình chỉ muốn một điều: thi được toàn điểm năm."
+      },
+      {
+        "speaker": "linh",
+        "ru": "Вот э́то жела́ние испо́лнится, е́сли бу́дем занима́ться. Пойдём в библиоте́ку!",
+        "vi": "Điều ước này sẽ thành sự thật nếu chúng mình học hành. Đi thư viện thôi!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Е́сли бы…, (то)… бы: điều kiện không có thật",
+      "id": "b1-16.g.esli-by",
+      "summary": "Khi nói về điều không có thật hoặc không thể xảy ra, cả hai vế đều dùng бы + động từ quá khứ: Е́сли бы у меня́ бы́ли де́ньги, я бы купи́ла дом. Câu này có thể chỉ hiện tại («nếu bây giờ có tiền»), tương lai hoặc quá khứ («nếu hồi ấy có tiền»): ngữ cảnh cho biết. So sánh với A2-19: Е́сли бу́дет вре́мя, я приду́ (có thể xảy ra thật, dùng tương lai, không có бы).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Có thật hay không có thật?",
+          "head": ["Có thể xảy ra (A2-19)", "Không có thật (бы)"],
+          "rows": [
+            ["Е́сли бу́дет вре́мя, я приду́.", "Е́сли бы бы́ло вре́мя, я бы пришла́."],
+            ["Е́сли я вы́играю, я куплю́ дом.", "Е́сли бы я вы́играла, я бы купи́ла дом."],
+            ["Е́сли ты пое́дешь, я пое́ду.", "Е́сли бы ты пое́хал, я бы пое́хала."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "бы đứng ở đâu?",
+          "text": "Trong vế е́сли, бы đứng ngay sau е́сли: е́сли бы. Ở vế sau, бы thường đứng sau động từ hoặc sau từ đầu tiên: я бы купи́ла = купи́ла бы я. Động từ hợp giống, số với chủ ngữ: я (nữ) бы купи́ла, мы бы купи́ли."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không dùng tương lai sau е́сли бы",
+          "text": "Sai: Е́сли бы я бу́ду бога́той… Đúng: Е́сли бы я была́ бога́той… Sau бы luôn là quá khứ."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Е́сли бы я не прие́хала, я бы не познако́милась с тобо́й.",
+              "vi": "Nếu mình không sang thì đã không quen cậu."
+            },
+            {
+              "ru": "Е́сли бы я вы́брала друго́й университе́т, всё бы́ло бы ина́че.",
+              "vi": "Nếu mình chọn trường khác thì mọi chuyện đã khác."
+            },
+            {
+              "ru": "Е́сли бы у меня́ была́ маши́на вре́мени, я бы посмотре́ла на Москву́ ста лет наза́д.",
+              "vi": "Nếu có cỗ máy thời gian, mình sẽ xem Moskva một trăm năm trước."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ có một chữ «nếu… thì…» cho cả điều có thật lẫn điều không có thật; người nghe đoán qua ngữ cảnh, hoặc qua «giá mà», «đã… rồi». Tiếng Nga bắt buộc phân biệt: có thật → tương lai, không có thật → бы + quá khứ.",
+        "Vì vậy người Việt hay nói sai «Е́сли я бу́ду волше́бником…» cho điều tưởng tượng. Hãy tự hỏi: điều này có thật sự có thể xảy ra không? Nếu không, dùng бы."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "бы trong lời ước, lời khuyên, lời đề nghị lịch sự",
+      "id": "b1-16.g.by-wishes",
+      "summary": "бы + quá khứ không cần е́сли cũng dùng được: (1) lời ước: Я бы хоте́ла пое́хать на мо́ре. Поспа́ть бы! (2) lời khuyên: На твоём ме́сте я бы согласи́лась. Ты бы отдохну́ла. (3) đề nghị, hỏi lịch sự: Вы не могли́ бы помо́чь? Я бы хоте́ла спроси́ть… Lịch sự hơn я хочу́, вы мо́жете.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Thẳng và mềm",
+          "head": ["Nói thẳng", "Nói mềm với бы"],
+          "rows": [
+            ["Я хочу́ спроси́ть.", "Я бы хоте́ла спроси́ть."],
+            ["Вы мо́жете помо́чь?", "Вы не могли́ бы помо́чь?"],
+            ["Отдохни́!", "Ты бы отдохну́ла."],
+            ["Соглаша́йся.", "На твоём ме́сте я бы согласи́лась."]
+          ]
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я бы хоте́ла поговори́ть с ва́ми.",
+              "vi": "Tôi muốn nói chuyện với anh chị một chút."
+            },
+            {
+              "ru": "На твоём ме́сте я бы не отказа́лась от тако́й рабо́ты.",
+              "vi": "Nếu là cậu, mình đã không từ chối công việc như thế."
+            },
+            {
+              "ru": "Вы не могли́ бы откры́ть окно́?",
+              "vi": "Anh chị có thể mở cửa sổ giúp được không?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt làm mềm bằng «có thể… được không ạ», «muốn… một chút». Tiếng Nga dùng бы: Вы не могли́ бы…? nghe lịch sự như «Phiền anh chị có thể… được không ạ?»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu câu giả định",
+    "id": "b1-16.pr.conditional",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu е́сли бы có hai vế. Vế đầu (е́сли бы…) chưa hết ý, giọng lên ở từ được nhấn (ИК-3; khi đọc chậm, trang trọng có thể dùng ИК-4 lên kéo dài). Sau đó ngắt nhẹ. Vế sau hạ giọng (ИК-1)."
+      },
+      {
+        "kind": "p",
+        "text": "бы không mang trọng âm và đọc liền với từ đứng trước: е́сли бы [ˈjesʲlʲɪbɨ], я бы [ˈjabɨ]."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay nhấn vào бы như một từ riêng («bư»). бы là tiểu từ không nhấn, đọc lướt và nối vào từ trước."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Е́сли бы у меня́ бы́ли де́ньги, я бы купи́ла дом.",
+        "vi": "Nếu có tiền, mình sẽ mua nhà."
+      },
+      {
+        "ru": "Е́сли бы я не прие́хала, я бы не познако́милась с тобо́й.",
+        "vi": "Nếu mình không sang thì đã không quen cậu."
+      },
+      {
+        "ru": "Я бы хоте́ла поговори́ть с ва́ми.",
+        "vi": "Tôi muốn nói chuyện với anh chị."
+      },
+      {
+        "ru": "Вы не могли́ бы помо́чь?",
+        "vi": "Anh chị giúp được không ạ?"
+      }
+    ],
+    "exercises": ["b1-16.p17", "b1-16.p18", "b1-16.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-16.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "волше́бник",
+          "right": "ông tiên"
+        },
+        {
+          "left": "лотере́я",
+          "right": "xổ số"
+        },
+        {
+          "left": "про́шлое",
+          "right": "quá khứ"
+        },
+        {
+          "left": "пожела́ние",
+          "right": "lời chúc"
+        },
+        {
+          "left": "свобо́да",
+          "right": "tự do"
+        },
+        {
+          "left": "фанта́зия",
+          "right": "trí tưởng tượng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "вы́играть",
+          "right": "trúng, thắng"
+        },
+        {
+          "left": "испо́лниться",
+          "right": "thành sự thật"
+        },
+        {
+          "left": "отказа́ться",
+          "right": "từ chối"
+        },
+        {
+          "left": "предста́вить",
+          "right": "hình dung"
+        },
+        {
+          "left": "пожале́ть",
+          "right": "hối tiếc"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 1,
+      "text": "Е́сли бы у меня́ бы́ло вре́мя, я бы [[0]] с ва́ми.",
+      "translation": "Nếu mình có thời gian thì mình đã đi cùng các bạn.",
+      "gaps": [
+        {
+          "answers": ["пошла́"],
+          "options": ["пошла́", "пойду́", "иду́"],
+          "traps": [
+            {
+              "answer": "пойду́",
+              "explain": "Sau бы luôn là quá khứ: пошла́."
+            },
+            {
+              "answer": "иду́",
+              "explain": "Sau бы luôn là quá khứ: пошла́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 1,
+      "text": "Е́сли бы я [[0]] бога́той, я бы путеше́ствовала.",
+      "translation": "Nếu mình giàu, mình sẽ đi du lịch.",
+      "gaps": [
+        {
+          "answers": ["была́"],
+          "options": ["была́", "бу́ду", "есть"],
+          "traps": [
+            {
+              "answer": "бу́ду",
+              "explain": "Sau е́сли бы không dùng tương lai."
+            },
+            {
+              "answer": "есть",
+              "explain": "Sau е́сли бы dùng quá khứ: была́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p05",
+      "type": "gap",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 2,
+      "text": "Ты зна́ешь, за́втра бу́дет хоро́шая пого́да. [[0]] пого́да бу́дет хоро́шая, мы пое́дем на да́чу.",
+      "translation": "Cậu biết không, mai trời sẽ đẹp. Nếu trời đẹp, chúng mình sẽ đi nhà nghỉ quê.",
+      "gaps": [
+        {
+          "answers": ["Е́сли"],
+          "options": ["Е́сли", "Е́сли бы"],
+          "traps": [
+            {
+              "answer": "Е́сли бы",
+              "explain": "Điều này có thể xảy ra thật → е́сли + tương lai, không có бы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 2,
+      "text": "Е́сли бы я зна́ла ра́ньше, я бы [[0]] ина́че.",
+      "translation": "Nếu biết sớm hơn, mình đã làm khác đi.",
+      "gaps": [
+        {
+          "answers": ["сде́лала"],
+          "options": ["сде́лала", "сде́лаю", "де́лаю"],
+          "traps": [
+            {
+              "answer": "сде́лаю",
+              "explain": "Sau бы dùng quá khứ."
+            },
+            {
+              "answer": "де́лаю",
+              "explain": "Sau бы dùng quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 2,
+      "text": "Е́сли бы мы не [[0]], мы бы успе́ли на по́езд.",
+      "translation": "Nếu chúng mình không ngủ quên thì đã kịp tàu.",
+      "gaps": [
+        {
+          "answers": ["проспа́ли"],
+          "options": ["проспа́ли", "проспи́м", "просыпа́ем"],
+          "traps": [
+            {
+              "answer": "проспи́м",
+              "explain": "Sau е́сли бы dùng quá khứ."
+            },
+            {
+              "answer": "просыпа́ем",
+              "explain": "Sau е́сли бы dùng quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.by-wishes",
+      "difficulty": 2,
+      "text": "Вы не [[0]] бы помо́чь мне?",
+      "translation": "Anh chị có thể giúp tôi được không ạ?",
+      "gaps": [
+        {
+          "answers": ["могли́"],
+          "options": ["могли́", "мо́жете", "смо́жете"],
+          "traps": [
+            {
+              "answer": "мо́жете",
+              "explain": "Với бы dùng quá khứ: могли́."
+            },
+            {
+              "answer": "смо́жете",
+              "explain": "Với бы dùng quá khứ: могли́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.by-wishes",
+      "difficulty": 2,
+      "text": "На твоём ме́сте я [[0]] согласи́лась.",
+      "translation": "Nếu là cậu, mình đã đồng ý.",
+      "gaps": [
+        {
+          "answers": ["бы"],
+          "options": ["бы", "бу́ду", "е́сли"],
+          "traps": [
+            {
+              "answer": "бу́ду",
+              "explain": "на твоём ме́сте luôn đi với бы + quá khứ."
+            },
+            {
+              "answer": "е́сли",
+              "explain": "Cần бы: я бы согласи́лась."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p10",
+      "type": "inflect",
+      "instruction": "Viết động từ ở dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 2,
+      "text": "Е́сли бы ты [[0]] со мной, нам бы́ло бы ве́село.",
+      "translation": "Nếu cậu đi với mình, chúng mình đã vui lắm.",
+      "gaps": [
+        {
+          "base": "пое́хать",
+          "form": "quá khứ, giống đực",
+          "answers": ["пое́хал"],
+          "traps": [
+            {
+              "answer": "пое́дешь",
+              "explain": "Sau е́сли бы dùng quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 2,
+      "prompt": "Câu nào nói về điều không có thật?",
+      "options": [
+        {
+          "text": "Е́сли бы я была́ пти́цей, я бы улете́ла домо́й.",
+          "correct": true,
+          "explain": "Không thể là chim → е́сли бы + quá khứ."
+        },
+        {
+          "text": "Е́сли я бу́ду пти́цей, я улечу́ домо́й.",
+          "correct": false,
+          "explain": "Dùng tương lai cho điều không thể là sai."
+        },
+        {
+          "text": "Е́сли бы я бу́ду пти́цей, я улечу́ домо́й.",
+          "correct": false,
+          "explain": "Sau е́сли бы không dùng tương lai."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu lịch sự nhất.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.by-wishes",
+      "difficulty": 2,
+      "prompt": "Bạn muốn hỏi giảng viên một câu. Bạn nói:",
+      "options": [
+        {
+          "text": "Я бы хоте́ла зада́ть вопро́с.",
+          "correct": true,
+          "explain": "бы làm lời đề nghị mềm và lịch sự."
+        },
+        {
+          "text": "Я хочу́ зада́ть вопро́с!",
+          "correct": false,
+          "explain": "Đúng ngữ pháp nhưng thẳng hơn."
+        },
+        {
+          "text": "Зада́й вопро́с.",
+          "correct": false,
+          "explain": "Đó là mệnh lệnh cho người khác."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 2,
+      "source": "Е́сли у меня́ бу́дет вре́мя, я приду́.",
+      "task": "Chuyển thành điều không có thật («nếu có thời gian thì đã đến»).",
+      "answers": [
+        "Е́сли бы у меня́ бы́ло вре́мя, я бы пришла́.",
+        "Е́сли бы у меня́ бы́ло вре́мя, я бы пришёл.",
+        "Е́сли бы у меня́ бы́ло вре́мя, я пришла́ бы.",
+        "Е́сли бы у меня́ бы́ло вре́мя, я пришёл бы."
+      ],
+      "traps": [
+        {
+          "answer": "Е́сли бы у меня́ бу́дет вре́мя, я бы приду́.",
+          "explain": "Sau бы luôn dùng quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 2,
+      "explain": "Sau е́сли бы dùng quá khứ: вы́играла.",
+      "sentence": "Е́сли бы я вы́играю миллио́н, я бы купи́ла дом.",
+      "errorIndex": 3,
+      "corrections": ["вы́играла", "вы́играл"],
+      "translation": "Nếu trúng một triệu, mình sẽ mua nhà.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-16.g.by-wishes",
+      "difficulty": 2,
+      "sentence": "На твоём ме́сте я бы не отказа́лась.",
+      "translation": "Nếu là cậu, mình đã không từ chối.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-16.g.esli-by",
+      "difficulty": 2,
+      "prompt": "Nếu mình biết tiếng Nga tốt, mình sẽ làm việc ở Moskva.",
+      "answers": [
+        "Е́сли бы я хорошо́ зна́ла ру́сский язы́к, я бы рабо́тала в Москве́.",
+        "Е́сли бы я хорошо́ знал ру́сский язы́к, я бы рабо́тал в Москве́.",
+        "Е́сли бы я зна́ла ру́сский язы́к хорошо́, я бы рабо́тала в Москве́.",
+        "Е́сли бы я хорошо́ зна́ла ру́сский, я бы рабо́тала в Москве́."
+      ],
+      "traps": [
+        {
+          "answer": "Е́сли я бу́ду хорошо́ знать ру́сский язы́к, я бу́ду рабо́тать в Москве́.",
+          "explain": "Đây là điều giả định → е́сли бы + quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Е́сли бы у меня́ бы́ли де́ньги, я бы купи́ла дом."
+      },
+      "prompt": "Giọng ở cuối vế е́сли бы (sau де́ньги) đi thế nào?",
+      "options": [
+        {
+          "text": "Lên: câu chưa hết ý",
+          "correct": true,
+          "explain": "Vế đầu chưa hết ý lên giọng (ИК-3)."
+        },
+        {
+          "text": "Hạ hẳn như cuối câu",
+          "correct": false,
+          "explain": "Hạ hẳn chỉ ở vế sau."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "вы́играла, лотере́я, волше́бник, испо́лнится, предста́вь, пожале́ешь, отказа́лась, свобо́да.",
+      "words": [
+        "вы́играла",
+        "лотере́я",
+        "волше́бник",
+        "испо́лнится",
+        "предста́вь",
+        "пожале́ешь",
+        "отказа́лась",
+        "свобо́да"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong «я бы купи́ла», бы đọc thế nào?",
+      "options": [
+        {
+          "text": "Không nhấn, nối liền với я: [ˈjabɨ]",
+          "correct": true,
+          "explain": "бы là tiểu từ không nhấn."
+        },
+        {
+          "text": "Nhấn mạnh như một từ riêng",
+          "correct": false,
+          "explain": "бы không bao giờ mang trọng âm."
+        },
+        {
+          "text": "Đọc thành [bʲi]",
+          "correct": false,
+          "explain": "ы giữ là [ɨ]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Пусть все твои́ жела́ния [[0]]!",
+      "translation": "Chúc mọi điều ước của cậu thành sự thật!",
+      "gaps": [
+        {
+          "answers": ["испо́лнятся"],
+          "options": ["испо́лнятся", "вы́играют", "пожале́ют"],
+          "traps": [
+            {
+              "answer": "вы́играют",
+              "explain": "вы́играть là trúng, thắng."
+            },
+            {
+              "answer": "пожале́ют",
+              "explain": "пожале́ть là hối tiếc."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Мне не хвата́ет вре́мени» nghĩa là:",
+      "options": [
+        {
+          "text": "Mình không đủ thời gian.",
+          "correct": true,
+          "explain": "не хвата́ет + cách 2: thiếu."
+        },
+        {
+          "text": "Mình có nhiều thời gian.",
+          "correct": false,
+          "explain": "Ngược nghĩa."
+        },
+        {
+          "text": "Mình không muốn mất thời gian.",
+          "correct": false,
+          "explain": "Câu nói về việc thiếu thời gian."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Предста́вь себе́: е́сли бы я вы́играла в лотере́ю миллио́н…",
+        "А я бы откры́ла вьетна́мское кафе́ здесь, в Москве́.",
+        "А я бы останови́ла вре́мя пе́ред экза́менами.",
+        "Е́сли бы я не прие́хала, я бы не познако́милась с тобо́й.",
+        "Пойдём в библиоте́ку!"
+      ],
+      "translation": [
+        "Cậu thử tưởng tượng: nếu mình trúng xổ số một triệu…",
+        "Còn mình thì sẽ mở một quán cà phê Việt ở đây, ở Moskva.",
+        "Còn mình sẽ dừng thời gian lại trước kỳ thi.",
+        "Nếu mình không sang thì đã không quen cậu.",
+        "Đi thư viện thôi!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Мы спроси́ли студе́нтов: «Что бы вы сде́лали, е́сли бы у вас был свобо́дный год?» Мари́на сказа́ла, что она́ бы путеше́ствовала по Росси́и. Ди́ма отве́тил, что вы́учил бы кита́йский язы́к. А Та́ня сказа́ла, что весь год спала́ бы.",
+      "translation": "Chúng tôi hỏi các sinh viên: «Bạn sẽ làm gì nếu có một năm rảnh rỗi?» Marina nói cô sẽ đi du lịch khắp nước Nga. Dima trả lời rằng anh sẽ học tiếng Trung. Còn Tanya nói rằng cô sẽ ngủ cả năm.",
+      "statements": [
+        {
+          "text": "Dima sẽ học tiếng Trung.",
+          "answer": "true",
+          "explain": "Ди́ма отве́тил, что вы́учил бы кита́йский язы́к."
+        },
+        {
+          "text": "Marina muốn đi du lịch nước ngoài.",
+          "answer": "false",
+          "explain": "Marina muốn đi du lịch по Росси́и."
+        },
+        {
+          "text": "Tanya đang rất mệt.",
+          "answer": "ni",
+          "explain": "Bài không nói Tanya mệt."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-16.g.by-wishes",
+      "difficulty": 2,
+      "prompt": "Anh chị có thể mở cửa sổ giúp được không ạ?",
+      "answers": ["Вы не могли́ бы откры́ть окно́?", "Не могли́ бы вы откры́ть окно́?"],
+      "traps": [
+        {
+          "answer": "Вы мо́жете бы откры́ть окно́?",
+          "explain": "Với бы dùng quá khứ: могли́ бы."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-16.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn của bạn được mời làm ở một công ty tốt nhưng còn do dự. Bạn khuyên:",
+      "options": [
+        {
+          "text": "На твоём ме́сте я бы согласи́лась.",
+          "correct": true,
+          "explain": "Lời khuyên mềm với бы."
+        },
+        {
+          "text": "Е́сли бы ты согласи́шься…",
+          "correct": false,
+          "explain": "Sau е́сли бы không dùng tương lai."
+        },
+        {
+          "text": "Я бы хоте́ла э́ту рабо́ту.",
+          "correct": false,
+          "explain": "Câu này nói về mong muốn của bạn, không phải lời khuyên."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: «Nếu có một triệu…»",
+    "intro": "Một chương trình phát thanh hỏi cô giáo Vera Ivanovna sẽ làm gì nếu trúng một triệu.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте! Сего́дня на на́ши вопро́сы отвеча́ет учи́тельница Ве́ра Ива́новна. Ве́ра Ива́новна, что бы вы сде́лали, е́сли бы вы́играли миллио́н? — Я бы откры́ла в на́шем го́роде большу́ю библиоте́ку для дете́й. Е́сли бы у меня́ оста́лись де́ньги, я бы съе́здила в Япо́нию: я всегда́ мечта́ла уви́деть ста́рые хра́мы. А вот дом я бы не покупа́ла: мне хорошо́ и в мое́й ста́рой кварти́ре.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Xin chào! Hôm nay cô giáo Vera Ivanovna trả lời câu hỏi của chúng tôi. Thưa cô Vera Ivanovna, cô sẽ làm gì nếu trúng một triệu? — Tôi sẽ mở ở thành phố chúng ta một thư viện lớn cho trẻ em. Nếu còn tiền, tôi sẽ đi Nhật một chuyến: tôi luôn mơ được xem những ngôi đền cổ. Còn nhà thì tôi sẽ không mua: tôi sống trong căn hộ cũ của mình cũng thấy dễ chịu.",
+    "exercises": [
+      {
+        "id": "b1-16.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте! Сего́дня на на́ши вопро́сы отвеча́ет учи́тельница Ве́ра Ива́новна. Ве́ра Ива́новна, что бы вы сде́лали, е́сли бы вы́играли миллио́н? — Я бы откры́ла в на́шем го́роде большу́ю библиоте́ку для дете́й. Е́сли бы у меня́ оста́лись де́ньги, я бы съе́здила в Япо́нию: я всегда́ мечта́ла уви́деть ста́рые хра́мы. А вот дом я бы не покупа́ла: мне хорошо́ и в мое́й ста́рой кварти́ре.",
+          "voice": "xenia"
+        },
+        "prompt": "Cô Vera Ivanovna sẽ mở gì?",
+        "options": [
+          {
+            "text": "Một thư viện cho trẻ em",
+            "correct": true,
+            "explain": "большу́ю библиоте́ку для дете́й."
+          },
+          {
+            "text": "Một trường học",
+            "correct": false,
+            "explain": "Bài nói библиоте́ку."
+          },
+          {
+            "text": "Một quán cà phê",
+            "correct": false,
+            "explain": "Bài nói библиоте́ку."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Сего́дня на на́ши вопро́сы отвеча́ет учи́тельница Ве́ра Ива́новна. Ве́ра Ива́новна, что бы вы сде́лали, е́сли бы вы́играли миллио́н? — Я бы откры́ла в на́шем го́роде большу́ю библиоте́ку для дете́й. Е́сли бы у меня́ оста́лись де́ньги, я бы съе́здила в Япо́нию: я всегда́ мечта́ла уви́деть ста́рые хра́мы. А вот дом я бы не покупа́ла: мне хорошо́ и в мое́й ста́рой кварти́ре.",
+          "voice": "xenia"
+        },
+        "prompt": "Nếu còn tiền, cô sẽ làm gì?",
+        "options": [
+          {
+            "text": "Đi Nhật một chuyến",
+            "correct": true,
+            "explain": "я бы съе́здила в Япо́нию."
+          },
+          {
+            "text": "Mua nhà mới",
+            "correct": false,
+            "explain": "Cô nói sẽ không mua nhà."
+          },
+          {
+            "text": "Cho con cháu",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Сего́дня на на́ши вопро́сы отвеча́ет учи́тельница Ве́ра Ива́новна. Ве́ра Ива́новна, что бы вы сде́лали, е́сли бы вы́играли миллио́н? — Я бы откры́ла в на́шем го́роде большу́ю библиоте́ку для дете́й. Е́сли бы у меня́ оста́лись де́ньги, я бы съе́здила в Япо́нию: я всегда́ мечта́ла уви́деть ста́рые хра́мы. А вот дом я бы не покупа́ла: мне хорошо́ и в мое́й ста́рой кварти́ре.",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao cô không mua nhà?",
+        "options": [
+          {
+            "text": "Cô thấy dễ chịu trong căn hộ cũ",
+            "correct": true,
+            "explain": "мне хорошо́ и в мое́й ста́рой кварти́ре."
+          },
+          {
+            "text": "Nhà quá đắt",
+            "correct": false,
+            "explain": "Bài không nói về giá nhà."
+          },
+          {
+            "text": "Cô muốn sống ở Nhật",
+            "correct": false,
+            "explain": "Cô chỉ muốn đi Nhật một chuyến."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я бы хоте́ла поговори́ть с ва́ми.",
+          "voice": "xenia"
+        },
+        "answers": ["Я бы хоте́ла поговори́ть с ва́ми."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: giá mà…",
+    "intro": "Nghe mẫu rồi đọc theo. бы đọc lướt, không nhấn; vế е́сли бы lên giọng, vế sau hạ giọng.",
+    "lines": [
+      {
+        "ru": "Предста́вь себе́: е́сли бы я вы́играла миллио́н…",
+        "vi": "Thử tưởng tượng: nếu mình trúng một triệu…"
+      },
+      {
+        "ru": "Е́сли бы у меня́ бы́ли де́ньги, я бы купи́ла дом.",
+        "vi": "Nếu có tiền, mình sẽ mua nhà."
+      },
+      {
+        "ru": "На твоём ме́сте я бы согласи́лась.",
+        "vi": "Nếu là cậu, mình đã đồng ý."
+      },
+      {
+        "ru": "Вы не могли́ бы помо́чь?",
+        "vi": "Anh chị giúp được không ạ?"
+      },
+      {
+        "ru": "Пусть все твои́ жела́ния испо́лнятся!",
+        "vi": "Chúc mọi điều ước của cậu thành sự thật!"
+      }
+    ],
+    "tasks": [
+      "Trả lời câu hỏi: Что бы вы сде́лали, е́сли бы вы́играли миллио́н? Nói ít nhất năm câu.",
+      "Kể về một quyết định trong quá khứ: nếu bạn đã chọn khác thì cuộc sống bây giờ sẽ thế nào?",
+      "Bạn của bạn có vấn đề (không đủ tiền, không đủ thời gian…). Khuyên bạn ấy bằng «На твоём ме́сте я бы…»."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: nếu tôi là…",
+    "exercises": [
+      {
+        "id": "b1-16.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 80–120 từ về chủ đề «Е́сли бы я был / была́ президе́нтом своего́ университе́та». Bạn sẽ thay đổi gì, vì sao? Dùng ít nhất năm câu với бы, ít nhất hai câu е́сли бы.",
+        "sample": "Е́сли бы я была́ президе́нтом своего́ университе́та, я бы сде́лала мно́го хоро́шего для студе́нтов. Снача́ла я бы откры́ла кафе́ с едо́й из ра́зных стран. Е́сли бы у нас бы́ло бо́льше де́нег, я бы постро́ила но́вое общежи́тие с больши́ми ко́мнатами. Я бы попроси́ла преподава́телей не ста́вить экза́мены на суббо́ту. А ещё я бы организова́ла ка́ждый ме́сяц пра́здник, на кото́ром студе́нты расска́зывали бы о свое́й культу́ре. Е́сли бы всё э́то бы́ло, студе́нтам бы́ло бы ле́гче и веселе́е учи́ться.",
+        "sampleTranslation": "Nếu mình là chủ tịch trường đại học của mình, mình sẽ làm nhiều điều tốt cho sinh viên. Trước hết, mình sẽ mở một quán cà phê có món ăn của nhiều nước. Nếu trường có nhiều tiền hơn, mình sẽ xây ký túc xá mới với phòng rộng. Mình sẽ đề nghị giảng viên không xếp thi vào thứ bảy. Ngoài ra, mỗi tháng mình sẽ tổ chức một ngày hội, ở đó sinh viên kể về văn hoá của mình. Nếu có tất cả những điều đó, sinh viên sẽ học dễ dàng và vui hơn.",
+        "criteria": [
+          "Có ít nhất năm câu với бы, động từ sau бы ở quá khứ, hợp giống và số.",
+          "Có ít nhất hai câu е́сли бы… , … бы.",
+          "Mỗi thay đổi có lý do hoặc kết quả.",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-16.g.esli-by",
+        "difficulty": 2,
+        "prompt": "Nếu mình không sang Nga thì đã không quen cậu.",
+        "answers": [
+          "Е́сли бы я не прие́хала в Росси́ю, я бы не познако́милась с тобо́й.",
+          "Е́сли бы я не прие́хал в Росси́ю, я бы не познако́мился с тобо́й.",
+          "Е́сли бы я не прие́хала в Росси́ю, я не познако́милась бы с тобо́й."
+        ],
+        "traps": [
+          {
+            "answer": "Е́сли я не прие́ду в Росси́ю, я не познако́млюсь с тобо́й.",
+            "explain": "Đây là điều không có thật trong quá khứ → е́сли бы + quá khứ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: điều ước trong truyện cổ và đời sống",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Truyện thơ «Ска́зка о рыбаке́ и ры́бке» của Пу́шкин (1833, đã hết bản quyền) kể về ông lão bắt được con cá vàng biết nói, cá hứa thực hiện điều ước. Bà vợ tham lam ước ngày càng nhiều và cuối cùng mất hết. Người Nga hay nhắc đến «золота́я ры́бка» khi nói về điều ước, và «оста́ться у разби́того коры́та» (ngồi lại bên cái máng vỡ) khi ai đó tham quá mà mất cả."
+      },
+      {
+        "kind": "p",
+        "text": "Đêm Giao thừa, nhiều người Nga có thói quen viết điều ước lên mẩu giấy trong lúc chuông đồng hồ điểm mười hai tiếng, đốt đi, thả tro vào ly rượu vang sủi và uống cạn."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Truyện cổ «Ông lão đánh cá và con cá vàng» rất quen thuộc ở Việt Nam qua sách giáo khoa: đó chính là truyện của Пу́шкин. Người Việt có câu «Tham thì thâm», gần nghĩa với kết cục của bà vợ trong truyện."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["е́сли + tương lai", "điều kiện có thật", "Е́сли бу́дет вре́мя, я приду́."],
+        [
+          "е́сли бы + quá khứ, … бы + quá khứ",
+          "điều kiện không có thật",
+          "Е́сли бы бы́ло вре́мя, я бы пришла́."
+        ],
+        ["я бы хоте́ла…", "muốn (lịch sự), ước", "Я бы хоте́ла спроси́ть."],
+        ["Вы не могли́ бы…?", "nhờ lịch sự", "Вы не могли́ бы помо́чь?"],
+        ["На твоём ме́сте я бы…", "khuyên", "я бы согласи́лась"],
+        ["бы", "không nhấn, đọc liền với từ trước", "я бы [ˈjabɨ]"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-16.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-16.g.esli-by",
+        "difficulty": 1,
+        "text": "Е́сли бы я зна́ла, я бы [[0]] тебе́.",
+        "translation": "Nếu mình biết thì đã nói với cậu.",
+        "gaps": [
+          {
+            "answers": ["сказа́ла"],
+            "options": ["сказа́ла", "скажу́"],
+            "traps": [
+              {
+                "answer": "скажу́",
+                "explain": "Sau бы dùng quá khứ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-16.g.esli-by",
+        "difficulty": 1,
+        "text": "Е́сли бы ты [[0]] вчера́, ты бы уви́дел Ди́му.",
+        "translation": "Nếu hôm qua cậu đến thì đã gặp Dima.",
+        "gaps": [
+          {
+            "answers": ["пришёл"],
+            "options": ["пришёл", "придёшь"],
+            "traps": [
+              {
+                "answer": "придёшь",
+                "explain": "Sau е́сли бы dùng quá khứ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-16.g.esli-by",
+        "difficulty": 2,
+        "text": "[[0]] за́втра бу́дет дождь, мы оста́немся до́ма.",
+        "translation": "Nếu mai mưa, chúng mình sẽ ở nhà.",
+        "gaps": [
+          {
+            "answers": ["Е́сли"],
+            "options": ["Е́сли", "Е́сли бы"],
+            "traps": [
+              {
+                "answer": "Е́сли бы",
+                "explain": "Có thể xảy ra thật, động từ tương lai → е́сли, không có бы."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-16.g.by-wishes",
+        "difficulty": 2,
+        "text": "Я [[0]] хоте́ла спроси́ть о расписа́нии.",
+        "translation": "Tôi muốn hỏi về thời khoá biểu.",
+        "gaps": [
+          {
+            "answers": ["бы"],
+            "options": ["бы", "бу́ду"],
+            "traps": [
+              {
+                "answer": "бу́ду",
+                "explain": "Lời đề nghị lịch sự: я бы хоте́ла."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-16.g.by-wishes",
+        "difficulty": 2,
+        "text": "Вы не [[0]] бы говори́ть ме́дленнее?",
+        "translation": "Anh chị có thể nói chậm hơn được không ạ?",
+        "gaps": [
+          {
+            "answers": ["могли́"],
+            "options": ["могли́", "мо́жете"],
+            "traps": [
+              {
+                "answer": "мо́жете",
+                "explain": "Với бы dùng quá khứ: могли́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Пото́м пожале́ешь» nghĩa là:",
+        "options": [
+          {
+            "text": "Sau này cậu sẽ tiếc.",
+            "correct": true,
+            "explain": "пожале́ть: hối tiếc."
+          },
+          {
+            "text": "Sau này cậu sẽ thắng.",
+            "correct": false,
+            "explain": "Thắng là вы́играть."
+          },
+          {
+            "text": "Sau này cậu sẽ từ chối.",
+            "correct": false,
+            "explain": "Từ chối là отказа́ться."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Предста́вь себе́…» nghĩa là:",
+        "options": [
+          {
+            "text": "Thử tưởng tượng…",
+            "correct": true,
+            "explain": "предста́вить себе́: hình dung."
+          },
+          {
+            "text": "Tự giới thiệu đi…",
+            "correct": false,
+            "explain": "Câu này dùng với себе́ nghĩa là tưởng tượng."
+          },
+          {
+            "text": "Hãy nhớ lại…",
+            "correct": false,
+            "explain": "Nhớ lại là вспо́мни."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-16.g.esli-by",
+        "difficulty": 2,
+        "source": "Е́сли бу́дет хоро́шая пого́да, мы пойдём гуля́ть.",
+        "task": "Chuyển thành điều không có thật.",
+        "answers": [
+          "Е́сли бы была́ хоро́шая пого́да, мы бы пошли́ гуля́ть.",
+          "Е́сли бы была́ хоро́шая пого́да, мы пошли́ бы гуля́ть."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-16.g.by-wishes",
+        "difficulty": 2,
+        "prompt": "Nếu là cậu, mình đã đồng ý.",
+        "answers": [
+          "На твоём ме́сте я бы согласи́лась.",
+          "На твоём ме́сте я бы согласи́лся.",
+          "На твоём ме́сте я согласи́лась бы."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-16.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-16.g.esli-by",
+        "difficulty": 2,
+        "explain": "Sau е́сли бы dùng quá khứ: была́.",
+        "sentence": "Е́сли бы я бу́ду неви́димой, я бы помогла́ всем.",
+        "errorIndex": 3,
+        "corrections": ["была́"],
+        "translation": "Nếu mình tàng hình được, mình sẽ giúp mọi người.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

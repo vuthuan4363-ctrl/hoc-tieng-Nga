@@ -1076,3 +1076,27 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Lỗi tự bắt khi soạn:** verify:stress phát hiện Ха́ное, сво́их trong bài viết mẫu B1-13; đã sửa thành Хано́е, свои́х
       trước khi sinh audio.
     - **Soát:** xem `docs/PROGRESS.md` mục 3b-3b. **Duyệt mẫu:** khối `b1-chuyen-dong` nay gồm B1-09…B1-13.
+
+72. **B1 khối «Mệnh lệnh, phủ định, giả định, что́бы»: B1-14…B1-17** (PR 3b-4, 2026-12-27; theo `docs/PLAN-B1.md`).
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-14 «Сове́ты
+      врача́» (thể của mệnh lệnh: СВ cho một việc cụ thể, НСВ cho thói quen, lời mời, lời giục; не + НСВ khi cấm hoặc
+      khuyên đừng; ИК-2 trong mệnh lệnh), B1-15 «Не забу́дь!» (не + СВ là lời cảnh báo điều không cố ý: не упади́!,
+      смотри́ не…; не на́до + НСВ; ИК-2 / ИК-3), B1-16 «Е́сли бы я была́…» (е́сли бы + quá khứ cho điều không có thật, so
+      với е́сли + tương lai của A2-19; бы trong lời ước, lời khuyên, lời nhờ lịch sự; бы không nhấn), B1-17 «Я хочу́,
+      что́бы…» (cùng chủ ngữ → nguyên thể, khác chủ ngữ → что́бы + quá khứ; lời nhờ gián tiếp; что́бы chỉ mục đích; что́бы
+      / что / что бы; ч + т đọc [ʂt]).
+    - **Minh hoạ:** `clinic`, `suitcase`, `space`, `neighbors` (mỗi Unit trong cấp một hình riêng).
+    - **Cặp thể:** разби́ть, проли́ть, заряди́ть, проспа́ть ở B1-15 trỏ tới dạng НСВ mới thêm vào lexicon B1 (разбива́ть,
+      пролива́ть, заряжа́ть, просыпа́ть) để cặp hai chiều. пожела́ть, покорми́ть không đánh dấu cặp vì dạng НСВ (жела́ть,
+      корми́ть) đã có ở A2 mà chưa trỏ lại; không sửa bài A2 trong khối này.
+    - **Dạng từ:** pymorphy3 chỉ biết quá khứ «промокну́л» cho промо́кнуть, trong khi dạng chuẩn là промо́к, промо́кла
+      (từ điển chính tả). Không ghi bảng quá khứ của từ này để khỏi báo sai; dạng chuẩn nêu trong ghi chú của từ.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện 6 trọng âm sai trong bản nháp (По́нятно, остали́сь, подаро́к,
+      проветри́вайте, просту́диться, са́ма) và 2 dạng không chuẩn (заря́дишь, заря́дят); đã sửa thành Поня́тно, оста́лись,
+      пода́рок, прове́тривайте, простуди́ться, сама́, заряди́шь, зарядя́т trước khi sinh audio. Validator bắt «Ха-ха» không
+      dấu và «что-то» thiếu trọng âm; đã viết lại câu hoặc thêm dấu (что́-то).
+    - **Văn hoá:** bảo hiểm y tế và giấy chứng nhận ốm, số 103 / 112, chữa cảm dân gian; «присе́сть на доро́жку»; truyện
+      «Ска́зка о рыбаке́ и ры́бке» (Пу́шкин, 1833, hết bản quyền; chỉ kể tóm tắt, không trích); điều ước đêm Giao thừa; giấy
+      báo tiền nhà, tục cho mèo vào nhà mới trước. Ghi «chưa kiểm» trong `docs/sources/b1.md`.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-4. **Duyệt mẫu:** thêm khối `b1-menh-lenh`; Unit đầu khối (B1-14) duyệt
+      toàn bộ.

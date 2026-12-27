@@ -1,0 +1,1956 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-17",
+  "level": "b1",
+  "order": 17,
+  "titleRu": "Я хочу́, что́бы…",
+  "titleVi": "Mong muốn, nhờ vả · что́бы",
+  "minutes": 60,
+  "art": "neighbors",
+  "topics": ["nhờ vả", "hàng xóm", "mục đích"],
+  "goals": [
+    "Nói mình muốn người khác làm gì bằng хочу́, что́бы…",
+    "Nhờ, yêu cầu và truyền lại lời nhờ của người khác.",
+    "Nói mục đích bằng что́бы và для того́, что́бы.",
+    "Phân biệt что́бы với что, và что́бы với что бы."
+  ],
+  "vocab": [
+    {
+      "id": "trebovat",
+      "ru": "тре́бовать",
+      "ipa": "ˈtrʲebəvətʲ",
+      "vi": ["đòi hỏi, yêu cầu (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "potrebovat",
+      "forms": {
+        "pres1sg": "тре́бую",
+        "pres2sg": "тре́буешь",
+        "pres3pl": "тре́буют",
+        "pastM": "тре́бовал",
+        "pastF": "тре́бовала",
+        "pastPl": "тре́бовали"
+      },
+      "note": "тре́бую, тре́буешь. тре́бовать (чего́, cách 2) / что́бы…",
+      "examples": [
+        {
+          "ru": "Преподава́тель тре́бует, что́бы мы не опа́здывали.",
+          "vi": "Giảng viên yêu cầu chúng mình không đi muộn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "potrebovat",
+      "ru": "потре́бовать",
+      "ipa": "pɐˈtrʲebəvətʲ",
+      "vi": ["đòi, yêu cầu (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "trebovat",
+      "forms": {
+        "pres1sg": "потре́бую",
+        "pres2sg": "потре́буешь",
+        "pres3pl": "потре́буют",
+        "pastM": "потре́бовал",
+        "pastF": "потре́бовала",
+        "pastPl": "потре́бовали"
+      },
+      "note": "потре́бую, потре́буешь.",
+      "examples": [
+        {
+          "ru": "Сосе́д потре́бовал, что́бы мы вы́ключили му́зыку.",
+          "vi": "Ông hàng xóm yêu cầu chúng mình tắt nhạc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nastaivat",
+      "ru": "наста́ивать",
+      "ipa": "nɐˈstaɪvətʲ",
+      "vi": ["khăng khăng, nài (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "наста́иваю",
+        "pres2sg": "наста́иваешь",
+        "pres3pl": "наста́ивают",
+        "pastM": "наста́ивал",
+        "pastF": "наста́ивала",
+        "pastPl": "наста́ивали"
+      },
+      "note": "наста́иваю, наста́иваешь. наста́ивать на (cách 6) / на том, что́бы…",
+      "examples": [
+        {
+          "ru": "Ма́ма наста́ивает, что́бы я ча́сто звони́ла.",
+          "vi": "Mẹ cứ nhất định bắt mình gọi điện thường xuyên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vazhno",
+      "ru": "ва́жно",
+      "ipa": "ˈvaʐnə",
+      "vi": ["quan trọng là"],
+      "pos": "pred",
+      "note": "ва́жно + nguyên thể (cùng chủ ngữ chung) hoặc ва́жно, что́бы + quá khứ.",
+      "examples": [
+        {
+          "ru": "Ва́жно, что́бы кот не был голо́дным.",
+          "vi": "Quan trọng là con mèo không bị đói."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "neobkhodimo",
+      "ru": "необходи́мо",
+      "ipa": "nʲɪɐbxɐˈdʲimə",
+      "vi": ["cần thiết phải, nhất thiết"],
+      "pos": "pred",
+      "note": "Trang trọng hơn ну́жно. Hay gặp trong thông báo, văn bản hành chính.",
+      "examples": [
+        {
+          "ru": "Необходи́мо, что́бы все пришли́ во́время.",
+          "vi": "Nhất thiết mọi người phải đến đúng giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozhelat",
+      "ru": "пожела́ть",
+      "ipa": "pəʐɨˈɫatʲ",
+      "vi": ["chúc (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пожела́ю",
+        "pres2sg": "пожела́ешь",
+        "pres3pl": "пожела́ют",
+        "pastM": "пожела́л",
+        "pastF": "пожела́ла",
+        "pastPl": "пожела́ли"
+      },
+      "note": "пожела́ю, пожела́ешь. пожела́ть кому́ (cách 3) чего́ (cách 2). НСВ: жела́ть.",
+      "examples": [
+        {
+          "ru": "Пожела́йте ей сча́стья!",
+          "vi": "Chúc chị ấy hạnh phúc nhé!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poruchenie",
+      "ru": "поруче́ние",
+      "ipa": "pərʊˈt͡ɕenʲɪje",
+      "vi": ["việc được nhờ, việc giao"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "поруче́ния",
+        "nomPl": "поруче́ния"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ для тебя́ ма́ленькое поруче́ние.",
+          "vi": "Mình có một việc nhỏ nhờ cậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokormit",
+      "ru": "покорми́ть",
+      "ipa": "pəkɐrˈmʲitʲ",
+      "vi": ["cho ăn (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "покормлю́",
+        "pres2sg": "поко́рмишь",
+        "pres3pl": "поко́рмят",
+        "pastM": "покорми́л",
+        "pastF": "покорми́ла",
+        "pastPl": "покорми́ли"
+      },
+      "note": "покормлю́, поко́рмишь. НСВ: корми́ть.",
+      "examples": [
+        {
+          "ru": "Покорми́, пожа́луйста, кота́ ве́чером.",
+          "vi": "Tối nhớ cho mèo ăn giúp mình nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prismatrivat",
+      "ru": "присма́тривать",
+      "ipa": "prʲɪˈsmatrʲɪvətʲ",
+      "vi": ["trông nom, để mắt (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "prismotret",
+      "forms": {
+        "pres1sg": "присма́триваю",
+        "pres2sg": "присма́триваешь",
+        "pres3pl": "присма́тривают",
+        "pastM": "присма́тривал",
+        "pastF": "присма́тривала",
+        "pastPl": "присма́тривали"
+      },
+      "note": "присма́триваю, присма́триваешь. присма́тривать за (cách 5).",
+      "examples": [
+        {
+          "ru": "Ба́бушка присма́тривает за вну́чкой.",
+          "vi": "Bà trông cháu gái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prismotret",
+      "ru": "присмотре́ть",
+      "ipa": "prʲɪsmɐˈtrʲetʲ",
+      "vi": ["trông giúp, để mắt (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "prismatrivat",
+      "forms": {
+        "pres1sg": "присмотрю́",
+        "pres2sg": "присмо́тришь",
+        "pres3pl": "присмо́трят",
+        "pastM": "присмотре́л",
+        "pastF": "присмотре́ла",
+        "pastPl": "присмотре́ли"
+      },
+      "note": "присмотрю́, присмо́тришь.",
+      "examples": [
+        {
+          "ru": "Ты не могла́ бы присмотре́ть за мои́м кото́м?",
+          "vi": "Cậu trông giúp mình con mèo được không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pochtovyj-yashchik",
+      "ru": "почто́вый я́щик",
+      "ipa": "pɐt͡ɕˈtovɨj ˈjæɕːɪk",
+      "vi": ["hộp thư"],
+      "pos": "phrase",
+      "note": "я́щик: cái hộp, ngăn kéo; щ đọc [ɕː] dài.",
+      "examples": [
+        {
+          "ru": "Вынима́й, пожа́луйста, по́чту из почто́вого я́щика.",
+          "vi": "Nhớ lấy thư trong hộp thư giúp tôi nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vynimat",
+      "ru": "вынима́ть",
+      "ipa": "vɨnʲɪˈmatʲ",
+      "vi": ["lấy ra (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vynut",
+      "forms": {
+        "pres1sg": "вынима́ю",
+        "pres2sg": "вынима́ешь",
+        "pres3pl": "вынима́ют",
+        "pastM": "вынима́л",
+        "pastF": "вынима́ла",
+        "pastPl": "вынима́ли"
+      },
+      "note": "вынима́ю, вынима́ешь.",
+      "examples": [
+        {
+          "ru": "Я вынима́ю по́чту ка́ждый ве́чер.",
+          "vi": "Tối nào mình cũng lấy thư."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vynut",
+      "ru": "вы́нуть",
+      "ipa": "ˈvɨnʊtʲ",
+      "vi": ["lấy ra (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vynimat",
+      "forms": {
+        "pres1sg": "вы́ну",
+        "pres2sg": "вы́нешь",
+        "pres3pl": "вы́нут",
+        "pastM": "вы́нул",
+        "pastF": "вы́нула",
+        "pastPl": "вы́нули"
+      },
+      "note": "вы́ну, вы́нешь. Mệnh lệnh: вы́нь(те).",
+      "examples": [
+        {
+          "ru": "Вы́нь ключ из су́мки.",
+          "vi": "Lấy chìa khoá trong túi ra đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zaplatit",
+      "ru": "заплати́ть",
+      "ipa": "zəpɫɐˈtʲitʲ",
+      "vi": ["trả tiền (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "заплачу́",
+        "pres2sg": "запла́тишь",
+        "pres3pl": "запла́тят",
+        "pastM": "заплати́л",
+        "pastF": "заплати́ла",
+        "pastPl": "заплати́ли"
+      },
+      "note": "заплачу́, запла́тишь. заплати́ть за (cách 4). НСВ: плати́ть.",
+      "examples": [
+        {
+          "ru": "Я сама́ заплачу́, когда́ верну́сь.",
+          "vi": "Tôi sẽ tự trả khi về."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "preduprezhdat",
+      "ru": "предупрежда́ть",
+      "ipa": "prʲɪdʊprʲɪʐˈdatʲ",
+      "vi": ["báo trước, cảnh báo (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "predupredit",
+      "forms": {
+        "pres1sg": "предупрежда́ю",
+        "pres2sg": "предупрежда́ешь",
+        "pres3pl": "предупрежда́ют",
+        "pastM": "предупрежда́л",
+        "pastF": "предупрежда́ла",
+        "pastPl": "предупрежда́ли"
+      },
+      "note": "предупрежда́ю, предупрежда́ешь.",
+      "examples": [
+        {
+          "ru": "Я всегда́ предупрежда́ю, е́сли опа́здываю.",
+          "vi": "Mình luôn báo trước nếu đến muộn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "predupredit",
+      "ru": "предупреди́ть",
+      "ipa": "prʲɪdʊprʲɪˈdʲitʲ",
+      "vi": ["báo trước (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "preduprezhdat",
+      "forms": {
+        "pres1sg": "предупрежу́",
+        "pres2sg": "предупреди́шь",
+        "pres3pl": "предупредя́т",
+        "pastM": "предупреди́л",
+        "pastF": "предупреди́ла",
+        "pastPl": "предупреди́ли"
+      },
+      "note": "предупрежу́, предупреди́шь. Chú ý д → ж ở ngôi 1.",
+      "examples": [
+        {
+          "ru": "Я предупреди́ла сосе́дей, что́бы они́ не волнова́лись.",
+          "vi": "Tôi đã báo trước với hàng xóm để họ khỏi lo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "serditsya",
+      "ru": "серди́ться",
+      "ipa": "sʲɪrˈdʲit͡sə",
+      "vi": ["giận, bực (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сержу́сь",
+        "pres2sg": "се́рдишься",
+        "pres3pl": "се́рдятся",
+        "pastM": "серди́лся",
+        "pastF": "серди́лась",
+        "pastPl": "серди́лись"
+      },
+      "note": "сержу́сь, се́рдишься. серди́ться на (cách 4). Chú ý д → ж.",
+      "examples": [
+        {
+          "ru": "Кот се́рдится, когда́ его́ беру́т на ру́ки.",
+          "vi": "Con mèo bực khi bị bế lên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poobeshchat",
+      "ru": "пообеща́ть",
+      "ipa": "pəɐbʲɪˈɕːatʲ",
+      "vi": ["hứa (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пообеща́ю",
+        "pres2sg": "пообеща́ешь",
+        "pres3pl": "пообеща́ют",
+        "pastM": "пообеща́л",
+        "pastF": "пообеща́ла",
+        "pastPl": "пообеща́ли"
+      },
+      "note": "пообеща́ю, пообеща́ешь. НСВ: обеща́ть.",
+      "examples": [
+        {
+          "ru": "Я пообеща́ла, что всё бу́дет в поря́дке.",
+          "vi": "Mình đã hứa là mọi thứ sẽ ổn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spokojno",
+      "ru": "споко́йно",
+      "ipa": "spɐˈkojnə",
+      "vi": ["yên tâm, bình tĩnh"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Мо́жете е́хать споко́йно.",
+          "vi": "Bác cứ yên tâm mà đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "s-udovolstviem",
+      "ru": "с удово́льствием",
+      "ipa": "s‿ʊdɐˈvolʲstvʲɪjem",
+      "vi": ["rất sẵn lòng"],
+      "pos": "phrase",
+      "note": "удово́льствие: niềm vui thích; с удово́льствием là cách nhận lời rất tự nhiên.",
+      "examples": [
+        {
+          "ru": "— Помо́жешь? — С удово́льствием!",
+          "vi": "— Giúp mình nhé? — Sẵn lòng!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "komandirovka",
+      "ru": "командиро́вка",
+      "ipa": "kəmənʲdʲɪˈrofkə",
+      "vi": ["chuyến công tác"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "командиро́вки",
+        "nomPl": "командиро́вки"
+      },
+      "note": "е́хать в командиро́вку; быть в командиро́вке.",
+      "examples": [
+        {
+          "ru": "Па́па уезжа́ет в командиро́вку на неде́лю.",
+          "vi": "Bố đi công tác một tuần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "golodnyj",
+      "ru": "голо́дный",
+      "ipa": "ɡɐˈɫodnɨj",
+      "vi": ["đói"],
+      "pos": "adj",
+      "forms": {
+        "fem": "голо́дная",
+        "neut": "голо́дное",
+        "plural": "голо́дные"
+      },
+      "note": "Dạng ngắn: го́лоден, голодна́.",
+      "examples": [
+        {
+          "ru": "Я голо́дная!",
+          "vi": "Mình đói rồi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dlya-togo-chtoby",
+      "ru": "для того́, что́бы",
+      "ipa": "dlʲə tɐˈvo ˈʂtobɨ",
+      "vi": ["để mà, nhằm (trang trọng)"],
+      "pos": "phrase",
+      "note": "Nghĩa như что́бы chỉ mục đích nhưng nặng hơn, hay dùng trong văn viết.",
+      "examples": [
+        {
+          "ru": "Я учу́ ру́сский для того́, что́бы учи́ться в Росси́и.",
+          "vi": "Mình học tiếng Nga để đi học ở Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kvitantsiya",
+      "ru": "квита́нция",
+      "ipa": "kvʲɪˈtant͡sɨjə",
+      "vi": ["giấy báo thu tiền, biên lai"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "квита́нции",
+        "nomPl": "квита́нции"
+      },
+      "note": "Ở Nga, giấy báo tiền điện, nước, nhà hằng tháng được bỏ vào hộp thư.",
+      "examples": [
+        {
+          "ru": "Квита́нции положи́ на стол, пожа́луйста.",
+          "vi": "Giấy báo tiền cháu cứ để lên bàn nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "reklama",
+      "ru": "рекла́ма",
+      "ipa": "rʲɪˈkɫamə",
+      "vi": ["quảng cáo"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "рекла́мы"
+      },
+      "examples": [
+        {
+          "ru": "В я́щике одна́ рекла́ма.",
+          "vi": "Trong hộp thư toàn quảng cáo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Một việc nhờ",
+    "situation": "Bà hàng xóm Nina Petrovna sắp đi Kazan thăm con gái và nhờ Lan trông nhà, trông mèo.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "nina",
+        "name": "Ни́на Петро́вна",
+        "role": "bà hàng xóm",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "nina",
+        "ru": "Лан, здра́вствуй! У меня́ к тебе́ ма́ленькая про́сьба.",
+        "vi": "Lan, chào cháu! Bác có việc nhỏ muốn nhờ cháu."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Здра́вствуйте, Ни́на Петро́вна! Коне́чно, что ну́жно?",
+        "vi": "Cháu chào bác Nina Petrovna! Vâng ạ, bác cần gì ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Дочь хо́чет, что́бы я прие́хала к ней в Каза́нь на две неде́ли. У неё родила́сь вну́чка!",
+        "vi": "Con gái bác muốn bác sang Kazan với nó hai tuần. Nó vừa sinh cháu gái!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Поздравля́ю! Как здо́рово!",
+        "vi": "Cháu chúc mừng bác! Tuyệt quá!"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Спаси́бо! Я хочу́, что́бы ты присмотре́ла за мои́м кото́м. Мо́жно?",
+        "vi": "Cảm ơn cháu! Bác muốn cháu trông giúp con mèo của bác. Được không cháu?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "С удово́льствием. Что на́до де́лать?",
+        "vi": "Cháu rất sẵn lòng. Cháu cần làm gì ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Са́мое ва́жное — что́бы он не был голо́дным. Корми́ его́ у́тром и ве́чером.",
+        "vi": "Quan trọng nhất là nó đừng bị đói. Cháu cho nó ăn sáng và tối nhé."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́. А цветы́ полива́ть?",
+        "vi": "Vâng. Thế còn tưới hoa ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Да, пожа́луйста. И ещё я прошу́, что́бы ты вынима́ла по́чту из почто́вого я́щика. Там бу́дут квита́нции.",
+        "vi": "Ừ, cháu tưới giúp bác. Bác còn nhờ cháu lấy thư trong hộp thư. Sẽ có giấy báo tiền."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А что де́лать с рекла́мой?",
+        "vi": "Thế quảng cáo thì cháu làm gì ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Рекла́ма мне не нужна́. А квита́нции положи́ на стол, я сама́ заплачу́, когда́ верну́сь.",
+        "vi": "Quảng cáo bác không cần. Còn giấy báo tiền cháu để lên bàn, bác về sẽ tự trả."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Поня́тно. Вы оста́вите мне ключ?",
+        "vi": "Cháu hiểu rồi. Bác để lại chìa khoá cho cháu chứ ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Вот ключ. Я уже́ предупреди́ла сосе́дей, что́бы они́ не волнова́лись, е́сли уви́дят тебя́.",
+        "vi": "Chìa đây. Bác đã báo trước với hàng xóm để họ không lo nếu thấy cháu."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Не беспоко́йтесь, всё бу́дет в поря́дке. Мо́жете е́хать споко́йно.",
+        "vi": "Bác đừng lo, mọi thứ sẽ ổn ạ. Bác cứ yên tâm mà đi."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Спаси́бо тебе́ большо́е! Ой, ещё одно́: кот се́рдится, когда́ его́ беру́т на ру́ки.",
+        "vi": "Cảm ơn cháu nhiều lắm! À, còn một điều: con mèo bực khi bị bế lên đấy."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́, не бу́ду. Переда́йте до́чери приве́т и пожела́йте ей сча́стья!",
+        "vi": "Vâng, cháu sẽ không bế. Bác cho cháu gửi lời chào chị và chúc chị hạnh phúc ạ!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Хочу́, что́бы ты…: muốn người khác làm gì",
+      "id": "b1-17.g.khochu-chtoby",
+      "summary": "Khi người muốn và người làm là MỘT, dùng nguyên thể: Я хочу́ пое́хать. Khi là HAI người khác nhau, dùng что́бы + động từ quá khứ: Я хочу́, что́бы ты пое́хала. Dạng quá khứ ở đây không chỉ thời gian quá khứ, mà là dạng bắt buộc sau что́бы. Cùng mẫu này: проси́ть, сове́товать, сказа́ть, тре́бовать, наста́ивать (на том), что́бы…; ва́жно, ну́жно, необходи́мо, что́бы… Lời nhờ gián tiếp cũng vậy: «Покорми́ кота́!» → Она́ попроси́ла, что́бы я покорми́ла кота́.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Một người hay hai người?",
+          "head": ["Cùng một người (nguyên thể)", "Hai người khác nhau (что́бы + quá khứ)"],
+          "rows": [
+            ["Я хочу́ пое́хать в Каза́нь.", "Дочь хо́чет, что́бы я прие́хала."],
+            ["Ва́жно не опа́здывать.", "Ва́жно, что́бы все пришли́ во́время."],
+            ["Мы хоти́м отдохну́ть.", "Ма́ма хо́чет, что́бы мы отдохну́ли."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Lời nhờ trực tiếp → gián tiếp",
+          "head": ["Trực tiếp", "Gián tiếp"],
+          "rows": [
+            ["«Покорми́ кота́!»", "Она́ попроси́ла, что́бы я покорми́ла кота́."],
+            ["«Не опа́здывайте!»", "Преподава́тель тре́бует, что́бы мы не опа́здывали."],
+            ["«Позвони́ ма́ме!»", "Па́па сказа́л, что́бы я позвони́ла ма́ме."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Hai lỗi hay gặp",
+          "text": "Sai: Я хочу́, что́бы я пое́хала (cùng một người → Я хочу́ пое́хать). Sai: Я хочу́, что ты пое́дешь (cần что́бы và quá khứ: что́бы ты пое́хала)."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "сказа́ть, что hay сказа́ть, что́бы?",
+          "text": "Он сказа́л, что ты пришла́ = anh ấy kể rằng cậu đã đến (thông tin). Он сказа́л, что́бы ты пришла́ = anh ấy bảo cậu đến (yêu cầu)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я хочу́, что́бы ты присмотре́ла за мои́м кото́м.",
+              "vi": "Bác muốn cháu trông giúp con mèo của bác."
+            },
+            {
+              "ru": "Я прошу́, что́бы ты вынима́ла по́чту.",
+              "vi": "Bác nhờ cháu lấy thư."
+            },
+            {
+              "ru": "Ма́ма наста́ивает, что́бы я ча́сто звони́ла.",
+              "vi": "Mẹ cứ nhất định bắt mình gọi điện thường xuyên."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ cần ghép: «Bác muốn cháu trông mèo», không có từ nối, động từ không đổi. Tiếng Nga bắt buộc что́бы và động từ quá khứ: Я хочу́, что́бы ты присмотре́ла.",
+        "«Anh ấy bảo cậu đến» và «Anh ấy kể là cậu đã đến» trong tiếng Việt khác nhau qua từ «bảo/kể». Tiếng Nga phân biệt bằng что́бы (yêu cầu) và что (thông tin)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "что́бы chỉ mục đích; что́бы và что бы",
+      "id": "b1-17.g.chtoby-goal",
+      "summary": "что́бы còn có nghĩa «để»: Я учу́ ру́сский, что́бы учи́ться в Росси́и (cùng chủ ngữ → nguyên thể). Я оста́вила ключ, что́бы ты могла́ войти́ (khác chủ ngữ → quá khứ). Văn viết trang trọng: для того́, что́бы. Trả lời câu hỏi заче́м? Viết liền что́бы là liên từ; viết rời что бы là đại từ что + бы: Что бы ты сде́лала на моём ме́сте? (Cậu sẽ làm gì?)",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chỉ mục đích",
+          "head": ["Mẫu", "Ví dụ"],
+          "rows": [
+            ["что́бы + nguyên thể", "Я пришла́, что́бы помо́чь."],
+            ["что́бы + quá khứ", "Я оста́вила ключ, что́бы ты могла́ войти́."],
+            ["для того́, что́бы + …", "Я учу́ ру́сский для того́, что́бы учи́ться в Росси́и."],
+            ["для + cách 2 (danh từ)", "Э́то пода́рок для вну́чки."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Mẹo phân biệt что́бы và что бы",
+          "text": "Thử bỏ бы: nếu còn lại câu hỏi hoặc mệnh đề với «cái gì» (Что ты сде́лала?) thì là hai từ: что бы. Nếu không, là một từ что́бы."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я предупреди́ла сосе́дей, что́бы они́ не волнова́лись.",
+              "vi": "Tôi đã báo trước với hàng xóm để họ khỏi lo."
+            },
+            {
+              "ru": "Заче́м ты идёшь в магази́н? — Что́бы купи́ть хлеб.",
+              "vi": "Cậu đi cửa hàng làm gì? — Để mua bánh mì."
+            },
+            {
+              "ru": "Что бы ты сде́лала на моём ме́сте?",
+              "vi": "Ở vào chỗ mình thì cậu sẽ làm gì?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «để» cho cả hai: «Mình đến để giúp», «Mình để chìa khoá để cậu vào được». Tiếng Nga đổi dạng động từ theo chủ ngữ: cùng người → nguyên thể, khác người → quá khứ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Đọc что́бы, что бы",
+    "id": "b1-17.pr.chtoby",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong что́бы và что, tổ hợp ч + т đọc là [ʂt]: что́бы [ˈʂtobɨ]. Trọng âm ở о, бы đọc lướt."
+      },
+      {
+        "kind": "p",
+        "text": "что бы (hai từ) đọc gần như что́бы, nhưng trong câu hỏi Что бы ты сде́лала? từ để hỏi что được nhấn và giọng lên rồi hạ (ИК-2). Liên từ что́бы thì không mang nhấn của câu."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay đọc «chơ-tô-bư» theo mặt chữ. Hãy đọc liền một âm tiết đầu [ʂto] và để бы nhẹ như hơi thở."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Я хочу́, что́бы ты пришла́.",
+        "vi": "Mình muốn cậu đến."
+      },
+      {
+        "ru": "Я пришла́, что́бы помо́чь.",
+        "vi": "Mình đến để giúp."
+      },
+      {
+        "ru": "Что бы ты сде́лала?",
+        "vi": "Cậu sẽ làm gì?",
+        "ik": [
+          {
+            "word": "Что",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Ва́жно, что́бы все пришли́ во́время.",
+        "vi": "Quan trọng là mọi người đến đúng giờ."
+      }
+    ],
+    "exercises": ["b1-17.p17", "b1-17.p18", "b1-17.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-17.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "поруче́ние",
+          "right": "việc được nhờ"
+        },
+        {
+          "left": "квита́нция",
+          "right": "giấy báo thu tiền"
+        },
+        {
+          "left": "рекла́ма",
+          "right": "quảng cáo"
+        },
+        {
+          "left": "командиро́вка",
+          "right": "chuyến công tác"
+        },
+        {
+          "left": "почто́вый я́щик",
+          "right": "hộp thư"
+        },
+        {
+          "left": "голо́дный",
+          "right": "đói"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "присмотре́ть",
+          "right": "trông giúp"
+        },
+        {
+          "left": "предупреди́ть",
+          "right": "báo trước"
+        },
+        {
+          "left": "потре́бовать",
+          "right": "yêu cầu, đòi"
+        },
+        {
+          "left": "вы́нуть",
+          "right": "lấy ra"
+        },
+        {
+          "left": "пообеща́ть",
+          "right": "hứa"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 1,
+      "text": "Я хочу́, что́бы ты [[0]] ко мне в го́сти.",
+      "translation": "Mình muốn cậu đến nhà mình chơi.",
+      "gaps": [
+        {
+          "answers": ["пришла́"],
+          "options": ["пришла́", "придёшь", "прийти́"],
+          "traps": [
+            {
+              "answer": "придёшь",
+              "explain": "Sau что́бы không dùng tương lai, mà dùng quá khứ."
+            },
+            {
+              "answer": "прийти́",
+              "explain": "Hai người khác nhau → что́бы + quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 1,
+      "text": "Я хочу́ [[0]] в Каза́нь.",
+      "translation": "Mình muốn đi Kazan.",
+      "gaps": [
+        {
+          "answers": ["пое́хать"],
+          "options": ["пое́хать", "что́бы пое́хала"],
+          "traps": [
+            {
+              "answer": "что́бы пое́хала",
+              "explain": "Cùng một người muốn và đi → nguyên thể."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "text": "Па́па сказа́л, [[0]] я позвони́ла ма́ме.",
+      "translation": "Bố bảo mình gọi điện cho mẹ.",
+      "gaps": [
+        {
+          "answers": ["что́бы"],
+          "options": ["что́бы", "что"],
+          "traps": [
+            {
+              "answer": "что",
+              "explain": "Đây là lời bảo, yêu cầu → что́бы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p06",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "text": "Па́па сказа́л, [[0]] ма́ма уже́ прие́хала.",
+      "translation": "Bố kể là mẹ đã về rồi.",
+      "gaps": [
+        {
+          "answers": ["что"],
+          "options": ["что", "что́бы"],
+          "traps": [
+            {
+              "answer": "что́бы",
+              "explain": "Đây là thông tin, không phải yêu cầu → что."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "text": "Преподава́тель тре́бует, что́бы мы не [[0]].",
+      "translation": "Giảng viên yêu cầu chúng mình không đi muộn.",
+      "gaps": [
+        {
+          "answers": ["опа́здывали"],
+          "options": ["опа́здывали", "опа́здываем", "опа́здывать"],
+          "traps": [
+            {
+              "answer": "опа́здываем",
+              "explain": "Sau что́бы dùng quá khứ."
+            },
+            {
+              "answer": "опа́здывать",
+              "explain": "Hai chủ ngữ khác nhau → quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.chtoby-goal",
+      "difficulty": 2,
+      "text": "Я пришла́, что́бы [[0]] тебе́.",
+      "translation": "Mình đến để giúp cậu.",
+      "gaps": [
+        {
+          "answers": ["помо́чь"],
+          "options": ["помо́чь", "помогла́", "помогу́"],
+          "traps": [
+            {
+              "answer": "помогла́",
+              "explain": "Cùng một người (я пришла́, я помогу́) → nguyên thể."
+            },
+            {
+              "answer": "помогу́",
+              "explain": "Sau что́бы không dùng tương lai."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.chtoby-goal",
+      "difficulty": 2,
+      "text": "Я оста́вила ключ, что́бы ты [[0]] войти́.",
+      "translation": "Mình để lại chìa khoá để cậu vào được.",
+      "gaps": [
+        {
+          "answers": ["могла́"],
+          "options": ["могла́", "мо́жешь", "мочь"],
+          "traps": [
+            {
+              "answer": "мо́жешь",
+              "explain": "Sau что́бы dùng quá khứ."
+            },
+            {
+              "answer": "мочь",
+              "explain": "Khác chủ ngữ (я / ты) → quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p10",
+      "type": "inflect",
+      "instruction": "Viết động từ ở dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "text": "Ма́ма хо́чет, что́бы мы [[0]] ле́том.",
+      "translation": "Mẹ muốn chúng mình nghỉ ngơi vào mùa hè.",
+      "gaps": [
+        {
+          "base": "отдохну́ть",
+          "form": "quá khứ, số nhiều",
+          "answers": ["отдохну́ли"],
+          "traps": [
+            {
+              "answer": "отдохнём",
+              "explain": "Sau что́бы dùng quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "prompt": "«Bác muốn cháu trông mèo» là:",
+      "options": [
+        {
+          "text": "Я хочу́, что́бы ты присмотре́ла за кото́м.",
+          "correct": true,
+          "explain": "Hai người → что́бы + quá khứ."
+        },
+        {
+          "text": "Я хочу́, что ты присмо́тришь за кото́м.",
+          "correct": false,
+          "explain": "Cần что́бы và quá khứ."
+        },
+        {
+          "text": "Я хочу́ ты присмотре́ть за кото́м.",
+          "correct": false,
+          "explain": "Không ghép thẳng được như tiếng Việt."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.chtoby-goal",
+      "difficulty": 2,
+      "prompt": "Viết đúng chỗ nào?",
+      "options": [
+        {
+          "text": "Что бы ты сде́лала на моём ме́сте?",
+          "correct": true,
+          "explain": "Câu hỏi «cái gì» → hai từ что бы."
+        },
+        {
+          "text": "Что́бы ты сде́лала на моём ме́сте?",
+          "correct": false,
+          "explain": "Bỏ бы vẫn còn câu hỏi «Что ты сде́лала?» → viết rời."
+        },
+        {
+          "text": "Что бы ты сде́лаешь на моём ме́сте?",
+          "correct": false,
+          "explain": "Sau бы dùng quá khứ: сде́лала."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p13",
+      "type": "transform",
+      "instruction": "Chuyển lời nhờ sang gián tiếp.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "source": "Ни́на Петро́вна: «Покорми́ кота́!»",
+      "task": "Bắt đầu: Ни́на Петро́вна попроси́ла, что́бы я…",
+      "answers": [
+        "Ни́на Петро́вна попроси́ла, что́бы я покорми́ла кота́.",
+        "Ни́на Петро́вна попроси́ла, что́бы я покорми́л кота́."
+      ],
+      "traps": [
+        {
+          "answer": "Ни́на Петро́вна попроси́ла, что́бы я покормлю́ кота́.",
+          "explain": "Sau что́бы dùng quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "explain": "Hai người khác nhau → что́бы, không phải что.",
+      "sentence": "Я прошу́, что ты вынима́ла по́чту.",
+      "errorIndex": 2,
+      "corrections": ["что́бы"],
+      "translation": "Bác nhờ cháu lấy thư.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "sentence": "Дочь хо́чет, что́бы я прие́хала к ней.",
+      "translation": "Con gái muốn tôi đến với nó.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-17.g.chtoby-goal",
+      "difficulty": 2,
+      "prompt": "Mình học tiếng Nga để đi học ở Nga.",
+      "answers": [
+        "Я учу́ ру́сский язы́к, что́бы учи́ться в Росси́и.",
+        "Я учу́ ру́сский, что́бы учи́ться в Росси́и.",
+        "Я учу́ ру́сский язы́к для того́, что́бы учи́ться в Росси́и.",
+        "Я учу́ ру́сский для того́, что́бы учи́ться в Росси́и."
+      ],
+      "traps": [
+        {
+          "answer": "Я учу́ ру́сский, что́бы учи́лась в Росси́и.",
+          "explain": "Cùng một người → nguyên thể учи́ться."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Я хочу́, что́бы ты пришла́."
+      },
+      "prompt": "Tổ hợp ч + т trong что́бы đọc thế nào?",
+      "options": [
+        {
+          "text": "[ʂt]",
+          "correct": true,
+          "explain": "ч + т trong что, что́бы đọc là [ʂt]."
+        },
+        {
+          "text": "[t͡ɕt]",
+          "correct": false,
+          "explain": "Không đọc theo mặt chữ."
+        },
+        {
+          "text": "[t͡ɕ]",
+          "correct": false,
+          "explain": "Vẫn có [t]: [ˈʂtobɨ]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "что́бы, тре́бует, присмотре́ла, предупреди́ла, квита́нции, рекла́ма, командиро́вка, наста́ивает.",
+      "words": [
+        "что́бы",
+        "тре́бует",
+        "присмотре́ла",
+        "предупреди́ла",
+        "квита́нции",
+        "рекла́ма",
+        "командиро́вка",
+        "наста́ивает"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong câu «Что бы ты сде́лала?», từ nào được nhấn mạnh nhất (ИК-2)?",
+      "options": [
+        {
+          "text": "Что",
+          "correct": true,
+          "explain": "Từ để hỏi mang nhấn của câu hỏi ИК-2."
+        },
+        {
+          "text": "бы",
+          "correct": false,
+          "explain": "бы không bao giờ được nhấn."
+        },
+        {
+          "text": "ты",
+          "correct": false,
+          "explain": "Nhấn câu ở từ để hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "— Помо́жешь мне? — С [[0]]!",
+      "translation": "— Giúp mình nhé? — Sẵn lòng!",
+      "gaps": [
+        {
+          "answers": ["удово́льствием"],
+          "options": ["удово́льствием", "поруче́нием", "рекла́мой"],
+          "traps": [
+            {
+              "answer": "поруче́нием",
+              "explain": "Cụm cố định: с удово́льствием."
+            },
+            {
+              "answer": "рекла́мой",
+              "explain": "Cụm cố định: с удово́льствием."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Присмотри́ за ко́шкой» nghĩa là:",
+      "options": [
+        {
+          "text": "Trông con mèo giúp mình.",
+          "correct": true,
+          "explain": "присмотре́ть за (cách 5): trông nom."
+        },
+        {
+          "text": "Nhìn con mèo kìa.",
+          "correct": false,
+          "explain": "Nhìn là посмотри́ на."
+        },
+        {
+          "text": "Cho mèo ăn đi.",
+          "correct": false,
+          "explain": "Cho ăn là покорми́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Лан, здра́вствуй! У меня́ к тебе́ ма́ленькая про́сьба.",
+        "Я хочу́, что́бы ты присмотре́ла за мои́м кото́м.",
+        "Са́мое ва́жное — что́бы он не был голо́дным.",
+        "Вы оста́вите мне ключ?",
+        "Переда́йте до́чери приве́т и пожела́йте ей сча́стья!"
+      ],
+      "translation": [
+        "Lan, chào cháu! Bác có việc nhỏ muốn nhờ cháu.",
+        "Bác muốn cháu trông giúp con mèo của bác.",
+        "Quan trọng nhất là nó đừng bị đói.",
+        "Bác để lại chìa khoá cho cháu chứ ạ?",
+        "Bác cho cháu gửi lời chào chị và chúc chị hạnh phúc ạ!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Объявле́ние. В сре́ду с девяти́ до пяти́ в до́ме не бу́дет воды́. Мы про́сим, что́бы вы не забы́ли об э́том. Необходи́мо, что́бы в э́тот день все кра́ны бы́ли закры́ты.",
+      "translation": "Thông báo. Thứ tư từ chín giờ đến năm giờ, toà nhà sẽ mất nước. Chúng tôi đề nghị các hộ đừng quên việc này. Nhất thiết trong ngày đó tất cả vòi nước phải được khoá.",
+      "statements": [
+        {
+          "text": "Thứ tư toà nhà sẽ mất nước cả ngày lẫn đêm.",
+          "answer": "false",
+          "explain": "Chỉ с девяти́ до пяти́."
+        },
+        {
+          "text": "Mọi vòi nước phải được khoá.",
+          "answer": "true",
+          "explain": "Необходи́мо, что́бы… все кра́ны бы́ли закры́ты."
+        },
+        {
+          "text": "Nước bị cắt vì sửa đường ống.",
+          "answer": "ni",
+          "explain": "Thông báo không nói lý do."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-17.g.khochu-chtoby",
+      "difficulty": 2,
+      "prompt": "Mẹ muốn mình gọi điện thường xuyên.",
+      "answers": [
+        "Ма́ма хо́чет, что́бы я ча́сто звони́ла.",
+        "Ма́ма хо́чет, что́бы я ча́сто звони́л.",
+        "Ма́ма хо́чет, что́бы я звони́ла ча́сто."
+      ],
+      "traps": [
+        {
+          "answer": "Ма́ма хо́чет, что я ча́сто звоню́.",
+          "explain": "Hai người → что́бы + quá khứ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-17.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn đi công tác và muốn nhờ bạn cùng phòng tưới hoa. Bạn nói:",
+      "options": [
+        {
+          "text": "Ты не могла́ бы полива́ть цветы́, пока́ я в командиро́вке?",
+          "correct": true,
+          "explain": "Lời nhờ lịch sự với бы (B1-16)."
+        },
+        {
+          "text": "Я хочу́ полива́ть цветы́.",
+          "correct": false,
+          "explain": "Câu này nói chính bạn muốn tưới."
+        },
+        {
+          "text": "Ты полива́ла цветы́ в командиро́вке.",
+          "correct": false,
+          "explain": "Câu kể, không phải lời nhờ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: lời nhắn của cô giáo",
+    "intro": "Cô Vera Ivanovna để lại lời nhắn cho sinh viên trước chuyến tham quan.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте, студе́нты! Э́то Ве́ра Ива́новна. В суббо́ту у нас экску́рсия в Су́здаль. Я прошу́, что́бы все пришли́ к университе́ту в во́семь часо́в. Ва́жно, что́бы у ка́ждого был с собо́й па́спорт. Возьми́те во́ду и что́-нибудь пое́сть, что́бы не быть голо́дными в доро́ге. Е́сли кто́-то не смо́жет пое́хать, предупреди́те меня́ зара́нее, что́бы я не ждала́. До суббо́ты!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chào các em sinh viên! Cô là Vera Ivanovna. Thứ bảy này chúng ta đi tham quan Suzdal. Cô đề nghị mọi người có mặt ở trường lúc tám giờ. Quan trọng là ai cũng mang theo hộ chiếu. Các em mang nước và chút gì để ăn, để không bị đói dọc đường. Nếu ai không đi được, hãy báo trước cho cô để cô khỏi chờ. Hẹn gặp thứ bảy!",
+    "exercises": [
+      {
+        "id": "b1-17.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте, студе́нты! Э́то Ве́ра Ива́новна. В суббо́ту у нас экску́рсия в Су́здаль. Я прошу́, что́бы все пришли́ к университе́ту в во́семь часо́в. Ва́жно, что́бы у ка́ждого был с собо́й па́спорт. Возьми́те во́ду и что́-нибудь пое́сть, что́бы не быть голо́дными в доро́ге. Е́сли кто́-то не смо́жет пое́хать, предупреди́те меня́ зара́нее, что́бы я не ждала́. До суббо́ты!",
+          "voice": "xenia"
+        },
+        "prompt": "Mấy giờ phải có mặt ở trường?",
+        "options": [
+          {
+            "text": "Tám giờ",
+            "correct": true,
+            "explain": "в во́семь часо́в."
+          },
+          {
+            "text": "Chín giờ",
+            "correct": false,
+            "explain": "Bài nói во́семь."
+          },
+          {
+            "text": "Bảy giờ",
+            "correct": false,
+            "explain": "Bài nói во́семь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте, студе́нты! Э́то Ве́ра Ива́новна. В суббо́ту у нас экску́рсия в Су́здаль. Я прошу́, что́бы все пришли́ к университе́ту в во́семь часо́в. Ва́жно, что́бы у ка́ждого был с собо́й па́спорт. Возьми́те во́ду и что́-нибудь пое́сть, что́бы не быть голо́дными в доро́ге. Е́сли кто́-то не смо́жет пое́хать, предупреди́те меня́ зара́нее, что́бы я не ждала́. До суббо́ты!",
+          "voice": "xenia"
+        },
+        "prompt": "Ai cũng phải mang theo gì?",
+        "options": [
+          {
+            "text": "Hộ chiếu",
+            "correct": true,
+            "explain": "Ва́жно, что́бы у ка́ждого был с собо́й па́спорт."
+          },
+          {
+            "text": "Vé tàu",
+            "correct": false,
+            "explain": "Bài không nói vé."
+          },
+          {
+            "text": "Tiền",
+            "correct": false,
+            "explain": "Bài không nói tiền."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте, студе́нты! Э́то Ве́ра Ива́новна. В суббо́ту у нас экску́рсия в Су́здаль. Я прошу́, что́бы все пришли́ к университе́ту в во́семь часо́в. Ва́жно, что́бы у ка́ждого был с собо́й па́спорт. Возьми́те во́ду и что́-нибудь пое́сть, что́бы не быть голо́дными в доро́ге. Е́сли кто́-то не смо́жет пое́хать, предупреди́те меня́ зара́нее, что́бы я не ждала́. До суббо́ты!",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao phải báo trước nếu không đi?",
+        "options": [
+          {
+            "text": "Để cô giáo khỏi chờ",
+            "correct": true,
+            "explain": "что́бы я не ждала́."
+          },
+          {
+            "text": "Để trả lại tiền",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          },
+          {
+            "text": "Để đổi ngày",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я прошу́, что́бы все пришли́ во́время.",
+          "voice": "xenia"
+        },
+        "answers": ["Я прошу́, что́бы все пришли́ во́время."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: nhờ và truyền lời nhờ",
+    "intro": "Nghe mẫu rồi đọc theo. ч + т trong что́бы đọc [ʂt]; бы đọc lướt.",
+    "lines": [
+      {
+        "ru": "У меня́ к тебе́ ма́ленькая про́сьба.",
+        "vi": "Mình có việc nhỏ muốn nhờ cậu."
+      },
+      {
+        "ru": "Я хочу́, что́бы ты присмотре́ла за мои́м кото́м.",
+        "vi": "Mình muốn cậu trông giúp con mèo của mình."
+      },
+      {
+        "ru": "Ва́жно, что́бы он не был голо́дным.",
+        "vi": "Quan trọng là nó không bị đói."
+      },
+      {
+        "ru": "Не беспоко́йтесь, всё бу́дет в поря́дке.",
+        "vi": "Bác đừng lo, mọi thứ sẽ ổn."
+      },
+      {
+        "ru": "С удово́льствием!",
+        "vi": "Rất sẵn lòng!"
+      }
+    ],
+    "tasks": [
+      "Bạn sắp về Việt Nam một tháng. Nhờ bạn cùng phòng ba việc, dùng Я хочу́, что́бы… / Я прошу́, что́бы…",
+      "Kể lại cho người khác: hôm qua thầy cô, bố mẹ hoặc bạn bè đã nhờ bạn làm gì (… попроси́л(а), что́бы я…).",
+      "Nói về mục đích: bạn học tiếng Nga để làm gì? Dùng ít nhất ba câu với что́бы."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: mẩu nhắn nhờ trông nhà",
+    "exercises": [
+      {
+        "id": "b1-17.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Bạn đi công tác một tuần. Viết mẩu nhắn 60–100 từ cho bạn hoặc hàng xóm, nhờ họ trông nhà. Dùng ít nhất bốn câu có что́бы (muốn người khác làm gì, hoặc chỉ mục đích).",
+        "sample": "Ди́ма, приве́т! Я уезжа́ю в командиро́вку на неде́лю, и у меня́ к тебе́ про́сьба. Я хочу́, что́бы ты присмотре́л за мое́й кварти́рой. Ключ я оста́вила у сосе́дки, что́бы ты мог войти́. Пожа́луйста, корми́ ко́шку у́тром и ве́чером: ва́жно, что́бы она́ не была́ голо́дной. Ещё я прошу́, что́бы ты вынима́л по́чту из я́щика. Квита́нции положи́ на стол, а рекла́ма мне не нужна́. Е́сли что́-то случи́тся, сра́зу звони́. Спаси́бо тебе́ большо́е! Лан.",
+        "sampleTranslation": "Dima, chào cậu! Mình đi công tác một tuần và có việc muốn nhờ cậu. Mình muốn cậu trông giúp căn hộ của mình. Mình để chìa khoá ở chỗ chị hàng xóm để cậu vào được. Cậu cho mèo ăn sáng và tối nhé: quan trọng là nó không bị đói. Mình còn nhờ cậu lấy thư trong hộp. Giấy báo tiền thì để lên bàn, còn quảng cáo mình không cần. Có chuyện gì thì gọi mình ngay. Cảm ơn cậu nhiều lắm! Lan.",
+        "criteria": [
+          "Có ít nhất bốn câu với что́бы, động từ sau что́бы đúng (nguyên thể hoặc quá khứ).",
+          "Không lẫn что và что́бы.",
+          "Có lời chào, lời cảm ơn, tên người viết.",
+          "Từ 60 từ trở lên."
+        ],
+        "minWords": 60,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-17.g.chtoby-goal",
+        "difficulty": 2,
+        "prompt": "Tôi đã báo trước với hàng xóm để họ khỏi lo.",
+        "answers": [
+          "Я предупреди́ла сосе́дей, что́бы они́ не волнова́лись.",
+          "Я предупреди́л сосе́дей, что́бы они́ не волнова́лись."
+        ],
+        "traps": [
+          {
+            "answer": "Я предупреди́ла сосе́дей, что́бы они́ не бу́дут волнова́ться.",
+            "explain": "Sau что́бы dùng quá khứ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: tình làng nghĩa xóm ở chung cư Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở các khu chung cư Nga, nhất là với người lớn tuổi, việc nhờ hàng xóm tưới cây, cho mèo ăn, lấy thư khi đi vắng là chuyện bình thường. Nhiều gia đình gửi một chìa khoá dự phòng cho hàng xóm tin cậy."
+      },
+      {
+        "kind": "p",
+        "text": "Giấy báo tiền điện, nước, phí nhà ở hằng tháng thường được bỏ vào hộp thư ở tầng một, nên người đi vắng lâu hay nhờ người khác lấy thư giúp. Ngày nay nhiều người trả tiền qua ứng dụng, nhưng giấy báo vẫn được gửi."
+      },
+      {
+        "kind": "p",
+        "text": "Có một tục lệ vui khi dọn vào nhà mới: «пусти́ть ко́шку пе́рвой» (cho mèo vào nhà trước tiên). Người ta tin rằng con mèo sẽ mang lại may mắn cho ngôi nhà."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Người Việt cũng có câu «Bán anh em xa, mua láng giềng gần». Khi nhờ người lớn tuổi ở Nga, nên nói lịch sự với вы và tên kèm phụ danh, như Lan nói với Ни́на Петро́вна."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Khi nào", "Ví dụ"],
+      "rows": [
+        ["хочу́ + nguyên thể", "cùng một người", "Я хочу́ пое́хать."],
+        ["хочу́, что́бы + quá khứ", "hai người khác nhau", "Я хочу́, что́бы ты пое́хала."],
+        [
+          "проси́ть / сказа́ть / тре́бовать, что́бы…",
+          "lời nhờ, yêu cầu gián tiếp",
+          "Она́ попроси́ла, что́бы я покорми́ла кота́."
+        ],
+        ["сказа́ть, что…", "kể thông tin", "Он сказа́л, что ты пришла́."],
+        ["что́бы + nguyên thể / quá khứ", "mục đích «để»", "Я пришла́, что́бы помо́чь."],
+        ["что бы (hai từ)", "что + бы: «cái gì… sẽ»", "Что бы ты сде́лала?"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-17.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-17.g.khochu-chtoby",
+        "difficulty": 1,
+        "text": "Я хочу́, что́бы ты [[0]] мне.",
+        "translation": "Mình muốn cậu gọi cho mình.",
+        "gaps": [
+          {
+            "answers": ["позвони́ла"],
+            "options": ["позвони́ла", "позвони́шь"],
+            "traps": [
+              {
+                "answer": "позвони́шь",
+                "explain": "Sau что́бы dùng quá khứ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-17.g.khochu-chtoby",
+        "difficulty": 1,
+        "text": "Я хочу́ [[0]] в Москву́.",
+        "translation": "Mình muốn đi Moskva.",
+        "gaps": [
+          {
+            "answers": ["пое́хать"],
+            "options": ["пое́хать", "что́бы пое́хала"],
+            "traps": [
+              {
+                "answer": "что́бы пое́хала",
+                "explain": "Cùng một người → nguyên thể."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-17.g.khochu-chtoby",
+        "difficulty": 2,
+        "text": "Ма́ма сказа́ла, [[0]] я купи́ла хлеб.",
+        "translation": "Mẹ bảo mình mua bánh mì.",
+        "gaps": [
+          {
+            "answers": ["что́бы"],
+            "options": ["что́бы", "что"],
+            "traps": [
+              {
+                "answer": "что",
+                "explain": "Lời bảo, yêu cầu → что́бы."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-17.g.chtoby-goal",
+        "difficulty": 2,
+        "text": "Я пришла́, что́бы [[0]] с тобо́й.",
+        "translation": "Mình đến để nói chuyện với cậu.",
+        "gaps": [
+          {
+            "answers": ["поговори́ть"],
+            "options": ["поговори́ть", "поговори́ла"],
+            "traps": [
+              {
+                "answer": "поговори́ла",
+                "explain": "Cùng một người → nguyên thể."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-17.g.chtoby-goal",
+        "difficulty": 2,
+        "text": "Я оста́вила запи́ску, что́бы ты не [[0]].",
+        "translation": "Mình để lại mẩu nhắn để cậu khỏi lo.",
+        "gaps": [
+          {
+            "answers": ["волнова́лась"],
+            "options": ["волнова́лась", "волну́ешься"],
+            "traps": [
+              {
+                "answer": "волну́ешься",
+                "explain": "Khác chủ ngữ → что́бы + quá khứ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Я предупреди́ла сосе́дей» nghĩa là:",
+        "options": [
+          {
+            "text": "Tôi đã báo trước với hàng xóm.",
+            "correct": true,
+            "explain": "предупреди́ть: báo trước."
+          },
+          {
+            "text": "Tôi đã mời hàng xóm.",
+            "correct": false,
+            "explain": "Mời là пригласи́ть."
+          },
+          {
+            "text": "Tôi đã giúp hàng xóm.",
+            "correct": false,
+            "explain": "Giúp là помо́чь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-17.g.chtoby-goal",
+        "difficulty": 2,
+        "prompt": "Câu nào viết đúng?",
+        "options": [
+          {
+            "text": "Что бы ты хоте́ла на день рожде́ния?",
+            "correct": true,
+            "explain": "Câu hỏi «cái gì» → что бы."
+          },
+          {
+            "text": "Что́бы ты хоте́ла на день рожде́ния?",
+            "correct": false,
+            "explain": "Bỏ бы còn câu hỏi «Что ты хоте́ла?» → viết rời."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t08",
+        "type": "transform",
+        "instruction": "Chuyển lời nhờ sang gián tiếp.",
+        "skill": "grammar",
+        "grammarPoint": "b1-17.g.khochu-chtoby",
+        "difficulty": 2,
+        "source": "Преподава́тель: «Не опа́здывайте!»",
+        "task": "Bắt đầu: Преподава́тель тре́бует, что́бы мы…",
+        "answers": ["Преподава́тель тре́бует, что́бы мы не опа́здывали."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-17.g.khochu-chtoby",
+        "difficulty": 2,
+        "prompt": "Quan trọng là mọi người đến đúng giờ.",
+        "answers": ["Ва́жно, что́бы все пришли́ во́время.", "Ва́жно, что́бы все приходи́ли во́время."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-17.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-17.g.khochu-chtoby",
+        "difficulty": 2,
+        "explain": "Sau что́бы dùng quá khứ: присмотре́ла.",
+        "sentence": "Я хочу́, что́бы ты присмо́тришь за кото́м.",
+        "errorIndex": 4,
+        "corrections": ["присмотре́ла", "присмотре́л"],
+        "translation": "Mình muốn cậu trông con mèo.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

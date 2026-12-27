@@ -200,6 +200,10 @@ Chưa đối chiếu từng từ với bản tối thiểu chính thức (xem `d
 | B1-11 | Что ты принесла́? — mang, dẫn, chở                         | нести́ / вести́ / везти́ + при-, у-, от-, вы́-, до-, под-; cặp thể -носи́ть, -води́ть, -вози́ть                                    | 25  | 25        |
 | B1-12 | Встре́ча выпускнико́в — họp lớp, tụ họp, chia tay           | с-…-ся (собра́ться, съе́хаться), раз-…-ся (разойти́сь, разъе́хаться); съе́здить, сходи́ть, сбе́гать; сойти́, спусти́ться / подня́ться | 25  | 25        |
 | B1-13 | Вре́мя лети́т — thời gian, đời người                        | nghĩa bóng: идёт дождь, вре́мя лети́т, (кому́) идёт; cụm cố định: вы́йти за́муж, прийти́ в го́лову, уйти́ на пе́нсию                 | 25  | 25        |
+| B1-14 | Сове́ты врача́ — khám bệnh, lời khuyên của bác sĩ           | thể của mệnh lệnh: СВ cho một việc cụ thể, НСВ cho thói quen, lời mời, giục; не + НСВ khi cấm, khuyên đừng                  | 25  | 25        |
+| B1-15 | Не забу́дь! — cảnh báo, dặn dò trước chuyến đi             | не + СВ khi cảnh báo điều không cố ý (не упади́!), смотри́ не…; thể trong phủ định: не на́до + НСВ, нельзя́ + СВ/НСВ            | 25  | 25        |
+| B1-16 | Е́сли бы я была́… — ước mơ, giả định                        | е́сли бы + quá khứ (điều không có thật) so với е́сли + tương lai; бы trong lời ước, lời khuyên, đề nghị lịch sự               | 25  | 25        |
+| B1-17 | Я хочу́, что́бы… — nhờ vả, hàng xóm                         | хоте́ть / проси́ть / сказа́ть, что́бы + quá khứ (khác chủ ngữ) so với nguyên thể; что́бы chỉ mục đích; что́бы / что / что бы      | 25  | 25        |
 
 Phát âm: ИК-1…ИК-5 trong lời giới thiệu, số dài, ИК-2 khi nhắc nhở, chia ngữ đoạn trước кото́рый (B1-01…04); ИК-5 khi
 khen chê, đuôi -тся / -ться, ngữ điệu câu phức dài, ИК-3 và ИК-4 trong câu hỏi (B1-05…08); trọng âm quá khứ прошла́, ъ sau tiền tố, ё trong принёс / привёз (B1-09…11). B1-09…11 có thêm vòng cho trò «Động từ chuyển động» (8–9 vòng mỗi Unit). Mỗi Unit có bài kiểm
