@@ -10,23 +10,32 @@ Xét mọi dạng viết từ hai âm tiết trở lên, không có ё (từ m�
 
 | Kết quả                                                                       |  Số dạng |  Tỉ lệ |
 | ----------------------------------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                                             |     6939 | 96.8 % |
-| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       17 |  0.2 % |
-| Khớp nguồn duy nhất có từ này                                                 |      187 |  2.6 % |
+| Khớp cả hai nguồn                                                             |     7587 | 96.2 % |
+| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       18 |  0.2 % |
+| Khớp nguồn duy nhất có từ này                                                 |      233 |  3.0 % |
 | Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        2 |  0.0 % |
-| Lệch, chờ sửa theo nguồn                                                      |        0 |  0.0 % |
+| Lệch, chờ sửa theo nguồn                                                      |        8 |  0.1 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa)                             |        0 |  0.0 % |
-| Không có trong nguồn nào                                                      |       13 |  0.2 % |
+| Không có trong nguồn nào                                                      |       26 |  0.3 % |
 | Trích trong «…», lệch nguồn: xem tay (thường là cách đọc sai nêu để cảnh báo) |        1 |  0.0 % |
-| Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        8 |  0.1 % |
+| Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        9 |  0.1 % |
 | Không dấu có chủ đích (sau не́, hư từ)                                         |        4 |  0.1 % |
-| **Tổng**                                                                      | **7171** |        |
+| **Tổng**                                                                      | **7888** |        |
 
-**Tỉ lệ khớp nguồn** trên 7158 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.8 %**; riêng khớp cả hai nguồn: **97.2 %**.
+**Tỉ lệ khớp nguồn** trên 7874 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.6 %**; riêng khớp cả hai nguồn: **96.6 %**.
 
-### Lệch, chờ sửa theo nguồn (chạy với --apply) (0)
+### Lệch, chờ sửa theo nguồn (chạy với --apply) (8)
 
-Không có.
+| Trước      | Sau        | OpenRussian | Wiktionary | Ở đâu (ví dụ)                                                                     |
+| ---------- | ---------- | ----------- | ---------- | --------------------------------------------------------------------------------- |
+| Ха́ное      | хано́е      | —           | хано́е      | content/b1/04-moya-spetsialnost/unit.json#grammar[0].blocks[0].rows[2][2]         |
+| за́нята     | занята́     | занята́      | занята́     | content/b1/03-pravila-obshchezhitiya/unit.json#summary.test[3].gaps[0].options[2] |
+| изме́нившие | измени́вшие | —           | измени́вшие | content/placement/b2.json#questions[28].text                                      |
+| ро́дной     | родно́й     | родно́й      | родно́й     | content/b1/04-moya-spetsialnost/unit.json#practice[23].text                       |
+| сере́дина   | середи́на   | середи́на    | середи́на   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].ru                        |
+| сере́дине   | середи́не   | середи́не    | середи́не   | content/b1/02-raspisanie-i-ekzameny/unit.json#goals[1]                            |
+| сере́дину   | середи́ну   | середи́ну    | середи́ну   | content/b1/02-raspisanie-i-ekzameny/unit.json#practice[6].gaps[0].options[2]      |
+| сере́дины   | середи́ны   | середи́ны    | середи́ны   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].forms.genSg               |
 
 ### Đã sửa theo nguồn (41)
 
@@ -93,36 +102,50 @@ Không có.
 | --------- | ----------- | ---------- | ------------------------------------------------------------------ |
 | купи́шь    | ку́пишь      | ку́пишь     | content/a2/10-plany-na-leto/unit.json#pronunciation.blocks[3].text |
 
-### Dạng sai cố ý trong bài tập (không sửa) (8)
+### Dạng sai cố ý trong bài tập (không sửa) (9)
 
-| Dạng viết | OpenRussian | Wiktionary | Ở đâu                                                                 |
-| --------- | ----------- | ---------- | --------------------------------------------------------------------- |
-| бежа́т     | —           | —          | content/a2/14-puteshestvie/unit.json#summary.test[5].options[2].text  |
-| бра́тем    | —           | —          | content/a2/03-s-kem-ty-druzhish/unit.json#practice[3].options[3].text |
-| вра́чем    | —           | —          | content/a2/03-s-kem-ty-druzhish/unit.json#practice[4].options[3].text |
-| го́лова    | голова́      | голова́     | content/a2/02-podarki/unit.json#practice[10].options[1].text          |
-| голо́ва    | голова́      | голова́     | content/a2/02-podarki/unit.json#practice[10].options[2].text          |
-| дава́ет    | —           | —          | content/a1/23-kto-vy-po-professii/unit.json#summary.test[8].sentence  |
-| жда́ем     | —           | —          | content/a1/17-na-vokzale/unit.json#practice[24].options[1].text       |
-| торопи́тся | торо́пится   | торо́пится  | content/a2/13-kuda-ty-idyosh/unit.json#practice[18].options[1].text   |
+| Dạng viết  | OpenRussian | Wiktionary | Ở đâu                                                                            |
+| ---------- | ----------- | ---------- | -------------------------------------------------------------------------------- |
+| бежа́т      | —           | —          | content/a2/14-puteshestvie/unit.json#summary.test[5].options[2].text             |
+| бра́тем     | —           | —          | content/a2/03-s-kem-ty-druzhish/unit.json#practice[3].options[3].text            |
+| вра́чем     | —           | —          | content/a2/03-s-kem-ty-druzhish/unit.json#practice[4].options[3].text            |
+| го́лова     | голова́      | голова́     | content/a2/02-podarki/unit.json#practice[10].options[1].text                     |
+| голо́ва     | голова́      | голова́     | content/a2/02-podarki/unit.json#practice[10].options[2].text                     |
+| граждани́ны | —           | —          | content/b1/01-podgotovitelnyj-fakultet/unit.json#summary.test[7].options[1].text |
+| дава́ет     | —           | —          | content/a1/23-kto-vy-po-professii/unit.json#summary.test[8].sentence             |
+| жда́ем      | —           | —          | content/a1/17-na-vokzale/unit.json#practice[24].options[1].text                  |
+| торопи́тся  | торо́пится   | торо́пится  | content/a2/13-kuda-ty-idyosh/unit.json#practice[18].options[1].text              |
 
-### Không có trong nguồn nào (13)
+### Không có trong nguồn nào (26)
 
-| Dạng viết  | Ở đâu (ví dụ)                                                         |
-| ---------- | --------------------------------------------------------------------- |
-| А́на        | content/lexicon/a2.json#entries[126].ru                               |
-| Му́рка      | content/lexicon/a2.json#entries[127].ru                               |
-| Му́ркой     | content/library/a2/lib-koshka-v-chemodane.json#paragraphs[0].ru       |
-| Никола́евна | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt             |
-| Серге́евна  | content/lexicon/a2.json#entries[129].ru                               |
-| и́канье     | content/a0/05-moloko-i-voda/unit.json#titleVi                         |
-| мяу́чит     | content/library/a2/lib-kotyonok.json#paragraphs[1].ru                 |
-| ошиби́лась  | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1] |
-| подскака́л  | content/library/a2/lib-kotyonok.json#paragraphs[9].ru                 |
-| популя́рнее | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp              |
-| смотре́нье  | content/library/a2/lib-lev-i-sobachka.json#paragraphs[0].ru           |
-| съеде́нье   | content/library/a2/lib-lev-i-sobachka.json#paragraphs[1].ru           |
-| шумне́е     | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp      |
+| Dạng viết    | Ở đâu (ví dụ)                                                          |
+| ------------ | ---------------------------------------------------------------------- |
+| А́на          | content/lexicon/a2.json#entries[126].ru                                |
+| Му́рка        | content/lexicon/a2.json#entries[127].ru                                |
+| Му́ркой       | content/library/a2/lib-koshka-v-chemodane.json#paragraphs[0].ru        |
+| Никола́евна   | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt              |
+| Пересда́ть    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].examples[0].ru |
+| Серге́евна    | content/lexicon/a2.json#entries[129].ru                                |
+| и́канье       | content/a0/05-moloko-i-voda/unit.json#titleVi                          |
+| мяу́чит       | content/library/a2/lib-kotyonok.json#paragraphs[1].ru                  |
+| ошиби́лась    | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1]  |
+| пересда́л     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastM     |
+| пересда́ли    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastPl    |
+| пересда́м     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres1sg   |
+| пересда́ст    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note            |
+| пересда́ть    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].ru              |
+| пересда́шь    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres2sg   |
+| пересдади́м   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note            |
+| пересдади́те  | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note            |
+| пересдаду́т   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres3pl   |
+| пересдала́    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastF     |
+| подскака́л    | content/library/a2/lib-kotyonok.json#paragraphs[9].ru                  |
+| популя́рнее   | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp               |
+| смотре́нье    | content/library/a2/lib-lev-i-sobachka.json#paragraphs[0].ru            |
+| специалите́т  | content/b1/04-moya-spetsialnost/unit.json#culture.blocks[0].text       |
+| специалите́та | content/lexicon/b1.json#entries[50].forms.genSg                        |
+| съеде́нье     | content/library/a2/lib-lev-i-sobachka.json#paragraphs[1].ru            |
+| шумне́е       | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp       |
 
 ## 2. Bảng 6 cách
 
@@ -215,13 +238,14 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | Nhóm     |     File |      Đạt |      Tỉ lệ |
 | -------- | -------: | -------: | ---------: |
 | a0       |      346 |      331 |     95.7 % |
-| a1       |     2712 |     2653 |     97.8 % |
-| a2       |     3553 |     3464 |     97.5 % |
-| b1       |       22 |       21 |     95.5 % |
-| common   |       41 |       40 |     97.6 % |
-| **Tổng** | **6674** | **6509** | **97.5 %** |
+| a1       |     2688 |     2629 |     97.8 % |
+| a2       |     3529 |     3441 |     97.5 % |
+| b1       |      597 |      587 |     98.3 % |
+| b2       |       30 |       27 |     90.0 % |
+| common   |       51 |       50 |     98.0 % |
+| **Tổng** | **7241** | **7065** | **97.6 %** |
 
-### File Whisper vẫn nghe lệch (165)
+### File Whisper vẫn nghe lệch (176)
 
 Được đánh dấu ở `#/admin/audio` (bộ lọc «Máy báo lệch»). Phần lớn là từ đơn ngắn — Whisper nghe từ rời kém hơn câu, nên lệch không có nghĩa chắc chắn là đọc sai; cần người nghe hoặc thay bằng bản thu người thật.
 
@@ -232,6 +256,8 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | к                          |                                                      |     0.00 | `7vh2wviqfs.mp3`  |
 | сам                        | Some.                                                |     0.00 | `1dgs1d6gx7a.mp3` |
 | от                         |                                                      |     0.00 | `rzfeffrdqg.mp3`  |
+| же                         | Ж.                                                   |     0.00 | `1cpyfqrpunh.mp3` |
+| а́втор                      | After                                                |     0.00 | `9fvjgnyi21.mp3`  |
 | в                          | Редактор субтитров Н.Закомолдина Корректор А.Егорова |     0.04 | `1bgehr9z7cx.mp3` |
 | у                          | Бууууу                                               |     0.29 | `zt6yjuvm3m.mp3`  |
 | певи́ца                     | Бегите!                                              |     0.33 | `1xbrl97a8yb.mp3` |
@@ -265,6 +291,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | Пти́цы                      | Чицы                                                 |     0.67 | `u7qtw763uk.mp3`  |
 | дала́                       | Да ладно.                                            |     0.67 | `yuwmnsv8te.mp3`  |
 | По                         | А.                                                   |     0.67 | `z84l1u7whk.mp3`  |
+| уда́ться                    | Удачи!                                               |     0.67 | `1hbhmywa8df.mp3` |
 | по-ру́сски                  | Погрузки.                                            |     0.71 | `1fvc5rii47f.mp3` |
 | слы́шать                    | Слышите?                                             |     0.71 | `2bz6p4hn8bp.mp3` |
 | фи́льму                     | Фирму.                                               |     0.73 | `zlhvlfwc74.mp3`  |
@@ -283,6 +310,8 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | цена́                       | Сына!                                                |     0.75 | `1htoeb016ml.mp3` |
 | уме́ю                       | Умил.                                                |     0.75 | `aekzys33op.mp3`  |
 | ведь                       | Вить!                                                |     0.75 | `i81q8htncd.mp3`  |
+| речь                       | Греч!                                                |     0.75 | `1b9veklgtoa.mp3` |
+| пяти́                       | Пути!                                                |     0.75 | `1tf748vx8g1.mp3` |
 | Там пар.                   | Кампор                                               |     0.77 | `19i6l1vr4xa.mp3` |
 | Там сад.                   | Камсад                                               |     0.77 | `1ylardui2e9.mp3` |
 | дава́ть                     | Давайте.                                             |     0.77 | `hbw265u4wy.mp3`  |
@@ -318,6 +347,8 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | ни                         | Нет.                                                 |     0.80 | `n1jnawtjn8.mp3`  |
 | до́ме                       | В доме.                                              |     0.80 | `rnpktt9j4t.mp3`  |
 | часть                      | Честь!                                               |     0.80 | `yyxv3gqnyn.mp3`  |
+| но́вой                      | Новый.                                               |     0.80 | `3suotf9lre.mp3`  |
+| зна́ют                      | Знает.                                               |     0.80 | `rsj2yue7b6.mp3`  |
 | Я родила́сь седьмо́го ию́ля.  | Я родилась с 7 июля.                                 |     0.83 | `21v05x25faz.mp3` |
 | Вот щи.                    | Вот си.                                              |     0.83 | `1fl61vcn15x.mp3` |
 | до́брые                     | Доброе!                                              |     0.83 | `148uldxhawm.mp3` |
@@ -392,10 +423,14 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | побере́жье                  | Кабережье                                            |     0.89 | `p7evqxouk.mp3`   |
 | Ма́шей                      | Маши                                                 |     0.89 | `ta1bltd0yh.mp3`  |
 | ближа́йшая                  | Ближайшее                                            |     0.89 | `vnwvv3mf2e.mp3`  |
+| вслух                      | Слух!                                                |     0.89 | `17yysk20tzh.mp3` |
+| пересда́ча                  | Перездача                                            |     0.89 | `1vzqxehgr4g.mp3` |
+| пересда́ть                  | Перездать.                                           |     0.89 | `kgabcki71b.mp3`  |
+| штраф                      | Трав.                                                |     0.89 | `1c40cmsc8yu.mp3` |
 
 ## 4. Ngữ điệu ИК (Praat / parselmouth)
 
-Câu luyện ngữ điệu (trường `ik` trong phần Phát âm) được chỉnh đường cao độ theo mẫu ИК rồi đo lại. **7 / 21** câu đạt mẫu trước khi chỉnh, **20 / 21** sau khi chỉnh.
+Câu luyện ngữ điệu (trường `ik` trong phần Phát âm) được chỉnh đường cao độ theo mẫu ИК rồi đo lại. **13 / 38** câu đạt mẫu trước khi chỉnh, **35 / 38** sau khi chỉnh.
 
 | Unit  | Câu                                                         | ИК                                               | Trước | Sau | Ghi chú                                                                                          |
 | ----- | ----------------------------------------------------------- | ------------------------------------------------ | :---: | :-: | ------------------------------------------------------------------------------------------------ |
@@ -420,10 +455,27 @@ Câu luyện ngữ điệu (trường `ik` trong phần Phát âm) được ch�
 | a2-12 | Когда́ я была́ ма́ленькой, я не уме́ла пла́вать.                 | ИК-3 (ма́ленькой), ИК-1 (пла́вать)                 |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
 | a2-12 | Е́сли ты бу́дешь ката́ться ка́ждую неде́лю, ты бы́стро нау́чишься. | ИК-3 (ката́ться), ИК-3 (неде́лю), ИК-1 (нау́чишься) |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
 | a2-12 | В суббо́ту я не могу́, мне на́до гото́виться к экза́мену.        | ИК-3 (могу́), ИК-1 (экза́мену)                     |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-01 | Меня́ зову́т Линь.                                            | ИК-1 (Линь)                                      |   ✓   |  ✓  | đạt sẵn, giữ audio gốc                                                                           |
+| b1-01 | Отку́да вы прие́хали?                                         | ИК-2 (Отку́да)                                    |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-01 | Вы изуча́ли ру́сский язы́к?                                    | ИК-3 (изуча́ли)                                   |   ✓   |  ✓  | đạt sẵn, giữ audio gốc                                                                           |
+| b1-01 | Я из Вьетна́ма. А вы?                                        | ИК-1 (Вьетна́ма), ИК-4 (вы)                       |   ✗   |  ✗  | ИК-4: cuối câu không đi lên đủ (cần ≥ 3 nửa cung so với âm nhấn); chỉnh không đạt, giữ audio gốc |
+| b1-01 | Како́й краси́вый го́род!                                       | ИК-5 (Како́й), ИК-5 (го́род)                       |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-02 | Сего́дня двена́дцатое декабря́.                                | ИК-1 (декабря́)                                   |   ✗   |  ✗  | Whisper không nghe ra đủ từ để định mốc thời gian                                                |
+| b1-02 | Экза́мен девя́того января́?                                    | ИК-3 (девя́того)                                  |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-02 | Како́го числа́ консульта́ция?                                  | ИК-2 (Како́го)                                    |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-02 | Мы занима́емся с десяти́ до двух.                             | ИК-1 (двух)                                      |   ✓   |  ✓  | đạt sẵn, giữ audio gốc                                                                           |
+| b1-03 | Здесь нельзя́ кури́ть!                                        | ИК-2 (нельзя́)                                    |   ✓   |  ✓  | đạt sẵn, giữ audio gốc                                                                           |
+| b1-03 | Вы́ключи свет!                                               | ИК-2 (Вы́ключи)                                   |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-03 | Пра́вила на́до соблюда́ть!                                     | ИК-2 (на́до)                                      |   ✓   |  ✓  | đạt sẵn, giữ audio gốc                                                                           |
+| b1-03 | Ночева́ть гостя́м запрещено́!                                  | ИК-2 (запрещено́)                                 |   ✓   |  ✓  | đạt sẵn, giữ audio gốc                                                                           |
+| b1-04 | Э́то нау́ка, кото́рая мне нра́вится.                            | ИК-3 (нау́ка), ИК-1 (нра́вится)                    |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-04 | Э́то специа́льность, кото́рую я вы́брала.                       | ИК-3 (специа́льность), ИК-1 (вы́брала)             |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-04 | Мой па́па — инжене́р, кото́рый рабо́тает в мо́ре.                | ИК-3 (инжене́р), ИК-1 (мо́ре)                      |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
+| b1-04 | Нужны́ специали́сты, кото́рые зна́ют свою́ о́бласть.              | ИК-3 (специали́сты), ИК-1 (о́бласть)               |   ✗   |  ✓  | chỉnh 100 %                                                                                      |
 
 ## 5. Bản thu người thật (Wikimedia Commons / Lingua Libre)
 
-Từ đầu mục một từ có audio giọng máy: 1191. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
+Từ đầu mục một từ có audio giọng máy: 1291. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
 
 Điều kiện nhận: giấy phép từng file là CC0 / CC BY / CC BY-SA; mục Wiktionary chứa file có đúng trọng âm của nội dung (không nhận file của từ đồng tự khác trọng âm); Whisper nghe đúng từ; dài 0,3–4 giây. Tác giả, giấy phép, nguồn của từng file: `content/audio/human.json` (mục `commons`) và trang «Giới thiệu & bản quyền».
 
@@ -436,11 +488,11 @@ file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `do
 
 | Bước                   | Đã kiểm                             | Cảnh báo chưa xử lý | Đã ghi lý do          |
 | ---------------------- | ----------------------------------- | ------------------- | --------------------- |
-| 6. LanguageTool        | 2881 câu                            | 0                   | 18 lần khớp (12 dòng) |
-| 7. Kho câu Wikipedia   | 1535 cụm động từ + (giới từ) + cách | 0                   | 4                     |
-| 8. Dịch ngược          | 2416 câu có bản dịch                | 0                   | 152                   |
-| 9. Độ khó văn bản      | 161 văn bản                         | 0                   | 2                     |
-| 2b. Dạng từ trong bảng | 5109 dạng                           | 0                   | 0                     |
+| 6. LanguageTool        | 3128 câu                            | 0                   | 19 lần khớp (13 dòng) |
+| 7. Kho câu Wikipedia   | 1704 cụm động từ + (giới từ) + cách | 0                   | 5                     |
+| 8. Dịch ngược          | 2626 câu có bản dịch                | 0                   | 167                   |
+| 9. Độ khó văn bản      | 173 văn bản                         | 0                   | 2                     |
+| 2b. Dạng từ trong bảng | 5456 dạng                           | 0                   | 0                     |
 
 ### Chờ người đọc xác nhận
 
@@ -455,7 +507,7 @@ file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `do
 
 ### Dịch ngược
 
-chrF trung bình: Nga → Việt so với bản dịch của bài 47.3, Việt → Nga so với câu gốc 54.0. Đánh dấu khi **cả hai** hướng dưới 25.0.
+chrF trung bình: Nga → Việt so với bản dịch của bài 47.0, Việt → Nga so với câu gốc 53.3. Đánh dấu khi **cả hai** hướng dưới 25.0.
 
 ### Độ khó văn bản
 
@@ -481,6 +533,7 @@ Cỡ mẫu theo khối (`content/verify/review-blocks.json`):
 - A2 · Thời gian, tiểu sử, -ся, ôn tập: 86/205 câu
 - A2 · Thư viện đọc: 20/123 câu
 - A2 · Thi thử Базовый: 45/45 câu
-- Tổng 526 câu: Unit đầu khối 319, thi thử 45, máy đánh dấu 3, ngẫu nhiên 159.
+- B1 · Học tập: dự bị, lịch thi, nội quy, chuyên ngành: 87/240 câu
+- Tổng 613 câu: Unit đầu khối 378, thi thử 45, máy đánh dấu 3, ngẫu nhiên 187.
 
 Kết quả đọc mẫu: `docs/REVIEW-LOG.md`.

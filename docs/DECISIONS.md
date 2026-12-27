@@ -991,3 +991,28 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Không** đóng gói công cụ nào vào app; trang duyệt chỉ đọc file mẫu tĩnh (`data/common/review-sample.json`, cache
       lúc chạy khi mở trang, không tải trước cho người học).
     - **Tatoeba không dùng** (QUESTIONS câu 20).
+
+68. **B1 bắt đầu: khối «Học tập» B1-01…B1-04, ngân hàng xếp lớp B2, từ điển B2** (PR 3b-1, 2026-12-27; theo
+    `docs/PLAN-B1.md`).
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25–27 bài luyện, bài kiểm tra cuối 10 câu, hội thoại 180–210 từ, chỉ
+      giọng nữ (kseniya, xenia, baya). Tính từ ngắn ⁺ (B1-03) dạy theo mục 3 của kế hoạch; `content/config/levels.json`
+      đặt `unitsPlanned: 30` cho B1.
+    - **Mạch truyện:** kế hoạch ghi «Lan vào khoa dự bị». Nhưng ở A2 Lan đã giới thiệu mình là sinh viên năm ba, nên
+      ở B1 Lan vẫn là sinh viên năm ba và kèm một nhân vật mới, **Линь**, học viên khoa dự bị. Giữ được sự liền mạch với
+      A2 mà vẫn có người mới đến để giới thiệu trường, lịch thi, nội quy.
+    - **Ngân hàng xếp lớp B2** (`content/placement/b2.json`, 40 câu: 10 từ vựng, 10 ngữ pháp, 10 đọc trên 4 đoạn, 10 nghe
+      có audio): `validate:content` yêu cầu ngân hàng của cấp kế tiếp ngay khi một cấp có nội dung (như A2 → B1 trước
+      đây). Câu B2 cần một số từ chưa có trong Unit nào, nên thêm **`content/lexicon/b2.json`**; từ nào sau này vào Unit
+      B2 thì chuyển sang Unit đó.
+    - **Từ điển B1** (`content/lexicon/b1.json`): từ dùng trong ví dụ, ghi chú, bài nghe mà không nằm trong 25 từ mới (tên
+      riêng, số thứ tự, từ thường gặp như проси́ть, горя́чий). успе́ть, привы́кнуть, специа́льность chuyển từ lexicon vào
+      từ mới của B1-01, B1-04; пятна́дцатый, мно́гие, програ́мма chuyển từ lexicon B2 xuống B1 vì bài B1 dùng.
+    - **Soát:** validate --strict sạch; verify:stress không có dạng lệch (dạng của пересда́ть, специалите́т không có trong
+      nguồn nào, giữ theo сдать); verify:cross: LanguageTool bắt «Коменда́нт разреши́ла» (văn viết chuẩn cần giống đực) → đổi chủ ngữ thành
+      Ве́ра Ива́новна ở 4 chỗ và sửa ghi chú từ коменда́нт; 1 cảnh báo văn phong (hai кото́рый trong bài nghe B1-04, cố ý)
+      và cụm «сдать с пе́рвого ра́за» ghi lý do; dịch ngược báo 15 câu B1, đọc lại đều do mô hình dịch sai ngày tháng
+      hoặc từ chuyên ngành, ghi lý do vào `content/verify/backtranslate-ignore.json`; Whisper và ИК xem `docs/PROGRESS.md` mục 3b-1.
+    - **Văn hoá:** chưa đối chiếu được hai nguồn cho từng dữ kiện (mạng lúc soạn không mở được trang tham khảo). Ghi
+      rõ trong `docs/sources/b1.md`, viết dữ kiện chung chung, không có số liệu; chờ người kiểm.
+    - **Duyệt mẫu:** thêm khối `b1-hoc-tap` vào `content/verify/review-blocks.json`. Theo mục 8.3, Unit đầu khối (B1-01)
+      duyệt toàn bộ.

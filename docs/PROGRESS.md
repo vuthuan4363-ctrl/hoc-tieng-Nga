@@ -1,8 +1,30 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #42 đã gộp (A2 đủ 24 Unit và thư viện đọc A2, thi thử Ба́зовый, mã mời ký số); kế hoạch B1 đã duyệt (2026-12-26)
+## Trạng thái: PR #2 đến #42 đã gộp, #43 (3a-9) và #44 (3b-0) đang chờ gộp (A2 đủ 24 Unit và thư viện đọc A2, thi thử Ба́зовый, mã mời ký số); kế hoạch B1 đã duyệt (2026-12-26)
 
 ## PR đang làm
+
+### PR 3b-1 «B1 · Học tập» (nhánh `b1-hoc-tap`, tách từ `cong-cu-soat`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 68): B1-01 «Подготови́тельный факульте́т», B1-02 «Расписа́ние и экза́мены»,
+      B1-03 «Пра́вила общежи́тия» (tính từ ngắn ⁺, нельзя́ + НСВ / СВ), B1-04 «Моя́ специа́льность» (кото́рый ở cách 1, 4).
+      Mỗi Unit 25 từ mới, 25–27 bài luyện, kiểm tra cuối 10 câu; hội thoại chỉ giọng nữ; `reviewed: false`.
+- [x] Nhân vật mới Линь (học viên dự bị), Lan vẫn là sinh viên năm ba như ở A2 (lệch so với PLAN-B1, lý do ở DECISIONS 68).
+- [x] Ngân hàng xếp lớp B2 (40 câu, có 10 câu nghe), `content/lexicon/b2.json`; lexicon B1 thêm từ dùng trong bài.
+- [x] `levels.json`: B1 `unitsPlanned: 30`. CURRICULUM: bảng Unit B1 và ba phần ngữ pháp ⁺.
+- [x] Soát: validate --strict sạch; verify:stress không có dạng lệch; verify:cross (5 bước) 0 cảnh báo chưa xử lý
+      (sửa 1 lỗi giống «коменда́нт разреши́ла»; ghi lý do cho 15 câu dịch ngược, 1 cảnh báo văn phong, 1 cụm từ); Whisper 561/567 file mới đạt; ИК: 38 câu có `ik`, 35 đạt sau khi chỉnh.
+- [x] Khối duyệt mẫu `b1-hoc-tap` trong `content/verify/review-blocks.json`.
+- [x] e2e xếp lớp: làm đúng hết nay gợi ý B1 (nội dung tới B1, ngân hàng tới B2). Toàn bộ e2e: 385 đạt, 1 bỏ qua; ảnh `docs/screenshots/b1-hoc-tap/`.
+- [ ] **Văn hoá chưa đối chiếu hai nguồn** (`docs/sources/b1.md`, 11 dữ kiện «chưa kiểm»): mạng lúc soạn không mở được
+      trang tham khảo.
+- [ ] Whisper không đạt 6 file một từ: вслух (nghe «слух», в trước с đọc [ф] nên gần như nuốt), пересда́ть (nghe
+      «перездать», đúng là с trước д đọc [з]), но́вой, пяти́, за, зна́ют (từ đơn ngắn, đuôi không nhấn). Cần người nghe lại ở
+      `#/admin/audio`.
+- [ ] ИК không đạt 2 câu, giữ audio gốc: «Я из Вьетна́ма. А вы?» (ИК-4 lên chưa đủ 3 nửa cung), «Сего́дня двена́дцатое
+      декабря́.» (không định được mốc từ).
+- [ ] Chờ người đọc mẫu khối B1 (B1-01 duyệt toàn bộ theo PLAN-B1 mục 8.3).
+- Tiếp theo (sau khi PR này gộp): 3b-2, B1-05…B1-08 (con người).
 
 ### PR 3b-0 «Công cụ soát câu» (nhánh `cong-cu-soat`, tách từ `hoi-thoai-nhap-vai`)
 

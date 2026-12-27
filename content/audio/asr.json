@@ -1,8 +1,8 @@
 {
   "description": "Kết quả kiểm phát âm tự động bằng Whisper (scripts/verify/asr_check.py). ok = độ giống văn bản gốc ≥ 0.9. Khoá = tên file audio giọng máy.",
   "threshold": 0.9,
-  "checked": 6674,
-  "passed": 6509,
+  "checked": 7241,
+  "passed": 7065,
   "files": {
     "1018rnbskpr": {
       "score": 1.0,
@@ -7581,7 +7581,7 @@
       "ok": true
     },
     "278upk2ipv9": {
-      "score": 1.0,
+      "score": 0.923,
       "ok": true
     },
     "2790nj460e1": {
@@ -26980,15 +26980,238 @@
       "score": 1.0,
       "ok": true
     },
+    "106ojxr82n6": {
+      "score": 1.0,
+      "ok": true
+    },
     "106yuh1382e": {
       "score": 1.0,
+      "ok": true
+    },
+    "107nr8cpj32": {
+      "score": 0.967,
+      "ok": true
+    },
+    "10cjoyhp2m7": {
+      "score": 0.999,
       "ok": true
     },
     "10fiq8d33j0": {
       "score": 1.0,
       "ok": true
     },
+    "10icte1rv3n": {
+      "score": 1.0,
+      "ok": true
+    },
+    "10lpw0eynwr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "10qn7e1g7zy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11l89nnop7n": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11owxui6tf1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11wp9np9kh1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "11wslrairr4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "124lnsxskof": {
+      "score": 1.0,
+      "ok": true
+    },
+    "127i8ovoih8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "127nl4u3ljm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12cp2d4en1t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12hum7ifywn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12kwovuq2p6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12mquwng9lq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12oehm91ar4": {
+      "score": 0.996,
+      "ok": true
+    },
+    "12ohm64n3c9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "12p67uxt9gq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13085mynfa3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1328ywddvt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "13x2qg6lb3k": {
+      "score": 1.0,
+      "ok": true
+    },
+    "140bnd4qcmm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "148avg1p505": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14dg29ohpx": {
+      "score": 0.958,
+      "ok": true
+    },
+    "14oa8vby7cp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14oudfe0rud": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14p7lizoifn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14sbr2tjtcz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14vt1egm1wj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "155i311umfk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1599tek4w6s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "164j868h91s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "165npk2t2m8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "166qghphwjo": {
+      "score": 0.947,
+      "ok": true
+    },
     "16fdvyh5vu6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "16t7wg3ztjj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "16w735ppbal": {
+      "score": 1.0,
+      "ok": true
+    },
+    "16xfaiwuz1o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "174wptm6ufk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17bqjvqvk9e": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17jexqf2g3l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17yysk20tzh": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Слух!",
+      "diff": ["вслух → слух"],
+      "text": "вслух"
+    },
+    "17zkxsgghwe": {
+      "score": 1.0,
+      "ok": true
+    },
+    "182q4sq5nsf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1870ht2te8p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "188bqlv2onm": {
+      "score": 0.969,
+      "ok": true
+    },
+    "18dn0tc7ie6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18khhped9r2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18mza9uo56u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18o7sybat62": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18shetdrtyn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "18z6s01ream": {
+      "score": 1.0,
+      "ok": true
+    },
+    "190vfn0c5mp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "191suedo83a": {
       "score": 1.0,
       "ok": true
     },
@@ -26996,11 +27219,329 @@
       "score": 1.0,
       "ok": true
     },
+    "195xrw8pnr6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "197jmizo97b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19d95z7jg37": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19p7qd2qpq6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19q86vnqmpu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19wmvqkorqt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "19xwktvr1wz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1a1pwyepmfo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ag7gymja7x": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1aghleueu7c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1aoddvpipbq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1apvlfii43j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1arb1o3pchg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1asmc9q01gp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1b9veklgtoa": {
+      "score": 0.75,
+      "ok": false,
+      "heard": "Греч!",
+      "diff": ["речь → греч"],
+      "text": "речь"
+    },
+    "1bh39s8rnks": {
+      "score": 0.992,
+      "ok": true
+    },
+    "1bnomcdk2db": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1bxl8fwt93f": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1c0ibkrtkmz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1c253zn5e3i": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1c4m14xxo5u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1c8jz2euy4f": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1clf8zet87u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1cpyfqrpunh": {
+      "score": 0.0,
+      "ok": false,
+      "heard": "Ж.",
+      "diff": ["же → ж"],
+      "text": "же"
+    },
+    "1cqwcjgype0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1crunzfaay": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1cxpwyz3p75": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1d15fjpyern": {
+      "score": 0.997,
+      "ok": true
+    },
+    "1d3ps6wt589": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1d5im4fir24": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1dnew4aam9p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1dng3uzhxqe": {
+      "score": 0.957,
+      "ok": true
+    },
+    "1do505wg5d6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1dtx4c2pw14": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1dycxq4574e": {
+      "score": 0.995,
+      "ok": true
+    },
+    "1dz3god9y6u": {
+      "score": 0.971,
+      "ok": true
+    },
+    "1e2tecps7sj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ecy1x2tm55": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1efe34bb82c": {
+      "score": 1.0,
+      "ok": true
+    },
     "1ei35d49ero": {
       "score": 0.909,
       "ok": true
     },
+    "1eihx0yc8v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1envpzyezlu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1es935r9av": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1evci7t84ls": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1f72b30hlpr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1f8dnkg8swk": {
+      "score": 0.995,
+      "ok": true
+    },
+    "1fc4je0fgfj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1fjp9dbogqh": {
+      "score": 0.982,
+      "ok": true
+    },
+    "1fvdl0i7svo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1g3jrdghn0n": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1gckhr2ghzq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ggvq5m4f5q": {
+      "score": 0.943,
+      "ok": true
+    },
+    "1gjek6u4aw2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1goy01ifetk": {
+      "score": 0.974,
+      "ok": true
+    },
+    "1gwh97zu8m8": {
+      "score": 1.0,
+      "ok": true
+    },
     "1gwukyoo6u2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1h20c0szchv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1h2wjvw5c4k": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1h9dwebstx7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hj5atac8ai": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hrxq3gz4bz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hu5s1m9cdt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hvxcq2nf12": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1i1pwef77xf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1i5hb9makhj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1i5uxr75d31": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1i63825813v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1irp284bxce": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ishnuynhe0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ismf00fj9c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1j38xoo15r3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1j9z2o0uhgy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ja83ffhqhi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1jcibiumqev": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1jm706df9ue": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1jsz7q4jjg3": {
+      "score": 0.909,
+      "ok": true
+    },
+    "1jynj3z5179": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1k3xu4n93a": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1k4j2c3ib91": {
+      "score": 0.997,
+      "ok": true
+    },
+    "1k6wwmuojs7": {
       "score": 1.0,
       "ok": true
     },
@@ -27008,7 +27549,127 @@
       "score": 1.0,
       "ok": true
     },
+    "1ketdtpk46t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1khbtt6q4mp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1kj14k2w8j7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1kwvqsdh664": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1kzcsz55ys9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1l0muhy60im": {
+      "score": 0.9,
+      "ok": true
+    },
+    "1l5aj8xdun6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1l6c98ahjnz": {
+      "score": 1.0,
+      "ok": true
+    },
     "1lcwkhds1t4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1lek5rkdfaf": {
+      "score": 0.971,
+      "ok": true
+    },
+    "1lfbiysfliq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1llsn4apeia": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1lmrg7ges3m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1lnqac11asx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1lyhwc7n5qw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mcpj6zxfyw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1moyzz1t8vi": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mq8erzaw1g": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mqvivbuceu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mxaddtfehu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mxdx5cmgz0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1n39gymeumg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1nitgej5wkq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1nrp3s3gq94": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1o2v564ahx8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1o5ou5neqfd": {
+      "score": 0.975,
+      "ok": true
+    },
+    "1oatqx7verw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ofes7dgnq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ohic0o57u7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1pfioko5s2s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1pkyyipnxq1": {
       "score": 1.0,
       "ok": true
     },
@@ -27019,7 +27680,205 @@
       "diff": ["открытыи → покрытыи"],
       "text": "откры́тый"
     },
+    "1ps42fqaulm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1psyohb8ucs": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ptq7beft9o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1pubkqfouf8": {
+      "score": 0.982,
+      "ok": true
+    },
+    "1q2zmswez7l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1q9dozutq3c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1qgt8if8gmd": {
+      "score": 0.941,
+      "ok": true
+    },
+    "1qtkebwr9dj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1qw1u18n8ki": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1r2f2mm7ymc": {
+      "score": 1.0,
+      "ok": true
+    },
     "1r5znjvjj87": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rbjakp9bph": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rie295x3ct": {
+      "score": 0.941,
+      "ok": true
+    },
+    "1rltyw7kgz0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1rwu3b0ugz4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1s0h0yf5k5u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1s1cggeimg3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1s2bi97dacm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1sh7j3pynoh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1sih7xuggor": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1suxjwc6hfb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1sywjjjhh0e": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1szy1u1gkoh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1t1ri5hfduc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tcxfrzv59w": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tf748vx8g1": {
+      "score": 0.75,
+      "ok": false,
+      "heard": "Пути!",
+      "diff": ["пяти → пути"],
+      "text": "пяти́"
+    },
+    "1thape20pe": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1tqovbkivmw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1u21d066p18": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ua3a7isdkt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1un6xbugxmi": {
+      "score": 0.989,
+      "ok": true
+    },
+    "1ux92xgr330": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1uz9n1cklrz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1v1erok4p4m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1v4hzlvrlrp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1v5mkb5g829": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vi6weg6b0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vkmg9wpu4l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vkmw5ah6ih": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vl5u37zrh7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vqlx50s37e": {
+      "score": 0.973,
+      "ok": true
+    },
+    "1vx3kwm9jaj": {
+      "score": 0.968,
+      "ok": true
+    },
+    "1vxxqrmpca0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1vzqxehgr4g": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Перездача",
+      "diff": ["пересдача → перездача"],
+      "text": "пересда́ча"
+    },
+    "1w1acnz91vs": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1w1b07sersp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1w3h1guy0t8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1w5nuoo5peb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1x58y95l2kd": {
       "score": 1.0,
       "ok": true
     },
@@ -27027,7 +27886,215 @@
       "score": 1.0,
       "ok": true
     },
+    "1xi3y3f8lab": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xrke7l7dmc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xrwzik3bs4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xrykd50xlx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xvld6yusml": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xwm2h2953h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xwsx04w9f7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1xzs27ma8lf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1y89yj7kaxt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ye6m6mekmx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1yjvskw7r7u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ym7qvmc8q5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1ym8trfv79f": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1yo6z39jemw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1yrxp0nf9eg": {
+      "score": 1.0,
+      "ok": true
+    },
     "1yxwz7h68s6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1z1ix2ruk1w": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1z962glwcdx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1zg6a9t38y0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1zwzz8gnjjx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "200v6v4tgcz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "205nncnmvjd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "209nh4v0ku2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20mh9fu46tz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20orlinar47": {
+      "score": 1.0,
+      "ok": true
+    },
+    "20z8awforlo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2166sopnzyx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "216mmb19bfb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21ed7qf5d6k": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21f0z8q0au0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21lcndojdbj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21m3s1bqzse": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21n75q4sp13": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21vedk3gddy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "21xibeqcusf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "224grlwscjd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "229ct63vkrb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "22h3nwq0lh3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "22l5pk1iw5q": {
+      "score": 1.0,
+      "ok": true
+    },
+    "22nmvvui7sg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "22ygnytxj9s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2361xyulp6o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23fm4wvv9ne": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23na9d2ln01": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23nif6uilf4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23x04qe2jwl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "245vdjoam15": {
+      "score": 1.0,
+      "ok": true
+    },
+    "24yebsvhx1b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2503g9rtn7l": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2556bdorrt7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "25vnvpntuby": {
+      "score": 1.0,
+      "ok": true
+    },
+    "268fbj01wk4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "26e7vj9u8x8": {
       "score": 1.0,
       "ok": true
     },
@@ -27039,6 +28106,62 @@
       "score": 1.0,
       "ok": true
     },
+    "26wdbrfbay2": {
+      "score": 0.958,
+      "ok": true
+    },
+    "271v9eiq86a": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27bq4symd9g": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27d4es6z5vz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27efmkm37j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27lp4dtresc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "27n45pimh4r": {
+      "score": 0.988,
+      "ok": true
+    },
+    "27u5sq92pp6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "284ma81m8gs": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2866js1cfb9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "288mf5s8lhf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28bpp0nvm0z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28j3dqv4jv3": {
+      "score": 0.906,
+      "ok": true
+    },
+    "28m6kjq4wdk": {
+      "score": 1.0,
+      "ok": true
+    },
     "28sf2ygjn7l": {
       "score": 1.0,
       "ok": true
@@ -27047,7 +28170,274 @@
       "score": 1.0,
       "ok": true
     },
+    "28yx7bedx5s": {
+      "score": 0.969,
+      "ok": true
+    },
+    "28z3al9rqmz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2942a7czhdu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "299m1tdz8od": {
+      "score": 0.909,
+      "ok": true
+    },
+    "29hnllbeajp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "29n6yd7ubsm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "29vjxm4nn1o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2a0ueimn6yk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2a8lcoi98jw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2adakhedgnf": {
+      "score": 0.977,
+      "ok": true
+    },
+    "2akuwp99e46": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2b23ph8lepp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2b83xeq5uz9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bhsmcnx675": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bkcvw5k1y": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bqzg8sg7yg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2btg2lqjm1u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bymb245zgw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2bzj8d57350": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2c1zgog45rk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2cbj3omzd8b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2ceaukok0xm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2cg9kxkcrkt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2ci2fc8kbiq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2cpbmo9txwf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2crqibh8ls2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2cu0bfuhdfm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2cz30xkqnkd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2ddhawgqbp8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2dh680pdy8m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2dn0k8tv23z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2dob77rabw1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2dpqwhjabbf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2dz3bi2zkar": {
+      "score": 0.96,
+      "ok": true
+    },
+    "2dzj76ejyfj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2dzvjwmlci4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2e0wiw896t8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2e2aipadsti": {
+      "score": 0.941,
+      "ok": true
+    },
+    "2e2t9bkusxf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2e8gnnly0xn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2er2u430dr8": {
+      "score": 0.971,
+      "ok": true
+    },
+    "2f0zu8ghlje": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2f5uc47rr6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fb3nl5k0gj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fcou0daba2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fkwt6xoqf1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fmq086838a": {
+      "score": 0.999,
+      "ok": true
+    },
+    "2fnhtw00p1o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2g7z3vdg2zr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2gbtd0n2tcg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2gf3ssp9wtn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2h5yop2lxt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2jqa5shkkk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2krb0xdd7g": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2zbpf8lvpo": {
+      "score": 0.973,
+      "ok": true
+    },
+    "35u02s92hp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3hyvy5dsk8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3nvi1161uv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3r80pye6en": {
+      "score": 0.972,
+      "ok": true
+    },
+    "3s5ea42p0p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "3suotf9lre": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Новый.",
+      "diff": ["новои → новыи"],
+      "text": "но́вой"
+    },
+    "3vzrzsfnfs": {
+      "score": 1.0,
+      "ok": true
+    },
+    "45c1v0iwal": {
+      "score": 1.0,
+      "ok": true
+    },
     "48lozuytgn": {
+      "score": 1.0,
+      "ok": true
+    },
+    "49hr759nkg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "4ao5w3ylzz": {
+      "score": 0.944,
+      "ok": true
+    },
+    "4fkecf0n1j": {
       "score": 1.0,
       "ok": true
     },
@@ -27055,7 +28445,434 @@
       "score": 1.0,
       "ok": true
     },
+    "4weyba8i0f": {
+      "score": 1.0,
+      "ok": true
+    },
+    "4ym286mwff": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5kp86o8fna": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5pukh576w5": {
+      "score": 0.984,
+      "ok": true
+    },
+    "5sdvkpeq57": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5tf378p2ay": {
+      "score": 1.0,
+      "ok": true
+    },
+    "5zmb1clwbv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6bu4yowvjj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6cfktr2wk6": {
+      "score": 0.952,
+      "ok": true
+    },
+    "6f343u7757": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6pb557j7ip": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6unexzhz25": {
+      "score": 1.0,
+      "ok": true
+    },
+    "6wny6jpnng": {
+      "score": 1.0,
+      "ok": true
+    },
+    "78w80rk3rb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7a1rnuqzss": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7e37c5hin7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7jok6blejd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7s4hlzvfqw": {
+      "score": 0.952,
+      "ok": true
+    },
+    "7td43xb9h9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7vtdt7wwhg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7xsbsazic5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "82sqm1iu8x": {
+      "score": 1.0,
+      "ok": true
+    },
+    "86wuzbaq2c": {
+      "score": 1.0,
+      "ok": true
+    },
+    "8b2cr31wh4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "8dcx2olo0k": {
+      "score": 1.0,
+      "ok": true
+    },
+    "95mtka1cip": {
+      "score": 0.986,
+      "ok": true
+    },
+    "9avlc4ft27": {
+      "score": 1.0,
+      "ok": true
+    },
+    "9jh84rehnc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "9wfewm3kj4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ait4ovx6u4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "apez7oc7p1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "azh9jipk1a": {
+      "score": 1.0,
+      "ok": true
+    },
+    "b8srxp09t6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "bbowgw7kzj": {
+      "score": 1.0,
+      "ok": true
+    },
+    "bgj5vhftar": {
+      "score": 1.0,
+      "ok": true
+    },
+    "bixpeqn1b5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "blk01a45g8": {
+      "score": 0.974,
+      "ok": true
+    },
+    "bs350txax4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "bv0pn9ih1n": {
+      "score": 1.0,
+      "ok": true
+    },
+    "c130pae03v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "c3b5qjz8mq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "c4gq9yxr3h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "c5xgzpr2km": {
+      "score": 1.0,
+      "ok": true
+    },
+    "c7qacwnop7": {
+      "score": 1.0,
+      "ok": true
+    },
+    "c9os8ypn0v": {
+      "score": 1.0,
+      "ok": true
+    },
+    "clvhkhenyk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "cpfah0jm61": {
+      "score": 1.0,
+      "ok": true
+    },
+    "cqfrgkvkqm": {
+      "score": 1.0,
+      "ok": true
+    },
+    "cxz68wie7i": {
+      "score": 1.0,
+      "ok": true
+    },
+    "dgm2qzvvlp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "dxvz3baaqb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "e0r0bnck9j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "e34fgnmbc5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "e4fgf2b6h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "e5ymgnp5m4": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ehm2n92kp5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "el4mbbfrsh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "en5ovnsbmq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "excrzgarnb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "eyvg12c9id": {
+      "score": 1.0,
+      "ok": true
+    },
+    "f05qyoc713": {
+      "score": 1.0,
+      "ok": true
+    },
+    "f1j2xxiadu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "f2ghm5j0j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "f75dazpxku": {
+      "score": 1.0,
+      "ok": true
+    },
+    "fhwmh7ms2j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "fhy7fq08g9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "fm15snfbzf": {
+      "score": 0.986,
+      "ok": true
+    },
+    "fzrsjpg606": {
+      "score": 1.0,
+      "ok": true
+    },
+    "g9adigzyrb": {
+      "score": 1.0,
+      "ok": true
+    },
     "gchgr7n3g9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gkdzqa2v0t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gmj1wb1b5b": {
+      "score": 1.0,
+      "ok": true
+    },
+    "golprw24vy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "h2eahvmvbt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "h704ngzn3h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "hi72tsg3ky": {
+      "score": 1.0,
+      "ok": true
+    },
+    "hjtgidd4ta": {
+      "score": 1.0,
+      "ok": true
+    },
+    "hrcmgopvh9": {
+      "score": 0.952,
+      "ok": true
+    },
+    "hsmq3rrx2n": {
+      "score": 0.992,
+      "ok": true
+    },
+    "hv6sqmvfxh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "hvegdlmdt": {
+      "score": 0.996,
+      "ok": true
+    },
+    "hvpbcotuxr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "hyu9kx83e5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "i98m387ben": {
+      "score": 1.0,
+      "ok": true
+    },
+    "i99szxae32": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ilcrfcycmo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "iq22wmvuyl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "iqecdmnx3o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "iqh6hr8x8j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "itl0s6420": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ixwqv1albl": {
+      "score": 1.0,
+      "ok": true
+    },
+    "j3619vhhdn": {
+      "score": 0.955,
+      "ok": true
+    },
+    "j371ibvyp1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "j3n91svphu": {
+      "score": 0.958,
+      "ok": true
+    },
+    "j3qxbxwdg0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "j5o4xvix1o": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jbh4lhiehi": {
+      "score": 0.988,
+      "ok": true
+    },
+    "jgaap1ccix": {
+      "score": 0.979,
+      "ok": true
+    },
+    "jwfcye5sfk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jwueg3v6a8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "jwwxk06v9q": {
+      "score": 1.0,
+      "ok": true
+    },
+    "k3r5d5nn8n": {
+      "score": 1.0,
+      "ok": true
+    },
+    "kgabcki71b": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Перездать.",
+      "diff": ["пересдать → перездать"],
+      "text": "пересда́ть"
+    },
+    "kjbnesxe0p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "kplsi7zmhg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "kq602s9kt2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "kroc6qx6t5": {
       "score": 1.0,
       "ok": true
     },
@@ -27063,11 +28880,459 @@
       "score": 1.0,
       "ok": true
     },
+    "kyeve97wub": {
+      "score": 1.0,
+      "ok": true
+    },
+    "l1eoh8k1pk": {
+      "score": 1.0,
+      "ok": true
+    },
+    "l8bpzyzjzx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "lmtx10mapb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "lsypw8ye30": {
+      "score": 1.0,
+      "ok": true
+    },
+    "luc3s8wz6y": {
+      "score": 1.0,
+      "ok": true
+    },
+    "lx0p4udjus": {
+      "score": 1.0,
+      "ok": true
+    },
+    "m2j9182b32": {
+      "score": 1.0,
+      "ok": true
+    },
+    "m53ru0g5ha": {
+      "score": 1.0,
+      "ok": true
+    },
+    "m5rnw0m8gw": {
+      "score": 0.97,
+      "ok": true
+    },
+    "m84evgwo81": {
+      "score": 1.0,
+      "ok": true
+    },
+    "mfube5l1q5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "mozqvfsq3t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "mya37d4hfu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "nd5evoy35z": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ngnvyshmw5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "o4xomx088m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "oloz16yww0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "omvu1sgyis": {
+      "score": 1.0,
+      "ok": true
+    },
+    "phacampyy3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "pmcumoj9x8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "pmt9hk27ti": {
+      "score": 1.0,
+      "ok": true
+    },
+    "pn5n8j1iu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "pu4vk9dqa6": {
+      "score": 1.0,
+      "ok": true
+    },
     "pwyl7so1uv": {
       "score": 1.0,
       "ok": true
     },
+    "pxwzj68isl": {
+      "score": 0.947,
+      "ok": true
+    },
+    "q0jkyd8d6m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "q3w1dupvmu": {
+      "score": 0.952,
+      "ok": true
+    },
+    "q4ioj0ikmt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "qb6gyn5npb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "qgdn1vslq9": {
+      "score": 0.998,
+      "ok": true
+    },
+    "qmihknb9lo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "qmyreio7ei": {
+      "score": 1.0,
+      "ok": true
+    },
+    "qzk6w9dtmu": {
+      "score": 0.996,
+      "ok": true
+    },
+    "r0r0u8wrtt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "r6xv6om55e": {
+      "score": 1.0,
+      "ok": true
+    },
+    "rgz5u2sgo2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "rm1pld7ejz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "rs8zi0j49i": {
+      "score": 0.991,
+      "ok": true
+    },
+    "rsj2yue7b6": {
+      "score": 0.8,
+      "ok": false,
+      "heard": "Знает.",
+      "diff": ["знают → знает"],
+      "text": "зна́ют"
+    },
+    "rtj1f9pxq0": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ry1xdx4l5y": {
+      "score": 1.0,
+      "ok": true
+    },
+    "s6pj8kzj8t": {
+      "score": 1.0,
+      "ok": true
+    },
+    "s8qqfn57jc": {
+      "score": 1.0,
+      "ok": true
+    },
+    "s9rva2evt": {
+      "score": 0.984,
+      "ok": true
+    },
+    "smd1kfoegt": {
+      "score": 1.0,
+      "ok": true
+    },
+    "smozqfmzhm": {
+      "score": 0.923,
+      "ok": true
+    },
+    "sni7mnh44u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "snx1v0eq4j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "t2z4zpbcs2": {
+      "score": 0.96,
+      "ok": true
+    },
+    "tgu6mlie0j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tknfcv6mai": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tn1359ep2q": {
+      "score": 1.0,
+      "ok": true
+    },
+    "tnsxb37xe5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "txrtu8hxmp": {
+      "score": 1.0,
+      "ok": true
+    },
+    "u2u121gsh1": {
+      "score": 1.0,
+      "ok": true
+    },
+    "u6j3bsgreo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "uafiswjbqx": {
+      "score": 0.941,
+      "ok": true
+    },
+    "ubsi60wmc5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "uewrsxtw48": {
+      "score": 1.0,
+      "ok": true
+    },
+    "uo9n51veqw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ur1h60lrca": {
+      "score": 1.0,
+      "ok": true
+    },
+    "v1cxwzp8l6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "v2bst0gi1j": {
+      "score": 0.983,
+      "ok": true
+    },
+    "vbij1er32h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "vi921p54qs": {
+      "score": 1.0,
+      "ok": true
+    },
+    "w5ra0hazlg": {
+      "score": 0.97,
+      "ok": true
+    },
+    "wawq7twrm9": {
+      "score": 1.0,
+      "ok": true
+    },
+    "wrbmufhjit": {
+      "score": 1.0,
+      "ok": true
+    },
+    "x2j2b9hxzo": {
+      "score": 1.0,
+      "ok": true
+    },
+    "xjpj7ijcj3": {
+      "score": 1.0,
+      "ok": true
+    },
+    "xsjmriijv6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "xv8kqfcitd": {
+      "score": 1.0,
+      "ok": true
+    },
+    "y45sh3yh6": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ybdd69f3r2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "ytfkpxh96j": {
+      "score": 1.0,
+      "ok": true
+    },
+    "yv3df8qvsz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "z66pi2dj6y": {
+      "score": 1.0,
+      "ok": true
+    },
     "zcagf9ur8m": {
+      "score": 1.0,
+      "ok": true
+    },
+    "zrt8cxuubg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "14n2tpgmag8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "178krovjgjv": {
+      "score": 1.0,
+      "ok": true
+    },
+    "17sq7pxyjvx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1b6doyr8nvh": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1c3w0x07mrx": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1c40cmsc8yu": {
+      "score": 0.889,
+      "ok": false,
+      "heard": "Трав.",
+      "diff": ["штраф → трав"],
+      "text": "штраф"
+    },
+    "1c4ifdqms1l": {
+      "score": 0.947,
+      "ok": true
+    },
+    "1gx57kiucsr": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1hbhmywa8df": {
+      "score": 0.667,
+      "ok": false,
+      "heard": "Удачи!",
+      "diff": ["удаться → удачи"],
+      "text": "уда́ться"
+    },
+    "1k96qnd8hvb": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1s7br4m82iq": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1uhdt13srjf": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1yx2xm0ith2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "222i8k9x58u": {
+      "score": 1.0,
+      "ok": true
+    },
+    "23ptjh6ozge": {
+      "score": 1.0,
+      "ok": true
+    },
+    "28qjmlutjcg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2aeqo7m5q51": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2c2n4edsvhz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2fz7s49op3h": {
+      "score": 1.0,
+      "ok": true
+    },
+    "2vq3j7tuv8": {
+      "score": 1.0,
+      "ok": true
+    },
+    "764bb6w2lz": {
+      "score": 1.0,
+      "ok": true
+    },
+    "7oga7r6lrw": {
+      "score": 1.0,
+      "ok": true
+    },
+    "9fvjgnyi21": {
+      "score": 0.0,
+      "ok": false,
+      "heard": "After",
+      "diff": ["автор → after"],
+      "text": "а́втор"
+    },
+    "ajmkyymudc": {
+      "score": 0.941,
+      "ok": true
+    },
+    "awp0lb4qb2": {
+      "score": 1.0,
+      "ok": true
+    },
+    "bz4p8x437s": {
+      "score": 1.0,
+      "ok": true
+    },
+    "e8ovntm7u5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "g35ri2d8nu": {
+      "score": 1.0,
+      "ok": true
+    },
+    "gb32eeb3ab": {
+      "score": 1.0,
+      "ok": true
+    },
+    "z5alk0hp0p": {
+      "score": 1.0,
+      "ok": true
+    },
+    "141y7bj3v5j": {
       "score": 1.0,
       "ok": true
     },
@@ -27095,7 +29360,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1kiuayj9jqj": {
+      "score": 1.0,
+      "ok": true
+    },
     "1lixa0n2puy": {
+      "score": 1.0,
+      "ok": true
+    },
+    "1mdwf2w031w": {
       "score": 1.0,
       "ok": true
     },
@@ -27115,6 +29388,10 @@
       "score": 1.0,
       "ok": true
     },
+    "1sih6v9fnwh": {
+      "score": 1.0,
+      "ok": true
+    },
     "1t8lt6oh0li": {
       "score": 1.0,
       "ok": true
@@ -27123,7 +29400,15 @@
       "score": 1.0,
       "ok": true
     },
+    "1z9zuft3qw6": {
+      "score": 1.0,
+      "ok": true
+    },
     "20n6ig5wef5": {
+      "score": 1.0,
+      "ok": true
+    },
+    "230qtto6stx": {
       "score": 1.0,
       "ok": true
     },
@@ -27155,6 +29440,10 @@
       "score": 1.0,
       "ok": true
     },
+    "5nrj7r0ma4": {
+      "score": 1.0,
+      "ok": true
+    },
     "6ctsr2sl0h": {
       "score": 1.0,
       "ok": true
@@ -27175,6 +29464,14 @@
       "score": 1.0,
       "ok": true
     },
+    "ebo9h2ikty": {
+      "score": 1.0,
+      "ok": true
+    },
+    "goewtl24b": {
+      "score": 1.0,
+      "ok": true
+    },
     "h638mymghw": {
       "score": 1.0,
       "ok": true
@@ -27188,6 +29485,10 @@
       "ok": true
     },
     "th05i9loxg": {
+      "score": 1.0,
+      "ok": true
+    },
+    "wg8tqjf2fe": {
       "score": 1.0,
       "ok": true
     },

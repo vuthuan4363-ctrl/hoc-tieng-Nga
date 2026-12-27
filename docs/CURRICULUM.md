@@ -77,6 +77,10 @@ lai, mệnh lệnh; thì tương lai (буду + НСВ; СВ chia ngôi); độ
 mệnh lệnh thức hai thể; giả định (бы, если бы, чтобы); mệnh đề который ở mọi cách; động từ -ся (phản thân, tương
 hỗ, bị động); thể trong mệnh lệnh và phủ định (не забудь / не надо звонить); trật tự từ và trọng tâm thông tin
 (тема–рема); số đếm đủ cách; số thứ tự, ngày tháng.
+Thêm ba phần mà tài liệu ТРКИ-1 công khai thường nhắc tới (đánh dấu ⁺, chủ dự án duyệt ở PR #42, `docs/PLAN-B1.md` mục 3):
+**động từ vị trí ⁺** (стоя́ть / ста́вить, лежа́ть / класть, висе́ть / ве́шать, сиде́ть / сажа́ть); **tính từ ngắn ⁺**
+(до́лжен, рад, гото́в, за́нят, бо́лен, ну́жен, похо́ж, согла́сен, обя́зан); **phân từ bị động ngắn ⁺**, chỉ ở mức nhận biết
+(откры́т, закры́т, напи́сан, постро́ен; phân từ đầy đủ vẫn dạy ở B2).
 
 **B2** — phân từ chủ động/bị động, hiện tại/quá khứ, đầy đủ/ngắn; trạng động từ (делая / сделав); câu bị động
 (построен, строится); liên từ phức hợp (несмотря на то что, в то время как, для того чтобы, по мере того как);
@@ -178,3 +182,16 @@ cấp A1 (cộng 131 mục A0 là 782), xấp xỉ mức ~780 của tối thiể
 dựa trên các chủ điểm của tối thiểu Элементарный: 71 từ thêm vào 20 Unit có sẵn, 70 từ trong 3 Unit mới A1-22…A1-24.
 Chưa đối chiếu từng từ với bản tối thiểu chính thức (xem `docs/QUESTIONS.md` mục 3). Cố ý để lại cho A2: động từ chuyển
 động có tiền tố, phần lớn cặp thể hoàn thành.
+
+**B1 đã soạn** (PR 3b-1, theo `docs/PLAN-B1.md`; đủ 11 phần, `reviewed: false`; 30 Unit dự kiến, `unitsPlanned: 30`):
+
+| Unit  | Chủ điểm                                     | Ngữ pháp                                                                                        | Từ  | Bài luyện |
+| ----- | -------------------------------------------- | ----------------------------------------------------------------------------------------------- | --- | --------- |
+| B1-01 | Подготови́тельный факульте́т — học dự bị       | учи́ть / учи́ться / изуча́ть / занима́ться; ôn thể, успе́ть + СВ, привы́кнуть к + cách 3              | 25  | 27        |
+| B1-02 | Расписа́ние и экза́мены — lịch học, thi cử     | số thứ tự, ngày tháng (cách 2), с… по…, с… до…; số đếm ở cách 2 và cách 6                       | 25  | 25        |
+| B1-03 | Пра́вила общежи́тия — nội quy, quyền, nghĩa vụ | tính từ ngắn ⁺ (до́лжен, ну́жен, гото́в, за́нят, бо́лен, похо́ж, согла́сен, обя́зан); нельзя́ + НСВ / СВ | 25  | 25        |
+| B1-04 | Моя́ специа́льность — ngành học, lý do chọn    | кото́рый ở cách 1 và cách 4 (người / đồ vật)                                                     | 25  | 25        |
+
+Phát âm: ИК-1…ИК-5 trong lời giới thiệu, số dài, ИК-2 khi nhắc nhở, chia ngữ đoạn trước кото́рый. Mỗi Unit có bài kiểm
+tra cuối 10 câu. Từ dùng trong bài mà không thuộc từ mới của Unit nằm ở `content/lexicon/b1.json`; từ cấp B2 mà ngân hàng
+xếp lớp B2 cần nằm ở `content/lexicon/b2.json`.
