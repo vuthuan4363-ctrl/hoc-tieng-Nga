@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/json/lexicon.schema.json",
   "level": "b1",
-  "description": "Từ bổ sung cấp B1 dùng trong ngân hàng câu hỏi xếp lớp. Khi soạn các Unit B1, chuyển từ tương ứng vào unit.json.",
+  "description": "Từ bổ sung cấp B1: từ trong ngân hàng câu hỏi xếp lớp và từ dùng trong Unit B1 nhưng không nằm trong danh sách từ mới của Unit. Khi một từ trở thành từ mới của Unit, chuyển nó vào unit.json.",
   "entries": [
     {
       "id": "uchastvovat",
@@ -38,44 +38,11 @@
       "reviewer": null
     },
     {
-      "id": "uspet",
-      "ru": "успе́ть",
-      "ipa": "ʊˈspʲetʲ",
-      "vi": ["kịp"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "успе́ю",
-        "pres2sg": "успе́ешь",
-        "pres3pl": "успе́ют"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
       "id": "vpervye",
       "ru": "впервы́е",
       "ipa": "fpʲɪrˈvɨjə",
       "vi": ["lần đầu tiên"],
       "pos": "adv",
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
-      "id": "spetsialnost",
-      "ru": "специа́льность",
-      "ipa": "spʲɪt͡sɨˈalʲnəsʲtʲ",
-      "vi": ["chuyên ngành"],
-      "pos": "noun",
-      "gender": "f",
-      "forms": {
-        "genSg": "специа́льности",
-        "nomPl": "специа́льности"
-      },
       "examples": [],
       "tags": [],
       "reviewed": false,
@@ -210,23 +177,6 @@
       "reviewer": null
     },
     {
-      "id": "privyknut",
-      "ru": "привы́кнуть",
-      "ipa": "prʲɪˈvɨknʊtʲ",
-      "vi": ["quen với"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "привы́кну",
-        "pres2sg": "привы́кнешь",
-        "pres3pl": "привы́кнут"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
       "id": "vnimanie",
       "ru": "внима́ние",
       "ipa": "vnʲɪˈmanʲɪje",
@@ -327,6 +277,479 @@
         "pres1sg": "посове́тую",
         "pres2sg": "посове́туешь",
         "pres3pl": "посове́туют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lin",
+      "ru": "Линь",
+      "ipa": "lʲinʲ",
+      "vi": ["Linh (tên người Việt)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekonomika",
+      "ru": "эконо́мика",
+      "ipa": "ɛkɐˈnomʲɪkə",
+      "vi": ["kinh tế, kinh tế học"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "эконо́мики"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "grazhdanka",
+      "ru": "гражда́нка",
+      "ipa": "ɡrɐʐˈdankə",
+      "vi": ["công dân (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "гражда́нки",
+        "nomPl": "гражда́нки"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "normalno",
+      "ru": "норма́льно",
+      "ipa": "nɐrˈmalʲnə",
+      "vi": ["bình thường, ổn"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "budushchij",
+      "ru": "бу́дущий",
+      "ipa": "ˈbudʊɕːɪj",
+      "vi": ["tương lai, sắp tới"],
+      "pos": "adj",
+      "forms": {
+        "fem": "бу́дущая",
+        "neut": "бу́дущее",
+        "plural": "бу́дущие"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "test",
+      "ru": "тест",
+      "ipa": "tɛst",
+      "vi": ["bài kiểm tra, bài test"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "те́ста",
+        "nomPl": "те́сты"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rech",
+      "ru": "речь",
+      "ipa": "rʲet͡ɕ",
+      "vi": ["lời nói, tiếng nói", "bài phát biểu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ре́чи"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kholod",
+      "ru": "хо́лод",
+      "ipa": "ˈxoɫət",
+      "vi": ["cái lạnh, giá lạnh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "хо́лода"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pyatnadtsatyj",
+      "ru": "пятна́дцатый",
+      "ipa": "pʲɪtˈnat͡sətɨj",
+      "vi": ["thứ mười lăm"],
+      "pos": "num",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchenie",
+      "ru": "уче́ние",
+      "ipa": "ʊˈt͡ɕenʲɪje",
+      "vi": ["sự học"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "уче́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhe",
+      "ru": "же",
+      "ipa": "ʐɨ",
+      "vi": ["chính, mà (tiểu từ nhấn mạnh)"],
+      "pos": "part",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peresdacha",
+      "ru": "пересда́ча",
+      "ipa": "pʲɪrʲɪˈzdat͡ɕə",
+      "vi": ["kỳ thi lại"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пересда́чи",
+        "nomPl": "пересда́чи"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sozhalenie",
+      "ru": "сожале́ние",
+      "ipa": "səʐɐˈlʲenʲɪje",
+      "vi": ["sự tiếc (к сожале́нию: rất tiếc)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "сожале́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "naprimer",
+      "ru": "наприме́р",
+      "ipa": "nəprʲɪˈmʲer",
+      "vi": ["ví dụ"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvazhenie",
+      "ru": "уваже́ние",
+      "ipa": "ʊvɐˈʐenʲɪje",
+      "vi": ["sự kính trọng (С уваже́нием: Trân trọng)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "уваже́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vosemnadtsatyj",
+      "ru": "восемна́дцатый",
+      "ipa": "vəsʲɪmˈnat͡sətɨj",
+      "vi": ["thứ mười tám"],
+      "pos": "num",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zachyotnyj",
+      "ru": "зачётный",
+      "ipa": "zɐˈt͡ɕɵtnɨj",
+      "vi": ["thuộc bài kiểm tra (зачётная кни́жка: sổ điểm)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "зачётная",
+        "neut": "зачётное",
+        "plural": "зачётные"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "knizhka",
+      "ru": "кни́жка",
+      "ipa": "ˈknʲiʂkə",
+      "vi": ["cuốn sổ, cuốn sách nhỏ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "кни́жки",
+        "nomPl": "кни́жки"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zachyotka",
+      "ru": "зачётка",
+      "ipa": "zɐˈt͡ɕɵtkə",
+      "vi": ["sổ điểm của sinh viên (khẩu ngữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "зачётки",
+        "nomPl": "зачётки"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mnogie",
+      "ru": "мно́гие",
+      "ipa": "ˈmnoɡʲɪje",
+      "vi": ["nhiều (người, cái)"],
+      "pos": "pron",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dekan",
+      "ru": "дека́н",
+      "ipa": "dʲɪˈkan",
+      "vi": ["trưởng khoa"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "дека́на"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pogovorit",
+      "ru": "поговори́ть",
+      "ipa": "pəɡəvɐˈrʲitʲ",
+      "vi": ["nói chuyện (một lúc)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поговорю́",
+        "pres2sg": "поговори́шь",
+        "pres3pl": "поговоря́т",
+        "pastM": "поговори́л",
+        "pastF": "поговори́ла",
+        "pastPl": "поговори́ли"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "goryachij",
+      "ru": "горя́чий",
+      "ipa": "ɡɐˈrʲæt͡ɕɪj",
+      "vi": ["nóng (nước, đồ ăn)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "горя́чая",
+        "neut": "горя́чее",
+        "plural": "горя́чие"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prosit",
+      "ru": "проси́ть",
+      "ipa": "prɐˈsʲitʲ",
+      "vi": ["xin, đề nghị, nhờ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "прошу́",
+        "pres2sg": "про́сишь",
+        "pres3pl": "про́сят",
+        "pastM": "проси́л",
+        "pastF": "проси́ла",
+        "pastPl": "проси́ли"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "proverit",
+      "ru": "прове́рить",
+      "ipa": "prɐˈvʲerʲɪtʲ",
+      "vi": ["kiểm tra"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "прове́рю",
+        "pres2sg": "прове́ришь",
+        "pres3pl": "прове́рят",
+        "pastM": "прове́рил",
+        "pastF": "прове́рила",
+        "pastPl": "прове́рили"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ponimanie",
+      "ru": "понима́ние",
+      "ipa": "pənʲɪˈmanʲɪje",
+      "vi": ["sự hiểu, sự thông cảm"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "понима́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vklyuchat",
+      "ru": "включа́ть",
+      "ipa": "fklʲʊˈt͡ɕætʲ",
+      "vi": ["bật (đèn, máy)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "включа́ю",
+        "pres2sg": "включа́ешь",
+        "pres3pl": "включа́ют",
+        "pastM": "включа́л",
+        "pastF": "включа́ла",
+        "pastPl": "включа́ли"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "soglasnyj",
+      "ru": "согла́сный",
+      "ipa": "sɐˈɡlasnɨj",
+      "vi": ["đồng ý (dạng đầy đủ, ít dùng)"],
+      "pos": "adj",
+      "note": "Thường chỉ dùng dạng ngắn: согла́сен, согла́сна, согла́сны.",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyazannyj",
+      "ru": "обя́занный",
+      "ipa": "ɐˈbʲazənːɨj",
+      "vi": ["có nghĩa vụ (dạng đầy đủ, ít dùng)"],
+      "pos": "adj",
+      "note": "Thường chỉ dùng dạng ngắn: обя́зан, обя́зана, обя́заны.",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "programma",
+      "ru": "програ́мма",
+      "ipa": "prɐˈɡramːə",
+      "vi": ["chương trình", "phần mềm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "програ́ммы",
+        "nomPl": "програ́ммы"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kha",
+      "ru": "Ха",
+      "ipa": "xa",
+      "vi": ["Hà (tên nữ người Việt)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spetsialitet",
+      "ru": "специалите́т",
+      "ipa": "spʲɪt͡sɨəlʲɪˈtɛt",
+      "vi": ["chương trình đại học dài hạn (khoảng 5–6 năm, như ngành y)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "специалите́та"
       },
       "examples": [],
       "tags": [],
