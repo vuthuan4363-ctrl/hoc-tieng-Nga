@@ -332,6 +332,12 @@ for (const L of LEVELS) {
 const reportedMissing = new Set<string>();
 /** Giới từ hai âm tiết luôn đọc lướt, không mang trọng âm riêng (обо мне́). */
 const UNSTRESSED_OK = new Set(['обо', 'ото', 'изо', 'подо', 'надо', 'передо', 'предо']);
+/**
+ * Lời đề tiếng Nga (kiểu ТРКИ) là ngôn ngữ chỉ dẫn, cố ý cao hơn cấp của bài (DECISIONS mục 73):
+ * chỉ kiểm trọng âm và ё, không kiểm từ điển hay cấp từ.
+ */
+const META_RU_KEYS = new Set(['instructionRu', 'promptRu']);
+
 function checkRussian(
   obj: unknown,
   file: string,
@@ -363,6 +369,7 @@ function checkRussian(
       const k = lookupKey(w);
       if (morph && !/[ёЁ]/.test(w) && morph.yo[k])
         warn(file, where, `nên viết ё: «${w}» → «${morph.yo[k]}»`);
+      if (META_RU_KEYS.has(key)) continue;
       if (w.length === 1) continue; // chữ cái đơn lẻ khi nói về chữ viết
       if (morph && !morph.tokens[k]) {
         err(file, where, `morph.json chưa có «${w}» — chạy \`npm run build:lemmas\``);

@@ -265,3 +265,109 @@ html.immersive-open body {
 [id^='ref-'] {
   scroll-margin-top: calc(var(--header-h) + var(--sp-3));
 }
+
+/* Bộ chọn tốc độ audio 0.5× / 0.75× / 1× (SpeedControl). */
+.speed-control {
+  display: inline-flex;
+  align-self: flex-start;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  flex-wrap: wrap;
+}
+.speed-control .speed-icon {
+  margin-inline: 8px 2px;
+  color: var(--mute);
+  flex: none;
+}
+.speed-band {
+  font-size: var(--fs-sm);
+  color: var(--mute);
+  margin-inline-end: 4px;
+}
+.speed-option {
+  min-width: 52px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+.speed-option[aria-checked='true'] {
+  background: var(--pri);
+  color: var(--on-pri);
+}
+.speed-option:focus-visible {
+  outline: 3px solid var(--pri);
+  outline-offset: 2px;
+}
+.speed-locked {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+
+/* Đề bài theo cấp (TaskText): dòng tiếng Nga dưới đề Việt, nút xem nghĩa, nút «Đề bằng tiếng Nga». */
+.task-ru {
+  display: block;
+  margin-top: 4px;
+  color: var(--mute);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+.task-ru-bi {
+  font-size: var(--fs-md);
+  color: var(--ink);
+}
+.task-vi-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin-top: 4px;
+  font-weight: 500;
+  font-size: var(--fs-sm);
+}
+.task-vi {
+  color: var(--mute);
+}
+.task-vi-toggle,
+.task-ru-switch {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--pri);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+.task-ru-switch[aria-pressed='true'] {
+  background: var(--pri);
+  border-color: var(--pri);
+  color: var(--on-pri);
+}
+.task-vi-toggle:focus-visible,
+.task-ru-switch:focus-visible {
+  outline: 3px solid var(--pri);
+  outline-offset: 2px;
+}

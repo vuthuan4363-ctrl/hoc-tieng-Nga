@@ -2,6 +2,7 @@
  * Trang Trò chơi (CLAUDE.md mục 7): sáu trò, chỉ dùng từ và tình huống của các bài đã học, có chọn độ khó.
  * Mở trò: #/games?g=match|listen|stress|cases|motion|roleplay&d=easy|medium|hard. Kỷ lục và từ hay sai lưu trong meta.
  */
+import { SpeedControls } from '../../components/SpeedControl';
 import { Lock, RotateCcw, Trophy } from 'lucide-preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { ArtName, CatalogUnit, Unit } from '../../../content/schema';
@@ -159,6 +160,7 @@ export default function GamesPage({ route }: PageProps) {
         title="Trò chơi"
         lead="Luyện lại đúng những từ bạn đã học, mỗi lượt vài phút. Từ bạn hay sai sẽ quay lại ở lượt sau."
       />
+      <SpeedControls />
       <div class="stack">
         <p class="muted">
           {noWords

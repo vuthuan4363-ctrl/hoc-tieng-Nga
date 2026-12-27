@@ -191,6 +191,22 @@ Dùng lại tính năng thư viện của A2, không cần code mới.
 - **Planner:** `unitsPlanned` B1 = 30. Lộ trình tự thêm Unit B1 và mốc thi thử ТРКИ-1.
 - **Dạng bài tập:** 16 dạng hiện có đủ cho B1. Đề xuất **một dạng mới**: `cloze-text`, điền nhiều chỗ trống trong cùng
   một đoạn văn, giống phần từ vựng–ngữ pháp của đề thi. Có thể bỏ nếu anh không muốn (mục 10, câu 5).
+- **Dạng bài mới «Nghe tốc độ tự nhiên»** (góp ý của người học đang sống ở Nga, thêm 2026-12-27; DECISIONS mục 73):
+  - mục đích: nghe tiếng Nga như ngoài đời, nói nhanh và **nuốt âm** (здра́сте, щас, чё, тыщ, Сан Саны́ч, «Ну, в о́бщем…»),
+    chứ không chỉ giọng đọc chậm, rõ của bài học;
+  - từ B1 trở đi, mỗi Unit có 1 bài trong phần Nghe: một đoạn hội thoại ngắn (4–8 lượt) dùng **lại đúng từ của Unit**,
+    đọc ở tốc độ tự nhiên; 2–3 câu hỏi hiểu và một câu chép chính tả cho cụm bị nuốt âm;
+  - **chỉ mở sau khi học xong từ của Unit** (đã xong phần «Từ mới» và đã ôn hết thẻ từ mới của Unit ít nhất một lần);
+    trước đó hiện khoá kèm lời giải thích;
+  - audio: văn bản đưa vào TTS viết theo cách nói (bản «nói»), màn hình hiện bản chuẩn kèm ghi chú từng chỗ nuốt âm
+    («щас» = сейча́с). Đọc ở tốc độ 1.15–1.25× của giọng máy; nút tốc độ vẫn dùng được (0.5× / 0.75× / 1×) để nghe chậm
+    lại sau khi đã nghe ở tốc độ thật;
+  - soát: Whisper so với bản «nói»; danh sách cách nói rút gọn được phép nằm trong `content/verify/` để validate không
+    báo «thiếu trọng âm» hay «từ lạ» với các dạng này;
+  - làm ở khối 3b-7 (kèm bảng tra B1) cho cả B1-01…B1-30, vì các Unit B1 đã soạn trước khi có dạng bài này.
+- **Đề bài tiếng Nga** (DECISIONS mục 73): từ B1 đề chỉ bằng tiếng Nga như ТРКИ, có nút xem nghĩa tiếng Việt. Câu hỏi
+  (`prompt`) của Unit B1 viết thêm `promptRu` khi câu hỏi không phải hỏi nghĩa tiếng Việt; làm dần trong các khối còn
+  lại và bổ sung cho B1-01…B1-17 ở 3b-7.
 - **Tài liệu:** CURRICULUM.md (bảng Unit B1), CREDITS.md, DECISIONS.md, PROGRESS.md, VERIFY.md (các bước soát mới).
 
 ## 8. Soát chất lượng cho nội dung khó hơn
@@ -299,7 +315,7 @@ lượng audio. **Mỗi PR chờ anh gộp rồi mới làm PR sau.**
 | 3b-4  | B1-14…B1-17 (mệnh lệnh, phủ định, giả định, что́бы)                                                               |                                                                               |
 | 3b-5  | B1-18…B1-21 (công việc)                                                                                          |                                                                               |
 | 3b-6  | B1-22…B1-25 (truyền thông, môi trường, sức khoẻ)                                                                 |                                                                               |
-| 3b-7  | B1-26…B1-30 (văn hoá, ôn tập) + bảng tra B1                                                                      |                                                                               |
+| 3b-7  | B1-26…B1-30 (văn hoá, ôn tập) + bảng tra B1 + «Nghe tốc độ tự nhiên» cho cả B1                                   |                                                                               |
 | 3b-8  | Thư viện đọc B1 (8 tự soạn, 4 hết bản quyền)                                                                     | cần mở lại ru.wikisource.org nếu đã đóng                                      |
 | 3b-9  | Thi thử ТРКИ-1 + dạng bài `cloze-text` nếu anh duyệt                                                             |                                                                               |
 | 3b-10 | Ngân hàng xếp lớp B1, cảnh nhập vai B1, kiểm tra cuối giai đoạn                                                  | Định nghĩa hoàn thành (CLAUDE.md mục 13)                                      |

@@ -1,6 +1,8 @@
 /** Hiển thị một bài tập bất kỳ theo `type` — mọi dạng bài tập được cấu hình bằng dữ liệu. */
 import type { Exercise } from '../../../content/schema';
-import { RuText } from '../../components/RuText';
+import { SpeedControl } from '../../components/SpeedControl';
+import { RuTasksToggle, TaskText } from '../../components/TaskText';
+import { instructionRu } from '../../lib/taskLang';
 import {
   AspectExercise,
   McqExercise,
@@ -35,6 +37,11 @@ export const TYPE_LABELS: Record<Exercise['type'], string> = {
   'reading-tf': 'Đọc hiểu: Đúng / Sai / Không có thông tin',
   writing: 'Viết theo gợi ý',
 };
+
+/** Bài có audio chính (nghe rồi chọn, chính tả…): hiện bộ chọn tốc độ ngay trong bài. */
+function hasAudio(ex: Exercise): boolean {
+  return 'audio' in ex && !!ex.audio;
+}
 
 interface Props {
   ex: Exercise;
@@ -93,10 +100,19 @@ export function ExerciseView({ ex, bucket, onDone, headingLevel = 3 }: Props) {
     <article class={s.ex} data-exercise-id={ex.id} data-exercise-type={ex.type}>
       <div class={s.typeRow}>
         <span class={s.typeLabel}>{TYPE_LABELS[ex.type]}</span>
+        <RuTasksToggle level={bucket} />
+        {hasAudio(ex) && <SpeedControl level={bucket} />}
       </div>
-      <H class={s.instruction}>
-        <RuText text={ex.instruction} />
-      </H>
+      <TaskText
+        vi={ex.instruction}
+        ru={ex.instructionRu ?? instructionRu(ex.instruction)}
+        level={bucket}
+        render={(main, lang) => (
+          <H class={s.instruction} lang={lang === 'ru' ? 'ru' : undefined}>
+            {main}
+          </H>
+        )}
+      />
       {body}
     </article>
   );

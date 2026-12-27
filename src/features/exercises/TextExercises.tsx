@@ -176,7 +176,7 @@ export function FreeTextExercise({ ex, bucket, onDone }: ExProps<FreeText>) {
             text={ex.audio.ru}
             voice={ex.audio.voice}
             bucket={bucket}
-            rate={0.7}
+            slow
             withText
             label="Nghe chậm"
           />

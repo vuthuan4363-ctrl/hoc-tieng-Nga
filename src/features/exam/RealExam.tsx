@@ -8,6 +8,7 @@
  * - Mỗi lần thi xong được lưu vào lịch sử (meta `examHistory:<cấp>`, nằm trong file sao lưu).
  * Phiên thi đang làm chỉ nằm trong bộ nhớ của trang: rời trang thì mất (ghi rõ ở màn hình bắt đầu).
  */
+import { SpeedLockContext } from '../../lib/audioSpeed';
 import { CircleAlert, CircleCheck } from 'lucide-preact';
 import { Fragment } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
@@ -149,89 +150,92 @@ export function RealExam({ exam, level }: { exam: ExamData; level: Level }) {
     setPhase('ready');
   };
 
+  // Thi như thật: audio luôn 1× như phòng thi ТРКИ (DECISIONS mục 73).
   return (
-    <div class="stack">
-      <StepList exam={exam} step={step} done={done} />
-      {sec.id === 'speaking' ? (
-        <SpeakingStep
-          section={sec}
-          n={n}
-          level={level}
-          passPercent={exam.passPercent}
-          clock={clock}
-          onClock={() => setClock(!clock)}
-          headingRef={heading}
-          onSave={(pct, seconds) => finishExam({ percent: pct, seconds, items: [] })}
-        />
-      ) : phase === 'review' && result ? (
-        <Card>
-          <div class="stack" style={{ gap: 'var(--sp-3)' }}>
-            <h2 class={x.h2} ref={heading} tabIndex={-1}>
-              Phần {n}. {sec.title}: đã nộp
-            </h2>
-            <SectionScore r={result} minutes={sec.minutes} pass={exam.passPercent} />
-            {sec.id !== 'writing' && <AnswerReview items={result.items} bucket={level} />}
-            {nextSec && (
+    <SpeedLockContext.Provider value={1}>
+      <div class="stack">
+        <StepList exam={exam} step={step} done={done} />
+        {sec.id === 'speaking' ? (
+          <SpeakingStep
+            section={sec}
+            n={n}
+            level={level}
+            passPercent={exam.passPercent}
+            clock={clock}
+            onClock={() => setClock(!clock)}
+            headingRef={heading}
+            onSave={(pct, seconds) => finishExam({ percent: pct, seconds, items: [] })}
+          />
+        ) : phase === 'review' && result ? (
+          <Card>
+            <div class="stack" style={{ gap: 'var(--sp-3)' }}>
+              <h2 class={x.h2} ref={heading} tabIndex={-1}>
+                Phần {n}. {sec.title}: đã nộp
+              </h2>
+              <SectionScore r={result} minutes={sec.minutes} pass={exam.passPercent} />
+              {sec.id !== 'writing' && <AnswerReview items={result.items} bucket={level} />}
+              {nextSec && (
+                <div>
+                  <Button variant="primary" big onClick={goNext}>
+                    Sang phần {n + 1}: {nextSec.title}
+                  </Button>
+                </div>
+              )}
+            </div>
+          </Card>
+        ) : (
+          <Card>
+            <div class="stack" style={{ gap: 'var(--sp-3)' }}>
+              <h2 class={x.h2} ref={heading} tabIndex={-1}>
+                Phần {n}. {sec.title}
+              </h2>
+              <p class={p.sub}>
+                {sec.exercises.length} câu · khoảng {sec.minutes} phút
+                {sec.id === 'writing' ? ' · tự chấm sau khi nộp bài' : ''}
+              </p>
+              <p>{sec.intro}</p>
+              {paused[sec.id] && (
+                <p role="status">
+                  Đang tạm dừng ở câu {paused[sec.id]!.i + 1}/{sec.exercises.length}.
+                </p>
+              )}
               <div>
-                <Button variant="primary" big onClick={goNext}>
-                  Sang phần {n + 1}: {nextSec.title}
+                <Button variant="primary" big onClick={() => setPhase('running')}>
+                  {paused[sec.id] ? 'Làm tiếp' : `Bắt đầu phần ${n}`}
                 </Button>
               </div>
-            )}
-          </div>
-        </Card>
-      ) : (
-        <Card>
-          <div class="stack" style={{ gap: 'var(--sp-3)' }}>
-            <h2 class={x.h2} ref={heading} tabIndex={-1}>
-              Phần {n}. {sec.title}
-            </h2>
-            <p class={p.sub}>
-              {sec.exercises.length} câu · khoảng {sec.minutes} phút
-              {sec.id === 'writing' ? ' · tự chấm sau khi nộp bài' : ''}
-            </p>
-            <p>{sec.intro}</p>
-            {paused[sec.id] && (
-              <p role="status">
-                Đang tạm dừng ở câu {paused[sec.id]!.i + 1}/{sec.exercises.length}.
-              </p>
-            )}
-            <div>
-              <Button variant="primary" big onClick={() => setPhase('running')}>
-                {paused[sec.id] ? 'Làm tiếp' : `Bắt đầu phần ${n}`}
-              </Button>
             </div>
-          </div>
-        </Card>
-      )}
-      {phase === 'running' && sec.id !== 'speaking' && (
-        <ExamRunner
-          exercises={sec.exercises}
-          bucket={level}
-          label={`Phần ${n}. ${sec.title}`}
-          minutes={sec.minutes}
-          deferred={sec.id !== 'writing'}
-          clock={clock}
-          onClock={() => setClock(!clock)}
-          state={paused[sec.id]}
-          onPause={(st) => {
-            setPaused((s) => ({ ...s, [sec.id]: st }));
-            setPhase('ready');
-          }}
-          onSubmit={(st) => {
-            finishSection(sec.id, {
-              percent: sectionPercent(st.outcomes),
-              seconds: st.seconds,
-              items: sec.exercises.map((e, j) => ({
-                exercise: e,
-                outcome: st.outcomes[j] ?? unanswered(e),
-              })),
-            });
-            setPhase('review');
-          }}
-        />
-      )}
-    </div>
+          </Card>
+        )}
+        {phase === 'running' && sec.id !== 'speaking' && (
+          <ExamRunner
+            exercises={sec.exercises}
+            bucket={level}
+            label={`Phần ${n}. ${sec.title}`}
+            minutes={sec.minutes}
+            deferred={sec.id !== 'writing'}
+            clock={clock}
+            onClock={() => setClock(!clock)}
+            state={paused[sec.id]}
+            onPause={(st) => {
+              setPaused((s) => ({ ...s, [sec.id]: st }));
+              setPhase('ready');
+            }}
+            onSubmit={(st) => {
+              finishSection(sec.id, {
+                percent: sectionPercent(st.outcomes),
+                seconds: st.seconds,
+                items: sec.exercises.map((e, j) => ({
+                  exercise: e,
+                  outcome: st.outcomes[j] ?? unanswered(e),
+                })),
+              });
+              setPhase('review');
+            }}
+          />
+        )}
+      </div>
+    </SpeedLockContext.Provider>
   );
 }
 

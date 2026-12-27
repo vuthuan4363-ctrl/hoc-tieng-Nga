@@ -1,6 +1,20 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { expect, expectNoSeriousA11y, gotoApp, test } from './fixtures';
+import { expect, expectNoSeriousA11y, gotoApp, markUnitsPassed, test } from './fixtures';
+
+/** Mở khoá mọi Unit A0–A2 (đánh dấu đã đạt) để vào thẳng một phần bất kỳ. */
+async function unlockAll(page: import('@playwright/test').Page) {
+  await gotoApp(page, '/');
+  const units: { id: string; level: string }[] = [];
+  for (const [level, n] of [
+    ['a0', 6],
+    ['a1', 24],
+    ['a2', 24],
+  ] as const)
+    for (let i = 1; i <= n; i++)
+      units.push({ id: `${level}-${String(i).padStart(2, '0')}`, level });
+  await markUnitsPassed(page, units);
+}
 
 const DIST = join(import.meta.dirname, '..', '..', 'dist');
 
@@ -19,25 +33,88 @@ async function spyPlay(page: import('@playwright/test').Page) {
 const plays = (page: import('@playwright/test').Page) =>
   page.evaluate(() => (window as unknown as { __plays: { src: string; rate: number }[] }).__plays);
 
-test('hội thoại: mỗi câu có nút nghe chậm 0,75×', async ({ page }) => {
+test('hội thoại: mỗi câu có nút nghe chậm, chậm hơn một nấc so với tốc độ đang chọn', async ({
+  page,
+}) => {
   await spyPlay(page);
   await gotoApp(page, '/unit/a0-01/dialogue');
   const lines = page.getByRole('list', { name: 'Lời thoại' }).getByRole('listitem');
   const n = await lines.count();
   expect(n).toBeGreaterThan(2);
   await expect(page.getByRole('button', { name: /^Nghe chậm: / })).toHaveCount(n);
-  await lines
-    .first()
-    .getByRole('button', { name: /^Nghe chậm: / })
-    .click();
+  const first = lines.first();
+  // A0: mặc định 0.75×, nghe chậm 0.5×.
+  await first.getByRole('button', { name: /^Nghe chậm: / }).click();
   await expect.poll(async () => (await plays(page)).length).toBe(1);
-  expect((await plays(page))[0]!.rate).toBe(0.75);
-  await lines
-    .first()
-    .getByRole('button', { name: /^Nghe: / })
-    .click();
+  expect((await plays(page))[0]!.rate).toBe(0.5);
+  await first.getByRole('button', { name: /^Nghe: / }).click();
   await expect.poll(async () => (await plays(page)).length).toBe(2);
-  expect((await plays(page))[1]!.rate).toBe(1);
+  expect((await plays(page))[1]!.rate).toBe(0.75);
+  // Chọn 1×: nghe thường 1×, nghe chậm 0.75×.
+  await page
+    .getByRole('radiogroup', { name: 'Tốc độ audio' })
+    .getByRole('radio', { name: '1×' })
+    .click();
+  await first.getByRole('button', { name: /^Nghe: / }).click();
+  await expect.poll(async () => (await plays(page)).length).toBe(3);
+  expect((await plays(page))[2]!.rate).toBe(1);
+  await first.getByRole('button', { name: /^Nghe chậm: / }).click();
+  await expect.poll(async () => (await plays(page)).length).toBe(4);
+  expect((await plays(page))[3]!.rate).toBe(0.75);
+});
+
+test('tốc độ audio: lưu trên máy theo nhóm cấp, giữ cao độ giọng, mặc định 1× từ A2', async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as { __plays: { rate: number; pitch: boolean }[] };
+    w.__plays = [];
+    HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
+      w.__plays.push({ rate: this.playbackRate, pitch: this.preservesPitch });
+      setTimeout(() => this.dispatchEvent(new Event('ended')), 50);
+      return Promise.resolve();
+    };
+  });
+  const last = () =>
+    page.evaluate(() => {
+      const p = (window as unknown as { __plays: { rate: number; pitch: boolean }[] }).__plays;
+      return p[p.length - 1];
+    });
+  await unlockAll(page);
+  await gotoApp(page, '/unit/a1-01/vocab');
+  const speed = page.getByRole('radiogroup', { name: 'Tốc độ audio' });
+  await expect(speed.getByRole('radio', { name: '0.75×' })).toHaveAttribute('aria-checked', 'true');
+  await speed.getByRole('radio', { name: '0.5×' }).click();
+  await page.reload();
+  await expect(
+    page.getByRole('radiogroup', { name: 'Tốc độ audio' }).getByRole('radio', { name: '0.5×' }),
+  ).toHaveAttribute('aria-checked', 'true');
+  await page
+    .getByRole('button', { name: /^Nghe: / })
+    .first()
+    .click();
+  await expect.poll(last).toEqual({ rate: 0.5, pitch: true });
+
+  // Nhóm từ A2 không bị ảnh hưởng: vẫn 1×.
+  await gotoApp(page, '/unit/a2-01/vocab');
+  await expect(
+    page.getByRole('radiogroup', { name: 'Tốc độ audio' }).getByRole('radio', { name: '1×' }),
+  ).toHaveAttribute('aria-checked', 'true');
+  await page
+    .getByRole('button', { name: /^Nghe: / })
+    .first()
+    .click();
+  await expect.poll(last).toEqual({ rate: 1, pitch: true });
+
+  // Cài đặt: hai bộ chọn, phím mũi tên đổi lựa chọn.
+  await gotoApp(page, '/settings');
+  const basic = page.getByRole('radiogroup', { name: 'Tốc độ audio A0–A1' });
+  await expect(basic.getByRole('radio', { name: '0.5×' })).toHaveAttribute('aria-checked', 'true');
+  await basic.getByRole('radio', { name: '0.5×' }).focus();
+  await page.keyboard.press('ArrowRight');
+  await expect(basic.getByRole('radio', { name: '0.75×' })).toHaveAttribute('aria-checked', 'true');
+  await expect(basic.getByRole('radio', { name: '0.75×' })).toBeFocused();
+  await expectNoSeriousA11y(page, 'settings-speed');
 });
 
 test('bản thu người thật cùng tên được ưu tiên hơn giọng máy', async ({ page }) => {

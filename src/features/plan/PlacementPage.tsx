@@ -2,6 +2,9 @@
  * Bài test xếp lớp thích ứng ~10 phút (CLAUDE.md mục 15.1).
  * Không chấm từng câu trong lúc làm (để không ảnh hưởng tâm lý); xem lại đáp án ở màn hình kết quả.
  */
+import { SpeedControl } from '../../components/SpeedControl';
+import { TaskText } from '../../components/TaskText';
+import { placementPromptRu } from '../../lib/taskLang';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { PlacementItem } from '../../../content/schema';
 import type { PageProps } from '../../app/routes';
@@ -303,18 +306,33 @@ function Test({
           }}
         >
           <p class={s.optionSub}>{SKILL_VI[q.skill]}</p>
-          <h1 ref={head} tabIndex={-1} style={{ fontSize: 'var(--fs-lg)' }} id="pq">
-            {q.prompt}
-          </h1>
+          <TaskText
+            vi={q.prompt}
+            ru={q.promptRu ?? placementPromptRu(q.prompt)}
+            level={q.level}
+            render={(main, lang) => (
+              <h1
+                ref={head}
+                tabIndex={-1}
+                style={{ fontSize: 'var(--fs-lg)' }}
+                id="pq"
+                lang={lang === 'ru' ? 'ru' : undefined}
+              >
+                {main}
+              </h1>
+            )}
+          />
           {q.audio && (
             <div>
               <AudioButton
                 text={q.audio.ru}
                 voice={q.audio.voice}
                 bucket="common"
+                level={q.level}
                 withText
                 label="Nghe câu hỏi"
               />
+              <SpeedControl level={q.level} />
             </div>
           )}
           {q.text && (

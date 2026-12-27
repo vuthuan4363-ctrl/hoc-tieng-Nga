@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { Page } from '@playwright/test';
+import { placementPromptRu } from '../../src/lib/taskLang';
 import { expect, expectNoSeriousA11y, gotoApp, test } from './fixtures';
 
 /** Đáp án đúng theo câu hỏi, đọc từ ngân hàng câu hỏi (để mô phỏng người học giỏi). */
@@ -8,11 +9,21 @@ const correctByPrompt = new Map<string, Set<string>>();
 for (const lv of ['a0', 'a1', 'a2', 'b1']) {
   const items = JSON.parse(
     readFileSync(resolve(import.meta.dirname, `../../content/placement/${lv}.json`), 'utf8'),
-  ) as { questions: { prompt: string; options: { text: string; correct: boolean }[] }[] };
+  ) as {
+    questions: {
+      prompt: string;
+      promptRu?: string;
+      options: { text: string; correct: boolean }[];
+    }[];
+  };
   for (const q of items.questions) {
-    const set = correctByPrompt.get(q.prompt) ?? new Set<string>();
-    q.options.filter((o) => o.correct).forEach((o) => set.add(o.text));
-    correctByPrompt.set(q.prompt, set);
+    // Câu B1 trở lên hiện đề tiếng Nga (DECISIONS mục 73): tra theo cả hai.
+    const ru = q.promptRu ?? placementPromptRu(q.prompt);
+    for (const key of ru ? [q.prompt, ru] : [q.prompt]) {
+      const set = correctByPrompt.get(key) ?? new Set<string>();
+      q.options.filter((o) => o.correct).forEach((o) => set.add(o.text));
+      correctByPrompt.set(key, set);
+    }
   }
 }
 

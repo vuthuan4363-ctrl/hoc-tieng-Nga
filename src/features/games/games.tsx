@@ -7,9 +7,11 @@
  */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { RuInput } from '../../components/RuInput';
+import { SpeedControl } from '../../components/SpeedControl';
 import { Button, cls } from '../../components/ui';
 import { Snail, Volume2 } from 'lucide-preact';
-import { SLOW_RATE, play } from '../../lib/audio';
+import { play } from '../../lib/audio';
+import { slowerThan, speedFor } from '../../lib/audioSpeed';
 import {
   CASE_INFO,
   SETTINGS,
@@ -241,11 +243,15 @@ export function ListenGame({
           >
             <Volume2 size={24} aria-hidden="true" />
           </Button>
-          <Button variant="ghost" onClick={() => void play({ ...req, rate: SLOW_RATE })}>
+          <Button
+            variant="ghost"
+            onClick={() => void play({ ...req, rate: slowerThan(speedFor(w.level)) })}
+          >
             <Snail size={18} aria-hidden="true" />
             Nghe chậm
           </Button>
         </div>
+        <SpeedControl level={w.level} />
         {difficulty === 'easy' && <p class="muted">{listenHint(w)}</p>}
         <RuInput
           key={i}
