@@ -2,15 +2,18 @@
  * Trang ẩn #/admin/review: người duyệt (giáo viên, người bản ngữ) đánh dấu từng đơn vị nội dung
  * là "đã duyệt" hoặc "cần sửa", ghi chú, rồi xuất file để commit
  * (áp dụng vào content/ bằng `npm run apply:review -- <file>`).
+ * Chế độ «Duyệt mẫu» (PLAN-B1 mục 8.3): chỉ đọc các câu trong mẫu, đánh dấu 4 loại lỗi; xem ReviewSamplePanel.
  */
 import { useState } from 'preact/hooks';
 import type { ReviewItem } from '../../../content/schema';
-import { Badge, Button, Card, ErrorState, Loading, Note } from '../../components/ui';
-import { loadReviewIndex } from '../../lib/data';
+import { Badge, Button, Card, ErrorState, Loading, Note, Segmented } from '../../components/ui';
+import { loadReviewIndex, loadReviewSample } from '../../lib/data';
 import type { ReviewDecision } from '../../lib/storage/types';
 import { useStore } from '../../lib/store';
 import { useAsync } from '../../lib/useAsync';
 import p from '../pages.module.css';
+import { ReviewSamplePanel } from './ReviewSamplePanel';
+import { SAMPLE_META_KEY, blockStats, type SampleResult } from './review-sample';
 
 export const REVIEW_EXPORT_FORMAT = 'hoc-tieng-nga-review';
 
@@ -106,21 +109,32 @@ export default function ReviewAdminPage() {
   const store = useStore();
   const [n, setN] = useState(0);
   const st = useAsync(async () => {
-    const [items, decisions, reviewer] = await Promise.all([
+    const [items, decisions, reviewer, sample, results] = await Promise.all([
       loadReviewIndex(),
       store.listReviews(),
       store.getMeta<string>('reviewerName'),
+      // Mẫu duyệt chỉ có khi đã cấu hình khối (content/verify/review-blocks.json).
+      loadReviewSample().catch(() => null),
+      store.getMeta<Record<string, SampleResult>>(SAMPLE_META_KEY),
     ]);
-    return { items, decisions: new Map(decisions.map((d) => [d.id, d])), reviewer: reviewer ?? '' };
+    return {
+      items,
+      decisions: new Map(decisions.map((d) => [d.id, d])),
+      reviewer: reviewer ?? '',
+      sample,
+      results: results ?? {},
+    };
   }, [n]);
   const [filter, setFilter] = useState<Filter>('pending');
   // Vẽ theo trang: hơn 2 000 đơn vị cùng lúc làm trang đứng hình vài giây trên điện thoại.
   const [limit, setLimit] = useState(PAGE_SIZE);
   const [reviewer, setReviewer] = useState<string | null>(null);
+  const [mode, setMode] = useState<'units' | 'sample'>('units');
 
   if (st.status === 'loading') return <Loading />;
   if (st.status === 'error') return <ErrorState onRetry={st.reload} />;
-  const { items, decisions } = st.data;
+  const { items, decisions, sample, results } = st.data;
+  const sampleCount = Object.keys(results).length;
   const name = reviewer ?? st.data.reviewer;
   const shown = items.filter((it) => {
     const d = decisions.get(it.id);
@@ -138,6 +152,15 @@ export default function ReviewAdminPage() {
       version: 1,
       exportedAt: new Date().toISOString(),
       decisions: [...decisions.values()].map((d) => ({ ...d, path: byId.get(d.id)?.path ?? '' })),
+      // Kết quả «Duyệt mẫu»: apply:review ghi thống kê vào docs/REVIEW-LOG.md.
+      sample: sample
+        ? {
+            seed: sample.seed,
+            maxSeriousPer100: sample.maxSeriousPer100,
+            blocks: blockStats(sample, results),
+            results: Object.values(results),
+          }
+        : undefined,
     };
     const url = URL.createObjectURL(
       new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }),
@@ -182,63 +205,95 @@ export default function ReviewAdminPage() {
           dấu trên máy này
         </p>
         <div class="row">
-          <Button variant="primary" disabled={decisions.size === 0} onClick={exportFile}>
-            Xuất file duyệt ({decisions.size})
+          <Button
+            variant="primary"
+            disabled={decisions.size + sampleCount === 0}
+            onClick={exportFile}
+          >
+            Xuất file duyệt ({decisions.size + sampleCount})
           </Button>
         </div>
       </Card>
-      <fieldset class={p.field}>
-        <legend>Lọc</legend>
-        <div class={p.choiceRow}>
-          {(
-            [
-              ['pending', 'Chờ duyệt'],
-              ['auto', 'Đạt kiểm tra lúc build'],
-              ['approved', 'Đã duyệt'],
-              ['needs-fix', 'Cần sửa'],
-              ['all', 'Tất cả'],
-            ] as const
-          ).map(([v, l]) => (
-            <label key={v} class={p.choice}>
-              <input
-                type="radio"
-                name="review-filter"
-                checked={filter === v}
-                onChange={() => {
-                  setFilter(v);
-                  setLimit(PAGE_SIZE);
+      {sample && (
+        <Segmented
+          label="Chế độ duyệt"
+          options={[
+            { value: 'units', label: 'Từng đơn vị' },
+            { value: 'sample', label: `Duyệt mẫu (${sampleCount}/${sample.items.length})` },
+          ]}
+          value={mode}
+          onChange={setMode}
+        />
+      )}
+      {mode === 'sample' && sample ? (
+        <ReviewSamplePanel
+          sample={sample}
+          results={results}
+          reviewer={name}
+          onChange={async (id, r) => {
+            const next = Object.fromEntries(Object.entries(results).filter(([k]) => k !== id));
+            if (r) next[id] = r;
+            await store.setMeta(SAMPLE_META_KEY, next);
+            setN((x) => x + 1);
+          }}
+        />
+      ) : (
+        <>
+          <fieldset class={p.field}>
+            <legend>Lọc</legend>
+            <div class={p.choiceRow}>
+              {(
+                [
+                  ['pending', 'Chờ duyệt'],
+                  ['auto', 'Đạt kiểm tra lúc build'],
+                  ['approved', 'Đã duyệt'],
+                  ['needs-fix', 'Cần sửa'],
+                  ['all', 'Tất cả'],
+                ] as const
+              ).map(([v, l]) => (
+                <label key={v} class={p.choice}>
+                  <input
+                    type="radio"
+                    name="review-filter"
+                    checked={filter === v}
+                    onChange={() => {
+                      setFilter(v);
+                      setLimit(PAGE_SIZE);
+                    }}
+                  />
+                  {l}
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          <p role="status" class={p.sub}>
+            {shown.length} mục
+            {shown.length > limit && ` · đang hiện ${limit} mục đầu`}
+          </p>
+          <ul class={p.list}>
+            {shown.slice(0, limit).map((it) => (
+              <ItemRow
+                key={it.id}
+                item={it}
+                decision={decisions.get(it.id)}
+                reviewer={name}
+                onChange={async (d) => {
+                  if (d) await store.putReview(d);
+                  else await store.deleteReview(it.id);
+                  setN((x) => x + 1);
                 }}
               />
-              {l}
-            </label>
-          ))}
-        </div>
-      </fieldset>
-      <p role="status" class={p.sub}>
-        {shown.length} mục
-        {shown.length > limit && ` · đang hiện ${limit} mục đầu`}
-      </p>
-      <ul class={p.list}>
-        {shown.slice(0, limit).map((it) => (
-          <ItemRow
-            key={it.id}
-            item={it}
-            decision={decisions.get(it.id)}
-            reviewer={name}
-            onChange={async (d) => {
-              if (d) await store.putReview(d);
-              else await store.deleteReview(it.id);
-              setN((x) => x + 1);
-            }}
-          />
-        ))}
-      </ul>
-      {shown.length > limit && (
-        <div class="row">
-          <Button onClick={() => setLimit((x) => x + PAGE_SIZE)}>
-            Hiện thêm {Math.min(PAGE_SIZE, shown.length - limit)} mục (còn {shown.length - limit})
-          </Button>
-        </div>
+            ))}
+          </ul>
+          {shown.length > limit && (
+            <div class="row">
+              <Button onClick={() => setLimit((x) => x + PAGE_SIZE)}>
+                Hiện thêm {Math.min(PAGE_SIZE, shown.length - limit)} mục (còn{' '}
+                {shown.length - limit})
+              </Button>
+            </div>
+          )}
+        </>
       )}
     </section>
   );

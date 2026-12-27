@@ -1,0 +1,24 @@
+{
+ "models": "Helsinki-NLP/opus-mt-ru-vi, opus-mt-vi-ru (Apache 2.0), chạy offline",
+ "threshold": 25.0,
+ "checked": 2416,
+ "meanChrfVi": 47.3,
+ "meanChrfRu": 54.0,
+ "ignored": 152,
+ "unusedIgnore": [],
+ "needsReview": [
+  {
+   "plain": "А вокзал? Вокзал там?",
+   "reason": "Bản dịch theo ngữ cảnh cuộc gọi (mẹ hỏi con đã tới nơi chưa), không dịch từng chữ «… có ở đó không?». Giữ nguyên, chờ người đọc mẫu xác nhận."
+  },
+  {
+   "plain": "А бабушка? Бабушка там?",
+   "reason": "Bản dịch theo ngữ cảnh cuộc gọi (mẹ hỏi con đã tới nơi chưa), không dịch từng chữ «… có ở đó không?». Giữ nguyên, chờ người đọc mẫu xác nhận."
+  },
+  {
+   "plain": "А чай? Чашка тут?",
+   "reason": "Bản dịch theo ngữ cảnh cuộc gọi (mẹ hỏi con đã tới nơi chưa), không dịch từng chữ «… có ở đó không?». Giữ nguyên, chờ người đọc mẫu xác nhận."
+  }
+ ],
+ "flags": []
+}

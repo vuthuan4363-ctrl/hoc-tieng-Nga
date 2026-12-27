@@ -21,6 +21,27 @@ Một **đơn vị nội dung** (Unit, mục từ, bài tập, phần hội tho�
 đoạn audio nằm trong nó đều đạt (logic ở `scripts/lib/auto-verify.ts`). Đơn vị đạt không còn tính là «chờ duyệt»; đơn
 vị chưa đạt hiện lý do ở `#/admin/review`.
 
+## Kiểm chéo câu (bước 6–9, 2b; PLAN-B1 mục 8.2)
+
+Các bước này chỉ **đánh dấu**; không bước nào tự sửa câu. Mỗi cảnh báo phải được sửa trong nội dung, hoặc ghi lý do
+giữ nguyên vào file ngoại lệ cùng thư mục `content/verify/`. Chỗ giữ nguyên mà chưa chắc thì thêm `needsReview: true`:
+câu đó vào mẫu duyệt (`docs/REVIEW-LOG.md`). Dòng ngoại lệ không còn khớp câu nào được báo để xoá.
+
+| Bước                      | Công cụ, nguồn                                                 | Báo khi                                                                                                                                                                                                                    | Kết quả · ngoại lệ                                                                                  |
+| ------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| 6. Ngữ pháp, chính tả câu | LanguageTool 6.8 (bộ luật tiếng Nga), máy chủ cục bộ cổng 8081 | có lỗi theo luật (bỏ luật viết hoa đầu câu cho mẩu đáp án)                                                                                                                                                                 | `content/_generated/lt.json` · `lt-ignore.json` (theo luật + câu, luật + từ, hoặc luật cho mọi câu) |
+| 7. Kết hợp từ có thật     | một phần Wikipedia tiếng Nga (92 622 bài), pymorphy3           | cụm «động từ + (giới từ) + cách» trong nội dung không gặp lần nào, dù động từ gặp ≥ 200 lần; câu được chia theo dấu câu trước khi tách cụm                                                                                 | `colloc.json` · `colloc-ignore.json` (động từ, giới từ, cách)                                       |
+| 8. Bản dịch tiếng Việt    | opus-mt-ru-vi và opus-mt-vi-ru, chrF                           | **cả hai** hướng dưới 25 (Nga → Việt so với bản dịch của bài; Việt → Nga so với câu gốc)                                                                                                                                   | `backtranslate.json` · `backtranslate-ignore.json` (theo câu)                                       |
+| 9. Độ khó văn bản         | script tự viết, từ điển của app                                | dưới 95% từ đã học tới chỗ văn bản xuất hiện (hoặc có chú giải, hoặc tên riêng); văn bản dưới 40 từ chỉ báo khi có ≥ 2 từ chưa học; câu trung bình dài hơn mức của cấp (A0 6, A1 9, A2 12, B1 16 từ — ước lượng của dự án) | `difficulty.json` · `difficulty-ignore.json` (theo id văn bản)                                      |
+| 2b. Dạng từ trong bảng    | pymorphy3, OpenRussian, Wiktionary                             | một dạng trong bảng ngữ pháp, bảng tổng kết hay Bảng tra không có trong nguồn nào (bỏ đuôi từ, chữ viết tắt, phiên âm trong [ngoặc vuông])                                                                                 | `forms.json` · `forms-ignore.json`                                                                  |
+
+Câu đưa vào bước 6–8 do `scripts/verify/sentences.ts` gom: câu chắc chắn đúng (câu ví dụ, hội thoại, bài đọc, đáp án
+chuẩn, lựa chọn đúng, lượt nhập vai không sai), không gồm phương án sai cố ý, câu có chỗ trống, từ đơn. Tổng hợp ở
+mục 6 của `VERIFY-REPORT.md`.
+
+**Giới hạn:** LanguageTool tiếng Nga bắt ít loại lỗi hơn bản tiếng Anh; Wikipedia ít lời nói hằng ngày, nên cụm khẩu
+ngữ hay bị báo dù đúng; mô hình dịch nhỏ dịch sai nhiều ở câu ngắn. Vì vậy vẫn cần người đọc mẫu.
+
 ## Cách phân loại trọng âm
 
 | Loại         | Nghĩa                                                                         | Xử lý                                                                               |
@@ -54,7 +75,15 @@ npm run verify:commons        # bản thu Commons (Wikimedia giới hạn tốc 
 npm run verify:commons:local  # như trên nhưng tự chuẩn bị .venv, dữ liệu nguồn, mô hình (chạy trên máy cá nhân)
 npm run verify:report         # viết lại phần 3–5 của VERIFY-REPORT.md
 npm run build:content && npm run validate:content
+
+npm run verify:fetch:cross    # một lần: Maven + LanguageTool, một phần Wikipedia, thư viện Python cho dịch ngược
+npm run verify:colloc:index   # một lần (~4 phút): đếm cụm trong kho Wikipedia
+npm run verify:cross          # bước 6, 7, 8, 9, 2b và mục 6 của VERIFY-REPORT.md (dịch ngược lần đầu ~40 phút
+                              # trên CPU; chạy lại chỉ dịch câu mới)
+npm run verify:sample         # cỡ mẫu duyệt theo khối
 ```
+
+Bước 6 cần Java 17+; bước 8 tải mô hình opus-mt từ `huggingface.co` lần đầu.
 
 Sau khi thêm nội dung mới: chạy lại `verify:stress` (bắt buộc), `verify:asr` cho audio mới, `verify:intonation` nếu
 có câu luyện ngữ điệu mới (trường `pronunciation.drill[].ik`).

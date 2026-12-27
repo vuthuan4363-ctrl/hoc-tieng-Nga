@@ -1054,3 +1054,35 @@ export interface ReviewItem {
   /** Kiểm chứng tự động (trọng âm đối chiếu từ điển mở, audio Whisper, ngữ điệu F0); xem docs/VERIFY.md. */
   auto?: { ok: boolean; notes: string[] };
 }
+
+/** Một câu trong mẫu duyệt (#/admin/review, chế độ «Duyệt mẫu»; PLAN-B1 mục 8.3). */
+export interface ReviewSampleItem {
+  /** Băm ngắn của câu (bỏ trọng âm): giữ nguyên khi câu không đổi. */
+  id: string;
+  block: string;
+  ru: string;
+  vi?: string;
+  /** Vì sao vào mẫu: Unit đầu khối, đề thi thử, máy đánh dấu, hoặc lấy ngẫu nhiên. */
+  reason: 'first-unit' | 'exam' | 'flag' | 'random';
+  /** Lời nhắc của bước kiểm máy (khi reason = flag). */
+  flagNotes?: string[];
+  /** file#đường dẫn của lần xuất hiện đầu tiên. */
+  source: string;
+}
+
+export interface ReviewSampleBlock {
+  id: string;
+  level: string;
+  title: string;
+  /** Số câu của khối và số câu trong mẫu. */
+  total: number;
+  sampled: number;
+}
+
+export interface ReviewSampleFile {
+  seed: string;
+  rate: number;
+  maxSeriousPer100: number;
+  blocks: ReviewSampleBlock[];
+  items: ReviewSampleItem[];
+}

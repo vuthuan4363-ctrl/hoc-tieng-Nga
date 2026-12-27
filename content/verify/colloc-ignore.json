@@ -1,0 +1,29 @@
+{
+  "$comment": "Cụm «động từ + (giới từ) + cách» không gặp trong kho Wikipedia nhưng đã xem và giữ nguyên. Wikipedia ít lời nói hằng ngày, nên không gặp không có nghĩa là sai.",
+  "ignore": [
+    {
+      "verb": "приходить",
+      "prep": "без",
+      "case": "gent",
+      "reason": "«приходи́те без за́писи» (đến khám không cần đặt lịch) — câu thường gặp ở phòng khám; без + cách 2 đúng."
+    },
+    {
+      "verb": "спать",
+      "prep": "до",
+      "case": "gent",
+      "reason": "«не спит до трёх часо́в но́чи» — до + cách 2 chỉ mốc thời gian, đúng."
+    },
+    {
+      "verb": "зайти",
+      "prep": "по",
+      "case": "datv/loct",
+      "reason": "«зайди́ по доро́ге в магази́н» — «по доро́ге» là trạng ngữ (trên đường đi), không phải bổ ngữ của зайти́."
+    },
+    {
+      "verb": "дружить",
+      "prep": "в",
+      "case": "loct",
+      "reason": "«с кем ты дру́жишь в университе́те?» — «в университе́те» là trạng ngữ nơi chốn, đúng."
+    }
+  ]
+}

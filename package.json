@@ -41,7 +41,18 @@
     "verify:report": ".venv/bin/python scripts/verify/report_audio.py && prettier --write docs/VERIFY-REPORT.md",
     "verify:intonation": ".venv/bin/python scripts/verify/intonation.py",
     "verify:commons": ".venv/bin/python scripts/verify/commons_audio.py",
-    "verify:commons:local": "bash scripts/verify/commons-local.sh"
+    "verify:commons:local": "bash scripts/verify/commons-local.sh",
+    "verify:sentences": "mkdir -p .cache/verify && tsx scripts/verify/sentences.ts > .cache/verify/sentences.json",
+    "verify:lt": "npm run verify:sentences && .venv/bin/python scripts/verify/lt_check.py && prettier --write content/_generated/lt.json --log-level warn",
+    "verify:colloc": "npm run verify:sentences && .venv/bin/python scripts/verify/colloc_check.py check && prettier --write content/_generated/colloc.json --log-level warn",
+    "verify:colloc:index": ".venv/bin/python scripts/verify/colloc_check.py index",
+    "verify:backtranslate": "npm run verify:sentences && .venv/bin/python scripts/verify/backtranslate.py && prettier --write content/_generated/backtranslate.json --log-level warn",
+    "verify:difficulty": "tsx scripts/verify/difficulty.ts && prettier --write content/_generated/difficulty.json --log-level warn",
+    "verify:forms": ".venv/bin/python scripts/verify/forms_check.py && prettier --write content/_generated/forms.json --log-level warn",
+    "verify:cross": "npm run verify:lt && npm run verify:colloc && npm run verify:backtranslate && npm run verify:difficulty && npm run verify:forms && npm run verify:cross:report",
+    "verify:cross:report": "python3 scripts/verify/report_cross.py && prettier --write docs/VERIFY-REPORT.md --log-level warn",
+    "verify:sample": "tsx scripts/verify/sample.ts",
+    "verify:fetch:cross": "bash scripts/verify/fetch-cross.sh"
   },
   "dependencies": {
     "@noble/ed25519": "^3.3.0",

@@ -4,6 +4,20 @@
 
 ## PR đang làm
 
+### PR 3b-0 «Công cụ soát câu» (nhánh `cong-cu-soat`, tách từ `hoi-thoai-nhap-vai`)
+
+- [x] Bước 6 LanguageTool 6.8 tiếng Nga (cục bộ), bước 7 kho câu Wikipedia, bước 8 dịch ngược opus-mt, bước 9 độ khó
+      văn bản, bước 2b dạng từ trong bảng; lệnh `npm run verify:cross` (DECISIONS mục 67, `docs/VERIFY.md`).
+- [x] Chạy trên A0–A2: 0 cảnh báo chưa xử lý ở cả 5 bước; mọi chỗ giữ nguyên đều ghi lý do trong
+      `content/verify/*-ignore.json`; 6 câu gắn `needsReview` để người đọc xác nhận.
+- [x] Sửa lỗi tìm được: «наш / ваш тре́нер» (A2-12), từ chưa học trong bài nghe A1-07 và A2-09, bản dịch «Пло́хо»
+      (A1-15); sinh lại 4 audio, Whisper đạt.
+- [x] Chế độ «Duyệt mẫu» ở `#/admin/review` (4 ô lỗi, ghi chú, thống kê khối theo ngưỡng 2 lỗi nặng / 100 câu), xuất
+      cùng file duyệt; `apply:review` ghi `docs/REVIEW-LOG.md`. Mẫu A2: 526 câu, 8 khối.
+- [x] Unit test `tests/unit/review-sample.test.ts`, e2e `tests/e2e/review-sample.spec.ts`.
+- [ ] Chờ người đọc mẫu A2 (chưa có người duyệt bản ngữ; QUESTIONS câu 20 hỏi về Tatoeba).
+- Tiếp theo (sau khi 3a-9 và PR này gộp): 3b-1, nội dung B1 khối đầu.
+
 ### PR 3a-9 «Hội thoại nhập vai» (nhánh `hoi-thoai-nhap-vai`)
 
 - [x] Schema `roleplay` trong Unit, validate cấu trúc rẽ nhánh, audio hai giọng nữ, minh hoạ `game-roleplay`

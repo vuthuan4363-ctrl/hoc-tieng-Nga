@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Chỉ để Maven tải LanguageTool (LGPL 2.1) về .cache/tools/languagetool/lib lúc build; không đóng gói vào app.
+     mvn -q -f scripts/verify/languagetool/pom.xml dependency:copy-dependencies -DoutputDirectory=../../../.cache/tools/languagetool/lib -->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>local.hoc-tieng-nga</groupId>
+  <artifactId>languagetool-fetch</artifactId>
+  <version>1</version>
+  <packaging>pom</packaging>
+  <dependencies>
+    <dependency>
+      <groupId>org.languagetool</groupId>
+      <artifactId>languagetool-server</artifactId>
+      <version>6.8</version>
+    </dependency>
+    <dependency>
+      <groupId>org.languagetool</groupId>
+      <artifactId>language-ru</artifactId>
+      <version>6.8</version>
+    </dependency>
+  </dependencies>
+</project>

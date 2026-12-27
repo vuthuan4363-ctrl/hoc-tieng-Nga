@@ -1,0 +1,616 @@
+{
+  "$comment": "Câu bị bước dịch ngược (scripts/verify/backtranslate.py) đánh dấu, đã đọc và giữ nguyên bản dịch. Khớp theo câu tiếng Nga bỏ trọng âm. needsReview: đưa vào mẫu duyệt.",
+  "ignore": [
+    {
+      "sentence": "С наступающим! — И тебя!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Оставайся ещё! Ещё рано.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "До свидания! Не болейте!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Хорошо. До свидания!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ханой очень далеко!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "До свидания!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Есть. Вот, пожалуйста.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ура! Я давно мечтала об этом. Дайте, пожалуйста, рецепт!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А вокзал? Вокзал там?",
+      "reason": "Bản dịch theo ngữ cảnh cuộc gọi (mẹ hỏi con đã tới nơi chưa), không dịch từng chữ «… có ở đó không?». Giữ nguyên, chờ người đọc mẫu xác nhận.",
+      "needsReview": true
+    },
+    {
+      "sentence": "Наверное, смогу. А зачем?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Её позывной был «Чайка».",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот, пожалуйста.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Двести рублей килограмм. Они очень сладкие.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот текст.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А бабушка? Бабушка там?",
+      "reason": "Bản dịch theo ngữ cảnh cuộc gọi (mẹ hỏi con đã tới nơi chưa), không dịch từng chữ «… có ở đó không?». Giữ nguyên, chờ người đọc mẫu xác nhận.",
+      "needsReview": true
+    },
+    {
+      "sentence": "С наступающим!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Здравствуйте, девушка! Что вам? Здесь всё свежее.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Надо, надо! Это праздник!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Счёт, пожалуйста!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вы выходите на следующей?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Минь, привет! У нас сейчас перерыв?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А тетрадь? — Тетрадь там.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Друг? Как мило!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Что у вас случилось?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот час.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Как хорошо! А на море ты была?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот щи.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот щи и борщ.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот такси.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Что у нас на ужин?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Готово! А что потом?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Лан, а кто вы по профессии?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот код.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот счёт. С вас четыреста рублей. Приходите ещё!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Какой скучный фильм!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Тетрадь тут. Вот.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Тут борщ.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Уже уходишь? Оставайся ещё!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Лекция в аудитории двадцать.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Молодец! А где ты была вчера? Я тебе звонила.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Всё, борщ готов! Попробуй. И не забудь сметану!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ты уже посмотрела весь сериал?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ну, хорошо…",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Чем ты увлекаешься?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Что сказали в объявлении? Я не поняла.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ты уже уходишь? Оставайся ещё!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А чай? Чашка тут?",
+      "reason": "Bản dịch theo ngữ cảnh cuộc gọi (mẹ hỏi con đã tới nơi chưa), không dịch từng chữ «… có ở đó không?». Giữ nguyên, chờ người đọc mẫu xác nhận.",
+      "needsReview": true
+    },
+    {
+      "sentence": "Ручка там. А что это? Это книга?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "На праздник вся семья собирается вместе.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Хорошо, гуляем днём!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Мама умывает ребёнка.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Да, пожалуйста. Вот тысяча.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Борщ едят со сметаной.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ну, все ошибаются! Главное, что вы стараетесь.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Утром я в университете.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Нет, спасибо. Ещё десяток яиц, пожалуйста.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Официантка говорит: «Вот меню».",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Да, вот они.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А кем она была до полёта?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Спасибо! А поезд идёт с этого вокзала?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Я пробую суп. Очень вкусно!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот том.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Что подарить маме?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ты обязательно сдашь!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Дайте, пожалуйста, рецепт!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Я пришла от подруги.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "По вечерам у нас тишина.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А я читаю Пушкина. Ты слышала о нём?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "У меня сильный кашель.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Всё понятно? — Да, спасибо.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Как хорошо! Я очень рада.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Я дружу с Машей.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Да, вот чашка и чай. А папа? Папа дома?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Нет, на трамвае. О, вот он! Пока!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот. Ещё кофе? У нас очень хороший кофе.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Там ёлка.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Лан, ты уже здесь! Что ты несёшь?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Я еду на троллейбусе.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Лан, привет! С наступающим! Проходи, пожалуйста.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Я менеджер.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Терапевт принимает завтра с девяти до двух. Когда вам удобно?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Яиц сегодня нет, извините. Может быть, возьмёте клубнику? Она очень сладкая.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Бабушка сварила борщ.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "С Ирой и с Минь. А сейчас и с тобой!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А мы не опоздаем? Поезд в два часа.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "На каком курсе ты учишься? — На втором.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Мне можно идти в университет?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "В июле в Ханое жарко.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Конечно, идём! Давай встретимся у метро в шесть. Ой, извини, я тороплюсь, опаздываю на тренировку!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Какое упражнение?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Дайте, пожалуйста, рецепт.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Хорошая фотография! А что это? Это твои письма?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Завтра в десять у меня занятия. А сегодня можно?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Не проблема! Вечером мы можем решать их вместе. Ты занимаешься в библиотеке?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ужас! А какой у тебя этаж?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот твои тапочки.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А я была на концерте. Было очень интересно!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Где касса?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Поликлиника, регистратура. Слушаю вас.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот юбка.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А вчера я целый вечер смотрела сериал.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Я еду на маршрутке.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Да, есть. А как нам доехать до вокзала?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот рот.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Космонавтом? Отлично! А ты?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А когда он кончается?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Грузчики несут шкаф.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "В девять вечера, пожалуйста. Сколько стоит билет?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Спасибо! А можно сразу счёт?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Летом в Ханое тридцать пять градусов.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Хорошо, напомню. А сейчас пей чай и выздоравливай!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Скажите, пожалуйста, когда принимает врач?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Наконец, Вася закричал ей: «Нашёл! наша кошка… и у неё котята; такие чудесные; иди сюда скорее». Катя побежала домой, достала молока и принесла кошке.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Почисти, пожалуйста, морковь.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Совсем молодая! А потом?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А она что?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Да, это я. Здравствуйте! Как вас зовут?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Привет! Ты наша новая соседка? Я Светлана, можно просто Света.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Я сдала экзамен!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Нарежь, пожалуйста, хлеб.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А что ты изучаешь на факультете?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Раньше я жила в Ханое.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Светлана Ивановна — преподаватель. Она преподаватель.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Вот подъезд.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А я ездила на дачу к бабушке. Туда я ехала на электричке, а обратно — на маршрутке.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Хорошо. А когда надо сдать доклад?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Сейчас ещё рано.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Правда? А когда она родилась?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Урок — сорок минут.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Мёд из деревни? Спасибо большое! Твоя бабушка очень добрая.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Терапевт принимает с девяти до трёх. Есть запись на завтра на десять часов.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Твоя Минь.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "В апреле уже тепло.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Спасибо! А ты что делала?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Отлично! Идём, семинар уже начинается.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ещё нет, но летом обязательно полечу. Что мне посмотреть сначала?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ира решила трудную задачу.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Сестре я обещала матрёшку. Где их можно купить?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ей надо лежать.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Мама накрывает на стол.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Я убрала комнату. Теперь здесь порядок.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Он уже едет. Грузчики везут диван и шкаф.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Немного. Она спокойная и вежливая, но очень общительная.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Ну, иди! Не опоздай!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Какие здесь цены?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Летом на каникулах я была дома.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Не очень. Когда мы ехали обратно, была ужасная пробка. Я ехала два часа!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Пожалуйста, не очень громко. После одиннадцати у нас тишина.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Что делать? Поезд уже ехал. Катя позвонила бабушке. Бабушка долго смеялась, а потом сказала: «Ничего. Пусть Мурка живёт у вас до лета».",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Мама везёт ребёнка в коляске.",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "Соль добавь потом. И не клади много!",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    },
+    {
+      "sentence": "А сейчас чем ты увлекаешься?",
+      "reason": "Đã đọc: bản dịch của bài đúng nghĩa. Mô hình dịch ngược nhỏ dịch sai từ, tên riêng hoặc bỏ mất một phần câu (thường gặp ở câu ngắn, lời chào, lời thoại)."
+    }
+  ]
+}

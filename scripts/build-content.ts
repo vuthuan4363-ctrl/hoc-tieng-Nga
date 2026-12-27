@@ -11,6 +11,7 @@
  *   data/<cấp>/lib-<id>.json     một truyện của thư viện đọc
  *   data/common/demo.json        thư viện dạng bài tập
  *   data/common/review-index.json  danh sách đơn vị nội dung cho trang duyệt
+ *   data/common/review-sample.json mẫu câu cho chế độ «Duyệt mẫu» (scripts/verify/sample.ts)
  *   data/common/audio-index.json   mọi đoạn audio theo Unit cho trang nghe duyệt (#/admin/audio)
  *
  * Audio người thật: public/audio/human/<khoá>.mp3 (cùng tên với file giọng máy) được ghi vào
@@ -56,6 +57,7 @@ import {
   walkStrings,
 } from './lib/content';
 import { DictIndex, loadMorph } from './lib/dict';
+import { buildSample } from './verify/sample';
 import {
   autoVerify,
   type AsrResult,
@@ -406,6 +408,8 @@ if (c.demo)
     ),
   );
 write('common/review-index.json', review);
+const sample = buildSample();
+if (sample) write('common/review-sample.json', sample);
 const autoOk = review.filter((r) => r.auto?.ok).length;
 catalog.autoVerified = { total: review.length, ok: autoOk };
 
