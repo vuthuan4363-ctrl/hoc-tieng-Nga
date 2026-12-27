@@ -1,6 +1,6 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #42 đã gộp, #43 (3a-9) và #44 (3b-0) đang chờ gộp (A2 đủ 24 Unit và thư viện đọc A2, thi thử Ба́зовый, mã mời ký số); kế hoạch B1 đã duyệt (2026-12-26)
+## Trạng thái: PR #2 đến #44 đã gộp (A2 đủ 24 Unit, thư viện đọc A2, thi thử Ба́зовый, mã mời ký số, hội thoại nhập vai, công cụ soát câu); B1 đang soạn theo kế hoạch đã duyệt
 
 ## PR đang làm
 
@@ -26,7 +26,7 @@
 - [ ] Chờ người đọc mẫu khối B1 (B1-01 duyệt toàn bộ theo PLAN-B1 mục 8.3).
 - Tiếp theo (sau khi PR này gộp): 3b-2, B1-05…B1-08 (con người).
 
-### PR 3b-0 «Công cụ soát câu» (nhánh `cong-cu-soat`, tách từ `hoi-thoai-nhap-vai`)
+### PR 3b-0 «Công cụ soát câu» (PR #44, đã gộp)
 
 - [x] Bước 6 LanguageTool 6.8 tiếng Nga (cục bộ), bước 7 kho câu Wikipedia, bước 8 dịch ngược opus-mt, bước 9 độ khó
       văn bản, bước 2b dạng từ trong bảng; lệnh `npm run verify:cross` (DECISIONS mục 67, `docs/VERIFY.md`).
@@ -40,7 +40,7 @@
 - [ ] Chờ người đọc mẫu A2 (chưa có người duyệt bản ngữ; QUESTIONS câu 20 hỏi về Tatoeba).
 - Tiếp theo (sau khi 3a-9 và PR này gộp): 3b-1, nội dung B1 khối đầu.
 
-### PR 3a-9 «Hội thoại nhập vai» (nhánh `hoi-thoai-nhap-vai`)
+### PR 3a-9 «Hội thoại nhập vai» (PR #43, đã gộp)
 
 - [x] Schema `roleplay` trong Unit, validate cấu trúc rẽ nhánh, audio hai giọng nữ, minh hoạ `game-roleplay`
       (DECISIONS mục 66).
