@@ -1037,3 +1037,23 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Biến thể:** nguồn còn ghi поддержива́ть; ghi chú ở B1-06 nói rõ cách nhấn phổ biến là подде́рживать.
     - **Soát:** xem `docs/PROGRESS.md` mục 3b-2.
     - **Duyệt mẫu:** thêm khối `b1-con-nguoi`; Unit đầu khối (B1-05) duyệt toàn bộ.
+
+70. **B1 khối «Chuyển động có tiền tố», phần 1: B1-09…B1-11** (PR 3b-3a, 2026-12-27; theo `docs/PLAN-B1.md`).
+    - **Tách 3b-3 làm hai PR**, như kế hoạch cho phép: 3b-3a gồm B1-09, B1-10, B1-11 và bốn cảnh mới про- / об- / под- /
+      от-; 3b-3b gồm B1-12, B1-13 và cảnh с- / раз-. Lý do: năm Unit cùng lúc cộng audio và soát quá lớn cho một lần duyệt.
+    - **Ba Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-09 «Как пройти́?»
+      (про-, пере-, об-; ми́мо, вокру́г + cách 2, че́рез + cách 4; trọng âm quá khứ прошла́), B1-10 «Подъе́хать к до́му»
+      (под-, от-, до-; к / от với người; ъ sau tiền tố), B1-11 «Что ты принесла́?» (нести́ / вести́ / везти́ có tiền tố; ё
+      trong принёс, привёз). Mỗi Unit có 8–9 vòng cho trò «Động từ chuyển động».
+    - **Trò chơi:** thêm 4 kiểu đường đi `pass` (про-), `circle` (об-), `approach` (под-), `away` (от-) vào schema
+      `motionRound`, mỗi kiểu một hình SVG và chú thích tiếng Việt riêng; test đơn vị kiểm 12 kiểu hình khác nhau.
+    - **Từ vựng:** пройти́, подойти́ chuyển từ `content/lexicon/b1.json` sang từ mới. принести́ ở lại `lexicon/a2.json` vì
+      truyện đọc A2 đã dùng; B1-11 dạy nó trong phần ngữ pháp. гриб đã có ở A0-03 nên B1-11 dùng мали́на. Các động từ НСВ
+      chỉ nhắc trong ghi chú (относи́ть, уноси́ть…) thêm vào lexicon B1. B1-07 bỏ «прошло́» (đổi thành «где она́ жила́ в
+      де́тстве») để không dùng пройти́ trước khi học. Thêm 'marina' vào danh sách tên riêng Latin được phép.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện 4 trọng âm sai của chính bài mới (жда́ла, положи́м, сумо́к, забра́ла)
+      trước khi sinh audio cuối; đã sửa thành ждала́, поло́жим, су́мок, забрала́. «про́шла» là lựa chọn sai cố ý.
+    - **Văn hoá:** địa chỉ ко́рпус / строе́ние, taxi qua ứng dụng, dây an toàn ghế sau, да́ча và đi hái nấm. Ghi «chưa
+      kiểm» trong `docs/sources/b1.md`.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-3a. **Duyệt mẫu:** thêm khối `b1-chuyen-dong`; Unit đầu khối (B1-09) duyệt
+      toàn bộ.

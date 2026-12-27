@@ -4,6 +4,25 @@
 
 ## PR đang làm
 
+### PR 3b-3a «B1 · Chuyển động có tiền tố, phần 1» (nhánh `b1-chuyen-dong-1`, tách từ `b1-con-nguoi`)
+
+- [x] Tách 3b-3 làm hai PR (DECISIONS mục 70). Phần này: 3 Unit B1 đủ 11 phần — B1-09 «Как пройти́?» (про-, пере-, об-;
+      ми́мо, че́рез, вокру́г), B1-10 «Подъе́хать к до́му» (под-, от-, до-; к / от với người; ъ sau tiền tố), B1-11 «Что ты
+      принесла́?» (нести́ / вести́ / везти́ có tiền tố). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, 8–9 vòng cho
+      trò «Động từ chuyển động»; chỉ giọng nữ; `reviewed: false`.
+- [x] Trò «Động từ chuyển động»: 4 kiểu đường đi mới (про- đi ngang qua, об- đi vòng, под- tới gần, от- rời ra xa), hình
+      SVG và chú thích riêng, test đơn vị.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 4 trọng âm sai của bài mới, đã sửa trước khi sinh
+      audio, không còn dạng lệch chờ sửa; verify:cross 5 bước 0 cảnh báo chưa xử lý (ghi lý do cho 14 câu dịch ngược do mô
+      hình dịch hụt lời thoại và cụm «вызыва́ть че́рез приложе́ние»); Whisper toàn bộ 7960/8156 file đạt; ba Unit không có câu
+      luyện ИК mới.
+- [x] Khối duyệt mẫu `b1-chuyen-dong`. Ảnh `docs/screenshots/b1-chuyen-dong-1/`.
+- [ ] Văn hoá B1-09…11: 6 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- [ ] Whisper không đạt 7 file một từ: поверни́те, щено́к, подсказа́ть, парко́вка (từ đơn, cần người nghe ở
+      `#/admin/audio`); увезти́, отвезти́, привезти́ bị nghe thành увести́, отвести́, привести́ — hai dạng này đọc giống nhau
+      (з trước т thành [s]), nên đây không phải lỗi audio.
+- Tiếp theo (sau khi 3b-1, 3b-2 và PR này gộp): 3b-3b, B1-12, B1-13 và cảnh с- / раз-.
+
 ### PR 3b-2 «B1 · Con người» (nhánh `b1-con-nguoi`, tách từ `b1-hoc-tap`)
 
 - [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 69): B1-05 «Каки́е они́?» (кото́рый ở đủ 6 cách), B1-06 «Мы познако́мились в
@@ -23,7 +42,7 @@
       тем): từ đơn ngắn, cần người nghe ở `#/admin/audio`.
 - [ ] ИК không đạt 3 câu mới, giữ audio gốc: «А вы?», «А твой брат?» (ИК-4 lên chưa đủ), «По́сле того́ как я сдала́
       экза́мены, я пое́хала домо́й.» (không định được mốc từ).
-- Tiếp theo (sau khi 3b-1 và PR này gộp): 3b-3, B1-09…B1-12 theo PLAN-B1.
+- Tiếp theo: 3b-3a (đã làm, xem trên).
 
 ### PR 3b-1 «B1 · Học tập» (nhánh `b1-hoc-tap`, tách từ `cong-cu-soat`)
 

@@ -1,0 +1,2230 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-10",
+  "level": "b1",
+  "order": 10,
+  "titleRu": "Подъе́хать к до́му",
+  "titleVi": "Đi taxi, đón người · под-, от-, до-; к, от, до",
+  "minutes": 60,
+  "art": "commute",
+  "topics": ["đi lại", "taxi", "thành phố"],
+  "goals": [
+    "Gọi taxi, nói chỗ đứng chờ, trả lời tài xế.",
+    "Dùng под-, от-, до- với идти́ và е́хать, đúng thể.",
+    "Phân biệt к / от với в / из, nhất là khi nói về người.",
+    "Đọc đúng ъ sau tiền tố: подъе́хать, отъе́хать."
+  ],
+  "vocab": [
+    {
+      "id": "podojti",
+      "ru": "подойти́",
+      "ipa": "pədɐjˈtʲi",
+      "vi": ["đi tới gần, lại gần (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подойду́",
+        "pres2sg": "подойдёшь",
+        "pres3pl": "подойду́т",
+        "pastM": "подошёл",
+        "pastF": "подошла́",
+        "pastPl": "подошли́"
+      },
+      "note": "подойду́, подойдёшь; quá khứ: подошёл, подошла́, подошли́. подойти́ к + cách 3. НСВ: подходи́ть.",
+      "examples": [
+        {
+          "ru": "Подойди́те, пожа́луйста, к воро́там.",
+          "vi": "Anh chị đi ra chỗ cổng giúp tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podekhat",
+      "ru": "подъе́хать",
+      "ipa": "pədˈjjexətʲ",
+      "vi": ["đi (xe) tới gần, tấp vào (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "podezzhat",
+      "forms": {
+        "pres1sg": "подъе́ду",
+        "pres2sg": "подъе́дешь",
+        "pres3pl": "подъе́дут",
+        "pastM": "подъе́хал",
+        "pastF": "подъе́хала",
+        "pastPl": "подъе́хали"
+      },
+      "note": "подъе́ду, подъе́дешь. Viết ъ: под + е́хать.",
+      "examples": [
+        {
+          "ru": "Такси́ подъе́хало к подъе́зду.",
+          "vi": "Taxi tới sát cửa cầu thang."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podezzhat",
+      "ru": "подъезжа́ть",
+      "ipa": "pədjɪˈʐːatʲ",
+      "vi": ["đang tới gần (bằng xe) (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "podekhat",
+      "forms": {
+        "pres1sg": "подъезжа́ю",
+        "pres2sg": "подъезжа́ешь",
+        "pres3pl": "подъезжа́ют",
+        "pastM": "подъезжа́л",
+        "pastF": "подъезжа́ла",
+        "pastPl": "подъезжа́ли"
+      },
+      "note": "подъезжа́ю, подъезжа́ешь. СВ: подъе́хать.",
+      "examples": [
+        {
+          "ru": "Я подъезжа́ю к ва́шему до́му.",
+          "vi": "Tôi sắp tới nhà anh chị rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otojti",
+      "ru": "отойти́",
+      "ipa": "ɐtɐjˈtʲi",
+      "vi": ["tránh ra, lùi ra xa (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "otkhodit",
+      "forms": {
+        "pres1sg": "отойду́",
+        "pres2sg": "отойдёшь",
+        "pres3pl": "отойду́т",
+        "pastM": "отошёл",
+        "pastF": "отошла́",
+        "pastPl": "отошли́"
+      },
+      "note": "отойду́, отойдёшь; quá khứ: отошёл, отошла́, отошли́. отойти́ от + cách 2.",
+      "examples": [
+        {
+          "ru": "Отойди́те от доро́ги, тут маши́ны!",
+          "vi": "Tránh xa lòng đường ra, ở đây có xe!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otkhodit",
+      "ru": "отходи́ть",
+      "ipa": "ɐtxɐˈdʲitʲ",
+      "vi": ["tránh ra (НСВ)", "(tàu, xe) rời bến, khởi hành"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "otojti",
+      "forms": {
+        "pres1sg": "отхожу́",
+        "pres2sg": "отхо́дишь",
+        "pres3pl": "отхо́дят",
+        "pastM": "отходи́л",
+        "pastF": "отходи́ла",
+        "pastPl": "отходи́ли"
+      },
+      "note": "отхожу́, отхо́дишь. Với tàu, xe buýt: отхо́дит = rời bến. СВ: отойти́.",
+      "examples": [
+        {
+          "ru": "По́езд отхо́дит в де́сять часо́в.",
+          "vi": "Tàu khởi hành lúc mười giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otekhat",
+      "ru": "отъе́хать",
+      "ipa": "ɐtˈjjexətʲ",
+      "vi": ["đi (xe) ra xa một chút, rời khỏi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "otezzhat",
+      "forms": {
+        "pres1sg": "отъе́ду",
+        "pres2sg": "отъе́дешь",
+        "pres3pl": "отъе́дут",
+        "pastM": "отъе́хал",
+        "pastF": "отъе́хала",
+        "pastPl": "отъе́хали"
+      },
+      "note": "отъе́ду, отъе́дешь. Viết ъ: от + е́хать.",
+      "examples": [
+        {
+          "ru": "Маши́на отъе́хала от подъе́зда.",
+          "vi": "Chiếc xe rời khỏi cửa cầu thang."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otezzhat",
+      "ru": "отъезжа́ть",
+      "ipa": "ɐtjɪˈʐːatʲ",
+      "vi": ["đi (xe) ra xa, rời khỏi (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "otekhat",
+      "forms": {
+        "pres1sg": "отъезжа́ю",
+        "pres2sg": "отъезжа́ешь",
+        "pres3pl": "отъезжа́ют",
+        "pastM": "отъезжа́л",
+        "pastF": "отъезжа́ла",
+        "pastPl": "отъезжа́ли"
+      },
+      "note": "отъезжа́ю, отъезжа́ешь. СВ: отъе́хать.",
+      "examples": [
+        {
+          "ru": "Авто́бус уже́ отъезжа́ет, мы не успе́ем.",
+          "vi": "Xe buýt đang rời bến rồi, mình không kịp đâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doezzhat",
+      "ru": "доезжа́ть",
+      "ipa": "dəɪˈʐːatʲ",
+      "vi": ["đi (xe) đến tận (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "доезжа́ю",
+        "pres2sg": "доезжа́ешь",
+        "pres3pl": "доезжа́ют",
+        "pastM": "доезжа́л",
+        "pastF": "доезжа́ла",
+        "pastPl": "доезжа́ли"
+      },
+      "note": "доезжа́ю, доезжа́ешь. СВ: дое́хать (đã học ở A2). доезжа́ть до + cách 2.",
+      "examples": [
+        {
+          "ru": "До аэропо́рта мы обы́чно доезжа́ем за час.",
+          "vi": "Chúng tôi thường đi đến sân bay mất một tiếng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyzvat",
+      "ru": "вы́звать",
+      "ipa": "ˈvɨzvətʲ",
+      "vi": ["gọi (taxi, bác sĩ) đến (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vyzyvat",
+      "forms": {
+        "pres1sg": "вы́зову",
+        "pres2sg": "вы́зовешь",
+        "pres3pl": "вы́зовут",
+        "pastM": "вы́звал",
+        "pastF": "вы́звала",
+        "pastPl": "вы́звали"
+      },
+      "note": "вы́зову, вы́зовешь. Tiền tố вы́- luôn nhấn. НСВ: вызыва́ть.",
+      "examples": [
+        {
+          "ru": "Я вы́звала такси́ че́рез приложе́ние.",
+          "vi": "Tôi gọi taxi qua ứng dụng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyzyvat",
+      "ru": "вызыва́ть",
+      "ipa": "vɨzɨˈvatʲ",
+      "vi": ["gọi (taxi, bác sĩ) đến (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vyzvat",
+      "forms": {
+        "pres1sg": "вызыва́ю",
+        "pres2sg": "вызыва́ешь",
+        "pres3pl": "вызыва́ют",
+        "pastM": "вызыва́л",
+        "pastF": "вызыва́ла",
+        "pastPl": "вызыва́ли"
+      },
+      "note": "вызыва́ю, вызыва́ешь. СВ: вы́звать.",
+      "examples": [
+        {
+          "ru": "Ты ча́сто вызыва́ешь такси́?",
+          "vi": "Cậu có hay gọi taxi không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bagazhnik",
+      "ru": "бага́жник",
+      "ipa": "bɐˈɡaʐnʲɪk",
+      "vi": ["cốp xe"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бага́жника",
+        "nomPl": "бага́жники"
+      },
+      "examples": [
+        {
+          "ru": "Положи́те чемода́н в бага́жник.",
+          "vi": "Anh chị để va li vào cốp xe."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "remen",
+      "ru": "реме́нь",
+      "ipa": "rʲɪˈmʲenʲ",
+      "vi": ["dây đai, thắt lưng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ремня́",
+        "nomPl": "ремни́"
+      },
+      "note": "реме́нь безопа́сности: dây an toàn. Cách 2: ремня́ (е rơi mất).",
+      "examples": [
+        {
+          "ru": "Пристегни́тесь, пожа́луйста: реме́нь спра́ва.",
+          "vi": "Anh chị thắt dây an toàn nhé: dây ở bên phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pristegnutsya",
+      "ru": "пристегну́ться",
+      "ipa": "prʲɪsʲtʲɪɡˈnut͡sə",
+      "vi": ["thắt dây an toàn (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пристегну́сь",
+        "pres2sg": "пристегнёшься",
+        "pres3pl": "пристегну́тся",
+        "pastM": "пристегну́лся",
+        "pastF": "пристегну́лась",
+        "pastPl": "пристегну́лись"
+      },
+      "note": "пристегну́сь, пристегнёшься.",
+      "examples": [
+        {
+          "ru": "Сади́тесь и пристегни́тесь, пожа́луйста.",
+          "vi": "Mời anh chị lên xe và thắt dây an toàn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sidene",
+      "ru": "сиде́нье",
+      "ipa": "sʲɪˈdʲenʲje",
+      "vi": ["ghế ngồi (trên xe)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "сиде́нья",
+        "nomPl": "сиде́нья"
+      },
+      "note": "за́днее сиде́нье: ghế sau.",
+      "examples": [
+        {
+          "ru": "Я ся́ду на за́днее сиде́нье.",
+          "vi": "Tôi sẽ ngồi ghế sau."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nalichnye",
+      "ru": "нали́чные",
+      "ipa": "nɐˈlʲit͡ɕnɨje",
+      "vi": ["tiền mặt"],
+      "pos": "noun",
+      "note": "Chỉ có số nhiều, biến cách như tính từ: нали́чными (cách 5).",
+      "examples": [
+        {
+          "ru": "Вы бу́дете плати́ть ка́ртой и́ли нали́чными?",
+          "vi": "Anh chị trả bằng thẻ hay tiền mặt?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stoimost",
+      "ru": "сто́имость",
+      "ipa": "ˈstoɪməsʲtʲ",
+      "vi": ["giá tiền, chi phí"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "сто́имости"
+      },
+      "examples": [
+        {
+          "ru": "Сто́имость пое́здки есть в приложе́нии.",
+          "vi": "Giá chuyến đi hiện trong ứng dụng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oplatit",
+      "ru": "оплати́ть",
+      "ipa": "ɐpɫɐˈtʲitʲ",
+      "vi": ["trả tiền, thanh toán (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "оплачу́",
+        "pres2sg": "опла́тишь",
+        "pres3pl": "опла́тят",
+        "pastM": "оплати́л",
+        "pastF": "оплати́ла",
+        "pastPl": "оплати́ли"
+      },
+      "note": "оплачу́, опла́тишь. оплати́ть что (cách 4, không có за).",
+      "examples": [
+        {
+          "ru": "Я уже́ оплати́ла пое́здку.",
+          "vi": "Tôi đã thanh toán chuyến đi rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razvernutsya",
+      "ru": "разверну́ться",
+      "ipa": "rəzvʲɪrˈnut͡sə",
+      "vi": ["quay đầu (xe) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "разверну́сь",
+        "pres2sg": "развернёшься",
+        "pres3pl": "разверну́тся",
+        "pastM": "разверну́лся",
+        "pastF": "разверну́лась",
+        "pastPl": "разверну́лись"
+      },
+      "note": "разверну́сь, развернёшься.",
+      "examples": [
+        {
+          "ru": "Сейча́с я разверну́сь и подъе́ду к вам.",
+          "vi": "Bây giờ tôi quay đầu xe rồi tới chỗ anh chị."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "parkovka",
+      "ru": "парко́вка",
+      "ipa": "pɐrˈkofkə",
+      "vi": ["bãi đỗ xe"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "парко́вки",
+        "nomPl": "парко́вки"
+      },
+      "examples": [
+        {
+          "ru": "Здесь парко́вка.",
+          "vi": "Ở đây có bãi đỗ xe."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vorota",
+      "ru": "воро́та",
+      "ipa": "vɐˈrotə",
+      "vi": ["cổng"],
+      "pos": "noun",
+      "note": "Chỉ có số nhiều. Cách 2: воро́т.",
+      "examples": [
+        {
+          "ru": "Я жду вас у воро́т.",
+          "vi": "Tôi đợi anh chị ở cổng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shlagbaum",
+      "ru": "шлагба́ум",
+      "ipa": "ʂɫɐɡˈbaʊm",
+      "vi": ["thanh chắn, barie"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "шлагба́ума",
+        "nomPl": "шлагба́умы"
+      },
+      "examples": [
+        {
+          "ru": "Во двор нельзя́ подъе́хать, там шлагба́ум.",
+          "vi": "Không vào sân được bằng xe, ở đó có barie."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zabrat",
+      "ru": "забра́ть",
+      "ipa": "zɐˈbratʲ",
+      "vi": ["đón (ai), lấy (cái gì) đi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "zabirat",
+      "forms": {
+        "pres1sg": "заберу́",
+        "pres2sg": "заберёшь",
+        "pres3pl": "заберу́т",
+        "pastM": "забра́л",
+        "pastF": "забрала́",
+        "pastPl": "забра́ли"
+      },
+      "note": "заберу́, заберёшь; quá khứ: забра́л, забрала́, забра́ли. НСВ: забира́ть (B1-11).",
+      "examples": [
+        {
+          "ru": "Я забрала́ сестру́ из аэропо́рта.",
+          "vi": "Tôi đã đón em gái từ sân bay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "von",
+      "ru": "вон",
+      "ipa": "von",
+      "vi": ["kia kìa, đằng kia (chỉ tay)"],
+      "pos": "part",
+      "note": "Dùng khi chỉ vào vật ở xa: вон там.",
+      "examples": [
+        {
+          "ru": "Вон моя́ маши́на, бе́лая.",
+          "vi": "Xe của tôi đằng kia kìa, màu trắng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ozhidanie",
+      "ru": "ожида́ние",
+      "ipa": "ɐʐɨˈdanʲɪje",
+      "vi": ["sự chờ đợi"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "ожида́ния"
+      },
+      "examples": [
+        {
+          "ru": "Пе́рвые пять мину́т ожида́ния вхо́дят в сто́имость.",
+          "vi": "Năm phút chờ đầu tiên đã tính trong giá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "navstrechu",
+      "ru": "навстре́чу",
+      "ipa": "nɐˈfstrʲet͡ɕʊ",
+      "vi": ["đi ra đón, ngược chiều về phía (ai)"],
+      "pos": "adv",
+      "note": "навстре́чу + cách 3: идти́ кому́ навстре́чу.",
+      "examples": [
+        {
+          "ru": "Я пошла́ ей навстре́чу.",
+          "vi": "Tôi đi ra đón cô ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Gọi taxi ra sân bay",
+    "situation": "Linh gọi taxi qua ứng dụng để ra sân bay đón em gái. Chị lái xe tên là Мари́на gọi điện khi tới gần ký túc xá.",
+    "speakers": [
+      {
+        "id": "mar",
+        "name": "Мари́на",
+        "role": "tài xế taxi",
+        "voice": "xenia"
+      },
+      {
+        "id": "lin",
+        "name": "Линь",
+        "role": "học viên khoa dự bị",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "mar",
+        "ru": "Алло́, здра́вствуйте! Э́то такси́. Я подъезжа́ю к ва́шему до́му.",
+        "vi": "Alô, chào em! Taxi đây. Chị sắp tới nhà em rồi."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Здра́вствуйте! Я уже́ у подъе́зда. Кака́я у вас маши́на?",
+        "vi": "Em chào chị! Em đang ở cửa cầu thang rồi. Xe chị màu gì ạ?"
+      },
+      {
+        "speaker": "mar",
+        "ru": "Бе́лая. Но во двор я подъе́хать не могу́, там шлагба́ум. Подойди́те, пожа́луйста, к воро́там.",
+        "vi": "Màu trắng. Nhưng chị không vào sân được, ở đó có barie. Em ra chỗ cổng giúp chị nhé."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Хорошо́, иду́… Всё, я подошла́ к воро́там. Где вы?",
+        "vi": "Vâng, em đi đây… Xong, em ra tới cổng rồi. Chị ở đâu ạ?"
+      },
+      {
+        "speaker": "mar",
+        "ru": "Вон, ви́дите, я стою́ напро́тив апте́ки. Сейча́с разверну́сь и подъе́ду к вам. Отойди́те от доро́ги, тут маши́ны!",
+        "vi": "Kia kìa, em thấy không, chị đứng đối diện hiệu thuốc. Chị quay đầu xe rồi tới chỗ em. Em tránh xa lòng đường ra, ở đây có xe!"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Спаси́бо. Мо́жно положи́ть чемода́н в бага́жник?",
+        "vi": "Em cảm ơn. Em để va li vào cốp được không ạ?"
+      },
+      {
+        "speaker": "mar",
+        "ru": "Коне́чно. Сади́тесь и пристегни́тесь, пожа́луйста. Нам в аэропо́рт?",
+        "vi": "Được chứ. Em lên xe và thắt dây an toàn nhé. Mình đi sân bay phải không?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Да. За ско́лько мы дое́дем?",
+        "vi": "Vâng. Mình đi mất bao lâu ạ?"
+      },
+      {
+        "speaker": "mar",
+        "ru": "Е́сли не бу́дет про́бок, мину́т за со́рок. Вы кого́-то встреча́ете?",
+        "vi": "Nếu không tắc đường thì khoảng bốn mươi phút. Em đi đón ai à?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Да, сестру́. Её самолёт бу́дет в шесть. Я хочу́ забра́ть её и сра́зу пое́хать в общежи́тие.",
+        "vi": "Vâng, em gái em. Máy bay của em ấy hạ cánh lúc sáu giờ. Em muốn đón em ấy rồi về thẳng ký túc xá."
+      },
+      {
+        "speaker": "mar",
+        "ru": "Успе́ем. А как бу́дете плати́ть: ка́ртой и́ли нали́чными?",
+        "vi": "Kịp mà. Thế em trả bằng thẻ hay tiền mặt?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Ка́ртой, че́рез приложе́ние. Сто́имость я уже́ ви́жу.",
+        "vi": "Bằng thẻ, qua ứng dụng ạ. Em thấy giá rồi."
+      },
+      {
+        "speaker": "mar",
+        "ru": "Хорошо́. Вот мы и подъезжа́ем к аэропо́рту. До́лго стоя́ть здесь нельзя́, поэ́тому я подъе́ду пря́мо к вхо́ду.",
+        "vi": "Được. Mình sắp tới sân bay rồi đây. Ở đây không được đỗ lâu, nên chị sẽ tấp sát vào cửa."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Спаси́бо! А когда́ мы бу́дем возвраща́ться, мо́жно вы́звать вас сно́ва?",
+        "vi": "Em cảm ơn! Khi bọn em quay về, em có gọi lại chị được không ạ?"
+      },
+      {
+        "speaker": "mar",
+        "ru": "Вызыва́йте че́рез приложе́ние, мо́жет быть, прие́ду я. Счастли́вого пути́!",
+        "vi": "Em cứ gọi qua ứng dụng, có thể chị sẽ đến. Chúc em đi đường may mắn!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Tiền tố под-, от-, до- với идти́ và е́хать",
+      "id": "b1-10.g.pod-ot-do",
+      "summary": "под- là tới sát gần (подойти́ к две́ри, подъе́хать к до́му). от- là rời ra xa một chút, nhưng vẫn ở gần (отойти́ от доро́ги, отъе́хать от подъе́зда); отходи́ть còn là tàu, xe rời bến. до- là đến tận một điểm (дойти́, дое́хать до + cách 2). Cặp thể: -йти́ / -ходи́ть, -е́хать / -езжа́ть.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba tiền tố",
+          "head": ["Tiền tố", "Nghĩa", "Đi kèm", "Đi bộ (СВ / НСВ)", "Đi xe (СВ / НСВ)"],
+          "rows": [
+            ["под-", "tới sát gần", "к + cách 3", "подойти́ / подходи́ть", "подъе́хать / подъезжа́ть"],
+            [
+              "от-",
+              "rời ra xa một chút",
+              "от + cách 2",
+              "отойти́ / отходи́ть",
+              "отъе́хать / отъезжа́ть"
+            ],
+            ["до-", "đến tận", "до + cách 2", "дойти́", "дое́хать / доезжа́ть"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "от- khác у-",
+          "text": "Ушла́ (у-) là đi khỏi hẳn, không còn ở đây. Отошла́ (от-) là chỉ lùi ra xa vài bước, vẫn ở gần: Она́ отошла́ от окна́ = Cô ấy rời khỏi cửa sổ (vẫn ở trong phòng)."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "под- khác при-",
+          "text": "Прие́хала (при-) là đã đến nơi. Подъе́хала (под-) là tới sát một chỗ cụ thể: Такси́ подъе́хало к подъе́зду. Подъезжа́ю (НСВ) là đang tới gần, sắp đến: lời quen thuộc của tài xế taxi."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Подойди́те, пожа́луйста, к окну́.",
+              "vi": "Mời anh chị lại gần cửa sổ."
+            },
+            {
+              "ru": "По́езд отхо́дит с пе́рвой платфо́рмы.",
+              "vi": "Tàu rời bến ở sân ga số một."
+            },
+            {
+              "ru": "Мы дое́хали до аэропо́рта за со́рок мину́т.",
+              "vi": "Chúng tôi đến sân bay mất bốn mươi phút."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «lại gần», «tránh ra», «đến tận» bằng các từ riêng. Tiếng Nga dùng cùng một động từ идти́ / е́хать với các tiền tố, và giới từ đi kèm gợi lại nghĩa tiền tố: под- … к, от- … от, до- … до."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "к, от, до: tới đâu, từ đâu",
+      "id": "b1-10.g.k-ot-do",
+      "summary": "к + cách 3: tới gần một chỗ hoặc tới chỗ một người (к до́му, к ма́ме). от + cách 2: rời khỏi chỗ đó hoặc từ một người (от до́ма, от ма́мы). до + cách 2: đến tận. Với người, luôn dùng к / от, không dùng в / из: я иду́ к врачу́, я иду́ от врача́.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba cặp giới từ",
+          "head": ["Đi đâu?", "Từ đâu?", "Dùng khi"],
+          "rows": [
+            [
+              "в / на + cách 4: в аэропо́рт, на вокза́л",
+              "из / с + cách 2: из аэропо́рта, с вокза́ла",
+              "vào trong, đến một nơi"
+            ],
+            [
+              "к + cách 3: к до́му, к воро́там",
+              "от + cách 2: от до́ма, от воро́т",
+              "tới sát gần, không vào trong"
+            ],
+            [
+              "к + cách 3: к сестре́, к врачу́",
+              "от + cách 2: от сестры́, от врача́",
+              "tới chỗ một người"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đến chỗ người: к, không phải в",
+          "text": "Người học hay nói «Я иду́ в врача́». Đúng: Я иду́ к врачу́. Về từ chỗ bác sĩ: Я иду́ от врача́ (không nói «из врача́»)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я подошла́ к воро́там.",
+              "vi": "Tôi đi ra tới cổng."
+            },
+            {
+              "ru": "Отойди́те от доро́ги!",
+              "vi": "Tránh xa lòng đường ra!"
+            },
+            {
+              "ru": "Я е́ду от сестры́ домо́й.",
+              "vi": "Tôi từ nhà em gái về nhà."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «đến chỗ ai», «từ chỗ ai» cần thêm từ «chỗ». Tiếng Nga chỉ cần к / от với tên người: к Лан (đến chỗ Lan), от Лан (từ chỗ Lan)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Dấu cứng ъ sau tiền tố: подъе́хать, отъе́хать",
+    "id": "b1-10.pr.hard-sign",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "ъ đứng giữa tiền tố tận cùng bằng phụ âm và gốc bắt đầu bằng е, ё, ю, я. Nó báo hai điều: phụ âm trước vẫn cứng, và sau đó có âm [j]. подъе́хать đọc [pədˈjjexətʲ]: д cứng, rồi [je]. Không có ъ, chữ е sẽ làm mềm phụ âm trước và không có [j] rõ."
+      },
+      {
+        "kind": "table",
+        "caption": "Cặp tối thiểu",
+        "head": ["Có ъ", "Không có ъ"],
+        "rows": [
+          ["съел (đã ăn)", "сел (đã ngồi)"],
+          ["подъе́зд (cửa cầu thang)", "по́езд (tàu)"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Hãy tách nhẹ như có một khoảng nghỉ rất ngắn sau под, gần giống «pốt-dê-khát» nhưng âm «dê» bắt đầu bằng [j]. Đừng nuốt [j]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Такси́ подъе́хало к подъе́зду.",
+        "vi": "Taxi tới sát cửa cầu thang."
+      },
+      {
+        "ru": "Маши́на отъе́хала от до́ма.",
+        "vi": "Chiếc xe rời khỏi ngôi nhà."
+      },
+      {
+        "ru": "Я подъезжа́ю к ва́шему до́му.",
+        "vi": "Tôi sắp tới nhà anh chị rồi."
+      },
+      {
+        "ru": "Он съел весь хлеб.",
+        "vi": "Anh ấy đã ăn hết bánh mì."
+      }
+    ],
+    "exercises": ["b1-10.p17", "b1-10.p18", "b1-10.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-10.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "бага́жник",
+          "right": "cốp xe"
+        },
+        {
+          "left": "реме́нь",
+          "right": "dây đai"
+        },
+        {
+          "left": "сиде́нье",
+          "right": "ghế ngồi"
+        },
+        {
+          "left": "нали́чные",
+          "right": "tiền mặt"
+        },
+        {
+          "left": "шлагба́ум",
+          "right": "barie"
+        },
+        {
+          "left": "воро́та",
+          "right": "cổng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 2,
+      "pairs": [
+        {
+          "left": "подойти́",
+          "right": "lại gần"
+        },
+        {
+          "left": "отойти́",
+          "right": "tránh ra xa một chút"
+        },
+        {
+          "left": "дойти́",
+          "right": "đi đến tận"
+        },
+        {
+          "left": "вы́звать такси́",
+          "right": "gọi taxi"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 1,
+      "text": "[[0]] от доро́ги, тут маши́ны!",
+      "translation": "Tránh xa lòng đường ra, ở đây có xe!",
+      "gaps": [
+        {
+          "answers": ["Отойди́те"],
+          "options": ["Отойди́те", "Подойди́те", "Уйди́те"],
+          "traps": [
+            {
+              "answer": "Подойди́те",
+              "explain": "подойти́ là lại gần; ở đây cần tránh xa."
+            },
+            {
+              "answer": "Уйди́те",
+              "explain": "уйти́ là đi khỏi hẳn, nghe rất gắt; chỉ cần lùi ra → отойти́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 1,
+      "text": "Я [[0]] к ва́шему до́му, вы́ходите!",
+      "translation": "Tôi sắp tới nhà anh chị rồi, ra đi!",
+      "gaps": [
+        {
+          "answers": ["подъезжа́ю"],
+          "options": ["подъезжа́ю", "отъезжа́ю", "проезжа́ю"],
+          "traps": [
+            {
+              "answer": "отъезжа́ю",
+              "explain": "отъезжа́ть là rời đi."
+            },
+            {
+              "answer": "проезжа́ю",
+              "explain": "проезжа́ть là chạy ngang qua, không dừng."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 2,
+      "text": "По́езд [[0]] в де́вять часо́в с тре́тьей платфо́рмы.",
+      "translation": "Tàu rời bến lúc chín giờ ở sân ga số ba.",
+      "gaps": [
+        {
+          "answers": ["отхо́дит"],
+          "options": ["отхо́дит", "подхо́дит", "прохо́дит"],
+          "traps": [
+            {
+              "answer": "подхо́дит",
+              "explain": "подхо́дит là đang tới gần sân ga."
+            },
+            {
+              "answer": "прохо́дит",
+              "explain": "прохо́дит là chạy ngang qua; «rời bến» là отхо́дит."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p06",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 2,
+      "text": "Мы [[0]] до аэропо́рта за со́рок мину́т.",
+      "translation": "Chúng tôi đến sân bay mất bốn mươi phút.",
+      "gaps": [
+        {
+          "answers": ["дое́хали"],
+          "options": ["дое́хали", "подъе́хали", "отъе́хали"],
+          "traps": [
+            {
+              "answer": "подъе́хали",
+              "explain": "подъе́хать к + cách 3; với до + cách 2 và «mất bao lâu» → дое́хать."
+            },
+            {
+              "answer": "отъе́хали",
+              "explain": "отъе́хать là rời ra xa."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p07",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 2,
+      "text": "Ка́ждое у́тро ко мне [[0]] сосе́дка и здоро́вается.",
+      "translation": "Sáng nào cô hàng xóm cũng lại gần chào tôi.",
+      "gaps": [
+        {
+          "answers": ["подхо́дит"],
+          "options": ["подхо́дит", "подойдёт", "подошла́"],
+          "traps": [
+            {
+              "answer": "подойдёт",
+              "explain": "Lặp lại mỗi sáng → НСВ: подхо́дит."
+            },
+            {
+              "answer": "подошла́",
+              "explain": "Câu ở hiện tại (ка́ждое у́тро) → подхо́дит."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p08",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.k-ot-do",
+      "difficulty": 1,
+      "text": "Я иду́ [[0]] врачу́.",
+      "translation": "Tôi đi đến chỗ bác sĩ.",
+      "gaps": [
+        {
+          "answers": ["к"],
+          "options": ["к", "в", "на"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Đến chỗ một người: к + cách 3, không phải в."
+            },
+            {
+              "answer": "на",
+              "explain": "Đến chỗ người: к врачу́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p09",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.k-ot-do",
+      "difficulty": 2,
+      "text": "Я е́ду [[0]] сестры́ домо́й.",
+      "translation": "Tôi từ nhà em gái về nhà.",
+      "gaps": [
+        {
+          "answers": ["от"],
+          "options": ["от", "из", "с"],
+          "traps": [
+            {
+              "answer": "из",
+              "explain": "Từ chỗ một người: от + cách 2, không phải из."
+            },
+            {
+              "answer": "с",
+              "explain": "с + cách 2 dùng với nơi đi kèm на (с вокза́ла)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.k-ot-do",
+      "difficulty": 2,
+      "text": "Подойди́те, пожа́луйста, к [[0]].",
+      "translation": "Anh chị đi ra chỗ cổng giúp tôi.",
+      "gaps": [
+        {
+          "answers": ["воро́там"],
+          "options": ["воро́там", "воро́т", "воро́та"],
+          "traps": [
+            {
+              "answer": "воро́т",
+              "explain": "к + cách 3: воро́там. воро́т là cách 2 (у воро́т, от воро́т)."
+            },
+            {
+              "answer": "воро́та",
+              "explain": "к + cách 3: воро́там."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p11",
+      "type": "inflect",
+      "instruction": "Viết danh từ ở dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.k-ot-do",
+      "difficulty": 2,
+      "text": "Маши́на отъе́хала от [[0]] и подъе́хала к [[1]].",
+      "translation": "Chiếc xe rời khỏi cửa cầu thang và tới sát cổng.",
+      "gaps": [
+        {
+          "base": "подъе́зд",
+          "form": "cách 2",
+          "answers": ["подъе́зда"],
+          "traps": [
+            {
+              "answer": "подъе́зду",
+              "explain": "от + cách 2: подъе́зда."
+            }
+          ]
+        },
+        {
+          "base": "воро́та",
+          "form": "cách 3",
+          "answers": ["воро́там"],
+          "traps": [
+            {
+              "answer": "воро́т",
+              "explain": "к + cách 3: воро́там."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 2,
+      "prompt": "Câu nào nghĩa là «Cô ấy rời khỏi cửa sổ (vẫn ở trong phòng)»?",
+      "options": [
+        {
+          "text": "Она́ отошла́ от окна́.",
+          "correct": true,
+          "explain": "от- là lùi ra xa một chút, vẫn ở gần."
+        },
+        {
+          "text": "Она́ ушла́ от окна́.",
+          "correct": false,
+          "explain": "ушла́ là đi khỏi hẳn."
+        },
+        {
+          "text": "Она́ подошла́ к окну́.",
+          "correct": false,
+          "explain": "подошла́ к окну́ là lại gần cửa sổ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 2,
+      "source": "Такси́ подъезжа́ет к до́му.",
+      "task": "Chuyển sang quá khứ, СВ (đã tới nơi).",
+      "answers": ["Такси́ подъе́хало к до́му."],
+      "traps": [
+        {
+          "answer": "Такси́ подъезжа́ло к до́му.",
+          "explain": "Đã tới nơi, xong → СВ: подъе́хало."
+        },
+        {
+          "answer": "Такси́ подъе́хал к до́му.",
+          "explain": "такси́ là danh từ giống trung → подъе́хало."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-10.g.k-ot-do",
+      "difficulty": 2,
+      "explain": "Đến chỗ một người: к + cách 3.",
+      "sentence": "За́втра я пойду́ в врачу́.",
+      "errorIndex": 3,
+      "corrections": ["к"],
+      "translation": "Ngày mai tôi sẽ đi khám bác sĩ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 2,
+      "sentence": "Сейча́с я разверну́сь и подъе́ду к вам.",
+      "translation": "Bây giờ tôi quay đầu xe rồi tới chỗ anh chị.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-10.g.pod-ot-do",
+      "difficulty": 2,
+      "prompt": "Tôi đã gọi taxi qua ứng dụng.",
+      "answers": ["Я вы́звала такси́ че́рез приложе́ние.", "Я вы́звал такси́ че́рез приложе́ние."],
+      "traps": [
+        {
+          "answer": "Я позвони́ла такси́ че́рез приложе́ние.",
+          "explain": "«Gọi taxi đến» là вы́звать такси́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Он съел."
+      },
+      "prompt": "Bạn nghe thấy từ nào?",
+      "options": [
+        {
+          "text": "съел (đã ăn)",
+          "correct": true,
+          "explain": "Có [j] sau с: [sjel]."
+        },
+        {
+          "text": "сел (đã ngồi)",
+          "correct": false,
+          "explain": "сел không có [j]: [sʲel]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "подъе́хать, отъе́хать, подъезжа́ть, подъе́зд, бага́жник, шлагба́ум, сто́имость, вы́звать.",
+      "words": [
+        "подъе́хать",
+        "отъе́хать",
+        "подъезжа́ть",
+        "подъе́зд",
+        "бага́жник",
+        "шлагба́ум",
+        "сто́имость",
+        "вы́звать"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Vì sao trong подъе́хать có ъ?",
+      "options": [
+        {
+          "text": "Vì ъ giữ д cứng và báo có âm [j] trước е",
+          "correct": true,
+          "explain": "ъ ngăn tiền tố và gốc: [pədˈjjexətʲ]."
+        },
+        {
+          "text": "Vì ъ làm д mềm đi",
+          "correct": false,
+          "explain": "ь mới làm mềm; ъ giữ phụ âm cứng."
+        },
+        {
+          "text": "Vì ъ là nguyên âm được nhấn",
+          "correct": false,
+          "explain": "ъ không phải nguyên âm và không đọc thành âm riêng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Положи́те чемода́н в [[0]].",
+      "translation": "Anh chị để va li vào cốp xe.",
+      "gaps": [
+        {
+          "answers": ["бага́жник"],
+          "options": ["бага́жник", "сиде́нье", "реме́нь"],
+          "traps": [
+            {
+              "answer": "сиде́нье",
+              "explain": "сиде́нье: ghế ngồi."
+            },
+            {
+              "answer": "реме́нь",
+              "explain": "реме́нь: dây đai."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Tài xế hỏi «Ка́ртой и́ли нали́чными?». Họ hỏi về gì?",
+      "options": [
+        {
+          "text": "Cách trả tiền",
+          "correct": true,
+          "explain": "Trả bằng thẻ hay tiền mặt."
+        },
+        {
+          "text": "Chỗ ngồi",
+          "correct": false,
+          "explain": "Chỗ ngồi là сиде́нье."
+        },
+        {
+          "text": "Địa chỉ",
+          "correct": false,
+          "explain": "Địa chỉ là а́дрес."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Я подъезжа́ю к ва́шему до́му.",
+        "Подойди́те, пожа́луйста, к воро́там.",
+        "Сейча́с разверну́сь и подъе́ду к вам.",
+        "Сади́тесь и пристегни́тесь, пожа́луйста.",
+        "Вот мы и подъезжа́ем к аэропо́рту."
+      ],
+      "translation": [
+        "Chị sắp tới nhà em rồi.",
+        "Em ra chỗ cổng giúp chị nhé.",
+        "Chị quay đầu xe rồi tới chỗ em.",
+        "Em lên xe và thắt dây an toàn nhé.",
+        "Mình sắp tới sân bay rồi đây."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ле́том Лан вы́звала такси́, что́бы встре́тить подру́гу на вокза́ле. Такси́ подъе́хало че́рез пять мину́т. По доро́ге бы́ли про́бки, и они́ дое́хали до вокза́ла то́лько за час. По́езд подру́ги уже́ пришёл, и подру́га уже́ ждала́ Лан у вхо́да.",
+      "translation": "Mùa hè, Lan gọi taxi để ra ga đón bạn. Taxi tới sau năm phút. Trên đường bị tắc, và mất cả một tiếng họ mới đến ga. Tàu của bạn đã đến rồi, và bạn ấy đã đợi Lan ở cửa vào.",
+      "statements": [
+        {
+          "text": "Taxi tới chỗ Lan rất nhanh.",
+          "answer": "true",
+          "explain": "Такси́ подъе́хало че́рез пять мину́т."
+        },
+        {
+          "text": "Lan đến ga trước khi tàu đến.",
+          "answer": "false",
+          "explain": "По́езд подру́ги уже́ пришёл."
+        },
+        {
+          "text": "Lan trả tiền taxi bằng tiền mặt.",
+          "answer": "ni",
+          "explain": "Bài không nói Lan trả tiền bằng gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-10.g.k-ot-do",
+      "difficulty": 2,
+      "prompt": "Tôi từ chỗ bác sĩ về và đi đến chỗ Lan.",
+      "answers": [
+        "Я верну́лась от врача́ и пошла́ к Лан.",
+        "Я верну́лся от врача́ и пошёл к Лан.",
+        "Я пришла́ от врача́ и пошла́ к Лан.",
+        "Я пришёл от врача́ и пошёл к Лан."
+      ],
+      "traps": [
+        {
+          "answer": "Я верну́лась из врача́ и пошла́ в Лан.",
+          "explain": "Với người: от + cách 2 và к + cách 3."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Tài xế gọi: «Я подъезжа́ю». Bạn đang đứng ở cổng. Bạn nói:",
+      "options": [
+        {
+          "text": "Хорошо́, я уже́ у воро́т.",
+          "correct": true,
+          "explain": "Báo cho tài xế bạn đang đứng ở cổng."
+        },
+        {
+          "text": "Хорошо́, я уже́ к воро́там.",
+          "correct": false,
+          "explain": "Chỗ đứng (ở đâu?): у + cách 2 → у воро́т."
+        },
+        {
+          "text": "Отъезжа́йте, пожа́луйста.",
+          "correct": false,
+          "explain": "Bảo tài xế đi khỏi là không hợp."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: Lan ra ga đón Linh",
+    "intro": "Lan đi ô tô của bạn ra ga đón Linh và gửi tin nhắn thoại.",
+    "audio": [
+      {
+        "ru": "Линь, приве́т! Я уже́ подъезжа́ю к вокза́лу. Подойди́ к вы́ходу но́мер два и жди меня́ там. Не стой у доро́ги, отойди́ к сте́не. У меня́ кра́сная маши́на. Когда́ я подъе́ду, я позвоню́. Бага́жник ма́ленький, поэ́тому большо́й чемода́н поста́вим на за́днее сиде́нье. До общежи́тия мы дое́дем мину́т за два́дцать.",
+        "voice": "kseniya"
+      }
+    ],
+    "translation": "Linh ơi, chào cậu! Mình sắp tới ga rồi. Cậu ra cửa số hai và đợi mình ở đó. Đừng đứng sát lòng đường, lùi vào gần bức tường. Xe mình màu đỏ. Khi tới nơi mình sẽ gọi. Cốp xe nhỏ, nên va li lớn mình sẽ để ở ghế sau. Về đến ký túc xá mất khoảng hai mươi phút.",
+    "exercises": [
+      {
+        "id": "b1-10.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Линь, приве́т! Я уже́ подъезжа́ю к вокза́лу. Подойди́ к вы́ходу но́мер два и жди меня́ там. Не стой у доро́ги, отойди́ к сте́не. У меня́ кра́сная маши́на. Когда́ я подъе́ду, я позвоню́. Бага́жник ма́ленький, поэ́тому большо́й чемода́н поста́вим на за́днее сиде́нье. До общежи́тия мы дое́дем мину́т за два́дцать.",
+          "voice": "kseniya"
+        },
+        "prompt": "Linh phải đợi ở đâu?",
+        "options": [
+          {
+            "text": "Ở cửa số hai",
+            "correct": true,
+            "explain": "Подойди́ к вы́ходу но́мер два."
+          },
+          {
+            "text": "Ở bãi đỗ xe",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          },
+          {
+            "text": "Ở sát lòng đường",
+            "correct": false,
+            "explain": "Lan dặn đừng đứng ở đó: не стой у доро́ги."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Линь, приве́т! Я уже́ подъезжа́ю к вокза́лу. Подойди́ к вы́ходу но́мер два и жди меня́ там. Не стой у доро́ги, отойди́ к сте́не. У меня́ кра́сная маши́на. Когда́ я подъе́ду, я позвоню́. Бага́жник ма́ленький, поэ́тому большо́й чемода́н поста́вим на за́днее сиде́нье. До общежи́тия мы дое́дем мину́т за два́дцать.",
+          "voice": "kseniya"
+        },
+        "prompt": "Va li lớn sẽ để ở đâu?",
+        "options": [
+          {
+            "text": "Ở ghế sau",
+            "correct": true,
+            "explain": "поста́вим на за́днее сиде́нье."
+          },
+          {
+            "text": "Trong cốp xe",
+            "correct": false,
+            "explain": "Cốp nhỏ: бага́жник ма́ленький."
+          },
+          {
+            "text": "Ở ghế trước",
+            "correct": false,
+            "explain": "Bài nói ghế sau."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Линь, приве́т! Я уже́ подъезжа́ю к вокза́лу. Подойди́ к вы́ходу но́мер два и жди меня́ там. Не стой у доро́ги, отойди́ к сте́не. У меня́ кра́сная маши́на. Когда́ я подъе́ду, я позвоню́. Бага́жник ма́ленький, поэ́тому большо́й чемода́н поста́вим на за́днее сиде́нье. До общежи́тия мы дое́дем мину́т за два́дцать.",
+          "voice": "kseniya"
+        },
+        "prompt": "Về ký túc xá mất bao lâu?",
+        "options": [
+          {
+            "text": "Khoảng hai mươi phút",
+            "correct": true,
+            "explain": "мину́т за два́дцать."
+          },
+          {
+            "text": "Khoảng một tiếng",
+            "correct": false,
+            "explain": "Bài nói hai mươi phút."
+          },
+          {
+            "text": "Năm phút",
+            "correct": false,
+            "explain": "Bài nói hai mươi phút."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я подъезжа́ю к вокза́лу.",
+          "voice": "kseniya"
+        },
+        "answers": ["Я подъезжа́ю к вокза́лу."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: đi taxi",
+    "intro": "Nghe mẫu rồi đọc theo. Đọc rõ [j] sau ъ: подъе́хать.",
+    "lines": [
+      {
+        "ru": "Я подъезжа́ю к ва́шему до́му.",
+        "vi": "Tôi sắp tới nhà anh chị rồi."
+      },
+      {
+        "ru": "Подойди́те, пожа́луйста, к воро́там.",
+        "vi": "Anh chị ra chỗ cổng giúp tôi."
+      },
+      {
+        "ru": "Отойди́те от доро́ги!",
+        "vi": "Tránh xa lòng đường ra!"
+      },
+      {
+        "ru": "Мо́жно положи́ть чемода́н в бага́жник?",
+        "vi": "Tôi để va li vào cốp được không?"
+      },
+      {
+        "ru": "За ско́лько мы дое́дем до аэропо́рта?",
+        "vi": "Mình đến sân bay mất bao lâu?"
+      }
+    ],
+    "tasks": [
+      "Đóng vai: bạn là tài xế, gọi cho khách khi sắp tới (подъезжа́ю, подойди́те, я стою́ у…).",
+      "Gọi điện chỉ cho bạn chỗ bạn đang đứng đợi ở nhà ga, dùng к, от, у, напро́тив.",
+      "Kể lại một lần bạn đi đón ai đó ở sân bay hoặc nhà ga."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tin nhắn hẹn đón",
+    "exercises": [
+      {
+        "id": "b1-10.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Bạn bè của bạn đến thành phố bằng tàu. Viết tin nhắn 60–90 từ: bạn sẽ đón ở đâu, đi bằng gì, cần đứng chờ ở đâu, đi về mất bao lâu. Dùng ít nhất ba động từ có tiền tố под-, от-, до- và các giới từ к, от, до.",
+        "sample": "Приве́т! Я тебя́ встре́чу на вокза́ле. Когда́ по́езд подойдёт к платфо́рме, вы́йди из ваго́на и иди́ к вы́ходу в го́род. Я вы́зову такси́ и подъе́ду к вы́ходу но́мер оди́н. Не стой у доро́ги, отойди́ к сте́не. У тебя́ большо́й чемода́н? Е́сли да, мы поло́жим его́ в бага́жник. От вокза́ла до моего́ до́ма мы дое́дем мину́т за три́дцать. Позвони́ мне, когда́ по́езд бу́дет подъезжа́ть к Москве́!",
+        "sampleTranslation": "Chào cậu! Mình sẽ đón cậu ở ga. Khi tàu vào sân ga, cậu xuống toa rồi đi ra lối ra thành phố. Mình sẽ gọi taxi và tới cửa số một. Đừng đứng sát lòng đường, lùi vào gần tường. Cậu có va li to không? Nếu có thì mình để vào cốp. Từ ga về nhà mình mất khoảng ba mươi phút. Gọi cho mình khi tàu sắp tới Moskva nhé!",
+        "criteria": [
+          "Có ít nhất ba động từ với под-, от-, до- dùng đúng nghĩa.",
+          "Giới từ đi đúng cách: к + cách 3; от, до, у + cách 2.",
+          "Chỉ rõ chỗ đứng chờ và phương tiện.",
+          "Có thời gian đi đường (за + số phút).",
+          "Từ 60 từ trở lên."
+        ],
+        "minWords": 60,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-10.g.pod-ot-do",
+        "difficulty": 2,
+        "prompt": "Taxi tới sát cửa cầu thang, và chúng tôi lên xe.",
+        "answers": [
+          "Такси́ подъе́хало к подъе́зду, и мы се́ли в маши́ну.",
+          "Такси́ подъе́хало к подъе́зду, и мы се́ли.",
+          "Такси́ подъе́хало к подъе́зду и мы се́ли в маши́ну."
+        ],
+        "traps": [
+          {
+            "answer": "Такси́ прие́хало в подъе́зд, и мы се́ли в маши́ну.",
+            "explain": "Tới sát một chỗ → подъе́хать к + cách 3."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi taxi ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở các thành phố lớn của Nga, người ta thường gọi taxi qua ứng dụng trên điện thoại: thấy trước giá, màu và biển số xe, rồi trả bằng thẻ hoặc tiền mặt. Khi sắp tới, tài xế hay gọi điện hoặc nhắn «Подъезжа́ю» hay «Я на ме́сте» (Tôi tới rồi)."
+      },
+      {
+        "kind": "p",
+        "text": "Nhiều khu chung cư có cổng và barie (шлагба́ум) ở lối vào sân, nên taxi không vào tận cửa cầu thang được; khách phải ra cổng. Theo luật giao thông, cả người ngồi ghế sau cũng phải thắt dây an toàn."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, xe ôm công nghệ rất phổ biến. Ở Nga, mùa đông dài và lạnh nên taxi ô tô phổ biến hơn nhiều; xe máy gần như chỉ thấy vào mùa hè."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        [
+          "подойти́ / подъе́хать к + cách 3",
+          "tới sát gần",
+          "Подойди́те к воро́там. Такси́ подъе́хало к до́му."
+        ],
+        ["отойти́ / отъе́хать от + cách 2", "rời ra xa một chút", "Отойди́те от доро́ги."],
+        ["отходи́ть (tàu, xe)", "rời bến", "По́езд отхо́дит в де́вять."],
+        ["дойти́ / дое́хать до + cách 2", "đến tận", "Мы дое́хали до аэропо́рта за час."],
+        ["к / от + người", "đến chỗ / từ chỗ ai", "к врачу́, от врача́"],
+        ["ъ sau tiền tố", "giữ phụ âm cứng + [j]", "подъе́хать, отъе́хать, съел"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-10.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-10.g.pod-ot-do",
+        "difficulty": 1,
+        "text": "Такси́ [[0]] к подъе́зду.",
+        "translation": "Taxi tới sát cửa cầu thang.",
+        "gaps": [
+          {
+            "answers": ["подъе́хало"],
+            "options": ["подъе́хало", "отъе́хало", "объе́хало"],
+            "traps": [
+              {
+                "answer": "отъе́хало",
+                "explain": "отъе́хать là rời ra xa."
+              },
+              {
+                "answer": "объе́хало",
+                "explain": "объе́хать là đi vòng tránh."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-10.g.pod-ot-do",
+        "difficulty": 1,
+        "text": "Пожа́луйста, [[0]] от окна́, я не ви́жу до́ску.",
+        "translation": "Làm ơn tránh ra khỏi cửa sổ, tôi không nhìn thấy bảng.",
+        "gaps": [
+          {
+            "answers": ["отойди́"],
+            "options": ["отойди́", "подойди́", "дойди́"],
+            "traps": [
+              {
+                "answer": "подойди́",
+                "explain": "подойти́ là lại gần."
+              },
+              {
+                "answer": "дойди́",
+                "explain": "дойти́ до là đi đến tận."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t03",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-10.g.pod-ot-do",
+        "difficulty": 2,
+        "text": "Наш по́езд [[0]] че́рез де́сять мину́т.",
+        "translation": "Tàu của chúng tôi rời bến sau mười phút nữa.",
+        "gaps": [
+          {
+            "answers": ["отхо́дит"],
+            "options": ["отхо́дит", "подхо́дит", "прохо́дит"],
+            "traps": [
+              {
+                "answer": "подхо́дит",
+                "explain": "подхо́дит là đang tới gần."
+              },
+              {
+                "answer": "прохо́дит",
+                "explain": "прохо́дит là chạy ngang qua."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t04",
+        "type": "gap",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-10.g.k-ot-do",
+        "difficulty": 1,
+        "text": "Ве́чером я пое́ду [[0]] ба́бушке.",
+        "translation": "Buổi tối tôi sẽ đến nhà bà.",
+        "gaps": [
+          {
+            "answers": ["к"],
+            "options": ["к", "в", "до"],
+            "traps": [
+              {
+                "answer": "в",
+                "explain": "Đến chỗ người: к + cách 3."
+              },
+              {
+                "answer": "до",
+                "explain": "до + cách 2: ба́бушки, và là «đến tận»."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-10.g.k-ot-do",
+        "difficulty": 2,
+        "text": "Мы дое́хали до [[0]] за час.",
+        "translation": "Chúng tôi đến sân bay mất một tiếng.",
+        "gaps": [
+          {
+            "answers": ["аэропо́рта"],
+            "options": ["аэропо́рта", "аэропо́рту", "аэропо́рт"],
+            "traps": [
+              {
+                "answer": "аэропо́рту",
+                "explain": "до + cách 2: аэропо́рта."
+              },
+              {
+                "answer": "аэропо́рт",
+                "explain": "до + cách 2: аэропо́рта."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Бага́жник» là:",
+        "options": [
+          {
+            "text": "cốp xe",
+            "correct": true,
+            "explain": "бага́жник: cốp xe."
+          },
+          {
+            "text": "hành lý",
+            "correct": false,
+            "explain": "Hành lý là ве́щи, чемода́ны."
+          },
+          {
+            "text": "ghế ngồi",
+            "correct": false,
+            "explain": "Ghế ngồi là сиде́нье."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Вы́звать такси́» nghĩa là:",
+        "options": [
+          {
+            "text": "gọi taxi đến",
+            "correct": true,
+            "explain": "вы́звать: gọi (ai, xe) đến."
+          },
+          {
+            "text": "trả tiền taxi",
+            "correct": false,
+            "explain": "Trả tiền là оплати́ть."
+          },
+          {
+            "text": "xuống taxi",
+            "correct": false,
+            "explain": "Xuống xe là вы́йти из маши́ны."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-10.g.k-ot-do",
+        "difficulty": 2,
+        "source": "Я иду́ к врачу́.",
+        "task": "Nói ngược lại: tôi từ chỗ bác sĩ về.",
+        "answers": ["Я иду́ от врача́."],
+        "traps": [
+          {
+            "answer": "Я иду́ из врача́.",
+            "explain": "Từ chỗ người: от + cách 2."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-10.g.pod-ot-do",
+        "difficulty": 2,
+        "prompt": "Lại gần cửa sổ đi.",
+        "answers": ["Подойди́ к окну́.", "Подойди́те к окну́."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-10.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-10.g.k-ot-do",
+        "difficulty": 2,
+        "explain": "подойти́ к + cách 3: воро́там.",
+        "sentence": "Я подошла́ к воро́т.",
+        "errorIndex": 3,
+        "corrections": ["воро́там"],
+        "translation": "Tôi đi ra tới cổng.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "motion": [
+    {
+      "id": "b1-10.m01",
+      "route": "approach",
+      "mode": "foot",
+      "text": "Я [[0]] к воро́там и уви́дела такси́.",
+      "translation": "Tôi đi ra tới cổng và nhìn thấy taxi.",
+      "verb": "podojti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "подошла́",
+          "correct": true,
+          "explain": "Tới sát gần một chỗ → подошла́ к + cách 3."
+        },
+        {
+          "text": "отошла́",
+          "correct": false,
+          "explain": "отошла́ là lùi ra xa."
+        },
+        {
+          "text": "прошла́",
+          "correct": false,
+          "explain": "прошла́ là đi ngang qua."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.m02",
+      "route": "approach",
+      "mode": "vehicle",
+      "text": "Алло́! Я [[0]] к ва́шему до́му.",
+      "translation": "Alô! Tôi sắp tới nhà anh chị rồi.",
+      "verb": "podezzhat",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "подъезжа́ю",
+          "correct": true,
+          "explain": "Đang tới gần bằng xe → подъезжа́ю."
+        },
+        {
+          "text": "отъезжа́ю",
+          "correct": false,
+          "explain": "отъезжа́ю là đang rời đi."
+        },
+        {
+          "text": "подхожу́",
+          "correct": false,
+          "explain": "подхожу́ là đi bộ; tài xế đi xe → подъезжа́ю."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.m03",
+      "route": "away",
+      "mode": "foot",
+      "text": "[[0]] от доро́ги, тут маши́ны!",
+      "translation": "Tránh xa lòng đường ra, ở đây có xe!",
+      "verb": "otojti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "Отойди́те",
+          "correct": true,
+          "explain": "Lùi ra xa một chút → отойти́ от + cách 2."
+        },
+        {
+          "text": "Подойди́те",
+          "correct": false,
+          "explain": "подойти́ là lại gần."
+        },
+        {
+          "text": "Перейди́те",
+          "correct": false,
+          "explain": "перейти́ là sang bên kia đường."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.m04",
+      "route": "away",
+      "mode": "vehicle",
+      "text": "Маши́на [[0]] от подъе́зда и останови́лась у воро́т.",
+      "translation": "Chiếc xe rời khỏi cửa cầu thang rồi dừng ở cổng.",
+      "verb": "otekhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "отъе́хала",
+          "correct": true,
+          "explain": "Rời ra xa một chút, vẫn ở gần → отъе́хала."
+        },
+        {
+          "text": "уе́хала",
+          "correct": false,
+          "explain": "уе́хала là đi khỏi hẳn; ở đây xe vẫn dừng gần đó."
+        },
+        {
+          "text": "подъе́хала",
+          "correct": false,
+          "explain": "подъе́хала là tới gần."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.m05",
+      "route": "reach",
+      "mode": "vehicle",
+      "text": "Е́сли не бу́дет про́бок, мы [[0]] до аэропо́рта за со́рок мину́т.",
+      "translation": "Nếu không tắc đường, chúng ta sẽ đến sân bay mất bốn mươi phút.",
+      "verb": "doezzhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "дое́дем",
+          "correct": true,
+          "explain": "Đến tận một điểm → дое́хать до + cách 2."
+        },
+        {
+          "text": "подъе́дем",
+          "correct": false,
+          "explain": "подъе́хать đi với к + cách 3."
+        },
+        {
+          "text": "отъе́дем",
+          "correct": false,
+          "explain": "отъе́хать là rời ra xa."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.m06",
+      "route": "away",
+      "mode": "vehicle",
+      "text": "Мы опозда́ли: авто́бус уже́ [[0]] от остано́вки.",
+      "translation": "Chúng tôi trễ rồi: xe buýt đã rời bến.",
+      "verb": "otezzhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "отъезжа́л",
+          "correct": true,
+          "explain": "Xe đang rời bến lúc mình tới → отъезжа́л (НСВ, quá trình)."
+        },
+        {
+          "text": "подъезжа́л",
+          "correct": false,
+          "explain": "подъезжа́л là đang tới gần."
+        },
+        {
+          "text": "доезжа́л",
+          "correct": false,
+          "explain": "доезжа́л là đến tận, không hợp."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.m07",
+      "route": "approach",
+      "mode": "foot",
+      "text": "По́сле ле́кции ко мне [[0]] Ни́на Петро́вна и спроси́ла о рабо́те.",
+      "translation": "Sau giờ giảng, cô Nina Petrovna lại gần và hỏi tôi về bài làm.",
+      "verb": "podojti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "подошла́",
+          "correct": true,
+          "explain": "Lại gần một người → подошла́ ко мне."
+        },
+        {
+          "text": "пришла́",
+          "correct": false,
+          "explain": "пришла́ ко мне là đến nhà tôi, đến chỗ tôi ở."
+        },
+        {
+          "text": "отошла́",
+          "correct": false,
+          "explain": "отошла́ là lùi ra xa."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-10.m08",
+      "route": "reach",
+      "mode": "foot",
+      "text": "Мы [[0]] до остано́вки за пять мину́т.",
+      "translation": "Chúng tôi đi bộ đến bến xe mất năm phút.",
+      "verb": "dojti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "дошли́",
+          "correct": true,
+          "explain": "Đi bộ đến tận → дошли́ до + cách 2."
+        },
+        {
+          "text": "подошли́",
+          "correct": false,
+          "explain": "подошли́ đi với к + cách 3."
+        },
+        {
+          "text": "дое́хали",
+          "correct": false,
+          "explain": "дое́хали là đi xe; ở đây đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

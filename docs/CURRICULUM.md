@@ -183,7 +183,7 @@ dựa trên các chủ điểm của tối thiểu Элементарный: 71 
 Chưa đối chiếu từng từ với bản tối thiểu chính thức (xem `docs/QUESTIONS.md` mục 3). Cố ý để lại cho A2: động từ chuyển
 động có tiền tố, phần lớn cặp thể hoàn thành.
 
-**B1 đã soạn** (PR 3b-1, 3b-2, theo `docs/PLAN-B1.md`; đủ 11 phần, `reviewed: false`; 30 Unit dự kiến, `unitsPlanned: 30`):
+**B1 đã soạn** (PR 3b-1, 3b-2, 3b-3a, theo `docs/PLAN-B1.md`; đủ 11 phần, `reviewed: false`; 30 Unit dự kiến, `unitsPlanned: 30`):
 
 | Unit  | Chủ điểm                                                  | Ngữ pháp                                                                                        | Từ  | Bài luyện |
 | ----- | --------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | --- | --------- |
@@ -195,8 +195,11 @@ Chưa đối chiếu từng từ với bản tối thiểu chính thức (xem `d
 | B1-06 | Мы познако́мились в Москве́ — làm quen, cãi nhau, làm lành  | động từ -ся tương hỗ; друг дру́га ở các cách                                                     | 25  | 25        |
 | B1-07 | Жизнь замеча́тельной же́нщины — tiểu sử (Со́фья Ковале́вская) | пока́, пока́ не, как то́лько; по́сле того́ как, до того́ как, пе́ред тем как                           | 25  | 25        |
 | B1-08 | Семья́ и поколе́ния — gia đình, các thế hệ                  | свой ở đủ 6 cách; весь, ка́ждый, любо́й                                                           | 25  | 25        |
+| B1-09 | Как пройти́? — chỉ đường chi tiết                          | про-, пере-, об- + идти́ / е́хать; ми́мо, вокру́г + cách 2, че́рез + cách 4, по + cách 3             | 25  | 25        |
+| B1-10 | Подъе́хать к до́му — taxi, đón người                        | под-, от-, до- + идти́ / е́хать; к / от / до, к / от với người                                    | 25  | 25        |
+| B1-11 | Что ты принесла́? — mang, dẫn, chở                         | нести́ / вести́ / везти́ + при-, у-, от-, вы́-, до-, под-; cặp thể -носи́ть, -води́ть, -вози́ть        | 25  | 25        |
 
 Phát âm: ИК-1…ИК-5 trong lời giới thiệu, số dài, ИК-2 khi nhắc nhở, chia ngữ đoạn trước кото́рый (B1-01…04); ИК-5 khi
-khen chê, đuôi -тся / -ться, ngữ điệu câu phức dài, ИК-3 và ИК-4 trong câu hỏi (B1-05…08). Mỗi Unit có bài kiểm
+khen chê, đuôi -тся / -ться, ngữ điệu câu phức dài, ИК-3 và ИК-4 trong câu hỏi (B1-05…08); trọng âm quá khứ прошла́, ъ sau tiền tố, ё trong принёс / привёз (B1-09…11). B1-09…11 có thêm vòng cho trò «Động từ chuyển động» (8–9 vòng mỗi Unit). Mỗi Unit có bài kiểm
 tra cuối 10 câu. Từ dùng trong bài mà không thuộc từ mới của Unit nằm ở `content/lexicon/b1.json`; từ cấp B2 mà ngân hàng
 xếp lớp B2 cần nằm ở `content/lexicon/b2.json`.

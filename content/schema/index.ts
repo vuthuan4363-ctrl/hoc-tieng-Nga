@@ -485,6 +485,11 @@ export const MOTION_ROUTES = [
   'dropin',
   'reach',
   'cross',
+  // Tiền tố B1 (B1-09…B1-11).
+  'pass',
+  'circle',
+  'approach',
+  'away',
 ] as const;
 export const MOTION_MODES = [
   'foot',
@@ -503,6 +508,8 @@ export const motionRoundSchema = z
      * one: một hướng, đang đi tới đích; round: đi rồi về; habit: nhiều lần; around: qua lại, không có đích.
      * Có tiền tố: setoff по- (lên đường), arrive при- (đến nơi), leave у- (rời đi), enter в- (vào trong),
      * exit вы- (ra ngoài), dropin за- (ghé qua), reach до- (đến tận), cross пере- (đi qua, sang bên kia).
+     * B1: pass про- (đi ngang qua, không dừng), circle об- (đi vòng quanh vật cản), approach под- (tới sát gần),
+     * away от- (rời ra xa một chút).
      */
     route: z.enum(MOTION_ROUTES),
     /** Cách di chuyển, vẽ thành biểu tượng ở điểm xuất phát. */

@@ -1,6 +1,7 @@
 /**
  * Hình minh hoạ đường đi cho trò «Động từ chuyển động»: kiểu đường đi (một hướng, đi rồi về, nhiều lần,
- * qua lại; với tiền tố: lên đường, đến, rời đi, vào, ra, ghé qua, đến tận, đi qua) × cách di chuyển
+ * qua lại; với tiền tố: lên đường, đến, rời đi, vào, ra, ghé qua, đến tận, đi qua; B1: đi ngang qua, đi vòng,
+ * tới sát gần, rời ra xa) × cách di chuyển
  * (đi bộ, xe, máy bay, tàu thuyền, chạy, mang, dẫn, chở). SVG phẳng tự vẽ,
  * dùng màu theo theme (currentColor + biến CSS) nên đọc được ở cả chế độ sáng và tối.
  * Nội dung hình được mô tả bằng lời ngay dưới hình (MOTION_LABEL), nên SVG để aria-hidden.
@@ -23,6 +24,10 @@ export const ROUTE_LABEL: Record<MotionRoute, string> = {
   dropin: 'Trên đường đi, ghé vào một chỗ rồi đi tiếp',
   reach: 'Đi đến tận một điểm rồi dừng',
   cross: 'Đi qua đường, sang bên kia',
+  pass: 'Đi ngang qua một toà nhà, không dừng lại',
+  circle: 'Đi vòng quanh vật cản rồi đi tiếp',
+  approach: 'Tới sát gần một người hoặc một chỗ',
+  away: 'Rời ra xa một chút khỏi một người hoặc một chỗ',
 };
 
 export const MODE_LABEL: Record<MotionMode, string> = {
@@ -263,6 +268,49 @@ export function MotionScene({ route, mode }: { route: MotionRoute; mode: MotionM
           />
           <path d="M40 100 H282" class={g.scenePath} marker-end={end} />
           {icon(232, 46)}
+        </>
+      );
+      break;
+    case 'pass':
+      body = (
+        <>
+          {HOME}
+          {GOAL}
+          {building(130, 22, 64, 56)}
+          <path d="M62 104 H266" class={g.scenePath} marker-end={end} />
+          {icon(214, 86)}
+        </>
+      );
+      break;
+    case 'circle':
+      body = (
+        <>
+          {HOME}
+          {GOAL}
+          <circle cx="164" cy="100" r="22" class={g.sceneArea} />
+          <rect x="150" y="86" width="28" height="28" rx="4" class={g.sceneFill} />
+          <path d="M62 100 H120 C120 50 208 50 208 100 H266" class={g.scenePath} marker-end={end} />
+          {icon(144, 12)}
+        </>
+      );
+      break;
+    case 'approach':
+      body = (
+        <>
+          {building(222, 34, 74, 84)}
+          <path d="M24 106 H200" class={g.scenePathFaint} />
+          <path d="M120 106 H204" class={g.scenePath} marker-end={end} />
+          {icon(140, 52)}
+        </>
+      );
+      break;
+    case 'away':
+      body = (
+        <>
+          {building(24, 34, 74, 84)}
+          <path d="M108 106 H196" class={g.scenePath} marker-end={end} />
+          <path d="M210 106 H300" class={g.scenePathFaint} />
+          {icon(156, 52)}
         </>
       );
       break;
