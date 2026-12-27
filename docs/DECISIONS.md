@@ -1057,3 +1057,22 @@ Mỗi mục: quyết định — lý do — hệ quả.
       kiểm» trong `docs/sources/b1.md`.
     - **Soát:** xem `docs/PROGRESS.md` mục 3b-3a. **Duyệt mẫu:** thêm khối `b1-chuyen-dong`; Unit đầu khối (B1-09) duyệt
       toàn bộ.
+
+71. **B1 khối «Chuyển động có tiền tố», phần 2: B1-12, B1-13** (PR 3b-3b, 2026-12-27; theo `docs/PLAN-B1.md`).
+    - **Chủ dự án yêu cầu làm liên tục** (2026-12-27): soạn hết B1 không dừng giữa các khối, mỗi khối một nhánh tách từ
+      nhánh trước, chỉ gửi link compare của nhánh mới nhất sau mỗi 2–3 khối để mở một PR gộp. Câu hỏi không gấp ghi vào
+      `docs/QUESTIONS.md` và làm theo phương án đề xuất.
+    - **Hai Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-12 «Встре́ча
+      выпускнико́в» (с-…-ся tụ lại, раз-…-ся toả ra; съе́здить / сходи́ть / сбе́гать «đi một chuyến rồi về»; сойти́,
+      спусти́ться / подня́ться; с trước phụ âm hữu thanh đọc [z]), B1-13 «Вре́мя лети́т» (nghĩa bóng: идёт дождь, вре́мя
+      лети́т, (кому́) идёт, часы́ спеша́т / отстаю́т; cụm cố định вы́йти за́муж, прийти́ в го́лову, уйти́ на пе́нсию…; ngữ điệu
+      kể chuyện). B1-12 có 8 vòng cho trò «Động từ chuyển động»; B1-13 không có vòng vì nghĩa bóng không vẽ được thành
+      đường đi.
+    - **Trò chơi:** thêm 2 kiểu đường đi `gather` (с-…-ся: nhiều mũi tên dồn về một điểm) và `scatter` (раз-…-ся: toả ra
+      từ một điểm). Đủ sáu cảnh про-, об-, под-, от-, с-, раз- mà PLAN-B1 mục 7 đề ra.
+    - **Cặp thể:** съе́хаться / разъе́хаться và спусти́ться / подня́ться là cặp nghĩa ngược, không phải cặp thể, nên không
+      đánh dấu `aspectPair`; cặp thể thật (поднима́ться, спуска́ться) thêm vào lexicon B1.
+    - **Minh hoạ:** mỗi Unit trong một cấp phải có hình riêng; B1-12 dùng `guests`, B1-13 dùng `weather`.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện Ха́ное, сво́их trong bài viết mẫu B1-13; đã sửa thành Хано́е, свои́х
+      trước khi sinh audio.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-3b. **Duyệt mẫu:** khối `b1-chuyen-dong` nay gồm B1-09…B1-13.

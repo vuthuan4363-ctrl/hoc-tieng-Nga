@@ -10,19 +10,19 @@ Xét mọi dạng viết từ hai âm tiết trở lên, không có ё (từ m�
 
 | Kết quả                                                                       |  Số dạng |  Tỉ lệ |
 | ----------------------------------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                                             |     8799 | 96.3 % |
-| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       21 |  0.2 % |
-| Khớp nguồn duy nhất có từ này                                                 |      261 |  2.9 % |
-| Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        4 |  0.0 % |
+| Khớp cả hai nguồn                                                             |     9053 | 96.3 % |
+| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       22 |  0.2 % |
+| Khớp nguồn duy nhất có từ này                                                 |      273 |  2.9 % |
+| Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        5 |  0.1 % |
 | Lệch, chờ sửa theo nguồn                                                      |        0 |  0.0 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa)                             |        0 |  0.0 % |
 | Không có trong nguồn nào                                                      |       35 |  0.4 % |
 | Trích trong «…», lệch nguồn: xem tay (thường là cách đọc sai nêu để cảnh báo) |        1 |  0.0 % |
 | Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |       10 |  0.1 % |
 | Không dấu có chủ đích (sau не́, hư từ)                                         |        4 |  0.0 % |
-| **Tổng**                                                                      | **9135** |        |
+| **Tổng**                                                                      | **9403** |        |
 
-**Tỉ lệ khớp nguồn** trên 9120 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.6 %**; riêng khớp cả hai nguồn: **96.7 %**.
+**Tỉ lệ khớp nguồn** trên 9388 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.6 %**; riêng khớp cả hai nguồn: **96.7 %**.
 
 ### Lệch, chờ sửa theo nguồn (chạy với --apply) (0)
 
@@ -94,7 +94,7 @@ Mọi nguồn có từ này đều thống nhất một trọng âm khác nội 
 | сере́дину    | середи́ну    | середи́ну    | середи́ну    | content/b1/02-raspisanie-i-ekzameny/unit.json#practice[6].gaps[0].options[2]        |
 | сере́дины    | середи́ны    | середи́ны    | середи́ны    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].forms.genSg                 |
 
-### Biến thể (hai nguồn khác nhau; dạy cả hai) (4)
+### Biến thể (hai nguồn khác nhau; dạy cả hai) (5)
 
 | Nội dung     | OpenRussian  | Wiktionary   |
 | ------------ | ------------ | ------------ |
@@ -102,6 +102,7 @@ Mọi nguồn có từ này đều thống nhất một trọng âm khác nội 
 | подде́рживать | поддержива́ть | подде́рживать |
 | поддержива́ть | поддержива́ть | подде́рживать |
 | полчаса́      | по́лчаса      | полчаса́      |
+| происхо́дит   | происходи́т   | происхо́дит   |
 
 ### Nghi vấn (chưa sửa) (0)
 
@@ -258,15 +259,15 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 
 | Nhóm     |     File |      Đạt |      Tỉ lệ |
 | -------- | -------: | -------: | ---------: |
-| a0       |      341 |      327 |     95.9 % |
-| a1       |     2671 |     2612 |     97.8 % |
-| a2       |     3492 |     3405 |     97.5 % |
-| b1       |     1571 |     1539 |     98.0 % |
+| a0       |      340 |      326 |     95.9 % |
+| a1       |     2668 |     2610 |     97.8 % |
+| a2       |     3480 |     3394 |     97.5 % |
+| b1       |     1805 |     1766 |     97.8 % |
 | b2       |       30 |       27 |     90.0 % |
 | common   |       51 |       50 |     98.0 % |
-| **Tổng** | **8156** | **7960** | **97.6 %** |
+| **Tổng** | **8374** | **8173** | **97.6 %** |
 
-### File Whisper vẫn nghe lệch (196)
+### File Whisper vẫn nghe lệch (201)
 
 Được đánh dấu ở `#/admin/audio` (bộ lọc «Máy báo lệch»). Phần lớn là từ đơn ngắn — Whisper nghe từ rời kém hơn câu, nên lệch không có nghĩa chắc chắn là đọc sai; cần người nghe hoặc thay bằng bản thu người thật.
 
@@ -305,7 +306,6 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | пти́ца                      | кица                                                 |     0.67 | `1ndqo0u4nt9.mp3` |
 | ка́рий                      | Гори.                                                |     0.67 | `20wkf35fzce.mp3` |
 | пол                        | Бол!                                                 |     0.67 | `23s5jltfjnp.mp3` |
-| по                         | А.                                                   |     0.67 | `2digz9ntcx.mp3`  |
 | неё                        | НЕ ЙОК                                               |     0.67 | `4w1332m9b0.mp3`  |
 | в Хано́е                    | Хануя!                                               |     0.67 | `8iah8t80oq.mp3`  |
 | це́лый                      | Силе!                                                |     0.67 | `27a2iq9cwf3.mp3` |
@@ -315,6 +315,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | Пти́цы                      | Чицы                                                 |     0.67 | `u7qtw763uk.mp3`  |
 | дала́                       | Да ладно.                                            |     0.67 | `yuwmnsv8te.mp3`  |
 | По                         | А.                                                   |     0.67 | `z84l1u7whk.mp3`  |
+| чат                        | Чет!                                                 |     0.67 | `o9ypj2k16e.mp3`  |
 | уда́ться                    | Удачи!                                               |     0.67 | `1hbhmywa8df.mp3` |
 | по-ру́сски                  | Погрузки.                                            |     0.71 | `1fvc5rii47f.mp3` |
 | слы́шать                    | Слышите?                                             |     0.71 | `2bz6p4hn8bp.mp3` |
@@ -340,6 +341,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | Там пар.                   | Кампор                                               |     0.77 | `19i6l1vr4xa.mp3` |
 | Там сад.                   | Камсад                                               |     0.77 | `1ylardui2e9.mp3` |
 | дава́ть                     | Давайте.                                             |     0.77 | `hbw265u4wy.mp3`  |
+| спеши́ть                    | Пишите.                                              |     0.77 | `nb6jfo5rri.mp3`  |
 | поверни́те                  | Куверните!                                           |     0.78 | `rfag43dihs.mp3`  |
 | такси́                      | Покси!                                               |     0.80 | `1pfzatsqi9q.mp3` |
 | гора́                       | Горать!                                              |     0.80 | `1wriexytin8.mp3` |
@@ -377,6 +379,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | но́вой                      | Новый.                                               |     0.80 | `3suotf9lre.mp3`  |
 | зна́ют                      | Знает.                                               |     0.80 | `rsj2yue7b6.mp3`  |
 | шко́лой                     | Колы.                                                |     0.80 | `y7zxkkvo23.mp3`  |
+| отстава́ть                  | Вставать!                                            |     0.82 | `damvvfg0d1.mp3`  |
 | Я родила́сь седьмо́го ию́ля.  | Я родилась с 7 июля.                                 |     0.83 | `21v05x25faz.mp3` |
 | Вот щи.                    | Вот си.                                              |     0.83 | `1fl61vcn15x.mp3` |
 | до́брые                     | Доброе!                                              |     0.83 | `148uldxhawm.mp3` |
@@ -390,7 +393,9 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | общежи́тиями                | Общежить имею.                                       |     0.83 | `ccrtfuma7w.mp3`  |
 | молоку́                     | Молоко.                                              |     0.83 | `fbduer66xa.mp3`  |
 | увезти́                     | Увести!                                              |     0.83 | `1k2jouvbfzi.mp3` |
+| отста́ть                    | Стать!                                               |     0.83 | `25k6y2xumc7.mp3` |
 | черта́                      | Чертать!                                             |     0.83 | `29iddn2uhc9.mp3` |
+| отстаю́т                    | Стают.                                               |     0.83 | `2ce8w61nslo.mp3` |
 | обы́чай                     | Обычий.                                              |     0.83 | `dhfe9s6oub.mp3`  |
 | па́рень                     | Барень!                                              |     0.83 | `v1cjt9czyj.mp3`  |
 | отдыха́ете                  | Поддыхайте!                                          |     0.84 | `186u3atrux3.mp3` |
@@ -421,6 +426,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | под                        | ПАТЬ!                                                |     0.86 | `qm69eax5qr.mp3`  |
 | та́почки                    | Капочки!                                             |     0.86 | `t6nu8b8otg.mp3`  |
 | вкус                       | Кус!                                                 |     0.86 | `13nvk230c0v.mp3` |
+| ра́зных                     | В разных.                                            |     0.86 | `1pfnq06erlc.mp3` |
 | отвезти́                    | Отвести!                                             |     0.86 | `oqob49pp1h.mp3`  |
 | по-друго́му                 | как другому.                                         |     0.86 | `qcgmrjc5i5.mp3`  |
 | Там мост.                  | Дом мост                                             |     0.88 | `1eqn1o8gqmi.mp3` |
@@ -528,7 +534,7 @@ Câu luyện ngữ điệu (trường `ik` trong phần Phát âm) được ch�
 
 ## 5. Bản thu người thật (Wikimedia Commons / Lingua Libre)
 
-Từ đầu mục một từ có audio giọng máy: 1466. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
+Từ đầu mục một từ có audio giọng máy: 1503. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
 
 Điều kiện nhận: giấy phép từng file là CC0 / CC BY / CC BY-SA; mục Wiktionary chứa file có đúng trọng âm của nội dung (không nhận file của từ đồng tự khác trọng âm); Whisper nghe đúng từ; dài 0,3–4 giây. Tác giả, giấy phép, nguồn của từng file: `content/audio/human.json` (mục `commons`) và trang «Giới thiệu & bản quyền».
 
@@ -541,11 +547,11 @@ file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `do
 
 | Bước                   | Đã kiểm                             | Cảnh báo chưa xử lý | Đã ghi lý do          |
 | ---------------------- | ----------------------------------- | ------------------- | --------------------- |
-| 6. LanguageTool        | 3536 câu                            | 0                   | 24 lần khớp (17 dòng) |
-| 7. Kho câu Wikipedia   | 1952 cụm động từ + (giới từ) + cách | 0                   | 6                     |
-| 8. Dịch ngược          | 2973 câu có bản dịch                | 0                   | 185                   |
-| 9. Độ khó văn bản      | 194 văn bản                         | 0                   | 2                     |
-| 2b. Dạng từ trong bảng | 6108 dạng                           | 0                   | 0                     |
+| 6. LanguageTool        | 3635 câu                            | 0                   | 24 lần khớp (17 dòng) |
+| 7. Kho câu Wikipedia   | 2025 cụm động từ + (giới từ) + cách | 0                   | 7                     |
+| 8. Dịch ngược          | 3059 câu có bản dịch                | 0                   | 192                   |
+| 9. Độ khó văn bản      | 200 văn bản                         | 0                   | 2                     |
+| 2b. Dạng từ trong bảng | 6238 dạng                           | 0                   | 0                     |
 
 ### Chờ người đọc xác nhận
 
@@ -561,7 +567,7 @@ file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `do
 
 ### Dịch ngược
 
-chrF trung bình: Nga → Việt so với bản dịch của bài 46.7, Việt → Nga so với câu gốc 53.1. Đánh dấu khi **cả hai** hướng dưới 25.0.
+chrF trung bình: Nga → Việt so với bản dịch của bài 46.4, Việt → Nga so với câu gốc 53.0. Đánh dấu khi **cả hai** hướng dưới 25.0.
 
 ### Độ khó văn bản
 
@@ -589,6 +595,7 @@ Cỡ mẫu theo khối (`content/verify/review-blocks.json`):
 - A2 · Thi thử Базовый: 45/45 câu
 - B1 · Học tập: dự bị, lịch thi, nội quy, chuyên ngành: 87/240 câu
 - B1 · Con người: ngoại hình, tình bạn, tiểu sử, gia đình: 82/241 câu
-- Tổng 695 câu: Unit đầu khối 439, thi thử 45, máy đánh dấu 4, ngẫu nhiên 207.
+- B1 · Chuyển động có tiền tố: chỉ đường, taxi, mang dẫn chở: 96/266 câu
+- Tổng 791 câu: Unit đầu khối 501, thi thử 45, máy đánh dấu 4, ngẫu nhiên 241.
 
 Kết quả đọc mẫu: `docs/REVIEW-LOG.md`.

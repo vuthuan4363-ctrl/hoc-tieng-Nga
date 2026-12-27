@@ -295,7 +295,7 @@ lượng audio. **Mỗi PR chờ anh gộp rồi mới làm PR sau.**
 | 3b-0  | Công cụ soát mới (mục 8.2, 8.3): LanguageTool, kho câu, dịch ngược, độ khó, chế độ «Duyệt mẫu»; chạy thử trên A2 | không thêm nội dung; báo lỗi tìm được ở A2 · **đã làm, PR mở** (DECISIONS 67)      |
 | 3b-1  | B1-01…B1-04 (học tập)                                                                                            | **đã làm, chờ mở PR** (DECISIONS 68)                                               |
 | 3b-2  | B1-05…B1-08 (con người)                                                                                          | **đã làm, chờ mở PR** (DECISIONS 69)                                               |
-| 3b-3  | B1-09…B1-13 (chuyển động có tiền tố) + cảnh mới cho trò «Động từ chuyển động»                                    | tách đôi (DECISIONS 70): **3b-3a** B1-09…11 đã làm, chờ mở PR; **3b-3b** B1-12, 13 |
+| 3b-3  | B1-09…B1-13 (chuyển động có tiền tố) + cảnh mới cho trò «Động từ chuyển động»                                    | tách đôi (DECISIONS 70): **3b-3a** B1-09…11, **3b-3b** B1-12, 13 đã làm, chờ mở PR |
 | 3b-4  | B1-14…B1-17 (mệnh lệnh, phủ định, giả định, что́бы)                                                               |                                                                                    |
 | 3b-5  | B1-18…B1-21 (công việc)                                                                                          |                                                                                    |
 | 3b-6  | B1-22…B1-25 (truyền thông, môi trường, sức khoẻ)                                                                 |                                                                                    |

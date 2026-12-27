@@ -490,6 +490,9 @@ export const MOTION_ROUTES = [
   'circle',
   'approach',
   'away',
+  // с-…-ся, раз-…-ся (B1-12).
+  'gather',
+  'scatter',
 ] as const;
 export const MOTION_MODES = [
   'foot',

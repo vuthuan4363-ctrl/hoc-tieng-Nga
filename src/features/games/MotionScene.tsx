@@ -1,7 +1,7 @@
 /**
  * Hình minh hoạ đường đi cho trò «Động từ chuyển động»: kiểu đường đi (một hướng, đi rồi về, nhiều lần,
  * qua lại; với tiền tố: lên đường, đến, rời đi, vào, ra, ghé qua, đến tận, đi qua; B1: đi ngang qua, đi vòng,
- * tới sát gần, rời ra xa) × cách di chuyển
+ * tới sát gần, rời ra xa, tụ về một chỗ, toả ra nhiều hướng) × cách di chuyển
  * (đi bộ, xe, máy bay, tàu thuyền, chạy, mang, dẫn, chở). SVG phẳng tự vẽ,
  * dùng màu theo theme (currentColor + biến CSS) nên đọc được ở cả chế độ sáng và tối.
  * Nội dung hình được mô tả bằng lời ngay dưới hình (MOTION_LABEL), nên SVG để aria-hidden.
@@ -28,6 +28,8 @@ export const ROUTE_LABEL: Record<MotionRoute, string> = {
   circle: 'Đi vòng quanh vật cản rồi đi tiếp',
   approach: 'Tới sát gần một người hoặc một chỗ',
   away: 'Rời ra xa một chút khỏi một người hoặc một chỗ',
+  gather: 'Từ nhiều nơi tụ về một chỗ',
+  scatter: 'Từ một chỗ toả ra nhiều hướng',
 };
 
 export const MODE_LABEL: Record<MotionMode, string> = {
@@ -311,6 +313,30 @@ export function MotionScene({ route, mode }: { route: MotionRoute; mode: MotionM
           <path d="M108 106 H196" class={g.scenePath} marker-end={end} />
           <path d="M210 106 H300" class={g.scenePathFaint} />
           {icon(156, 52)}
+        </>
+      );
+      break;
+    case 'gather':
+      body = (
+        <>
+          <circle cx="160" cy="96" r="26" class={g.sceneArea} />
+          <path d="M30 40 L134 84" class={g.scenePath} marker-end={end} />
+          <path d="M290 40 L186 84" class={g.scenePath} marker-end={end} />
+          <path d="M30 134 L132 106" class={g.scenePath} marker-end={end} />
+          <path d="M290 134 L188 106" class={g.scenePath} marker-end={end} />
+          {icon(146, 6)}
+        </>
+      );
+      break;
+    case 'scatter':
+      body = (
+        <>
+          <circle cx="160" cy="96" r="26" class={g.sceneArea} />
+          <path d="M134 84 L36 42" class={g.scenePath} marker-end={end} />
+          <path d="M186 84 L284 42" class={g.scenePath} marker-end={end} />
+          <path d="M132 106 L36 132" class={g.scenePath} marker-end={end} />
+          <path d="M188 106 L284 132" class={g.scenePath} marker-end={end} />
+          {icon(146, 6)}
         </>
       );
       break;

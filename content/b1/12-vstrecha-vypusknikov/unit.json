@@ -1,0 +1,2235 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-12",
+  "level": "b1",
+  "order": 12,
+  "titleRu": "Встре́ча выпускнико́в",
+  "titleVi": "Họp mặt cựu học sinh · с-…-ся, раз-…-ся",
+  "minutes": 60,
+  "art": "guests",
+  "topics": ["bạn bè", "trường học", "đi lại"],
+  "goals": [
+    "Kể về buổi họp mặt: ai tụ họp, ai đi xa, mọi người ra về lúc nào.",
+    "Dùng с-…-ся và раз-…-ся với идти́, е́хать, бежа́ть.",
+    "Dùng съе́здить, сходи́ть, сбе́гать cho chuyến đi ngắn rồi về.",
+    "Đọc đúng с trước phụ âm hữu thanh: сбе́гать, сде́лать."
+  ],
+  "vocab": [
+    {
+      "id": "sobratsya",
+      "ru": "собра́ться",
+      "ipa": "səbrɐˈt͡sə",
+      "vi": ["tụ họp, tập trung lại (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "соберу́сь",
+        "pres2sg": "соберёшься",
+        "pres3pl": "соберу́тся",
+        "pastM": "собра́лся",
+        "pastF": "собрала́сь",
+        "pastPl": "собрали́сь"
+      },
+      "note": "соберу́сь, соберёшься; quá khứ: собра́лся, собрала́сь, собрали́сь. НСВ: собира́ться (đã học ở A2 với nghĩa «định»).",
+      "examples": [
+        {
+          "ru": "В суббо́ту весь наш класс собра́лся в кафе́.",
+          "vi": "Thứ bảy cả lớp mình tụ họp ở quán cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razojtis",
+      "ru": "разойти́сь",
+      "ipa": "rəzɐjˈtʲisʲ",
+      "vi": ["giải tán, ai về nhà nấy (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "raskhoditsya",
+      "forms": {
+        "pres1sg": "разойду́сь",
+        "pres2sg": "разойдёшься",
+        "pres3pl": "разойду́тся",
+        "pastM": "разошёлся",
+        "pastF": "разошла́сь",
+        "pastPl": "разошли́сь"
+      },
+      "note": "разойду́сь, разойдёшься; quá khứ: разошёлся, разошла́сь, разошли́сь. НСВ: расходи́ться.",
+      "examples": [
+        {
+          "ru": "По́сле ве́чера все разошли́сь по дома́м.",
+          "vi": "Sau buổi tối, mọi người ai về nhà nấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "raskhoditsya",
+      "ru": "расходи́ться",
+      "ipa": "rəsxɐˈdʲit͡sə",
+      "vi": ["giải tán, chia tay nhau ra về (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "razojtis",
+      "forms": {
+        "pres1sg": "расхожу́сь",
+        "pres2sg": "расхо́дишься",
+        "pres3pl": "расхо́дятся",
+        "pastM": "расходи́лся",
+        "pastF": "расходи́лась",
+        "pastPl": "расходи́лись"
+      },
+      "note": "расхожу́сь, расхо́дишься. Tiền tố раз- trước х viết thành рас-. СВ: разойти́сь.",
+      "examples": [
+        {
+          "ru": "Уже́ по́здно, го́сти расхо́дятся.",
+          "vi": "Muộn rồi, khách đang ra về."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sezzhatsya",
+      "ru": "съе́хаться",
+      "ipa": "ˈsjjexət͡sə",
+      "vi": ["(từ nhiều nơi) cùng đến, đổ về một chỗ (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "съе́дусь",
+        "pres2sg": "съе́дешься",
+        "pres3pl": "съе́дутся",
+        "pastM": "съе́хался",
+        "pastF": "съе́халась",
+        "pastPl": "съе́хались"
+      },
+      "note": "съе́дусь, съе́дешься. Viết ъ giữa tiền tố с- và е.",
+      "examples": [
+        {
+          "ru": "На юбиле́й съе́хались ро́дственники со всей страны́.",
+          "vi": "Họ hàng khắp cả nước đổ về dự lễ kỷ niệm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razekhatsya",
+      "ru": "разъе́хаться",
+      "ipa": "rəzˈjjexət͡sə",
+      "vi": ["(nhiều người) đi mỗi người một ngả (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "разъе́дусь",
+        "pres2sg": "разъе́дешься",
+        "pres3pl": "разъе́дутся",
+        "pastM": "разъе́хался",
+        "pastF": "разъе́халась",
+        "pastPl": "разъе́хались"
+      },
+      "note": "разъе́дусь, разъе́дешься. Viết ъ giữa tiền tố раз- và е.",
+      "examples": [
+        {
+          "ru": "По́сле шко́лы мы разъе́хались по ра́зным города́м.",
+          "vi": "Học xong phổ thông, chúng tôi mỗi người đi một thành phố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razbezhatsya",
+      "ru": "разбежа́ться",
+      "ipa": "rəzbʲɪˈʐat͡sə",
+      "vi": ["chạy tán loạn, chạy toả ra (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "разбегу́сь",
+        "pres2sg": "разбежи́шься",
+        "pres3pl": "разбегу́тся",
+        "pastM": "разбежа́лся",
+        "pastF": "разбежа́лась",
+        "pastPl": "разбежа́лись"
+      },
+      "note": "разбегу́сь, разбежи́шься, разбегу́тся.",
+      "examples": [
+        {
+          "ru": "Пошёл дождь, и де́ти разбежа́лись по дома́м.",
+          "vi": "Trời đổ mưa, bọn trẻ chạy tán về nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sezdit",
+      "ru": "съе́здить",
+      "ipa": "ˈsjjezʲdʲɪtʲ",
+      "vi": ["đi (xe) một chuyến rồi về (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "съе́зжу",
+        "pres2sg": "съе́здишь",
+        "pres3pl": "съе́здят",
+        "pastM": "съе́здил",
+        "pastF": "съе́здила",
+        "pastPl": "съе́здили"
+      },
+      "note": "съе́зжу, съе́здишь. Một chuyến đi và về, đã xong; = е́здила (một lần).",
+      "examples": [
+        {
+          "ru": "Ле́том я съе́здила домо́й во Вьетна́м.",
+          "vi": "Mùa hè mình đã về Việt Nam một chuyến."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skhodit",
+      "ru": "сходи́ть",
+      "ipa": "sxɐˈdʲitʲ",
+      "vi": ["đi (bộ) một chuyến rồi về (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "схожу́",
+        "pres2sg": "схо́дишь",
+        "pres3pl": "схо́дят",
+        "pastM": "сходи́л",
+        "pastF": "сходи́ла",
+        "pastPl": "сходи́ли"
+      },
+      "note": "схожу́, схо́дишь. Cùng dạng với схо́дит (НСВ của сойти́), phân biệt bằng ngữ cảnh.",
+      "examples": [
+        {
+          "ru": "Я схожу́ в магази́н и сра́зу верну́сь.",
+          "vi": "Mình chạy ra cửa hàng rồi về ngay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sbegat",
+      "ru": "сбе́гать",
+      "ipa": "ˈzbʲeɡətʲ",
+      "vi": ["chạy đi một lát rồi về (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "сбе́гаю",
+        "pres2sg": "сбе́гаешь",
+        "pres3pl": "сбе́гают",
+        "pastM": "сбе́гал",
+        "pastF": "сбе́гала",
+        "pastPl": "сбе́гали"
+      },
+      "note": "сбе́гаю, сбе́гаешь. с trước б đọc [z]: [ˈzbʲeɡətʲ].",
+      "examples": [
+        {
+          "ru": "Сбе́гай, пожа́луйста, за хле́бом.",
+          "vi": "Con chạy đi mua bánh mì giúp mẹ nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sojti",
+      "ru": "сойти́",
+      "ipa": "sɐjˈtʲi",
+      "vi": ["xuống (khỏi xe, khỏi chỗ cao) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "сойду́",
+        "pres2sg": "сойдёшь",
+        "pres3pl": "сойду́т",
+        "pastM": "сошёл",
+        "pastF": "сошла́",
+        "pastPl": "сошли́"
+      },
+      "note": "сойду́, сойдёшь; quá khứ: сошёл, сошла́, сошли́. НСВ: сходи́ть (схожу́, схо́дишь).",
+      "examples": [
+        {
+          "ru": "Вы схо́дите на сле́дующей остано́вке?",
+          "vi": "Anh chị có xuống ở bến sau không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spustitsya",
+      "ru": "спусти́ться",
+      "ipa": "spʊˈsʲtʲit͡sə",
+      "vi": ["đi xuống (cầu thang, dốc) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "spuskatsya",
+      "forms": {
+        "pres1sg": "спущу́сь",
+        "pres2sg": "спу́стишься",
+        "pres3pl": "спу́стятся",
+        "pastM": "спусти́лся",
+        "pastF": "спусти́лась",
+        "pastPl": "спусти́лись"
+      },
+      "note": "спущу́сь, спу́стишься. НСВ: спуска́ться.",
+      "examples": [
+        {
+          "ru": "Я спущу́сь на пе́рвый эта́ж и откро́ю дверь.",
+          "vi": "Mình xuống tầng một mở cửa nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podnyatsya",
+      "ru": "подня́ться",
+      "ipa": "pədˈnʲat͡sə",
+      "vi": ["đi lên (cầu thang, dốc) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "podnimatsya",
+      "forms": {
+        "pres1sg": "подниму́сь",
+        "pres2sg": "подни́мешься",
+        "pres3pl": "подни́мутся",
+        "pastM": "подня́лся",
+        "pastF": "подняла́сь",
+        "pastPl": "подняли́сь"
+      },
+      "note": "подниму́сь, подни́мешься; quá khứ: подня́лся, подняла́сь, подняли́сь. НСВ: поднима́ться.",
+      "examples": [
+        {
+          "ru": "Подними́тесь на тре́тий эта́ж, мы там.",
+          "vi": "Anh chị lên tầng ba nhé, chúng tôi ở đó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vypusknik",
+      "ru": "выпускни́к",
+      "ipa": "vɨpʊsˈknʲik",
+      "vi": ["người đã tốt nghiệp (nam), cựu học sinh"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "выпускника́",
+        "nomPl": "выпускники́"
+      },
+      "note": "встре́ча выпускнико́в: buổi họp mặt cựu học sinh, sinh viên.",
+      "examples": [
+        {
+          "ru": "Ка́ждый год выпускники́ прихо́дят в шко́лу на пра́здник.",
+          "vi": "Năm nào cựu học sinh cũng về trường dự lễ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vypusknitsa",
+      "ru": "выпускни́ца",
+      "ipa": "vɨpʊsˈknʲit͡sə",
+      "vi": ["người đã tốt nghiệp (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "выпускни́цы",
+        "nomPl": "выпускни́цы"
+      },
+      "examples": [
+        {
+          "ru": "Ма́ша — выпускни́ца на́шей шко́лы.",
+          "vi": "Masha là cựu học sinh trường chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vypusknoj",
+      "ru": "выпускно́й",
+      "ipa": "vɨpʊsˈknoj",
+      "vi": ["lễ tốt nghiệp, buổi dạ hội cuối cấp"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "выпускно́го"
+      },
+      "note": "Biến cách như tính từ: на выпускно́м, по́сле выпускно́го.",
+      "examples": [
+        {
+          "ru": "По́сле выпускно́го мы гуля́ли всю ночь на на́бережной.",
+          "vi": "Sau buổi dạ hội cuối cấp, chúng tôi dạo cả đêm trên bờ sông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "klass",
+      "ru": "класс",
+      "ipa": "kɫas",
+      "vi": ["lớp (ở trường phổ thông)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "кла́сса",
+        "nomPl": "кла́ссы"
+      },
+      "note": "в одно́м кла́ссе: cùng lớp. Ở đại học dùng гру́ппа.",
+      "examples": [
+        {
+          "ru": "Мы учи́лись в одно́м кла́ссе.",
+          "vi": "Chúng tôi học cùng một lớp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vspominat",
+      "ru": "вспомина́ть",
+      "ipa": "fspəmʲɪˈnatʲ",
+      "vi": ["nhớ lại, hồi tưởng (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "вспомина́ю",
+        "pres2sg": "вспомина́ешь",
+        "pres3pl": "вспомина́ют",
+        "pastM": "вспомина́л",
+        "pastF": "вспомина́ла",
+        "pastPl": "вспомина́ли"
+      },
+      "note": "вспомина́ю, вспомина́ешь. СВ: вспо́мнить (A2).",
+      "examples": [
+        {
+          "ru": "Мы до́лго вспомина́ли шко́льные го́ды.",
+          "vi": "Chúng tôi nhắc lại những năm đi học rất lâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "izmenitsya",
+      "ru": "измени́ться",
+      "ipa": "ɪzmʲɪˈnʲit͡sə",
+      "vi": ["thay đổi (bản thân), khác đi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "изменю́сь",
+        "pres2sg": "изме́нишься",
+        "pres3pl": "изме́нятся",
+        "pastM": "измени́лся",
+        "pastF": "измени́лась",
+        "pastPl": "измени́лись"
+      },
+      "note": "изменю́сь, изме́нишься. и́з- không nhấn ở đây.",
+      "examples": [
+        {
+          "ru": "Ты совсе́м не измени́лась!",
+          "vi": "Cậu chẳng thay đổi gì cả!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "yubilej",
+      "ru": "юбиле́й",
+      "ipa": "jʊbʲɪˈlʲej",
+      "vi": ["lễ kỷ niệm (năm tròn), sinh nhật tròn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "юбиле́я",
+        "nomPl": "юбиле́и"
+      },
+      "examples": [
+        {
+          "ru": "В э́том году́ у шко́лы юбиле́й — пятьдеся́т лет.",
+          "vi": "Năm nay trường kỷ niệm năm mươi năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "priglashenie",
+      "ru": "приглаше́ние",
+      "ipa": "prʲɪɡɫɐˈʂɛnʲɪje",
+      "vi": ["lời mời, giấy mời"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "приглаше́ния",
+        "nomPl": "приглаше́ния"
+      },
+      "examples": [
+        {
+          "ru": "Спаси́бо за приглаше́ние!",
+          "vi": "Cảm ơn vì đã mời!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "organizovat",
+      "ru": "организова́ть",
+      "ipa": "ərɡənʲɪzɐˈvatʲ",
+      "vi": ["tổ chức (СВ và НСВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "организу́ю",
+        "pres2sg": "организу́ешь",
+        "pres3pl": "организу́ют",
+        "pastM": "организова́л",
+        "pastF": "организова́ла",
+        "pastPl": "организова́ли"
+      },
+      "note": "организу́ю, организу́ешь. Dùng cho cả hai thể.",
+      "examples": [
+        {
+          "ru": "Встре́чу организова́ла на́ша ста́роста.",
+          "vi": "Lớp trưởng của chúng tôi tổ chức buổi họp mặt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chat",
+      "ru": "чат",
+      "ipa": "t͡ɕat",
+      "vi": ["nhóm trò chuyện (trên mạng)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ча́та",
+        "nomPl": "ча́ты"
+      },
+      "examples": [
+        {
+          "ru": "Я написа́ла в чат кла́сса.",
+          "vi": "Mình đã nhắn vào nhóm chat của lớp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nostalgiya",
+      "ru": "ностальги́я",
+      "ipa": "nəstɐlʲˈɡʲijə",
+      "vi": ["nỗi nhớ quá khứ, hoài niệm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ностальги́и"
+      },
+      "examples": [
+        {
+          "ru": "Когда́ я смотрю́ шко́льные фотогра́фии, у меня́ ностальги́я.",
+          "vi": "Mỗi khi xem ảnh thời đi học, mình lại thấy hoài niệm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "godovshchina",
+      "ru": "годовщи́на",
+      "ipa": "ɡədɐfˈɕːinə",
+      "vi": ["ngày kỷ niệm (tròn năm của một sự kiện)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "годовщи́ны",
+        "nomPl": "годовщи́ны"
+      },
+      "examples": [
+        {
+          "ru": "Сего́дня годовщи́на на́шего выпускно́го — де́сять лет!",
+          "vi": "Hôm nay tròn mười năm ngày chúng mình tốt nghiệp!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razdat",
+      "ru": "разда́ть",
+      "ipa": "rɐzˈdatʲ",
+      "vi": ["phát cho mỗi người một phần (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "разда́м",
+        "pres2sg": "разда́шь",
+        "pres3pl": "раздаду́т",
+        "pastM": "разда́л",
+        "pastF": "раздала́",
+        "pastPl": "разда́ли"
+      },
+      "note": "разда́м, разда́шь, раздаду́т; quá khứ: разда́л, раздала́, разда́ли.",
+      "examples": [
+        {
+          "ru": "Учи́тельница раздала́ всем ста́рые фотогра́фии.",
+          "vi": "Cô giáo phát cho mỗi người những bức ảnh cũ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Họp mặt sau mười năm",
+    "situation": "Masha về Kazan dự buổi họp mặt cựu học sinh, tròn mười năm sau khi tốt nghiệp phổ thông. Ở quán cà phê, Masha gặp lại bạn cùng lớp Olya.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "cựu học sinh, bạn của Lan",
+        "voice": "baya"
+      },
+      {
+        "id": "olya",
+        "name": "О́ля",
+        "role": "bạn cùng lớp cũ của Masha",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "olya",
+        "ru": "Ма́ша! Э́то пра́вда ты? Ты совсе́м не измени́лась!",
+        "vi": "Masha! Có thật là cậu không? Cậu chẳng thay đổi gì cả!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "О́ля! Приве́т! Ско́лько лет мы не ви́делись? Де́сять?",
+        "vi": "Olya! Chào cậu! Bao nhiêu năm rồi bọn mình không gặp nhau? Mười năm?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Да, ро́вно де́сять. Сего́дня годовщи́на на́шего выпускно́го. Хорошо́, что ты прие́хала!",
+        "vi": "Ừ, đúng mười năm. Hôm nay tròn mười năm ngày tốt nghiệp. May mà cậu đến!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Я съе́здила домо́й в Каза́нь то́лько на э́ту встре́чу. Когда́ получи́ла приглаше́ние в ча́те, сра́зу купи́ла биле́т.",
+        "vi": "Mình về Kazan một chuyến chỉ để dự buổi này đấy. Vừa nhận lời mời trong nhóm chat là mình mua vé ngay."
+      },
+      {
+        "speaker": "olya",
+        "ru": "А кто организова́л встре́чу? Я так и не поняла́.",
+        "vi": "Thế ai tổ chức buổi họp mặt vậy? Mình vẫn chưa rõ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "На́ша ста́роста, Ле́на. Она́ написа́ла всем, и вот мы собрали́сь.",
+        "vi": "Lớp trưởng của bọn mình, Lena. Cậu ấy nhắn cho tất cả mọi người, thế là bọn mình tụ họp."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Жаль, что не все пришли́. По́сле шко́лы мы разъе́хались по ра́зным города́м.",
+        "vi": "Tiếc là không phải ai cũng đến. Học xong phổ thông, bọn mình mỗi người đi một thành phố."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Но на юбиле́й шко́лы, наве́рное, съе́дутся все. Ой, смотри́, кто пришёл!",
+        "vi": "Nhưng chắc đến lễ kỷ niệm của trường thì ai cũng sẽ về. Ôi, nhìn kìa, ai đến kìa!"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Ве́ра Ива́новна! На́ша учи́тельница! Она́ принесла́ ста́рые фотогра́фии.",
+        "vi": "Cô Vera Ivanovna! Cô giáo của bọn mình! Cô mang theo ảnh cũ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Наве́рное, на фотогра́фиях мы совсе́м ма́ленькие.",
+        "vi": "Chắc trong ảnh bọn mình còn bé xíu."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Ве́ра Ива́новна уже́ раздала́ их почти́ всем. Я схожу́ к ней, возьму́ на́шу.",
+        "vi": "Cô Vera Ivanovna đã phát ảnh cho gần hết mọi người rồi. Để mình ra chỗ cô lấy tấm của bọn mình."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Хорошо́. А я сбе́гаю вниз, встре́чу Ди́му: он не зна́ет, на како́м мы этаже́.",
+        "vi": "Được. Còn mình chạy xuống dưới đón Dima: cậu ấy không biết bọn mình ở tầng mấy."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Скажи́ ему́, пусть поднима́ется на тре́тий эта́ж.",
+        "vi": "Bảo cậu ấy lên tầng ba nhé."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Сейча́с спущу́сь и приведу́ его́. Ой, кака́я ностальги́я!",
+        "vi": "Mình xuống ngay rồi dẫn cậu ấy lên. Ôi, hoài niệm quá!"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Да! Дава́й сего́дня не расходи́ться до утра́, как по́сле выпускно́го.",
+        "vi": "Ừ! Hôm nay bọn mình đừng về cho đến sáng nhé, như hồi sau dạ hội cuối cấp ấy."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "с-…-ся và раз-…-ся: tụ lại và toả ra",
+      "id": "b1-12.g.s-raz-sya",
+      "summary": "с- + động từ chuyển động + -ся: từ nhiều nơi cùng đến một chỗ (собра́ться, съе́хаться, сбежа́ться). раз- + động từ chuyển động + -ся: từ một chỗ toả ra nhiều hướng (разойти́сь, разъе́хаться, разбежа́ться). Hai nhóm này gần như luôn có chủ ngữ số nhiều hoặc danh từ tập hợp (все, класс, го́сти). раз- không -ся: chia ra cho nhiều người (разда́ть).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai hướng ngược nhau",
+          "head": ["Tiền tố", "Nghĩa", "Ví dụ", "Ngược lại"],
+          "rows": [
+            ["с-…-ся", "từ nhiều nơi về một chỗ", "Все собрали́сь в кафе́.", "Все разошли́сь."],
+            [
+              "с-…-ся (xe)",
+              "đổ về từ nhiều thành phố",
+              "Ро́дственники съе́хались на юбиле́й.",
+              "Ро́дственники разъе́хались."
+            ],
+            ["раз-…-ся", "toả ra, ai đi đường nấy", "Де́ти разбежа́лись.", "Де́ти сбежа́лись."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "раз- viết thành рас-, thêm ъ trước е",
+          "text": "Trước phụ âm vô thanh, раз- viết thành рас-: расходи́ться, рассказа́ть. Giữa tiền tố và е viết ъ: разъе́хаться, съе́хаться."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "собра́ться khác собира́ться (A2)",
+          "text": "Ở A2 bạn đã học собира́ться = định làm gì: Я собира́юсь пое́хать. Ở đây собра́ться = tụ họp: Мы собрали́сь в кафе́. Theo ngữ cảnh: có nguyên thể đi sau thì là «định»."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "По́сле шко́лы мы разъе́хались по ра́зным города́м.",
+              "vi": "Học xong phổ thông, chúng tôi mỗi người đi một thành phố."
+            },
+            {
+              "ru": "В суббо́ту весь наш класс собра́лся в кафе́.",
+              "vi": "Thứ bảy cả lớp tụ họp ở quán cà phê."
+            },
+            {
+              "ru": "Уже́ по́здно, го́сти расхо́дятся.",
+              "vi": "Muộn rồi, khách đang ra về."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «tụ họp», «đổ về» và «giải tán», «ai về nhà nấy». Tiếng Nga chỉ cần đổi tiền tố: с- (về một chỗ) ↔ раз- (toả ra), còn gốc động từ cho biết đi bộ, đi xe hay chạy."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "с- = đi một chuyến rồi về; с- = đi xuống",
+      "id": "b1-12.g.s-round-down",
+      "summary": "съе́здить, сходи́ть, сбе́гать (СВ): đi một chuyến và đã quay về, thường để làm một việc (Я схожу́ в магази́н). Nghĩa giống е́здил, ходи́л (một lần), nhưng có tương lai: Я съе́зжу домо́й. с- còn là «đi xuống khỏi»: сойти́ с авто́буса, спусти́ться по ле́стнице; ngược lại là подня́ться (đi lên).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đi một chuyến rồi về",
+          "head": ["Quá khứ", "Tương lai (một chuyến)", "Nghĩa"],
+          "rows": [
+            ["ходи́ла = сходи́ла", "схожу́", "đi bộ ra đâu đó rồi về"],
+            ["е́здила = съе́здила", "съе́зжу", "đi xe về đâu đó rồi về"],
+            ["бе́гала = сбе́гала", "сбе́гаю", "chạy ra đâu đó một lát rồi về"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "сходи́ть có hai nghĩa",
+          "text": "Я схожу́ в магази́н (СВ: mình ra cửa hàng một lát). Вы схо́дите на сле́дующей? (НСВ của сойти́: anh chị có xuống ở bến sau không?). Câu hỏi trên xe buýt luôn hiểu theo nghĩa xuống xe."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ле́том я съе́здила домо́й во Вьетна́м.",
+              "vi": "Mùa hè mình đã về Việt Nam một chuyến."
+            },
+            {
+              "ru": "Сбе́гай, пожа́луйста, за хле́бом.",
+              "vi": "Chạy đi mua bánh mì giúp nhé."
+            },
+            {
+              "ru": "Я спущу́сь на пе́рвый эта́ж и откро́ю дверь.",
+              "vi": "Mình xuống tầng một mở cửa nhé."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «chạy ra cửa hàng một tí» hay «về quê một chuyến»: chữ «một tí», «một chuyến» chính là nghĩa của с- ở đây."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "с trước phụ âm hữu thanh đọc [з]: сде́лать, сбе́гать",
+    "id": "b1-12.pr.s-voicing",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tiền tố с- đứng trước б, г, д, ж, з đọc thành [z] (hoặc [ʐ] trước ж): сде́лать [ˈzʲdʲeɫətʲ], сбе́гать [ˈzbʲeɡətʲ], сдать [zdatʲ]. Trước phụ âm vô thanh và nguyên âm, с giữ [s]: сходи́ть, съе́здить [ˈsjjezʲdʲɪtʲ]."
+      },
+      {
+        "kind": "p",
+        "text": "Ngược lại, раз- trước phụ âm vô thanh đổi cả chữ viết thành рас-: расходи́ться, рассказа́ть. Còn с- thì viết không đổi, chỉ đổi cách đọc."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt không có tổ hợp hai phụ âm đầu như [zb], [zd]. Đừng chèn nguyên âm «xơ-bê-gát»: hãy đọc [z] thật ngắn rồi nối luôn sang [b]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Сбе́гай за хле́бом.",
+        "vi": "Chạy đi mua bánh mì đi."
+      },
+      {
+        "ru": "Я сде́лала всё сама́.",
+        "vi": "Mình tự làm hết."
+      },
+      {
+        "ru": "Мы съе́здили в Каза́нь.",
+        "vi": "Chúng mình đã đi Kazan một chuyến."
+      },
+      {
+        "ru": "Го́сти расхо́дятся.",
+        "vi": "Khách đang ra về."
+      }
+    ],
+    "exercises": ["b1-12.p17", "b1-12.p18", "b1-12.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-12.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "выпускни́к",
+          "right": "cựu học sinh"
+        },
+        {
+          "left": "юбиле́й",
+          "right": "lễ kỷ niệm năm tròn"
+        },
+        {
+          "left": "приглаше́ние",
+          "right": "lời mời"
+        },
+        {
+          "left": "ностальги́я",
+          "right": "nỗi hoài niệm"
+        },
+        {
+          "left": "класс",
+          "right": "lớp ở trường phổ thông"
+        },
+        {
+          "left": "чат",
+          "right": "nhóm chat"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 2,
+      "pairs": [
+        {
+          "left": "собра́ться",
+          "right": "tụ họp"
+        },
+        {
+          "left": "разойти́сь",
+          "right": "ai về nhà nấy"
+        },
+        {
+          "left": "съе́здить",
+          "right": "đi một chuyến rồi về"
+        },
+        {
+          "left": "спусти́ться",
+          "right": "đi xuống"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 1,
+      "text": "В суббо́ту весь наш класс [[0]] в кафе́.",
+      "translation": "Thứ bảy cả lớp tụ họp ở quán cà phê.",
+      "gaps": [
+        {
+          "answers": ["собра́лся"],
+          "options": ["собра́лся", "разошёлся", "съе́здил"],
+          "traps": [
+            {
+              "answer": "разошёлся",
+              "explain": "разойти́сь là giải tán, ngược nghĩa."
+            },
+            {
+              "answer": "съе́здил",
+              "explain": "съе́здить là đi một chuyến rồi về, không phải tụ họp."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 1,
+      "text": "По́сле ве́чера все [[0]] по дома́м.",
+      "translation": "Sau buổi tối, mọi người ai về nhà nấy.",
+      "gaps": [
+        {
+          "answers": ["разошли́сь"],
+          "options": ["разошли́сь", "собрали́сь", "сошли́"],
+          "traps": [
+            {
+              "answer": "собрали́сь",
+              "explain": "собра́ться là tụ lại; по дома́м (về các nhà) → разойти́сь."
+            },
+            {
+              "answer": "сошли́",
+              "explain": "сойти́ là xuống khỏi xe."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 2,
+      "text": "По́сле шко́лы мы [[0]] по ра́зным города́м.",
+      "translation": "Học xong phổ thông, chúng tôi mỗi người đi một thành phố.",
+      "gaps": [
+        {
+          "answers": ["разъе́хались"],
+          "options": ["разъе́хались", "съе́хались", "разошли́сь"],
+          "traps": [
+            {
+              "answer": "съе́хались",
+              "explain": "съе́хаться là đổ về một chỗ, ngược nghĩa."
+            },
+            {
+              "answer": "разошли́сь",
+              "explain": "Đi đến các thành phố khác là đi xe → разъе́хаться."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p06",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 2,
+      "text": "На юбиле́й [[0]] ро́дственники со всей страны́.",
+      "translation": "Họ hàng khắp cả nước đổ về dự lễ kỷ niệm.",
+      "gaps": [
+        {
+          "answers": ["съе́хались"],
+          "options": ["съе́хались", "разъе́хались", "съе́здили"],
+          "traps": [
+            {
+              "answer": "разъе́хались",
+              "explain": "Đổ về một chỗ → съе́хаться."
+            },
+            {
+              "answer": "съе́здили",
+              "explain": "съе́здить là một người đi rồi về, không có nghĩa «đổ về»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p07",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-round-down",
+      "difficulty": 1,
+      "text": "Я [[0]] в магази́н и сра́зу верну́сь.",
+      "translation": "Mình ra cửa hàng một lát rồi về ngay.",
+      "gaps": [
+        {
+          "answers": ["схожу́"],
+          "options": ["схожу́", "хожу́", "сойду́"],
+          "traps": [
+            {
+              "answer": "хожу́",
+              "explain": "хожу́ là thói quen; một chuyến rồi về ở tương lai → схожу́."
+            },
+            {
+              "answer": "сойду́",
+              "explain": "сойти́ là xuống khỏi xe."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p08",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-round-down",
+      "difficulty": 2,
+      "text": "Ле́том я [[0]] домо́й во Вьетна́м.",
+      "translation": "Mùa hè mình đã về Việt Nam một chuyến.",
+      "gaps": [
+        {
+          "answers": ["съе́здила"],
+          "options": ["съе́здила", "уе́хала", "разъе́халась"],
+          "traps": [
+            {
+              "answer": "уе́хала",
+              "explain": "уе́хала là đã đi khỏi, chưa nói đã về; «về một chuyến» → съе́здить."
+            },
+            {
+              "answer": "разъе́халась",
+              "explain": "разъе́хаться cần nhiều người."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p09",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-round-down",
+      "difficulty": 2,
+      "text": "Вы [[0]] на сле́дующей остано́вке?",
+      "translation": "Anh chị có xuống ở bến sau không?",
+      "gaps": [
+        {
+          "answers": ["схо́дите"],
+          "options": ["схо́дите", "расхо́дитесь", "поднима́етесь"],
+          "traps": [
+            {
+              "answer": "расхо́дитесь",
+              "explain": "расходи́ться là giải tán."
+            },
+            {
+              "answer": "поднима́етесь",
+              "explain": "поднима́ться là đi lên."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p10",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-round-down",
+      "difficulty": 1,
+      "text": "Скажи́ Ди́ме, пусть [[0]] на тре́тий эта́ж.",
+      "translation": "Bảo Dima lên tầng ba nhé.",
+      "gaps": [
+        {
+          "answers": ["поднима́ется"],
+          "options": ["поднима́ется", "спуска́ется", "расхо́дится"],
+          "traps": [
+            {
+              "answer": "спуска́ется",
+              "explain": "спуска́ться là đi xuống."
+            },
+            {
+              "answer": "расхо́дится",
+              "explain": "расходи́ться là giải tán, cần nhiều người."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p11",
+      "type": "inflect",
+      "instruction": "Viết động từ ở quá khứ.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 2,
+      "text": "Го́сти [[0]] в семь, а [[1]] то́лько в двена́дцать.",
+      "translation": "Khách tụ họp lúc bảy giờ, mãi đến mười hai giờ mới về.",
+      "gaps": [
+        {
+          "base": "собра́ться",
+          "form": "quá khứ, số nhiều",
+          "answers": ["собрали́сь"],
+          "traps": [
+            {
+              "answer": "собра́лся",
+              "explain": "Chủ ngữ số nhiều (го́сти) → собрали́сь."
+            }
+          ]
+        },
+        {
+          "base": "разойти́сь",
+          "form": "quá khứ, số nhiều",
+          "answers": ["разошли́сь"],
+          "traps": [
+            {
+              "answer": "разошёлся",
+              "explain": "Chủ ngữ số nhiều → разошли́сь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-round-down",
+      "difficulty": 2,
+      "prompt": "Câu nào nghĩa là «Mình chạy xuống dưới đón Dima»?",
+      "options": [
+        {
+          "text": "Я сбе́гаю вниз, встре́чу Ди́му.",
+          "correct": true,
+          "explain": "Chạy đi một lát rồi về → сбе́гать."
+        },
+        {
+          "text": "Я разбегу́сь вниз, встре́чу Ди́му.",
+          "correct": false,
+          "explain": "разбежа́ться cần nhiều người chạy toả ra."
+        },
+        {
+          "text": "Я соберу́сь вниз, встре́чу Ди́му.",
+          "correct": false,
+          "explain": "собра́ться là tụ họp."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-round-down",
+      "difficulty": 2,
+      "source": "Ле́том я е́здила в Каза́нь.",
+      "task": "Thay е́здила bằng động từ СВ cùng nghĩa (một chuyến rồi về).",
+      "answers": ["Ле́том я съе́здила в Каза́нь."],
+      "traps": [
+        {
+          "answer": "Ле́том я пое́хала в Каза́нь.",
+          "explain": "пое́хала là lên đường đi, chưa nói đã về; «một chuyến rồi về» → съе́здила."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 2,
+      "explain": "Đi mỗi người một nước là toả ra: разъе́хались; съе́хались là đổ về một chỗ.",
+      "sentence": "По́сле институ́та мы съе́хались по ра́зным стра́нам.",
+      "errorIndex": 3,
+      "corrections": ["разъе́хались"],
+      "translation": "Học xong đại học, chúng tôi mỗi người đi một nước.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 2,
+      "sentence": "Ка́ждый год выпускники́ собира́ются в шко́ле.",
+      "translation": "Năm nào cựu học sinh cũng tụ họp ở trường.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-12.g.s-round-down",
+      "difficulty": 2,
+      "prompt": "Mình chạy ra cửa hàng một lát rồi về ngay.",
+      "answers": [
+        "Я схожу́ в магази́н и сра́зу верну́сь.",
+        "Я сбе́гаю в магази́н и сра́зу верну́сь.",
+        "Я схожу́ в магази́н и бы́стро верну́сь.",
+        "Я сбе́гаю в магази́н и бы́стро верну́сь."
+      ],
+      "traps": [
+        {
+          "answer": "Я хожу́ в магази́н и сра́зу верну́сь.",
+          "explain": "Một chuyến ở tương lai → СВ: схожу́ / сбе́гаю."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Сбе́гай за хле́бом."
+      },
+      "prompt": "Chữ с đầu từ сбе́гай đọc thế nào?",
+      "options": [
+        {
+          "text": "[z], vì đứng trước б",
+          "correct": true,
+          "explain": "с trước phụ âm hữu thanh đọc [z]: [ˈzbʲeɡəj]."
+        },
+        {
+          "text": "[s], như chữ viết",
+          "correct": false,
+          "explain": "Trước б, с thành [z]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "собрали́сь, разошли́сь, съе́здила, сбе́гать, выпускни́к, юбиле́й, приглаше́ние, ностальги́я.",
+      "words": [
+        "собрали́сь",
+        "разошли́сь",
+        "съе́здила",
+        "сбе́гать",
+        "выпускни́к",
+        "юбиле́й",
+        "приглаше́ние",
+        "ностальги́я"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong từ nào chữ с đầu từ đọc là [s]?",
+      "options": [
+        {
+          "text": "сходи́ть",
+          "correct": true,
+          "explain": "Trước х (vô thanh), с giữ [s]."
+        },
+        {
+          "text": "сде́лать",
+          "correct": false,
+          "explain": "Trước д, с đọc [z]."
+        },
+        {
+          "text": "сбе́гать",
+          "correct": false,
+          "explain": "Trước б, с đọc [z]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Спаси́бо за [[0]]! Я обяза́тельно приду́.",
+      "translation": "Cảm ơn vì đã mời! Mình nhất định sẽ đến.",
+      "gaps": [
+        {
+          "answers": ["приглаше́ние"],
+          "options": ["приглаше́ние", "юбиле́й", "класс"],
+          "traps": [
+            {
+              "answer": "юбиле́й",
+              "explain": "юбиле́й là lễ kỷ niệm."
+            },
+            {
+              "answer": "класс",
+              "explain": "класс là lớp học."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Ты совсе́м не измени́лась!» nghĩa là:",
+      "options": [
+        {
+          "text": "Cậu chẳng thay đổi gì cả!",
+          "correct": true,
+          "explain": "измени́ться: thay đổi, khác đi."
+        },
+        {
+          "text": "Cậu không đến à!",
+          "correct": false,
+          "explain": "Đến là прийти́."
+        },
+        {
+          "text": "Cậu chẳng nhớ gì cả!",
+          "correct": false,
+          "explain": "Nhớ lại là вспо́мнить."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Сего́дня годовщи́на на́шего выпускно́го.",
+        "Я съе́здила домо́й в Каза́нь то́лько на э́ту встре́чу.",
+        "Она́ написа́ла всем, и вот мы собрали́сь.",
+        "По́сле шко́лы мы разъе́хались по ра́зным города́м.",
+        "Сейча́с спущу́сь и приведу́ его́."
+      ],
+      "translation": [
+        "Hôm nay tròn mười năm ngày tốt nghiệp.",
+        "Mình về Kazan một chuyến chỉ để dự buổi này đấy.",
+        "Cậu ấy nhắn cho tất cả, thế là bọn mình tụ họp.",
+        "Học xong phổ thông, bọn mình mỗi người đi một thành phố.",
+        "Mình xuống ngay rồi dẫn cậu ấy lên."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ка́ждый год в пе́рвую суббо́ту февраля́ выпускники́ на́шей шко́лы собира́ются в спортза́ле. Прихо́дят и молоды́е, и о́чень пожилы́е. Снача́ла дире́ктор расска́зывает о шко́ле, пото́м все расхо́дятся по свои́м кла́ссам. Там бы́вшие ученики́ пьют чай с учителя́ми и вспомина́ют шко́льные го́ды.",
+      "translation": "Hằng năm, vào thứ bảy đầu tiên của tháng Hai, cựu học sinh trường chúng tôi tụ họp ở phòng thể thao. Có cả người trẻ lẫn người rất lớn tuổi. Đầu tiên thầy hiệu trưởng kể về trường, sau đó mọi người về lớp cũ của mình. Ở đó các học trò cũ uống trà với thầy cô và nhắc lại những năm đi học.",
+      "statements": [
+        {
+          "text": "Buổi họp mặt diễn ra mỗi năm một lần.",
+          "answer": "true",
+          "explain": "Ка́ждый год…"
+        },
+        {
+          "text": "Chỉ có cựu học sinh trẻ đến dự.",
+          "answer": "false",
+          "explain": "Прихо́дят и молоды́е, и о́чень пожилы́е."
+        },
+        {
+          "text": "Sau buổi họp, mọi người đi ăn ở nhà hàng.",
+          "answer": "ni",
+          "explain": "Bài không nói về nhà hàng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-12.g.s-raz-sya",
+      "difficulty": 2,
+      "prompt": "Học xong phổ thông, chúng tôi mỗi người đi một thành phố.",
+      "answers": [
+        "По́сле шко́лы мы разъе́хались по ра́зным города́м.",
+        "Мы разъе́хались по ра́зным города́м по́сле шко́лы."
+      ],
+      "traps": [
+        {
+          "answer": "По́сле шко́лы мы разошли́сь по ра́зным города́м.",
+          "explain": "Đến thành phố khác là đi xe → разъе́хались."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn gặp lại bạn cũ sau nhiều năm và muốn khen. Bạn nói:",
+      "options": [
+        {
+          "text": "Ты совсе́м не измени́лась!",
+          "correct": true,
+          "explain": "Lời khen quen thuộc khi gặp lại."
+        },
+        {
+          "text": "Ско́лько тебе́ сейча́с лет?",
+          "correct": false,
+          "explain": "Hỏi tuổi ngay khi gặp lại là không tế nhị."
+        },
+        {
+          "text": "Ты разошла́сь!",
+          "correct": false,
+          "explain": "разойти́сь là giải tán, không hợp."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thư mời dự lễ kỷ niệm của trường",
+    "intro": "Ban giám hiệu gửi tin nhắn thoại mời các cựu học sinh.",
+    "audio": [
+      {
+        "ru": "Дороги́е выпускники́! Пятна́дцатого ма́я на́ша шко́ла бу́дет отмеча́ть юбиле́й — сто лет. Мы приглаша́ем всех, кто здесь учи́лся. Собира́емся в шесть часо́в в спортза́ле на второ́м этаже́. По́сле пра́здника выпускники́ мо́гут подня́ться в свои́ кла́ссы и встре́титься с учителя́ми. Е́сли вы прие́дете из друго́го го́рода, напиши́те нам: мы помо́жем с гости́ницей.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Các cựu học sinh thân mến! Ngày mười lăm tháng Năm, trường chúng ta sẽ kỷ niệm một trăm năm thành lập. Chúng tôi mời tất cả những ai từng học ở đây. Mọi người tập trung lúc sáu giờ ở phòng thể thao trên tầng hai. Sau buổi lễ, cựu học sinh có thể lên lớp cũ của mình và gặp thầy cô. Nếu bạn đến từ thành phố khác, hãy viết cho chúng tôi: chúng tôi sẽ giúp tìm khách sạn.",
+    "exercises": [
+      {
+        "id": "b1-12.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Дороги́е выпускники́! Пятна́дцатого ма́я на́ша шко́ла бу́дет отмеча́ть юбиле́й — сто лет. Мы приглаша́ем всех, кто здесь учи́лся. Собира́емся в шесть часо́в в спортза́ле на второ́м этаже́. По́сле пра́здника выпускники́ мо́гут подня́ться в свои́ кла́ссы и встре́титься с учителя́ми. Е́сли вы прие́дете из друго́го го́рода, напиши́те нам: мы помо́жем с гости́ницей.",
+          "voice": "xenia"
+        },
+        "prompt": "Trường kỷ niệm bao nhiêu năm?",
+        "options": [
+          {
+            "text": "Một trăm năm",
+            "correct": true,
+            "explain": "юбиле́й — сто лет."
+          },
+          {
+            "text": "Mười lăm năm",
+            "correct": false,
+            "explain": "15 là ngày, không phải số năm."
+          },
+          {
+            "text": "Năm mươi năm",
+            "correct": false,
+            "explain": "Bài nói сто лет."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Дороги́е выпускники́! Пятна́дцатого ма́я на́ша шко́ла бу́дет отмеча́ть юбиле́й — сто лет. Мы приглаша́ем всех, кто здесь учи́лся. Собира́емся в шесть часо́в в спортза́ле на второ́м этаже́. По́сле пра́здника выпускники́ мо́гут подня́ться в свои́ кла́ссы и встре́титься с учителя́ми. Е́сли вы прие́дете из друго́го го́рода, напиши́те нам: мы помо́жем с гости́ницей.",
+          "voice": "xenia"
+        },
+        "prompt": "Mọi người tập trung ở đâu?",
+        "options": [
+          {
+            "text": "Ở phòng thể thao trên tầng hai",
+            "correct": true,
+            "explain": "в спортза́ле на второ́м этаже́."
+          },
+          {
+            "text": "Ở lớp cũ của mình",
+            "correct": false,
+            "explain": "Lên lớp cũ là sau buổi lễ."
+          },
+          {
+            "text": "Ở khách sạn",
+            "correct": false,
+            "explain": "Khách sạn chỉ dành cho người ở xa."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Дороги́е выпускники́! Пятна́дцатого ма́я на́ша шко́ла бу́дет отмеча́ть юбиле́й — сто лет. Мы приглаша́ем всех, кто здесь учи́лся. Собира́емся в шесть часо́в в спортза́ле на второ́м этаже́. По́сле пра́здника выпускники́ мо́гут подня́ться в свои́ кла́ссы и встре́титься с учителя́ми. Е́сли вы прие́дете из друго́го го́рода, напиши́те нам: мы помо́жем с гости́ницей.",
+          "voice": "xenia"
+        },
+        "prompt": "Người ở thành phố khác cần làm gì?",
+        "options": [
+          {
+            "text": "Viết thư cho trường để được giúp tìm khách sạn",
+            "correct": true,
+            "explain": "напиши́те нам: мы помо́жем с гости́ницей."
+          },
+          {
+            "text": "Tự đặt khách sạn",
+            "correct": false,
+            "explain": "Trường sẽ giúp."
+          },
+          {
+            "text": "Đến sớm hơn một ngày",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Мы собрали́сь в кафе́.",
+          "voice": "xenia"
+        },
+        "answers": ["Мы собрали́сь в кафе́."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: gặp lại bạn cũ",
+    "intro": "Nghe mẫu rồi đọc theo. Đọc с trước б, д thành [z]: сбе́гаю, сде́лала.",
+    "lines": [
+      {
+        "ru": "Ты совсе́м не измени́лась!",
+        "vi": "Cậu chẳng thay đổi gì cả!"
+      },
+      {
+        "ru": "Ско́лько лет мы не ви́делись?",
+        "vi": "Bao nhiêu năm rồi mình không gặp nhau?"
+      },
+      {
+        "ru": "По́сле шко́лы мы разъе́хались по ра́зным города́м.",
+        "vi": "Học xong phổ thông, bọn mình mỗi người đi một thành phố."
+      },
+      {
+        "ru": "Я сбе́гаю вниз и приведу́ его́.",
+        "vi": "Mình chạy xuống dưới dẫn cậu ấy lên."
+      },
+      {
+        "ru": "Дава́й не расходи́ться до утра́!",
+        "vi": "Đừng về cho đến sáng nhé!"
+      }
+    ],
+    "tasks": [
+      "Kể về bạn bè cùng lớp phổ thông: sau khi tốt nghiệp các bạn đã đi đâu (разъе́хались, уе́хали, оста́лись).",
+      "Đóng vai: bạn gọi điện mời một bạn cũ đến buổi họp mặt lớp; nói ai tổ chức, tụ họp ở đâu, mấy giờ.",
+      "Kể về một chuyến đi ngắn gần đây (съе́здила, сходи́ла) và bạn đã làm gì ở đó."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: lời mời họp lớp",
+    "exercises": [
+      {
+        "id": "b1-12.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Bạn là lớp trưởng. Viết tin nhắn 70–100 từ vào nhóm chat của lớp, mời mọi người đến buổi họp mặt kỷ niệm năm năm tốt nghiệp: khi nào, ở đâu, ai sẽ đến, sẽ làm gì, khi nào ra về. Dùng ít nhất bốn động từ có tiền tố с- hoặc раз-.",
+        "sample": "Приве́т, дороги́е однокла́ссники! Ско́ро пять лет, как мы зако́нчили шко́лу. Предлага́ю собра́ться в суббо́ту, двадца́того апре́ля, в шесть часо́в в кафе́ на на́бережной. По́сле шко́лы мы разъе́хались по ра́зным города́м, но мно́гие обеща́ли прие́хать. Ве́ра Ива́новна то́же придёт! Я принесу́ ста́рые фотогра́фии и разда́м их всем. Е́сли не зна́ете, где кафе́, напиши́те мне: я спущу́сь и встре́чу вас. Расходи́ться бу́дем по́здно, поэ́тому сра́зу ду́майте, как пое́дете домо́й. Жду отве́тов в ча́те!",
+        "sampleTranslation": "Chào các bạn cùng lớp thân mến! Sắp tròn năm năm kể từ khi chúng ta tốt nghiệp. Mình đề nghị tụ họp vào thứ bảy, ngày hai mươi tháng Tư, lúc sáu giờ ở quán cà phê trên bờ sông. Học xong, chúng ta mỗi người một thành phố, nhưng nhiều bạn đã hứa sẽ về. Cô Vera Ivanovna cũng sẽ đến! Mình sẽ mang ảnh cũ và phát cho mọi người. Ai không biết quán ở đâu thì nhắn mình: mình sẽ xuống đón. Chúng ta sẽ về muộn, nên nghĩ trước cách về nhà nhé. Mình chờ trả lời trong nhóm!",
+        "criteria": [
+          "Có ít nhất bốn động từ với с- hoặc раз- dùng đúng nghĩa (собра́ться, разъе́хаться, разда́ть, спусти́ться…).",
+          "Có đủ thông tin: ngày, giờ, địa điểm, ai đến.",
+          "Dùng giọng thân mật đúng với nhóm bạn (ты / вы số nhiều).",
+          "Có lời kêu gọi trả lời ở cuối.",
+          "Từ 70 từ trở lên."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-12.g.s-round-down",
+        "difficulty": 2,
+        "prompt": "Mình xuống tầng một mở cửa nhé.",
+        "answers": [
+          "Я спущу́сь на пе́рвый эта́ж и откро́ю дверь.",
+          "Я спущу́сь на пе́рвый эта́ж, откро́ю дверь.",
+          "Я сейча́с спущу́сь на пе́рвый эта́ж и откро́ю дверь."
+        ],
+        "traps": [
+          {
+            "answer": "Я подниму́сь на пе́рвый эта́ж и откро́ю дверь.",
+            "explain": "Đi xuống → спусти́ться; подня́ться là đi lên."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: họp mặt cựu học sinh",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, nhiều trường phổ thông có ngày họp mặt cựu học sinh (Ве́чер встре́чи выпускнико́в), thường vào thứ bảy đầu tiên của tháng Hai. Cựu học sinh mọi khoá về trường, gặp thầy cô cũ, xem ảnh, uống trà trong lớp học ngày xưa."
+      },
+      {
+        "kind": "p",
+        "text": "Ở Nga, học sinh thường học cả mười một năm phổ thông trong cùng một trường, nên bạn cùng lớp (однокла́ссники) gắn bó rất lâu. Buổi dạ hội cuối cấp (выпускно́й) thường vào cuối tháng Sáu."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, cấp một, cấp hai, cấp ba thường học ba trường khác nhau, nên mỗi người có ba nhóm bạn cùng lớp. Ngày Nhà giáo 20/11 là dịp học trò cũ về thăm thầy cô; ở Nga, dịp tương tự là Ngày Nhà giáo 5/10 và buổi họp mặt tháng Hai."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["с- + động từ + -ся", "từ nhiều nơi tụ về một chỗ", "собрали́сь, съе́хались"],
+        ["раз- (рас-) + động từ + -ся", "từ một chỗ toả ra", "разошли́сь, разъе́хались, расхо́дятся"],
+        ["съе́здить, сходи́ть, сбе́гать", "đi một chuyến rồi về", "Я схожу́ в магази́н."],
+        ["сойти́, спусти́ться ↔ подня́ться", "đi xuống ↔ đi lên", "Спущу́сь на пе́рвый эта́ж."],
+        ["разда́ть", "phát cho mỗi người", "раздала́ фотогра́фии"],
+        ["с trước б, г, д, ж, з", "đọc [z]", "сбе́гать, сде́лать"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-12.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-12.g.s-raz-sya",
+        "difficulty": 1,
+        "text": "Друзья́ [[0]] у меня́ до́ма в семь часо́в.",
+        "translation": "Bạn bè tụ họp ở nhà mình lúc bảy giờ.",
+        "gaps": [
+          {
+            "answers": ["собрали́сь"],
+            "options": ["собрали́сь", "разошли́сь", "съе́здили"],
+            "traps": [
+              {
+                "answer": "разошли́сь",
+                "explain": "разойти́сь là giải tán."
+              },
+              {
+                "answer": "съе́здили",
+                "explain": "съе́здить là đi một chuyến rồi về."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-12.g.s-raz-sya",
+        "difficulty": 1,
+        "text": "В оди́ннадцать го́сти [[0]].",
+        "translation": "Mười một giờ khách ra về.",
+        "gaps": [
+          {
+            "answers": ["разошли́сь"],
+            "options": ["разошли́сь", "собрали́сь", "подняли́сь"],
+            "traps": [
+              {
+                "answer": "собрали́сь",
+                "explain": "собра́ться là tụ lại."
+              },
+              {
+                "answer": "подняли́сь",
+                "explain": "подня́ться là đi lên."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t03",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-12.g.s-round-down",
+        "difficulty": 2,
+        "text": "В выходны́е мы [[0]] на да́чу.",
+        "translation": "Cuối tuần chúng tôi đã đi nhà nghỉ quê một chuyến.",
+        "gaps": [
+          {
+            "answers": ["съе́здили"],
+            "options": ["съе́здили", "съе́хались", "разъе́хались"],
+            "traps": [
+              {
+                "answer": "съе́хались",
+                "explain": "съе́хаться là đổ về từ nhiều nơi."
+              },
+              {
+                "answer": "разъе́хались",
+                "explain": "разъе́хаться là toả đi."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t04",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-12.g.s-round-down",
+        "difficulty": 2,
+        "text": "Мне ну́жно [[0]] с авто́буса на сле́дующей остано́вке.",
+        "translation": "Tôi cần xuống xe buýt ở bến sau.",
+        "gaps": [
+          {
+            "answers": ["сойти́"],
+            "options": ["сойти́", "сходи́ть", "разойти́сь"],
+            "traps": [
+              {
+                "answer": "сходи́ть",
+                "explain": "Một lần ở tương lai → сойти́ (СВ)."
+              },
+              {
+                "answer": "разойти́сь",
+                "explain": "разойти́сь là giải tán."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t05",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-12.g.s-round-down",
+        "difficulty": 2,
+        "text": "[[0]] на тре́тий эта́ж, мы там.",
+        "translation": "Anh chị lên tầng ba nhé, chúng tôi ở đó.",
+        "gaps": [
+          {
+            "answers": ["Подними́тесь"],
+            "options": ["Подними́тесь", "Спусти́тесь", "Сойди́те"],
+            "traps": [
+              {
+                "answer": "Спусти́тесь",
+                "explain": "спусти́ться là đi xuống."
+              },
+              {
+                "answer": "Сойди́те",
+                "explain": "сойти́ là xuống khỏi."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Выпускни́к» là:",
+        "options": [
+          {
+            "text": "người đã tốt nghiệp",
+            "correct": true,
+            "explain": "выпускни́к: cựu học sinh, người đã tốt nghiệp."
+          },
+          {
+            "text": "học sinh mới vào trường",
+            "correct": false,
+            "explain": "Học sinh mới là но́вый учени́к."
+          },
+          {
+            "text": "giáo viên",
+            "correct": false,
+            "explain": "Giáo viên là учи́тель."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Юбиле́й шко́лы» là:",
+        "options": [
+          {
+            "text": "lễ kỷ niệm năm tròn của trường",
+            "correct": true,
+            "explain": "юбиле́й: kỷ niệm năm tròn."
+          },
+          {
+            "text": "buổi dạ hội cuối cấp",
+            "correct": false,
+            "explain": "Đó là выпускно́й."
+          },
+          {
+            "text": "kỳ thi của trường",
+            "correct": false,
+            "explain": "Kỳ thi là экза́мен."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-12.g.s-raz-sya",
+        "difficulty": 2,
+        "source": "Го́сти собира́ются.",
+        "task": "Nói ngược lại (khách ra về), giữ thì hiện tại.",
+        "answers": ["Го́сти расхо́дятся."],
+        "traps": [
+          {
+            "answer": "Го́сти разхо́дятся.",
+            "explain": "раз- trước х viết рас-: расхо́дятся."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-12.g.s-raz-sya",
+        "difficulty": 2,
+        "prompt": "Cả lớp tụ họp ở quán cà phê.",
+        "answers": [
+          "Весь класс собра́лся в кафе́.",
+          "Весь наш класс собра́лся в кафе́.",
+          "Весь класс собира́ется в кафе́."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-12.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-12.g.s-raz-sya",
+        "difficulty": 2,
+        "explain": "Đổ về từ nhiều nơi bằng xe: съе́хались.",
+        "sentence": "На сва́дьбу разъе́хались го́сти из ра́зных городо́в.",
+        "errorIndex": 2,
+        "corrections": ["съе́хались"],
+        "translation": "Khách từ nhiều thành phố đổ về dự đám cưới.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "motion": [
+    {
+      "id": "b1-12.m01",
+      "route": "gather",
+      "mode": "foot",
+      "text": "В суббо́ту весь наш класс [[0]] в кафе́.",
+      "translation": "Thứ bảy cả lớp tụ họp ở quán cà phê.",
+      "verb": "sobratsya",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "собра́лся",
+          "correct": true,
+          "explain": "Từ nhiều nơi về một chỗ → собра́ться."
+        },
+        {
+          "text": "разошёлся",
+          "correct": false,
+          "explain": "разойти́сь là toả ra, giải tán."
+        },
+        {
+          "text": "пришёл",
+          "correct": false,
+          "explain": "Có thể nói, nhưng hình cho thấy nhiều người tụ về: собра́лся."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.m02",
+      "route": "scatter",
+      "mode": "foot",
+      "text": "По́сле ве́чера все [[0]] по дома́м.",
+      "translation": "Sau buổi tối, mọi người ai về nhà nấy.",
+      "verb": "razojtis",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "разошли́сь",
+          "correct": true,
+          "explain": "Từ một chỗ toả ra → разойти́сь."
+        },
+        {
+          "text": "собрали́сь",
+          "correct": false,
+          "explain": "собра́ться là tụ lại."
+        },
+        {
+          "text": "сошли́",
+          "correct": false,
+          "explain": "сойти́ là xuống khỏi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.m03",
+      "route": "gather",
+      "mode": "vehicle",
+      "text": "На юбиле́й [[0]] ро́дственники со всей страны́.",
+      "translation": "Họ hàng khắp cả nước đổ về dự lễ kỷ niệm.",
+      "verb": "sezzhatsya",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "съе́хались",
+          "correct": true,
+          "explain": "Đi xe từ nhiều nơi về → съе́хаться."
+        },
+        {
+          "text": "разъе́хались",
+          "correct": false,
+          "explain": "разъе́хаться là toả đi."
+        },
+        {
+          "text": "собрали́сь",
+          "correct": false,
+          "explain": "Đúng nghĩa nhưng trò này luyện đi xe: съе́хались."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.m04",
+      "route": "scatter",
+      "mode": "vehicle",
+      "text": "По́сле шко́лы мы [[0]] по ра́зным города́м.",
+      "translation": "Học xong phổ thông, chúng tôi mỗi người đi một thành phố.",
+      "verb": "razekhatsya",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "разъе́хались",
+          "correct": true,
+          "explain": "Đi xe toả ra → разъе́хаться."
+        },
+        {
+          "text": "съе́хались",
+          "correct": false,
+          "explain": "съе́хаться là đổ về."
+        },
+        {
+          "text": "разошли́сь",
+          "correct": false,
+          "explain": "Đi đến thành phố khác là đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.m05",
+      "route": "scatter",
+      "mode": "run",
+      "text": "Пошёл дождь, и де́ти [[0]] по дома́м.",
+      "translation": "Trời đổ mưa, bọn trẻ chạy tán về nhà.",
+      "verb": "razbezhatsya",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "разбежа́лись",
+          "correct": true,
+          "explain": "Chạy toả ra → разбежа́ться."
+        },
+        {
+          "text": "сбежа́лись",
+          "correct": false,
+          "explain": "сбежа́ться là chạy dồn về một chỗ."
+        },
+        {
+          "text": "разошли́сь",
+          "correct": false,
+          "explain": "Hình là chạy, không phải đi bộ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.m06",
+      "route": "round",
+      "mode": "vehicle",
+      "text": "Ле́том я [[0]] домо́й во Вьетна́м.",
+      "translation": "Mùa hè mình đã về Việt Nam một chuyến.",
+      "verb": "sezdit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "съе́здила",
+          "correct": true,
+          "explain": "Đi một chuyến rồi về, đã xong → съе́здила."
+        },
+        {
+          "text": "пое́хала",
+          "correct": false,
+          "explain": "пое́хала chỉ nói đã lên đường, chưa nói đã về."
+        },
+        {
+          "text": "уе́хала",
+          "correct": false,
+          "explain": "уе́хала là đã đi khỏi, chưa về."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.m07",
+      "route": "round",
+      "mode": "foot",
+      "text": "Я [[0]] в магази́н и сра́зу верну́сь.",
+      "translation": "Mình ra cửa hàng một lát rồi về ngay.",
+      "verb": "skhodit",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "схожу́",
+          "correct": true,
+          "explain": "Một chuyến rồi về, tương lai → схожу́."
+        },
+        {
+          "text": "пойду́",
+          "correct": false,
+          "explain": "Có thể nói, nhưng «rồi về ngay» hợp nhất với схожу́."
+        },
+        {
+          "text": "сойду́",
+          "correct": false,
+          "explain": "сойти́ là xuống khỏi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-12.m08",
+      "route": "round",
+      "mode": "run",
+      "text": "[[0]], пожа́луйста, за хле́бом.",
+      "translation": "Chạy đi mua bánh mì giúp nhé.",
+      "verb": "sbegat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "Сбе́гай",
+          "correct": true,
+          "explain": "Chạy đi một lát rồi về → сбе́гать."
+        },
+        {
+          "text": "Разбеги́сь",
+          "correct": false,
+          "explain": "разбежа́ться là chạy toả ra (nhiều người)."
+        },
+        {
+          "text": "Сходи́",
+          "correct": false,
+          "explain": "Đúng nghĩa đi bộ; hình là chạy: сбе́гай."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

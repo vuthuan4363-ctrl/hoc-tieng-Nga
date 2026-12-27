@@ -4,6 +4,26 @@
 
 ## PR đang làm
 
+Chủ dự án yêu cầu (2026-12-27) soạn liên tục hết B1, mỗi khối một nhánh tách từ nhánh trước; gửi link compare của nhánh
+mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 71).
+
+### PR 3b-3b «B1 · Chuyển động có tiền tố, phần 2» (nhánh `b1-chuyen-dong-2`, tách từ `b1-chuyen-dong-1`)
+
+- [x] 2 Unit B1 đủ 11 phần (DECISIONS mục 71): B1-12 «Встре́ча выпускнико́в» (с-…-ся, раз-…-ся; съе́здить / сходи́ть /
+      сбе́гать; сойти́, спусти́ться / подня́ться; с + phụ âm hữu thanh đọc [z]), B1-13 «Вре́мя лети́т» (nghĩa bóng của động
+      từ chuyển động, cụm cố định; ngữ điệu kể chuyện). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu; B1-12 có 8
+      vòng cho trò «Động từ chuyển động»; chỉ giọng nữ; `reviewed: false`.
+- [x] Trò «Động từ chuyển động»: 2 kiểu đường đi mới `gather` (tụ về một chỗ) và `scatter` (toả ra nhiều hướng); đủ sáu
+      cảnh про-, об-, под-, от-, с-, раз- theo PLAN-B1 mục 7.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 2 trọng âm sai của bài mới (Ха́ное, сво́их), đã sửa
+      trước khi sinh audio; verify:cross 5 bước 0 cảnh báo chưa xử lý (ghi lý do cho 7 câu dịch ngược do mô hình dịch hụt
+      lời thoại và cụm «расходи́ться до утра́» là trạng ngữ thời gian); Whisper toàn bộ 8173/8374 file đạt.
+- [x] Khối duyệt mẫu `b1-chuyen-dong` gồm B1-09…13. Ảnh `docs/screenshots/b1-chuyen-dong-2/`.
+- [ ] Văn hoá B1-12, 13: 5 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- [ ] Whisper không đạt 6 file một từ: ра́зных (nghe thành «в ра́зных»), отста́ть, отстаю́т, отстава́ть, спеши́ть, чат; cần
+      người nghe ở `#/admin/audio`.
+- Tiếp theo: khối 3b-4, B1-14…B1-17 (nhánh `b1-menh-lenh`).
+
 ### PR 3b-3a «B1 · Chuyển động có tiền tố, phần 1» (nhánh `b1-chuyen-dong-1`, tách từ `b1-con-nguoi`)
 
 - [x] Tách 3b-3 làm hai PR (DECISIONS mục 70). Phần này: 3 Unit B1 đủ 11 phần — B1-09 «Как пройти́?» (про-, пере-, об-;
@@ -21,7 +41,7 @@
 - [ ] Whisper không đạt 7 file một từ: поверни́те, щено́к, подсказа́ть, парко́вка (từ đơn, cần người nghe ở
       `#/admin/audio`); увезти́, отвезти́, привезти́ bị nghe thành увести́, отвести́, привести́ — hai dạng này đọc giống nhau
       (з trước т thành [s]), nên đây không phải lỗi audio.
-- Tiếp theo (sau khi 3b-1, 3b-2 và PR này gộp): 3b-3b, B1-12, B1-13 và cảnh с- / раз-.
+- Tiếp theo: 3b-3b (đã làm, xem trên).
 
 ### PR 3b-2 «B1 · Con người» (nhánh `b1-con-nguoi`, tách từ `b1-hoc-tap`)
 
