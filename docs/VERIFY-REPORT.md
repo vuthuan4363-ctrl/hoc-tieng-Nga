@@ -10,87 +10,97 @@ Xét mọi dạng viết từ hai âm tiết trở lên, không có ё (từ m�
 
 | Kết quả                                                                       |  Số dạng |  Tỉ lệ |
 | ----------------------------------------------------------------------------- | -------: | -----: |
-| Khớp cả hai nguồn                                                             |     7587 | 96.2 % |
-| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       18 |  0.2 % |
-| Khớp nguồn duy nhất có từ này                                                 |      233 |  3.0 % |
-| Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        2 |  0.0 % |
-| Lệch, chờ sửa theo nguồn                                                      |        8 |  0.1 % |
+| Khớp cả hai nguồn                                                             |     8281 | 96.3 % |
+| Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |       19 |  0.2 % |
+| Khớp nguồn duy nhất có từ này                                                 |      257 |  3.0 % |
+| Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |        3 |  0.0 % |
+| Lệch, chờ sửa theo nguồn                                                      |        0 |  0.0 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa)                             |        0 |  0.0 % |
-| Không có trong nguồn nào                                                      |       26 |  0.3 % |
+| Không có trong nguồn nào                                                      |       27 |  0.3 % |
 | Trích trong «…», lệch nguồn: xem tay (thường là cách đọc sai nêu để cảnh báo) |        1 |  0.0 % |
 | Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        9 |  0.1 % |
-| Không dấu có chủ đích (sau не́, hư từ)                                         |        4 |  0.1 % |
-| **Tổng**                                                                      | **7888** |        |
+| Không dấu có chủ đích (sau не́, hư từ)                                         |        4 |  0.0 % |
+| **Tổng**                                                                      | **8601** |        |
 
-**Tỉ lệ khớp nguồn** trên 7874 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.6 %**; riêng khớp cả hai nguồn: **96.6 %**.
+**Tỉ lệ khớp nguồn** trên 8587 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.7 %**; riêng khớp cả hai nguồn: **96.7 %**.
 
-### Lệch, chờ sửa theo nguồn (chạy với --apply) (8)
+### Lệch, chờ sửa theo nguồn (chạy với --apply) (0)
 
-| Trước      | Sau        | OpenRussian | Wiktionary | Ở đâu (ví dụ)                                                                     |
-| ---------- | ---------- | ----------- | ---------- | --------------------------------------------------------------------------------- |
-| Ха́ное      | хано́е      | —           | хано́е      | content/b1/04-moya-spetsialnost/unit.json#grammar[0].blocks[0].rows[2][2]         |
-| за́нята     | занята́     | занята́      | занята́     | content/b1/03-pravila-obshchezhitiya/unit.json#summary.test[3].gaps[0].options[2] |
-| изме́нившие | измени́вшие | —           | измени́вшие | content/placement/b2.json#questions[28].text                                      |
-| ро́дной     | родно́й     | родно́й      | родно́й     | content/b1/04-moya-spetsialnost/unit.json#practice[23].text                       |
-| сере́дина   | середи́на   | середи́на    | середи́на   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].ru                        |
-| сере́дине   | середи́не   | середи́не    | середи́не   | content/b1/02-raspisanie-i-ekzameny/unit.json#goals[1]                            |
-| сере́дину   | середи́ну   | середи́ну    | середи́ну   | content/b1/02-raspisanie-i-ekzameny/unit.json#practice[6].gaps[0].options[2]      |
-| сере́дины   | середи́ны   | середи́ны    | середи́ны   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].forms.genSg               |
+Không có.
 
-### Đã sửa theo nguồn (41)
+### Đã sửa theo nguồn (59)
 
 Mọi nguồn có từ này đều thống nhất một trọng âm khác nội dung. Đã thay trong mọi file nội dung và sinh lại audio.
 
-| Trước       | Sau         | OpenRussian | Wiktionary  | Ở đâu (ví dụ)                                                             |
-| ----------- | ----------- | ----------- | ----------- | ------------------------------------------------------------------------- |
-| Живопи́сью   | жи́вописью   | жи́вописью   | жи́вописью   | content/a2/03-s-kem-ty-druzhish/unit.json#dialogue.lines[7].ru            |
-| Ка́фе        | кафе́        | кафе́        | кафе́        | content/exam/a1.json#sections[1].exercises[8].text                        |
-| да́рить      | дари́ть      | дари́ть      | дари́ть      | content/a2/08-semejnyj-prazdnik/unit.json#practice[22].options[0].explain |
-| два́дцатое   | двадца́тое   | двадца́тое   | двадца́тое   | content/a1/19-kogda-u-tebya-den-rozhdeniya/unit.json#speaking.lines[1].ru |
-| живопи́си    | жи́вописи    | жи́вописи    | жи́вописи    | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[9].forms.genSg            |
-| живопи́сь    | жи́вопись    | жи́вопись    | жи́вопись    | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[9].ru                     |
-| живопи́сью   | жи́вописью   | жи́вописью   | жи́вописью   | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[3].note                   |
-| научи́шься   | нау́чишься   | нау́чишься   | нау́чишься   | content/a2/12-ya-nauchus/unit.json#dialogue.lines[10].ru                  |
-| нахо́диться  | находи́ться  | находи́ться  | находи́ться  | content/a2/04-gde-eto-nakhoditsya/unit.json#vocab[0].ru                   |
-| сыно́вья     | сыновья́     | сыновья́     | сыновья́     | content/a2/08-semejnyj-prazdnik/unit.json#grammar[0].blocks[2].text       |
-| часе́        | ча́се        | ча́се        | ча́се        | content/a1/08-kotoryj-chas/unit.json#practice[3].options[3].text          |
-| яйца́ми      | я́йцами      | я́йцами      | я́йцами      | content/a2/06-na-rynke/unit.json#practice[2].options[3].explain           |
-| Запи́сь      | за́пись      | за́пись      | за́пись      | content/a2/21-zapis-k-vrachu/unit.json#titleRu                            |
-| Сна́чала     | снача́ла     | снача́ла     | снача́ла     | content/exam/a2.json#sections[2].exercises[8].audio.ru                    |
-| Ужа́с        | у́жас        | у́жас        | у́жас        | content/a2/15-pereezd/unit.json#dialogue.lines[10].ru                     |
-| Ха́ное       | хано́е       | —           | хано́е       | content/a2/18-chto-luchshe/unit.json#vocab[6].note                        |
-| Ха́ноем      | хано́ем      | —           | хано́ем      | content/a2/18-chto-luchshe/unit.json#vocab[15].note                       |
-| Ха́ной       | хано́й       | —           | хано́й       | content/a2/18-chto-luchshe/unit.json#practice[5].gaps[0].options[2]       |
-| Ха́ноя       | хано́я       | —           | хано́я       | content/a2/18-chto-luchshe/unit.json#practice[5].gaps[0].options[1]       |
-| восемьдеся́т | во́семьдесят | во́семьдесят | во́семьдесят | content/a2/22-eyo-biografiya/unit.json#writing.exercises[0].sample        |
-| жда́ла       | ждала́       | ждала́       | ждала́       | content/a2/21-zapis-k-vrachu/unit.json#vocab[10].examples[0].ru           |
-| запи́сей     | за́писей     | за́писей     | за́писей     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[1]               |
-| запи́си      | за́писи      | за́писи      | за́писи      | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].forms.genSg               |
-| запи́сь      | за́пись      | за́пись      | за́пись      | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].ru                        |
-| запи́сью     | за́писью     | за́писью     | за́писью     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.sg[4]               |
-| запи́сям     | за́писям     | за́писям     | за́писям     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[2]               |
-| запи́сями    | за́писями    | за́писями    | за́писями    | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[4]               |
-| запи́сях     | за́писях     | за́писях     | за́писях     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[5]               |
-| зо́нта       | зонта́       | зонта́       | зонта́       | content/a2/13-kuda-ty-idyosh/unit.json#practice[24].text                  |
-| пое́зжай     | поезжа́й     | поезжа́й     | поезжа́й     | content/a2/24-rossiya-i-vetnam/unit.json#dialogue.lines[9].ru             |
-| семьдеся́т   | се́мьдесят   | се́мьдесят   | се́мьдесят   | content/a2/22-eyo-biografiya/unit.json#practice[16].options[1].explain    |
-| сре́да       | среда́       | среда́       | среда́       | content/a2/21-zapis-k-vrachu/unit.json#practice[11].gaps[0].options[1]    |
-| сре́де       | среде́       | среде́       | среде́       | content/a2/21-zapis-k-vrachu/unit.json#practice[11].gaps[0].options[2]    |
-| ужа́с        | у́жас        | у́жас        | у́жас        | content/lexicon/a2.json#entries[66].ru                                    |
-| ужа́са       | у́жаса       | у́жаса       | у́жаса       | content/lexicon/a2.json#entries[66].forms.genSg                           |
-| хороше́е     | хоро́шее     | хоро́шее     | хоро́шее     | content/a2/18-chto-luchshe/unit.json#practice[3].gaps[0].options[2]       |
-| Да́рить      | дари́ть      | дари́ть      | дари́ть      | content/library/a2/lib-novyj-god-v-obshchezhitii.json#paragraphs[3].note  |
-| зо́нта       | зонта́       | зонта́       | зонта́       | content/library/a2/lib-prognoz-pogody.json#questions[1].options[1].text   |
-| люби́т       | лю́бит       | лю́бит       | лю́бит       | content/library/a2/lib-na-katke.json#questions[0].options[1].text         |
-| проглоти́т   | прогло́тит   | прогло́тит   | прогло́тит   | content/library/a2/lib-kostochka.json#paragraphs[3].ru                    |
-| тотча́с      | то́тчас      | то́тчас      | то́тчас      | content/lexicon/a2.json#entries[156].ru                                   |
+| Trước       | Sau         | OpenRussian | Wiktionary  | Ở đâu (ví dụ)                                                                       |
+| ----------- | ----------- | ----------- | ----------- | ----------------------------------------------------------------------------------- |
+| Живопи́сью   | жи́вописью   | жи́вописью   | жи́вописью   | content/a2/03-s-kem-ty-druzhish/unit.json#dialogue.lines[7].ru                      |
+| Ка́фе        | кафе́        | кафе́        | кафе́        | content/exam/a1.json#sections[1].exercises[8].text                                  |
+| да́рить      | дари́ть      | дари́ть      | дари́ть      | content/a2/08-semejnyj-prazdnik/unit.json#practice[22].options[0].explain           |
+| два́дцатое   | двадца́тое   | двадца́тое   | двадца́тое   | content/a1/19-kogda-u-tebya-den-rozhdeniya/unit.json#speaking.lines[1].ru           |
+| живопи́си    | жи́вописи    | жи́вописи    | жи́вописи    | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[9].forms.genSg                      |
+| живопи́сь    | жи́вопись    | жи́вопись    | жи́вопись    | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[9].ru                               |
+| живопи́сью   | жи́вописью   | жи́вописью   | жи́вописью   | content/a2/03-s-kem-ty-druzhish/unit.json#vocab[3].note                             |
+| научи́шься   | нау́чишься   | нау́чишься   | нау́чишься   | content/a2/12-ya-nauchus/unit.json#dialogue.lines[10].ru                            |
+| нахо́диться  | находи́ться  | находи́ться  | находи́ться  | content/a2/04-gde-eto-nakhoditsya/unit.json#vocab[0].ru                             |
+| сыно́вья     | сыновья́     | сыновья́     | сыновья́     | content/a2/08-semejnyj-prazdnik/unit.json#grammar[0].blocks[2].text                 |
+| часе́        | ча́се        | ча́се        | ча́се        | content/a1/08-kotoryj-chas/unit.json#practice[3].options[3].text                    |
+| яйца́ми      | я́йцами      | я́йцами      | я́йцами      | content/a2/06-na-rynke/unit.json#practice[2].options[3].explain                     |
+| Запи́сь      | за́пись      | за́пись      | за́пись      | content/a2/21-zapis-k-vrachu/unit.json#titleRu                                      |
+| Сна́чала     | снача́ла     | снача́ла     | снача́ла     | content/exam/a2.json#sections[2].exercises[8].audio.ru                              |
+| Ужа́с        | у́жас        | у́жас        | у́жас        | content/a2/15-pereezd/unit.json#dialogue.lines[10].ru                               |
+| Ха́ное       | хано́е       | —           | хано́е       | content/a2/18-chto-luchshe/unit.json#vocab[6].note                                  |
+| Ха́ноем      | хано́ем      | —           | хано́ем      | content/a2/18-chto-luchshe/unit.json#vocab[15].note                                 |
+| Ха́ной       | хано́й       | —           | хано́й       | content/a2/18-chto-luchshe/unit.json#practice[5].gaps[0].options[2]                 |
+| Ха́ноя       | хано́я       | —           | хано́я       | content/a2/18-chto-luchshe/unit.json#practice[5].gaps[0].options[1]                 |
+| восемьдеся́т | во́семьдесят | во́семьдесят | во́семьдесят | content/a2/22-eyo-biografiya/unit.json#writing.exercises[0].sample                  |
+| жда́ла       | ждала́       | ждала́       | ждала́       | content/a2/21-zapis-k-vrachu/unit.json#vocab[10].examples[0].ru                     |
+| запи́сей     | за́писей     | за́писей     | за́писей     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[1]                         |
+| запи́си      | за́писи      | за́писи      | за́писи      | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].forms.genSg                         |
+| запи́сь      | за́пись      | за́пись      | за́пись      | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].ru                                  |
+| запи́сью     | за́писью     | за́писью     | за́писью     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.sg[4]                         |
+| запи́сям     | за́писям     | за́писям     | за́писям     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[2]                         |
+| запи́сями    | за́писями    | за́писями    | за́писями    | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[4]                         |
+| запи́сях     | за́писях     | за́писях     | за́писях     | content/a2/21-zapis-k-vrachu/unit.json#vocab[0].cases.pl[5]                         |
+| зо́нта       | зонта́       | зонта́       | зонта́       | content/a2/13-kuda-ty-idyosh/unit.json#practice[24].text                            |
+| пое́зжай     | поезжа́й     | поезжа́й     | поезжа́й     | content/a2/24-rossiya-i-vetnam/unit.json#dialogue.lines[9].ru                       |
+| семьдеся́т   | се́мьдесят   | се́мьдесят   | се́мьдесят   | content/a2/22-eyo-biografiya/unit.json#practice[16].options[1].explain              |
+| сре́да       | среда́       | среда́       | среда́       | content/a2/21-zapis-k-vrachu/unit.json#practice[11].gaps[0].options[1]              |
+| сре́де       | среде́       | среде́       | среде́       | content/a2/21-zapis-k-vrachu/unit.json#practice[11].gaps[0].options[2]              |
+| ужа́с        | у́жас        | у́жас        | у́жас        | content/lexicon/a2.json#entries[66].ru                                              |
+| ужа́са       | у́жаса       | у́жаса       | у́жаса       | content/lexicon/a2.json#entries[66].forms.genSg                                     |
+| хороше́е     | хоро́шее     | хоро́шее     | хоро́шее     | content/a2/18-chto-luchshe/unit.json#practice[3].gaps[0].options[2]                 |
+| Да́рить      | дари́ть      | дари́ть      | дари́ть      | content/library/a2/lib-novyj-god-v-obshchezhitii.json#paragraphs[3].note            |
+| зо́нта       | зонта́       | зонта́       | зонта́       | content/library/a2/lib-prognoz-pogody.json#questions[1].options[1].text             |
+| люби́т       | лю́бит       | лю́бит       | лю́бит       | content/library/a2/lib-na-katke.json#questions[0].options[1].text                   |
+| проглоти́т   | прогло́тит   | прогло́тит   | прогло́тит   | content/library/a2/lib-kostochka.json#paragraphs[3].ru                              |
+| тотча́с      | то́тчас      | то́тчас      | то́тчас      | content/lexicon/a2.json#entries[156].ru                                             |
+| Мари́инская  | марии́нская  | —           | марии́нская  | content/lexicon/b1.json#entries[99].forms.fem                                       |
+| Мари́инские  | марии́нские  | —           | марии́нские  | content/lexicon/b1.json#entries[99].forms.plural                                    |
+| Мари́инский  | марии́нский  | марии́нский  | марии́нский  | content/lexicon/b1.json#entries[99].ru                                              |
+| Мари́инское  | марии́нское  | —           | марии́нское  | content/lexicon/b1.json#entries[99].forms.neut                                      |
+| Мари́инском  | марии́нском  | —           | марии́нском  | content/b1/07-zhizn-zamechatelnoj-zhenshchiny/unit.json#listening.audio[0].ru       |
+| Ха́ное       | хано́е       | —           | хано́е       | content/b1/04-moya-spetsialnost/unit.json#grammar[0].blocks[0].rows[2][2]           |
+| Ха́ной       | хано́й       | —           | хано́й       | content/b1/07-zhizn-zamechatelnoj-zhenshchiny/unit.json#writing.exercises[0].sample |
+| за́нята      | занята́      | занята́      | занята́      | content/b1/03-pravila-obshchezhitiya/unit.json#summary.test[3].gaps[0].options[2]   |
+| изме́нившие  | измени́вшие  | —           | измени́вшие  | content/placement/b2.json#questions[28].text                                        |
+| ми́римся     | мири́мся     | мири́мся     | мири́мся     | content/b1/06-my-poznakomilis-v-moskve/unit.json#listening.audio[0].ru              |
+| ми́ришься    | мири́шься    | мири́шься    | мири́шься    | content/b1/06-my-poznakomilis-v-moskve/unit.json#vocab[1].forms.pres2sg             |
+| ми́рятся     | миря́тся     | миря́тся     | миря́тся     | content/b1/06-my-poznakomilis-v-moskve/unit.json#vocab[1].forms.pres3pl             |
+| обиде́лась   | оби́делась   | оби́делась   | оби́делась   | content/b1/06-my-poznakomilis-v-moskve/unit.json#practice[20].options[2].text       |
+| ро́дной      | родно́й      | родно́й      | родно́й      | content/b1/04-moya-spetsialnost/unit.json#practice[23].text                         |
+| сере́дина    | середи́на    | середи́на    | середи́на    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].ru                          |
+| сере́дине    | середи́не    | середи́не    | середи́не    | content/b1/02-raspisanie-i-ekzameny/unit.json#goals[1]                              |
+| сере́дину    | середи́ну    | середи́ну    | середи́ну    | content/b1/02-raspisanie-i-ekzameny/unit.json#practice[6].gaps[0].options[2]        |
+| сере́дины    | середи́ны    | середи́ны    | середи́ны    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].forms.genSg                 |
 
-### Biến thể (hai nguồn khác nhau; dạy cả hai) (2)
+### Biến thể (hai nguồn khác nhau; dạy cả hai) (3)
 
-| Nội dung | OpenRussian | Wiktionary |
-| -------- | ----------- | ---------- |
-| по́лчаса  | по́лчаса     | полчаса́    |
-| полчаса́  | по́лчаса     | полчаса́    |
+| Nội dung     | OpenRussian  | Wiktionary   |
+| ------------ | ------------ | ------------ |
+| по́лчаса      | по́лчаса      | полчаса́      |
+| подде́рживать | поддержива́ть | подде́рживать |
+| полчаса́      | по́лчаса      | полчаса́      |
 
 ### Nghi vấn (chưa sửa) (0)
 
@@ -116,36 +126,37 @@ Không có.
 | жда́ем      | —           | —          | content/a1/17-na-vokzale/unit.json#practice[24].options[1].text                  |
 | торопи́тся  | торо́пится   | торо́пится  | content/a2/13-kuda-ty-idyosh/unit.json#practice[18].options[1].text              |
 
-### Không có trong nguồn nào (26)
+### Không có trong nguồn nào (27)
 
-| Dạng viết    | Ở đâu (ví dụ)                                                          |
-| ------------ | ---------------------------------------------------------------------- |
-| А́на          | content/lexicon/a2.json#entries[126].ru                                |
-| Му́рка        | content/lexicon/a2.json#entries[127].ru                                |
-| Му́ркой       | content/library/a2/lib-koshka-v-chemodane.json#paragraphs[0].ru        |
-| Никола́евна   | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt              |
-| Пересда́ть    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].examples[0].ru |
-| Серге́евна    | content/lexicon/a2.json#entries[129].ru                                |
-| и́канье       | content/a0/05-moloko-i-voda/unit.json#titleVi                          |
-| мяу́чит       | content/library/a2/lib-kotyonok.json#paragraphs[1].ru                  |
-| ошиби́лась    | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1]  |
-| пересда́л     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastM     |
-| пересда́ли    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastPl    |
-| пересда́м     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres1sg   |
-| пересда́ст    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note            |
-| пересда́ть    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].ru              |
-| пересда́шь    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres2sg   |
-| пересдади́м   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note            |
-| пересдади́те  | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note            |
-| пересдаду́т   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres3pl   |
-| пересдала́    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastF     |
-| подскака́л    | content/library/a2/lib-kotyonok.json#paragraphs[9].ru                  |
-| популя́рнее   | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp               |
-| смотре́нье    | content/library/a2/lib-lev-i-sobachka.json#paragraphs[0].ru            |
-| специалите́т  | content/b1/04-moya-spetsialnost/unit.json#culture.blocks[0].text       |
-| специалите́та | content/lexicon/b1.json#entries[50].forms.genSg                        |
-| съеде́нье     | content/library/a2/lib-lev-i-sobachka.json#paragraphs[1].ru            |
-| шумне́е       | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp       |
+| Dạng viết    | Ở đâu (ví dụ)                                                                  |
+| ------------ | ------------------------------------------------------------------------------ |
+| А́на          | content/lexicon/a2.json#entries[126].ru                                        |
+| Васи́льевна   | content/b1/07-zhizn-zamechatelnoj-zhenshchiny/unit.json#culture.blocks[2].text |
+| Му́рка        | content/lexicon/a2.json#entries[127].ru                                        |
+| Му́ркой       | content/library/a2/lib-koshka-v-chemodane.json#paragraphs[0].ru                |
+| Никола́евна   | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt                      |
+| Пересда́ть    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].examples[0].ru         |
+| Серге́евна    | content/b1/08-semya-i-pokoleniya/unit.json#listening.audio[0].ru               |
+| и́канье       | content/a0/05-moloko-i-voda/unit.json#titleVi                                  |
+| мяу́чит       | content/library/a2/lib-kotyonok.json#paragraphs[1].ru                          |
+| ошиби́лась    | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1]          |
+| пересда́л     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastM             |
+| пересда́ли    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastPl            |
+| пересда́м     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres1sg           |
+| пересда́ст    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                    |
+| пересда́ть    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].ru                      |
+| пересда́шь    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres2sg           |
+| пересдади́м   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                    |
+| пересдади́те  | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                    |
+| пересдаду́т   | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres3pl           |
+| пересдала́    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastF             |
+| подскака́л    | content/library/a2/lib-kotyonok.json#paragraphs[9].ru                          |
+| популя́рнее   | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp                       |
+| смотре́нье    | content/library/a2/lib-lev-i-sobachka.json#paragraphs[0].ru                    |
+| специалите́т  | content/b1/04-moya-spetsialnost/unit.json#culture.blocks[0].text               |
+| специалите́та | content/lexicon/b1.json#entries[50].forms.genSg                                |
+| съеде́нье     | content/library/a2/lib-lev-i-sobachka.json#paragraphs[1].ru                    |
+| шумне́е       | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp               |
 
 ## 2. Bảng 6 cách
 
@@ -237,15 +248,15 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 
 | Nhóm     |     File |      Đạt |      Tỉ lệ |
 | -------- | -------: | -------: | ---------: |
-| a0       |      346 |      331 |     95.7 % |
-| a1       |     2688 |     2629 |     97.8 % |
-| a2       |     3529 |     3441 |     97.5 % |
-| b1       |      597 |      587 |     98.3 % |
+| a0       |      344 |      329 |     95.6 % |
+| a1       |     2676 |     2617 |     97.8 % |
+| a2       |     3505 |     3418 |     97.5 % |
+| b1       |     1177 |     1153 |     98.0 % |
 | b2       |       30 |       27 |     90.0 % |
 | common   |       51 |       50 |     98.0 % |
-| **Tổng** | **7241** | **7065** | **97.6 %** |
+| **Tổng** | **7783** | **7594** | **97.6 %** |
 
-### File Whisper vẫn nghe lệch (176)
+### File Whisper vẫn nghe lệch (189)
 
 Được đánh dấu ở `#/admin/audio` (bộ lọc «Máy báo lệch»). Phần lớn là từ đơn ngắn — Whisper nghe từ rời kém hơn câu, nên lệch không có nghĩa chắc chắn là đọc sai; cần người nghe hoặc thay bằng bản thu người thật.
 
@@ -265,6 +276,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | пьём                       | Диум!                                                |     0.50 | `124xhytixu4.mp3` |
 | яйцо́                       | И то...                                              |     0.50 | `14vk5klb0z.mp3`  |
 | фо                         | КО!                                                  |     0.50 | `ikq7tsuxd3.mp3`  |
+| пе́нсия                     | Бенщик.                                              |     0.50 | `be2ien1mlo.mp3`  |
 | про́ще                      | Короче...                                            |     0.55 | `yuhkcpd7v0.mp3`  |
 | с я                        | Сьяк!                                                |     0.57 | `1srqqh4ef6m.mp3` |
 | печь                       | Бич!                                                 |     0.57 | `1tm4l4713xa.mp3` |
@@ -272,6 +284,8 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | Вход                       | Фот.                                                 |     0.57 | `28qryx81v2u.mp3` |
 | вход                       | Фот.                                                 |     0.57 | `tf9zrdecxd.mp3`  |
 | режь                       | Риш!                                                 |     0.57 | `zednr9losh.mp3`  |
+| тем                        | Всем!                                                |     0.57 | `h8j74nkh33.mp3`  |
+| в пе́нсии                   | Бенси                                                |     0.61 | `2e9ekm1ha3a.mp3` |
 | том                        | Тум!                                                 |     0.67 | `1rw4dum9lcf.mp3` |
 | чай                        | Чей?                                                 |     0.67 | `2011eax4325.mp3` |
 | а                          | Ах!                                                  |     0.67 | `2n6qdwf8sp.mp3`  |
@@ -294,6 +308,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | уда́ться                    | Удачи!                                               |     0.67 | `1hbhmywa8df.mp3` |
 | по-ру́сски                  | Погрузки.                                            |     0.71 | `1fvc5rii47f.mp3` |
 | слы́шать                    | Слышите?                                             |     0.71 | `2bz6p4hn8bp.mp3` |
+| повести́                    | Вывести!                                             |     0.71 | `21vfipnru43.mp3` |
 | фи́льму                     | Фирму.                                               |     0.73 | `zlhvlfwc74.mp3`  |
 | се́ссия                     | Сысье!                                               |     0.73 | `1cx4pvob35x.mp3` |
 | отде́л                      | Поддел.                                              |     0.73 | `1n4pl319qjw.mp3` |
@@ -349,6 +364,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | часть                      | Честь!                                               |     0.80 | `yyxv3gqnyn.mp3`  |
 | но́вой                      | Новый.                                               |     0.80 | `3suotf9lre.mp3`  |
 | зна́ют                      | Знает.                                               |     0.80 | `rsj2yue7b6.mp3`  |
+| шко́лой                     | Колы.                                                |     0.80 | `y7zxkkvo23.mp3`  |
 | Я родила́сь седьмо́го ию́ля.  | Я родилась с 7 июля.                                 |     0.83 | `21v05x25faz.mp3` |
 | Вот щи.                    | Вот си.                                              |     0.83 | `1fl61vcn15x.mp3` |
 | до́брые                     | Доброе!                                              |     0.83 | `148uldxhawm.mp3` |
@@ -361,6 +377,9 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | семьёй                     | Семьюй                                               |     0.83 | `2bbvy89kmad.mp3` |
 | общежи́тиями                | Общежить имею.                                       |     0.83 | `ccrtfuma7w.mp3`  |
 | молоку́                     | Молоко.                                              |     0.83 | `fbduer66xa.mp3`  |
+| черта́                      | Чертать!                                             |     0.83 | `29iddn2uhc9.mp3` |
+| обы́чай                     | Обычий.                                              |     0.83 | `dhfe9s6oub.mp3`  |
+| па́рень                     | Барень!                                              |     0.83 | `v1cjt9czyj.mp3`  |
 | отдыха́ете                  | Поддыхайте!                                          |     0.84 | `186u3atrux3.mp3` |
 | Нет, лёгкие.               | Нет лёвки.                                           |     0.84 | `2bkl3qish8r.mp3` |
 | отдохну́ть                  | Поддохнуть.                                          |     0.84 | `1dx2vf8ypnc.mp3` |
@@ -387,6 +406,8 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | поку́пка                    | Кокупка                                              |     0.86 | `nn7w81bn84.mp3`  |
 | под                        | ПАТЬ!                                                |     0.86 | `qm69eax5qr.mp3`  |
 | та́почки                    | Капочки!                                             |     0.86 | `t6nu8b8otg.mp3`  |
+| вкус                       | Кус!                                                 |     0.86 | `13nvk230c0v.mp3` |
+| по-друго́му                 | как другому.                                         |     0.86 | `qcgmrjc5i5.mp3`  |
 | Там мост.                  | Дом мост                                             |     0.88 | `1eqn1o8gqmi.mp3` |
 | А тетра́дь                  | Тетрадь?                                             |     0.88 | `1l0ft683k5b.mp3` |
 | В суббо́ту у Лан новосе́лье. | Суббота у Ланна Василья                              |     0.88 | `18lrqgpkhmo.mp3` |
@@ -399,6 +420,7 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | прихо́жая                   | Прихожее.                                            |     0.88 | `guzvu5e7s.mp3`   |
 | пла́ванию                   | Плаванью!                                            |     0.88 | `yql0yd9txy.mp3`  |
 | откры́тый                   | Покрытый.                                            |     0.88 | `1pp6y6qyrvw.mp3` |
+| прости́ть                   | Простите                                             |     0.88 | `saz6cerkqc.mp3`  |
 | Вот щи и борщ.             | Вот чей борщ.                                        |     0.88 | `25wedu6tm3a.mp3` |
 | гриб                       | Грипп.                                               |     0.89 | `bmyr6brs2w.mp3`  |
 | о ней                      | А не...                                              |     0.89 | `19rfg6owav0.mp3` |
@@ -423,6 +445,8 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | побере́жье                  | Кабережье                                            |     0.89 | `p7evqxouk.mp3`   |
 | Ма́шей                      | Маши                                                 |     0.89 | `ta1bltd0yh.mp3`  |
 | ближа́йшая                  | Ближайшее                                            |     0.89 | `vnwvv3mf2e.mp3`  |
+| Да́шей                      | Даши.                                                |     0.89 | `10xmwzdf3bu.mp3` |
+| ссо́ра                      | Соро!                                                |     0.89 | `118s0ceyet2.mp3` |
 | вслух                      | Слух!                                                |     0.89 | `17yysk20tzh.mp3` |
 | пересда́ча                  | Перездача                                            |     0.89 | `1vzqxehgr4g.mp3` |
 | пересда́ть                  | Перездать.                                           |     0.89 | `kgabcki71b.mp3`  |
@@ -475,7 +499,7 @@ Câu luyện ngữ điệu (trường `ik` trong phần Phát âm) được ch�
 
 ## 5. Bản thu người thật (Wikimedia Commons / Lingua Libre)
 
-Từ đầu mục một từ có audio giọng máy: 1291. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
+Từ đầu mục một từ có audio giọng máy: 1391. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
 
 Điều kiện nhận: giấy phép từng file là CC0 / CC BY / CC BY-SA; mục Wiktionary chứa file có đúng trọng âm của nội dung (không nhận file của từ đồng tự khác trọng âm); Whisper nghe đúng từ; dài 0,3–4 giây. Tác giả, giấy phép, nguồn của từng file: `content/audio/human.json` (mục `commons`) và trang «Giới thiệu & bản quyền».
 
@@ -488,11 +512,11 @@ file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `do
 
 | Bước                   | Đã kiểm                             | Cảnh báo chưa xử lý | Đã ghi lý do          |
 | ---------------------- | ----------------------------------- | ------------------- | --------------------- |
-| 6. LanguageTool        | 3128 câu                            | 0                   | 19 lần khớp (13 dòng) |
-| 7. Kho câu Wikipedia   | 1704 cụm động từ + (giới từ) + cách | 0                   | 5                     |
-| 8. Dịch ngược          | 2626 câu có bản dịch                | 0                   | 167                   |
-| 9. Độ khó văn bản      | 173 văn bản                         | 0                   | 2                     |
-| 2b. Dạng từ trong bảng | 5456 dạng                           | 0                   | 0                     |
+| 6. LanguageTool        | 3369 câu                            | 0                   | 24 lần khớp (17 dòng) |
+| 7. Kho câu Wikipedia   | 1837 cụm động từ + (giới từ) + cách | 0                   | 5                     |
+| 8. Dịch ngược          | 2829 câu có bản dịch                | 0                   | 171                   |
+| 9. Độ khó văn bản      | 185 văn bản                         | 0                   | 2                     |
+| 2b. Dạng từ trong bảng | 5898 dạng                           | 0                   | 0                     |
 
 ### Chờ người đọc xác nhận
 
@@ -501,13 +525,14 @@ file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `do
 - «На праздник вся семья собирается вместе.» (LanguageTool Logical_sobiratsya_vmeste)
 - «Вся семья собирается вместе. Мы украшаем дом ветками с цветами, а детям дарим деньги в красных конвертах.» (LanguageTool Logical_sobiratsya_vmeste)
 - «Вся семья собирается вместе.» (LanguageTool Logical_sobiratsya_vmeste)
+- «Каждое воскресенье вся семья собирается вместе.» (LanguageTool Logical_sobiratsya_vmeste)
 - «А вокзал? Вокзал там?» (dịch ngược)
 - «А бабушка? Бабушка там?» (dịch ngược)
 - «А чай? Чашка тут?» (dịch ngược)
 
 ### Dịch ngược
 
-chrF trung bình: Nga → Việt so với bản dịch của bài 47.0, Việt → Nga so với câu gốc 53.3. Đánh dấu khi **cả hai** hướng dưới 25.0.
+chrF trung bình: Nga → Việt so với bản dịch của bài 47.1, Việt → Nga so với câu gốc 53.4. Đánh dấu khi **cả hai** hướng dưới 25.0.
 
 ### Độ khó văn bản
 
@@ -534,6 +559,7 @@ Cỡ mẫu theo khối (`content/verify/review-blocks.json`):
 - A2 · Thư viện đọc: 20/123 câu
 - A2 · Thi thử Базовый: 45/45 câu
 - B1 · Học tập: dự bị, lịch thi, nội quy, chuyên ngành: 87/240 câu
-- Tổng 613 câu: Unit đầu khối 378, thi thử 45, máy đánh dấu 3, ngẫu nhiên 187.
+- B1 · Con người: ngoại hình, tình bạn, tiểu sử, gia đình: 82/241 câu
+- Tổng 695 câu: Unit đầu khối 439, thi thử 45, máy đánh dấu 4, ngẫu nhiên 207.
 
 Kết quả đọc mẫu: `docs/REVIEW-LOG.md`.

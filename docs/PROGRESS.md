@@ -4,6 +4,27 @@
 
 ## PR đang làm
 
+### PR 3b-2 «B1 · Con người» (nhánh `b1-con-nguoi`, tách từ `b1-hoc-tap`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 69): B1-05 «Каки́е они́?» (кото́рый ở đủ 6 cách), B1-06 «Мы познако́мились в
+      Москве́» (-ся tương hỗ, друг дру́га), B1-07 «Жизнь замеча́тельной же́нщины» (liên từ thời gian; tiểu sử Со́фья
+      Ковале́вская, bài nghe А́нна Па́влова), B1-08 «Семья́ и поколе́ния» (свой, весь, ка́ждый, любо́й). Mỗi Unit 25 từ mới,
+      25 bài luyện, kiểm tra cuối 10 câu; chỉ giọng nữ; `reviewed: false`. Lexicon B1 thêm từ phụ (tên riêng, tên nước…).
+- [x] Sửa lỗi tồn từ 3b-1 do verify:stress bắt: середи́на, Хано́е, родно́й, измени́вшие; lựa chọn gõ nhầm «за́нята» ở B1-03
+      (đổi thành за́нято). Đính chính câu «không có dạng lệch» ở DECISIONS 68 và mục 3b-1 dưới đây.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress không còn dạng lệch chờ sửa (18 dạng đã sửa theo nguồn, 1
+      biến thể подде́рживать / поддержива́ть có ghi chú); verify:cross 5 bước 0 cảnh báo chưa xử lý (ghi lý do cho 4 cảnh báo
+      LanguageTool sai: dấu phẩy trong «не так…, как», чле́ном-корреспонде́нтом, hai mệnh đề кото́рый cố ý; và 4 câu dịch
+      ngược do mô hình chọn từ khác); Whisper toàn bộ 7594/7783 file đạt; ИК: 12 câu mới có `ik`, 9 đạt.
+- [x] Khối duyệt mẫu `b1-con-nguoi`. Ảnh `docs/screenshots/b1-con-nguoi/`.
+- [ ] **Văn hoá và tiểu sử B1-07 chưa đối chiếu nguồn** (`docs/sources/b1.md`, 14 dòng mới «chưa kiểm»): ru.wikisource.org
+      trả lỗi 429 suốt phiên, trang khác bị mạng chặn. Năm tháng về Ковале́вская, Па́влова cần người kiểm trước khi duyệt.
+- [ ] Whisper không đạt 10 file một từ (пе́нсия, в пе́нсии, ссо́ра, черта́, обы́чай, свое́й, Да́шей, прости́ть, шко́лой,
+      тем): từ đơn ngắn, cần người nghe ở `#/admin/audio`.
+- [ ] ИК không đạt 3 câu mới, giữ audio gốc: «А вы?», «А твой брат?» (ИК-4 lên chưa đủ), «По́сле того́ как я сдала́
+      экза́мены, я пое́хала домо́й.» (không định được mốc từ).
+- Tiếp theo (sau khi 3b-1 và PR này gộp): 3b-3, B1-09…B1-12 theo PLAN-B1.
+
 ### PR 3b-1 «B1 · Học tập» (nhánh `b1-hoc-tap`, tách từ `cong-cu-soat`)
 
 - [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 68): B1-01 «Подготови́тельный факульте́т», B1-02 «Расписа́ние и экза́мены»,
@@ -12,7 +33,7 @@
 - [x] Nhân vật mới Линь (học viên dự bị), Lan vẫn là sinh viên năm ba như ở A2 (lệch so với PLAN-B1, lý do ở DECISIONS 68).
 - [x] Ngân hàng xếp lớp B2 (40 câu, có 10 câu nghe), `content/lexicon/b2.json`; lexicon B1 thêm từ dùng trong bài.
 - [x] `levels.json`: B1 `unitsPlanned: 30`. CURRICULUM: bảng Unit B1 và ba phần ngữ pháp ⁺.
-- [x] Soát: validate --strict sạch; verify:stress không có dạng lệch; verify:cross (5 bước) 0 cảnh báo chưa xử lý
+- [x] Soát: validate --strict sạch; verify:stress còn 8 dạng lệch chưa sửa (phát hiện và sửa ở 3b-2); verify:cross (5 bước) 0 cảnh báo chưa xử lý
       (sửa 1 lỗi giống «коменда́нт разреши́ла»; ghi lý do cho 15 câu dịch ngược, 1 cảnh báo văn phong, 1 cụm từ); Whisper 561/567 file mới đạt; ИК: 38 câu có `ik`, 35 đạt sau khi chỉnh.
 - [x] Khối duyệt mẫu `b1-hoc-tap` trong `content/verify/review-blocks.json`.
 - [x] e2e xếp lớp: làm đúng hết nay gợi ý B1 (nội dung tới B1, ngân hàng tới B2). Toàn bộ e2e: 385 đạt, 1 bỏ qua; ảnh `docs/screenshots/b1-hoc-tap/`.
@@ -24,7 +45,7 @@
 - [ ] ИК không đạt 2 câu, giữ audio gốc: «Я из Вьетна́ма. А вы?» (ИК-4 lên chưa đủ 3 nửa cung), «Сего́дня двена́дцатое
       декабря́.» (không định được mốc từ).
 - [ ] Chờ người đọc mẫu khối B1 (B1-01 duyệt toàn bộ theo PLAN-B1 mục 8.3).
-- Tiếp theo (sau khi PR này gộp): 3b-2, B1-05…B1-08 (con người).
+- Tiếp theo: 3b-2 (đã làm, xem trên).
 
 ### PR 3b-0 «Công cụ soát câu» (PR #44, đã gộp)
 

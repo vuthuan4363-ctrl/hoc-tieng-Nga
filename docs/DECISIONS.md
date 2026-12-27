@@ -1007,8 +1007,9 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Từ điển B1** (`content/lexicon/b1.json`): từ dùng trong ví dụ, ghi chú, bài nghe mà không nằm trong 25 từ mới (tên
       riêng, số thứ tự, từ thường gặp như проси́ть, горя́чий). успе́ть, привы́кнуть, специа́льность chuyển từ lexicon vào
       từ mới của B1-01, B1-04; пятна́дцатый, мно́гие, програ́мма chuyển từ lexicon B2 xuống B1 vì bài B1 dùng.
-    - **Soát:** validate --strict sạch; verify:stress không có dạng lệch (dạng của пересда́ть, специалите́т không có trong
-      nguồn nào, giữ theo сдать); verify:cross: LanguageTool bắt «Коменда́нт разреши́ла» (văn viết chuẩn cần giống đực) → đổi chủ ngữ thành
+    - **Soát:** validate --strict sạch; verify:stress: dạng của пересда́ть, специалите́т không có trong nguồn nào, giữ theo
+      сдать. (Đính chính ở PR 3b-2: lúc đẩy nhánh 3b-1, báo cáo vẫn còn 8 dạng lệch chưa sửa, như сере́дина → середи́на; xem mục 69.)
+      verify:cross: LanguageTool bắt «Коменда́нт разреши́ла» (văn viết chuẩn cần giống đực) → đổi chủ ngữ thành
       Ве́ра Ива́новна ở 4 chỗ và sửa ghi chú từ коменда́нт; 1 cảnh báo văn phong (hai кото́рый trong bài nghe B1-04, cố ý)
       và cụm «сдать с пе́рвого ра́за» ghi lý do; dịch ngược báo 15 câu B1, đọc lại đều do mô hình dịch sai ngày tháng
       hoặc từ chuyên ngành, ghi lý do vào `content/verify/backtranslate-ignore.json`; Whisper và ИК xem `docs/PROGRESS.md` mục 3b-1.
@@ -1016,3 +1017,23 @@ Mỗi mục: quyết định — lý do — hệ quả.
       rõ trong `docs/sources/b1.md`, viết dữ kiện chung chung, không có số liệu; chờ người kiểm.
     - **Duyệt mẫu:** thêm khối `b1-hoc-tap` vào `content/verify/review-blocks.json`. Theo mục 8.3, Unit đầu khối (B1-01)
       duyệt toàn bộ.
+69. **B1 khối «Con người»: B1-05…B1-08** (PR 3b-2, 2026-12-27; theo `docs/PLAN-B1.md`).
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, bài kiểm tra cuối 10 câu, chỉ giọng nữ: B1-05
+      «Каки́е они́?» (кото́рый ở đủ 6 cách, giới từ trước кото́рый; ИК-5 khi khen chê), B1-06 «Мы познако́мились в
+      Москве́» (-ся tương hỗ, друг дру́га; đuôi -тся / -ться), B1-07 «Жизнь замеча́тельной же́нщины» (пока́, пока́ не, как
+      то́лько, по́сле того́ как, до того́ как, пе́ред тем как; ngữ điệu câu phức dài), B1-08 «Семья́ и поколе́ния» (свой ở
+      đủ 6 cách, весь, ка́ждый, любо́й; ИК-3 và ИК-4 trong câu hỏi).
+    - **B1-07 là tiểu sử người thật** (nhà toán học Со́фья Ковале́вская, 1850–1891; bài nghe về А́нна Па́влова). Chọn vì
+      kế hoạch cần một tiểu sử để dạy liên từ thời gian, và người học Việt ít biết về hai người phụ nữ này. Chỉ dùng dữ
+      kiện phổ thông, không trích văn bản nào. Chưa đối chiếu được nguồn (ru.wikisource.org trả lỗi 429 suốt phiên
+      soạn), nên mọi năm tháng ghi «chưa kiểm» trong `docs/sources/b1.md`, kèm gợi ý nguồn hết bản quyền để kiểm.
+    - **Từ vựng:** trùng отноше́ние với A2-24 nên B1-06 dùng знако́мить; пока́ đã có ở A1 nên không làm từ mới ở B1-07,
+      chỉ dạy nghĩa liên từ trong phần ngữ pháp. Từ phụ (tên riêng, tên nước, động từ trong ví dụ) thêm vào
+      `content/lexicon/b1.json`.
+    - **Sửa lỗi tồn từ 3b-1** (verify:stress bắt): середи́на (B1-02, 4 dạng), Хано́е, родно́й (B1-04), измени́вшие (ngân
+      hàng xếp lớp B2). Ở B1-03, lựa chọn sai thứ ba của câu kiểm tra 4 bị gõ nhầm thành «за́нята» (trùng đáp án đúng nếu
+      bỏ trọng âm); đổi thành за́нято cho khớp lời giải thích đã viết. Câu «không có dạng lệch» ở mục 68 là sai, đã
+      đính chính.
+    - **Biến thể:** nguồn còn ghi поддержива́ть; ghi chú ở B1-06 nói rõ cách nhấn phổ biến là подде́рживать.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-2.
+    - **Duyệt mẫu:** thêm khối `b1-con-nguoi`; Unit đầu khối (B1-05) duyệt toàn bộ.
