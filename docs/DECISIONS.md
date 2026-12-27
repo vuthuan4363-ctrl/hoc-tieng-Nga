@@ -1100,3 +1100,29 @@ Mỗi mục: quyết định — lý do — hệ quả.
       báo tiền nhà, tục cho mèo vào nhà mới trước. Ghi «chưa kiểm» trong `docs/sources/b1.md`.
     - **Soát:** xem `docs/PROGRESS.md` mục 3b-4. **Duyệt mẫu:** thêm khối `b1-menh-lenh`; Unit đầu khối (B1-14) duyệt
       toàn bộ.
+
+73. **B1 khối «Công việc»: B1-18…B1-21** (PR 3b-5, 2026-12-27; theo `docs/PLAN-B1.md`). Mục 73 dành cho nhánh
+    `toc-do-audio-de-bai` (tốc độ audio, đề bài tiếng Nga) tách từ `main`.
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-18 «Ищу́
+      рабо́ту» (-ся mang nghĩa bị động: здесь говоря́т → говори́тся, дом стро́ится; hậu tố chỉ người -тель, -ница, -чик /
+      -щик, -ист; trọng âm của danh từ -тель), B1-19 «В о́фисе» (стоя́ть – ста́вить, лежа́ть – класть, висе́ть – ве́шать;
+      dạng ngắn chỉ trạng thái; phụ âm đôi và [ʂː]), B1-20 «Официа́льное письмо́» (bố cục thư trang trọng, cặp từ thường
+      ngày → trang trọng; ngắt nhịp khi đọc thư), B1-21 «По-мо́ему…» (хотя́, несмотря́ на, одна́ко; bày tỏ, đồng ý, phản
+      bác; ИК-3 khi hỏi lại).
+    - **Minh hoạ:** `work`, `desk`, `message`, `speech`.
+    - **Chuyển cấp từ vựng:** уважа́емый, несмотря́, одна́ко, вы́вод, сомнева́ться, большинство́, связь nằm trong lexicon B2
+      (thêm ở 3b-1 cho ngân hàng xếp lớp B2) nhưng là từ học ở B1-20, B1-21. Đã bỏ khỏi `content/lexicon/b2.json`: sáu từ
+      trở thành từ mới trong Unit, несмотря́ và связь chuyển sang lexicon B1. Vì vậy 7 audio câu xếp lớp B2 có chứa các từ
+      này được sinh lại trong thư mục `public/audio/b1` (cùng nội dung, thư mục theo cấp từ khó nhất).
+    - **Validator:** «из-за», «из-под» được phép không có dấu trọng âm (giới từ ghép không nhấn, trọng âm rơi vào từ
+      sau), như обо, изо đã có. Từ «ложи́ть» có trong lexicon B1 với ghi chú «dạng KHÔNG chuẩn, nên tránh» vì bài B1-19
+      nhắc người học tránh nó; mục từ không có bảng dạng.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện 5 trọng âm sai trong bản nháp (наве́сти, наво́дишь, наво́дят,
+      благода́рю, у́стал); đã sửa thành навести́, наводи́шь, наводя́т, благодарю́, уста́л trước khi sinh audio. Validator bắt
+      hai mục từ trùng id với A2 (откры́т, закры́т dạng ngắn trùng id động từ откры́ть, закры́ть): đổi id thành
+      `otkryt-short`, `zakryt-short`. Câu nghe trọng âm руководи́тель có ba lựa chọn trùng nhau khi bỏ dấu: đổi sang chọn
+      âm tiết được nhấn.
+    - **Văn hoá:** làm thêm của sinh viên nước ngoài, phỏng vấn; чаепи́тие và гардеро́б ở văn phòng; заявле́ние, viết hoa
+      Вы; ста́роста và thói quen tranh luận. Ghi «chưa kiểm» trong `docs/sources/b1.md`.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-5. **Duyệt mẫu:** thêm khối `b1-cong-viec`; Unit đầu khối (B1-18) duyệt
+      toàn bộ.

@@ -1,0 +1,1881 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-21",
+  "level": "b1",
+  "order": 21,
+  "titleRu": "По-мо́ему…",
+  "titleVi": "Theo tôi… · họp, bày tỏ ý kiến, хотя́",
+  "minutes": 60,
+  "art": "speech",
+  "topics": ["ý kiến", "tranh luận", "cuộc họp"],
+  "goals": [
+    "Nêu ý kiến và sắp xếp lý lẽ (во-пе́рвых, во-вторы́х, ита́к).",
+    "Đồng ý, phản bác lịch sự trong một cuộc thảo luận.",
+    "Nói «tuy… nhưng» bằng хотя́, несмотря́ на, одна́ко.",
+    "Hỏi lại để phản bác với ngữ điệu ИК-3."
+  ],
+  "vocab": [
+    {
+      "id": "nesmotrya-na",
+      "ru": "несмотря́ на",
+      "ipa": "nʲɪsmɐˈtrʲa nə",
+      "vi": ["mặc dù, bất chấp"],
+      "pos": "phrase",
+      "note": "несмотря́ на + cách 4: несмотря́ на дождь. Với mệnh đề: несмотря́ на то, что…",
+      "examples": [
+        {
+          "ru": "Несмотря́ на дождь, мы пое́хали на о́зеро.",
+          "vi": "Mặc dù mưa, chúng mình vẫn đi ra hồ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "posporit",
+      "ru": "поспо́рить",
+      "ipa": "pɐˈsporʲɪtʲ",
+      "vi": ["cãi nhau một lúc; cá cược (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поспо́рю",
+        "pres2sg": "поспо́ришь",
+        "pres3pl": "поспо́рят",
+        "pastM": "поспо́рил",
+        "pastF": "поспо́рила",
+        "pastPl": "поспо́рили"
+      },
+      "note": "поспо́рю, поспо́ришь. НСВ: спо́рить.",
+      "examples": [
+        {
+          "ru": "Мы немно́го поспо́рили, но пото́м договори́лись.",
+          "vi": "Chúng mình cãi nhau một chút, nhưng rồi thống nhất được."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "argument",
+      "ru": "аргуме́нт",
+      "ipa": "ərɡʊˈmʲent",
+      "vi": ["lý lẽ, luận cứ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "аргуме́нта",
+        "nomPl": "аргуме́нты"
+      },
+      "examples": [
+        {
+          "ru": "У тебя́ хоро́шие аргуме́нты.",
+          "vi": "Lý lẽ của cậu hay đấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tochka-zreniya",
+      "ru": "то́чка зре́ния",
+      "ipa": "ˈtot͡ɕkə ˈzrʲenʲɪjə",
+      "vi": ["quan điểm"],
+      "pos": "phrase",
+      "note": "с мое́й то́чки зре́ния: theo quan điểm của tôi.",
+      "examples": [
+        {
+          "ru": "С мое́й то́чки зре́ния, э́то хоро́шая иде́я.",
+          "vi": "Theo quan điểm của mình, đó là ý hay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vozrazhat",
+      "ru": "возража́ть",
+      "ipa": "vəzrɐˈʐatʲ",
+      "vi": ["phản đối (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vozrazit",
+      "forms": {
+        "pres1sg": "возража́ю",
+        "pres2sg": "возража́ешь",
+        "pres3pl": "возража́ют",
+        "pastM": "возража́л",
+        "pastF": "возража́ла",
+        "pastPl": "возража́ли"
+      },
+      "note": "возража́ю, возража́ешь. возража́ть про́тив (cách 2).",
+      "examples": [
+        {
+          "ru": "Е́сли никто́ не возража́ет, начнём.",
+          "vi": "Nếu không ai phản đối thì mình bắt đầu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vozrazit",
+      "ru": "возрази́ть",
+      "ipa": "vəzrɐˈzʲitʲ",
+      "vi": ["phản đối, cãi lại (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vozrazhat",
+      "forms": {
+        "pres1sg": "возражу́",
+        "pres2sg": "возрази́шь",
+        "pres3pl": "возразя́т",
+        "pastM": "возрази́л",
+        "pastF": "возрази́ла",
+        "pastPl": "возрази́ли"
+      },
+      "note": "возражу́, возрази́шь. Chú ý з → ж.",
+      "examples": [
+        {
+          "ru": "Она́ сра́зу возрази́ла.",
+          "vi": "Cô ấy phản đối ngay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podderzhat",
+      "ru": "поддержа́ть",
+      "ipa": "pədʲːɪrˈʐatʲ",
+      "vi": ["ủng hộ (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поддержу́",
+        "pres2sg": "подде́ржишь",
+        "pres3pl": "подде́ржат",
+        "pastM": "поддержа́л",
+        "pastF": "поддержа́ла",
+        "pastPl": "поддержа́ли"
+      },
+      "note": "поддержу́, подде́ржишь. НСВ: подде́рживать.",
+      "examples": [
+        {
+          "ru": "Я поддержу́ твоё предложе́ние.",
+          "vi": "Mình sẽ ủng hộ đề xuất của cậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sobranie",
+      "ru": "собра́ние",
+      "ipa": "sɐˈbranʲɪje",
+      "vi": ["cuộc họp"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "собра́ния",
+        "nomPl": "собра́ния"
+      },
+      "examples": [
+        {
+          "ru": "Собра́ние начнётся в три.",
+          "vi": "Cuộc họp bắt đầu lúc ba giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "golosovat",
+      "ru": "голосова́ть",
+      "ipa": "ɡəɫəsɐˈvatʲ",
+      "vi": ["biểu quyết, bỏ phiếu (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "progolosovat",
+      "forms": {
+        "pres1sg": "голосу́ю",
+        "pres2sg": "голосу́ешь",
+        "pres3pl": "голосу́ют",
+        "pastM": "голосова́л",
+        "pastF": "голосова́ла",
+        "pastPl": "голосова́ли"
+      },
+      "note": "голосу́ю, голосу́ешь. голосова́ть за (cách 4) / про́тив (cách 2).",
+      "examples": [
+        {
+          "ru": "Дава́йте голосова́ть!",
+          "vi": "Chúng ta biểu quyết đi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "progolosovat",
+      "ru": "проголосова́ть",
+      "ipa": "prəɡəɫəsɐˈvatʲ",
+      "vi": ["biểu quyết xong (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "golosovat",
+      "forms": {
+        "pres1sg": "проголосу́ю",
+        "pres2sg": "проголосу́ешь",
+        "pres3pl": "проголосу́ют",
+        "pastM": "проголосова́л",
+        "pastF": "проголосова́ла",
+        "pastPl": "проголосова́ли"
+      },
+      "note": "проголосу́ю, проголосу́ешь.",
+      "examples": [
+        {
+          "ru": "Все проголосова́ли за экску́рсию.",
+          "vi": "Mọi người đã biểu quyết chọn chuyến tham quan."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bolshinstvo",
+      "ru": "большинство́",
+      "ipa": "bəlʲʂɨnˈstvo",
+      "vi": ["đa số"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "большинства́"
+      },
+      "note": "большинство́ + cách 2 số nhiều: большинство́ студе́нтов.",
+      "examples": [
+        {
+          "ru": "Большинство́ за экску́рсию.",
+          "vi": "Đa số ủng hộ chuyến tham quan."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "protiv",
+      "ru": "про́тив",
+      "ipa": "ˈprotʲɪf",
+      "vi": ["chống lại, phản đối"],
+      "pos": "prep",
+      "note": "про́тив + cách 2: про́тив э́той иде́и.",
+      "examples": [
+        {
+          "ru": "Кто про́тив? Никто́.",
+          "vi": "Ai phản đối? Không ai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "primer",
+      "ru": "приме́р",
+      "ipa": "prʲɪˈmʲer",
+      "vi": ["ví dụ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "приме́ра",
+        "nomPl": "приме́ры"
+      },
+      "note": "наприме́р: ví dụ như.",
+      "examples": [
+        {
+          "ru": "Да́й приме́р.",
+          "vi": "Cho một ví dụ đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vo-pervykh",
+      "ru": "во-пе́рвых",
+      "ipa": "vɐˈpʲervɨx",
+      "vi": ["thứ nhất là"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Во-пе́рвых, э́то до́рого.",
+          "vi": "Thứ nhất, cái đó đắt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vo-vtorykh",
+      "ru": "во-вторы́х",
+      "ipa": "vəftɐˈrɨx",
+      "vi": ["thứ hai là"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Во-вторы́х, пого́да мо́жет быть плохо́й.",
+          "vi": "Thứ hai, thời tiết có thể xấu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyvod",
+      "ru": "вы́вод",
+      "ipa": "ˈvɨvət",
+      "vi": ["kết luận"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вы́вода",
+        "nomPl": "вы́воды"
+      },
+      "note": "сде́лать вы́вод: rút ra kết luận.",
+      "examples": [
+        {
+          "ru": "Како́й вы́вод мы мо́жем сде́лать?",
+          "vi": "Chúng ta có thể rút ra kết luận gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "itak",
+      "ru": "ита́к",
+      "ipa": "ɪˈtak",
+      "vi": ["vậy thì, tóm lại"],
+      "pos": "conj",
+      "note": "Dùng để tổng kết, chuyển sang kết luận.",
+      "examples": [
+        {
+          "ru": "Ита́к, мы е́дем в суббо́ту.",
+          "vi": "Vậy là chúng ta đi vào thứ bảy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odnako",
+      "ru": "одна́ко",
+      "ipa": "ɐdˈnakə",
+      "vi": ["tuy nhiên"],
+      "pos": "conj",
+      "note": "Trang trọng hơn но.",
+      "examples": [
+        {
+          "ru": "Иде́я хоро́шая, одна́ко у нас ма́ло де́нег.",
+          "vi": "Ý hay, tuy nhiên chúng ta ít tiền."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bezuslovno",
+      "ru": "безусло́вно",
+      "ipa": "bʲɪzʊˈsɫovnə",
+      "vi": ["chắc chắn, dĩ nhiên"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Безусло́вно, ты права́.",
+          "vi": "Dĩ nhiên là cậu đúng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "somnevatsya",
+      "ru": "сомнева́ться",
+      "ipa": "səmnʲɪˈvat͡sə",
+      "vi": ["nghi ngờ, phân vân (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сомнева́юсь",
+        "pres2sg": "сомнева́ешься",
+        "pres3pl": "сомнева́ются",
+        "pastM": "сомнева́лся",
+        "pastF": "сомнева́лась",
+        "pastPl": "сомнева́лись"
+      },
+      "note": "сомнева́юсь, сомнева́ешься. сомнева́ться в (cách 6).",
+      "examples": [
+        {
+          "ru": "Я сомнева́юсь, что все соглася́тся.",
+          "vi": "Mình nghi là không phải ai cũng đồng ý."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obsudit",
+      "ru": "обсуди́ть",
+      "ipa": "əpsʊˈdʲitʲ",
+      "vi": ["thảo luận (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "обсужу́",
+        "pres2sg": "обсу́дишь",
+        "pres3pl": "обсу́дят",
+        "pastM": "обсуди́л",
+        "pastF": "обсуди́ла",
+        "pastPl": "обсуди́ли"
+      },
+      "note": "обсужу́, обсу́дишь. Chú ý д → ж. НСВ: обсужда́ть.",
+      "examples": [
+        {
+          "ru": "Дава́йте обсу́дим план.",
+          "vi": "Chúng ta thảo luận kế hoạch nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "proekt",
+      "ru": "прое́кт",
+      "ipa": "prɐˈjekt",
+      "vi": ["dự án"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "прое́кта",
+        "nomPl": "прое́кты"
+      },
+      "examples": [
+        {
+          "ru": "Мы рабо́таем над прое́ктом.",
+          "vi": "Chúng mình đang làm một dự án."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "byudzhet",
+      "ru": "бюдже́т",
+      "ipa": "bʲʊˈd͡ʐɛt",
+      "vi": ["ngân sách"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бюдже́та",
+        "nomPl": "бюдже́ты"
+      },
+      "note": "е đọc [ɛ], т không mềm.",
+      "examples": [
+        {
+          "ru": "Наш бюдже́т — пять ты́сяч рубле́й.",
+          "vi": "Ngân sách của chúng ta là năm nghìn rúp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "preimushchestvo",
+      "ru": "преиму́щество",
+      "ipa": "prʲɪɪˈmuɕːɪstvə",
+      "vi": ["ưu điểm, lợi thế"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "преиму́щества",
+        "nomPl": "преиму́щества"
+      },
+      "examples": [
+        {
+          "ru": "У э́того пла́на есть преиму́щества.",
+          "vi": "Kế hoạch này có những ưu điểm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Họp lớp: đi đâu tháng Năm?",
+    "situation": "Olya, lớp trưởng, mở cuộc họp để cả nhóm chọn chuyến đi tháng Năm. Masha và Lan muốn đi tham quan, Olya muốn về nhà nghỉ quê.",
+    "speakers": [
+      {
+        "id": "olya",
+        "name": "О́ля",
+        "role": "lớp trưởng",
+        "voice": "xenia"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng lớp",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "olya",
+        "ru": "Ита́к, начнём собра́ние. Нам на́до реши́ть, куда́ пое́дет гру́ппа в ма́е. Есть два предложе́ния: экску́рсия в Су́здаль и́ли да́ча у о́зера.",
+        "vi": "Vậy chúng ta bắt đầu họp. Cần quyết định tháng Năm cả nhóm đi đâu. Có hai đề xuất: tham quan Suzdal hoặc nhà nghỉ quê cạnh hồ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "По-мо́ему, Су́здаль лу́чше. Во-пе́рвых, э́то краси́вый ста́рый го́род. Во-вторы́х, мы мно́го узна́ем.",
+        "vi": "Theo mình, Suzdal hay hơn. Thứ nhất, đó là một thành phố cổ đẹp. Thứ hai, chúng mình sẽ biết thêm nhiều điều."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я согла́сна с Ма́шей. Хотя́ экску́рсия доро́же, она́ интере́снее.",
+        "vi": "Mình đồng ý với Masha. Tuy chuyến tham quan đắt hơn, nhưng thú vị hơn."
+      },
+      {
+        "speaker": "olya",
+        "ru": "А я не согла́сна. Наш бюдже́т — то́лько пять ты́сяч на челове́ка. На да́че бу́дет деше́вле.",
+        "vi": "Còn mình thì không đồng ý. Ngân sách của chúng ta chỉ năm nghìn mỗi người. Ở nhà nghỉ quê sẽ rẻ hơn."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Безусло́вно, де́ньги — ва́жный аргуме́нт. Одна́ко на да́че мы бу́дем про́сто сиде́ть.",
+        "vi": "Dĩ nhiên tiền là lý lẽ quan trọng. Tuy nhiên ở nhà nghỉ quê chúng mình chỉ ngồi không thôi."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Почему́ сиде́ть? Мо́жно гуля́ть в лесу́, игра́ть в волейбо́л, купа́ться.",
+        "vi": "Sao lại ngồi không? Có thể dạo trong rừng, chơi bóng chuyền, bơi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Купа́ться в ма́е? Я сомнева́юсь, что вода́ бу́дет тёплой!",
+        "vi": "Bơi vào tháng Năm á? Mình không chắc nước đã ấm đâu!"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Ла́дно, тут ты права́. Но, с мое́й то́чки зре́ния, о́тдых важне́е, чем экску́рсия.",
+        "vi": "Được rồi, chỗ này cậu đúng. Nhưng theo quan điểm của mình, nghỉ ngơi quan trọng hơn tham quan."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Несмотря́ на то, что мы спо́рим, мы все хоти́м пое́хать вме́сте. Дава́йте голосова́ть!",
+        "vi": "Mặc dù tranh luận, nhưng tất cả chúng mình đều muốn đi cùng nhau. Biểu quyết đi!"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Хорошо́. Кто за Су́здаль? Так, большинство́. Кто про́тив? Я одна́.",
+        "vi": "Được. Ai chọn Suzdal? Rồi, đa số. Ai phản đối? Một mình mình."
+      },
+      {
+        "speaker": "lan",
+        "ru": "О́ля, не обижа́йся! А ле́том пое́дем на да́чу, обеща́ю.",
+        "vi": "Olya, đừng giận nhé! Hè này mình đi nhà nghỉ quê, hứa đấy."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Запо́мню! Ита́к, вы́вод: в ма́е е́дем в Су́здаль.",
+        "vi": "Mình nhớ đấy! Vậy kết luận: tháng Năm chúng ta đi Suzdal."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Nhượng bộ: хотя́, несмотря́ на, но / одна́ко",
+      "id": "b1-21.g.khotya",
+      "summary": "Để nói «tuy… nhưng…», tiếng Nga có ba cách: (1) хотя́ + mệnh đề: Хотя́ экску́рсия доро́же, она́ интере́снее. (2) несмотря́ на + cách 4 (danh từ): Несмотря́ на дождь, мы пое́хали. Với mệnh đề: несмотря́ на то, что… (3) hai câu nối bằng но, одна́ко, зато́: Иде́я хоро́шая, одна́ко де́нег ма́ло. Chú ý: sau хотя́ KHÔNG thêm но ở vế sau như tiếng Việt.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba cách nói «tuy… nhưng…»",
+          "head": ["Cấu trúc", "Ví dụ"],
+          "rows": [
+            ["хотя́ + mệnh đề", "Хотя́ шёл дождь, мы пое́хали на о́зеро."],
+            ["несмотря́ на + cách 4", "Несмотря́ на дождь, мы пое́хали на о́зеро."],
+            ["несмотря́ на то, что + mệnh đề", "Несмотря́ на то, что шёл дождь, мы пое́хали."],
+            ["…, но / одна́ко …", "Шёл дождь, но мы пое́хали."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không dùng хотя́… но…",
+          "text": "Tiếng Việt nói «Tuy… nhưng…». Tiếng Nga chọn một trong hai: Хотя́ шёл дождь, мы пое́хали. hoặc Шёл дождь, но мы пое́хали. Câu «Хотя́ шёл дождь, но мы пое́хали» là lỗi hay gặp, chỉ thỉnh thoảng nghe trong khẩu ngữ."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "зато́: bù lại",
+          "text": "зато́ nhấn mạnh mặt tốt bù lại: Да́ча деше́вле, зато́ экску́рсия интере́снее."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Хотя́ экску́рсия доро́же, она́ интере́снее.",
+              "vi": "Tuy chuyến tham quan đắt hơn, nó thú vị hơn."
+            },
+            {
+              "ru": "Несмотря́ на дождь, мы пое́хали на о́зеро.",
+              "vi": "Mặc dù mưa, chúng mình vẫn ra hồ."
+            },
+            {
+              "ru": "Иде́я хоро́шая, одна́ко у нас ма́ло де́нег.",
+              "vi": "Ý hay, tuy nhiên chúng ta ít tiền."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng cặp «tuy… nhưng…» hoặc «mặc dù… vẫn…» với cả hai từ nối. Tiếng Nga chỉ dùng MỘT từ nối: хотя́ ở vế đầu hoặc но ở vế sau.",
+        "«Mặc dù trời mưa» có động từ; «несмотря́ на дождь» chỉ cần danh từ ở cách 4. Khi có động từ, thêm «то, что»: несмотря́ на то, что шёл дождь."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Bày tỏ, đồng ý, phản bác ý kiến",
+      "id": "b1-21.g.opinion",
+      "summary": "Nêu ý kiến: по-мо́ему, я ду́маю / счита́ю, что…, с мое́й то́чки зре́ния. Đồng ý: Я согла́сна (nữ) / согла́сен (nam) с тобо́й / с Ма́шей (cách 5). Безусло́вно. Ты права́. Phản bác lịch sự: Я не совсе́м согла́сна. Я сомнева́юсь, что… Мо́жет быть, но… Sắp xếp lý lẽ: во-пе́рвых, во-вторы́х, кро́ме того́, наприме́р; kết luận: ита́к, зна́чит.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Lời nói trong cuộc thảo luận",
+          "head": ["Mục đích", "Câu mẫu"],
+          "rows": [
+            ["Nêu ý kiến", "По-мо́ему… / С мое́й то́чки зре́ния…"],
+            ["Đồng ý", "Я согла́сна с тобо́й. / Безусло́вно."],
+            ["Phản bác nhẹ", "Я не совсе́м согла́сна. / Мо́жет быть, но…"],
+            ["Nghi ngờ", "Я сомнева́юсь, что…"],
+            ["Sắp xếp lý lẽ", "Во-пе́рвых… Во-вторы́х… Наприме́р…"],
+            ["Kết luận", "Ита́к… / Вы́вод: …"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "согла́сен với ai, về việc gì",
+          "text": "согла́сен / согла́сна с (cách 5) — với ai: с Ма́шей, с тобо́й. согла́сен на (cách 4) — chấp nhận việc gì: согла́сна на экску́рсию."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "По-мо́ему, Су́здаль лу́чше.",
+              "vi": "Theo mình, Suzdal hay hơn."
+            },
+            {
+              "ru": "Я согла́сна с Ма́шей.",
+              "vi": "Mình đồng ý với Masha."
+            },
+            {
+              "ru": "Я сомнева́юсь, что вода́ бу́дет тёплой.",
+              "vi": "Mình không chắc nước sẽ ấm."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Người Việt hay tránh nói thẳng «Tôi không đồng ý». Trong thảo luận ở Nga, phản bác thẳng nhưng lịch sự là bình thường: «Я не согла́сна, потому́ что…». Hãy luôn kèm lý do."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ИК-3 khi phản bác và hỏi lại",
+    "id": "b1-21.pr.ik3-objection",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi hỏi lại với ý ngạc nhiên hoặc phản bác («Купа́ться в ма́е?»), giọng lên cao rồi hạ gắt ở âm tiết được nhấn của từ chính (ИК-3): Купа́ться в ма́е? — lên ở âm tiết được nhấn của ма́е."
+      },
+      {
+        "kind": "p",
+        "text": "Trong câu «Почему́ сиде́ть?», từ để hỏi почему́ thường mang ИК-2, nhưng nếu nhấn vào сиде́ть để tỏ ý không đồng ý, giọng lên ở âm tiết được nhấn của сиде́ть (ИК-3)."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt thêm «á?», «hả?» ở cuối để hỏi lại. Tiếng Nga không có tiểu từ đó: chỉ dùng giọng lên ở từ chính."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Купа́ться в ма́е?",
+        "vi": "Bơi vào tháng Năm á?",
+        "ik": [
+          {
+            "word": "ма́е",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "ru": "Почему́ сиде́ть?",
+        "vi": "Sao lại ngồi không?",
+        "ik": [
+          {
+            "word": "сиде́ть",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "ru": "Я не совсе́м согла́сна.",
+        "vi": "Mình không hoàn toàn đồng ý."
+      },
+      {
+        "ru": "Кто за? Кто про́тив?",
+        "vi": "Ai đồng ý? Ai phản đối?",
+        "ik": [
+          {
+            "word": "за",
+            "type": 2
+          },
+          {
+            "word": "про́тив",
+            "type": 2
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-21.p17", "b1-21.p18", "b1-21.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-21.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "собра́ние",
+          "right": "cuộc họp"
+        },
+        {
+          "left": "аргуме́нт",
+          "right": "lý lẽ"
+        },
+        {
+          "left": "вы́вод",
+          "right": "kết luận"
+        },
+        {
+          "left": "бюдже́т",
+          "right": "ngân sách"
+        },
+        {
+          "left": "большинство́",
+          "right": "đa số"
+        },
+        {
+          "left": "преиму́щество",
+          "right": "ưu điểm"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "возрази́ть",
+          "right": "phản đối"
+        },
+        {
+          "left": "поддержа́ть",
+          "right": "ủng hộ"
+        },
+        {
+          "left": "проголосова́ть",
+          "right": "biểu quyết"
+        },
+        {
+          "left": "сомнева́ться",
+          "right": "nghi ngờ"
+        },
+        {
+          "left": "обсуди́ть",
+          "right": "thảo luận"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p03",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.khotya",
+      "difficulty": 1,
+      "text": "[[0]] шёл дождь, мы пое́хали на о́зеро.",
+      "translation": "Tuy trời mưa, chúng mình vẫn ra hồ.",
+      "gaps": [
+        {
+          "answers": ["Хотя́"],
+          "options": ["Хотя́", "Несмотря́ на", "Потому́ что"],
+          "traps": [
+            {
+              "answer": "Несмотря́ на",
+              "explain": "несмотря́ на cần danh từ hoặc «то, что»."
+            },
+            {
+              "answer": "Потому́ что",
+              "explain": "Đây là ý nhượng bộ, không phải nguyên nhân."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.khotya",
+      "difficulty": 1,
+      "text": "Несмотря́ на [[0]], мы пое́хали.",
+      "translation": "Mặc dù mưa, chúng mình vẫn đi.",
+      "gaps": [
+        {
+          "answers": ["дождь"],
+          "options": ["дождь", "дождя́", "дождём"],
+          "traps": [
+            {
+              "answer": "дождя́",
+              "explain": "несмотря́ на + cách 4: дождь."
+            },
+            {
+              "answer": "дождём",
+              "explain": "несмотря́ на + cách 4: дождь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.khotya",
+      "difficulty": 2,
+      "text": "Иде́я хоро́шая, [[0]] у нас ма́ло де́нег.",
+      "translation": "Ý hay, tuy nhiên chúng ta ít tiền.",
+      "gaps": [
+        {
+          "answers": ["одна́ко", "но"],
+          "options": ["одна́ко", "хотя́", "потому́ что"],
+          "traps": [
+            {
+              "answer": "хотя́",
+              "explain": "хотя́ đứng ở vế đầu; ở vế sau dùng но / одна́ко."
+            },
+            {
+              "answer": "потому́ что",
+              "explain": "Không phải nguyên nhân."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.opinion",
+      "difficulty": 2,
+      "text": "Я согла́сна с [[0]].",
+      "translation": "Mình đồng ý với Masha.",
+      "gaps": [
+        {
+          "answers": ["Ма́шей"],
+          "options": ["Ма́шей", "Ма́шу", "Ма́ши"],
+          "traps": [
+            {
+              "answer": "Ма́шу",
+              "explain": "согла́сна с + cách 5: Ма́шей."
+            },
+            {
+              "answer": "Ма́ши",
+              "explain": "согла́сна с + cách 5: Ма́шей."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.opinion",
+      "difficulty": 2,
+      "text": "С мое́й то́чки [[0]], э́то хоро́шая иде́я.",
+      "translation": "Theo quan điểm của mình, đó là ý hay.",
+      "gaps": [
+        {
+          "answers": ["зре́ния"],
+          "options": ["зре́ния", "зре́ние"],
+          "traps": [
+            {
+              "answer": "зре́ние",
+              "explain": "Cụm cố định: то́чка зре́ния (cách 2)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.opinion",
+      "difficulty": 2,
+      "text": "Кто [[0]] э́того предложе́ния?",
+      "translation": "Ai phản đối đề xuất này?",
+      "gaps": [
+        {
+          "answers": ["про́тив"],
+          "options": ["про́тив", "за", "с"],
+          "traps": [
+            {
+              "answer": "за",
+              "explain": "за + cách 4: за э́то предложе́ние (ủng hộ)."
+            },
+            {
+              "answer": "с",
+              "explain": "Cần про́тив + cách 2."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.opinion",
+      "difficulty": 2,
+      "text": "[[0]], э́то до́рого. Во-вторы́х, далеко́.",
+      "translation": "Thứ nhất, cái đó đắt. Thứ hai, xa.",
+      "gaps": [
+        {
+          "answers": ["Во-пе́рвых"],
+          "options": ["Во-пе́рвых", "Ита́к", "Одна́ко"],
+          "traps": [
+            {
+              "answer": "Ита́к",
+              "explain": "ита́к dùng khi kết luận."
+            },
+            {
+              "answer": "Одна́ко",
+              "explain": "одна́ко: tuy nhiên."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p10",
+      "type": "inflect",
+      "instruction": "Viết dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.opinion",
+      "difficulty": 2,
+      "text": "Я не совсе́м [[0]] с тобо́й.",
+      "translation": "Mình không hoàn toàn đồng ý với cậu (người nói là nữ).",
+      "gaps": [
+        {
+          "base": "согла́сен",
+          "form": "giống cái",
+          "answers": ["согла́сна"],
+          "traps": [
+            {
+              "answer": "согла́сен",
+              "explain": "Người nói là nữ → согла́сна."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.khotya",
+      "difficulty": 2,
+      "prompt": "Câu nào đúng chuẩn?",
+      "options": [
+        {
+          "text": "Хотя́ бы́ло хо́лодно, мы гуля́ли.",
+          "correct": true,
+          "explain": "Chỉ một từ nối хотя́."
+        },
+        {
+          "text": "Хотя́ бы́ло хо́лодно, но мы гуля́ли.",
+          "correct": false,
+          "explain": "Không dùng хотя́… но… trong văn chuẩn."
+        },
+        {
+          "text": "Несмотря́ на бы́ло хо́лодно, мы гуля́ли.",
+          "correct": false,
+          "explain": "Với mệnh đề cần «несмотря́ на то, что»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.opinion",
+      "difficulty": 2,
+      "prompt": "Bạn muốn phản bác nhẹ nhàng:",
+      "options": [
+        {
+          "text": "Я не совсе́м согла́сна, потому́ что…",
+          "correct": true,
+          "explain": "Phản bác lịch sự, có lý do."
+        },
+        {
+          "text": "Э́то глу́по!",
+          "correct": false,
+          "explain": "Thô lỗ, không lịch sự."
+        },
+        {
+          "text": "Безусло́вно, ты права́.",
+          "correct": false,
+          "explain": "Đó là đồng ý."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.khotya",
+      "difficulty": 2,
+      "source": "Шёл дождь, но мы пое́хали на о́зеро.",
+      "task": "Viết lại bằng хотя́.",
+      "answers": ["Хотя́ шёл дождь, мы пое́хали на о́зеро.", "Мы пое́хали на о́зеро, хотя́ шёл дождь."],
+      "traps": [
+        {
+          "answer": "Хотя́ шёл дождь, но мы пое́хали на о́зеро.",
+          "explain": "Bỏ но khi đã có хотя́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-21.g.khotya",
+      "difficulty": 2,
+      "explain": "несмотря́ на + cách 4: пого́ду.",
+      "sentence": "Несмотря́ на плоху́ю пого́ды, мы пое́хали.",
+      "errorIndex": 3,
+      "corrections": ["пого́ду"],
+      "translation": "Mặc dù thời tiết xấu, chúng mình vẫn đi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-21.g.opinion",
+      "difficulty": 2,
+      "sentence": "С мое́й то́чки зре́ния, о́тдых важне́е.",
+      "translation": "Theo quan điểm của mình, nghỉ ngơi quan trọng hơn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-21.g.khotya",
+      "difficulty": 2,
+      "prompt": "Tuy chuyến tham quan đắt hơn, nó thú vị hơn.",
+      "answers": [
+        "Хотя́ экску́рсия доро́же, она́ интере́снее.",
+        "Хотя́ экску́рсия доро́же, она́ бо́лее интере́сная.",
+        "Экску́рсия доро́же, но она́ интере́снее."
+      ],
+      "traps": [
+        {
+          "answer": "Хотя́ экску́рсия доро́же, но она́ интере́снее.",
+          "explain": "Bỏ но khi đã có хотя́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Купа́ться в ма́е?"
+      },
+      "prompt": "Người nói muốn nói gì?",
+      "options": [
+        {
+          "text": "Ngạc nhiên, không tin là bơi được vào tháng Năm",
+          "correct": true,
+          "explain": "Hỏi lại với ИК-3 thể hiện ngạc nhiên, phản bác."
+        },
+        {
+          "text": "Rủ đi bơi vào tháng Năm",
+          "correct": false,
+          "explain": "Không phải lời rủ."
+        },
+        {
+          "text": "Kể đã bơi vào tháng Năm",
+          "correct": false,
+          "explain": "Đây là câu hỏi lại."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "несмотря́, большинство́, аргуме́нт, возрази́ть, безусло́вно, преиму́щество, одна́ко, ита́к.",
+      "words": [
+        "несмотря́",
+        "большинство́",
+        "аргуме́нт",
+        "возрази́ть",
+        "безусло́вно",
+        "преиму́щество",
+        "одна́ко",
+        "ита́к"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong câu hỏi lại «Почему́ сиде́ть?» (ý phản bác), giọng lên ở đâu?",
+      "options": [
+        {
+          "text": "Ở từ сиде́ть",
+          "correct": true,
+          "explain": "Từ chính bị phản bác mang ИК-3."
+        },
+        {
+          "text": "Ở từ почему́",
+          "correct": false,
+          "explain": "Почему́ ở đây không phải trọng tâm."
+        },
+        {
+          "text": "Không lên ở đâu",
+          "correct": false,
+          "explain": "Câu hỏi lại cần giọng lên."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Ита́к, [[0]]: в ма́е е́дем в Су́здаль.",
+      "translation": "Vậy kết luận: tháng Năm đi Suzdal.",
+      "gaps": [
+        {
+          "answers": ["вы́вод"],
+          "options": ["вы́вод", "аргуме́нт", "бюдже́т"],
+          "traps": [
+            {
+              "answer": "аргуме́нт",
+              "explain": "аргуме́нт: lý lẽ."
+            },
+            {
+              "answer": "бюдже́т",
+              "explain": "бюдже́т: ngân sách."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Я сомнева́юсь» nghĩa là:",
+      "options": [
+        {
+          "text": "Mình không chắc, mình nghi ngờ.",
+          "correct": true,
+          "explain": "сомнева́ться: nghi ngờ."
+        },
+        {
+          "text": "Mình đồng ý.",
+          "correct": false,
+          "explain": "Đồng ý là согла́сна."
+        },
+        {
+          "text": "Mình phản đối.",
+          "correct": false,
+          "explain": "Phản đối là возража́ю."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Ита́к, начнём собра́ние.",
+        "По-мо́ему, Су́здаль лу́чше.",
+        "А я не согла́сна.",
+        "Дава́йте голосова́ть!",
+        "Ита́к, вы́вод: в ма́е е́дем в Су́здаль."
+      ],
+      "translation": [
+        "Vậy chúng ta bắt đầu họp.",
+        "Theo mình, Suzdal hay hơn.",
+        "Còn mình thì không đồng ý.",
+        "Biểu quyết đi!",
+        "Vậy kết luận: tháng Năm chúng ta đi Suzdal."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "На собра́нии студе́нты обсужда́ли, ну́жно ли открыва́ть библиоте́ку по воскресе́ньям. Большинство́ проголосова́ло за. Хотя́ не́которые возража́ли, потому́ что библиоте́карям то́же ну́жен о́тдых, ре́ктор поддержа́л э́ту иде́ю.",
+      "translation": "Ở cuộc họp, sinh viên thảo luận có nên mở thư viện vào Chủ nhật không. Đa số biểu quyết đồng ý. Tuy một số người phản đối vì thủ thư cũng cần nghỉ ngơi, hiệu trưởng đã ủng hộ ý này.",
+      "statements": [
+        {
+          "text": "Đa số sinh viên muốn thư viện mở cửa Chủ nhật.",
+          "answer": "true",
+          "explain": "Большинство́ проголосова́ло за."
+        },
+        {
+          "text": "Không ai phản đối.",
+          "answer": "false",
+          "explain": "не́которые возража́ли."
+        },
+        {
+          "text": "Thư viện sẽ mở cửa đến mười giờ tối.",
+          "answer": "ni",
+          "explain": "Bài không nói giờ mở cửa."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-21.g.opinion",
+      "difficulty": 2,
+      "prompt": "Mình đồng ý với cậu (người nói là nữ).",
+      "answers": ["Я согла́сна с тобо́й.", "Я с тобо́й согла́сна."],
+      "traps": [
+        {
+          "answer": "Я согла́сна тебя́.",
+          "explain": "согла́сна с + cách 5: с тобо́й."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-21.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn chủ trì cuộc họp và muốn kết thúc. Bạn nói:",
+      "options": [
+        {
+          "text": "Ита́к, вы́вод: большинство́ за экску́рсию.",
+          "correct": true,
+          "explain": "ита́к + вы́вод dùng để kết luận."
+        },
+        {
+          "text": "Во-пе́рвых, экску́рсия.",
+          "correct": false,
+          "explain": "во-пе́рвых dùng khi mở đầu lý lẽ."
+        },
+        {
+          "text": "Я сомнева́юсь.",
+          "correct": false,
+          "explain": "Không phải câu kết luận."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: tranh luận trên đài phát thanh",
+    "intro": "Một chương trình phát thanh sinh viên về chủ đề: sinh viên có nên đi làm khi đang học không?",
+    "audio": [
+      {
+        "ru": "Сего́дня в на́шей програ́мме — спор. Те́ма: ну́жно ли студе́нтам рабо́тать во вре́мя учёбы? Ма́ша счита́ет, что ну́жно. Во-пе́рвых, студе́нт получа́ет о́пыт. Во-вторы́х, у него́ есть свои́ де́ньги. О́ля возража́ет. По её мне́нию, хотя́ рабо́та даёт о́пыт, она́ меша́ет учи́ться: студе́нты устаю́т и пропуска́ют заня́тия. Ита́к, кто прав? Мы спроси́ли сто студе́нтов. Большинство́ согла́сно с Ма́шей, но то́лько е́сли рабо́тать не бо́льше двадцати́ часо́в в неде́лю.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Hôm nay chương trình của chúng tôi là một cuộc tranh luận. Chủ đề: sinh viên có nên đi làm khi đang học không? Masha cho rằng nên. Thứ nhất, sinh viên có kinh nghiệm. Thứ hai, có tiền riêng. Olya phản đối. Theo cô, tuy đi làm cho kinh nghiệm, nó cản trở việc học: sinh viên mệt và nghỉ học. Vậy ai đúng? Chúng tôi đã hỏi một trăm sinh viên. Đa số đồng ý với Masha, nhưng chỉ khi làm không quá hai mươi giờ một tuần.",
+    "exercises": [
+      {
+        "id": "b1-21.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Сего́дня в на́шей програ́мме — спор. Те́ма: ну́жно ли студе́нтам рабо́тать во вре́мя учёбы? Ма́ша счита́ет, что ну́жно. Во-пе́рвых, студе́нт получа́ет о́пыт. Во-вторы́х, у него́ есть свои́ де́ньги. О́ля возража́ет. По её мне́нию, хотя́ рабо́та даёт о́пыт, она́ меша́ет учи́ться: студе́нты устаю́т и пропуска́ют заня́тия. Ита́к, кто прав? Мы спроси́ли сто студе́нтов. Большинство́ согла́сно с Ма́шей, но то́лько е́сли рабо́тать не бо́льше двадцати́ часо́в в неде́лю.",
+          "voice": "xenia"
+        },
+        "prompt": "Ai cho rằng sinh viên nên đi làm?",
+        "options": [
+          {
+            "text": "Masha",
+            "correct": true,
+            "explain": "Ма́ша счита́ет, что ну́жно."
+          },
+          {
+            "text": "Olya",
+            "correct": false,
+            "explain": "Olya phản đối."
+          },
+          {
+            "text": "Không ai",
+            "correct": false,
+            "explain": "Masha ủng hộ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Сего́дня в на́шей програ́мме — спор. Те́ма: ну́жно ли студе́нтам рабо́тать во вре́мя учёбы? Ма́ша счита́ет, что ну́жно. Во-пе́рвых, студе́нт получа́ет о́пыт. Во-вторы́х, у него́ есть свои́ де́ньги. О́ля возража́ет. По её мне́нию, хотя́ рабо́та даёт о́пыт, она́ меша́ет учи́ться: студе́нты устаю́т и пропуска́ют заня́тия. Ита́к, кто прав? Мы спроси́ли сто студе́нтов. Большинство́ согла́сно с Ма́шей, но то́лько е́сли рабо́тать не бо́льше двадцати́ часо́в в неде́лю.",
+          "voice": "xenia"
+        },
+        "prompt": "Lý lẽ của Olya là gì?",
+        "options": [
+          {
+            "text": "Đi làm cản trở việc học",
+            "correct": true,
+            "explain": "она́ меша́ет учи́ться."
+          },
+          {
+            "text": "Lương quá thấp",
+            "correct": false,
+            "explain": "Bài không nói lương."
+          },
+          {
+            "text": "Không có việc cho sinh viên",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Сего́дня в на́шей програ́мме — спор. Те́ма: ну́жно ли студе́нтам рабо́тать во вре́мя учёбы? Ма́ша счита́ет, что ну́жно. Во-пе́рвых, студе́нт получа́ет о́пыт. Во-вторы́х, у него́ есть свои́ де́ньги. О́ля возража́ет. По её мне́нию, хотя́ рабо́та даёт о́пыт, она́ меша́ет учи́ться: студе́нты устаю́т и пропуска́ют заня́тия. Ита́к, кто прав? Мы спроси́ли сто студе́нтов. Большинство́ согла́сно с Ма́шей, но то́лько е́сли рабо́тать не бо́льше двадцати́ часо́в в неде́лю.",
+          "voice": "xenia"
+        },
+        "prompt": "Đa số sinh viên nghĩ gì?",
+        "options": [
+          {
+            "text": "Nên làm, nhưng không quá 20 giờ một tuần",
+            "correct": true,
+            "explain": "не бо́льше двадцати́ часо́в в неде́лю."
+          },
+          {
+            "text": "Không nên làm",
+            "correct": false,
+            "explain": "Đa số đồng ý với Masha."
+          },
+          {
+            "text": "Làm bao nhiêu cũng được",
+            "correct": false,
+            "explain": "Có giới hạn 20 giờ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я не совсе́м согла́сна с тобо́й.",
+          "voice": "xenia"
+        },
+        "answers": ["Я не совсе́м согла́сна с тобо́й."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: tham gia thảo luận",
+    "intro": "Nghe mẫu rồi đọc theo. Hỏi lại để phản bác: giọng lên ở từ chính (ИК-3).",
+    "lines": [
+      {
+        "ru": "По-мо́ему, Су́здаль лу́чше.",
+        "vi": "Theo mình, Suzdal hay hơn."
+      },
+      {
+        "ru": "Во-пе́рвых, э́то краси́вый ста́рый го́род.",
+        "vi": "Thứ nhất, đó là một thành phố cổ đẹp."
+      },
+      {
+        "ru": "Я не совсе́м согла́сна.",
+        "vi": "Mình không hoàn toàn đồng ý."
+      },
+      {
+        "ru": "Купа́ться в ма́е?",
+        "vi": "Bơi vào tháng Năm á?"
+      },
+      {
+        "ru": "Ита́к, вы́вод: в ма́е е́дем в Су́здаль.",
+        "vi": "Vậy kết luận: tháng Năm đi Suzdal."
+      }
+    ],
+    "tasks": [
+      "Chọn một chủ đề (học online hay học ở lớp; sống ký túc xá hay thuê nhà). Nêu ý kiến với hai lý lẽ: во-пе́рвых, во-вторы́х.",
+      "Nghe ý kiến ngược lại và phản bác lịch sự: Я не совсе́м согла́сна, потому́ что… Dùng хотя́ hoặc несмотря́ на ít nhất một lần.",
+      "Chủ trì một cuộc biểu quyết nhỏ: Кто за? Кто про́тив? Ита́к, вы́вод…"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: bài nghị luận ngắn",
+    "exercises": [
+      {
+        "id": "b1-21.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 90–130 từ về chủ đề «Ну́жно ли студе́нтам рабо́тать во вре́мя учёбы?». Nêu ý kiến, hai lý lẽ (во-пе́рвых, во-вторы́х), một ý kiến ngược lại và cách bạn phản bác, rồi kết luận (ита́к). Dùng хотя́ và несмотря́ на mỗi từ ít nhất một lần.",
+        "sample": "По-мо́ему, студе́нтам ну́жно рабо́тать, но немно́го. Во-пе́рвых, рабо́та даёт о́пыт, кото́рый пото́м помо́жет найти́ хоро́шую до́лжность. Во-вторы́х, студе́нт у́чится по́льзоваться свои́м вре́менем и деньга́ми. Не́которые счита́ют, что рабо́та меша́ет учёбе. Я не совсе́м согла́сна с э́тим. Хотя́ рабо́тать и учи́ться тру́дно, мно́гие мои́ друзья́ успева́ют всё. Ва́жно то́лько не рабо́тать сли́шком мно́го. Несмотря́ на уста́лость, мне нра́вится моя́ подрабо́тка в кафе́: я говорю́ по-ру́сски ка́ждый день. Ита́к, мой вы́вод: рабо́тать мо́жно и ну́жно, е́сли учёба остаётся на пе́рвом ме́сте.",
+        "sampleTranslation": "Theo mình, sinh viên nên đi làm, nhưng ít thôi. Thứ nhất, công việc cho kinh nghiệm, sau này giúp tìm được vị trí tốt. Thứ hai, sinh viên học cách sử dụng thời gian và tiền bạc của mình. Một số người cho rằng đi làm cản trở việc học. Mình không hoàn toàn đồng ý. Tuy vừa học vừa làm thì vất vả, nhiều bạn mình vẫn kịp làm hết mọi việc. Điều quan trọng là đừng làm quá nhiều. Mặc dù mệt, mình thích công việc làm thêm ở quán cà phê: ngày nào mình cũng nói tiếng Nga. Vậy kết luận của mình: có thể và nên đi làm, nếu việc học vẫn đứng hàng đầu.",
+        "criteria": [
+          "Có ý kiến rõ (по-мо́ему / я счита́ю), hai lý lẽ có во-пе́рвых, во-вторы́х.",
+          "Có ý kiến ngược lại và lời phản bác lịch sự.",
+          "Dùng đúng хотя́ (không thêm но) và несмотря́ на + cách 4 / то, что.",
+          "Có kết luận với ита́к; từ 90 từ trở lên."
+        ],
+        "minWords": 90,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-21.g.khotya",
+        "difficulty": 2,
+        "prompt": "Mặc dù mưa, chúng mình vẫn đi ra hồ.",
+        "answers": [
+          "Несмотря́ на дождь, мы пое́хали на о́зеро.",
+          "Хотя́ шёл дождь, мы пое́хали на о́зеро.",
+          "Несмотря́ на то, что шёл дождь, мы пое́хали на о́зеро."
+        ],
+        "traps": [
+          {
+            "answer": "Несмотря́ на дождя́, мы пое́хали на о́зеро.",
+            "explain": "несмотря́ на + cách 4: дождь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: tranh luận và họp lớp ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở trường đại học Nga, mỗi nhóm học có một ста́роста (lớp trưởng) lo việc giấy tờ, lịch học, liên lạc với văn phòng khoa. Những việc chung như đi chơi, tặng quà thầy cô thường được bàn và biểu quyết trong nhóm chat hoặc buổi họp ngắn."
+      },
+      {
+        "kind": "p",
+        "text": "Người Nga quen tranh luận thẳng thắn: nói «Я не согла́сна» không bị coi là bất lịch sự nếu có lý do. Ngắt lời nhẹ «Мо́жно я скажу́?» cũng thường gặp. Sau cuộc tranh luận, mọi người vẫn vui vẻ với nhau."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam nhiều sinh viên ngại phát biểu trái ý trước lớp. Ở Nga, thầy cô thường đánh giá cao người dám nêu ý kiến riêng và bảo vệ nó bằng lý lẽ."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["хотя́ + mệnh đề", "tuy (không thêm но)", "Хотя́ шёл дождь, мы пое́хали."],
+        ["несмотря́ на + cách 4", "mặc dù", "несмотря́ на дождь"],
+        ["несмотря́ на то, что…", "mặc dù (mệnh đề)", "несмотря́ на то, что шёл дождь"],
+        ["одна́ко, но, зато́", "tuy nhiên; bù lại", "Иде́я хоро́шая, одна́ко…"],
+        ["согла́сна с + cách 5", "đồng ý với ai", "согла́сна с Ма́шей"],
+        ["за + cách 4 / про́тив + cách 2", "ủng hộ / phản đối", "за экску́рсию, про́тив иде́и"],
+        ["во-пе́рвых, во-вторы́х, ита́к", "sắp xếp lý lẽ, kết luận", "Ита́к, вы́вод…"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-21.t01",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-21.g.khotya",
+        "difficulty": 1,
+        "text": "[[0]] бы́ло хо́лодно, мы гуля́ли.",
+        "translation": "Tuy trời lạnh, chúng mình vẫn đi dạo.",
+        "gaps": [
+          {
+            "answers": ["Хотя́"],
+            "options": ["Хотя́", "Потому́ что"],
+            "traps": [
+              {
+                "answer": "Потому́ что",
+                "explain": "Ý nhượng bộ → хотя́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-21.g.khotya",
+        "difficulty": 1,
+        "text": "Несмотря́ на [[0]], она́ пришла́.",
+        "translation": "Mặc dù bị ốm, cô ấy vẫn đến.",
+        "gaps": [
+          {
+            "answers": ["боле́знь"],
+            "options": ["боле́знь", "боле́зни"],
+            "traps": [
+              {
+                "answer": "боле́зни",
+                "explain": "несмотря́ на + cách 4."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-21.g.opinion",
+        "difficulty": 2,
+        "text": "Я согла́сна с [[0]].",
+        "translation": "Mình đồng ý với cậu.",
+        "gaps": [
+          {
+            "answers": ["тобо́й"],
+            "options": ["тобо́й", "тебя́"],
+            "traps": [
+              {
+                "answer": "тебя́",
+                "explain": "согла́сна с + cách 5: тобо́й."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-21.g.opinion",
+        "difficulty": 2,
+        "text": "Кто [[0]] э́то предложе́ние?",
+        "translation": "Ai ủng hộ đề xuất này?",
+        "gaps": [
+          {
+            "answers": ["за"],
+            "options": ["за", "про́тив"],
+            "traps": [
+              {
+                "answer": "про́тив",
+                "explain": "про́тив: phản đối, và đi với cách 2."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-21.g.opinion",
+        "difficulty": 2,
+        "text": "[[0]], мы реши́ли: е́дем в суббо́ту.",
+        "translation": "Vậy là chúng ta đã quyết: đi vào thứ bảy.",
+        "gaps": [
+          {
+            "answers": ["Ита́к"],
+            "options": ["Ита́к", "Во-пе́рвых"],
+            "traps": [
+              {
+                "answer": "Во-пе́рвых",
+                "explain": "Kết luận → ита́к."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«большинство́» là:",
+        "options": [
+          {
+            "text": "đa số",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "cuộc họp",
+            "correct": false,
+            "explain": "Cuộc họp là собра́ние."
+          },
+          {
+            "text": "ngân sách",
+            "correct": false,
+            "explain": "Ngân sách là бюдже́т."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-21.g.khotya",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng chuẩn?",
+        "options": [
+          {
+            "text": "Хотя́ он уста́л, он рабо́тал.",
+            "correct": true,
+            "explain": "Chỉ một từ nối."
+          },
+          {
+            "text": "Хотя́ он уста́л, но он рабо́тал.",
+            "correct": false,
+            "explain": "Bỏ но."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-21.g.khotya",
+        "difficulty": 2,
+        "source": "Хотя́ шёл снег, мы гуля́ли.",
+        "task": "Viết lại bằng несмотря́ на + danh từ.",
+        "answers": ["Несмотря́ на снег, мы гуля́ли."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-21.g.opinion",
+        "difficulty": 2,
+        "prompt": "Theo quan điểm của mình, đó là ý hay.",
+        "answers": ["С мое́й то́чки зре́ния, э́то хоро́шая иде́я.", "По-мо́ему, э́то хоро́шая иде́я."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-21.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-21.g.opinion",
+        "difficulty": 2,
+        "explain": "согла́сна с + cách 5: Ма́шей.",
+        "sentence": "Я согла́сна с Ма́ша.",
+        "errorIndex": 3,
+        "corrections": ["Ма́шей"],
+        "translation": "Mình đồng ý với Masha.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

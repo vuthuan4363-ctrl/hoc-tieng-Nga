@@ -7,6 +7,23 @@
 Chủ dự án yêu cầu (2026-12-27) soạn liên tục hết B1, mỗi khối một nhánh tách từ nhánh trước; gửi link compare của nhánh
 mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 71).
 
+### PR 3b-5 «B1 · Công việc» (nhánh `b1-cong-viec`, tách từ `b1-menh-lenh`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 74): B1-18 «Ищу́ рабо́ту» (-ся bị động; hậu tố -тель, -ница, -чик / -щик,
+      -ист), B1-19 «В о́фисе» (стоя́ть – ста́вить, лежа́ть – класть, висе́ть – ве́шать; dạng ngắn trạng thái), B1-20
+      «Официа́льное письмо́» (thư trang trọng, từ ngữ hành chính), B1-21 «По-мо́ему…» (хотя́, несмотря́ на, одна́ко; bày
+      tỏ, phản bác ý kiến). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu; chỉ giọng nữ; `reviewed: false`.
+- [x] 7 từ chuyển từ lexicon B2 về B1 (уважа́емый, несмотря́, одна́ко, вы́вод, сомнева́ться, большинство́, связь).
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 5 trọng âm sai trong bản nháp, đã sửa trước khi sinh
+      audio; verify:cross 5 bước 0 cảnh báo chưa xử lý (sửa «звоню́ о вака́нсии» thành «звоню́ по объявле́нию о вака́нсии», thêm dấu phẩy «Но, с мое́й то́чки зре́ния»; ghi lý do cho họ Нгуе́н, một cảnh báo dấu phẩy sai của LanguageTool và 15 câu dịch ngược do mô hình dịch hụt); Whisper 9122/9342 file đạt (97,6 %); 9 trong 484 file mới chưa đạt: 7 từ đơn
+      (стол, чаепи́тие, стро́иться, што́ра, уве́ренный, ру́сском, посла́ть) và 2 bài viết mẫu dài mà Whisper bỏ mất đoạn giữa;
+      cần nghe lại ở `#/admin/audio`.
+- [x] tsc, lint, prettier, vitest (607), build đều qua; e2e 385 qua, 1 bỏ qua (375 và 1280 px).
+- [x] Khối duyệt mẫu `b1-cong-viec` gồm B1-18…B1-21. Ảnh `docs/screenshots/b1-cong-viec/`.
+- [ ] Văn hoá B1-18…21: 8 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- [ ] Sau khi nhánh `toc-do-audio-de-bai` gộp: gộp `main` vào nhánh B1, thêm `promptRu` cho câu hỏi B1.
+- Tiếp theo: khối 3b-6, B1-22…B1-25, nhánh `b1-truyen-thong`.
+
 ### PR 3b-4 «B1 · Mệnh lệnh, phủ định, giả định, что́бы» (nhánh `b1-menh-lenh`, tách từ `b1-chuyen-dong-2`)
 
 - [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 72): B1-14 «Сове́ты врача́» (thể của mệnh lệnh; не + НСВ), B1-15 «Не забу́дь!»
@@ -19,7 +36,7 @@ mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 7
 - [x] tsc, lint, prettier, vitest (607), build đều qua; e2e 385 qua, 1 bỏ qua (375 và 1280 px).
 - [x] Khối duyệt mẫu `b1-menh-lenh` gồm B1-14…B1-17. Ảnh `docs/screenshots/b1-menh-lenh/`.
 - [ ] Văn hoá B1-14…17: 9 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
-- Tiếp theo: khối 3b-5, B1-18…B1-21 (công việc), nhánh `b1-cong-viec`.
+- Tiếp theo: khối 3b-5 (đã làm, xem trên).
 
 ### PR 3b-3b «B1 · Chuyển động có tiền tố, phần 2» (nhánh `b1-chuyen-dong-2`, tách từ `b1-chuyen-dong-1`)
 

@@ -1,0 +1,1933 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-20",
+  "level": "b1",
+  "order": 20,
+  "titleRu": "Официа́льное письмо́",
+  "titleVi": "Thư trang trọng · đơn từ, văn phong hành chính",
+  "minutes": 60,
+  "art": "message",
+  "topics": ["thư từ", "đơn từ", "văn phong trang trọng"],
+  "goals": [
+    "Viết một lá thư, lá đơn trang trọng đủ bố cục.",
+    "Đưa ra đề nghị lịch sự bằng Прошу́ + nguyên thể.",
+    "Thay từ thường ngày bằng từ trang trọng (сообщи́ть, предоста́вить, обрати́ться…).",
+    "Đọc to thư, thông báo với nhịp ngắt đúng."
+  ],
+  "vocab": [
+    {
+      "id": "oficialnyj",
+      "ru": "официа́льный",
+      "ipa": "ɐfʲɪt͡sɨˈalʲnɨj",
+      "vi": ["chính thức, trang trọng"],
+      "pos": "adj",
+      "forms": {
+        "fem": "официа́льная",
+        "neut": "официа́льное",
+        "plural": "официа́льные"
+      },
+      "examples": [
+        {
+          "ru": "Мне ну́жно написа́ть официа́льное письмо́.",
+          "vi": "Mình cần viết một lá thư trang trọng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvazhaemyj",
+      "ru": "уважа́емый",
+      "ipa": "ʊvɐˈʐajɪmɨj",
+      "vi": ["kính gửi, kính thưa; đáng kính"],
+      "pos": "adj",
+      "forms": {
+        "fem": "уважа́емая",
+        "neut": "уважа́емое",
+        "plural": "уважа́емые"
+      },
+      "note": "Mở đầu thư, phát biểu trang trọng. Thân mật: Дорого́й…",
+      "examples": [
+        {
+          "ru": "Уважа́емый Серге́й Никола́евич!",
+          "vi": "Kính gửi thầy Sergei Nikolaevich!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zayavlenie",
+      "ru": "заявле́ние",
+      "ipa": "zəjɪˈvlʲenʲɪje",
+      "vi": ["đơn (xin, đề nghị)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "заявле́ния",
+        "nomPl": "заявле́ния"
+      },
+      "note": "заявле́ние о (cách 6) / на (cách 4): заявле́ние на о́тпуск.",
+      "examples": [
+        {
+          "ru": "Я написа́ла заявле́ние в декана́т.",
+          "vi": "Mình đã viết đơn gửi văn phòng khoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "predostavit",
+      "ru": "предоста́вить",
+      "ipa": "prʲɪdɐˈstavʲɪtʲ",
+      "vi": ["cấp, cung cấp (trang trọng) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "предоста́влю",
+        "pres2sg": "предоста́вишь",
+        "pres3pl": "предоста́вят",
+        "pastM": "предоста́вил",
+        "pastF": "предоста́вила",
+        "pastPl": "предоста́вили"
+      },
+      "note": "предоста́влю, предоста́вишь. Thường ngày: дать.",
+      "examples": [
+        {
+          "ru": "Прошу́ предоста́вить мне друго́е ме́сто в общежи́тии.",
+          "vi": "Kính đề nghị cấp cho em một chỗ khác trong ký túc xá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rektor",
+      "ru": "ре́ктор",
+      "ipa": "ˈrʲektər",
+      "vi": ["hiệu trưởng (đại học)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "ре́ктора",
+        "nomPl": "ре́кторы"
+      },
+      "examples": [
+        {
+          "ru": "Ре́ктор подписа́л докуме́нт.",
+          "vi": "Hiệu trưởng đã ký văn bản."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kopiya",
+      "ru": "ко́пия",
+      "ipa": "ˈkopʲɪjə",
+      "vi": ["bản sao"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ко́пии",
+        "nomPl": "ко́пии"
+      },
+      "examples": [
+        {
+          "ru": "Ко́пию па́спорта прилага́ю.",
+          "vi": "Em gửi kèm bản sao hộ chiếu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podpis",
+      "ru": "по́дпись",
+      "ipa": "ˈpotpʲɪsʲ",
+      "vi": ["chữ ký"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "по́дписи",
+        "nomPl": "по́дписи"
+      },
+      "examples": [
+        {
+          "ru": "Внизу́ поста́вьте да́ту и по́дпись.",
+          "vi": "Bên dưới ghi ngày và ký tên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podpisat",
+      "ru": "подписа́ть",
+      "ipa": "pətpʲɪˈsatʲ",
+      "vi": ["ký (tên) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подпишу́",
+        "pres2sg": "подпи́шешь",
+        "pres3pl": "подпи́шут",
+        "pastM": "подписа́л",
+        "pastF": "подписа́ла",
+        "pastPl": "подписа́ли"
+      },
+      "note": "подпишу́, подпи́шешь. НСВ: подпи́сывать.",
+      "examples": [
+        {
+          "ru": "Подпиши́те, пожа́луйста, заявле́ние.",
+          "vi": "Xin anh chị ký vào đơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prilagat",
+      "ru": "прилага́ть",
+      "ipa": "prʲɪɫɐˈɡatʲ",
+      "vi": ["gửi kèm, đính kèm (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "prilozhit",
+      "forms": {
+        "pres1sg": "прилага́ю",
+        "pres2sg": "прилага́ешь",
+        "pres3pl": "прилага́ют",
+        "pastM": "прилага́л",
+        "pastF": "прилага́ла",
+        "pastPl": "прилага́ли"
+      },
+      "note": "прилага́ю, прилага́ешь. Cụm quen thuộc cuối thư: «…прилага́ю».",
+      "examples": [
+        {
+          "ru": "К письму́ прилага́ю ко́пию спра́вки.",
+          "vi": "Kèm theo thư là bản sao giấy chứng nhận."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prilozhit",
+      "ru": "приложи́ть",
+      "ipa": "prʲɪɫɐˈʐɨtʲ",
+      "vi": ["đính kèm (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "prilagat",
+      "forms": {
+        "pres1sg": "приложу́",
+        "pres2sg": "прило́жишь",
+        "pres3pl": "прило́жат",
+        "pastM": "приложи́л",
+        "pastF": "приложи́ла",
+        "pastPl": "приложи́ли"
+      },
+      "note": "приложу́, прило́жишь.",
+      "examples": [
+        {
+          "ru": "Не забу́дьте приложи́ть фо́то.",
+          "vi": "Đừng quên đính kèm ảnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "soobshchit",
+      "ru": "сообщи́ть",
+      "ipa": "səɐpˈɕːitʲ",
+      "vi": ["thông báo, báo tin (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "сообщу́",
+        "pres2sg": "сообщи́шь",
+        "pres3pl": "сообща́т",
+        "pastM": "сообщи́л",
+        "pastF": "сообщи́ла",
+        "pastPl": "сообщи́ли"
+      },
+      "note": "сообщу́, сообщи́шь. Thường ngày: сказа́ть, написа́ть.",
+      "examples": [
+        {
+          "ru": "Сообщи́те, пожа́луйста, когда́ мо́жно получи́ть спра́вку.",
+          "vi": "Xin cho biết khi nào có thể nhận giấy chứng nhận."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prodlit",
+      "ru": "продли́ть",
+      "ipa": "prɐˈdlʲitʲ",
+      "vi": ["gia hạn (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "продлю́",
+        "pres2sg": "продли́шь",
+        "pres3pl": "продля́т",
+        "pastM": "продли́л",
+        "pastF": "продли́ла",
+        "pastPl": "продли́ли"
+      },
+      "note": "продлю́, продли́шь.",
+      "examples": [
+        {
+          "ru": "Мне ну́жно продли́ть ви́зу.",
+          "vi": "Mình cần gia hạn thị thực."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mezhdunarodnyj",
+      "ru": "междунаро́дный",
+      "ipa": "mʲɪʐdʊnɐˈrodnɨj",
+      "vi": ["quốc tế"],
+      "pos": "adj",
+      "forms": {
+        "fem": "междунаро́дная",
+        "neut": "междунаро́дное",
+        "plural": "междунаро́дные"
+      },
+      "examples": [
+        {
+          "ru": "Обрати́тесь в междунаро́дный отде́л.",
+          "vi": "Anh chị hãy liên hệ phòng quốc tế."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obratitsya",
+      "ru": "обрати́ться",
+      "ipa": "əbrɐˈtʲit͡sə",
+      "vi": ["liên hệ, hỏi (trang trọng) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "обращу́сь",
+        "pres2sg": "обрати́шься",
+        "pres3pl": "обратя́тся",
+        "pastM": "обрати́лся",
+        "pastF": "обрати́лась",
+        "pastPl": "обрати́лись"
+      },
+      "note": "обращу́сь, обрати́шься. обрати́ться к (cách 3) / в (cách 4: cơ quan).",
+      "examples": [
+        {
+          "ru": "По э́тому вопро́су обрати́тесь к администра́тору.",
+          "vi": "Về vấn đề này xin liên hệ người quản lý."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rassmotret",
+      "ru": "рассмотре́ть",
+      "ipa": "rəsmɐˈtrʲetʲ",
+      "vi": ["xem xét (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "рассмотрю́",
+        "pres2sg": "рассмо́тришь",
+        "pres3pl": "рассмо́трят",
+        "pastM": "рассмотре́л",
+        "pastF": "рассмотре́ла",
+        "pastPl": "рассмотре́ли"
+      },
+      "note": "рассмотрю́, рассмо́тришь.",
+      "examples": [
+        {
+          "ru": "Прошу́ рассмотре́ть мою́ про́сьбу.",
+          "vi": "Kính đề nghị xem xét đề nghị của em."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vozmozhnost",
+      "ru": "возмо́жность",
+      "ipa": "vɐzˈmoʐnəsʲtʲ",
+      "vi": ["khả năng, cơ hội"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "возмо́жности",
+        "nomPl": "возмо́жности"
+      },
+      "examples": [
+        {
+          "ru": "Прошу́ рассмотре́ть возмо́жность перее́зда в другу́ю ко́мнату.",
+          "vi": "Kính đề nghị xem xét khả năng cho em chuyển sang phòng khác."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "izvinenie",
+      "ru": "извине́ние",
+      "ipa": "ɪzvʲɪˈnʲenʲɪje",
+      "vi": ["lời xin lỗi"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "извине́ния",
+        "nomPl": "извине́ния"
+      },
+      "examples": [
+        {
+          "ru": "Прими́те мои́ извине́ния.",
+          "vi": "Xin nhận lời xin lỗi của tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "v-svyazi-s",
+      "ru": "в связи́ с",
+      "ipa": "f‿svʲɪˈzʲi s",
+      "vi": ["do, vì (trang trọng)"],
+      "pos": "phrase",
+      "note": "в связи́ с + cách 5; в связи́ с тем, что + mệnh đề. Thường ngày: из-за, потому́ что.",
+      "examples": [
+        {
+          "ru": "В связи́ с боле́знью я не могу́ прийти́ на заня́тия.",
+          "vi": "Do bị ốm, em không thể đến lớp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oplata",
+      "ru": "опла́та",
+      "ipa": "ɐˈpɫatə",
+      "vi": ["việc thanh toán"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "опла́ты"
+      },
+      "examples": [
+        {
+          "ru": "Опла́та общежи́тия — до пя́того числа́.",
+          "vi": "Hạn đóng tiền ký túc xá là ngày mùng năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhaloba",
+      "ru": "жа́лоба",
+      "ipa": "ˈʐaɫəbə",
+      "vi": ["lời phàn nàn, đơn khiếu nại"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "жа́лобы",
+        "nomPl": "жа́лобы"
+      },
+      "examples": [
+        {
+          "ru": "Сосе́ди написа́ли жа́лобу на шум.",
+          "vi": "Hàng xóm đã viết đơn phàn nàn về tiếng ồn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shum",
+      "ru": "шум",
+      "ipa": "ʂum",
+      "vi": ["tiếng ồn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "шу́ма"
+      },
+      "examples": [
+        {
+          "ru": "В коридо́ре всю ночь шум.",
+          "vi": "Ngoài hành lang ồn suốt đêm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "s-uvazheniem",
+      "ru": "с уваже́нием",
+      "ipa": "s‿ʊvɐˈʐenʲɪjem",
+      "vi": ["trân trọng (cuối thư)"],
+      "pos": "phrase",
+      "note": "Đặt trước tên ở cuối thư trang trọng.",
+      "examples": [
+        {
+          "ru": "С уваже́нием, Лан Нгуе́н.",
+          "vi": "Trân trọng, Nguyễn Lan."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tema",
+      "ru": "те́ма",
+      "ipa": "ˈtʲemə",
+      "vi": ["chủ đề; tiêu đề (thư)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "те́мы",
+        "nomPl": "те́мы"
+      },
+      "note": "е đọc [e], т không mềm hẳn: [ˈtʲemə] / [ˈtɛmə].",
+      "examples": [
+        {
+          "ru": "Не забу́дь написа́ть те́му письма́.",
+          "vi": "Đừng quên ghi tiêu đề thư."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vlozhenie",
+      "ru": "вложе́ние",
+      "ipa": "vɫɐˈʐɛnʲɪje",
+      "vi": ["tệp đính kèm"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "вложе́ния",
+        "nomPl": "вложе́ния"
+      },
+      "examples": [
+        {
+          "ru": "Ко́пия па́спорта — во вложе́нии.",
+          "vi": "Bản sao hộ chiếu ở tệp đính kèm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "blagodarnyj",
+      "ru": "благода́рный",
+      "ipa": "bɫəɡɐˈdarnɨj",
+      "vi": ["biết ơn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "благода́рная",
+        "neut": "благода́рное",
+        "plural": "благода́рные"
+      },
+      "note": "Dạng ngắn: благода́рен, благода́рна, благода́рны. «Бу́ду благода́рен / благода́рна…» là câu kết lịch sự.",
+      "examples": [
+        {
+          "ru": "Бу́ду благода́рна за отве́т.",
+          "vi": "Em rất mong nhận được thư trả lời."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Viết thư cho văn phòng khoa",
+    "situation": "Lan muốn xin chuyển phòng ký túc xá vì quá ồn. Lan nhờ cô giáo Vera Ivanovna chỉ cách viết thư trang trọng gửi thầy trưởng văn phòng khoa.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "vera",
+        "name": "Ве́ра Ива́новна",
+        "role": "cô giáo tiếng Nga",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lan",
+        "ru": "Ве́ра Ива́новна, вы не могли́ бы мне помо́чь? Мне ну́жно написа́ть официа́льное письмо́ в декана́т.",
+        "vi": "Thưa cô Vera Ivanovna, cô giúp em được không ạ? Em cần viết một lá thư trang trọng gửi văn phòng khoa."
+      },
+      {
+        "speaker": "vera",
+        "ru": "Коне́чно. О чём письмо́?",
+        "vi": "Được chứ. Thư về việc gì em?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я хочу́ попроси́ть другу́ю ко́мнату в общежи́тии. У нас в коридо́ре всю ночь шум.",
+        "vi": "Em muốn xin một phòng khác trong ký túc xá. Ngoài hành lang chỗ em ồn suốt đêm."
+      },
+      {
+        "speaker": "vera",
+        "ru": "Поня́тно. Начни́ с обраще́ния: «Уважа́емый Серге́й Никола́евич!» Не «Приве́т» и не «Здра́вствуй».",
+        "vi": "Cô hiểu rồi. Em mở đầu bằng lời gọi: «Kính gửi thầy Sergei Nikolaevich!» Không viết «Chào thầy» hay «Chào bạn»."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А как написа́ть про́сьбу? «Да́йте мне, пожа́луйста, другу́ю ко́мнату»?",
+        "vi": "Thế viết lời đề nghị thế nào ạ? «Thầy cho em phòng khác đi ạ»?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "Так сли́шком про́сто. Лу́чше: «Прошу́ рассмотре́ть возмо́жность перее́зда в другу́ю ко́мнату».",
+        "vi": "Như thế đơn giản quá. Tốt hơn là: «Kính đề nghị thầy xem xét khả năng cho em chuyển sang phòng khác»."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А причи́ну на́до писа́ть?",
+        "vi": "Có cần viết lý do không ạ?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "Обяза́тельно. «В связи́ с тем, что…» — и коро́тко объясни́. И пиши́ «Вы» с большо́й бу́квы.",
+        "vi": "Nhất định phải có. «Do…» rồi giải thích ngắn gọn. Và viết «Вы» hoa nhé."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А что писа́ть в конце́?",
+        "vi": "Còn cuối thư thì viết gì ạ?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "«Бу́ду благода́рна за отве́т. С уваже́нием, Лан Нгуе́н». Пото́м да́та и по́дпись.",
+        "vi": "«Em rất mong nhận được thư trả lời. Trân trọng, Nguyễn Lan». Sau đó ghi ngày và ký tên."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ну́жно приложи́ть ко́пию па́спорта?",
+        "vi": "Có cần gửi kèm bản sao hộ chiếu không ạ?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "Е́сли про́сят — да. Тогда́ напиши́: «Ко́пию па́спорта прилага́ю».",
+        "vi": "Nếu họ yêu cầu thì có. Khi đó em viết: «Em xin gửi kèm bản sao hộ chiếu»."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я пошлю́ письмо́ на по́чту декана́та?",
+        "vi": "Em gửi thư vào hộp thư của văn phòng khoa ạ?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "Да. И не забу́дь те́му: «Про́сьба о перее́зде в другу́ю ко́мнату».",
+        "vi": "Ừ. Và đừng quên tiêu đề: «Đề nghị chuyển sang phòng khác»."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо огро́мное! Сего́дня же отпра́влю.",
+        "vi": "Em cảm ơn cô nhiều lắm! Ngay hôm nay em gửi ạ."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Bố cục và văn phong thư trang trọng",
+      "id": "b1-20.g.formal-letter",
+      "summary": "Thư trang trọng tiếng Nga có bố cục cố định: (1) lời gọi Уважа́емый / Уважа́емая + tên và phụ danh, dấu chấm than; (2) giới thiệu mình: Меня́ зову́т… / Я, …, студе́нтка…; (3) lời đề nghị: Прошу́ + nguyên thể (СВ); (4) lý do: в связи́ с + cách 5, в связи́ с тем, что…; (5) đính kèm: … прилага́ю; (6) câu kết: Бу́ду благода́рна за отве́т. Зара́нее благодарю́. (7) С уваже́нием, tên. Khi viết thư cho một người, nhiều người viết hoa Вы, Вас, Вам để tỏ lòng kính trọng.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Thân mật và trang trọng",
+          "head": ["Thân mật", "Trang trọng"],
+          "rows": [
+            ["Приве́т! / Здра́вствуй!", "Уважа́емый Серге́й Никола́евич!"],
+            ["Дай мне, пожа́луйста…", "Прошу́ предоста́вить мне…"],
+            ["Потому́ что у нас шу́мно…", "В связи́ с тем, что в коридо́ре шум…"],
+            ["Посыла́ю ко́пию.", "Ко́пию прилага́ю."],
+            ["Пока́!", "С уваже́нием, Лан Нгуе́н"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Прошу́ + nguyên thể СВ",
+          "text": "Lời đề nghị trang trọng thường là Прошу́ + nguyên thể СВ (việc cụ thể, một lần): Прошу́ продли́ть…, Прошу́ рассмотре́ть…, Прошу́ сообщи́ть… Khi người làm khác người viết, dùng Прошу́ Вас + nguyên thể hoặc прошу́, что́бы + quá khứ (B1-17)."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đừng dùng mệnh lệnh thẳng",
+          "text": "Trong thư trang trọng, «Да́йте!», «Сде́лайте!» nghe như ra lệnh. Thay bằng Прошу́…, Не могли́ бы Вы… (B1-16), Бу́ду благода́рна, е́сли…"
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Прошу́ рассмотре́ть возмо́жность перее́зда в другу́ю ко́мнату.",
+              "vi": "Kính đề nghị xem xét khả năng cho em chuyển sang phòng khác."
+            },
+            {
+              "ru": "В связи́ с боле́знью я не могу́ прийти́ на заня́тия.",
+              "vi": "Do bị ốm, em không thể đến lớp."
+            },
+            {
+              "ru": "Бу́ду благода́рна за отве́т.",
+              "vi": "Em rất mong nhận được thư trả lời."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Thư trang trọng tiếng Việt có «Kính gửi…», «Tôi tên là…», «Kính đề nghị…», «Trân trọng». Tiếng Nga có đủ các phần tương ứng: Уважа́емый…, Меня́ зову́т…, Прошу́…, С уваже́нием.",
+        "Tiếng Việt xưng hô theo vai (thầy – em). Tiếng Nga trong thư dùng Вы và tên kèm phụ danh, không dùng «thầy, cô»: Уважа́емый Серге́й Никола́евич, không phải «Уважа́емый учи́тель»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Từ ngữ trang trọng thay cho từ thường ngày",
+      "id": "b1-20.g.formal-verbs",
+      "summary": "Văn bản hành chính dùng một nhóm động từ, liên từ riêng. Hiểu cặp «thường ngày → trang trọng» giúp bạn đọc thông báo, mẫu đơn và tự viết thư: сказа́ть → сообщи́ть; дать → предоста́вить; спроси́ть, пойти́ к → обрати́ться к / в; посмотре́ть → рассмотре́ть; посла́ть вме́сте → приложи́ть / прилага́ть; потому́ что → в связи́ с тем, что; из-за → в связи́ с.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Thường ngày → trang trọng",
+          "head": ["Thường ngày", "Trang trọng", "Ví dụ"],
+          "rows": [
+            ["сказа́ть", "сообщи́ть", "Прошу́ сообщи́ть да́ту."],
+            ["дать", "предоста́вить", "Прошу́ предоста́вить спра́вку."],
+            ["пойти́ к, спроси́ть", "обрати́ться к / в", "Обрати́тесь в междунаро́дный отде́л."],
+            ["посмотре́ть", "рассмотре́ть", "Прошу́ рассмотре́ть заявле́ние."],
+            ["из-за", "в связи́ с", "в связи́ с боле́знью"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "обрати́ться к hay в?",
+          "text": "к + cách 3 cho người: обрати́ться к дека́ну. в + cách 4 cho cơ quan, phòng ban: обрати́ться в декана́т, в междунаро́дный отде́л."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Сообщи́те, пожа́луйста, когда́ мо́жно получи́ть спра́вку.",
+              "vi": "Xin cho biết khi nào có thể nhận giấy chứng nhận."
+            },
+            {
+              "ru": "По э́тому вопро́су обрати́тесь к администра́тору.",
+              "vi": "Về vấn đề này xin liên hệ người quản lý."
+            },
+            {
+              "ru": "Мне ну́жно продли́ть ви́зу.",
+              "vi": "Mình cần gia hạn thị thực."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt cũng đổi từ khi viết đơn: «cho» → «cấp», «hỏi» → «liên hệ», «vì» → «do». Tiếng Nga tương tự, nhưng nhiều động từ trang trọng đòi cách khác: обрати́ться к + cách 3, в связи́ с + cách 5."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Đọc to thư: ngắt nhịp",
+    "id": "b1-20.pr.phrasing",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi đọc to một lá thư hay thông báo, ngắt nhịp ở dấu phẩy, sau lời gọi và giữa các cụm ý. Mỗi cụm có một từ được nhấn; cuối cụm chưa hết ý lên giọng nhẹ (ИК-3), cuối câu hạ giọng (ИК-1)."
+      },
+      {
+        "kind": "p",
+        "text": "Lời gọi «Уважа́емый Серге́й Никола́евич!» đọc chậm, rõ, rồi dừng một nhịp trước khi vào nội dung."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Câu trang trọng tiếng Nga dài, nhiều từ nhiều âm tiết. Đừng đọc đều đều một hơi; chia thành cụm 3–5 từ, giữ trọng âm đúng trong từng từ."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Уважа́емый Серге́й Никола́евич!",
+        "vi": "Kính gửi thầy Sergei Nikolaevich!"
+      },
+      {
+        "ru": "Прошу́ рассмотре́ть возмо́жность перее́зда в другу́ю ко́мнату.",
+        "vi": "Kính đề nghị xem xét khả năng cho em chuyển phòng."
+      },
+      {
+        "ru": "В связи́ с тем, что в коридо́ре всю ночь шум, я не могу́ занима́ться.",
+        "vi": "Do ngoài hành lang ồn suốt đêm, em không học được."
+      },
+      {
+        "ru": "С уваже́нием, Лан Нгуе́н.",
+        "vi": "Trân trọng, Nguyễn Lan."
+      }
+    ],
+    "exercises": ["b1-20.p17", "b1-20.p18", "b1-20.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-20.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "заявле́ние",
+          "right": "đơn đề nghị"
+        },
+        {
+          "left": "ко́пия",
+          "right": "bản sao"
+        },
+        {
+          "left": "по́дпись",
+          "right": "chữ ký"
+        },
+        {
+          "left": "жа́лоба",
+          "right": "lời phàn nàn"
+        },
+        {
+          "left": "вложе́ние",
+          "right": "tệp đính kèm"
+        },
+        {
+          "left": "опла́та",
+          "right": "việc thanh toán"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p02",
+      "type": "match",
+      "instruction": "Nối từ thường ngày với từ trang trọng.",
+      "skill": "vocab",
+      "grammarPoint": "b1-20.g.formal-verbs",
+      "difficulty": 2,
+      "pairs": [
+        {
+          "left": "сказа́ть",
+          "right": "сообщи́ть"
+        },
+        {
+          "left": "дать",
+          "right": "предоста́вить"
+        },
+        {
+          "left": "посмотре́ть",
+          "right": "рассмотре́ть"
+        },
+        {
+          "left": "потому́ что",
+          "right": "в связи́ с тем, что"
+        },
+        {
+          "left": "Пока́!",
+          "right": "С уваже́нием"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p03",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 1,
+      "text": "[[0]] Серге́й Никола́евич!",
+      "translation": "Kính gửi thầy Sergei Nikolaevich!",
+      "gaps": [
+        {
+          "answers": ["Уважа́емый"],
+          "options": ["Уважа́емый", "Приве́т", "Дорого́й"],
+          "traps": [
+            {
+              "answer": "Приве́т",
+              "explain": "Thư trang trọng → Уважа́емый."
+            },
+            {
+              "answer": "Дорого́й",
+              "explain": "Дорого́й dùng với người thân quen."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 1,
+      "text": "[[0]] Ве́ра Ива́новна!",
+      "translation": "Kính gửi cô Vera Ivanovna!",
+      "gaps": [
+        {
+          "answers": ["Уважа́емая"],
+          "options": ["Уважа́емая", "Уважа́емый", "Уважа́емые"],
+          "traps": [
+            {
+              "answer": "Уважа́емый",
+              "explain": "Người nhận là nữ → Уважа́емая."
+            },
+            {
+              "answer": "Уважа́емые",
+              "explain": "Một người → số ít."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 2,
+      "text": "[[0]] продли́ть мне срок регистра́ции.",
+      "translation": "Kính đề nghị gia hạn đăng ký tạm trú cho em.",
+      "gaps": [
+        {
+          "answers": ["Прошу́"],
+          "options": ["Прошу́", "Да́йте", "Хочу́"],
+          "traps": [
+            {
+              "answer": "Да́йте",
+              "explain": "Mệnh lệnh thẳng không hợp thư trang trọng."
+            },
+            {
+              "answer": "Хочу́",
+              "explain": "Хочу́ nghe đòi hỏi; trong đơn dùng Прошу́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-verbs",
+      "difficulty": 2,
+      "text": "В связи́ с [[0]] я не могу́ прийти́.",
+      "translation": "Do bị ốm, em không đến được.",
+      "gaps": [
+        {
+          "answers": ["боле́знью"],
+          "options": ["боле́знью", "боле́знь", "боле́зни"],
+          "traps": [
+            {
+              "answer": "боле́знь",
+              "explain": "в связи́ с + cách 5: боле́знью."
+            },
+            {
+              "answer": "боле́зни",
+              "explain": "в связи́ с + cách 5: боле́знью."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-verbs",
+      "difficulty": 2,
+      "text": "По э́тому вопро́су обрати́тесь [[0]] дека́ну.",
+      "translation": "Về vấn đề này xin liên hệ trưởng khoa.",
+      "gaps": [
+        {
+          "answers": ["к"],
+          "options": ["к", "в", "на"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Với người: обрати́ться к + cách 3."
+            },
+            {
+              "answer": "на",
+              "explain": "Với người: обрати́ться к + cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-verbs",
+      "difficulty": 2,
+      "text": "Обрати́тесь [[0]] междунаро́дный отде́л.",
+      "translation": "Xin liên hệ phòng quốc tế.",
+      "gaps": [
+        {
+          "answers": ["в"],
+          "options": ["в", "к", "на"],
+          "traps": [
+            {
+              "answer": "к",
+              "explain": "Với cơ quan, phòng ban: обрати́ться в + cách 4."
+            },
+            {
+              "answer": "на",
+              "explain": "Nói в отде́л."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p09",
+      "type": "gap",
+      "instruction": "Chọn từ trang trọng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-verbs",
+      "difficulty": 2,
+      "text": "Прошу́ [[0]] мне спра́вку для ви́зы.",
+      "translation": "Kính đề nghị cấp cho em giấy chứng nhận để làm thị thực.",
+      "gaps": [
+        {
+          "answers": ["предоста́вить"],
+          "options": ["предоста́вить", "дать", "отда́ть"],
+          "traps": [
+            {
+              "answer": "дать",
+              "explain": "Đúng nghĩa nhưng thường ngày; trong đơn nên dùng предоста́вить."
+            },
+            {
+              "answer": "отда́ть",
+              "explain": "отда́ть: trả lại, đưa cho."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p10",
+      "type": "inflect",
+      "instruction": "Viết dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 2,
+      "text": "Бу́ду [[0]] за отве́т.",
+      "translation": "Em rất mong nhận được thư trả lời (người viết là nữ).",
+      "gaps": [
+        {
+          "base": "благода́рный",
+          "form": "dạng ngắn, giống cái",
+          "answers": ["благода́рна"],
+          "traps": [
+            {
+              "answer": "благода́рная",
+              "explain": "Sau бу́ду dùng dạng ngắn: благода́рна."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp nhất cho thư trang trọng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 2,
+      "prompt": "Bạn muốn xin giấy chứng nhận đang học ở trường:",
+      "options": [
+        {
+          "text": "Прошу́ предоста́вить мне спра́вку об учёбе.",
+          "correct": true,
+          "explain": "Прошу́ + nguyên thể СВ, từ trang trọng."
+        },
+        {
+          "text": "Дай спра́вку, пожа́луйста!",
+          "correct": false,
+          "explain": "Quá thân mật, dùng ты."
+        },
+        {
+          "text": "Я хочу́ спра́вку.",
+          "correct": false,
+          "explain": "Nghe như đòi hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p12",
+      "type": "mcq",
+      "instruction": "Chọn cách kết thư đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 2,
+      "prompt": "Cuối thư gửi trưởng khoa, bạn viết:",
+      "options": [
+        {
+          "text": "С уваже́нием, Лан Нгуе́н",
+          "correct": true,
+          "explain": "Câu kết chuẩn của thư trang trọng."
+        },
+        {
+          "text": "Пока́! Лан",
+          "correct": false,
+          "explain": "Thân mật, chỉ dùng với bạn bè."
+        },
+        {
+          "text": "Твоя́ Лан",
+          "correct": false,
+          "explain": "Dùng với người thân."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p13",
+      "type": "transform",
+      "instruction": "Viết lại cho trang trọng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-verbs",
+      "difficulty": 2,
+      "source": "Скажи́те, когда́ мо́жно получи́ть спра́вку.",
+      "task": "Thay động từ thường ngày bằng động từ trang trọng.",
+      "answers": [
+        "Сообщи́те, когда́ мо́жно получи́ть спра́вку.",
+        "Сообщи́те, пожа́луйста, когда́ мо́жно получи́ть спра́вку.",
+        "Прошу́ сообщи́ть, когда́ мо́жно получи́ть спра́вку."
+      ],
+      "traps": [
+        {
+          "answer": "Сообщи́, когда́ мо́жно получи́ть спра́вку.",
+          "explain": "Thư trang trọng dùng Вы: сообщи́те."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-20.g.formal-verbs",
+      "difficulty": 2,
+      "explain": "в связи́ с + cách 5: боле́знью.",
+      "sentence": "В связи́ с боле́знь я пропусти́ла заня́тия.",
+      "errorIndex": 3,
+      "corrections": ["боле́знью"],
+      "translation": "Do bị ốm em đã nghỉ học.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 2,
+      "sentence": "Прошу́ рассмотре́ть мою́ про́сьбу.",
+      "translation": "Kính đề nghị xem xét đề nghị của em.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 2,
+      "prompt": "Em gửi kèm bản sao hộ chiếu.",
+      "answers": ["Ко́пию па́спорта прилага́ю.", "Прилага́ю ко́пию па́спорта."],
+      "traps": [
+        {
+          "answer": "Ко́пию па́спорта приложи́ла.",
+          "explain": "Cụm cố định trong thư: «…прилага́ю» (НСВ, hiện tại)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "В связи́ с тем, что в коридо́ре всю ночь шум, я не могу́ занима́ться."
+      },
+      "prompt": "Người đọc ngắt nhịp ở đâu?",
+      "options": [
+        {
+          "text": "Sau «шум», trước «я не могу́…»",
+          "correct": true,
+          "explain": "Ngắt ở dấu phẩy, giữa hai vế."
+        },
+        {
+          "text": "Sau «В связи́»",
+          "correct": false,
+          "explain": "«в связи́ с тем, что» là một cụm, đọc liền."
+        },
+        {
+          "text": "Không ngắt chỗ nào",
+          "correct": false,
+          "explain": "Câu dài cần ngắt ở dấu phẩy."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "уважа́емый, заявле́ние, предоста́вить, рассмотре́ть, возмо́жность, по́дпись, сообщи́ть, благода́рна.",
+      "words": [
+        "уважа́емый",
+        "заявле́ние",
+        "предоста́вить",
+        "рассмотре́ть",
+        "возмо́жность",
+        "по́дпись",
+        "сообщи́ть",
+        "благода́рна"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Đọc lời gọi «Уважа́емый Серге́й Никола́евич!» thế nào?",
+      "options": [
+        {
+          "text": "Chậm, rõ, rồi dừng một nhịp",
+          "correct": true,
+          "explain": "Lời gọi đọc tách khỏi nội dung."
+        },
+        {
+          "text": "Thật nhanh, nối liền vào câu sau",
+          "correct": false,
+          "explain": "Lời gọi cần một nhịp dừng."
+        },
+        {
+          "text": "Nhấn vào mọi âm tiết",
+          "correct": false,
+          "explain": "Mỗi từ chỉ có một trọng âm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Внизу́ поста́вьте да́ту и [[0]].",
+      "translation": "Bên dưới ghi ngày và ký tên.",
+      "gaps": [
+        {
+          "answers": ["по́дпись"],
+          "options": ["по́дпись", "ко́пию", "те́му"],
+          "traps": [
+            {
+              "answer": "ко́пию",
+              "explain": "ко́пия: bản sao."
+            },
+            {
+              "answer": "те́му",
+              "explain": "те́ма: tiêu đề."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Мне ну́жно продли́ть ви́зу» nghĩa là:",
+      "options": [
+        {
+          "text": "Mình cần gia hạn thị thực.",
+          "correct": true,
+          "explain": "продли́ть: gia hạn."
+        },
+        {
+          "text": "Mình cần xin thị thực mới.",
+          "correct": false,
+          "explain": "Xin mới là получи́ть."
+        },
+        {
+          "text": "Mình bị mất thị thực.",
+          "correct": false,
+          "explain": "Mất là потеря́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các phần của lá thư theo đúng thứ tự.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Уважа́емый Серге́й Никола́евич!",
+        "Меня́ зову́т Лан Нгуе́н, я студе́нтка второ́го ку́рса.",
+        "Прошу́ рассмотре́ть возмо́жность перее́зда в другу́ю ко́мнату.",
+        "Бу́ду благода́рна за отве́т.",
+        "С уваже́нием, Лан Нгуе́н."
+      ],
+      "translation": [
+        "Kính gửi thầy Sergei Nikolaevich!",
+        "Em tên là Nguyễn Lan, sinh viên năm thứ hai.",
+        "Kính đề nghị thầy xem xét khả năng cho em chuyển sang phòng khác.",
+        "Em rất mong nhận được thư trả lời.",
+        "Trân trọng, Nguyễn Lan."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Уважа́емые студе́нты! Сообща́ем, что опла́та общежи́тия на сле́дующий семе́стр принима́ется до пятна́дцатого января́. Студе́нтам, кото́рым ну́жно продли́ть регистра́цию, необходи́мо обрати́ться в междунаро́дный отде́л до конца́ декабря́. При себе́ име́ть па́спорт и ко́пию ви́зы.",
+      "translation": "Các bạn sinh viên thân mến! Xin thông báo hạn đóng tiền ký túc xá học kỳ sau là ngày mười lăm tháng Giêng. Sinh viên cần gia hạn đăng ký tạm trú phải liên hệ phòng quốc tế trước cuối tháng Mười hai. Mang theo hộ chiếu và bản sao thị thực.",
+      "statements": [
+        {
+          "text": "Hạn đóng tiền ký túc xá là cuối tháng Mười hai.",
+          "answer": "false",
+          "explain": "до пятна́дцатого января́."
+        },
+        {
+          "text": "Cần mang bản sao thị thực đến phòng quốc tế.",
+          "answer": "true",
+          "explain": "При себе́ име́ть па́спорт и ко́пию ви́зы."
+        },
+        {
+          "text": "Tiền ký túc xá học kỳ sau tăng lên.",
+          "answer": "ni",
+          "explain": "Thông báo không nói về mức tiền."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-20.g.formal-letter",
+      "difficulty": 2,
+      "prompt": "Em rất mong nhận được thư trả lời (người viết là nữ).",
+      "answers": [
+        "Бу́ду благода́рна за отве́т.",
+        "Зара́нее благодарю́ за отве́т.",
+        "Бу́ду о́чень благода́рна за отве́т."
+      ],
+      "traps": [
+        {
+          "answer": "Бу́ду благода́рная за отве́т.",
+          "explain": "Sau бу́ду dùng dạng ngắn благода́рна."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-20.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn gọi đến văn phòng khoa để hỏi về đơn của mình. Bạn nói:",
+      "options": [
+        {
+          "text": "Здра́вствуйте! Я писа́ла заявле́ние о перее́зде. Вы не могли́ бы сообщи́ть, его́ уже́ рассмотре́ли?",
+          "correct": true,
+          "explain": "Lịch sự, rõ mục đích."
+        },
+        {
+          "text": "Приве́т! Ну что там с мои́м письмо́м?",
+          "correct": false,
+          "explain": "Quá suồng sã."
+        },
+        {
+          "text": "Рассмотри́те моё заявле́ние сейча́с же!",
+          "correct": false,
+          "explain": "Mệnh lệnh thẳng, thiếu lịch sự."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: văn phòng khoa trả lời",
+    "intro": "Văn phòng khoa gọi điện để lại lời nhắn trả lời đơn của Lan.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте, Лан! Э́то декана́т. Мы получи́ли Ва́ше заявле́ние и рассмотре́ли Ва́шу про́сьбу. В связи́ с тем, что на тре́тьем этаже́ есть свобо́дная ко́мната, мы мо́жем предоста́вить Вам ме́сто там с пе́рвого числа́. Пожа́луйста, обрати́тесь к коменда́нту общежи́тия до пя́тницы. При себе́ необходи́мо име́ть па́спорт. Опла́та за ко́мнату не изме́нится. Е́сли у Вас бу́дут вопро́сы, звони́те по э́тому но́меру.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chào em Lan! Đây là văn phòng khoa. Chúng tôi đã nhận đơn và xem xét đề nghị của em. Vì trên tầng ba có một phòng trống, chúng tôi có thể cấp cho em một chỗ ở đó từ mùng một. Em vui lòng liên hệ quản lý ký túc xá trước thứ sáu. Nhớ mang theo hộ chiếu. Tiền phòng không thay đổi. Nếu có câu hỏi, em gọi vào số này.",
+    "exercises": [
+      {
+        "id": "b1-20.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте, Лан! Э́то декана́т. Мы получи́ли Ва́ше заявле́ние и рассмотре́ли Ва́шу про́сьбу. В связи́ с тем, что на тре́тьем этаже́ есть свобо́дная ко́мната, мы мо́жем предоста́вить Вам ме́сто там с пе́рвого числа́. Пожа́луйста, обрати́тесь к коменда́нту общежи́тия до пя́тницы. При себе́ необходи́мо име́ть па́спорт. Опла́та за ко́мнату не изме́нится. Е́сли у Вас бу́дут вопро́сы, звони́те по э́тому но́меру.",
+          "voice": "xenia"
+        },
+        "prompt": "Đơn của Lan có được chấp nhận không?",
+        "options": [
+          {
+            "text": "Có, Lan được chỗ mới",
+            "correct": true,
+            "explain": "мы мо́жем предоста́вить Вам ме́сто."
+          },
+          {
+            "text": "Không",
+            "correct": false,
+            "explain": "Văn phòng khoa đồng ý."
+          },
+          {
+            "text": "Chưa xem xét",
+            "correct": false,
+            "explain": "Họ đã рассмотре́ли."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте, Лан! Э́то декана́т. Мы получи́ли Ва́ше заявле́ние и рассмотре́ли Ва́шу про́сьбу. В связи́ с тем, что на тре́тьем этаже́ есть свобо́дная ко́мната, мы мо́жем предоста́вить Вам ме́сто там с пе́рвого числа́. Пожа́луйста, обрати́тесь к коменда́нту общежи́тия до пя́тницы. При себе́ необходи́мо име́ть па́спорт. Опла́та за ко́мнату не изме́нится. Е́сли у Вас бу́дут вопро́сы, звони́те по э́тому но́меру.",
+          "voice": "xenia"
+        },
+        "prompt": "Phòng mới ở tầng mấy?",
+        "options": [
+          {
+            "text": "Tầng ba",
+            "correct": true,
+            "explain": "на тре́тьем этаже́."
+          },
+          {
+            "text": "Tầng hai",
+            "correct": false,
+            "explain": "Bài nói тре́тьем."
+          },
+          {
+            "text": "Tầng một",
+            "correct": false,
+            "explain": "Bài nói тре́тьем."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте, Лан! Э́то декана́т. Мы получи́ли Ва́ше заявле́ние и рассмотре́ли Ва́шу про́сьбу. В связи́ с тем, что на тре́тьем этаже́ есть свобо́дная ко́мната, мы мо́жем предоста́вить Вам ме́сто там с пе́рвого числа́. Пожа́луйста, обрати́тесь к коменда́нту общежи́тия до пя́тницы. При себе́ необходи́мо име́ть па́спорт. Опла́та за ко́мнату не изме́нится. Е́сли у Вас бу́дут вопро́сы, звони́те по э́тому но́меру.",
+          "voice": "xenia"
+        },
+        "prompt": "Lan phải làm gì trước thứ sáu?",
+        "options": [
+          {
+            "text": "Liên hệ quản lý ký túc xá",
+            "correct": true,
+            "explain": "обрати́тесь к коменда́нту общежи́тия до пя́тницы."
+          },
+          {
+            "text": "Đóng tiền phòng mới",
+            "correct": false,
+            "explain": "Tiền phòng không đổi."
+          },
+          {
+            "text": "Viết đơn khác",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Прошу́ рассмотре́ть мою́ про́сьбу.",
+          "voice": "xenia"
+        },
+        "answers": ["Прошу́ рассмотре́ть мою́ про́сьбу."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: đọc to thư và gọi điện lịch sự",
+    "intro": "Nghe mẫu rồi đọc theo, ngắt nhịp ở dấu phẩy. Giữ trọng âm trong từ dài.",
+    "lines": [
+      {
+        "ru": "Уважа́емый Серге́й Никола́евич!",
+        "vi": "Kính gửi thầy Sergei Nikolaevich!"
+      },
+      {
+        "ru": "Меня́ зову́т Лан Нгуе́н, я студе́нтка второ́го ку́рса.",
+        "vi": "Em tên là Nguyễn Lan, sinh viên năm thứ hai."
+      },
+      {
+        "ru": "Прошу́ рассмотре́ть возмо́жность перее́зда в другу́ю ко́мнату.",
+        "vi": "Kính đề nghị xem xét khả năng cho em chuyển phòng."
+      },
+      {
+        "ru": "Бу́ду благода́рна за отве́т.",
+        "vi": "Em rất mong nhận được thư trả lời."
+      },
+      {
+        "ru": "С уваже́нием, Лан Нгуе́н.",
+        "vi": "Trân trọng, Nguyễn Lan."
+      }
+    ],
+    "tasks": [
+      "Đọc to lá thư mẫu ở phần Viết, ngắt nhịp đúng ở các dấu phẩy và sau lời gọi.",
+      "Gọi điện đến phòng quốc tế: giới thiệu mình, nói bạn cần gì (gia hạn đăng ký, xin giấy chứng nhận) và hỏi cần mang giấy tờ gì.",
+      "Chuyển ba câu thân mật sang trang trọng: «Дай спра́вку», «Скажи́, когда́…», «Я не пришла́, потому́ что боле́ла»."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: thư đề nghị trang trọng",
+    "exercises": [
+      {
+        "id": "b1-20.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết thư 70–110 từ gửi phòng quốc tế hoặc văn phòng khoa: xin giấy chứng nhận đang học, xin gia hạn đăng ký tạm trú, hoặc xin nghỉ học vì lý do sức khoẻ. Đủ bảy phần: lời gọi, giới thiệu, đề nghị, lý do, đính kèm, câu kết, ký tên.",
+        "sample": "Уважа́емая Ни́на Никола́евна! Меня́ зову́т Лан Нгуе́н, я студе́нтка второ́го ку́рса. Прошу́ предоста́вить мне спра́вку о том, что я учу́сь в университе́те. В связи́ с тем, что в ма́рте мне ну́жно продли́ть ви́зу, спра́вка необходи́ма мне до конца́ февраля́. Ко́пию па́спорта прилага́ю. Сообщи́те, пожа́луйста, когда́ и где мо́жно бу́дет получи́ть спра́вку. Е́сли ну́жны други́е докуме́нты, я гото́ва их предоста́вить. Бу́ду благода́рна за отве́т. С уваже́нием, Лан Нгуе́н. 27.12.2026.",
+        "sampleTranslation": "Kính gửi cô Nina Nikolaevna! Em tên là Nguyễn Lan, sinh viên năm thứ hai. Kính đề nghị cấp cho em giấy chứng nhận em đang học tại trường. Do tháng Ba em cần gia hạn thị thực, em cần giấy này trước cuối tháng Hai. Em xin gửi kèm bản sao hộ chiếu. Xin cô cho biết khi nào và ở đâu em có thể nhận giấy. Nếu cần giấy tờ khác, em sẵn sàng bổ sung. Em rất mong nhận được thư trả lời. Trân trọng, Nguyễn Lan. 27.12.2026.",
+        "criteria": [
+          "Đủ bảy phần: lời gọi, giới thiệu, đề nghị, lý do, đính kèm, câu kết, ký tên (và ngày).",
+          "Lời đề nghị dùng Прошу́ + nguyên thể СВ hoặc Не могли́ бы Вы…, không dùng mệnh lệnh thẳng.",
+          "Có ít nhất hai từ trang trọng (сообщи́ть, предоста́вить, в связи́ с, прилага́ю…), đúng cách đi kèm.",
+          "Từ 70 từ trở lên, xưng Вы nhất quán."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-20.g.formal-verbs",
+        "difficulty": 2,
+        "prompt": "Xin cho biết khi nào có thể nhận giấy chứng nhận.",
+        "answers": [
+          "Сообщи́те, пожа́луйста, когда́ мо́жно получи́ть спра́вку.",
+          "Сообщи́те, когда́ мо́жно получи́ть спра́вку.",
+          "Прошу́ сообщи́ть, когда́ мо́жно получи́ть спра́вку."
+        ],
+        "traps": [
+          {
+            "answer": "Скажи́, когда́ мо́жно получи́ть спра́вку.",
+            "explain": "Thư trang trọng: Вы và động từ trang trọng сообщи́те."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: thư từ hành chính ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong trường đại học Nga, nhiều việc cần đơn viết (заявле́ние): xin chuyển phòng, xin nghỉ học, xin giấy chứng nhận, xin học lại. Đơn thường viết theo mẫu, ở góc trên bên phải ghi gửi ai (Ре́ктору…, Дека́ну…) và từ ai (от студе́нтки…), ở giữa là chữ «Заявле́ние»."
+      },
+      {
+        "kind": "p",
+        "text": "Trong thư gửi một người, nhiều người viết hoa Вы, Вас, Вам để tỏ lòng kính trọng. Ngày tháng ghi theo thứ tự ngày.tháng.năm, giống Việt Nam: 27.12.2026."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Đơn ở Việt Nam mở đầu bằng «Cộng hoà xã hội chủ nghĩa Việt Nam…» và «Kính gửi». Đơn ở Nga không có quốc hiệu; phần «gửi ai, từ ai» viết ở góc trên bên phải, rồi mới đến chữ «Заявле́ние»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Phần thư", "Mẫu", "Ghi chú"],
+      "rows": [
+        ["Lời gọi", "Уважа́емый / Уважа́емая + tên, phụ danh!", "không dùng «thầy, cô»"],
+        ["Đề nghị", "Прошу́ + nguyên thể СВ", "Прошу́ рассмотре́ть…"],
+        ["Lý do", "в связи́ с + cách 5; в связи́ с тем, что…", "в связи́ с боле́знью"],
+        ["Đính kèm", "… прилага́ю", "Ко́пию па́спорта прилага́ю."],
+        [
+          "Câu kết",
+          "Бу́ду благода́рна за отве́т. С уваже́нием, …",
+          "dạng ngắn благода́рен / благода́рна"
+        ],
+        [
+          "Từ trang trọng",
+          "сообщи́ть, предоста́вить, обрати́ться к / в, рассмотре́ть",
+          "thay сказа́ть, дать, спроси́ть, посмотре́ть"
+        ]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-20.t01",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-20.g.formal-letter",
+        "difficulty": 1,
+        "text": "[[0]] Ни́на Никола́евна!",
+        "translation": "Kính gửi cô Nina Nikolaevna!",
+        "gaps": [
+          {
+            "answers": ["Уважа́емая"],
+            "options": ["Уважа́емая", "Уважа́емый"],
+            "traps": [
+              {
+                "answer": "Уважа́емый",
+                "explain": "Người nhận là nữ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t02",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-20.g.formal-letter",
+        "difficulty": 1,
+        "text": "[[0]] предоста́вить мне спра́вку.",
+        "translation": "Kính đề nghị cấp cho em giấy chứng nhận.",
+        "gaps": [
+          {
+            "answers": ["Прошу́"],
+            "options": ["Прошу́", "Да́йте"],
+            "traps": [
+              {
+                "answer": "Да́йте",
+                "explain": "Mệnh lệnh thẳng không hợp thư trang trọng."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-20.g.formal-verbs",
+        "difficulty": 2,
+        "text": "В связи́ с [[0]] я не могу́ прийти́ на экза́мен.",
+        "translation": "Do bị ốm, em không thể đến dự thi.",
+        "gaps": [
+          {
+            "answers": ["боле́знью"],
+            "options": ["боле́знью", "боле́зни"],
+            "traps": [
+              {
+                "answer": "боле́зни",
+                "explain": "в связи́ с + cách 5."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-20.g.formal-verbs",
+        "difficulty": 2,
+        "text": "Обрати́тесь [[0]] декана́т.",
+        "translation": "Xin liên hệ văn phòng khoa.",
+        "gaps": [
+          {
+            "answers": ["в"],
+            "options": ["в", "к"],
+            "traps": [
+              {
+                "answer": "к",
+                "explain": "Với cơ quan: обрати́ться в + cách 4."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t05",
+        "type": "gap",
+        "instruction": "Chọn từ trang trọng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-20.g.formal-verbs",
+        "difficulty": 2,
+        "text": "Прошу́ [[0]] мне да́ту экза́мена.",
+        "translation": "Kính đề nghị thông báo cho em ngày thi.",
+        "gaps": [
+          {
+            "answers": ["сообщи́ть"],
+            "options": ["сообщи́ть", "сказа́ть"],
+            "traps": [
+              {
+                "answer": "сказа́ть",
+                "explain": "Trong thư trang trọng dùng сообщи́ть."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Ко́пию па́спорта прилага́ю» nghĩa là:",
+        "options": [
+          {
+            "text": "Em xin gửi kèm bản sao hộ chiếu.",
+            "correct": true,
+            "explain": "прилага́ть: gửi kèm."
+          },
+          {
+            "text": "Em bị mất hộ chiếu.",
+            "correct": false,
+            "explain": "Không đúng."
+          },
+          {
+            "text": "Em cần làm hộ chiếu mới.",
+            "correct": false,
+            "explain": "Không đúng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu kết đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-20.g.formal-letter",
+        "difficulty": 1,
+        "prompt": "Kết thư gửi trưởng khoa:",
+        "options": [
+          {
+            "text": "С уваже́нием, Лан Нгуе́н.",
+            "correct": true,
+            "explain": "Câu kết trang trọng."
+          },
+          {
+            "text": "Пока́, Лан.",
+            "correct": false,
+            "explain": "Quá thân mật."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t08",
+        "type": "transform",
+        "instruction": "Viết lại cho trang trọng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-20.g.formal-verbs",
+        "difficulty": 2,
+        "source": "Да́йте мне, пожа́луйста, другу́ю ко́мнату.",
+        "task": "Dùng Прошу́ + предоста́вить.",
+        "answers": [
+          "Прошу́ предоста́вить мне другу́ю ко́мнату.",
+          "Прошу́ Вас предоста́вить мне другу́ю ко́мнату."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-20.g.formal-letter",
+        "difficulty": 2,
+        "prompt": "Kính đề nghị xem xét đề nghị của em.",
+        "answers": ["Прошу́ рассмотре́ть мою́ про́сьбу.", "Прошу́ Вас рассмотре́ть мою́ про́сьбу."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-20.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-20.g.formal-verbs",
+        "difficulty": 2,
+        "explain": "обрати́ться к + cách 3: дека́ну.",
+        "sentence": "Я обрати́лась к дека́н с про́сьбой.",
+        "errorIndex": 3,
+        "corrections": ["дека́ну"],
+        "translation": "Em đã liên hệ trưởng khoa với một đề nghị.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
