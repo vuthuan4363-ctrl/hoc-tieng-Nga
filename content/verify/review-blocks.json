@@ -1,0 +1,46 @@
+{
+  "$comment": "Lấy mẫu cho chế độ «Duyệt mẫu» (#/admin/review, PLAN-B1 mục 8.3). Duyệt toàn bộ: Unit đầu mỗi khối, đề thi thử, câu bị máy đánh dấu. Còn lại lấy ngẫu nhiên `rate` theo hạt giống `seed` (đổi hạt giống là đổi mẫu). Khối đạt khi mẫu có dưới `maxSeriousPer100` lỗi nặng trên 100 câu.",
+  "seed": "3b-0",
+  "rate": 0.15,
+  "maxSeriousPer100": 2,
+  "blocks": [
+    {
+      "id": "a2-cach-so-it",
+      "level": "a2",
+      "title": "A2 · Cách số ít, đại từ",
+      "units": ["a2-01", "a2-02", "a2-03", "a2-04", "a2-05"]
+    },
+    {
+      "id": "a2-cach-so-nhieu",
+      "level": "a2",
+      "title": "A2 · Cách số nhiều, số đếm",
+      "units": ["a2-06", "a2-07", "a2-08"]
+    },
+    {
+      "id": "a2-the-dong-tu",
+      "level": "a2",
+      "title": "A2 · Thể động từ, mệnh lệnh, мочь / на́до",
+      "units": ["a2-09", "a2-10", "a2-11", "a2-12"]
+    },
+    {
+      "id": "a2-chuyen-dong",
+      "level": "a2",
+      "title": "A2 · Động từ chuyển động",
+      "units": ["a2-13", "a2-14", "a2-15", "a2-16", "a2-17"]
+    },
+    {
+      "id": "a2-cau-phuc",
+      "level": "a2",
+      "title": "A2 · So sánh, câu phức, lời gián tiếp",
+      "units": ["a2-18", "a2-19", "a2-20"]
+    },
+    {
+      "id": "a2-thoi-gian",
+      "level": "a2",
+      "title": "A2 · Thời gian, tiểu sử, -ся, ôn tập",
+      "units": ["a2-21", "a2-22", "a2-23", "a2-24"]
+    },
+    { "id": "a2-thu-vien", "level": "a2", "title": "A2 · Thư viện đọc", "library": true },
+    { "id": "a2-thi-thu", "level": "a2", "title": "A2 · Thi thử Базовый", "exam": true }
+  ]
+}

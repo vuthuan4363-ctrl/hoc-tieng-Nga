@@ -127,3 +127,11 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     số Unit, ba phần ngữ pháp thêm, thứ tự PR, tác phẩm hết bản quyền, dạng bài `cloze-text`, người duyệt bản ngữ và
     ngưỡng duyệt mẫu, công cụ soát chạy lúc build. Định dạng đề ТРКИ-1 (số câu, thời gian) vẫn là ước tính, như câu 3
     và câu 12.
+20. **Kho câu Tatoeba không dùng được** (3b-0, 27/12/2026). PLAN-B1 mục 8.2 định dùng Tatoeba (CC BY 2.0 FR) cho bước 7
+    «kết hợp từ có thật». Ba bản trên Hugging Face đều không dùng được trong môi trường build: `Helsinki-NLP/tatoeba_mt`
+    bị khoá (cần đăng nhập, HTTP 401); `Helsinki-NLP/tatoeba` tải dữ liệu từ `object.pouta.csc.fi`, máy chủ ngoài danh
+    sách được phép; `wecover/OPUS_Tatoeba` không ghi giấy phép (theo quy tắc «nguồn chưa rõ giấy phép thì không dùng»).
+    **Đã làm:** bước 7 chỉ dùng một phần Wikipedia tiếng Nga (CC BY-SA 3.0 / GFDL, 92 622 bài). Wikipedia ít lời nói
+    hằng ngày, nên cụm khẩu ngữ hay bị báo «không gặp»; mỗi cảnh báo vẫn được đọc và ghi lý do. **Câu hỏi:** anh có muốn
+    mở host `downloads.tatoeba.org` (bản xuất chính thức của Tatoeba, CC BY 2.0 FR) để thêm câu khẩu ngữ không? Nếu
+    có, bước 7 sẽ đếm thêm trên kho đó; không cần đổi gì khác.

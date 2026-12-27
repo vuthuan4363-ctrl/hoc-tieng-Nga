@@ -18,6 +18,7 @@ import type {
   PlacementItem,
   ReferenceFile,
   ReviewItem,
+  ReviewSampleFile,
   StoryFile,
   Unit,
 } from '../../content/schema';
@@ -49,6 +50,7 @@ export const loadReference = (level: Level) =>
   getJson<ReferenceFile>(`data/${level}/reference.json`);
 export const loadDemo = () => getJson<DemoFile>('data/common/demo.json');
 export const loadReviewIndex = () => getJson<ReviewItem[]>('data/common/review-index.json');
+export const loadReviewSample = () => getJson<ReviewSampleFile>('data/common/review-sample.json');
 export const loadAudioIndex = () => getJson<AudioIndexGroup[]>('data/common/audio-index.json');
 export const loadAudioCredits = () => getJson<AudioCredit[]>('data/common/audio-credits.json');
 export const loadExam = (level: Level) => getJson<ExamData>(`data/${level}/exam.json`);

@@ -962,3 +962,32 @@ Mỗi mục: quyết định — lý do — hệ quả.
       giọng nữ khác nhau cho hai người nói (người học: kseniya; người nói cùng: xenia hoặc baya).
     - **Ngân hàng xếp lớp A2** (40 câu, 10 mỗi kỹ năng) đã rà lại: mọi từ ở phần từ vựng đều được dạy trong Unit A1–A2
       (забы́ть học cùng cặp thể với забыва́ть ở A2-10), câu ngữ pháp đều thuộc phạm vi đã dạy ở A2.
+
+67. **Công cụ soát câu chạy lúc build, máy chỉ đánh dấu; duyệt người theo mẫu** (PR 3b-0, 2026-12-27; PLAN-B1 mục
+    8.2–8.3, chủ dự án duyệt ở #42 câu 6–7).
+    - **Bước mới** (chi tiết trong `docs/VERIFY.md`): 6. LanguageTool 6.8 tiếng Nga, máy chủ cục bộ; 7. đếm cụm
+      «động từ + giới từ + cách» trong một phần Wikipedia tiếng Nga (pymorphy3 tách từ gốc; chỉ báo khi động từ đủ
+      phổ biến ≥ 200 lần mà không gặp cách nào trong số cách có thể); 8. dịch ngược bằng opus-mt ru→vi và vi→ru,
+      chấm chrF, báo khi **cả hai** hướng dưới 25 (một hướng thấp thường do mô hình nhỏ dịch sai); 9. độ khó văn bản
+      (≥ 95% từ đã học tới chỗ đó hoặc có chú giải; văn bản dưới 40 từ chỉ báo khi có ≥ 2 từ chưa học; câu trung bình
+      không quá mức của cấp); 2b. mọi dạng từ trong bảng ngữ pháp, bảng tổng kết, Bảng tra phải có trong pymorphy3,
+      OpenRussian hoặc Wiktionary.
+    - **Câu đưa vào kiểm:** `scripts/verify/sentences.ts` gom câu chắc chắn đúng (câu ví dụ, hội thoại, bài đọc, đáp án
+      chuẩn, lựa chọn đúng, câu nhập vai không sai), bỏ phương án sai cố ý, câu có chỗ trống, từ đơn: 2 881 câu.
+    - **Mỗi cảnh báo phải được xử lý:** sửa nội dung, hoặc ghi lý do vào `content/verify/*-ignore.json`. Chỗ giữ nguyên
+      mà chưa chắc thì thêm `needsReview: true` để vào mẫu duyệt. Dòng ngoại lệ không còn khớp được báo để xoá.
+    - **Chạy thử trên A0–A2 tìm được và đã sửa:** «На́ша тре́нер / Я ва́ша тре́нер» → «Наш тре́нер / Я ваш тре́нер»
+      (A2-12, LanguageTool); bài nghe A1-07 dùng сего́дня, суббо́та trước khi học (bỏ câu mở đầu); bài nghe A2-09 dùng
+      тепе́рь, помогу́ trước khi học (đổi thành сейча́с, bỏ câu «За́втра я тебе́ помогу́»); bản dịch «Пло́хо» ở A1-15
+      «Em thấy mệt» → «Em thấy không khoẻ». Audio của 4 đoạn đổi đã sinh lại, Whisper đạt.
+    - **Dịch ngược** báo 153/2 416 câu; đọc từng câu thì gần hết là mô hình dịch sai (câu ngắn, lời chào, tên riêng),
+      1 câu sửa, 3 câu dịch theo ngữ cảnh cuộc gọi được giữ và gắn `needsReview`.
+    - **Duyệt mẫu:** chế độ mới ở `#/admin/review`. Khối và hạt giống trong `content/verify/review-blocks.json`; mẫu
+      chọn bằng băm SHA-256 của «hạt giống:câu», nên chọn lại được và câu mới không làm đổi mẫu cũ. Bốn ô lỗi (ngữ pháp,
+      tự nhiên, trọng âm, bản dịch); lỗi nặng là sai ngữ pháp, sai trọng âm, dịch sai nghĩa. Kết quả lưu trên máy (meta của
+      ProgressStore, có trong file sao lưu), xuất cùng file duyệt; `npm run apply:review` gộp vào
+      `content/verify/review-sample-results.json` và ghi dòng vào `docs/REVIEW-LOG.md`. Khối có ≥ 2 lỗi nặng / 100 câu
+      thì duyệt toàn bộ. Mẫu A2: 526 câu trong 8 khối.
+    - **Không** đóng gói công cụ nào vào app; trang duyệt chỉ đọc file mẫu tĩnh (`data/common/review-sample.json`, cache
+      lúc chạy khi mở trang, không tải trước cho người học).
+    - **Tatoeba không dùng** (QUESTIONS câu 20).

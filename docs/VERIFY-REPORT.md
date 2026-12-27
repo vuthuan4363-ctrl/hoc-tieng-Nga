@@ -426,3 +426,61 @@ Câu luyện ngữ điệu (trường `ik` trong phần Phát âm) được ch�
 Từ đầu mục một từ có audio giọng máy: 1191. Đã lấy tác giả và giấy phép của 0 file; file đã tải và kiểm: 0. **Đã thay giọng máy bằng bản thu người thật: 0 từ** (0 giọng nữ, 0 giọng nam; ưu tiên giọng nữ khi có).
 
 Điều kiện nhận: giấy phép từng file là CC0 / CC BY / CC BY-SA; mục Wiktionary chứa file có đúng trọng âm của nội dung (không nhận file của từ đồng tự khác trọng âm); Whisper nghe đúng từ; dài 0,3–4 giây. Tác giả, giấy phép, nguồn của từng file: `content/audio/human.json` (mục `commons`) và trang «Giới thiệu & bản quyền».
+
+<!-- verify:cross -->
+
+## 6. Kiểm chéo câu (PLAN-B1 mục 8.2)
+
+Máy chỉ **đánh dấu**, không tự sửa câu. Mỗi cảnh báo được sửa trong nội dung, hoặc ghi lý do giữ nguyên vào
+file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `docs/VERIFY.md`.
+
+| Bước                   | Đã kiểm                             | Cảnh báo chưa xử lý | Đã ghi lý do          |
+| ---------------------- | ----------------------------------- | ------------------- | --------------------- |
+| 6. LanguageTool        | 2881 câu                            | 0                   | 18 lần khớp (12 dòng) |
+| 7. Kho câu Wikipedia   | 1535 cụm động từ + (giới từ) + cách | 0                   | 4                     |
+| 8. Dịch ngược          | 2416 câu có bản dịch                | 0                   | 152                   |
+| 9. Độ khó văn bản      | 161 văn bản                         | 0                   | 2                     |
+| 2b. Dạng từ trong bảng | 5109 dạng                           | 0                   | 0                     |
+
+### Chờ người đọc xác nhận
+
+Đã ghi lý do giữ nguyên nhưng còn `needsReview`; các câu này nằm trong mẫu duyệt.
+
+- «На праздник вся семья собирается вместе.» (LanguageTool Logical_sobiratsya_vmeste)
+- «Вся семья собирается вместе. Мы украшаем дом ветками с цветами, а детям дарим деньги в красных конвертах.» (LanguageTool Logical_sobiratsya_vmeste)
+- «Вся семья собирается вместе.» (LanguageTool Logical_sobiratsya_vmeste)
+- «А вокзал? Вокзал там?» (dịch ngược)
+- «А бабушка? Бабушка там?» (dịch ngược)
+- «А чай? Чашка тут?» (dịch ngược)
+
+### Dịch ngược
+
+chrF trung bình: Nga → Việt so với bản dịch của bài 47.3, Việt → Nga so với câu gốc 54.0. Đánh dấu khi **cả hai** hướng dưới 25.0.
+
+### Độ khó văn bản
+
+Năm văn bản có tỉ lệ từ đã biết thấp nhất:
+
+| Văn bản            | Số từ | Câu TB | Từ đã biết |
+| ------------------ | ----- | ------ | ---------- |
+| a1-06 · bài nghe 3 | 3     | 3      | 66.7%      |
+| a1-08 · bài nghe 3 | 3     | 3      | 66.7%      |
+| a0-05 · hội thoại  | 25    | 2.5    | 92%        |
+| a2-12 · bài nghe 1 | 37    | 5.3    | 94.6%      |
+| a1-07 · hội thoại  | 57    | 2.4    | 94.7%      |
+
+### Mẫu duyệt (PLAN-B1 mục 8.3)
+
+Cỡ mẫu theo khối (`content/verify/review-blocks.json`):
+
+- A2 · Cách số ít, đại từ: 73/242 câu
+- A2 · Cách số nhiều, số đếm: 70/169 câu
+- A2 · Thể động từ, mệnh lệnh, мочь / на́до: 81/206 câu
+- A2 · Động từ chuyển động: 78/253 câu
+- A2 · So sánh, câu phức, lời gián tiếp: 73/153 câu
+- A2 · Thời gian, tiểu sử, -ся, ôn tập: 86/205 câu
+- A2 · Thư viện đọc: 20/123 câu
+- A2 · Thi thử Базовый: 45/45 câu
+- Tổng 526 câu: Unit đầu khối 319, thi thử 45, máy đánh dấu 3, ngẫu nhiên 159.
+
+Kết quả đọc mẫu: `docs/REVIEW-LOG.md`.

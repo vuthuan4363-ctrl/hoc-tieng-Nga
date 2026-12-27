@@ -1,0 +1,65 @@
+{
+  "$comment": "Cảnh báo LanguageTool đã xem và quyết định giữ nguyên câu. rule + sentence (câu không dấu trọng âm) hoặc rule + word. needsReview: true = máy nghi ngờ, chờ người đọc mẫu xác nhận (PLAN-B1 mục 10, câu 6).",
+  "ignore": [
+    {
+      "rule": "PREP_C_and_Noun",
+      "word": "с Минь",
+      "reason": "Минь là tên nữ tiếng Việt, không biến cách; «с Минь» đúng."
+    },
+    {
+      "rule": "SoglasovanieNN_Verb",
+      "word": "Минь приехала",
+      "reason": "Минь là tên nữ, không biến cách; động từ giống cái đúng."
+    },
+    {
+      "rule": "Unify_PADJ_NN_gender",
+      "word": "Твоя Минь",
+      "reason": "Минь là tên nữ, không biến cách; «твоя́» giống cái đúng."
+    },
+    {
+      "rule": "Unify_PADJ_NN_gender",
+      "sentence": "А у какого камера лучше?",
+      "reason": "«у како́го [ноутбу́ка] ка́мера лу́чше» — како́го đi với ноутбу́к đã lược, không đi với ка́мера."
+    },
+    {
+      "rule": "PUNCT_OBR",
+      "word": "Катей ушли",
+      "reason": "«мы с Ка́тей ушли́» — không phải lời gọi, không cần dấu phẩy."
+    },
+    {
+      "rule": "Comma_before_kak",
+      "word": ", как музей!",
+      "reason": "«как музе́й» là cụm so sánh, theo quy tắc chính tả được tách bằng dấu phẩy."
+    },
+    {
+      "rule": "CHTO_COMMA",
+      "word": "Вася что",
+      "reason": "Nguyên văn Толсто́й («Котёнок»): «что́ бы́ло ду́ху» là thành ngữ (chạy hết sức), không phải mệnh đề phụ."
+    },
+    {
+      "rule": "UPPERCASE_SENTENCE_START",
+      "word": "наша",
+      "reason": "Nguyên văn Толсто́й («Котёнок»): «Нашёл! на́ша ко́шка…» — giữ chữ thường như bản gốc."
+    },
+    {
+      "rule": "MORFOLOGIK_RULE_RU_RU",
+      "word": "мяучит",
+      "reason": "Nguyên văn Толсто́й («Котёнок»), dạng cũ của мяу́кает; đã có chú giải trong truyện."
+    },
+    {
+      "rule": "MORFOLOGIK_RULE_RU_RU",
+      "word": "Муркой",
+      "reason": "Му́рка là tên con mèo (tên riêng)."
+    },
+    {
+      "rule": "MORFOLOGIK_RULE_RU_RU",
+      "word": "фо",
+      "reason": "«суп фо» — món phở, từ mượn tiếng Việt, không có trong từ điển LanguageTool."
+    },
+    {
+      "rule": "Logical_sobiratsya_vmeste",
+      "reason": "«вся семья́ собира́ется вме́сте» là cụm rất thường gặp trong lời nói hằng ngày; LanguageTool coi là thừa từ (lỗi văn phong, không phải lỗi ngữ pháp). Giữ nguyên, chờ người đọc mẫu xác nhận.",
+      "needsReview": true
+    }
+  ]
+}

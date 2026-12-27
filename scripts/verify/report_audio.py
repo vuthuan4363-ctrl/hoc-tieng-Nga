@@ -14,6 +14,7 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REPORT = os.path.join(ROOT, "docs", "VERIFY-REPORT.md")
 MARK = "<!-- verify:audio -->"
+CROSS_MARK = "<!-- verify:cross -->"
 CACHE = os.path.join(ROOT, ".cache", "verify")
 
 
@@ -139,7 +140,9 @@ def main() -> None:
         ]
     existing = open(REPORT, encoding="utf-8").read() if os.path.exists(REPORT) else ""
     head = existing[: existing.index(MARK)] if MARK in existing else existing.rstrip() + "\n\n"
-    open(REPORT, "w", encoding="utf-8").write(head + "\n".join(L).rstrip() + "\n")
+    # Phần kiểm chéo câu (report_cross.py) nằm sau dấu mốc riêng: giữ nguyên.
+    tail = "\n" + existing[existing.index(CROSS_MARK) :] if CROSS_MARK in existing else ""
+    open(REPORT, "w", encoding="utf-8").write(head + "\n".join(L).rstrip() + "\n" + tail)
 
 
 if __name__ == "__main__":

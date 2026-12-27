@@ -289,20 +289,20 @@ Dùng lại tính năng thư viện của A2, không cần code mới.
 Làm như A2: commit và push sau từng Unit; ảnh 375 / 1280 trước và sau; chạy toàn bộ e2e trước khi mở PR; báo dung
 lượng audio. **Mỗi PR chờ anh gộp rồi mới làm PR sau.**
 
-| PR    | Nội dung                                                                                                         | Ghi chú                                    |
-| ----- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| 3a-9  | «Hội thoại nhập vai», rà ngân hàng xếp lớp A2, kiểm tra cuối giai đoạn 3a                                        | còn nợ của A2, đề xuất làm trước           |
-| 3b-0  | Công cụ soát mới (mục 8.2, 8.3): LanguageTool, kho câu, dịch ngược, độ khó, chế độ «Duyệt mẫu»; chạy thử trên A2 | không thêm nội dung; báo lỗi tìm được ở A2 |
-| 3b-1  | B1-01…B1-04 (học tập)                                                                                            |                                            |
-| 3b-2  | B1-05…B1-08 (con người)                                                                                          |                                            |
-| 3b-3  | B1-09…B1-13 (chuyển động có tiền tố) + cảnh mới cho trò «Động từ chuyển động»                                    | khối khó nhất, có thể tách đôi             |
-| 3b-4  | B1-14…B1-17 (mệnh lệnh, phủ định, giả định, что́бы)                                                               |                                            |
-| 3b-5  | B1-18…B1-21 (công việc)                                                                                          |                                            |
-| 3b-6  | B1-22…B1-25 (truyền thông, môi trường, sức khoẻ)                                                                 |                                            |
-| 3b-7  | B1-26…B1-30 (văn hoá, ôn tập) + bảng tra B1                                                                      |                                            |
-| 3b-8  | Thư viện đọc B1 (8 tự soạn, 4 hết bản quyền)                                                                     | cần mở lại ru.wikisource.org nếu đã đóng   |
-| 3b-9  | Thi thử ТРКИ-1 + dạng bài `cloze-text` nếu anh duyệt                                                             |                                            |
-| 3b-10 | Ngân hàng xếp lớp B1, cảnh nhập vai B1, kiểm tra cuối giai đoạn                                                  | Định nghĩa hoàn thành (CLAUDE.md mục 13)   |
+| PR    | Nội dung                                                                                                         | Ghi chú                                                                       |
+| ----- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| 3a-9  | «Hội thoại nhập vai», rà ngân hàng xếp lớp A2, kiểm tra cuối giai đoạn 3a                                        | còn nợ của A2, đề xuất làm trước · **đã làm, PR mở**                          |
+| 3b-0  | Công cụ soát mới (mục 8.2, 8.3): LanguageTool, kho câu, dịch ngược, độ khó, chế độ «Duyệt mẫu»; chạy thử trên A2 | không thêm nội dung; báo lỗi tìm được ở A2 · **đã làm, PR mở** (DECISIONS 67) |
+| 3b-1  | B1-01…B1-04 (học tập)                                                                                            |                                                                               |
+| 3b-2  | B1-05…B1-08 (con người)                                                                                          |                                                                               |
+| 3b-3  | B1-09…B1-13 (chuyển động có tiền tố) + cảnh mới cho trò «Động từ chuyển động»                                    | khối khó nhất, có thể tách đôi                                                |
+| 3b-4  | B1-14…B1-17 (mệnh lệnh, phủ định, giả định, что́бы)                                                               |                                                                               |
+| 3b-5  | B1-18…B1-21 (công việc)                                                                                          |                                                                               |
+| 3b-6  | B1-22…B1-25 (truyền thông, môi trường, sức khoẻ)                                                                 |                                                                               |
+| 3b-7  | B1-26…B1-30 (văn hoá, ôn tập) + bảng tra B1                                                                      |                                                                               |
+| 3b-8  | Thư viện đọc B1 (8 tự soạn, 4 hết bản quyền)                                                                     | cần mở lại ru.wikisource.org nếu đã đóng                                      |
+| 3b-9  | Thi thử ТРКИ-1 + dạng bài `cloze-text` nếu anh duyệt                                                             |                                                                               |
+| 3b-10 | Ngân hàng xếp lớp B1, cảnh nhập vai B1, kiểm tra cuối giai đoạn                                                  | Định nghĩa hoàn thành (CLAUDE.md mục 13)                                      |
 
 - **Tổng:** 11 PR cho B1 (cộng 3a-9), có thể thành 12 nếu tách đôi 3b-3.
 - **Lịch duyệt mẫu** (8.3):
