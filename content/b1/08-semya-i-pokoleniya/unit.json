@@ -1,0 +1,2064 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-08",
+  "level": "b1",
+  "order": 8,
+  "titleRu": "Семья́ и поколе́ния",
+  "titleVi": "Gia đình và các thế hệ · свой, весь, ка́ждый, любо́й",
+  "minutes": 55,
+  "art": "family",
+  "topics": ["con người", "gia đình", "thế hệ"],
+  "goals": [
+    "Kể về gia đình nhiều thế hệ, ông bà, phong tục gia đình.",
+    "Dùng свой ở đủ 6 cách và phân biệt với его́, её, их.",
+    "Dùng весь, ка́ждый, любо́й hoà hợp đúng giống, số, cách.",
+    "Phân biệt ngữ điệu ИК-3 (câu hỏi có / không) và ИК-4 (câu hỏi «А…?»)."
+  ],
+  "vocab": [
+    {
+      "id": "pokolenie",
+      "ru": "поколе́ние",
+      "ipa": "pəkɐˈlʲenʲɪje",
+      "vi": ["thế hệ"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "поколе́ния",
+        "nomPl": "поколе́ния"
+      },
+      "examples": [
+        {
+          "ru": "В на́шем до́ме живу́т три поколе́ния.",
+          "vi": "Trong nhà chúng tôi có ba thế hệ cùng sống."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vospityvat",
+      "ru": "воспи́тывать",
+      "ipa": "vɐˈspʲitɨvətʲ",
+      "vi": ["nuôi dạy, giáo dục"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "воспи́тываю",
+        "pres2sg": "воспи́тываешь",
+        "pres3pl": "воспи́тывают",
+        "pastM": "воспи́тывал",
+        "pastF": "воспи́тывала",
+        "pastPl": "воспи́тывали"
+      },
+      "note": "СВ: воспита́ть.",
+      "examples": [
+        {
+          "ru": "Меня́ воспи́тывала ба́бушка.",
+          "vi": "Tôi do bà nuôi dạy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vospitanie",
+      "ru": "воспита́ние",
+      "ipa": "vəspʲɪˈtanʲɪje",
+      "vi": ["sự giáo dục, nuôi dạy; cách cư xử"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "воспита́ния"
+      },
+      "examples": [
+        {
+          "ru": "У него́ хоро́шее воспита́ние.",
+          "vi": "Anh ấy được dạy dỗ tử tế."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obychaj",
+      "ru": "обы́чай",
+      "ipa": "ɐˈbɨt͡ɕɪj",
+      "vi": ["phong tục, tập quán"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "обы́чая",
+        "nomPl": "обы́чаи"
+      },
+      "examples": [
+        {
+          "ru": "Э́то ста́рый семе́йный обы́чай.",
+          "vi": "Đây là một phong tục lâu đời của gia đình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vzroslyj",
+      "ru": "взро́слый",
+      "ipa": "ˈvzroslɨj",
+      "vi": ["người lớn; trưởng thành"],
+      "pos": "adj",
+      "forms": {
+        "fem": "взро́слая",
+        "neut": "взро́слое",
+        "plural": "взро́слые"
+      },
+      "note": "Dùng như danh từ: взро́слые (người lớn).",
+      "examples": [
+        {
+          "ru": "Мои́ де́ти уже́ взро́слые.",
+          "vi": "Các con tôi đã lớn cả rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "molodyozh",
+      "ru": "молодёжь",
+      "ipa": "məɫɐˈdʲoʂ",
+      "vi": ["giới trẻ, thanh niên"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "молодёжи"
+      },
+      "note": "Danh từ tập hợp, giống cái, chỉ có số ít: молодёжь лю́бит (không phải лю́бят).",
+      "viNote": "Chữ ж cuối từ đọc thành [ш].",
+      "examples": [
+        {
+          "ru": "Совреме́нная молодёжь мно́го путеше́ствует.",
+          "vi": "Giới trẻ bây giờ đi du lịch nhiều."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozhiloj",
+      "ru": "пожило́й",
+      "ipa": "pəʐɨˈɫoj",
+      "vi": ["đứng tuổi, cao tuổi"],
+      "pos": "adj",
+      "forms": {
+        "fem": "пожила́я",
+        "neut": "пожило́е",
+        "plural": "пожилы́е"
+      },
+      "note": "Lịch sự hơn ста́рый khi nói về người.",
+      "examples": [
+        {
+          "ru": "В авто́бусе на́до уступа́ть ме́сто пожилы́м лю́дям.",
+          "vi": "Trên xe buýt cần nhường chỗ cho người cao tuổi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pensiya",
+      "ru": "пе́нсия",
+      "ipa": "ˈpʲensʲɪjə",
+      "vi": ["lương hưu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пе́нсии",
+        "nomPl": "пе́нсии"
+      },
+      "note": "быть на пе́нсии: đã nghỉ hưu; вы́йти на пе́нсию: về hưu.",
+      "examples": [
+        {
+          "ru": "Де́душка уже́ на пе́нсии.",
+          "vi": "Ông đã nghỉ hưu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pensioner",
+      "ru": "пенсионе́р",
+      "ipa": "pʲɪnsʲɪɐˈnʲer",
+      "vi": ["người về hưu"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "пенсионе́ра",
+        "nomPl": "пенсионе́ры"
+      },
+      "examples": [
+        {
+          "ru": "Мой па́па — пенсионе́р, но он ещё рабо́тает.",
+          "vi": "Bố tôi đã về hưu nhưng vẫn còn đi làm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svadba",
+      "ru": "сва́дьба",
+      "ipa": "ˈsvadʲbə",
+      "vi": ["đám cưới"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "сва́дьбы",
+        "nomPl": "сва́дьбы"
+      },
+      "note": "Cách 2 số nhiều: сва́деб.",
+      "examples": [
+        {
+          "ru": "Мои́ роди́тели познако́мились на сва́дьбе.",
+          "vi": "Bố mẹ tôi quen nhau ở một đám cưới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhenitsya",
+      "ru": "жени́ться",
+      "ipa": "ʐɨˈnʲit͡sə",
+      "vi": ["lấy vợ, cưới (nói về nam)"],
+      "pos": "verb",
+      "forms": {
+        "pres1sg": "женю́сь",
+        "pres2sg": "же́нишься",
+        "pres3pl": "же́нятся",
+        "pastM": "жени́лся",
+        "pastPl": "жени́лись"
+      },
+      "note": "Động từ hai thể. жени́ться на ком (на + cách 6), chỉ nói về nam. Nữ: вы́йти за́муж за кого́. Cả hai: пожени́ться.",
+      "examples": [
+        {
+          "ru": "Па́па жени́лся на ма́ме че́рез год.",
+          "vi": "Một năm sau bố cưới mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zabotitsya",
+      "ru": "забо́титься",
+      "ipa": "zɐˈbotʲɪt͡sə",
+      "vi": ["chăm sóc, lo lắng cho"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "забо́чусь",
+        "pres2sg": "забо́тишься",
+        "pres3pl": "забо́тятся",
+        "pastM": "забо́тился",
+        "pastF": "забо́тилась",
+        "pastPl": "забо́тились"
+      },
+      "note": "забо́титься о ком (о + cách 6). я забо́чусь.",
+      "examples": [
+        {
+          "ru": "Ба́бушка забо́тится обо всех вну́ках.",
+          "vi": "Bà chăm lo cho tất cả các cháu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zabota",
+      "ru": "забо́та",
+      "ipa": "zɐˈbotə",
+      "vi": ["sự chăm sóc; nỗi lo"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "забо́ты",
+        "nomPl": "забо́ты"
+      },
+      "examples": [
+        {
+          "ru": "Спаси́бо за забо́ту!",
+          "vi": "Cảm ơn vì đã quan tâm!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "molodost",
+      "ru": "мо́лодость",
+      "ipa": "ˈmoɫədəsʲtʲ",
+      "vi": ["tuổi trẻ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "мо́лодости"
+      },
+      "examples": [
+        {
+          "ru": "Де́душка лю́бит расска́зывать о свое́й мо́лодости.",
+          "vi": "Ông thích kể về thời trẻ của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "starost",
+      "ru": "ста́рость",
+      "ipa": "ˈstarəsʲtʲ",
+      "vi": ["tuổi già"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ста́рости"
+      },
+      "examples": [
+        {
+          "ru": "Ба́бушка говори́т, что ста́рость — э́то вре́мя для вну́ков.",
+          "vi": "Bà bảo tuổi già là thời gian dành cho các cháu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mnenie",
+      "ru": "мне́ние",
+      "ipa": "ˈmnʲenʲɪje",
+      "vi": ["ý kiến, quan điểm"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "мне́ния",
+        "nomPl": "мне́ния"
+      },
+      "note": "по моему́ мне́нию: theo ý kiến của tôi.",
+      "examples": [
+        {
+          "ru": "Мы це́ним мне́ние ста́рших.",
+          "vi": "Chúng tôi coi trọng ý kiến của người lớn tuổi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "slushatsya",
+      "ru": "слу́шаться",
+      "ipa": "ˈsɫuʂət͡sə",
+      "vi": ["vâng lời"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "слу́шаюсь",
+        "pres2sg": "слу́шаешься",
+        "pres3pl": "слу́шаются",
+        "pastM": "слу́шался",
+        "pastF": "слу́шалась",
+        "pastPl": "слу́шались"
+      },
+      "note": "слу́шаться кого́ (cách 2 hoặc 4): слу́шаться ма́му, слу́шаться роди́телей.",
+      "examples": [
+        {
+          "ru": "Де́ти должны́ слу́шаться роди́телей.",
+          "vi": "Trẻ con phải vâng lời bố mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tsenit",
+      "ru": "цени́ть",
+      "ipa": "tsɨˈnʲitʲ",
+      "vi": ["quý trọng, đánh giá cao"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ценю́",
+        "pres2sg": "це́нишь",
+        "pres3pl": "це́нят",
+        "pastM": "цени́л",
+        "pastF": "цени́ла",
+        "pastPl": "цени́ли"
+      },
+      "note": "Trọng âm đổi: ценю́, но це́нишь, це́нят.",
+      "examples": [
+        {
+          "ru": "Я о́чень ценю́ твою́ по́мощь.",
+          "vi": "Mình rất quý sự giúp đỡ của cậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otdelno",
+      "ru": "отде́льно",
+      "ipa": "ɐˈdʲːelʲnə",
+      "vi": ["riêng, tách riêng"],
+      "pos": "adv",
+      "viNote": "Hai phụ âm т và д đứng cạnh nhau đọc liền thành một [д] dài.",
+      "examples": [
+        {
+          "ru": "Ба́бушка с де́душкой живу́т отде́льно.",
+          "vi": "Ông bà sống riêng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lyuboj",
+      "ru": "любо́й",
+      "ipa": "lʲʊˈboj",
+      "vi": ["bất kỳ"],
+      "pos": "pron",
+      "forms": {
+        "fem": "люба́я",
+        "neut": "любо́е",
+        "plural": "любы́е"
+      },
+      "examples": [
+        {
+          "ru": "Звони́ мне в любо́е вре́мя.",
+          "vi": "Gọi cho mình lúc nào cũng được."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rasti",
+      "ru": "расти́",
+      "ipa": "rɐˈsʲtʲi",
+      "vi": ["lớn lên, mọc"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "расту́",
+        "pres2sg": "растёшь",
+        "pres3pl": "расту́т",
+        "pastM": "рос",
+        "pastF": "росла́",
+        "pastPl": "росли́"
+      },
+      "note": "Quá khứ: рос, росла́, росли́. СВ: вы́расти (đã học ở A2).",
+      "examples": [
+        {
+          "ru": "Де́ти так бы́стро расту́т!",
+          "vi": "Trẻ con lớn nhanh quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "traditsionnyj",
+      "ru": "традицио́нный",
+      "ipa": "trədʲɪt͡sɨˈonːɨj",
+      "vi": ["truyền thống"],
+      "pos": "adj",
+      "forms": {
+        "fem": "традицио́нная",
+        "neut": "традицио́нное",
+        "plural": "традицио́нные"
+      },
+      "examples": [
+        {
+          "ru": "На Но́вый год мы гото́вим традицио́нные блю́да.",
+          "vi": "Vào Năm mới chúng tôi nấu các món truyền thống."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peredavat",
+      "ru": "передава́ть",
+      "ipa": "pʲɪrʲɪdɐˈvatʲ",
+      "vi": ["truyền lại, chuyển"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "передаю́",
+        "pres2sg": "передаёшь",
+        "pres3pl": "передаю́т",
+        "pastM": "передава́л",
+        "pastF": "передава́ла",
+        "pastPl": "передава́ли"
+      },
+      "note": "передаю́, передаёшь. СВ: переда́ть. Переда́й приве́т! — Cho mình gửi lời hỏi thăm!",
+      "examples": [
+        {
+          "ru": "Ба́бушка передаёт свои́ реце́пты вну́чкам.",
+          "vi": "Bà truyền lại công thức nấu ăn của mình cho các cháu gái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "raznitsa",
+      "ru": "ра́зница",
+      "ipa": "ˈraʑnʲɪt͡sə",
+      "vi": ["sự khác biệt"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ра́зницы",
+        "nomPl": "ра́зницы"
+      },
+      "note": "ра́зница ме́жду + cách 5.",
+      "examples": [
+        {
+          "ru": "Ра́зница ме́жду поколе́ниями не так важна́.",
+          "vi": "Khác biệt giữa các thế hệ không quan trọng lắm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ogorod",
+      "ru": "огоро́д",
+      "ipa": "ɐɡɐˈrot",
+      "vi": ["vườn rau"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "огоро́да",
+        "nomPl": "огоро́ды"
+      },
+      "examples": [
+        {
+          "ru": "На да́че у ба́бушки большо́й огоро́д.",
+          "vi": "Ở nhà nghỉ của bà có vườn rau lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ba thế hệ trong một nhà",
+    "situation": "Linh và Dasha đã làm lành. Buổi tối, hai bạn xem ảnh gia đình và kể cho nhau nghe về ông bà, bố mẹ.",
+    "speakers": [
+      {
+        "id": "dasha",
+        "name": "Да́ша",
+        "role": "bạn cùng phòng người Nga",
+        "voice": "xenia"
+      },
+      {
+        "id": "lin",
+        "name": "Линь",
+        "role": "học viên khoa dự bị",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "dasha",
+        "ru": "Линь, кто э́то на фотогра́фии? Так мно́го люде́й!",
+        "vi": "Linh, ai trong ảnh thế? Đông người quá!"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Э́то вся моя́ семья́. Мы живём вме́сте: ба́бушка с де́душкой, роди́тели, я и мой мла́дший брат. Три поколе́ния в одно́м до́ме.",
+        "vi": "Đây là cả nhà mình. Bọn mình sống chung: ông bà, bố mẹ, mình và em trai. Ba thế hệ trong một nhà."
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Пра́вда? А у нас ба́бушка с де́душкой живу́т отде́льно, в друго́м го́роде. Они́ уже́ на пе́нсии.",
+        "vi": "Thật à? Còn nhà mình thì ông bà sống riêng, ở thành phố khác. Ông bà đã nghỉ hưu rồi."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А вы ча́сто ви́дитесь?",
+        "vi": "Thế mọi người có hay gặp nhau không?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Ка́ждое ле́то. У них да́ча с огоро́дом, и вся семья́ приезжа́ет туда́ помога́ть.",
+        "vi": "Mùa hè nào cũng gặp. Ông bà có nhà nghỉ ngoại ô với vườn rau, và cả nhà về đó giúp."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А у нас ба́бушка забо́тится обо всех вну́ках, а де́душка ча́сто расска́зывает о свое́й мо́лодости.",
+        "vi": "Còn nhà mình thì bà chăm lo cho tất cả các cháu, còn ông hay kể về thời trẻ của mình."
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Здо́рово! А роди́тели слу́шают мне́ние ба́бушки и де́душки?",
+        "vi": "Hay thật! Thế bố mẹ cậu có nghe ý kiến của ông bà không?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Коне́чно. Во Вьетна́ме мы о́чень це́ним мне́ние ста́рших. Ва́жные реше́ния роди́тели принима́ют то́лько по́сле разгово́ра со свои́ми роди́телями.",
+        "vi": "Tất nhiên. Ở Việt Nam bọn mình rất coi trọng ý kiến của người lớn tuổi. Việc quan trọng thì bố mẹ chỉ quyết sau khi bàn với ông bà."
+      },
+      {
+        "speaker": "dasha",
+        "ru": "А взро́слые де́ти всегда́ живу́т с роди́телями?",
+        "vi": "Thế con cái lớn rồi có luôn sống với bố mẹ không?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Не всегда́. Сейча́с молодёжь ча́сто живёт отде́льно, осо́бенно в больши́х города́х. Но в любо́й семье́ ста́рших уважа́ют.",
+        "vi": "Không phải lúc nào cũng vậy. Bây giờ giới trẻ hay sống riêng, nhất là ở thành phố lớn. Nhưng nhà nào cũng kính trọng người lớn tuổi."
+      },
+      {
+        "speaker": "dasha",
+        "ru": "У нас то́же есть хоро́шие семе́йные обы́чаи. Ба́бушка передаёт свои́ реце́пты всем вну́чкам. Я уже́ уме́ю печь её пироги́!",
+        "vi": "Nhà mình cũng có những phong tục hay. Bà truyền công thức nấu ăn cho tất cả các cháu gái. Mình biết nướng bánh nhân của bà rồi đấy!"
+      },
+      {
+        "speaker": "lin",
+        "ru": "А ты похо́жа на свою́ ба́бушку?",
+        "vi": "Thế cậu có giống bà không?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Говоря́т, о́чень. А мой брат похо́ж на де́душку: тако́й же упря́мый!",
+        "vi": "Người ta bảo giống lắm. Còn anh mình thì giống ông: cũng cứng đầu y như thế!"
+      },
+      {
+        "speaker": "lin",
+        "ru": "А как твои́ роди́тели познако́мились?",
+        "vi": "Thế bố mẹ cậu quen nhau thế nào?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "На сва́дьбе свои́х друзе́й. А че́рез год па́па жени́лся на ма́ме.",
+        "vi": "Ở đám cưới của bạn họ. Một năm sau thì bố cưới mẹ."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Как здо́рово! А тебе́ не тру́дно жить без свое́й семьи́?",
+        "vi": "Hay quá! Thế cậu sống xa gia đình có khó không?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Иногда́ тру́дно. Но я звоню́ ма́ме ка́ждый день.",
+        "vi": "Đôi khi cũng khó. Nhưng ngày nào mình cũng gọi cho mẹ."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "свой ở đủ 6 cách",
+      "id": "b1-08.g.svoj",
+      "summary": "свой («của mình») biến đổi như мой: своего́, своему́, свои́м, о своём; свое́й, свою́; свои́х, свои́м, свои́ми. Dùng свой khi vật hay người được nói tới thuộc về chính chủ ngữ của câu (hoặc của mệnh đề). Với ngôi thứ ba, chọn sai thì đổi nghĩa: Он лю́бит свою́ жену́ (vợ của chính anh ấy) ≠ Он лю́бит его́ жену́ (vợ của một người đàn ông khác).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Biến cách của свой",
+          "head": ["Cách", "Đực, trung", "Cái", "Số nhiều"],
+          "rows": [
+            ["1", "свой, своё", "своя́", "свои́"],
+            ["2", "своего́", "свое́й", "свои́х"],
+            ["3", "своему́", "свое́й", "свои́м"],
+            ["4", "như 1 hoặc 2; trung: своё", "свою́", "như 1 hoặc 2"],
+            ["5", "свои́м", "свое́й", "свои́ми"],
+            ["6", "о своём", "о свое́й", "о свои́х"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "свой hay его́, её, их?",
+          "head": ["Câu", "Nghĩa"],
+          "rows": [
+            ["Де́душка расска́зывает о свое́й мо́лодости.", "Ông kể về thời trẻ của chính ông."],
+            [
+              "Де́душка расска́зывает о его́ мо́лодости.",
+              "Ông kể về thời trẻ của một người khác (anh ấy)."
+            ],
+            ["Да́ша похо́жа на свою́ ба́бушку.", "Dasha giống bà của chính Dasha."],
+            [
+              "Линь ви́дела Да́шу и её ба́бушку.",
+              "Linh gặp Dasha và bà của Dasha (không phải của Linh): её."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không dùng свой trong chủ ngữ",
+          "text": "Đúng: Его́ брат живёт в Москве́. Sai: «Свой брат живёт в Москве́». свой đứng ở bổ ngữ, sau giới từ, không làm chủ ngữ. Ngoại lệ là câu cố định: У ка́ждого свой вкус (Mỗi người một sở thích)."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ngôi thứ nhất và thứ hai",
+          "text": "Với я, ты, мы, вы dùng được cả hai, nghĩa không đổi: Я звоню́ свое́й ма́ме = Я звоню́ мое́й ма́ме. Người Nga hay dùng свой hơn."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ва́жные реше́ния роди́тели принима́ют по́сле разгово́ра со свои́ми роди́телями.",
+              "vi": "Việc quan trọng bố mẹ quyết sau khi bàn với chính bố mẹ của họ."
+            },
+            {
+              "ru": "Ба́бушка передаёт свои́ реце́пты вну́чкам.",
+              "vi": "Bà truyền công thức của mình cho các cháu gái."
+            },
+            {
+              "ru": "Тебе́ не тру́дно жить без свое́й семьи́?",
+              "vi": "Cậu sống xa gia đình mình có khó không?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «của mình» hay bị lược: «Ông kể về thời trẻ». Tiếng Nga phải chọn: свое́й (của chính ông) hay его́ (của người khác). Câu «Он лю́бит его́ жену́» nghe như chuyện ngoại tình!",
+        "Mẹo: hỏi «chủ nhân có phải là chủ ngữ không?». Có → свой. Không → его́, её, их."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "весь, ка́ждый, любо́й: «tất cả», «mỗi», «bất kỳ»",
+      "id": "b1-08.g.ves-kazhdyj",
+      "summary": "весь (cả, tất cả) có bốn dạng ở cách 1: весь (đực), вся (cái), всё (trung), все (số nhiều), và biến cách gần như tính từ mềm: всего́, всему́, всем, обо всём; всей; всех, всем, все́ми, обо всех. ка́ждый (mỗi) nhìn từng cái riêng lẻ, luôn đi với động từ số ít. любо́й (bất kỳ) là «cái nào cũng được». Cả ка́ждый và любо́й biến cách như tính từ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Biến cách của весь",
+          "head": ["Cách", "Đực, trung", "Cái", "Số nhiều"],
+          "rows": [
+            ["1", "весь, всё", "вся", "все"],
+            ["2", "всего́", "всей", "всех"],
+            ["3", "всему́", "всей", "всем"],
+            ["4", "như 1 hoặc 2; trung: всё", "всю", "như 1 hoặc 2"],
+            ["5", "всем", "всей", "все́ми"],
+            ["6", "обо всём", "обо всей", "обо всех"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Khác nhau thế nào",
+          "head": ["Từ", "Ví dụ", "Nghĩa"],
+          "rows": [
+            ["весь", "Вся семья́ приезжа́ет на да́чу.", "Cả nhà (toàn bộ) về nhà nghỉ."],
+            ["все", "Все вну́ки лю́бят ба́бушку.", "Tất cả các cháu đều yêu bà."],
+            ["ка́ждый", "Ка́ждый внук звони́т ей.", "Mỗi đứa cháu (từng đứa một) đều gọi cho bà."],
+            ["любо́й", "Звони́ в любо́е вре́мя.", "Gọi lúc nào cũng được."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "о → обо",
+          "text": "Trước всём, всех dùng обо: обо всём, обо всех. Ба́бушка забо́тится обо всех вну́ках."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "ка́ждый + thời gian, không có giới từ",
+          "text": "ка́ждый день, ка́ждую неде́лю, ка́ждое ле́то, ка́ждый год: cách 4, không có в. Nhưng: в любо́е вре́мя, в любо́й день."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ка́ждое ле́то вся семья́ собира́ется на да́че.",
+              "vi": "Mùa hè nào cả nhà cũng tụ họp ở nhà nghỉ."
+            },
+            {
+              "ru": "Ба́бушка передаёт реце́пты всем вну́чкам.",
+              "vi": "Bà truyền công thức cho tất cả các cháu gái."
+            },
+            {
+              "ru": "В любо́й семье́ ста́рших уважа́ют.",
+              "vi": "Nhà nào cũng kính trọng người lớn tuổi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Mọi», «tất cả», «mỗi», «bất kỳ» của tiếng Việt không đổi hình thức. Tiếng Nga phải hoà hợp giống, số, cách: вся семья́, всё вре́мя, все лю́ди, со все́ми.",
+        "«Mỗi người» → ка́ждый челове́к (số ít); «mọi người» → все (số nhiều). Người Việt hay viết «Ка́ждый лю́ди» là sai."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ИК-3 và ИК-4 trong câu hỏi",
+    "id": "b1-08.pr.ik3-ik4",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu hỏi không có từ để hỏi (có / không) đọc ИК-3: giọng lên cao và gắt ở âm tiết nhấn của từ được hỏi, rồi hạ xuống: Вы живёте с роди́телями? Câu hỏi nối tiếp bắt đầu bằng а, chưa nói hết (А вы? А ва́ша ба́бушка?) đọc ИК-4: giọng hạ ở âm tiết nhấn rồi lên dần ở cuối từ."
+      },
+      {
+        "kind": "table",
+        "caption": "So sánh",
+        "head": ["Câu", "Ngữ điệu", "Ghi chú"],
+        "rows": [
+          ["Вы ча́сто ви́дитесь?", "ИК-3", "lên gắt ở ви́-, rồi hạ"],
+          ["А вы?", "ИК-4", "hạ rồi lên dần ở вы"],
+          ["Ты похо́жа на ба́бушку?", "ИК-3", "lên gắt ở -хо́-"],
+          ["А твой брат?", "ИК-4", "hạ rồi lên dần ở брат"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Câu hỏi tiếng Việt dùng từ «không», «à», «thế còn…?». Tiếng Nga không có những từ đó: «А вы?» = «Còn bạn thì sao?» chỉ nhờ ngữ điệu ИК-4. Đọc ИК-4 thành ИК-1 (hạ giọng), câu nghe như câu khẳng định cụt lủn."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Вы живёте с роди́телями?",
+        "vi": "Bạn sống với bố mẹ à?",
+        "ik": [
+          {
+            "word": "живёте",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "ru": "А вы?",
+        "vi": "Còn bạn?",
+        "ik": [
+          {
+            "word": "вы",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "ru": "Ты похо́жа на ба́бушку?",
+        "vi": "Cậu có giống bà không?",
+        "ik": [
+          {
+            "word": "похо́жа",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "ru": "А твой брат?",
+        "vi": "Còn anh cậu?",
+        "ik": [
+          {
+            "word": "брат",
+            "type": 4
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-08.p17", "b1-08.p18", "b1-08.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-08.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "поколе́ние",
+          "right": "thế hệ"
+        },
+        {
+          "left": "обы́чай",
+          "right": "phong tục"
+        },
+        {
+          "left": "молодёжь",
+          "right": "giới trẻ"
+        },
+        {
+          "left": "пенсионе́р",
+          "right": "người về hưu"
+        },
+        {
+          "left": "сва́дьба",
+          "right": "đám cưới"
+        },
+        {
+          "left": "огоро́д",
+          "right": "vườn rau"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p02",
+      "type": "match",
+      "instruction": "Nối các từ trái nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "мо́лодость",
+          "right": "ста́рость"
+        },
+        {
+          "left": "взро́слый",
+          "right": "ребёнок"
+        },
+        {
+          "left": "вме́сте",
+          "right": "отде́льно"
+        },
+        {
+          "left": "молодо́й",
+          "right": "пожило́й"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Де́душка уже́ не рабо́тает. Он…",
+      "options": [
+        {
+          "text": "на пе́нсии",
+          "correct": true,
+          "explain": "быть на пе́нсии: đã nghỉ hưu."
+        },
+        {
+          "text": "в пе́нсии",
+          "correct": false,
+          "explain": "Cụm cố định dùng на: на пе́нсии."
+        },
+        {
+          "text": "на пе́нсию",
+          "correct": false,
+          "explain": "на пе́нсию (cách 4) dùng với вы́йти: вы́йти на пе́нсию."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p04",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 1,
+      "text": "Анто́н о́чень лю́бит [[0]] жену́.",
+      "translation": "Anton rất yêu vợ (của chính anh ấy).",
+      "gaps": [
+        {
+          "answers": ["свою́"],
+          "options": ["свою́", "его́", "своя́"],
+          "traps": [
+            {
+              "answer": "его́",
+              "explain": "его́ жену́ là vợ của người khác. Vợ của chính chủ ngữ → свою́."
+            },
+            {
+              "answer": "своя́",
+              "explain": "жену́ ở cách 4 → свою́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 1,
+      "text": "Я ча́сто ду́маю о [[0]] семье́.",
+      "translation": "Tôi hay nghĩ về gia đình mình.",
+      "gaps": [
+        {
+          "answers": ["свое́й", "мое́й"],
+          "options": ["свое́й", "свою́", "своя́"],
+          "traps": [
+            {
+              "answer": "свою́",
+              "explain": "о + cách 6: о свое́й семье́."
+            },
+            {
+              "answer": "своя́",
+              "explain": "о + cách 6: о свое́й семье́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p06",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 2,
+      "text": "Ба́бушка горди́тся [[0]] вну́ками.",
+      "translation": "Bà tự hào về các cháu của mình.",
+      "gaps": [
+        {
+          "answers": ["свои́ми"],
+          "options": ["свои́ми", "свои́х", "её"],
+          "traps": [
+            {
+              "answer": "свои́х",
+              "explain": "горди́ться + cách 5 số nhiều: свои́ми."
+            },
+            {
+              "answer": "её",
+              "explain": "Các cháu của chính bà (chủ ngữ) → свои́ми."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 2,
+      "text": "Э́то Ми́ша. [[0]] брат у́чится в Москве́.",
+      "translation": "Đây là Misha. Anh trai cậu ấy học ở Moskva.",
+      "gaps": [
+        {
+          "answers": ["Его́"],
+          "options": ["Его́", "Свой", "Своего́"],
+          "traps": [
+            {
+              "answer": "Свой",
+              "explain": "брат là chủ ngữ của câu; свой không đứng trong chủ ngữ → Его́."
+            },
+            {
+              "answer": "Своего́",
+              "explain": "Chủ ngữ cần cách 1 và không dùng свой → Его́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p08",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 2,
+      "prompt": "Anton gọi cho Katya và kể về chị gái của chính anh ấy (Anton). Câu nào đúng?",
+      "options": [
+        {
+          "text": "Анто́н позвони́л Ка́те и рассказа́л о свое́й сестре́.",
+          "correct": true,
+          "explain": "Chị gái của chủ ngữ (Anton) → свое́й."
+        },
+        {
+          "text": "Анто́н позвони́л Ка́те и рассказа́л о её сестре́.",
+          "correct": false,
+          "explain": "её сестре́ là chị gái của Katya."
+        },
+        {
+          "text": "Анто́н позвони́л Ка́те и рассказа́л о его́ сестре́.",
+          "correct": false,
+          "explain": "его́ сестре́ là chị gái của một người đàn ông khác."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p09",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của свой.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 2,
+      "text": "Линь ча́сто звони́т [[0]] роди́телям. Ле́том она́ пое́дет к [[1]] ба́бушке.",
+      "translation": "Linh hay gọi cho bố mẹ mình. Mùa hè cô ấy sẽ về thăm bà.",
+      "gaps": [
+        {
+          "base": "свой",
+          "form": "cách 3, số nhiều",
+          "answers": ["свои́м"],
+          "traps": [
+            {
+              "answer": "свои́х",
+              "explain": "звони́ть кому́? → cách 3: свои́м."
+            }
+          ]
+        },
+        {
+          "base": "свой",
+          "form": "cách 3, giống cái",
+          "answers": ["свое́й"],
+          "traps": [
+            {
+              "answer": "свою́",
+              "explain": "к + cách 3: к свое́й ба́бушке."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của весь.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.ves-kazhdyj",
+      "difficulty": 1,
+      "text": "Ка́ждое ле́то [[0]] семья́ собира́ется на да́че.",
+      "translation": "Mùa hè nào cả nhà cũng tụ họp ở nhà nghỉ.",
+      "gaps": [
+        {
+          "answers": ["вся"],
+          "options": ["вся", "весь", "все"],
+          "traps": [
+            {
+              "answer": "весь",
+              "explain": "семья́ giống cái → вся."
+            },
+            {
+              "answer": "все",
+              "explain": "семья́ số ít → вся."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p11",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của весь.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.ves-kazhdyj",
+      "difficulty": 2,
+      "text": "Ба́бушка забо́тится [[0]] вну́ках.",
+      "translation": "Bà chăm lo cho tất cả các cháu.",
+      "gaps": [
+        {
+          "answers": ["обо всех"],
+          "options": ["обо всех", "о всех", "обо все"],
+          "traps": [
+            {
+              "answer": "о всех",
+              "explain": "Trước всех dùng обо."
+            },
+            {
+              "answer": "обо все",
+              "explain": "о + cách 6 số nhiều: обо всех."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p12",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.ves-kazhdyj",
+      "difficulty": 1,
+      "text": "Я звоню́ ма́ме [[0]] день.",
+      "translation": "Ngày nào tôi cũng gọi cho mẹ.",
+      "gaps": [
+        {
+          "answers": ["ка́ждый"],
+          "options": ["ка́ждый", "все", "любо́й"],
+          "traps": [
+            {
+              "answer": "все",
+              "explain": "Muốn dùng все thì phải nói все дни. «Ngày nào cũng» → ка́ждый день."
+            },
+            {
+              "answer": "любо́й",
+              "explain": "любо́й день: một ngày bất kỳ, không phải «ngày nào cũng»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p13",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.ves-kazhdyj",
+      "difficulty": 2,
+      "text": "Мо́жешь прийти́ в [[0]] вре́мя.",
+      "translation": "Cậu có thể đến lúc nào cũng được.",
+      "gaps": [
+        {
+          "answers": ["любо́е"],
+          "options": ["любо́е", "ка́ждое", "всё"],
+          "traps": [
+            {
+              "answer": "ка́ждое",
+              "explain": "в ка́ждое вре́мя không dùng; «lúc nào cũng được» → в любо́е вре́мя."
+            },
+            {
+              "answer": "всё",
+              "explain": "всё вре́мя nghĩa là «suốt thời gian»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p14",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.ves-kazhdyj",
+      "difficulty": 2,
+      "prompt": "Câu nào đúng?",
+      "options": [
+        {
+          "text": "Ка́ждый внук звони́т ба́бушке.",
+          "correct": true,
+          "explain": "ка́ждый + danh từ số ít + động từ số ít."
+        },
+        {
+          "text": "Ка́ждый внук звоня́т ба́бушке.",
+          "correct": false,
+          "explain": "ка́ждый đi với động từ số ít: звони́т."
+        },
+        {
+          "text": "Ка́ждые вну́ки звоня́т ба́бушке.",
+          "correct": false,
+          "explain": "«Mọi đứa cháu» → ка́ждый внук hoặc все вну́ки."
+        },
+        {
+          "text": "Все внук звони́т ба́бушке.",
+          "correct": false,
+          "explain": "все + số nhiều: все вну́ки звоня́т."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p15",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.ves-kazhdyj",
+      "difficulty": 2,
+      "source": "Все вну́ки приезжа́ют к ба́бушке ле́том.",
+      "task": "Viết lại với ка́ждый.",
+      "answers": ["Ка́ждый внук приезжа́ет к ба́бушке ле́том."],
+      "traps": [
+        {
+          "answer": "Ка́ждый внук приезжа́ют к ба́бушке ле́том.",
+          "explain": "ка́ждый → động từ số ít: приезжа́ет."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p16",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 2,
+      "explain": "Mẹ của chính chủ ngữ (он) → свое́й.",
+      "sentence": "Он ка́ждый ве́чер звони́т его́ ма́ме.",
+      "errorIndex": 4,
+      "corrections": ["свое́й"],
+      "translation": "Tối nào anh ấy cũng gọi cho mẹ mình.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "А вы?"
+      },
+      "prompt": "Câu này đọc theo ngữ điệu nào?",
+      "options": [
+        {
+          "text": "ИК-4: hạ rồi lên dần",
+          "correct": true,
+          "explain": "Câu hỏi nối tiếp với а → ИК-4."
+        },
+        {
+          "text": "ИК-3: lên gắt rồi hạ",
+          "correct": false,
+          "explain": "ИК-3 dùng cho câu hỏi có / không đầy đủ."
+        },
+        {
+          "text": "ИК-1: hạ giọng như câu kể",
+          "correct": false,
+          "explain": "Đọc ИК-1 thì không còn là câu hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Вы живёте с роди́телями?"
+      },
+      "prompt": "Giọng lên cao nhất ở từ nào?",
+      "options": [
+        {
+          "text": "живёте",
+          "correct": true,
+          "explain": "ИК-3: giọng lên gắt ở âm tiết nhấn của từ được hỏi (живёте)."
+        },
+        {
+          "text": "Вы",
+          "correct": false,
+          "explain": "Câu hỏi về việc sống chung, nên trọng tâm ở живёте."
+        },
+        {
+          "text": "роди́телями",
+          "correct": false,
+          "explain": "Muốn hỏi «với bố mẹ hay với ai khác?» thì mới nhấn роди́телями."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "поколе́ние, воспи́тывать, обы́чай, молодёжь, пожило́й, пенсионе́р, мо́лодость, ра́зница, огоро́д.",
+      "words": [
+        "поколе́ние",
+        "воспи́тывать",
+        "обы́чай",
+        "молодёжь",
+        "пожило́й",
+        "пенсионе́р",
+        "мо́лодость",
+        "ра́зница",
+        "огоро́д"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Ма́ма всегда́ забо́тится [[0]] нас.",
+      "translation": "Mẹ luôn chăm lo cho chúng tôi.",
+      "gaps": [
+        {
+          "answers": ["о"],
+          "options": ["о", "на", "для"],
+          "traps": [
+            {
+              "answer": "на",
+              "explain": "забо́титься о ком (о + cách 6)."
+            },
+            {
+              "answer": "для",
+              "explain": "забо́титься о ком, không dùng для."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "Chị Lan lấy chồng. Câu nào đúng?",
+      "options": [
+        {
+          "text": "Лан вы́шла за́муж.",
+          "correct": true,
+          "explain": "Nữ: вы́йти за́муж (за кого́)."
+        },
+        {
+          "text": "Лан жени́лась.",
+          "correct": false,
+          "explain": "жени́ться chỉ dùng cho nam."
+        },
+        {
+          "text": "Лан жени́лась на му́же.",
+          "correct": false,
+          "explain": "жени́ться chỉ dùng cho nam."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p22",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 2,
+      "sentence": "Де́душка ча́сто расска́зывает о свое́й мо́лодости.",
+      "translation": "Ông hay kể về thời trẻ của mình.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p23",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn văn hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Моя́ семья́ живёт в Хано́е.",
+        "Мы живём вме́сте: ба́бушка с де́душкой, роди́тели и я.",
+        "Ба́бушка забо́тится обо всех, а де́душка расска́зывает о свое́й мо́лодости.",
+        "Я о́чень ценю́ на́шу большу́ю семью́."
+      ],
+      "translation": [
+        "Gia đình tôi sống ở Hà Nội.",
+        "Chúng tôi sống chung: ông bà, bố mẹ và tôi.",
+        "Bà chăm lo cho mọi người, còn ông kể về thời trẻ của mình.",
+        "Tôi rất quý gia đình lớn của mình."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p24",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ба́бушка и де́душка Све́ты на пе́нсии. Они́ живу́т отде́льно, в ма́леньком го́роде. У них есть да́ча с огоро́дом. Ка́ждое ле́то Све́та приезжа́ет к ним со свои́м бра́том. Ба́бушка у́чит Све́ту гото́вить, а де́душка расска́зывает вну́кам о свое́й мо́лодости.",
+      "translation": "Ông bà của Sveta đã nghỉ hưu. Ông bà sống riêng, ở một thành phố nhỏ. Ông bà có nhà nghỉ với vườn rau. Mùa hè nào Sveta cũng về thăm ông bà cùng anh trai. Bà dạy Sveta nấu ăn, còn ông kể cho các cháu về thời trẻ của ông.",
+      "statements": [
+        {
+          "text": "Ông bà của Sveta sống cùng gia đình Sveta.",
+          "answer": "false",
+          "explain": "Они́ живу́т отде́льно."
+        },
+        {
+          "text": "Sveta về thăm ông bà cùng anh trai.",
+          "answer": "true",
+          "explain": "со свои́м бра́том."
+        },
+        {
+          "text": "Ông của Sveta trước đây là kỹ sư.",
+          "answer": "ni",
+          "explain": "Bài không nói ông làm nghề gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-08.p25",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-08.g.svoj",
+      "difficulty": 2,
+      "prompt": "Mỗi thế hệ có những truyền thống riêng của mình.",
+      "answers": ["У ка́ждого поколе́ния свои́ тради́ции.", "У ка́ждого поколе́ния есть свои́ тради́ции."],
+      "traps": [
+        {
+          "answer": "У ка́ждого поколе́ния его́ тради́ции.",
+          "explain": "Câu cố định «у ка́ждого свой…»: свои́ тради́ции."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: một người bà kể về gia đình",
+    "intro": "Một phụ nữ cao tuổi kể về gia đình mình.",
+    "audio": [
+      {
+        "ru": "Меня́ зову́т Гали́на Серге́евна, мне шестьдеся́т во́семь лет. Я уже́ на пе́нсии. У меня́ дво́е дете́й и пять вну́ков. Ка́ждое воскресе́нье вся семья́ собира́ется у меня́ на обе́д. Я ду́маю, что ра́зница ме́жду поколе́ниями не так важна́. Гла́вное — уважа́ть друг дру́га и забо́титься о свои́х бли́зких.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Tôi tên là Galina Sergeyevna, tôi sáu mươi tám tuổi. Tôi đã nghỉ hưu. Tôi có hai người con và năm đứa cháu. Chủ nhật nào cả nhà cũng tụ họp ở nhà tôi ăn trưa. Tôi nghĩ khác biệt giữa các thế hệ không quan trọng lắm. Quan trọng nhất là tôn trọng nhau và chăm lo cho những người thân của mình.",
+    "exercises": [
+      {
+        "id": "b1-08.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Меня́ зову́т Гали́на Серге́евна, мне шестьдеся́т во́семь лет. Я уже́ на пе́нсии. У меня́ дво́е дете́й и пять вну́ков. Ка́ждое воскресе́нье вся семья́ собира́ется у меня́ на обе́д. Я ду́маю, что ра́зница ме́жду поколе́ниями не так важна́. Гла́вное — уважа́ть друг дру́га и забо́титься о свои́х бли́зких.",
+          "voice": "xenia"
+        },
+        "prompt": "Bà Galina có mấy đứa cháu?",
+        "options": [
+          {
+            "text": "Năm",
+            "correct": true,
+            "explain": "пять вну́ков."
+          },
+          {
+            "text": "Hai",
+            "correct": false,
+            "explain": "Hai là số con (дво́е дете́й)."
+          },
+          {
+            "text": "Tám",
+            "correct": false,
+            "explain": "Tám là số cuối trong tuổi của bà (68)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т Гали́на Серге́евна, мне шестьдеся́т во́семь лет. Я уже́ на пе́нсии. У меня́ дво́е дете́й и пять вну́ков. Ка́ждое воскресе́нье вся семья́ собира́ется у меня́ на обе́д. Я ду́маю, что ра́зница ме́жду поколе́ниями не так важна́. Гла́вное — уважа́ть друг дру́га и забо́титься о свои́х бли́зких.",
+          "voice": "xenia"
+        },
+        "prompt": "Khi nào cả nhà tụ họp?",
+        "options": [
+          {
+            "text": "Mỗi chủ nhật, ăn trưa",
+            "correct": true,
+            "explain": "Ка́ждое воскресе́нье… на обе́д."
+          },
+          {
+            "text": "Mỗi mùa hè, ở nhà nghỉ",
+            "correct": false,
+            "explain": "Đó là nhà Dasha trong hội thoại."
+          },
+          {
+            "text": "Vào ngày lễ",
+            "correct": false,
+            "explain": "Bài nói ка́ждое воскресе́нье."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Меня́ зову́т Гали́на Серге́евна, мне шестьдеся́т во́семь лет. Я уже́ на пе́нсии. У меня́ дво́е дете́й и пять вну́ков. Ка́ждое воскресе́нье вся семья́ собира́ется у меня́ на обе́д. Я ду́маю, что ра́зница ме́жду поколе́ниями не так важна́. Гла́вное — уважа́ть друг дру́га и забо́титься о свои́х бли́зких.",
+          "voice": "xenia"
+        },
+        "prompt": "Theo bà Galina, điều gì quan trọng nhất?",
+        "options": [
+          {
+            "text": "Tôn trọng nhau và chăm lo cho người thân",
+            "correct": true,
+            "explain": "уважа́ть друг дру́га и забо́титься о свои́х бли́зких."
+          },
+          {
+            "text": "Khác biệt giữa các thế hệ",
+            "correct": false,
+            "explain": "Bà nói khác biệt đó không quan trọng lắm."
+          },
+          {
+            "text": "Sống chung một nhà",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я уже́ на пе́нсии.",
+          "voice": "xenia"
+        },
+        "answers": ["Я уже́ на пе́нсии."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: gia đình tôi",
+    "intro": "Nghe mẫu rồi đọc theo. Câu hỏi có / không đọc ИК-3, câu «А…?» đọc ИК-4.",
+    "lines": [
+      {
+        "ru": "Вы живёте с роди́телями?",
+        "vi": "Bạn sống với bố mẹ à?"
+      },
+      {
+        "ru": "А вы?",
+        "vi": "Còn bạn?"
+      },
+      {
+        "ru": "У нас в до́ме живу́т три поколе́ния.",
+        "vi": "Nhà chúng tôi có ba thế hệ cùng sống."
+      },
+      {
+        "ru": "Ка́ждое воскресе́нье вся семья́ собира́ется вме́сте.",
+        "vi": "Chủ nhật nào cả nhà cũng tụ họp."
+      },
+      {
+        "ru": "Мы о́чень це́ним мне́ние ста́рших.",
+        "vi": "Chúng tôi rất coi trọng ý kiến của người lớn tuổi."
+      }
+    ],
+    "tasks": [
+      "Kể về gia đình bạn: có mấy thế hệ, ai sống với ai, mọi người tụ họp khi nào.",
+      "Kể về ông hoặc bà của bạn: tính cách, ông bà hay làm gì, bạn giống ông bà ở điểm nào. Dùng свой ít nhất ba lần.",
+      "Hỏi một người bạn về gia đình họ, dùng cả câu hỏi ИК-3 và câu hỏi «А…?» ИК-4."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: các thế hệ trong gia đình tôi",
+    "exercises": [
+      {
+        "id": "b1-08.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 80–120 từ cho một trang blog về gia đình: các thế hệ trong gia đình bạn, ai chăm lo cho ai, phong tục gia đình, khác biệt giữa thế hệ ông bà và thế hệ bạn. Dùng свой ít nhất ba lần ở các cách khác nhau và ít nhất hai trong ba từ весь, ка́ждый, любо́й.",
+        "sample": "Моя́ семья́ живёт в Хано́е. В на́шем до́ме живу́т три поколе́ния: ба́бушка с де́душкой, роди́тели, я и мой мла́дший брат. Ба́бушка и де́душка уже́ на пе́нсии. Ба́бушка забо́тится обо всех вну́ках, а де́душка лю́бит расска́зывать о свое́й мо́лодости. У нас есть хоро́ший обы́чай: ка́ждое воскресе́нье вся семья́ обе́дает вме́сте. На Тет мы гото́вим традицио́нные блю́да, и ба́бушка передаёт свои́ реце́пты мне и мое́й ма́ме. Ра́зница ме́жду поколе́ниями, коне́чно, есть: молодёжь живёт по-друго́му. Но в любо́й ситуа́ции мы уважа́ем мне́ние ста́рших. Я о́чень люблю́ свою́ семью́.",
+        "sampleTranslation": "Gia đình tôi sống ở Hà Nội. Trong nhà chúng tôi có ba thế hệ: ông bà, bố mẹ, tôi và em trai. Ông bà đã nghỉ hưu. Bà chăm lo cho tất cả các cháu, còn ông thích kể về thời trẻ của mình. Nhà tôi có một phong tục hay: chủ nhật nào cả nhà cũng ăn trưa cùng nhau. Dịp Tết chúng tôi nấu các món truyền thống, và bà truyền công thức của mình cho tôi và mẹ tôi. Khác biệt giữa các thế hệ tất nhiên là có: giới trẻ sống khác. Nhưng trong hoàn cảnh nào chúng tôi cũng tôn trọng ý kiến của người lớn tuổi. Tôi rất yêu gia đình mình.",
+        "criteria": [
+          "Dùng свой ít nhất ba lần, ở các cách khác nhau, đúng chỗ (chủ nhân là chủ ngữ).",
+          "Không dùng свой trong chủ ngữ.",
+          "Có ít nhất hai trong ba từ весь, ка́ждый, любо́й, hoà hợp đúng giống, số, cách.",
+          "Nói về các thế hệ và một phong tục gia đình.",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-08.g.svoj",
+        "difficulty": 2,
+        "prompt": "Ông hay kể về thời trẻ của mình.",
+        "answers": [
+          "Де́душка ча́сто расска́зывает о свое́й мо́лодости.",
+          "Де́душка ча́сто говори́т о свое́й мо́лодости."
+        ],
+        "traps": [
+          {
+            "answer": "Де́душка ча́сто расска́зывает о его́ мо́лодости.",
+            "explain": "Thời trẻ của chính ông (chủ ngữ) → свое́й."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: ông bà, nhà nghỉ và ngày Gia đình",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, ông bà thường giúp nuôi cháu: đưa cháu đi học, trông cháu khi bố mẹ đi làm, đưa cháu về nhà nghỉ ngoại ô (да́ча) vào mùa hè. Nhiều gia đình có да́ча với vườn rau, và mùa hè cả nhà cùng trồng rau, làm mứt, muối dưa."
+      },
+      {
+        "kind": "p",
+        "text": "Ở thành phố lớn, gia đình ba thế hệ sống chung một căn hộ ít gặp hơn ở Việt Nam: con cái lớn lên thường muốn sống riêng. Ngày 8 tháng 7 là Ngày Gia đình, Tình yêu và Lòng chung thuỷ (День семьи́, любви́ и ве́рности), biểu tượng là hoa cúc trắng."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Người Việt xưng hô theo thứ bậc (ông, bà, cô, chú, anh, chị, em). Tiếng Nga gọi người thân bằng tên hoặc từ chỉ quan hệ (ма́ма, па́па, ба́бушка, де́душка); với người lớn tuổi không phải người nhà thì dùng вы cùng tên và phụ danh."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Từ", "Cách 1", "Cách 2", "Cách 3", "Cách 5", "Cách 6"],
+      "rows": [
+        [
+          "свой (đực / cái / số nhiều)",
+          "свой / своя́ / свои́",
+          "своего́ / свое́й / свои́х",
+          "своему́ / свое́й / свои́м",
+          "свои́м / свое́й / свои́ми",
+          "о своём / о свое́й / о свои́х"
+        ],
+        [
+          "весь (đực / cái / số nhiều)",
+          "весь / вся / все",
+          "всего́ / всей / всех",
+          "всему́ / всей / всем",
+          "всем / всей / все́ми",
+          "обо всём / обо всей / обо всех"
+        ],
+        [
+          "ка́ждый, любо́й",
+          "như tính từ: ка́ждый, ка́ждая, ка́ждое",
+          "ка́ждого, ка́ждой",
+          "ка́ждому, ка́ждой",
+          "ка́ждым, ка́ждой",
+          "о ка́ждом, о ка́ждой"
+        ]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-08.t01",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-08.g.svoj",
+        "difficulty": 1,
+        "text": "Ка́тя ча́сто звони́т [[0]] ба́бушке.",
+        "translation": "Katya hay gọi cho bà mình.",
+        "gaps": [
+          {
+            "answers": ["свое́й"],
+            "options": ["свое́й", "её", "свою́"],
+            "traps": [
+              {
+                "answer": "её",
+                "explain": "Bà của chính Katya (chủ ngữ) → свое́й."
+              },
+              {
+                "answer": "свою́",
+                "explain": "звони́ть кому́? → cách 3: свое́й."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t02",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-08.g.svoj",
+        "difficulty": 2,
+        "text": "Мы бы́ли в Москве́ со [[0]] друзья́ми.",
+        "translation": "Chúng tôi đã ở Moskva cùng các bạn của mình.",
+        "gaps": [
+          {
+            "answers": ["свои́ми"],
+            "options": ["свои́ми", "свои́х", "свои́м"],
+            "traps": [
+              {
+                "answer": "свои́х",
+                "explain": "с + cách 5 số nhiều: свои́ми."
+              },
+              {
+                "answer": "свои́м",
+                "explain": "свои́м là cách 3 số nhiều; с cần cách 5: свои́ми."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-08.g.ves-kazhdyj",
+        "difficulty": 1,
+        "text": "[[0]] вну́ки лю́бят ба́бушку.",
+        "translation": "Tất cả các cháu đều yêu bà.",
+        "gaps": [
+          {
+            "answers": ["Все"],
+            "options": ["Все", "Вся", "Ка́ждый"],
+            "traps": [
+              {
+                "answer": "Вся",
+                "explain": "вну́ки số nhiều → все."
+              },
+              {
+                "answer": "Ка́ждый",
+                "explain": "ка́ждый đi với số ít: ка́ждый внук лю́бит."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-08.g.ves-kazhdyj",
+        "difficulty": 2,
+        "text": "Мы говори́ли [[0]].",
+        "translation": "Chúng tôi đã nói về mọi chuyện.",
+        "gaps": [
+          {
+            "answers": ["обо всём"],
+            "options": ["обо всём", "о всём", "обо все"],
+            "traps": [
+              {
+                "answer": "о всём",
+                "explain": "Trước всём dùng обо."
+              },
+              {
+                "answer": "обо все",
+                "explain": "о + cách 6: обо всём."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-08.g.ves-kazhdyj",
+        "difficulty": 2,
+        "text": "Спра́шивай меня́ о [[0]] пробле́ме.",
+        "translation": "Cứ hỏi mình về bất kỳ vấn đề gì.",
+        "gaps": [
+          {
+            "answers": ["любо́й"],
+            "options": ["любо́й", "любу́ю", "все"],
+            "traps": [
+              {
+                "answer": "любу́ю",
+                "explain": "о + cách 6: о любо́й пробле́ме."
+              },
+              {
+                "answer": "все",
+                "explain": "пробле́ме số ít → любо́й."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Молодёжь» là:",
+        "options": [
+          {
+            "text": "giới trẻ",
+            "correct": true,
+            "explain": "молодёжь: thanh niên, giới trẻ."
+          },
+          {
+            "text": "tuổi trẻ",
+            "correct": false,
+            "explain": "Tuổi trẻ là мо́лодость."
+          },
+          {
+            "text": "người về hưu",
+            "correct": false,
+            "explain": "Người về hưu là пенсионе́р."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Anh trai tôi cưới vợ năm ngoái. Câu nào đúng?",
+        "options": [
+          {
+            "text": "Мой брат жени́лся в про́шлом году́.",
+            "correct": true,
+            "explain": "Nam: жени́ться."
+          },
+          {
+            "text": "Мой брат вы́шел за́муж в про́шлом году́.",
+            "correct": false,
+            "explain": "вы́йти за́муж dùng cho nữ."
+          },
+          {
+            "text": "Мой брат жени́лась в про́шлом году́.",
+            "correct": false,
+            "explain": "брат giống đực → жени́лся."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-08.g.ves-kazhdyj",
+        "difficulty": 2,
+        "source": "Ка́ждый студе́нт зна́ет э́то пра́вило.",
+        "task": "Viết lại với все.",
+        "answers": ["Все студе́нты зна́ют э́то пра́вило."],
+        "traps": [
+          {
+            "answer": "Все студе́нты зна́ет э́то пра́вило.",
+            "explain": "все + động từ số nhiều: зна́ют."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Ông bà tôi đã nghỉ hưu.",
+        "answers": [
+          "Мои́ ба́бушка и де́душка уже́ на пе́нсии.",
+          "Мои́ ба́бушка и де́душка на пе́нсии.",
+          "Мой де́душка и моя́ ба́бушка на пе́нсии.",
+          "Мой де́душка и моя́ ба́бушка уже́ на пе́нсии."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-08.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-08.g.svoj",
+        "difficulty": 2,
+        "explain": "Chủ ngữ không dùng свой → Его́.",
+        "sentence": "Свой брат живёт в Москве́.",
+        "errorIndex": 0,
+        "corrections": ["Его́", "Мой", "Её"],
+        "translation": "Anh trai anh ấy sống ở Moskva.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

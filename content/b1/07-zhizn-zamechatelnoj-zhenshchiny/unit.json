@@ -1,0 +1,2043 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-07",
+  "level": "b1",
+  "order": 7,
+  "titleRu": "Жизнь замеча́тельной же́нщины",
+  "titleVi": "Cuộc đời một người phụ nữ phi thường · liên từ thời gian",
+  "minutes": 60,
+  "art": "books",
+  "topics": ["con người", "tiểu sử", "khoa học"],
+  "goals": [
+    "Kể tiểu sử một người: sinh ra, học tập, công việc, thành tựu.",
+    "Dùng пока́, пока́ не, как то́лько với đúng thể động từ.",
+    "Dùng по́сле того́ как, до того́ как, пе́ред тем как và phân biệt với giới từ по́сле, до, пе́ред.",
+    "Đọc câu phức dài: ИК-3 ở cuối ngữ đoạn đầu, ИК-1 ở cuối câu."
+  ],
+  "vocab": [
+    {
+      "id": "uchyonyj",
+      "ru": "учёный",
+      "ipa": "ʊˈt͡ɕɵnɨj",
+      "vi": ["nhà khoa học"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "учёного",
+        "nomPl": "учёные"
+      },
+      "note": "Biến cách như tính từ: учёного, учёным; số nhiều: учёные. Cũng là tính từ: учёная сте́пень (học vị).",
+      "examples": [
+        {
+          "ru": "Её муж то́же был учёным.",
+          "vi": "Chồng bà cũng là nhà khoa học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "matematika",
+      "ru": "матема́тика",
+      "ipa": "mətʲɪˈmatʲɪkə",
+      "vi": ["toán học"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "матема́тики"
+      },
+      "examples": [
+        {
+          "ru": "С де́тства она́ люби́ла матема́тику.",
+          "vi": "Từ nhỏ bà đã yêu toán học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "matematik",
+      "ru": "матема́тик",
+      "ipa": "mətʲɪˈmatʲɪk",
+      "vi": ["nhà toán học"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "матема́тика",
+        "nomPl": "матема́тики"
+      },
+      "note": "Dùng cả cho nữ: она́ — тала́нтливый матема́тик.",
+      "examples": [
+        {
+          "ru": "Ковале́вская — знамени́тый ру́сский матема́тик.",
+          "vi": "Kovalevskaya là nhà toán học Nga nổi tiếng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "professor",
+      "ru": "профе́ссор",
+      "ipa": "prɐˈfʲesər",
+      "vi": ["giáo sư"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "профе́ссора",
+        "nomPl": "профессора́"
+      },
+      "note": "Số nhiều: профессора́ (trọng âm ở cuối).",
+      "examples": [
+        {
+          "ru": "Она́ ста́ла профе́ссором университе́та.",
+          "vi": "Bà trở thành giáo sư của trường đại học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "premiya",
+      "ru": "пре́мия",
+      "ipa": "ˈprʲemʲɪjə",
+      "vi": ["giải thưởng; tiền thưởng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пре́мии",
+        "nomPl": "пре́мии"
+      },
+      "examples": [
+        {
+          "ru": "За э́ту рабо́ту она́ получи́ла пре́мию.",
+          "vi": "Với công trình này, bà nhận được giải thưởng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "akademiya",
+      "ru": "акаде́мия",
+      "ipa": "ɐkɐˈdʲemʲɪjə",
+      "vi": ["viện hàn lâm; học viện"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "акаде́мии",
+        "nomPl": "акаде́мии"
+      },
+      "note": "Акаде́мия нау́к: Viện Hàn lâm Khoa học.",
+      "examples": [
+        {
+          "ru": "Акаде́мия нау́к вы́брала её свои́м чле́ном.",
+          "vi": "Viện Hàn lâm Khoa học đã bầu bà làm viện sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "talant",
+      "ru": "тала́нт",
+      "ipa": "tɐˈɫant",
+      "vi": ["tài năng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "тала́нта",
+        "nomPl": "тала́нты"
+      },
+      "note": "тала́нт к + cách 3.",
+      "examples": [
+        {
+          "ru": "У неё был тала́нт к матема́тике.",
+          "vi": "Bà có năng khiếu toán học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "talantlivyj",
+      "ru": "тала́нтливый",
+      "ipa": "tɐˈɫantlʲɪvɨj",
+      "vi": ["tài năng, có tài"],
+      "pos": "adj",
+      "forms": {
+        "fem": "тала́нтливая",
+        "neut": "тала́нтливое",
+        "plural": "тала́нтливые"
+      },
+      "viNote": "Chữ т trong -нтл- đọc rất nhẹ.",
+      "examples": [
+        {
+          "ru": "Она́ была́ тала́нтливой студе́нткой.",
+          "vi": "Bà là một sinh viên tài năng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "formula",
+      "ru": "фо́рмула",
+      "ipa": "ˈformʊɫə",
+      "vi": ["công thức"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "фо́рмулы",
+        "nomPl": "фо́рмулы"
+      },
+      "examples": [
+        {
+          "ru": "Де́вочка смотре́ла на фо́рмулы и пыта́лась их поня́ть.",
+          "vi": "Cô bé nhìn những công thức và cố hiểu chúng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oboi",
+      "ru": "обо́и",
+      "ipa": "ɐˈboɪ",
+      "vi": ["giấy dán tường"],
+      "pos": "noun",
+      "note": "Chỉ có số nhiều. Cách 2: обо́ев.",
+      "examples": [
+        {
+          "ru": "Вме́сто обо́ев на стене́ бы́ли листы́ с ле́кциями.",
+          "vi": "Thay cho giấy dán tường, trên tường là những tờ bài giảng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "list",
+      "ru": "лист",
+      "ipa": "lʲist",
+      "vi": ["tờ (giấy); lá cây"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "листа́",
+        "nomPl": "листы́"
+      },
+      "note": "Số nhiều: листы́ (tờ giấy), ли́стья (lá cây).",
+      "examples": [
+        {
+          "ru": "Да́йте мне, пожа́луйста, лист бума́ги.",
+          "vi": "Cho tôi xin một tờ giấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pisatelnitsa",
+      "ru": "писа́тельница",
+      "ipa": "pʲɪˈsatʲɪlʲnʲɪt͡sə",
+      "vi": ["nữ nhà văn"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "писа́тельницы",
+        "nomPl": "писа́тельницы"
+      },
+      "examples": [
+        {
+          "ru": "Ковале́вская была́ и учёным, и писа́тельницей.",
+          "vi": "Kovalevskaya vừa là nhà khoa học, vừa là nhà văn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vospominanie",
+      "ru": "воспомина́ние",
+      "ipa": "vəspəmʲɪˈnanʲɪje",
+      "vi": ["kỷ niệm, hồi ức"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "воспомина́ния",
+        "nomPl": "воспомина́ния"
+      },
+      "examples": [
+        {
+          "ru": "Она́ написа́ла кни́гу «Воспомина́ния де́тства».",
+          "vi": "Bà viết cuốn sách «Hồi ức tuổi thơ»."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "priznanie",
+      "ru": "призна́ние",
+      "ipa": "prʲɪˈznanʲɪje",
+      "vi": ["sự công nhận"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "призна́ния"
+      },
+      "examples": [
+        {
+          "ru": "Её рабо́ты получи́ли призна́ние во всём ми́ре.",
+          "vi": "Các công trình của bà được công nhận trên toàn thế giới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "upornyj",
+      "ru": "упо́рный",
+      "ipa": "ʊˈpornɨj",
+      "vi": ["bền bỉ, kiên trì"],
+      "pos": "adj",
+      "forms": {
+        "fem": "упо́рная",
+        "neut": "упо́рное",
+        "plural": "упо́рные"
+      },
+      "note": "Khác với упря́мый (cứng đầu, nghĩa xấu): упо́рный là kiên trì, nghĩa tốt.",
+      "examples": [
+        {
+          "ru": "Она́ была́ упо́рной и не боя́лась рабо́ты.",
+          "vi": "Bà bền bỉ và không ngại làm việc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prepodavat",
+      "ru": "преподава́ть",
+      "ipa": "prʲɪpədɐˈvatʲ",
+      "vi": ["giảng dạy"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "преподаю́",
+        "pres2sg": "преподаёшь",
+        "pres3pl": "преподаю́т",
+        "pastM": "преподава́л",
+        "pastF": "преподава́ла",
+        "pastPl": "преподава́ли"
+      },
+      "note": "преподаю́, преподаёшь (như дава́ть).",
+      "examples": [
+        {
+          "ru": "Она́ преподава́ла матема́тику в Стокго́льме.",
+          "vi": "Bà dạy toán ở Stockholm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bogatyj",
+      "ru": "бога́тый",
+      "ipa": "bɐˈɡatɨj",
+      "vi": ["giàu"],
+      "pos": "adj",
+      "forms": {
+        "fem": "бога́тая",
+        "neut": "бога́тое",
+        "plural": "бога́тые"
+      },
+      "examples": [
+        {
+          "ru": "Она́ родила́сь в бога́той семье́.",
+          "vi": "Bà sinh ra trong một gia đình giàu có."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bednyj",
+      "ru": "бе́дный",
+      "ipa": "ˈbʲednɨj",
+      "vi": ["nghèo; tội nghiệp"],
+      "pos": "adj",
+      "forms": {
+        "fem": "бе́дная",
+        "neut": "бе́дное",
+        "plural": "бе́дные"
+      },
+      "examples": [
+        {
+          "ru": "Па́влова родила́сь в бе́дной семье́.",
+          "vi": "Pavlova sinh ra trong một gia đình nghèo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bolezn",
+      "ru": "боле́знь",
+      "ipa": "bɐˈlʲeznʲ",
+      "vi": ["bệnh"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "боле́зни",
+        "nomPl": "боле́зни"
+      },
+      "examples": [
+        {
+          "ru": "Она́ умерла́ по́сле коро́ткой боле́зни.",
+          "vi": "Bà mất sau một trận ốm ngắn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dokazat",
+      "ru": "доказа́ть",
+      "ipa": "dəkɐˈzatʲ",
+      "vi": ["chứng minh (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "докажу́",
+        "pres2sg": "дока́жешь",
+        "pres3pl": "дока́жут",
+        "pastM": "доказа́л",
+        "pastF": "доказа́ла",
+        "pastPl": "доказа́ли"
+      },
+      "note": "докажу́, дока́жешь. НСВ: дока́зывать.",
+      "examples": [
+        {
+          "ru": "Она́ доказа́ла, что же́нщина мо́жет быть учёным.",
+          "vi": "Bà đã chứng minh rằng phụ nữ có thể làm nhà khoa học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stepen",
+      "ru": "сте́пень",
+      "ipa": "ˈsʲtʲepʲɪnʲ",
+      "vi": ["mức độ; học vị"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "сте́пени",
+        "nomPl": "сте́пени"
+      },
+      "note": "учёная сте́пень: học vị.",
+      "examples": [
+        {
+          "ru": "Она́ получи́ла сте́пень до́ктора.",
+          "vi": "Bà nhận học vị tiến sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otkrytie",
+      "ru": "откры́тие",
+      "ipa": "ɐˈtkrɨtʲɪje",
+      "vi": ["phát hiện, phát minh; sự mở ra"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "откры́тия",
+        "nomPl": "откры́тия"
+      },
+      "examples": [
+        {
+          "ru": "О её откры́тии писа́ли все газе́ты.",
+          "vi": "Mọi tờ báo đều viết về phát hiện của bà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chlen",
+      "ru": "член",
+      "ipa": "t͡ɕlʲen",
+      "vi": ["thành viên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "чле́на",
+        "nomPl": "чле́ны"
+      },
+      "note": "член акаде́мии: viện sĩ. член-корреспонде́нт: viện sĩ thông tấn.",
+      "examples": [
+        {
+          "ru": "Он член на́шего клу́ба.",
+          "vi": "Anh ấy là thành viên câu lạc bộ của chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "znamenityj",
+      "ru": "знамени́тый",
+      "ipa": "znəmʲɪˈnʲitɨj",
+      "vi": ["nổi tiếng, lừng danh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "знамени́тая",
+        "neut": "знамени́тое",
+        "plural": "знамени́тые"
+      },
+      "note": "Mạnh hơn изве́стный.",
+      "examples": [
+        {
+          "ru": "Э́то знамени́тая балери́на.",
+          "vi": "Đây là một nữ diễn viên ba lê lừng danh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razreshenie",
+      "ru": "разреше́ние",
+      "ipa": "rəzrʲɪˈʂenʲɪje",
+      "vi": ["sự cho phép, giấy phép"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "разреше́ния",
+        "nomPl": "разреше́ния"
+      },
+      "examples": [
+        {
+          "ru": "Без разреше́ния отца́ она́ не могла́ уе́хать.",
+          "vi": "Không có sự cho phép của cha, bà không thể đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Thuyết trình về một nữ nhà khoa học",
+    "situation": "Giờ tiếng Nga ở khoa dự bị. Linh thuyết trình về nhà toán học Sofya Kovalevskaya (1850–1891); cô Nina Petrovna đặt câu hỏi.",
+    "speakers": [
+      {
+        "id": "nina",
+        "name": "Ни́на Петро́вна",
+        "role": "giảng viên",
+        "voice": "xenia"
+      },
+      {
+        "id": "lin",
+        "name": "Линь",
+        "role": "học viên khoa dự bị",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "nina",
+        "ru": "Линь, сего́дня ва́ша о́чередь. О ком ваш докла́д?",
+        "vi": "Linh, hôm nay đến lượt em. Bài thuyết trình của em về ai?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "О Со́фье Ковале́вской. Она́ была́ одно́й из пе́рвых же́нщин, кото́рые ста́ли профессора́ми в Евро́пе.",
+        "vi": "Về Sofya Kovalevskaya. Bà là một trong những nữ giáo sư đầu tiên ở châu Âu."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Интере́сно! Когда́ она́ родила́сь?",
+        "vi": "Thú vị đấy! Bà sinh năm nào?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "В ты́сяча восемьсо́т пятидеся́том году́ в Москве́. Её оте́ц был генера́лом, семья́ была́ бога́тая.",
+        "vi": "Năm một nghìn tám trăm năm mươi, ở Moskva. Cha bà là tướng, gia đình giàu có."
+      },
+      {
+        "speaker": "nina",
+        "ru": "А как она́ начала́ занима́ться матема́тикой?",
+        "vi": "Thế bà bắt đầu học toán thế nào?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Есть интере́сная исто́рия. В её де́тской ко́мнате вме́сто обо́ев на стена́х бы́ли листы́ с ле́кциями по матема́тике. Пока́ други́е де́ти игра́ли, Со́ня смотре́ла на фо́рмулы и пыта́лась их поня́ть.",
+        "vi": "Có một câu chuyện thú vị. Trong phòng của bà hồi nhỏ, thay cho giấy dán tường là những tờ bài giảng toán học. Trong khi trẻ con khác chơi, cô bé Sonya nhìn những công thức và cố hiểu chúng."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Замеча́тельно! А где она́ учи́лась?",
+        "vi": "Tuyệt vời! Thế bà học ở đâu?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "В то вре́мя же́нщины в Росси́и не могли́ учи́ться в университе́те. А уе́хать за грани́цу без разреше́ния отца́ и́ли му́жа то́же бы́ло нельзя́.",
+        "vi": "Thời đó phụ nữ ở Nga không được học đại học. Còn ra nước ngoài mà không có sự cho phép của cha hoặc chồng thì cũng không được."
+      },
+      {
+        "speaker": "nina",
+        "ru": "И что она́ сде́лала?",
+        "vi": "Thế bà đã làm gì?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Пе́ред тем как уе́хать, она́ вы́шла за́муж за молодо́го учёного Влади́мира Ковале́вского. Пото́м она́ учи́лась в Герма́нии, пока́ не получи́ла сте́пень до́ктора.",
+        "vi": "Trước khi đi, bà kết hôn với nhà khoa học trẻ Vladimir Kovalevsky. Sau đó bà học ở Đức cho đến khi nhận được học vị tiến sĩ."
+      },
+      {
+        "speaker": "nina",
+        "ru": "А что бы́ло по́сле того́ как она́ получи́ла сте́пень?",
+        "vi": "Thế sau khi nhận học vị thì sao?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Рабо́ту в Росси́и она́ не нашла́. Как то́лько ей предложи́ли рабо́ту в Стокго́льме, она́ уе́хала в Шве́цию. Снача́ла она́ преподава́ла по-неме́цки, а пото́м вы́учила шве́дский язы́к.",
+        "vi": "Ở Nga bà không tìm được việc. Ngay khi được mời làm việc ở Stockholm, bà sang Thuỵ Điển. Lúc đầu bà giảng bằng tiếng Đức, sau đó học tiếng Thuỵ Điển."
+      },
+      {
+        "speaker": "nina",
+        "ru": "А её рабо́ты получи́ли призна́ние?",
+        "vi": "Thế các công trình của bà có được công nhận không?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Да. В ты́сяча восемьсо́т во́семьдесят восьмо́м году́ она́ получи́ла пре́мию Пари́жской акаде́мии нау́к. А пото́м Петербу́ргская акаде́мия нау́к вы́брала её чле́ном-корреспонде́нтом. До неё э́то зва́ние не получа́ла ни одна́ же́нщина.",
+        "vi": "Có ạ. Năm một nghìn tám trăm tám mươi tám, bà nhận giải thưởng của Viện Hàn lâm Khoa học Paris. Sau đó Viện Hàn lâm Khoa học Petersburg bầu bà làm viện sĩ thông tấn. Trước bà chưa có người phụ nữ nào nhận danh hiệu này."
+      },
+      {
+        "speaker": "nina",
+        "ru": "А до́лго она́ жила́ в Шве́ции?",
+        "vi": "Bà sống ở Thuỵ Điển lâu không?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "К сожале́нию, нет. Она́ умерла́ в Стокго́льме по́сле коро́ткой боле́зни, когда́ ей был со́рок оди́н год.",
+        "vi": "Tiếc là không. Bà mất ở Stockholm sau một trận ốm ngắn, khi mới bốn mươi mốt tuổi."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Спаси́бо, Линь. Э́то был о́чень хоро́ший докла́д.",
+        "vi": "Cảm ơn Linh. Đó là một bài thuyết trình rất hay."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "пока́, пока́ не, как то́лько",
+      "id": "b1-07.g.poka",
+      "summary": "пока́ + НСВ: «trong khi», hai việc diễn ra cùng lúc. пока́ не + СВ: «cho đến khi», việc trong mệnh đề chính kéo dài đến lúc việc kia xảy ra; не ở đây không phủ định. как то́лько + СВ: «ngay khi», việc này xong là việc kia bắt đầu.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba liên từ thời gian",
+          "head": ["Liên từ", "Thể động từ", "Ví dụ", "Nghĩa"],
+          "rows": [
+            [
+              "пока́",
+              "НСВ",
+              "Пока́ други́е де́ти игра́ли, Со́ня чита́ла фо́рмулы.",
+              "Trong khi trẻ khác chơi, Sonya đọc công thức."
+            ],
+            [
+              "пока́ не",
+              "thường СВ",
+              "Она́ учи́лась, пока́ не получи́ла сте́пень.",
+              "Bà học cho đến khi nhận học vị."
+            ],
+            [
+              "как то́лько",
+              "thường СВ",
+              "Как то́лько ей предложи́ли рабо́ту, она́ уе́хала.",
+              "Ngay khi được mời làm việc, bà ra đi."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "пока́ не không có nghĩa phủ định",
+          "text": "Подожди́, пока́ я не приду́ = Chờ đến khi mình tới. Người Việt hay hiểu thành «chờ trong khi mình không tới». Hãy nhớ: пока́ не + СВ = «cho đến khi»."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "пока́ còn là «tạm biệt»",
+          "text": "Пока́! (tạm biệt, thân mật) và пока́ (trong khi) viết giống nhau. Nhìn vị trí: liên từ пока́ nối hai mệnh đề, có dấu phẩy."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Пока́ ма́ма гото́вила у́жин, я де́лала уро́ки.",
+              "vi": "Trong khi mẹ nấu bữa tối, tôi làm bài tập."
+            },
+            {
+              "ru": "Мы жда́ли, пока́ не начался́ конце́рт.",
+              "vi": "Chúng tôi chờ cho đến khi buổi hoà nhạc bắt đầu."
+            },
+            {
+              "ru": "Как то́лько я прие́ду, я тебе́ позвоню́.",
+              "vi": "Ngay khi tới nơi, mình sẽ gọi cho cậu."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «trong khi», «cho đến khi», «ngay khi» không ràng buộc thể động từ. Tiếng Nga: «trong khi» đi với НСВ (quá trình), «cho đến khi» và «ngay khi» thường đi với СВ (kết quả, mốc)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "по́сле того́ как, до того́ как, пе́ред тем как",
+      "id": "b1-07.g.posle-togo-kak",
+      "summary": "Ba liên từ nối hai sự việc trước và sau. по́сле того́ как (sau khi) + mệnh đề, thường với СВ. до того́ как (trước khi, nói chung) và пе́ред тем как (ngay trước khi) + mệnh đề, hoặc + động từ nguyên thể khi hai vế cùng chủ ngữ. по́сле того́ как không đi với nguyên thể.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Trước và sau",
+          "head": ["Liên từ", "Ví dụ", "Nghĩa"],
+          "rows": [
+            [
+              "по́сле того́ как",
+              "По́сле того́ как она́ получи́ла сте́пень, она́ иска́ла рабо́ту.",
+              "Sau khi nhận học vị, bà tìm việc."
+            ],
+            [
+              "до того́ как",
+              "До того́ как она́ ста́ла профе́ссором, она́ мно́го лет учи́лась.",
+              "Trước khi trở thành giáo sư, bà học nhiều năm."
+            ],
+            [
+              "пе́ред тем как + nguyên thể",
+              "Пе́ред тем как уе́хать, она́ вы́шла за́муж.",
+              "Ngay trước khi đi, bà kết hôn."
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Liên từ hay giới từ?",
+          "head": ["Giới từ + danh từ", "Liên từ + mệnh đề"],
+          "rows": [
+            ["по́сле шко́лы (cách 2)", "по́сле того́ как она́ око́нчила шко́лу"],
+            ["до сва́дьбы (cách 2)", "до того́ как они́ пожени́лись"],
+            ["пе́ред экза́меном (cách 5)", "пе́ред тем как сдава́ть экза́мен"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không nói «по́сле того́ как получи́ть»",
+          "text": "Sau по́сле того́ как phải là một mệnh đề có chủ ngữ và động từ chia: по́сле того́ как она́ получи́ла… Muốn ngắn hơn, dùng giới từ: по́сле э́того."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "По́сле того́ как я сдала́ экза́мены, я пое́хала домо́й.",
+              "vi": "Sau khi thi xong, tôi về nhà."
+            },
+            {
+              "ru": "Пе́ред тем как уе́хать, она́ попроща́лась с отцо́м.",
+              "vi": "Ngay trước khi đi, bà chào tạm biệt cha."
+            },
+            {
+              "ru": "До того́ как прие́хать в Росси́ю, я учи́ла ру́сский язы́к до́ма.",
+              "vi": "Trước khi sang Nga, tôi đã học tiếng Nga ở nhà."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «sau khi đi», «trước khi đi» không cần chủ ngữ. Tiếng Nga: «trước khi» có thể + nguyên thể (пе́ред тем как уе́хать), nhưng «sau khi» thì phải có mệnh đề đầy đủ: по́сле того́ как она́ уе́хала."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu câu phức dài",
+    "id": "b1-07.pr.long",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu phức có mệnh đề phụ đứng trước được chia thành hai ngữ đoạn. Cuối ngữ đoạn thứ nhất đọc ИК-3 (giọng lên ở âm tiết nhấn), báo hiệu «câu chưa xong». Ngữ đoạn cuối đọc ИК-1, giọng hạ xuống. Ngắt ngắn sau dấu phẩy."
+      },
+      {
+        "kind": "table",
+        "caption": "Hai ngữ đoạn",
+        "head": ["Câu", "Ngữ đoạn 1 (ИК-3)", "Ngữ đoạn 2 (ИК-1)"],
+        "rows": [
+          ["Пока́ други́е де́ти игра́ли, | Со́ня чита́ла фо́рмулы.", "игра́ли", "фо́рмулы"],
+          ["Как то́лько она́ прие́хала в Стокго́льм, | она́ начала́ рабо́тать.", "Стокго́льм", "рабо́тать"],
+          ["По́сле того́ как она́ око́нчила учёбу, | она́ иска́ла рабо́ту.", "учёбу", "рабо́ту"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Khi đọc câu dài, người Việt hay hạ giọng ngay ở dấu phẩy như kết thúc câu. Người nghe Nga sẽ tưởng câu đã hết. Hãy giữ giọng lên ở cuối ngữ đoạn đầu, và chỉ hạ giọng ở cuối câu."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Пока́ други́е де́ти игра́ли, Со́ня чита́ла фо́рмулы.",
+        "vi": "Trong khi trẻ khác chơi, Sonya đọc công thức.",
+        "ik": [
+          {
+            "word": "игра́ли",
+            "type": 3
+          },
+          {
+            "word": "фо́рмулы",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Как то́лько она́ прие́хала в Стокго́льм, она́ начала́ рабо́тать.",
+        "vi": "Ngay khi tới Stockholm, bà bắt đầu làm việc.",
+        "ik": [
+          {
+            "word": "Стокго́льм",
+            "type": 3
+          },
+          {
+            "word": "рабо́тать",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Пе́ред тем как уе́хать, она́ попроща́лась с отцо́м.",
+        "vi": "Ngay trước khi đi, bà chào tạm biệt cha.",
+        "ik": [
+          {
+            "word": "уе́хать",
+            "type": 3
+          },
+          {
+            "word": "отцо́м",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "По́сле того́ как я сдала́ экза́мены, я пое́хала домо́й.",
+        "vi": "Sau khi thi xong, tôi về nhà.",
+        "ik": [
+          {
+            "word": "экза́мены",
+            "type": 3
+          },
+          {
+            "word": "домо́й",
+            "type": 1
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-07.p17", "b1-07.p18", "b1-07.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-07.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "учёный",
+          "right": "nhà khoa học"
+        },
+        {
+          "left": "пре́мия",
+          "right": "giải thưởng"
+        },
+        {
+          "left": "призна́ние",
+          "right": "sự công nhận"
+        },
+        {
+          "left": "воспомина́ние",
+          "right": "hồi ức"
+        },
+        {
+          "left": "разреше́ние",
+          "right": "sự cho phép"
+        },
+        {
+          "left": "сте́пень",
+          "right": "học vị"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p02",
+      "type": "match",
+      "instruction": "Nối các từ trái nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "бога́тый",
+          "right": "бе́дный"
+        },
+        {
+          "left": "знамени́тый",
+          "right": "неизве́стный"
+        },
+        {
+          "left": "упо́рный",
+          "right": "лени́вый"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "упо́рный và упря́мый khác nhau thế nào?",
+      "options": [
+        {
+          "text": "упо́рный là kiên trì (khen), упря́мый là cứng đầu (chê)",
+          "correct": true,
+          "explain": "упо́рный mang nghĩa tốt; упря́мый mang nghĩa xấu."
+        },
+        {
+          "text": "Hai từ giống hệt nhau",
+          "correct": false,
+          "explain": "Sắc thái ngược nhau: khen và chê."
+        },
+        {
+          "text": "упо́рный là cứng đầu, упря́мый là kiên trì",
+          "correct": false,
+          "explain": "Ngược lại."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p04",
+      "type": "gap",
+      "instruction": "Chọn liên từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.poka",
+      "difficulty": 1,
+      "text": "[[0]] други́е де́ти игра́ли, Со́ня чита́ла фо́рмулы.",
+      "translation": "Trong khi trẻ khác chơi, Sonya đọc công thức.",
+      "gaps": [
+        {
+          "answers": ["Пока́"],
+          "options": ["Пока́", "Пока́ не", "Как то́лько"],
+          "traps": [
+            {
+              "answer": "Пока́ не",
+              "explain": "пока́ не = «cho đến khi». Ở đây hai việc cùng lúc → пока́."
+            },
+            {
+              "answer": "Как то́лько",
+              "explain": "как то́лько = «ngay khi», không hợp với игра́ли (НСВ, quá trình)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p05",
+      "type": "gap",
+      "instruction": "Chọn liên từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.poka",
+      "difficulty": 2,
+      "text": "Она́ учи́лась в Герма́нии, [[0]] получи́ла сте́пень.",
+      "translation": "Bà học ở Đức cho đến khi nhận học vị.",
+      "gaps": [
+        {
+          "answers": ["пока́ не"],
+          "options": ["пока́ не", "пока́", "по́сле того́ как"],
+          "traps": [
+            {
+              "answer": "пока́",
+              "explain": "«Cho đến khi» → пока́ не + СВ."
+            },
+            {
+              "answer": "по́сле того́ как",
+              "explain": "по́сле того́ как = «sau khi»: bà học sau khi nhận học vị là sai nghĩa."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p06",
+      "type": "gap",
+      "instruction": "Chọn liên từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.poka",
+      "difficulty": 1,
+      "text": "[[0]] я прие́ду домо́й, я тебе́ позвоню́.",
+      "translation": "Ngay khi về đến nhà, mình sẽ gọi cho cậu.",
+      "gaps": [
+        {
+          "answers": ["Как то́лько"],
+          "options": ["Как то́лько", "Пока́", "Пока́ не"],
+          "traps": [
+            {
+              "answer": "Пока́",
+              "explain": "пока́ + НСВ: «trong khi». прие́ду là СВ, nghĩa «ngay khi»."
+            },
+            {
+              "answer": "Пока́ не",
+              "explain": "пока́ не = «cho đến khi», không hợp nghĩa."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p07",
+      "type": "gap",
+      "instruction": "Chọn thể động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.poka",
+      "difficulty": 2,
+      "text": "Пока́ ма́ма [[0]] у́жин, я де́лала уро́ки.",
+      "translation": "Trong khi mẹ nấu bữa tối, tôi làm bài tập.",
+      "gaps": [
+        {
+          "answers": ["гото́вила"],
+          "options": ["гото́вила", "пригото́вила", "гото́вит"],
+          "traps": [
+            {
+              "answer": "пригото́вила",
+              "explain": "пока́ «trong khi» đi với НСВ (quá trình): гото́вила."
+            },
+            {
+              "answer": "гото́вит",
+              "explain": "Câu ở quá khứ (де́лала) → гото́вила."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p08",
+      "type": "gap",
+      "instruction": "Chọn liên từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.posle-togo-kak",
+      "difficulty": 1,
+      "text": "[[0]] уе́хать, она́ попроща́лась с отцо́м.",
+      "translation": "Ngay trước khi đi, bà chào tạm biệt cha.",
+      "gaps": [
+        {
+          "answers": ["Пе́ред тем как"],
+          "options": ["Пе́ред тем как", "По́сле того́ как", "Пока́"],
+          "traps": [
+            {
+              "answer": "По́сле того́ как",
+              "explain": "по́сле того́ как không đi với nguyên thể và nghĩa là «sau khi»."
+            },
+            {
+              "answer": "Пока́",
+              "explain": "пока́ không đi với nguyên thể."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p09",
+      "type": "gap",
+      "instruction": "Chọn liên từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.posle-togo-kak",
+      "difficulty": 2,
+      "text": "[[0]] она́ получи́ла сте́пень, она́ иска́ла рабо́ту в Росси́и.",
+      "translation": "Sau khi nhận học vị, bà tìm việc ở Nga.",
+      "gaps": [
+        {
+          "answers": ["По́сле того́ как"],
+          "options": ["По́сле того́ как", "До того́ как", "Пока́ не"],
+          "traps": [
+            {
+              "answer": "До того́ как",
+              "explain": "до того́ как = «trước khi»: sai thứ tự sự việc."
+            },
+            {
+              "answer": "Пока́ не",
+              "explain": "пока́ не = «cho đến khi», không hợp nghĩa."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p10",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.posle-togo-kak",
+      "difficulty": 2,
+      "text": "По́сле [[0]] я пое́хала домо́й.",
+      "translation": "Sau kỳ thi, tôi về nhà.",
+      "gaps": [
+        {
+          "answers": ["экза́мена"],
+          "options": ["экза́мена", "экза́меном", "экза́мен"],
+          "traps": [
+            {
+              "answer": "экза́меном",
+              "explain": "Giới từ по́сле + cách 2: экза́мена. (пе́ред mới đi với cách 5.)"
+            },
+            {
+              "answer": "экза́мен",
+              "explain": "по́сле + cách 2: экза́мена."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.posle-togo-kak",
+      "difficulty": 2,
+      "prompt": "Câu nào đúng?",
+      "options": [
+        {
+          "text": "По́сле того́ как я поза́втракала, я пошла́ в университе́т.",
+          "correct": true,
+          "explain": "по́сле того́ как + mệnh đề có chủ ngữ và động từ chia."
+        },
+        {
+          "text": "По́сле того́ как поза́втракать, я пошла́ в университе́т.",
+          "correct": false,
+          "explain": "по́сле того́ как không đi với nguyên thể."
+        },
+        {
+          "text": "По́сле того́ я поза́втракала, я пошла́ в университе́т.",
+          "correct": false,
+          "explain": "Thiếu как: по́сле того́ как."
+        },
+        {
+          "text": "По́сле поза́втракать я пошла́ в университе́т.",
+          "correct": false,
+          "explain": "Giới từ по́сле cần danh từ cách 2, không phải nguyên thể."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p12",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.posle-togo-kak",
+      "difficulty": 2,
+      "source": "Она́ око́нчила шко́лу. Пото́м она́ уе́хала в Москву́.",
+      "task": "Nối thành một câu với по́сле того́ как.",
+      "answers": [
+        "По́сле того́ как она́ око́нчила шко́лу, она́ уе́хала в Москву́.",
+        "Она́ уе́хала в Москву́ по́сле того́ как око́нчила шко́лу.",
+        "Она́ уе́хала в Москву́ по́сле того́, как око́нчила шко́лу.",
+        "Она́ уе́хала в Москву́ по́сле того́ как она́ око́нчила шко́лу.",
+        "Она́ уе́хала в Москву́ по́сле того́, как она́ око́нчила шко́лу."
+      ],
+      "traps": [
+        {
+          "answer": "По́сле того́ как око́нчить шко́лу, она́ уе́хала в Москву́.",
+          "explain": "по́сле того́ как cần động từ chia: око́нчила."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.poka",
+      "difficulty": 2,
+      "source": "Ей предложи́ли рабо́ту. Она́ сра́зу уе́хала в Шве́цию.",
+      "task": "Nối thành một câu với как то́лько.",
+      "answers": [
+        "Как то́лько ей предложи́ли рабо́ту, она́ уе́хала в Шве́цию.",
+        "Как то́лько ей предложи́ли рабо́ту, она́ сра́зу уе́хала в Шве́цию."
+      ],
+      "traps": [
+        {
+          "answer": "Пока́ ей предложи́ли рабо́ту, она́ уе́хала в Шве́цию.",
+          "explain": "«Ngay khi» → как то́лько."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-07.g.poka",
+      "difficulty": 2,
+      "explain": "пока́ «trong khi» + НСВ (quá trình): чита́ла.",
+      "sentence": "Пока́ брат прочита́л кни́гу, я смотре́ла фильм.",
+      "errorIndex": 2,
+      "corrections": ["чита́л"],
+      "translation": "Trong khi anh trai đọc sách, tôi xem phim.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.posle-togo-kak",
+      "difficulty": 2,
+      "sentence": "Пе́ред тем как уе́хать, она́ попроща́лась с отцо́м.",
+      "translation": "Ngay trước khi đi, bà chào tạm biệt cha.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p16",
+      "type": "inflect",
+      "instruction": "Viết danh từ ở dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.posle-togo-kak",
+      "difficulty": 2,
+      "text": "По́сле [[0]] она́ уе́хала учи́ться. Пе́ред [[1]] она́ всегда́ мно́го занима́ется.",
+      "translation": "Sau đám cưới, bà đi học. Trước kỳ thi, cô ấy luôn học rất nhiều.",
+      "gaps": [
+        {
+          "base": "сва́дьба",
+          "form": "cách 2",
+          "answers": ["сва́дьбы"],
+          "traps": [
+            {
+              "answer": "сва́дьбой",
+              "explain": "по́сле + cách 2: сва́дьбы."
+            }
+          ]
+        },
+        {
+          "base": "экза́мен",
+          "form": "cách 5",
+          "answers": ["экза́меном"],
+          "traps": [
+            {
+              "answer": "экза́мена",
+              "explain": "пе́ред + cách 5: экза́меном."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Пока́ други́е де́ти игра́ли, Со́ня чита́ла фо́рмулы."
+      },
+      "prompt": "Ở cuối phần «Пока́ други́е де́ти игра́ли», giọng thế nào?",
+      "options": [
+        {
+          "text": "Lên (ИК-3): câu chưa xong",
+          "correct": true,
+          "explain": "Cuối ngữ đoạn đầu đọc ИК-3, giọng lên."
+        },
+        {
+          "text": "Hạ hẳn (ИК-1): như kết thúc câu",
+          "correct": false,
+          "explain": "Hạ giọng ở đây thì người nghe tưởng câu đã hết."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p18",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Câu «Как то́лько она́ прие́хала в Стокго́льм, она́ начала́ рабо́тать.» ngắt ở đâu?",
+      "options": [
+        {
+          "text": "Sau Стокго́льм",
+          "correct": true,
+          "explain": "Ngắt ở dấu phẩy, giữa hai mệnh đề."
+        },
+        {
+          "text": "Sau Как то́лько",
+          "correct": false,
+          "explain": "как то́лько đọc liền với phần sau."
+        },
+        {
+          "text": "Sau она́ начала́",
+          "correct": false,
+          "explain": "начала́ рабо́тать đọc liền một khối."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "учёный, матема́тика, профе́ссор, пре́мия, акаде́мия, тала́нтливый, фо́рмула, обо́и, разреше́ние.",
+      "words": [
+        "учёный",
+        "матема́тика",
+        "профе́ссор",
+        "пре́мия",
+        "акаде́мия",
+        "тала́нтливый",
+        "фо́рмула",
+        "обо́и",
+        "разреше́ние"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Её рабо́ты получи́ли [[0]] во всём ми́ре.",
+      "translation": "Các công trình của bà được công nhận trên toàn thế giới.",
+      "gaps": [
+        {
+          "answers": ["призна́ние"],
+          "options": ["призна́ние", "разреше́ние", "воспомина́ние"],
+          "traps": [
+            {
+              "answer": "разреше́ние",
+              "explain": "разреше́ние: sự cho phép."
+            },
+            {
+              "answer": "воспомина́ние",
+              "explain": "воспомина́ние: hồi ức."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Người được trường đại học trao học vị cao và dạy ở đó, ví dụ Kovalevskaya ở Stockholm, là:",
+      "options": [
+        {
+          "text": "профе́ссор",
+          "correct": true,
+          "explain": "профе́ссор: giáo sư."
+        },
+        {
+          "text": "студе́нтка",
+          "correct": false,
+          "explain": "студе́нтка: nữ sinh viên."
+        },
+        {
+          "text": "писа́тельница",
+          "correct": false,
+          "explain": "писа́тельница: nữ nhà văn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn văn hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Со́фья Ковале́вская родила́сь в Москве́ в бога́той семье́.",
+        "В де́тстве она́ смотре́ла на фо́рмулы на стене́ свое́й ко́мнаты.",
+        "По́сле того́ как она́ получи́ла сте́пень до́ктора, она́ уе́хала в Шве́цию.",
+        "В Стокго́льме она́ ста́ла профе́ссором университе́та."
+      ],
+      "translation": [
+        "Sofya Kovalevskaya sinh ra ở Moskva trong một gia đình giàu có.",
+        "Hồi nhỏ bà nhìn những công thức trên tường phòng mình.",
+        "Sau khi nhận học vị tiến sĩ, bà sang Thuỵ Điển.",
+        "Ở Stockholm bà trở thành giáo sư của trường đại học."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ковале́вская была́ не то́лько матема́тиком, но и писа́тельницей. По́сле того́ как она́ ста́ла профе́ссором, она́ написа́ла кни́гу «Воспомина́ния де́тства». В э́той кни́ге она́ расска́зывает о свое́й семье́ и о жи́зни в дере́вне, где прошло́ её де́тство. Кни́гу и сего́дня чита́ют с интере́сом.",
+      "translation": "Kovalevskaya không chỉ là nhà toán học mà còn là nhà văn. Sau khi trở thành giáo sư, bà viết cuốn «Hồi ức tuổi thơ». Trong cuốn sách, bà kể về gia đình mình và cuộc sống ở vùng quê, nơi bà trải qua tuổi thơ. Đến nay người ta vẫn đọc cuốn sách với sự thích thú.",
+      "statements": [
+        {
+          "text": "Kovalevskaya viết sách trước khi trở thành giáo sư.",
+          "answer": "false",
+          "explain": "По́сле того́ как она́ ста́ла профе́ссором, она́ написа́ла…"
+        },
+        {
+          "text": "Cuốn sách kể về tuổi thơ của bà ở vùng quê.",
+          "answer": "true",
+          "explain": "о жи́зни в дере́вне, где прошло́ её де́тство."
+        },
+        {
+          "text": "Cuốn sách đã được dịch ra nhiều thứ tiếng.",
+          "answer": "ni",
+          "explain": "Bài không nói về bản dịch."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p24",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-07.g.poka",
+      "difficulty": 2,
+      "prompt": "«Мы жда́ли, пока́ не ко́нчился дождь.» nghĩa là gì?",
+      "options": [
+        {
+          "text": "Chúng tôi chờ cho đến khi tạnh mưa.",
+          "correct": true,
+          "explain": "пока́ не + СВ = «cho đến khi»; не ở đây không phủ định."
+        },
+        {
+          "text": "Chúng tôi chờ trong khi trời không mưa.",
+          "correct": false,
+          "explain": "Hiểu не là phủ định là lỗi hay gặp: пока́ не + СВ = «cho đến khi»."
+        },
+        {
+          "text": "Chúng tôi không chờ được vì trời mưa.",
+          "correct": false,
+          "explain": "Câu không có ý «không chờ được»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-07.p25",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-07.g.poka",
+      "difficulty": 2,
+      "prompt": "Ngay khi nhận được bằng, tôi sẽ về nước.",
+      "answers": [
+        "Как то́лько я получу́ дипло́м, я верну́сь домо́й.",
+        "Как то́лько я получу́ дипло́м, я пое́ду домо́й.",
+        "Как то́лько получу́ дипло́м, я верну́сь домо́й.",
+        "Как то́лько я получу́ дипло́м, я верну́сь на ро́дину."
+      ],
+      "traps": [
+        {
+          "answer": "Пока́ я получу́ дипло́м, я верну́сь домо́й.",
+          "explain": "«Ngay khi» → как то́лько."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: nữ diễn viên ba lê Anna Pavlova",
+    "intro": "Tiểu sử ngắn của nữ diễn viên ba lê Anna Pavlova (1881–1931).",
+    "audio": [
+      {
+        "ru": "А́нна Па́влова родила́сь в Петербу́рге в бе́дной семье́. Когда́ ей бы́ло во́семь лет, ма́ма повела́ её в теа́тр на бале́т. Как то́лько де́вочка уви́дела бале́т, она́ реши́ла стать балери́ной. По́сле того́ как она́ око́нчила бале́тную шко́лу, она́ ста́ла танцева́ть в Марии́нском теа́тре. Пото́м Па́влова мно́го лет е́здила со свои́м бале́том по всему́ ми́ру.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Anna Pavlova sinh ra ở Petersburg trong một gia đình nghèo. Khi cô lên tám, mẹ đưa cô đến nhà hát xem ba lê. Ngay khi xem ba lê, cô bé quyết định trở thành diễn viên ba lê. Sau khi học xong trường ba lê, cô bắt đầu múa ở Nhà hát Mariinsky. Sau đó nhiều năm Pavlova cùng đoàn ba lê của mình đi biểu diễn khắp thế giới.",
+    "exercises": [
+      {
+        "id": "b1-07.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "А́нна Па́влова родила́сь в Петербу́рге в бе́дной семье́. Когда́ ей бы́ло во́семь лет, ма́ма повела́ её в теа́тр на бале́т. Как то́лько де́вочка уви́дела бале́т, она́ реши́ла стать балери́ной. По́сле того́ как она́ око́нчила бале́тную шко́лу, она́ ста́ла танцева́ть в Марии́нском теа́тре. Пото́м Па́влова мно́го лет е́здила со свои́м бале́том по всему́ ми́ру.",
+          "voice": "xenia"
+        },
+        "prompt": "Pavlova sinh ra trong gia đình thế nào?",
+        "options": [
+          {
+            "text": "Gia đình nghèo",
+            "correct": true,
+            "explain": "в бе́дной семье́."
+          },
+          {
+            "text": "Gia đình giàu",
+            "correct": false,
+            "explain": "Gia đình giàu là của Kovalevskaya."
+          },
+          {
+            "text": "Gia đình nghệ sĩ",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "А́нна Па́влова родила́сь в Петербу́рге в бе́дной семье́. Когда́ ей бы́ло во́семь лет, ма́ма повела́ её в теа́тр на бале́т. Как то́лько де́вочка уви́дела бале́т, она́ реши́ла стать балери́ной. По́сле того́ как она́ око́нчила бале́тную шко́лу, она́ ста́ла танцева́ть в Марии́нском теа́тре. Пото́м Па́влова мно́го лет е́здила со свои́м бале́том по всему́ ми́ру.",
+          "voice": "xenia"
+        },
+        "prompt": "Pavlova quyết định trở thành diễn viên ba lê khi nào?",
+        "options": [
+          {
+            "text": "Ngay khi xem ba lê lần đầu, lúc lên tám",
+            "correct": true,
+            "explain": "Как то́лько де́вочка уви́дела бале́т, она́ реши́ла…"
+          },
+          {
+            "text": "Sau khi học xong trường ba lê",
+            "correct": false,
+            "explain": "Lúc đó cô đã là diễn viên rồi."
+          },
+          {
+            "text": "Khi đến Nhà hát Mariinsky",
+            "correct": false,
+            "explain": "Cô quyết định từ năm tám tuổi."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "А́нна Па́влова родила́сь в Петербу́рге в бе́дной семье́. Когда́ ей бы́ло во́семь лет, ма́ма повела́ её в теа́тр на бале́т. Как то́лько де́вочка уви́дела бале́т, она́ реши́ла стать балери́ной. По́сле того́ как она́ око́нчила бале́тную шко́лу, она́ ста́ла танцева́ть в Марии́нском теа́тре. Пото́м Па́влова мно́го лет е́здила со свои́м бале́том по всему́ ми́ру.",
+          "voice": "xenia"
+        },
+        "prompt": "Sau khi học xong, Pavlova làm gì?",
+        "options": [
+          {
+            "text": "Múa ở Nhà hát Mariinsky",
+            "correct": true,
+            "explain": "ста́ла танцева́ть в Марии́нском теа́тре."
+          },
+          {
+            "text": "Dạy ở trường ba lê",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          },
+          {
+            "text": "Về quê",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Она́ реши́ла стать балери́ной.",
+          "voice": "xenia"
+        },
+        "answers": ["Она́ реши́ла стать балери́ной."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kể tiểu sử",
+    "intro": "Nghe mẫu rồi đọc theo. Cuối ngữ đoạn đầu giọng lên (ИК-3), cuối câu giọng hạ (ИК-1).",
+    "lines": [
+      {
+        "ru": "Она́ родила́сь в ты́сяча восемьсо́т пятидеся́том году́.",
+        "vi": "Bà sinh năm một nghìn tám trăm năm mươi."
+      },
+      {
+        "ru": "Пока́ други́е де́ти игра́ли, Со́ня чита́ла фо́рмулы.",
+        "vi": "Trong khi trẻ khác chơi, Sonya đọc công thức."
+      },
+      {
+        "ru": "Пе́ред тем как уе́хать, она́ попроща́лась с отцо́м.",
+        "vi": "Ngay trước khi đi, bà chào tạm biệt cha."
+      },
+      {
+        "ru": "Как то́лько ей предложи́ли рабо́ту, она́ уе́хала в Шве́цию.",
+        "vi": "Ngay khi được mời làm việc, bà sang Thuỵ Điển."
+      },
+      {
+        "ru": "Её рабо́ты получи́ли призна́ние во всём ми́ре.",
+        "vi": "Các công trình của bà được công nhận trên toàn thế giới."
+      }
+    ],
+    "tasks": [
+      "Kể lại tiểu sử Kovalevskaya bằng 6–8 câu, dùng ít nhất ba liên từ thời gian của bài.",
+      "Kể về một người phụ nữ bạn ngưỡng mộ (người thân hoặc người nổi tiếng): sinh ra ở đâu, học gì, làm được gì.",
+      "Kể về một ngày của bạn bằng пока́, как то́лько, по́сле того́ как, пе́ред тем как."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tiểu sử một người phụ nữ",
+    "exercises": [
+      {
+        "id": "b1-07.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 80–120 từ về cuộc đời một người phụ nữ bạn ngưỡng mộ (bà, mẹ, cô giáo, hoặc một người nổi tiếng): sinh ra ở đâu, tuổi thơ, học tập, công việc, điều bạn quý ở người đó. Dùng ít nhất bốn liên từ khác nhau: пока́, пока́ не, как то́лько, по́сле того́ как, до того́ как, пе́ред тем как.",
+        "sample": "Моя́ ба́бушка родила́сь в ма́ленькой дере́вне на се́вере Вьетна́ма. Её семья́ была́ бе́дной, и пока́ други́е де́ти игра́ли, она́ помога́ла роди́телям. Но она́ о́чень хоте́ла учи́ться. Как то́лько в дере́вне откры́ли шко́лу, она́ ста́ла ходи́ть туда́ ка́ждый день. По́сле того́ как ба́бушка око́нчила шко́лу, она́ уе́хала в Хано́й. Пе́ред тем как уе́хать, она́ обеща́ла ма́ме, что ста́нет учи́тельницей. И она́ ста́ла! Она́ преподава́ла матема́тику со́рок лет, пока́ не вы́шла на пе́нсию. Я о́чень уважа́ю ба́бушку: она́ была́ упо́рной и доказа́ла, что всё возмо́жно.",
+        "sampleTranslation": "Bà tôi sinh ra ở một làng nhỏ ở miền Bắc Việt Nam. Nhà bà nghèo, và trong khi trẻ con khác chơi, bà giúp bố mẹ. Nhưng bà rất muốn đi học. Ngay khi trong làng mở trường, bà bắt đầu đến đó hằng ngày. Sau khi học xong phổ thông, bà lên Hà Nội. Ngay trước khi đi, bà hứa với mẹ rằng sẽ trở thành cô giáo. Và bà đã làm được! Bà dạy toán bốn mươi năm cho đến khi nghỉ hưu. Tôi rất kính trọng bà: bà là người bền bỉ và đã chứng minh rằng mọi thứ đều có thể.",
+        "criteria": [
+          "Có ít nhất bốn liên từ thời gian khác nhau, dùng đúng nghĩa.",
+          "Thể động từ đúng: пока́ + НСВ; как то́лько, по́сле того́ как, пока́ не thường + СВ.",
+          "по́сле того́ как có mệnh đề đầy đủ (không có nguyên thể).",
+          "Kể theo trình tự thời gian, có năm hoặc tuổi ở ít nhất một chỗ.",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-07.g.posle-togo-kak",
+        "difficulty": 2,
+        "prompt": "Trước khi sang Nga, tôi đã học tiếng Nga ở nhà.",
+        "answers": [
+          "До того́ как прие́хать в Росси́ю, я учи́ла ру́сский язы́к до́ма.",
+          "До того́ как прие́хать в Росси́ю, я учи́л ру́сский язы́к до́ма.",
+          "До того́ как я прие́хала в Росси́ю, я учи́ла ру́сский язы́к до́ма.",
+          "До того́ как я прие́хал в Росси́ю, я учи́л ру́сский язы́к до́ма.",
+          "Пе́ред тем как прие́хать в Росси́ю, я учи́ла ру́сский язы́к до́ма.",
+          "Пе́ред тем как прие́хать в Росси́ю, я учи́л ру́сский язы́к до́ма."
+        ],
+        "traps": [
+          {
+            "answer": "По́сле того́ как прие́хать в Росси́ю, я учи́ла ру́сский язы́к до́ма.",
+            "explain": "«Trước khi» → до того́ как / пе́ред тем как; по́сле того́ как là «sau khi» và không đi với nguyên thể."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: phụ nữ và việc học đại học ở nước Nga thế kỷ XIX",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong phần lớn thế kỷ XIX, các trường đại học ở Nga không nhận nữ sinh viên. Nhiều phụ nữ Nga muốn học cao hơn đã ra nước ngoài, sang Thuỵ Sĩ hay Đức. Từ những năm 1870, ở Moskva và Petersburg dần mở các khoá học cao cấp dành cho nữ; nổi tiếng nhất là khoá Bestuzhev ở Petersburg, mở năm 1878."
+      },
+      {
+        "kind": "p",
+        "text": "Ngày nay tên Sofya Kovalevskaya được đặt cho trường học, đường phố và một miệng núi lửa trên Mặt Trăng. Cuốn «Воспомина́ния де́тства» của bà là tác phẩm đã hết bản quyền, người học trình độ cao có thể đọc bản gốc."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Tiểu sử tiếng Nga gọi người bằng tên và phụ danh (Со́фья Васи́льевна) hoặc họ (Ковале́вская). Trong văn nói thân mật, tên Со́фья thành Со́ня: đó là lý do trong bài có cả hai tên."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Liên từ", "Nghĩa", "Thể / dạng đi kèm", "Ví dụ"],
+      "rows": [
+        ["пока́", "trong khi", "НСВ", "Пока́ де́ти игра́ли, Со́ня чита́ла."],
+        ["пока́ не", "cho đến khi", "thường СВ", "Она́ учи́лась, пока́ не получи́ла сте́пень."],
+        ["как то́лько", "ngay khi", "thường СВ", "Как то́лько ей предложи́ли рабо́ту, она́ уе́хала."],
+        [
+          "по́сле того́ как",
+          "sau khi",
+          "mệnh đề, thường СВ",
+          "По́сле того́ как она́ получи́ла сте́пень, …"
+        ],
+        ["до того́ как", "trước khi", "mệnh đề hoặc nguyên thể", "До того́ как прие́хать в Росси́ю, …"],
+        ["пе́ред тем как", "ngay trước khi", "mệnh đề hoặc nguyên thể", "Пе́ред тем как уе́хать, …"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-07.t01",
+        "type": "gap",
+        "instruction": "Chọn liên từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-07.g.poka",
+        "difficulty": 1,
+        "text": "[[0]] я гото́вила обе́д, сестра́ убира́ла ко́мнату.",
+        "translation": "Trong khi tôi nấu bữa trưa, chị tôi dọn phòng.",
+        "gaps": [
+          {
+            "answers": ["Пока́"],
+            "options": ["Пока́", "Как то́лько", "По́сле того́ как"],
+            "traps": [
+              {
+                "answer": "Как то́лько",
+                "explain": "Hai việc cùng lúc, НСВ → пока́."
+              },
+              {
+                "answer": "По́сле того́ как",
+                "explain": "Hai việc cùng lúc, không phải trước sau → пока́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t02",
+        "type": "gap",
+        "instruction": "Chọn liên từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-07.g.poka",
+        "difficulty": 1,
+        "text": "Подожди́ здесь, [[0]] я не верну́сь.",
+        "translation": "Chờ ở đây cho đến khi mình quay lại.",
+        "gaps": [
+          {
+            "answers": ["пока́"],
+            "options": ["пока́", "как то́лько", "пе́ред тем как"],
+            "traps": [
+              {
+                "answer": "как то́лько",
+                "explain": "Cấu trúc «пока́ не + СВ» = cho đến khi."
+              },
+              {
+                "answer": "пе́ред тем как",
+                "explain": "Cấu trúc «пока́ не + СВ» = cho đến khi."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t03",
+        "type": "gap",
+        "instruction": "Chọn liên từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-07.g.posle-togo-kak",
+        "difficulty": 2,
+        "text": "[[0]] лечь спать, я всегда́ чита́ю.",
+        "translation": "Trước khi đi ngủ, tôi luôn đọc sách.",
+        "gaps": [
+          {
+            "answers": ["Пе́ред тем как", "До того́ как"],
+            "options": ["Пе́ред тем как", "По́сле того́ как", "Как то́лько"],
+            "traps": [
+              {
+                "answer": "По́сле того́ как",
+                "explain": "по́сле того́ как không đi với nguyên thể."
+              },
+              {
+                "answer": "Как то́лько",
+                "explain": "как то́лько không đi với nguyên thể."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t04",
+        "type": "gap",
+        "instruction": "Chọn thể động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-07.g.poka",
+        "difficulty": 2,
+        "text": "Как то́лько она́ [[0]] письмо́, она́ позвони́ла ма́ме.",
+        "translation": "Ngay khi nhận được thư, cô ấy gọi cho mẹ.",
+        "gaps": [
+          {
+            "answers": ["получи́ла"],
+            "options": ["получи́ла", "получа́ла", "полу́чит"],
+            "traps": [
+              {
+                "answer": "получа́ла",
+                "explain": "как то́лько + СВ (mốc, kết quả): получи́ла."
+              },
+              {
+                "answer": "полу́чит",
+                "explain": "Câu ở quá khứ (позвони́ла) → получи́ла."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-07.g.posle-togo-kak",
+        "difficulty": 2,
+        "text": "Пе́ред [[0]] я всегда́ мно́го занима́юсь.",
+        "translation": "Trước kỳ thi, tôi luôn học rất nhiều.",
+        "gaps": [
+          {
+            "answers": ["экза́меном"],
+            "options": ["экза́меном", "экза́мена", "экза́мен"],
+            "traps": [
+              {
+                "answer": "экза́мена",
+                "explain": "пе́ред + cách 5."
+              },
+              {
+                "answer": "экза́мен",
+                "explain": "пе́ред + cách 5: экза́меном."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Учёный» là:",
+        "options": [
+          {
+            "text": "nhà khoa học",
+            "correct": true,
+            "explain": "учёный: nhà khoa học."
+          },
+          {
+            "text": "học sinh",
+            "correct": false,
+            "explain": "Học sinh là учени́к."
+          },
+          {
+            "text": "giáo viên",
+            "correct": false,
+            "explain": "Giáo viên là учи́тель."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Trái nghĩa với бога́тый là:",
+        "options": [
+          {
+            "text": "бе́дный",
+            "correct": true,
+            "explain": "бога́тый (giàu) ↔ бе́дный (nghèo)."
+          },
+          {
+            "text": "знамени́тый",
+            "correct": false,
+            "explain": "знамени́тый: nổi tiếng."
+          },
+          {
+            "text": "упо́рный",
+            "correct": false,
+            "explain": "упо́рный: kiên trì."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-07.g.posle-togo-kak",
+        "difficulty": 2,
+        "source": "Мы пообе́дали. Пото́м мы пошли́ гуля́ть.",
+        "task": "Nối thành một câu với по́сле того́ как.",
+        "answers": [
+          "По́сле того́ как мы пообе́дали, мы пошли́ гуля́ть.",
+          "Мы пошли́ гуля́ть по́сле того́ как пообе́дали.",
+          "Мы пошли́ гуля́ть по́сле того́, как пообе́дали."
+        ],
+        "traps": [
+          {
+            "answer": "По́сле того́ как пообе́дать, мы пошли́ гуля́ть.",
+            "explain": "по́сле того́ как cần động từ chia."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Bà sinh ra trong một gia đình giàu có.",
+        "answers": ["Она́ родила́сь в бога́той семье́."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-07.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-07.g.posle-togo-kak",
+        "difficulty": 2,
+        "explain": "по́сле + cách 2: шко́лы.",
+        "sentence": "По́сле шко́лой она́ уе́хала в Москву́.",
+        "errorIndex": 1,
+        "corrections": ["шко́лы"],
+        "translation": "Sau khi học xong phổ thông, cô ấy lên Moskva.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
