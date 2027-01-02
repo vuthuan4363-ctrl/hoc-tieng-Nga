@@ -1434,6 +1434,7 @@
           "voice": "xenia"
         },
         "prompt": "Katya dành bao nhiêu thời gian với điện thoại mỗi ngày?",
+        "promptRu": "Ско́лько вре́мени Ка́тя прово́дит с телефо́ном ка́ждый день?",
         "options": [
           {
             "text": "Sáu tiếng",
@@ -1465,6 +1466,7 @@
           "voice": "xenia"
         },
         "prompt": "Vì sao Andrey ít dùng mạng xã hội?",
+        "promptRu": "Почему́ Андре́й ма́ло по́льзуется социа́льными сетя́ми?",
         "options": [
           {
             "text": "Anh thấy trên đó chẳng có gì để làm",
@@ -1496,6 +1498,7 @@
           "voice": "xenia"
         },
         "prompt": "Liza khuyên gì?",
+        "promptRu": "Что сове́тует Ли́за?",
         "options": [
           {
             "text": "Đừng mở đường dẫn khi người lạ nhắn",
@@ -1532,7 +1535,155 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Quên mật khẩu",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        },
+        {
+          "id": "masha",
+          "name": "Ма́ша",
+          "role": "bạn",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lan",
+          "ru": "Ма́ша, я забы́ла паро́ль от акка́унта. Что де́лать?",
+          "say": "Маш, я забы́ла паро́ль от акка́унта. Чё де́лать?",
+          "vi": "Masha, mình quên mật khẩu tài khoản rồi. Làm sao bây giờ?"
+        },
+        {
+          "speaker": "masha",
+          "ru": "На са́йте есть кно́пка «Забы́ли паро́ль?». Нажми́ на неё.",
+          "vi": "Trên trang có nút «Quên mật khẩu?». Bấm vào đó."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Нажа́ла… Вообще́ ничего́ не прихо́дит.",
+          "say": "Нажа́ла… Ваще́ ничего́ не прихо́дит.",
+          "vi": "Bấm rồi… Chẳng thấy gì gửi đến cả."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Подожди́ мину́ту. И́ли посмотри́ другу́ю по́чту.",
+          "vi": "Đợi một phút. Hoặc xem hộp thư khác."
+        },
+        {
+          "speaker": "lan",
+          "ru": "О, пришло́! Спаси́бо!",
+          "say": "О, пришло́! Спаси́б!",
+          "vi": "Ồ, đến rồi! Cảm ơn!"
+        },
+        {
+          "speaker": "masha",
+          "ru": "То́лько но́вый паро́ль запиши́ куда́-нибудь.",
+          "say": "То́ка но́вый паро́ль запиши́ куда́-нибудь.",
+          "vi": "Có điều nhớ ghi mật khẩu mới ra đâu đó nhé."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "Маш",
+          "standard": "Ма́ша",
+          "note": "gọi người quen, tên đuôi -а/-я thường rụng nguyên âm cuối (cách gọi thân mật)."
+        },
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        },
+        {
+          "spoken": "спаси́б",
+          "standard": "спаси́бо",
+          "note": "спаси́бо mất nguyên âm cuối."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-23.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что случи́лось у Лан?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Lan gặp chuyện gì?",
+          "options": [
+            {
+              "text": "Quên mật khẩu",
+              "correct": true,
+              "explain": "«Я забы́ла паро́ль»."
+            },
+            {
+              "text": "Mất điện thoại",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            },
+            {
+              "text": "Trang web bị hỏng",
+              "correct": false,
+              "explain": "Trang vẫn chạy, có nút «Забы́ли паро́ль?»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-23.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что сове́тует Ма́ша в конце́?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Cuối cùng Masha dặn gì?",
+          "options": [
+            {
+              "text": "Ghi mật khẩu mới ra đâu đó",
+              "correct": true,
+              "explain": "«Но́вый паро́ль запиши́ куда́-нибудь»."
+            },
+            {
+              "text": "Đổi tài khoản khác",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            },
+            {
+              "text": "Không dùng mạng nữa",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Чё де́лать?",
+        "answers": ["Что де́лать?"],
+        "explain": "Nghe thấy: «Чё» = Что. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: thói quen trên mạng",

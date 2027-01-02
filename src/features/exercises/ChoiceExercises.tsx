@@ -3,6 +3,7 @@ import { useState } from 'preact/hooks';
 import type { Exercise } from '../../../content/schema';
 import { AudioButton } from '../../components/AudioButton';
 import { TaskText } from '../../components/TaskText';
+import { promptRuOf } from '../../lib/taskLang';
 import { RuText } from '../../components/RuText';
 import { Button, cls } from '../../components/ui';
 import { gradeChoices } from '../../lib/grading';
@@ -70,7 +71,12 @@ export function McqExercise({ ex, bucket, onDone }: ExProps<Mcq>) {
       )}
       <fieldset class={s.options}>
         <legend class={s.legend}>
-          <TaskText vi={ex.prompt} ru={ex.promptRu} level={bucket} render={(main) => main} />
+          <TaskText
+            vi={ex.prompt}
+            ru={ex.promptRu ?? promptRuOf(ex.prompt)}
+            level={bucket}
+            render={(main) => main}
+          />
           {multiple && <span class="muted"> (chọn nhiều đáp án)</span>}
         </legend>
         {order.map((i, k) => {

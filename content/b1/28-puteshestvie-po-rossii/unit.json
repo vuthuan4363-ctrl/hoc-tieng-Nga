@@ -1380,6 +1380,7 @@
           "voice": "baya"
         },
         "prompt": "Thành phố bao nhiêu tuổi?",
+        "promptRu": "Ско́лько лет го́роду?",
         "options": [
           {
             "text": "Hơn một nghìn năm",
@@ -1411,6 +1412,7 @@
           "voice": "baya"
         },
         "prompt": "Chuyến tham quan kéo dài bao lâu?",
+        "promptRu": "Ско́лько дли́тся экску́рсия?",
         "options": [
           {
             "text": "Khoảng hai tiếng",
@@ -1442,6 +1444,7 @@
           "voice": "baya"
         },
         "prompt": "Hướng dẫn viên nhắc điều gì?",
+        "promptRu": "О чём напомина́ет экскурсово́д?",
         "options": [
           {
             "text": "Đừng đến muộn, xe đi lúc bốn giờ",
@@ -1478,7 +1481,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Kế hoạch đi hồ Baikal",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "olya",
+          "name": "О́ля",
+          "role": "bạn",
+          "voice": "xenia"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "olya",
+          "ru": "Лан, куда́ ле́том пое́дешь?",
+          "vi": "Lan, hè này cậu đi đâu?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "На Байка́л! Говоря́т, там потряса́ющие пейза́жи.",
+          "say": "На Байка́л! Грят, там потряса́ющие пейза́жи.",
+          "vi": "Đi hồ Baikal! Nghe nói ở đó phong cảnh tuyệt đẹp."
+        },
+        {
+          "speaker": "olya",
+          "ru": "Здо́рово! А ско́лько туда́ е́хать?",
+          "say": "Здо́рово! А ско́ка туда́ е́хать?",
+          "vi": "Hay quá! Thế đi đến đó mất bao lâu?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Из Москвы́ на по́езде почти́ четы́ре дня. Пять ты́сяч киломе́тров!",
+          "say": "Из Москвы́ на по́езде почти́ четы́ре дня. Пять тыщ киломе́тров!",
+          "vi": "Từ Moskva đi tàu gần bốn ngày. Năm nghìn cây số!"
+        },
+        {
+          "speaker": "olya",
+          "ru": "Ничего́ себе́. Мо́жет, лу́чше на самолёте?",
+          "say": "Ничё себе́. Мо́жет, лу́чше на самолёте?",
+          "vi": "Chà. Hay đi máy bay thì hơn?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Нет, хочу́ уви́деть тайгу́ из окна́.",
+          "vi": "Không, mình muốn ngắm rừng taiga qua cửa sổ."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "грят",
+          "standard": "говоря́т",
+          "note": "говоря́т rút còn một âm tiết: «nghe nói»."
+        },
+        {
+          "spoken": "ско́ка",
+          "standard": "ско́лько",
+          "note": "ско́лько mất âm л."
+        },
+        {
+          "spoken": "тыщ",
+          "standard": "ты́сяч",
+          "note": "ты́сяч nói nhanh (ты́ща = ты́сяча)."
+        },
+        {
+          "spoken": "ничё",
+          "standard": "ничего́",
+          "note": "ничего́ rút gọn, nghĩa «không sao», «được đấy»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-28.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Ско́лько е́хать на по́езде до Байка́ла?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Đi tàu đến Baikal mất bao lâu?",
+          "options": [
+            {
+              "text": "Gần bốn ngày",
+              "correct": true,
+              "explain": "«Почти́ четы́ре дня»."
+            },
+            {
+              "text": "Năm ngày",
+              "correct": false,
+              "explain": "«Пять тыщ» là năm nghìn cây số."
+            },
+            {
+              "text": "Một ngày",
+              "correct": false,
+              "explain": "Nghe lại: «четы́ре дня»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-28.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Почему́ Лан хо́чет е́хать на по́езде?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Vì sao Lan muốn đi tàu?",
+          "options": [
+            {
+              "text": "Muốn ngắm rừng taiga qua cửa sổ",
+              "correct": true,
+              "explain": "«Хочу́ уви́деть тайгу́ из окна́»."
+            },
+            {
+              "text": "Vé máy bay đắt",
+              "correct": false,
+              "explain": "Bài không nói đến giá vé."
+            },
+            {
+              "text": "Sợ đi máy bay",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Пять тыщ киломе́тров!",
+        "answers": ["Пять ты́сяч киломе́тров!"],
+        "explain": "Nghe thấy: «тыщ» = ты́сяч. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: kể về một chuyến đi",

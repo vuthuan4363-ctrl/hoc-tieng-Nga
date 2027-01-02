@@ -1344,6 +1344,7 @@
           "voice": "xenia"
         },
         "prompt": "Chương trình tranh luận về điều gì?",
+        "promptRu": "О чём спо́рят в програ́мме?",
         "options": [
           {
             "text": "Có cần đồng phục học sinh không",
@@ -1375,6 +1376,7 @@
           "voice": "xenia"
         },
         "prompt": "Lý do thứ hai của phụ huynh là gì?",
+        "promptRu": "Како́й второ́й до́вод у роди́телей?",
         "options": [
           {
             "text": "Không ai khoe đồ đắt tiền",
@@ -1406,6 +1408,7 @@
           "voice": "xenia"
         },
         "prompt": "Học sinh nghĩ gì?",
+        "promptRu": "Что ду́мают шко́льники?",
         "options": [
           {
             "text": "Đồng phục cản trở các em là chính mình",
@@ -1442,7 +1445,144 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Hỏi cô cách viết bài luận",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "học viên",
+          "voice": "kseniya"
+        },
+        {
+          "id": "elena",
+          "name": "Еле́на Никола́евна",
+          "role": "giáo viên",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lan",
+          "ru": "Еле́на Никола́евна, мо́жно вопро́с?",
+          "say": "Еле́на Никола́вна, мо́жно вопро́с?",
+          "vi": "Cô Elena Nikolaevna, em hỏi một câu được không ạ?"
+        },
+        {
+          "speaker": "elena",
+          "ru": "Коне́чно. Слу́шаю вас.",
+          "vi": "Tất nhiên. Cô nghe đây."
+        },
+        {
+          "speaker": "lan",
+          "ru": "В сочине́нии мо́жно писа́ть «с одно́й стороны́… с друго́й стороны́»?",
+          "vi": "Trong bài luận có được viết «một mặt… mặt khác» không ạ?"
+        },
+        {
+          "speaker": "elena",
+          "ru": "Не то́лько мо́жно, но и ну́жно. Так ви́дно, что вы ви́дите ра́зные до́воды.",
+          "say": "Не то́ка мо́жно, но и ну́жно. Так ви́дно, что вы ви́дите ра́зные до́воды.",
+          "vi": "Không chỉ được mà còn nên. Như thế thấy rõ em nhìn ra nhiều lý lẽ khác nhau."
+        },
+        {
+          "speaker": "lan",
+          "ru": "А в конце́ — «таки́м о́бразом»?",
+          "vi": "Thế ở cuối thì viết «như vậy» ạ?"
+        },
+        {
+          "speaker": "elena",
+          "ru": "Да. Сейча́с покажу́ приме́р.",
+          "say": "Да. Щас покажу́ приме́р.",
+          "vi": "Đúng. Cô cho em xem ví dụ ngay đây."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "Еле́на Никола́вна",
+          "standard": "Еле́на Никола́евна",
+          "note": "phụ danh Никола́евна nói nhanh thành Никола́вна."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-29.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "О чём спра́шивает Лан?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Lan hỏi cô điều gì?",
+          "options": [
+            {
+              "text": "Có được dùng «с одно́й стороны́… с друго́й стороны́» không",
+              "correct": true,
+              "explain": "«В сочине́нии мо́жно писа́ть „с одно́й стороны́…“?»"
+            },
+            {
+              "text": "Bài luận dài bao nhiêu",
+              "correct": false,
+              "explain": "Lan không hỏi độ dài."
+            },
+            {
+              "text": "Khi nào nộp bài",
+              "correct": false,
+              "explain": "Lan không hỏi hạn nộp."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-29.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что отве́тила преподава́тель?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Cô giáo trả lời thế nào?",
+          "options": [
+            {
+              "text": "Không chỉ được mà còn nên",
+              "correct": true,
+              "explain": "«Не то́ка мо́жно, но и ну́жно»."
+            },
+            {
+              "text": "Không nên dùng",
+              "correct": false,
+              "explain": "Ngược lại."
+            },
+            {
+              "text": "Chỉ dùng ở phần cuối",
+              "correct": false,
+              "explain": "Ở cuối là «таки́м о́бразом»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Еле́на Никола́вна, мо́жно вопро́с?",
+        "answers": ["Еле́на Никола́евна, мо́жно вопро́с?"],
+        "explain": "Nghe thấy: «Еле́на Никола́вна» = Еле́на Никола́евна. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: nêu và bảo vệ ý kiến",

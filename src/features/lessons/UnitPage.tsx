@@ -32,6 +32,7 @@ import p from '../pages.module.css';
 import { PART_LABELS } from './parts';
 import { OfflineUnit } from './OfflineUnit';
 import { Recorder } from './Recorder';
+import { NaturalListening } from './NaturalListening';
 import { noBreakHyphens } from '../../lib/nobr';
 import { partClosed, partDone, partOpened } from '../../lib/analytics';
 import { Feedback } from '../feedback/Feedback';
@@ -269,7 +270,7 @@ function Practice({ unit, onDone, progress }: PartProps) {
   );
 }
 
-function Listening({ unit, onDone }: PartProps) {
+function Listening({ unit, onDone, progress }: PartProps) {
   const l = unit.listening;
   const [showText, setShowText] = useState(false);
   const [active, setActive] = useState(-1);
@@ -319,6 +320,7 @@ function Listening({ unit, onDone }: PartProps) {
         label="Câu hỏi bài nghe"
         onComplete={onDone}
       />
+      {unit.listening.natural && <NaturalListening unit={unit} progress={progress} />}
     </div>
   );
 }

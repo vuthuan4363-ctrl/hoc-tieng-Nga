@@ -1449,6 +1449,7 @@
           "voice": "kseniya"
         },
         "prompt": "Cuốn sách mới của Marina viết về gì?",
+        "promptRu": "О чём но́вая кни́га Мари́ны?",
         "options": [
           {
             "text": "Về tuổi trẻ",
@@ -1480,6 +1481,7 @@
           "voice": "kseniya"
         },
         "prompt": "Ý tưởng nảy ra khi nào?",
+        "promptRu": "Когда́ появи́лась иде́я кни́ги?",
         "options": [
           {
             "text": "Trên tàu, lúc trời mưa",
@@ -1511,6 +1513,7 @@
           "voice": "kseniya"
         },
         "prompt": "Marina viết cuốn sách trong bao lâu?",
+        "promptRu": "Ско́лько вре́мени Мари́на писа́ла кни́гу?",
         "options": [
           {
             "text": "Một năm",
@@ -1547,7 +1550,156 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Thời gian trôi nhanh quá",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        },
+        {
+          "id": "dasha",
+          "name": "Да́ша",
+          "role": "bạn cùng khoá",
+          "voice": "xenia"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lan",
+          "ru": "Да́ша, уже́ дека́брь! Вре́мя лети́т.",
+          "say": "Даш, уже́ дека́брь! Вре́мя лети́т.",
+          "vi": "Dasha, đã tháng mười hai rồi! Thời gian trôi nhanh quá."
+        },
+        {
+          "speaker": "dasha",
+          "ru": "Ага́. Я вообще́ не заме́тила, как пролете́л семе́стр.",
+          "say": "Ага́. Я ваще́ не заме́тила, как пролете́л семе́стр.",
+          "vi": "Ừ. Mình chẳng để ý học kỳ trôi qua lúc nào."
+        },
+        {
+          "speaker": "lan",
+          "ru": "А как у тебя́ дела́ иду́т с дипло́мом?",
+          "vi": "Thế luận văn của cậu tiến triển thế nào?"
+        },
+        {
+          "speaker": "dasha",
+          "ru": "Ме́дленно. Я сейча́с немно́го отста́ла от пла́на.",
+          "say": "Ме́дленно. Я щас немно́го отста́ла от пла́на.",
+          "vi": "Chậm lắm. Giờ mình hơi chậm so với kế hoạch."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Ничего́, успе́ешь. Кста́ти, тебе́ э́тот цвет о́чень идёт!",
+          "say": "Ничё, успе́ешь. Кста́ти, тебе́ э́тот цвет о́чень идёт!",
+          "vi": "Không sao, cậu sẽ kịp. À mà màu này rất hợp với cậu!"
+        },
+        {
+          "speaker": "dasha",
+          "ru": "Спаси́бо!",
+          "say": "Спаси́б!",
+          "vi": "Cảm ơn!"
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "Даш",
+          "standard": "Да́ша",
+          "note": "gọi người quen, tên đuôi -а/-я thường rụng nguyên âm cuối (cách gọi thân mật)."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "ничё",
+          "standard": "ничего́",
+          "note": "ничего́ rút gọn, nghĩa «không sao», «được đấy»."
+        },
+        {
+          "spoken": "спаси́б",
+          "standard": "спаси́бо",
+          "note": "спаси́бо mất nguyên âm cuối."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-13.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Как иду́т дела́ с дипло́мом у Да́ши?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Dasha nói gì về luận văn?",
+          "options": [
+            {
+              "text": "Hơi chậm so với kế hoạch",
+              "correct": true,
+              "explain": "«Немно́го отста́ла от пла́на»."
+            },
+            {
+              "text": "Đã viết xong",
+              "correct": false,
+              "explain": "Dasha nói «ме́дленно» — chậm."
+            },
+            {
+              "text": "Chưa bắt đầu",
+              "correct": false,
+              "explain": "Dasha đang viết, chỉ hơi chậm."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-13.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что сказа́ла Лан о Да́ше?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Lan khen Dasha điều gì?",
+          "options": [
+            {
+              "text": "Màu (áo) rất hợp với Dasha",
+              "correct": true,
+              "explain": "«Тебе́ э́тот цвет о́чень идёт»."
+            },
+            {
+              "text": "Luận văn hay",
+              "correct": false,
+              "explain": "Lan không khen luận văn."
+            },
+            {
+              "text": "Học giỏi",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Я щас немно́го отста́ла от пла́на.",
+        "answers": ["Я сейча́с немно́го отста́ла от пла́на."],
+        "explain": "Nghe thấy: «щас» = сейча́с. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: kể chuyện ngày xưa",

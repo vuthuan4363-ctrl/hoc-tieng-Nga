@@ -1561,6 +1561,7 @@
           "voice": "xenia"
         },
         "prompt": "Hà học chuyên ngành gì?",
+        "promptRu": "Кака́я специа́льность у Ха?",
         "options": [
           {
             "text": "Tin học",
@@ -1592,6 +1593,7 @@
           "voice": "xenia"
         },
         "prompt": "Công ty của Hà làm gì?",
+        "promptRu": "Чем занима́ется компа́ния Ха?",
         "options": [
           {
             "text": "Làm phần mềm cho bệnh viện",
@@ -1623,6 +1625,7 @@
           "voice": "xenia"
         },
         "prompt": "Vì sao Hà muốn học cao học?",
+        "promptRu": "Почему́ Ха хо́чет поступи́ть в магистрату́ру?",
         "options": [
           {
             "text": "Vì cần kiến thức mới",
@@ -1659,7 +1662,161 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Chuyện thực tập",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên năm ba",
+          "voice": "kseniya"
+        },
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "sinh viên năm tư",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lan",
+          "ru": "Линь, что но́вого? Как пра́ктика?",
+          "say": "Линь, чё но́вого? Как пра́ктика?",
+          "vi": "Linh, có gì mới không? Thực tập thế nào?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Норма́льно. Я сейча́с рабо́таю в лаборато́рии, кото́рая изуча́ет нефть и газ.",
+          "say": "Норма́льно. Я щас рабо́таю в лаборато́рии, кото́рая изуча́ет нефть и газ.",
+          "vi": "Ổn. Giờ mình làm ở một phòng thí nghiệm nghiên cứu dầu mỏ và khí đốt."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Интере́сно! А ско́лько вас там, студе́нтов?",
+          "say": "Интере́сно! А ско́ка вас там, студе́нтов?",
+          "vi": "Hay nhỉ! Thế ở đó có bao nhiêu sinh viên?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Пять челове́к. Все из магистрату́ры, то́лько я ещё на четвёртом ку́рсе.",
+          "say": "Пять чек. Все из магистрату́ры, то́ка я ещё на четвёртом ку́рсе.",
+          "vi": "Năm người. Ai cũng học thạc sĩ, chỉ mình còn năm thứ tư."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Молоде́ц! По́сле дипло́ма туда́ пойдёшь рабо́тать?",
+          "vi": "Giỏi thế! Tốt nghiệp xong cậu vào đó làm chứ?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Мо́жет быть. Е́сли возьму́т.",
+          "say": "Мож быть. Е́сли возьму́т.",
+          "vi": "Có thể. Nếu họ nhận."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "ско́ка",
+          "standard": "ско́лько",
+          "note": "ско́лько mất âm л."
+        },
+        {
+          "spoken": "чек",
+          "standard": "челове́к",
+          "note": "челове́к nói nhanh sau số đếm."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        },
+        {
+          "spoken": "мож",
+          "standard": "мо́жет",
+          "note": "мо́жет nói nhanh."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-04.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Ско́лько студе́нтов в лаборато́рии?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Trong phòng thí nghiệm có bao nhiêu sinh viên?",
+          "options": [
+            {
+              "text": "Năm",
+              "correct": true,
+              "explain": "«Пять чек» = пять челове́к."
+            },
+            {
+              "text": "Bốn",
+              "correct": false,
+              "explain": "«На четвёртом ку́рсе» là năm thứ tư, không phải số người."
+            },
+            {
+              "text": "Mười",
+              "correct": false,
+              "explain": "Nghe lại: «пять»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-04.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "На како́м ку́рсе Линь?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Linh đang học năm mấy?",
+          "options": [
+            {
+              "text": "Năm thứ tư",
+              "correct": true,
+              "explain": "«Я ещё на четвёртом ку́рсе»."
+            },
+            {
+              "text": "Thạc sĩ",
+              "correct": false,
+              "explain": "Những người khác học thạc sĩ, Linh thì chưa."
+            },
+            {
+              "text": "Năm thứ ba",
+              "correct": false,
+              "explain": "Năm thứ ba là Lan."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Пять чек.",
+        "answers": ["Пять челове́к."],
+        "explain": "Nghe thấy: «чек» = челове́к. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: chuyên ngành của bạn",

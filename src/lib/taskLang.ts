@@ -199,3 +199,20 @@ export function placementPromptRu(vi: string): string | undefined {
   if (vi === 'Bạn nghe thấy từ nào?') return 'Како́е сло́во вы слы́шали?';
   return undefined;
 }
+
+/* ---------------- Câu hỏi lặp lại trong bài tập ---------------- */
+
+const PROMPT_RU: [RegExp, string][] = [
+  [/^Câu nào đúng\?$/, 'Како́й вариа́нт пра́вильный?'],
+  [/^Câu nào đúng chuẩn\?$/, 'Како́й вариа́нт соотве́тствует но́рме?'],
+  [/^Đây là kiểu câu gì\?$/, 'Како́й э́то тип предложе́ния?'],
+  [/^Bạn nghe thấy từ nào\?$/, 'Како́е сло́во вы слы́шали?'],
+  [/^Bạn nghe thấy dạng nào\?$/, 'Каку́ю фо́рму вы слы́шали?'],
+  [/^Câu này nghĩa là gì\?$/, 'Что зна́чит э́то предложе́ние?'],
+];
+
+/** Câu hỏi bằng tiếng Nga cho các câu hỏi lặp lại; câu khác dùng `promptRu` trong dữ liệu. */
+export function promptRuOf(vi: string): string | undefined {
+  const t = vi.replace(/\s+/g, ' ').trim();
+  return PROMPT_RU.find(([re]) => re.test(t))?.[1];
+}

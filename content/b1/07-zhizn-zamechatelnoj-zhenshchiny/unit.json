@@ -1565,6 +1565,7 @@
           "voice": "xenia"
         },
         "prompt": "Pavlova sinh ra trong gia đình thế nào?",
+        "promptRu": "В како́й семье́ родила́сь Па́влова?",
         "options": [
           {
             "text": "Gia đình nghèo",
@@ -1596,6 +1597,7 @@
           "voice": "xenia"
         },
         "prompt": "Pavlova quyết định trở thành diễn viên ba lê khi nào?",
+        "promptRu": "Когда́ Па́влова реши́ла стать балери́ной?",
         "options": [
           {
             "text": "Ngay khi xem ba lê lần đầu, lúc lên tám",
@@ -1627,6 +1629,7 @@
           "voice": "xenia"
         },
         "prompt": "Sau khi học xong, Pavlova làm gì?",
+        "promptRu": "Что де́лала Па́влова по́сле учёбы?",
         "options": [
           {
             "text": "Múa ở Nhà hát Mariinsky",
@@ -1663,7 +1666,144 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Sau giờ đọc về Kovalevskaya",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "nina",
+          "name": "Ни́на Петро́вна",
+          "role": "giáo viên tiếng Nga",
+          "voice": "xenia"
+        },
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "học viên",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nina",
+          "ru": "Линь, вы уже́ прочита́ли текст о Ковале́вской?",
+          "vi": "Linh, em đã đọc bài về Kovalevskaya chưa?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Да, то́лько не всё поняла́. Там мно́го слов из матема́тики.",
+          "say": "Да, то́ка не всё поняла́. Там мно́го слов из матема́тики.",
+          "vi": "Rồi ạ, có điều em chưa hiểu hết. Trong đó nhiều từ toán học quá."
+        },
+        {
+          "speaker": "nina",
+          "ru": "Э́то не стра́шно. А что вам показа́лось са́мым интере́сным?",
+          "vi": "Không sao. Thế em thấy điều gì thú vị nhất?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Что в де́тстве у неё на стене́ вме́сто обо́ев бы́ли листы́ с фо́рмулами.",
+          "vi": "Chuyện hồi nhỏ trên tường nhà bà ấy thay cho giấy dán tường là những tờ giấy đầy công thức."
+        },
+        {
+          "speaker": "nina",
+          "ru": "Да, сейча́с таку́ю исто́рию ре́дко услы́шишь.",
+          "say": "Да, щас таку́ю исто́рию ре́дко услы́шишь.",
+          "vi": "Đúng vậy, bây giờ hiếm khi nghe được chuyện như thế."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Вообще́ удиви́тельная же́нщина!",
+          "say": "Ваще́ удиви́тельная же́нщина!",
+          "vi": "Đúng là một người phụ nữ phi thường!"
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-07.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что показа́лось Линь са́мым интере́сным?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Linh thấy điều gì thú vị nhất?",
+          "options": [
+            {
+              "text": "Tờ giấy công thức thay giấy dán tường",
+              "correct": true,
+              "explain": "«Вме́сто обо́ев бы́ли листы́ с фо́рмулами»."
+            },
+            {
+              "text": "Giải thưởng của bà",
+              "correct": false,
+              "explain": "Bài nghe không nói đến giải thưởng."
+            },
+            {
+              "text": "Những cuốn sách bà viết",
+              "correct": false,
+              "explain": "Bài nghe không nói đến sách."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-07.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Почему́ Линь поняла́ не всё?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Vì sao Linh chưa hiểu hết bài đọc?",
+          "options": [
+            {
+              "text": "Có nhiều từ toán học",
+              "correct": true,
+              "explain": "«Там мно́го слов из матема́тики»."
+            },
+            {
+              "text": "Bài quá dài",
+              "correct": false,
+              "explain": "Linh không nói bài dài."
+            },
+            {
+              "text": "Không có từ điển",
+              "correct": false,
+              "explain": "Bài nghe không nói đến từ điển."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "То́ка не всё поняла́.",
+        "answers": ["То́лько не всё поняла́."],
+        "explain": "Nghe thấy: «То́ка» = То́лько. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: kể tiểu sử",

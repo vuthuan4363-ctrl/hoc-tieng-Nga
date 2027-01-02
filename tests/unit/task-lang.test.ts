@@ -5,6 +5,7 @@ import {
   effectiveMode,
   instructionRu,
   placementPromptRu,
+  promptRuOf,
   resetRuTasksCache,
   ruTasksOn,
   setRuTasks,
@@ -95,5 +96,23 @@ describe('ngôn ngữ đề bài theo cấp', () => {
     );
     expect(instructionRu('Nối nghề nghiệp với nghĩa.')).toBe('Соедини́те слова́ с их значе́нием.');
     expect(instructionRu('Một câu không có trong bảng')).toBeUndefined();
+  });
+});
+
+describe('câu hỏi lặp lại', () => {
+  it('có bản tiếng Nga đủ trọng âm', () => {
+    for (const vi of [
+      'Câu nào đúng?',
+      'Câu nào đúng chuẩn?',
+      'Đây là kiểu câu gì?',
+      'Bạn nghe thấy từ nào?',
+      'Bạn nghe thấy dạng nào?',
+      'Câu này nghĩa là gì?',
+    ]) {
+      const ru = promptRuOf(vi);
+      expect(ru, vi).toBeTruthy();
+      expect(unstressed(ru!), vi).toEqual([]);
+    }
+    expect(promptRuOf('Bài kiểm tra vào lúc nào?')).toBeUndefined();
   });
 });

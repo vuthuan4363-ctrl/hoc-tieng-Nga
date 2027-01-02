@@ -29,6 +29,7 @@ import {
   STORY_QUESTION_TYPES,
   type Exercise,
   type Level,
+  type Unit,
 } from '../content/schema';
 import { normalizeAnswer } from '../src/lib/normalize';
 import { audioKey } from '../src/lib/hash';
@@ -55,6 +56,19 @@ import {
 } from './lib/content';
 import { ttsIssues } from './lib/tts-check';
 import { DictIndex, loadMorph } from './lib/dict';
+
+/** Danh sách dạng nói tắt được phép (DECISIONS mục 77), dùng chung với verify:asr. */
+let spokenForms: Set<string> | null = null;
+function spokenForm(t: string): boolean {
+  spokenForms ??= new Set(
+    (
+      JSON.parse(readFileSync(join(ROOT, 'content/verify/spoken-forms.json'), 'utf8')) as {
+        forms: { spoken: string }[];
+      }
+    ).forms.map((f) => plainLower(f.spoken)),
+  );
+  return spokenForms.has(plainLower(t));
+}
 
 const strict = process.argv.includes('--strict');
 const c = loadContent();
@@ -226,6 +240,37 @@ for (const { file, data: u } of c.units) {
     if (!speakers.has(l.speaker))
       err(file, `dialogue.lines[${i}]`, `người nói "${l.speaker}" không tồn tại`);
   });
+  // «Nghe tốc độ tự nhiên» (DECISIONS mục 77): bắt buộc từ B1.
+  const nat = u.listening.natural;
+  if (!nat && /^[bc][12]$/.test(u.level))
+    err(file, 'listening', 'từ B1 cần bài «Nghe tốc độ tự nhiên» (listening.natural)');
+  if (nat) {
+    const ns = new Set(nat.speakers.map((s) => s.id));
+    nat.lines.forEach((l, i) => {
+      if (!ns.has(l.speaker))
+        err(file, `listening.natural.lines[${i}]`, `người nói "${l.speaker}" không tồn tại`);
+      if (l.say !== undefined && plainLower(l.say) === plainLower(l.ru))
+        warn(file, `listening.natural.lines[${i}]`, '`say` giống hệt `ru` — bỏ `say`');
+    });
+    const said = nat.lines.map((l) => plainLower(l.say ?? l.ru)).join(' ');
+    const std = nat.lines.map((l) => plainLower(l.ru)).join(' ');
+    nat.reductions.forEach((r, i) => {
+      if (!spokenForm(r.spoken))
+        err(
+          file,
+          `listening.natural.reductions[${i}]`,
+          `«${r.spoken}» chưa có trong content/verify/spoken-forms.json`,
+        );
+      if (!said.includes(plainLower(r.spoken)))
+        err(file, `listening.natural.reductions[${i}]`, `«${r.spoken}» không có trong bản «nói»`);
+      if (!std.includes(plainLower(r.standard)))
+        err(file, `listening.natural.reductions[${i}]`, `«${r.standard}» không có trong bản chuẩn`);
+    });
+    if (!nat.reductions.some((r) => plainLower(nat.dictation.say).includes(plainLower(r.spoken))))
+      err(file, 'listening.natural.dictation', 'câu chép chính tả cần chứa một cụm bị nuốt âm');
+    if (!nat.dictation.answers.some((a) => std.includes(plainLower(a))))
+      warn(file, 'listening.natural.dictation', 'đáp án chép chính tả không có trong bản chuẩn');
+  }
   const total = unitExercises(u).length;
   if (u.practice.length < 15) err(file, 'practice', 'cần ít nhất 15 bài luyện tập');
   if (total > 80) warn(file, '', `Unit có ${total} bài tập — có thể quá dài`);
@@ -344,9 +389,23 @@ const UNSTRESSED_OK = new Set([
 ]);
 /**
  * Lời đề tiếng Nga (kiểu ТРКИ) là ngôn ngữ chỉ dẫn, cố ý cao hơn cấp của bài (DECISIONS mục 76):
- * chỉ kiểm trọng âm và ё, không kiểm từ điển hay cấp từ.
+ * chỉ kiểm trọng âm và ё, không kiểm từ điển hay cấp từ. Bản «nói» của «Nghe tốc độ tự nhiên» (`say`,
+ * `spoken`: щас, чё, здра́сте) cũng vậy: dạng nuốt âm không có trong từ điển (DECISIONS mục 77).
  */
-const META_RU_KEYS = new Set(['instructionRu', 'promptRu']);
+const META_RU_KEYS = new Set(['instructionRu', 'promptRu', 'say', 'spoken']);
+
+/** Bỏ dấu trọng âm, dấu câu, hoa/thường, е/ё: để so chuỗi trong «Nghe tốc độ tự nhiên». */
+function plainLower(t: string): string {
+  return t
+    .normalize('NFD')
+    .replace(/\u0301/g, '')
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/ё/g, 'е')
+    .replace(/[^а-яa-z0-9\s-]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
 
 function checkRussian(
   obj: unknown,
@@ -405,7 +464,19 @@ function checkRussian(
     }
   });
 }
-for (const u of c.units) checkRussian(u.data, u.file, u.data.level);
+/** Dạng nói tắt của «Nghe tốc độ tự nhiên» (щас, грит…) được nhắc lại trong giải thích tiếng Việt. */
+function spokenKeys(u: Unit): Set<string> | undefined {
+  const n = u.listening.natural;
+  if (!n) return undefined;
+  return new Set(
+    n.reductions.flatMap((r) =>
+      tokenize(r.spoken)
+        .filter((t) => t.ru)
+        .map((t) => lookupKey(t.text)),
+    ),
+  );
+}
+for (const u of c.units) checkRussian(u.data, u.file, u.data.level, '', spokenKeys(u.data));
 for (const l of c.lexicons) checkRussian(l.data, l.file, l.data.level);
 for (const r of c.references) checkRussian(r.data, r.file, r.data.level);
 for (const e of c.exams) checkRussian(e.data, e.file, e.data.level);

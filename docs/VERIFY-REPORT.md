@@ -10,19 +10,19 @@ Xét mọi dạng viết từ hai âm tiết trở lên, không có ё (từ m�
 
 | Kết quả                                                                       |   Số dạng |  Tỉ lệ |
 | ----------------------------------------------------------------------------- | --------: | -----: |
-| Khớp cả hai nguồn                                                             |     11661 | 96.2 % |
+| Khớp cả hai nguồn                                                             |     11771 | 96.1 % |
 | Khớp; nguồn kia chỉ có từ đồng tự khác nghĩa                                  |        33 |  0.3 % |
-| Khớp nguồn duy nhất có từ này                                                 |       354 |  2.9 % |
+| Khớp nguồn duy nhất có từ này                                                 |       358 |  2.9 % |
 | Hai nguồn khác nhau, nội dung khớp một nguồn (biến thể)                       |         5 |  0.0 % |
 | Lệch, chờ sửa theo nguồn                                                      |         0 |  0.0 % |
 | Lệch, nguồn không thống nhất (nghi vấn, chưa sửa)                             |         0 |  0.0 % |
-| Không có trong nguồn nào                                                      |        54 |  0.4 % |
+| Không có trong nguồn nào                                                      |        63 |  0.5 % |
 | Trích trong «…», lệch nguồn: xem tay (thường là cách đọc sai nêu để cảnh báo) |         2 |  0.0 % |
 | Dạng sai cố ý trong bài tập (lựa chọn sai, bẫy, câu sửa lỗi)                  |        13 |  0.1 % |
 | Không dấu có chủ đích (sau не́, hư từ)                                         |         4 |  0.0 % |
-| **Tổng**                                                                      | **12126** |        |
+| **Tổng**                                                                      | **12249** |        |
 
-**Tỉ lệ khớp nguồn** trên 12107 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.6 %**; riêng khớp cả hai nguồn: **96.6 %**.
+**Tỉ lệ khớp nguồn** trên 12230 dạng cần đối chiếu (bỏ dạng sai cố ý và dạng không dấu có chủ đích): **99.5 %**; riêng khớp cả hai nguồn: **96.5 %**.
 
 ### Lệch, chờ sửa theo nguồn (chạy với --apply) (0)
 
@@ -133,64 +133,73 @@ Không có.
 | у́мнее      | умне́е       | умне́е            | content/b1/25-zdorovyj-obraz-zhizni/unit.json#practice[17].options[1].text       |
 | ше́сти      | —           | шести́            | content/b1/27-russkie-prazdniki/unit.json#practice[15].options[1].text           |
 
-### Không có trong nguồn nào (54)
+### Không có trong nguồn nào (63)
 
-| Dạng viết      | Ở đâu (ví dụ)                                                                  |
-| -------------- | ------------------------------------------------------------------------------ |
-| А́на            | content/lexicon/a2.json#entries[126].ru                                        |
-| Васи́льевна     | content/b1/07-zhizn-zamechatelnoj-zhenshchiny/unit.json#culture.blocks[2].text |
-| Ку́лер          | content/b1/19-v-ofise/unit.json#vocab[18].examples[0].ru                       |
-| Му́рка          | content/lexicon/a2.json#entries[127].ru                                        |
-| Му́ркой         | content/library/a2/lib-koshka-v-chemodane.json#paragraphs[0].ru                |
-| Никола́евич     | content/b1/20-oficialnoe-pismo/unit.json#vocab[1].examples[0].ru               |
-| Никола́евна     | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt                      |
-| Пересда́ть      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].examples[0].ru         |
-| Пристегни́тесь  | content/b1/10-podekhat-k-domu/unit.json#vocab[11].examples[0].ru               |
-| Серге́евна      | content/b1/08-semya-i-pokoleniya/unit.json#listening.audio[0].ru               |
-| Транссиби́рская | content/b1/28-puteshestvie-po-rossii/unit.json#vocab[15].examples[0].ru        |
-| Хало́нг         | content/b1/28-puteshestvie-po-rossii/unit.json#writing.exercises[0].sample     |
-| загрязня́ться   | content/lexicon/b1.json#entries[289].ru                                        |
-| загрязня́ются   | content/b1/24-priroda-i-ekologiya/unit.json#dialogue.lines[5].ru               |
-| и́канье         | content/a0/05-moloko-i-voda/unit.json#titleVi                                  |
-| испа́чкаешься   | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pres2sg                        |
-| испа́чкалась    | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pastF                          |
-| испа́чкались    | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pastPl                         |
-| испа́чкался     | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pastM                          |
-| испа́чкаться    | content/b1/15-ne-zabud/unit.json#vocab[3].ru                                   |
-| испа́чкаюсь     | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pres1sg                        |
-| испа́чкаются    | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pres3pl                        |
-| ку́лер          | content/b1/19-v-ofise/unit.json#vocab[18].ru                                   |
-| ку́лера         | content/b1/19-v-ofise/unit.json#vocab[18].forms.genSg                          |
-| ку́леры         | content/b1/19-v-ofise/unit.json#vocab[18].forms.nomPl                          |
-| ма́сленичное    | content/b1/27-russkie-prazdniki/unit.json#listening.audio[0].ru                |
-| мяу́чит         | content/library/a2/lib-kotyonok.json#paragraphs[1].ru                          |
-| ошиби́лась      | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1]          |
-| пересда́л       | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastM             |
-| пересда́ли      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastPl            |
-| пересда́м       | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres1sg           |
-| пересда́ст      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                    |
-| пересда́ть      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].ru                      |
-| пересда́шь      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres2sg           |
-| пересдади́м     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                    |
-| пересдади́те    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                    |
-| пересдаду́т     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres3pl           |
-| пересдала́      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastF             |
-| подскака́л      | content/library/a2/lib-kotyonok.json#paragraphs[9].ru                          |
-| поле́знее       | content/b1/25-zdorovyj-obraz-zhizni/unit.json#grammar[0].summary               |
-| популя́рнее     | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp                       |
-| пристегни́тесь  | content/b1/10-podekhat-k-domu/unit.json#vocab[12].examples[0].ru               |
-| пристегну́лась  | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pastF                  |
-| пристегну́лись  | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pastPl                 |
-| пристегну́лся   | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pastM                  |
-| пристегну́сь    | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pres1sg                |
-| пристегну́тся   | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pres3pl                |
-| пристегну́ться  | content/b1/10-podekhat-k-domu/unit.json#vocab[12].ru                           |
-| смотре́нье      | content/library/a2/lib-lev-i-sobachka.json#paragraphs[0].ru                    |
-| специалите́т    | content/b1/04-moya-spetsialnost/unit.json#culture.blocks[0].text               |
-| специалите́та   | content/lexicon/b1.json#entries[49].forms.genSg                                |
-| съеде́нье       | content/library/a2/lib-lev-i-sobachka.json#paragraphs[1].ru                    |
-| транссиби́рский | content/lexicon/b1.json#entries[358].ru                                        |
-| шумне́е         | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp               |
+| Dạng viết      | Ở đâu (ví dụ)                                                                           |
+| -------------- | --------------------------------------------------------------------------------------- |
+| А́на            | content/lexicon/a2.json#entries[126].ru                                                 |
+| Васи́льевна     | content/b1/07-zhizn-zamechatelnoj-zhenshchiny/unit.json#culture.blocks[2].text          |
+| Ива́нна         | content/b1/03-pravila-obshchezhitiya/unit.json#listening.natural.lines[0].say           |
+| Када́           | content/b1/02-raspisanie-i-ekzameny/unit.json#listening.natural.dictation.say           |
+| Ку́лер          | content/b1/19-v-ofise/unit.json#vocab[18].examples[0].ru                                |
+| Ми́ня           | content/placement/a2.json#questions[23].promptRu                                        |
+| Му́рка          | content/lexicon/a2.json#entries[127].ru                                                 |
+| Му́ркой         | content/library/a2/lib-koshka-v-chemodane.json#paragraphs[0].ru                         |
+| Никола́вна      | content/b1/29-moyo-mnenie/unit.json#listening.natural.lines[0].say                      |
+| Никола́евич     | content/b1/20-oficialnoe-pismo/unit.json#vocab[1].examples[0].ru                        |
+| Никола́евна     | content/a1/01-znakomstvo/unit.json#summary.test[8].prompt                               |
+| Пересда́ть      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[10].examples[0].ru                  |
+| Пожа́луста      | content/b1/09-kak-projti/unit.json#listening.natural.dictation.say                      |
+| Пристегни́тесь  | content/b1/10-podekhat-k-domu/unit.json#vocab[11].examples[0].ru                        |
+| Серге́евна      | content/b1/08-semya-i-pokoleniya/unit.json#listening.audio[0].ru                        |
+| Спаси́б         | content/b1/01-podgotovitelnyj-fakultet/unit.json#listening.natural.lines[5].say         |
+| Транссиби́рская | content/b1/28-puteshestvie-po-rossii/unit.json#vocab[15].examples[0].ru                 |
+| Хало́нг         | content/b1/28-puteshestvie-po-rossii/unit.json#writing.exercises[0].sample              |
+| загрязня́ться   | content/lexicon/b1.json#entries[289].ru                                                 |
+| загрязня́ются   | content/b1/24-priroda-i-ekologiya/unit.json#dialogue.lines[5].ru                        |
+| и́канье         | content/a0/05-moloko-i-voda/unit.json#titleVi                                           |
+| испа́чкаешься   | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pres2sg                                 |
+| испа́чкалась    | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pastF                                   |
+| испа́чкались    | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pastPl                                  |
+| испа́чкался     | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pastM                                   |
+| испа́чкаться    | content/b1/15-ne-zabud/unit.json#vocab[3].ru                                            |
+| испа́чкаюсь     | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pres1sg                                 |
+| испа́чкаются    | content/b1/15-ne-zabud/unit.json#vocab[3].forms.pres3pl                                 |
+| када́           | content/b1/02-raspisanie-i-ekzameny/unit.json#listening.natural.lines[0].say            |
+| ку́лер          | content/b1/19-v-ofise/unit.json#vocab[18].ru                                            |
+| ку́лера         | content/b1/19-v-ofise/unit.json#vocab[18].forms.genSg                                   |
+| ку́леры         | content/b1/19-v-ofise/unit.json#vocab[18].forms.nomPl                                   |
+| ма́сленичное    | content/b1/27-russkie-prazdniki/unit.json#listening.audio[0].ru                         |
+| мяу́чит         | content/library/a2/lib-kotyonok.json#paragraphs[1].ru                                   |
+| ошиби́лась      | content/a2/23-sobesedovanie/unit.json#practice[11].gaps[0].options[1]                   |
+| пересда́л       | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastM                      |
+| пересда́ли      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastPl                     |
+| пересда́м       | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres1sg                    |
+| пересда́ст      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                             |
+| пересда́ть      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].ru                               |
+| пересда́шь      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres2sg                    |
+| пересдади́м     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                             |
+| пересдади́те    | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].note                             |
+| пересдаду́т     | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pres3pl                    |
+| пересдала́      | content/b1/02-raspisanie-i-ekzameny/unit.json#vocab[2].forms.pastF                      |
+| подскака́л      | content/library/a2/lib-kotyonok.json#paragraphs[9].ru                                   |
+| пожа́луста      | content/b1/09-kak-projti/unit.json#listening.natural.lines[0].say                       |
+| поле́знее       | content/b1/25-zdorovyj-obraz-zhizni/unit.json#grammar[0].summary                        |
+| популя́рнее     | content/a2/18-chto-luchshe/unit.json#vocab[4].forms.comp                                |
+| пристегни́тесь  | content/b1/10-podekhat-k-domu/unit.json#vocab[12].examples[0].ru                        |
+| пристегну́лась  | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pastF                           |
+| пристегну́лись  | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pastPl                          |
+| пристегну́лся   | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pastM                           |
+| пристегну́сь    | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pres1sg                         |
+| пристегну́тся   | content/b1/10-podekhat-k-domu/unit.json#vocab[12].forms.pres3pl                         |
+| пристегну́ться  | content/b1/10-podekhat-k-domu/unit.json#vocab[12].ru                                    |
+| смотре́нье      | content/library/a2/lib-lev-i-sobachka.json#paragraphs[0].ru                             |
+| спаси́б         | content/b1/01-podgotovitelnyj-fakultet/unit.json#listening.natural.reductions[6].spoken |
+| специалите́т    | content/b1/04-moya-spetsialnost/unit.json#culture.blocks[0].text                        |
+| специалите́та   | content/lexicon/b1.json#entries[49].forms.genSg                                         |
+| съеде́нье       | content/library/a2/lib-lev-i-sobachka.json#paragraphs[1].ru                             |
+| транссиби́рский | content/lexicon/b1.json#entries[358].ru                                                 |
+| шумне́е         | content/a1/18-mne-nravitsya-moskva/unit.json#vocab[9].forms.comp                        |
 
 ## 2. Bảng 6 cách
 
@@ -285,10 +294,10 @@ Mỗi file giọng máy được Whisper `small` chép lại; file lệch đư�
 | a0       |       337 |       323 |     95.8 % |
 | a1       |      2649 |      2592 |     97.8 % |
 | a2       |      3437 |      3354 |     97.6 % |
-| b1       |      3938 |      3863 |     98.1 % |
+| b1       |      4148 |      4073 |     98.2 % |
 | b2       |        13 |        11 |     84.6 % |
 | common   |        51 |        50 |     98.0 % |
-| **Tổng** | **10425** | **10193** | **97.8 %** |
+| **Tổng** | **10635** | **10403** | **97.8 %** |
 
 ### File Whisper vẫn nghe lệch (232)
 
@@ -601,9 +610,9 @@ file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `do
 
 | Bước                   | Đã kiểm                             | Cảnh báo chưa xử lý | Đã ghi lý do          |
 | ---------------------- | ----------------------------------- | ------------------- | --------------------- |
-| 6. LanguageTool        | 4511 câu                            | 0                   | 29 lần khớp (19 dòng) |
-| 7. Kho câu Wikipedia   | 2538 cụm động từ + (giới từ) + cách | 0                   | 7                     |
-| 8. Dịch ngược          | 3813 câu có bản dịch                | 0                   | 244                   |
+| 6. LanguageTool        | 4682 câu                            | 0                   | 30 lần khớp (20 dòng) |
+| 7. Kho câu Wikipedia   | 2587 cụm động từ + (giới từ) + cách | 0                   | 7                     |
+| 8. Dịch ngược          | 3984 câu có bản dịch                | 0                   | 268                   |
 | 9. Độ khó văn bản      | 251 văn bản                         | 0                   | 2                     |
 | 2b. Dạng từ trong bảng | 7936 dạng                           | 0                   | 0                     |
 
@@ -621,7 +630,7 @@ file ngoại lệ có commit (`content/verify/*-ignore.json`). Cách chạy: `do
 
 ### Dịch ngược
 
-chrF trung bình: Nga → Việt so với bản dịch của bài 45.9, Việt → Nga so với câu gốc 51.8. Đánh dấu khi **cả hai** hướng dưới 25.0.
+chrF trung bình: Nga → Việt so với bản dịch của bài 45.3, Việt → Nga so với câu gốc 51.2. Đánh dấu khi **cả hai** hướng dưới 25.0.
 
 ### Độ khó văn bản
 
@@ -647,13 +656,13 @@ Cỡ mẫu theo khối (`content/verify/review-blocks.json`):
 - A2 · Thời gian, tiểu sử, -ся, ôn tập: 86/205 câu
 - A2 · Thư viện đọc: 20/123 câu
 - A2 · Thi thử Базовый: 45/45 câu
-- B1 · Học tập: dự bị, lịch thi, nội quy, chuyên ngành: 87/240 câu
-- B1 · Con người: ngoại hình, tình bạn, tiểu sử, gia đình: 82/241 câu
-- B1 · Chuyển động có tiền tố: chỉ đường, taxi, mang dẫn chở: 96/266 câu
-- B1 · Mệnh lệnh, phủ định, giả định, что́бы: 77/222 câu
-- B1 · Công việc: bị động -ся, đồ đạc văn phòng, thư trang trọng, bày tỏ ý kiến: 73/198 câu
-- B1 · Truyền thông, môi trường, sức khoẻ: trật tự từ, -то / -нибудь, nguyên nhân – kết quả, so sánh: 65/200 câu
-- B1 · Văn hoá và ôn tập: nhận xét phim, ли gián tiếp, số đếm ở các cách, ngày tháng, lập luận, ôn thi ТРКИ-1: 90/256 câu
-- Tổng 1096 câu: Unit đầu khối 704, thi thử 45, máy đánh dấu 4, ngẫu nhiên 343.
+- B1 · Học tập: dự bị, lịch thi, nội quy, chuyên ngành: 94/263 câu
+- B1 · Con người: ngoại hình, tình bạn, tiểu sử, gia đình: 89/264 câu
+- B1 · Chuyển động có tiền tố: chỉ đường, taxi, mang dẫn chở: 107/294 câu
+- B1 · Mệnh lệnh, phủ định, giả định, что́бы: 86/244 câu
+- B1 · Công việc: bị động -ся, đồ đạc văn phòng, thư trang trọng, bày tỏ ý kiến: 80/222 câu
+- B1 · Truyền thông, môi trường, sức khoẻ: trật tự từ, -то / -нибудь, nguyên nhân – kết quả, so sánh: 74/223 câu
+- B1 · Văn hoá và ôn tập: nhận xét phim, ли gián tiếp, số đếm ở các cách, ngày tháng, lập luận, ôn thi ТРКИ-1: 99/285 câu
+- Tổng 1155 câu: Unit đầu khối 744, thi thử 45, máy đánh dấu 4, ngẫu nhiên 362.
 
 Kết quả đọc mẫu: `docs/REVIEW-LOG.md`.

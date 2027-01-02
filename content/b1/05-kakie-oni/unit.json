@@ -1550,6 +1550,7 @@
           "voice": "xenia"
         },
         "prompt": "Sveta trông thế nào?",
+        "promptRu": "Как вы́глядит Све́та?",
         "options": [
           {
             "text": "Cao tầm trung, tóc xoăn",
@@ -1581,6 +1582,7 @@
           "voice": "xenia"
         },
         "prompt": "Khuyết điểm của Sveta là gì?",
+        "promptRu": "Како́й недоста́ток у Све́ты?",
         "options": [
           {
             "text": "Đôi khi hơi cứng đầu",
@@ -1612,6 +1614,7 @@
           "voice": "xenia"
         },
         "prompt": "Sveta hay kể về ai?",
+        "promptRu": "О ком ча́сто расска́зывает Све́та?",
         "options": [
           {
             "text": "Về anh trai",
@@ -1648,7 +1651,145 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Xem ảnh, tả người",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "sinh viên",
+          "voice": "baya"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "bạn cùng phòng",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lin",
+          "ru": "Лан, смотри́ фо́то. Зна́ешь, кто э́то?",
+          "say": "Лан, смотри́ фо́то. Зна́ш, кто э́то?",
+          "vi": "Lan, xem ảnh này. Cậu biết ai đây không?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Вон та, кудря́вая, с улы́бкой? Что́-то не узнаю́.",
+          "say": "Вон та, кудря́вая, с улы́бкой? Чё-то не узнаю́.",
+          "vi": "Cô tóc xoăn đang cười kia à? Mình không nhận ra."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Э́то моя́ сосе́дка. Она́ о́чень трудолюби́вая, но немно́го засте́нчивая.",
+          "vi": "Đây là bạn hàng xóm của mình. Bạn ấy rất chăm chỉ, nhưng hơi nhút nhát."
+        },
+        {
+          "speaker": "lan",
+          "ru": "А высо́кий па́рень ря́дом — то́же сосе́д?",
+          "say": "А высо́кий па́рень ря́дом — тож сосе́д?",
+          "vi": "Thế anh chàng cao bên cạnh cũng là hàng xóm à?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Нет, э́то её брат. Он вообще́ надёжный, всегда́ помо́жет.",
+          "say": "Нет, э́то её брат. Он ваще́ надёжный, всегда́ помо́жет.",
+          "vi": "Không, đó là anh trai bạn ấy. Anh ấy rất đáng tin, lúc nào cũng giúp."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "зна́ш",
+          "standard": "зна́ешь",
+          "note": "зна́ешь mất nguyên âm giữa."
+        },
+        {
+          "spoken": "чё-то",
+          "standard": "что́-то",
+          "note": "что́-то nói suồng sã."
+        },
+        {
+          "spoken": "тож",
+          "standard": "то́же",
+          "note": "то́же mất nguyên âm cuối."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-05.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Кака́я сосе́дка у Линь?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Cô hàng xóm của Linh là người thế nào?",
+          "options": [
+            {
+              "text": "Chăm chỉ nhưng hơi nhút nhát",
+              "correct": true,
+              "explain": "«Трудолюби́вая, но немно́го засте́нчивая»."
+            },
+            {
+              "text": "Lười nhưng vui tính",
+              "correct": false,
+              "explain": "Linh không nói bạn ấy lười."
+            },
+            {
+              "text": "Bướng bỉnh",
+              "correct": false,
+              "explain": "Bài không nói đến tính bướng."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-05.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Кто высо́кий па́рень?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Anh chàng cao là ai?",
+          "options": [
+            {
+              "text": "Anh trai cô hàng xóm",
+              "correct": true,
+              "explain": "«Э́то её брат»."
+            },
+            {
+              "text": "Một người hàng xóm khác",
+              "correct": false,
+              "explain": "Lan đoán vậy, nhưng Linh nói «нет»."
+            },
+            {
+              "text": "Bạn của Lan",
+              "correct": false,
+              "explain": "Lan không biết anh ấy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Чё-то не узнаю́.",
+        "answers": ["Что́-то не узнаю́."],
+        "explain": "Nghe thấy: «Чё-то» = Что́-то. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: tả một người bạn",

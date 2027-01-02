@@ -95,10 +95,29 @@ def _digits_as_words(ref: str, hyp: str) -> str:
     return " ".join(out)
 
 
+def _load_spoken() -> list[tuple[str, str]]:
+    """Dạng nói tắt của «Nghe tốc độ tự nhiên» (content/verify/spoken-forms.json): Whisper hay viết lại dạng chuẩn
+    (щас → «сейчас»), nên khi văn bản gốc có dạng nói tắt thì dạng chuẩn Whisper nghe ra cũng tính là đúng."""
+    p = os.path.join(ROOT, "content", "verify", "spoken-forms.json")
+    if not os.path.exists(p):
+        return []
+    return [(norm(f["standard"]), norm(f["spoken"])) for f in json.load(open(p))["forms"]]
+
+
+SPOKEN = _load_spoken()
+
+
+def _spoken_as_ref(ref: str, hyp: str) -> str:
+    for std, sp in SPOKEN:
+        if re.search(rf"(?<!\w){re.escape(sp)}(?!\w)", ref):
+            hyp = re.sub(rf"(?<!\w){re.escape(std)}(?!\w)", sp, hyp)
+    return hyp
+
+
 def score_of(text: str, heard: str) -> float:
     ref = ref_norm(text)
     raw = re.sub(r"[^\w\s-]", " ", heard.lower())
-    hyp = norm(_digits_as_words(ref, " ".join(raw.split())))
+    hyp = _spoken_as_ref(ref, norm(_digits_as_words(ref, " ".join(raw.split()))))
     return round(similarity(_phon(ref), _phon(hyp)), 3)
 
 

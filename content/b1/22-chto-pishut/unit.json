@@ -1472,6 +1472,7 @@
           "voice": "xenia"
         },
         "prompt": "Hôm nay ở thành phố có gì mới?",
+        "promptRu": "Что но́вого сего́дня в го́роде?",
         "options": [
           {
             "text": "Một cây cầu mới thông xe",
@@ -1503,6 +1504,7 @@
           "voice": "xenia"
         },
         "prompt": "Cây cầu giúp rút ngắn thời gian đi đường bao nhiêu?",
+        "promptRu": "На ско́лько мост сократи́т вре́мя в пути́?",
         "options": [
           {
             "text": "20 phút",
@@ -1534,6 +1536,7 @@
           "voice": "xenia"
         },
         "prompt": "Về vụ cháy, câu nào đúng?",
+        "promptRu": "Что ве́рно о пожа́ре?",
         "options": [
           {
             "text": "Cháy ở ký túc xá, không ai bị thương",
@@ -1570,7 +1573,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Chuyện tin tức",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "masha",
+          "name": "Ма́ша",
+          "role": "bạn",
+          "voice": "baya"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "masha",
+          "ru": "Лан, что пи́шут в новостя́х?",
+          "say": "Лан, чё пи́шут в новостя́х?",
+          "vi": "Lan, tin tức viết gì thế?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "В це́нтре вчера́ был пожа́р. Говоря́т, никто́ не пострада́л.",
+          "say": "В це́нтре вчера́ был пожа́р. Грят, никто́ не пострада́л.",
+          "vi": "Hôm qua ở trung tâm có cháy. Nghe nói không ai bị thương."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Хорошо́, что никто́ не пострада́л. А ещё?",
+          "vi": "May mà không ai bị thương. Còn gì nữa?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Мэр объяви́л, что в ма́е откро́ют но́вый парк. Вообще́ давно́ пора́.",
+          "say": "Мэр объяви́л, что в ма́е откро́ют но́вый парк. Ваще́ давно́ пора́.",
+          "vi": "Thị trưởng thông báo tháng năm sẽ mở công viên mới. Đúng là đã đến lúc từ lâu."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Отли́чно! А когда́ то́чно?",
+          "say": "Отли́чно! А када́ то́чно?",
+          "vi": "Tuyệt! Thế chính xác là khi nào?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Откры́тие ожида́ется двадца́того ма́я.",
+          "vi": "Lễ khai trương dự kiến vào ngày hai mươi tháng năm."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "грят",
+          "standard": "говоря́т",
+          "note": "говоря́т rút còn một âm tiết: «nghe nói»."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        },
+        {
+          "spoken": "када́",
+          "standard": "когда́",
+          "note": "когда́ nói nhanh."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-22.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что изве́стно о пожа́ре?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Vụ cháy thế nào?",
+          "options": [
+            {
+              "text": "Không ai bị thương",
+              "correct": true,
+              "explain": "«Никто́ не пострада́л»."
+            },
+            {
+              "text": "Có nhiều người bị thương",
+              "correct": false,
+              "explain": "Ngược lại: «никто́ не пострада́л»."
+            },
+            {
+              "text": "Cháy ở ngoại ô",
+              "correct": false,
+              "explain": "«В це́нтре» — ở trung tâm."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-22.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Когда́ откро́ют парк?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Công viên mới mở khi nào?",
+          "options": [
+            {
+              "text": "Ngày 20 tháng năm",
+              "correct": true,
+              "explain": "«Двадца́того ма́я»."
+            },
+            {
+              "text": "Đầu tháng năm",
+              "correct": false,
+              "explain": "Nghe lại: «двадца́того»."
+            },
+            {
+              "text": "Tháng sáu",
+              "correct": false,
+              "explain": "Nghe lại: «ма́я»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Грят, никто́ не пострада́л.",
+        "answers": ["Говоря́т, никто́ не пострада́л."],
+        "explain": "Nghe thấy: «Грят» = Говоря́т. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: kể lại một tin",

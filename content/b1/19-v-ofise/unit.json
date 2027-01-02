@@ -1445,6 +1445,7 @@
           "voice": "xenia"
         },
         "prompt": "Khi nào văn phòng sửa chữa?",
+        "promptRu": "Когда́ в о́фисе бу́дет ремо́нт?",
         "options": [
           {
             "text": "Thứ sáu",
@@ -1476,6 +1477,7 @@
           "voice": "xenia"
         },
         "prompt": "Hoa phải mang đi đâu?",
+        "promptRu": "Куда́ на́до отнести́ цветы́?",
         "options": [
           {
             "text": "Vào bếp",
@@ -1507,6 +1509,7 @@
           "voice": "xenia"
         },
         "prompt": "Thứ sáu uống cà phê ở đâu được?",
+        "promptRu": "Где мо́жно пить ко́фе в пя́тницу?",
         "options": [
           {
             "text": "Ở hành lang",
@@ -1543,7 +1546,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Ở văn phòng",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "olya",
+          "name": "О́ля",
+          "role": "đồng nghiệp",
+          "voice": "xenia"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "thực tập sinh",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "olya",
+          "ru": "Лан, при́нтер свобо́ден?",
+          "vi": "Lan, máy in đang trống không?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Да, то́лько бума́ги нет. Па́пка с бума́гой на подоко́ннике.",
+          "say": "Да, то́ка бума́ги нет. Па́пка с бума́гой на подоко́ннике.",
+          "vi": "Trống, có điều hết giấy. Tập giấy để trên bậu cửa sổ."
+        },
+        {
+          "speaker": "olya",
+          "ru": "А что э́то за ве́шалка у две́ри? Но́вая?",
+          "say": "А чё э́то за ве́шалка у две́ри? Но́вая?",
+          "vi": "Thế cái mắc áo cạnh cửa là sao? Mới à?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Да, вчера́ пове́сили. Вообще́ удо́бно, пра́вда?",
+          "say": "Да, вчера́ пове́сили. Ваще́ удо́бно, пра́вда?",
+          "vi": "Ừ, hôm qua mới treo. Tiện thật đấy nhỉ?"
+        },
+        {
+          "speaker": "olya",
+          "ru": "Ага́. А кабине́т дире́ктора откры́т?",
+          "vi": "Ừ. Thế phòng giám đốc có mở không?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Нет, закры́т. Он сейча́с на собра́нии.",
+          "say": "Нет, закры́т. Он щас на собра́нии.",
+          "vi": "Không, đóng rồi. Giờ ông ấy đang họp."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        },
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-19.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Где бума́га?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Giấy in để ở đâu?",
+          "options": [
+            {
+              "text": "Trên bậu cửa sổ",
+              "correct": true,
+              "explain": "«Па́пка с бума́гой на подоко́ннике»."
+            },
+            {
+              "text": "Trong máy in",
+              "correct": false,
+              "explain": "Lan nói máy in hết giấy."
+            },
+            {
+              "text": "Trong phòng giám đốc",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-19.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Где дире́ктор?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Giám đốc đang ở đâu?",
+          "options": [
+            {
+              "text": "Đang họp",
+              "correct": true,
+              "explain": "«Он щас на собра́нии»."
+            },
+            {
+              "text": "Đi công tác",
+              "correct": false,
+              "explain": "Nghe lại: «на собра́нии»."
+            },
+            {
+              "text": "Trong phòng làm việc",
+              "correct": false,
+              "explain": "Phòng đóng cửa, ông ấy đang họp."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Он щас на собра́нии.",
+        "answers": ["Он сейча́с на собра́нии."],
+        "explain": "Nghe thấy: «щас» = сейча́с. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: chỗ làm việc của tôi",

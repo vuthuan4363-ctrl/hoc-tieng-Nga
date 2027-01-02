@@ -1559,6 +1559,7 @@
           "voice": "xenia"
         },
         "prompt": "Thi kinh tế vào ngày nào?",
+        "promptRu": "Како́го числа́ экза́мен по эконо́мике?",
         "options": [
           {
             "text": "Ngày mười một tháng một",
@@ -1590,6 +1591,7 @@
           "voice": "xenia"
         },
         "prompt": "Bài thi kéo dài bao lâu?",
+        "promptRu": "Ско́лько дли́тся экза́мен?",
         "options": [
           {
             "text": "Ba tiếng",
@@ -1621,6 +1623,7 @@
           "voice": "xenia"
         },
         "prompt": "Thi lại khi nào?",
+        "promptRu": "Когда́ мо́жно пересда́ть экза́мен?",
         "options": [
           {
             "text": "Từ mười lăm đến hết hai mươi tháng hai",
@@ -1657,7 +1660,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Hỏi lịch thi trong giờ nghỉ",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "masha",
+          "name": "Ма́ша",
+          "role": "bạn cùng nhóm",
+          "voice": "baya"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên năm ba",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "masha",
+          "ru": "Лан, ты не зна́ешь, когда́ у нас зачёт по исто́рии?",
+          "say": "Лан, ты не зна́ешь, када́ у нас зачёт по исто́рии?",
+          "vi": "Lan, cậu có biết bao giờ mình thi qua môn lịch sử không?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Сейча́с посмотрю́. Два́дцать пя́того, в середи́не дня.",
+          "say": "Щас посмотрю́. Два́дцать пя́того, в середи́не дня.",
+          "vi": "Để mình xem. Ngày hai mươi lăm, vào giữa ngày."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Ой, я вообще́ забы́ла. А он у́стный и́ли пи́сьменный?",
+          "say": "Ой, я ваще́ забы́ла. А он у́стный и́ли пи́сьменный?",
+          "vi": "Ôi, mình quên béng mất. Thi nói hay thi viết?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "У́стный. Но снача́ла бу́дет консульта́ция, в понеде́льник.",
+          "vi": "Thi nói. Nhưng trước đó có buổi ôn với thầy, vào thứ hai."
+        },
+        {
+          "speaker": "masha",
+          "ru": "А е́сли я не сдам? Пересда́ть мо́жно?",
+          "vi": "Nếu mình không qua thì sao? Thi lại được không?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Мо́жно. В декана́те говоря́т, до конца́ ме́сяца.",
+          "say": "Мо́жно. В декана́те грят, до конца́ ме́сяца.",
+          "vi": "Được. Ở phòng giáo vụ nói là đến cuối tháng."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "када́",
+          "standard": "когда́",
+          "note": "когда́ nói nhanh."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        },
+        {
+          "spoken": "грят",
+          "standard": "говоря́т",
+          "note": "говоря́т rút còn một âm tiết: «nghe nói»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-02.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Когда́ зачёт?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Bài thi qua môn vào ngày nào?",
+          "options": [
+            {
+              "text": "Ngày 25",
+              "correct": true,
+              "explain": "«Два́дцать пя́того»."
+            },
+            {
+              "text": "Thứ hai",
+              "correct": false,
+              "explain": "Thứ hai là buổi ôn (консульта́ция)."
+            },
+            {
+              "text": "Cuối tháng",
+              "correct": false,
+              "explain": "Cuối tháng là hạn thi lại."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-02.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "До како́го сро́ка мо́жно пересда́ть зачёт?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Thi lại được đến khi nào?",
+          "options": [
+            {
+              "text": "Đến cuối tháng",
+              "correct": true,
+              "explain": "«До конца́ ме́сяца»."
+            },
+            {
+              "text": "Đến thứ hai",
+              "correct": false,
+              "explain": "Thứ hai là buổi ôn."
+            },
+            {
+              "text": "Không được thi lại",
+              "correct": false,
+              "explain": "Lan nói «мо́жно» — được."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Када́ у нас зачёт?",
+        "answers": ["Когда́ у нас зачёт?"],
+        "explain": "Nghe thấy: «Када́» = Когда́. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: hỏi và kể về lịch thi",

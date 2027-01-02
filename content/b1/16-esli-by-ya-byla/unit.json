@@ -1481,6 +1481,7 @@
           "voice": "xenia"
         },
         "prompt": "Cô Vera Ivanovna sẽ mở gì?",
+        "promptRu": "Что откры́ла бы Ве́ра Ива́новна?",
         "options": [
           {
             "text": "Một thư viện cho trẻ em",
@@ -1512,6 +1513,7 @@
           "voice": "xenia"
         },
         "prompt": "Nếu còn tiền, cô sẽ làm gì?",
+        "promptRu": "Что она́ сде́лала бы, е́сли бы оста́лись де́ньги?",
         "options": [
           {
             "text": "Đi Nhật một chuyến",
@@ -1543,6 +1545,7 @@
           "voice": "xenia"
         },
         "prompt": "Vì sao cô không mua nhà?",
+        "promptRu": "Почему́ она́ не купи́ла бы дом?",
         "options": [
           {
             "text": "Cô thấy dễ chịu trong căn hộ cũ",
@@ -1579,7 +1582,139 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Nếu trúng xổ số",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "sinh viên",
+          "voice": "baya"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "bạn cùng phòng",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lin",
+          "ru": "Лан, что бы ты сде́лала, е́сли бы вы́играла в лотере́ю?",
+          "say": "Лан, чё бы ты сде́лала, е́сли бы вы́играла в лотере́ю?",
+          "vi": "Lan, nếu trúng xổ số thì cậu sẽ làm gì?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Я бы сра́зу полете́ла домо́й, к роди́телям. А ты?",
+          "vi": "Mình sẽ bay ngay về nhà với bố mẹ. Còn cậu?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "А я бы купи́ла кварти́ру в Москве́. То́лько небольшу́ю.",
+          "say": "А я бы купи́ла кварти́ру в Москве́. То́ка небольшу́ю.",
+          "vi": "Còn mình sẽ mua một căn hộ ở Moskva. Chỉ cần nhỏ thôi."
+        },
+        {
+          "speaker": "lan",
+          "ru": "А е́сли бы я была́ волше́бником, я бы сде́лала зи́му коро́че.",
+          "vi": "Còn nếu mình là phù thuỷ, mình sẽ làm cho mùa đông ngắn lại."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Я бы то́же! Вообще́ мечта́ть не вре́дно.",
+          "say": "Я бы то́же! Ваще́ мечта́ть не вре́дно.",
+          "vi": "Mình cũng thế! Mà mơ thì có hại gì đâu."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-16.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что сде́лала бы Лан?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Nếu trúng xổ số, Lan sẽ làm gì?",
+          "options": [
+            {
+              "text": "Bay về nhà với bố mẹ",
+              "correct": true,
+              "explain": "«Полете́ла домо́й, к роди́телям»."
+            },
+            {
+              "text": "Mua căn hộ ở Moskva",
+              "correct": false,
+              "explain": "Đó là điều Linh muốn."
+            },
+            {
+              "text": "Đi du lịch khắp nước Nga",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-16.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что сде́лала бы Лан, е́сли бы была́ волше́бником?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Nếu là phù thuỷ, Lan muốn gì?",
+          "options": [
+            {
+              "text": "Mùa đông ngắn lại",
+              "correct": true,
+              "explain": "«Сде́лала зи́му коро́че»."
+            },
+            {
+              "text": "Mùa hè dài hơn",
+              "correct": false,
+              "explain": "Nghe lại: «зи́му коро́че»."
+            },
+            {
+              "text": "Có nhiều tiền",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Чё бы ты сде́лала?",
+        "answers": ["Что бы ты сде́лала?"],
+        "explain": "Nghe thấy: «Чё» = Что. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: giá mà…",

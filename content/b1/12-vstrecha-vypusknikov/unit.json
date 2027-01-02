@@ -1538,6 +1538,7 @@
           "voice": "xenia"
         },
         "prompt": "Trường kỷ niệm bao nhiêu năm?",
+        "promptRu": "Ско́лько лет исполня́ется шко́ле?",
         "options": [
           {
             "text": "Một trăm năm",
@@ -1569,6 +1570,7 @@
           "voice": "xenia"
         },
         "prompt": "Mọi người tập trung ở đâu?",
+        "promptRu": "Где все собира́ются?",
         "options": [
           {
             "text": "Ở phòng thể thao trên tầng hai",
@@ -1600,6 +1602,7 @@
           "voice": "xenia"
         },
         "prompt": "Người ở thành phố khác cần làm gì?",
+        "promptRu": "Что должны́ сде́лать те, кто живёт в други́х города́х?",
         "options": [
           {
             "text": "Viết thư cho trường để được giúp tìm khách sạn",
@@ -1636,7 +1639,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Hẹn họp lớp",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "olya",
+          "name": "О́ля",
+          "role": "bạn cũ",
+          "voice": "xenia"
+        },
+        {
+          "id": "masha",
+          "name": "Ма́ша",
+          "role": "bạn cũ",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "olya",
+          "ru": "Ма́ша, ты придёшь на встре́чу выпускнико́в?",
+          "say": "Маш, ты придёшь на встре́чу выпускнико́в?",
+          "vi": "Masha, cậu có đến buổi họp lớp không?"
+        },
+        {
+          "speaker": "masha",
+          "ru": "Коне́чно! А ско́лько нас соберётся?",
+          "say": "Коне́чно! А ско́ка нас соберётся?",
+          "vi": "Tất nhiên! Thế bọn mình sẽ tụ được bao nhiêu người?"
+        },
+        {
+          "speaker": "olya",
+          "ru": "Челове́к два́дцать. Все съе́дутся из ра́зных городо́в.",
+          "vi": "Chừng hai mươi người. Mọi người từ nhiều thành phố kéo về."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Ничего́ себе́! Мы же де́сять лет не ви́делись.",
+          "say": "Ничё себе́! Мы же де́сять лет не ви́делись.",
+          "vi": "Chà! Bọn mình đã mười năm không gặp nhau rồi."
+        },
+        {
+          "speaker": "olya",
+          "ru": "Да. То́лько не опа́здывай: в семь часо́в у шко́лы.",
+          "say": "Да. То́ка не опа́здывай: в семь часо́в у шко́лы.",
+          "vi": "Ừ. Có điều đừng đến muộn nhé: bảy giờ ở cổng trường."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Договори́лись, пока́!",
+          "vi": "Nhất trí, chào nhé!"
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "Маш",
+          "standard": "Ма́ша",
+          "note": "gọi người quen, tên đuôi -а/-я thường rụng nguyên âm cuối (cách gọi thân mật)."
+        },
+        {
+          "spoken": "ско́ка",
+          "standard": "ско́лько",
+          "note": "ско́лько mất âm л."
+        },
+        {
+          "spoken": "ничё",
+          "standard": "ничего́",
+          "note": "ничего́ rút gọn, nghĩa «không sao», «được đấy»."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-12.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Ско́лько челове́к соберётся?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Khoảng bao nhiêu người sẽ đến?",
+          "options": [
+            {
+              "text": "Khoảng hai mươi",
+              "correct": true,
+              "explain": "«Челове́к два́дцать»."
+            },
+            {
+              "text": "Mười",
+              "correct": false,
+              "explain": "«Де́сять лет» là mười năm không gặp."
+            },
+            {
+              "text": "Bảy",
+              "correct": false,
+              "explain": "Bảy là giờ hẹn."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-12.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Где и когда́ встре́ча?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Hẹn gặp ở đâu, lúc mấy giờ?",
+          "options": [
+            {
+              "text": "Bảy giờ ở trường",
+              "correct": true,
+              "explain": "«В семь часо́в у шко́лы»."
+            },
+            {
+              "text": "Bảy giờ ở quán cà phê",
+              "correct": false,
+              "explain": "Nghe lại: «у шко́лы»."
+            },
+            {
+              "text": "Mười giờ ở trường",
+              "correct": false,
+              "explain": "Nghe lại: «в семь»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Маш, ты придёшь на встре́чу?",
+        "answers": ["Ма́ша, ты придёшь на встре́чу?"],
+        "explain": "Nghe thấy: «Маш» = Ма́ша. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: gặp lại bạn cũ",

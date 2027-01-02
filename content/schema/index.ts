@@ -11,10 +11,18 @@
  *   Nội dung do AI soạn luôn bắt đầu với `reviewed: false, reviewer: null`.
  */
 import { z } from 'zod';
-import { ART_NAMES, EXAM_SECTIONS, LEVELS } from './constants';
+import {
+  ART_NAMES,
+  EXAM_SECTIONS,
+  FAST_SUFFIX,
+  LEVELS,
+  NATURAL_TEMPO,
+  fastVoice,
+} from './constants';
 
 // Hằng số dùng cả lúc chạy nằm ở ./constants (không phụ thuộc Zod); xuất lại ở đây cho mã build.
-export { ART_NAMES, EXAM_SECTIONS, LEVELS };
+export { ART_NAMES, EXAM_SECTIONS, FAST_SUFFIX, LEVELS, NATURAL_TEMPO, fastVoice };
+export type { AudioVoice } from './constants';
 
 export type ArtName = (typeof ART_NAMES)[number];
 
@@ -586,6 +594,56 @@ export type RoleplayScene = z.infer<typeof roleplaySceneSchema>;
 export type MotionRoute = (typeof MOTION_ROUTES)[number];
 export type MotionMode = (typeof MOTION_MODES)[number];
 
+/**
+ * «Nghe tốc độ tự nhiên»: hội thoại ngắn dùng lại từ của Unit, đọc nhanh như ngoài đời, có nuốt âm.
+ * `ru` là bản chuẩn (hiện trên màn hình, kiểm từ điển và trọng âm); `say` là bản «nói» đưa vào giọng máy
+ * (здра́сте, щас, чё…), chỉ kiểm trọng âm. Audio đọc nhanh hơn giọng bài học (×1.2, xem build-audio).
+ */
+export const naturalLineSchema = z
+  .object({
+    speaker: id,
+    ru,
+    /** Bản «nói» cho giọng máy; bỏ trống khi câu không có chỗ nuốt âm. */
+    say: ru.optional(),
+    vi,
+  })
+  .strict();
+export const reductionSchema = z
+  .object({
+    /** Cách nói rút gọn, viết như nghe thấy (щас). */
+    spoken: ru,
+    /** Dạng chuẩn (сейча́с). */
+    standard: ru,
+    /** Giải thích ngắn bằng tiếng Việt. */
+    note: z.string().min(1).optional(),
+  })
+  .strict();
+export const naturalListeningSchema = z
+  .object({
+    title: z.string().min(1),
+    intro: vi,
+    speakers: z.array(speakerSchema).min(2),
+    lines: z.array(naturalLineSchema).min(4).max(8),
+    reductions: z.array(reductionSchema).min(1),
+    /** Câu hỏi hiểu (2–3 câu, thường là listen-choose / mcq). */
+    exercises: z.array(exerciseSchema).min(2).max(4),
+    /**
+     * Chép chính tả một cụm bị nuốt âm: nghe bản «nói» (say, giọng đọc nhanh), viết lại dạng chuẩn.
+     * Giao diện dựng thành bài dictation id `<unit>.nat.d` (src/lib/natural.ts).
+     */
+    dictation: z
+      .object({
+        say: ru,
+        answers: z.array(ru).min(1),
+        explain: z.string().min(1),
+        voice: voiceSchema.optional(),
+      })
+      .strict(),
+    ...reviewSchema.shape,
+  })
+  .strict();
+export type NaturalListening = z.infer<typeof naturalListeningSchema>;
+
 const section = <T extends z.ZodRawShape>(shape: T) =>
   z.object({ title: z.string().min(1), ...shape, ...reviewSchema.shape }).strict();
 
@@ -655,6 +713,8 @@ export const unitSchema = z
       audio: z.array(audioTextSchema).min(1),
       translation: z.string().min(1),
       exercises: z.array(exerciseSchema).min(2),
+      /** «Nghe tốc độ tự nhiên» (từ B1): chỉ mở sau khi học xong từ của Unit (DECISIONS mục 77). */
+      natural: naturalListeningSchema.optional(),
     }),
     /** 8. Nói: shadowing + tự ghi âm. */
     speaking: section({

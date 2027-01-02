@@ -38,6 +38,7 @@ const PAIRED: Record<string, string> = {
   'vocab[].examples[]': 'example',
   'entries[].examples[]': 'example',
   'dialogue.lines[]': 'dialogue',
+  'listening.natural.lines[]': 'listening',
   'grammar[].blocks[].items[]': 'grammar',
   'speaking.lines[]': 'speaking',
   'paragraphs[]': 'reading',

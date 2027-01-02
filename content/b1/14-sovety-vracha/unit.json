@@ -1506,6 +1506,7 @@
           "voice": "baya"
         },
         "prompt": "Thông báo nói về gì?",
+        "promptRu": "О чём объявле́ние?",
         "options": [
           {
             "text": "Mùa cúm",
@@ -1537,6 +1538,7 @@
           "voice": "baya"
         },
         "prompt": "Nếu bị sốt thì cần làm gì?",
+        "promptRu": "Что на́до де́лать, е́сли у вас температу́ра?",
         "options": [
           {
             "text": "Ở nhà và gọi bác sĩ",
@@ -1568,6 +1570,7 @@
           "voice": "baya"
         },
         "prompt": "Thông báo khuyên KHÔNG làm gì?",
+        "promptRu": "Чего́ объявле́ние сове́тует не де́лать?",
         "options": [
           {
             "text": "Uống thuốc không có đơn",
@@ -1604,7 +1607,145 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Ở phòng khám",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "doctor",
+          "name": "Врач",
+          "role": "bác sĩ",
+          "voice": "xenia"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "bệnh nhân",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "doctor",
+          "ru": "Здра́вствуйте. На что жа́луетесь?",
+          "say": "Здра́сте. На что жа́луетесь?",
+          "vi": "Chào em. Em thấy khó chịu ở đâu?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Здра́вствуйте. Ка́шляю уже́ три дня, и на́сморк.",
+          "say": "Здра́сте. Ка́шляю уже́ три дня, и на́сморк.",
+          "vi": "Em chào bác sĩ. Em ho đã ba ngày, lại sổ mũi nữa."
+        },
+        {
+          "speaker": "doctor",
+          "ru": "Температу́ру ме́рили?",
+          "vi": "Em đã đo nhiệt độ chưa?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Вчера́ бы́ло три́дцать во́семь, сего́дня ме́ньше.",
+          "say": "Вчера́ бы́ло три́дцать во́семь, сёдня ме́ньше.",
+          "vi": "Hôm qua ba mươi tám độ, hôm nay thấp hơn."
+        },
+        {
+          "speaker": "doctor",
+          "ru": "Так. Пе́йте бо́льше тёплого ча́я, полощи́те го́рло и два дня лежи́те в посте́ли.",
+          "vi": "Được. Em uống nhiều trà ấm, súc họng và nằm nghỉ trên giường hai ngày."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Спаси́бо, до́ктор.",
+          "say": "Спаси́б, до́ктор.",
+          "vi": "Em cảm ơn bác sĩ."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "здра́сте",
+          "standard": "здра́вствуйте",
+          "note": "здра́вствуйте nói nhanh mất cụm -вст-: cách chào bình thường, không thất lễ."
+        },
+        {
+          "spoken": "сёдня",
+          "standard": "сего́дня",
+          "note": "сего́дня mất âm г giữa từ."
+        },
+        {
+          "spoken": "спаси́б",
+          "standard": "спаси́бо",
+          "note": "спаси́бо mất nguyên âm cuối."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-14.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Кака́я температу́ра была́ вчера́?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Hôm qua Lan sốt bao nhiêu độ?",
+          "options": [
+            {
+              "text": "38 độ",
+              "correct": true,
+              "explain": "«Три́дцать во́семь»."
+            },
+            {
+              "text": "37 độ",
+              "correct": false,
+              "explain": "Nghe lại: «во́семь»."
+            },
+            {
+              "text": "39 độ",
+              "correct": false,
+              "explain": "Nghe lại: «во́семь»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-14.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Ско́лько дней на́до лежа́ть в посте́ли?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Bác sĩ bảo nằm nghỉ mấy ngày?",
+          "options": [
+            {
+              "text": "Hai ngày",
+              "correct": true,
+              "explain": "«Два дня лежи́те в посте́ли»."
+            },
+            {
+              "text": "Ba ngày",
+              "correct": false,
+              "explain": "Ba ngày là thời gian Lan đã bị ho."
+            },
+            {
+              "text": "Một tuần",
+              "correct": false,
+              "explain": "Nghe lại: «два дня»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Вчера́ бы́ло три́дцать во́семь, сёдня ме́ньше.",
+        "answers": ["Вчера́ бы́ло три́дцать во́семь, сего́дня ме́ньше."],
+        "explain": "Nghe thấy: «сёдня» = сего́дня. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: khuyên người ốm",

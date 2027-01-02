@@ -1559,6 +1559,7 @@
           "voice": "xenia"
         },
         "prompt": "Ra khỏi ga, Linh sẽ thấy gì?",
+        "promptRu": "Что уви́дит Линь, когда́ вы́йдет со ста́нции?",
         "options": [
           {
             "text": "Một cửa hàng lớn",
@@ -1590,6 +1591,7 @@
           "voice": "xenia"
         },
         "prompt": "Linh sang đường bằng cách nào?",
+        "promptRu": "Как Линь перейдёт у́лицу?",
         "options": [
           {
             "text": "Bằng hầm đi bộ",
@@ -1621,6 +1623,7 @@
           "voice": "xenia"
         },
         "prompt": "Vì sao nên đi xuyên qua sân?",
+        "promptRu": "Почему́ лу́чше пройти́ че́рез двор?",
         "options": [
           {
             "text": "Vì như thế nhanh hơn",
@@ -1657,7 +1660,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Hỏi đường người qua đường",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "sinh viên",
+          "voice": "baya"
+        },
+        {
+          "id": "woman",
+          "name": "Же́нщина",
+          "role": "người qua đường",
+          "voice": "xenia"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lin",
+          "ru": "Извини́те, пожа́луйста, как пройти́ к ста́нции метро́?",
+          "say": "Извини́те, пожа́луста, как пройти́ к ста́нции метро́?",
+          "vi": "Xin lỗi, cho hỏi đi đến ga metro thế nào ạ?"
+        },
+        {
+          "speaker": "woman",
+          "ru": "К метро́? Сейча́с… Иди́те пря́мо, ми́мо скве́ра, пото́м поверни́те нале́во.",
+          "say": "К метро́? Щас… Иди́те пря́мо, ми́мо скве́ра, пото́м поверни́те нале́во.",
+          "vi": "Đến metro à? Để xem… Chị cứ đi thẳng, qua công viên nhỏ, rồi rẽ trái."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Э́то далеко́?",
+          "vi": "Có xa không ạ?"
+        },
+        {
+          "speaker": "woman",
+          "ru": "Да нет, ме́тров три́ста. Мину́т пять, не бо́льше.",
+          "vi": "Không đâu, chừng ba trăm mét. Năm phút thôi, không hơn."
+        },
+        {
+          "speaker": "woman",
+          "ru": "То́лько доро́гу перехо́дите по перехо́ду.",
+          "say": "То́ка доро́гу перехо́дите по перехо́ду.",
+          "vi": "Có điều qua đường thì đi đúng lối sang đường nhé."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Спаси́бо большо́е!",
+          "say": "Спаси́б большо́е!",
+          "vi": "Cảm ơn chị nhiều!"
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "пожа́луста",
+          "standard": "пожа́луйста",
+          "note": "пожа́луйста mất âm й."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        },
+        {
+          "spoken": "спаси́б",
+          "standard": "спаси́бо",
+          "note": "спаси́бо mất nguyên âm cuối."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-09.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Далеко́ ли до метро́?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Từ đó đến metro bao xa?",
+          "options": [
+            {
+              "text": "Khoảng 300 mét, năm phút",
+              "correct": true,
+              "explain": "«Ме́тров три́ста. Мину́т пять»."
+            },
+            {
+              "text": "Khoảng hai cây số",
+              "correct": false,
+              "explain": "Nghe lại: «ме́тров три́ста»."
+            },
+            {
+              "text": "Nửa tiếng đi bộ",
+              "correct": false,
+              "explain": "Nghe lại: «мину́т пять»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-09.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Как идти́ к метро́?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Phải đi thế nào?",
+          "options": [
+            {
+              "text": "Đi thẳng qua công viên nhỏ rồi rẽ trái",
+              "correct": true,
+              "explain": "«Пря́мо, ми́мо скве́ра, пото́м нале́во»."
+            },
+            {
+              "text": "Rẽ phải ngay",
+              "correct": false,
+              "explain": "Người phụ nữ nói «нале́во» — rẽ trái."
+            },
+            {
+              "text": "Đi vòng quanh khu phố",
+              "correct": false,
+              "explain": "Bài không nói đi vòng."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Пожа́луста, как пройти́ к ста́нции метро́?",
+        "answers": ["Пожа́луйста, как пройти́ к ста́нции метро́?"],
+        "explain": "Nghe thấy: «Пожа́луста» = Пожа́луйста. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: chỉ đường",

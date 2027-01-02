@@ -1498,6 +1498,7 @@
           "voice": "xenia"
         },
         "prompt": "Sơ yếu lý lịch nên dài bao nhiêu?",
+        "promptRu": "Како́й длины́ должно́ быть резюме́?",
         "options": [
           {
             "text": "Không quá một trang",
@@ -1529,6 +1530,7 @@
           "voice": "xenia"
         },
         "prompt": "Công ty có nhận sinh viên chưa có kinh nghiệm không?",
+        "promptRu": "Берёт ли компа́ния студе́нтов без о́пыта рабо́ты?",
         "options": [
           {
             "text": "Có, nếu họ có trách nhiệm",
@@ -1560,6 +1562,7 @@
           "voice": "xenia"
         },
         "prompt": "Điều gì bị coi là lỗi lớn?",
+        "promptRu": "Что счита́ется большо́й оши́бкой?",
         "options": [
           {
             "text": "Đến muộn",
@@ -1596,7 +1599,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Hỏi việc làm thêm",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "sinh viên",
+          "voice": "baya"
+        },
+        {
+          "id": "marina",
+          "name": "Мари́на",
+          "role": "bạn làm ở quán cà phê",
+          "voice": "xenia"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lin",
+          "ru": "Мари́на, ты не зна́ешь, где мо́жно найти́ подрабо́тку?",
+          "vi": "Marina, cậu có biết chỗ nào tìm được việc làm thêm không?"
+        },
+        {
+          "speaker": "marina",
+          "ru": "У нас в кафе́ сейча́с тре́буется администра́тор. Пла́тят три́дцать ты́сяч.",
+          "say": "У нас в кафе́ щас тре́буется администра́тор. Пла́тят три́дцать тыщ.",
+          "vi": "Quán cà phê chỗ mình đang cần người quản lý ca. Trả ba mươi nghìn."
+        },
+        {
+          "speaker": "lin",
+          "ru": "А ско́лько часо́в в неде́лю?",
+          "say": "А ско́ка часо́в в неде́лю?",
+          "vi": "Thế bao nhiêu giờ một tuần?"
+        },
+        {
+          "speaker": "marina",
+          "ru": "Два́дцать. То́лько на́до хорошо́ говори́ть по-ру́сски.",
+          "say": "Два́дцать. То́ка на́до хорошо́ говори́ть по-ру́сски.",
+          "vi": "Hai mươi. Có điều phải nói tiếng Nga tốt."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Я постара́юсь. Дашь телефо́н руководи́теля?",
+          "vi": "Mình sẽ cố. Cho mình số điện thoại của quản lý nhé?"
+        },
+        {
+          "speaker": "marina",
+          "ru": "Коне́чно, сейча́с пришлю́.",
+          "say": "Коне́чно, щас пришлю́.",
+          "vi": "Tất nhiên, mình gửi ngay đây."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "тыщ",
+          "standard": "ты́сяч",
+          "note": "ты́сяч nói nhanh (ты́ща = ты́сяча)."
+        },
+        {
+          "spoken": "ско́ка",
+          "standard": "ско́лько",
+          "note": "ско́лько mất âm л."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-18.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Ско́лько пла́тят?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Lương bao nhiêu?",
+          "options": [
+            {
+              "text": "Ba mươi nghìn",
+              "correct": true,
+              "explain": "«Три́дцать тыщ» = три́дцать ты́сяч."
+            },
+            {
+              "text": "Hai mươi nghìn",
+              "correct": false,
+              "explain": "Hai mươi là số giờ mỗi tuần."
+            },
+            {
+              "text": "Ba nghìn",
+              "correct": false,
+              "explain": "Nghe lại: «три́дцать»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-18.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что тре́буется от администра́тора?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Điều kiện để làm là gì?",
+          "options": [
+            {
+              "text": "Nói tiếng Nga tốt",
+              "correct": true,
+              "explain": "«На́до хорошо́ говори́ть по-ру́сски»."
+            },
+            {
+              "text": "Có bằng đại học",
+              "correct": false,
+              "explain": "Bài không nói đến bằng."
+            },
+            {
+              "text": "Chỉ làm cuối tuần",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Пла́тят три́дцать тыщ.",
+        "answers": ["Пла́тят три́дцать ты́сяч."],
+        "explain": "Nghe thấy: «тыщ» = ты́сяч. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: giới thiệu bản thân khi xin việc",

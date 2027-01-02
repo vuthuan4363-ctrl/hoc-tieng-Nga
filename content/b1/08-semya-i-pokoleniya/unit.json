@@ -1576,6 +1576,7 @@
           "voice": "xenia"
         },
         "prompt": "Bà Galina có mấy đứa cháu?",
+        "promptRu": "Ско́лько вну́ков у Гали́ны Серге́евны?",
         "options": [
           {
             "text": "Năm",
@@ -1607,6 +1608,7 @@
           "voice": "xenia"
         },
         "prompt": "Khi nào cả nhà tụ họp?",
+        "promptRu": "Когда́ собира́ется вся семья́?",
         "options": [
           {
             "text": "Mỗi chủ nhật, ăn trưa",
@@ -1638,6 +1640,7 @@
           "voice": "xenia"
         },
         "prompt": "Theo bà Galina, điều gì quan trọng nhất?",
+        "promptRu": "Что, по мне́нию Гали́ны Серге́евны, са́мое гла́вное?",
         "options": [
           {
             "text": "Tôn trọng nhau và chăm lo cho người thân",
@@ -1674,7 +1677,151 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Rủ đi đám cưới",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "dasha",
+          "name": "Да́ша",
+          "role": "bạn người Nga",
+          "voice": "xenia"
+        },
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "sinh viên",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dasha",
+          "ru": "Линь, приве́т! Ты в суббо́ту что де́лаешь?",
+          "say": "Линь, приве́т! Ты в суббо́ту чё де́лаешь?",
+          "vi": "Linh, chào! Thứ bảy cậu làm gì?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Пока́ ничего́. А что?",
+          "say": "Пока́ ничего́. А чё?",
+          "vi": "Chưa có gì. Sao thế?"
+        },
+        {
+          "speaker": "dasha",
+          "ru": "У бра́та сва́дьба! Приходи́, бу́дут все: и молодёжь, и ба́бушки с де́душками.",
+          "vi": "Anh mình cưới! Cậu đến nhé, sẽ có đủ mọi người: cả người trẻ lẫn các ông bà."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Ой, спаси́бо! А ско́лько госте́й бу́дет?",
+          "say": "Ой, спаси́бо! А ско́ка госте́й бу́дет?",
+          "vi": "Ôi, cảm ơn! Thế sẽ có bao nhiêu khách?"
+        },
+        {
+          "speaker": "dasha",
+          "ru": "Почти́ сто челове́к. У нас така́я тради́ция — зову́т всю семью́.",
+          "say": "Почти́ сто чек. У нас така́я тради́ция — зову́т всю семью́.",
+          "vi": "Gần một trăm người. Nhà mình có truyền thống thế — mời cả họ."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Ничего́ себе́! У нас во Вьетна́ме то́же так.",
+          "say": "Ничё себе́! У нас во Вьетна́ме то́же так.",
+          "vi": "Chà! Ở Việt Nam bọn mình cũng vậy."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "ско́ка",
+          "standard": "ско́лько",
+          "note": "ско́лько mất âm л."
+        },
+        {
+          "spoken": "чек",
+          "standard": "челове́к",
+          "note": "челове́к nói nhanh sau số đếm."
+        },
+        {
+          "spoken": "ничё",
+          "standard": "ничего́",
+          "note": "ничего́ rút gọn, nghĩa «không sao», «được đấy»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-08.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Ско́лько госте́й бу́дет на сва́дьбе?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Đám cưới có khoảng bao nhiêu khách?",
+          "options": [
+            {
+              "text": "Gần một trăm",
+              "correct": true,
+              "explain": "«Почти́ сто чек» = почти́ сто челове́к."
+            },
+            {
+              "text": "Khoảng năm mươi",
+              "correct": false,
+              "explain": "Nghe lại: «сто»."
+            },
+            {
+              "text": "Khoảng mười người",
+              "correct": false,
+              "explain": "Nghe lại: «сто»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-08.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Кто придёт на сва́дьбу?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Ai sẽ đến đám cưới?",
+          "options": [
+            {
+              "text": "Cả người trẻ lẫn ông bà",
+              "correct": true,
+              "explain": "«И молодёжь, и ба́бушки с де́душками»."
+            },
+            {
+              "text": "Chỉ bạn bè của anh Dasha",
+              "correct": false,
+              "explain": "Dasha nói mời cả họ."
+            },
+            {
+              "text": "Chỉ gia đình nhỏ",
+              "correct": false,
+              "explain": "Ngược lại: «зову́т всю семью́»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Почти́ сто чек.",
+        "answers": ["Почти́ сто челове́к."],
+        "explain": "Nghe thấy: «чек» = челове́к. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: gia đình tôi",

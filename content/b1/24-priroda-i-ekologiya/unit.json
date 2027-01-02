@@ -1422,6 +1422,7 @@
           "voice": "baya"
         },
         "prompt": "Năm nay có bao nhiêu người đến buổi lao động?",
+        "promptRu": "Ско́лько челове́к пришло́ на субо́тник в э́том году́?",
         "options": [
           {
             "text": "Hơn 200 người",
@@ -1453,6 +1454,7 @@
           "voice": "baya"
         },
         "prompt": "Vì sao trong ao gần như không còn cá?",
+        "promptRu": "Почему́ в пруду́ почти́ не оста́лось ры́бы?",
         "options": [
           {
             "text": "Vì nhựa",
@@ -1484,6 +1486,7 @@
           "voice": "baya"
         },
         "prompt": "Anna đề nghị gì?",
+        "promptRu": "Что предлага́ет А́нна?",
         "options": [
           {
             "text": "Không vứt chai trong công viên và phân loại rác ở nhà",
@@ -1520,7 +1523,139 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Chuyện phân loại rác",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "olya",
+          "name": "О́ля",
+          "role": "bạn",
+          "voice": "xenia"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "olya",
+          "ru": "Лан, ты пла́стик отде́льно собира́ешь?",
+          "vi": "Lan, cậu có gom nhựa riêng không?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Да, и стекло́ то́же. У нас во дворе́ сейча́с мо́жно всё сортирова́ть.",
+          "say": "Да, и стекло́ то́же. У нас во дворе́ щас мо́жно всё сортирова́ть.",
+          "vi": "Có, cả thuỷ tinh nữa. Giờ ở sân nhà mình phân loại được mọi thứ."
+        },
+        {
+          "speaker": "olya",
+          "ru": "А у нас нет. Вообще́ никто́ не сортиру́ет.",
+          "say": "А у нас нет. Ваще́ никто́ не сортиру́ет.",
+          "vi": "Chỗ mình thì không. Chẳng ai phân loại cả."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Жаль. Ведь мно́го пла́стика мо́жно отда́ть на перерабо́тку.",
+          "vi": "Tiếc thật. Nhiều nhựa có thể đem tái chế mà."
+        },
+        {
+          "speaker": "olya",
+          "ru": "Ты права́. Поговорю́ с сосе́дями, мо́жет, что́-то полу́чится.",
+          "say": "Ты права́. Поговорю́ с сосе́дями, мож, что́-то полу́чится.",
+          "vi": "Cậu nói đúng. Mình sẽ nói chuyện với hàng xóm, biết đâu được việc."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        },
+        {
+          "spoken": "мож",
+          "standard": "мо́жет",
+          "note": "мо́жет nói nhanh."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-24.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что мо́жно де́лать во дворе́ у Лан?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Ở sân nhà Lan thế nào?",
+          "options": [
+            {
+              "text": "Phân loại được mọi thứ",
+              "correct": true,
+              "explain": "«Во дворе́ щас мо́жно всё сортирова́ть»."
+            },
+            {
+              "text": "Chỉ gom được thuỷ tinh",
+              "correct": false,
+              "explain": "Lan gom cả nhựa và thuỷ tinh, ở sân phân loại được mọi thứ."
+            },
+            {
+              "text": "Không phân loại được",
+              "correct": false,
+              "explain": "Đó là chỗ Olya."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-24.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что реши́ла сде́лать О́ля?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Olya định làm gì?",
+          "options": [
+            {
+              "text": "Nói chuyện với hàng xóm",
+              "correct": true,
+              "explain": "«Поговорю́ с сосе́дями»."
+            },
+            {
+              "text": "Chuyển nhà",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            },
+            {
+              "text": "Tự mang rác đến nhà Lan",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "У нас во дворе́ щас мо́жно всё сортирова́ть.",
+        "answers": ["У нас во дворе́ сейча́с мо́жно всё сортирова́ть."],
+        "explain": "Nghe thấy: «щас» = сейча́с. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: thói quen xanh",

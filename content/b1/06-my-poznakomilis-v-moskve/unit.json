@@ -1554,6 +1554,7 @@
           "voice": "xenia"
         },
         "prompt": "Hai người quen nhau ở đâu?",
+        "promptRu": "Где они́ познако́мились?",
         "options": [
           {
             "text": "Ở trường đại học",
@@ -1585,6 +1586,7 @@
           "voice": "xenia"
         },
         "prompt": "Lúc đầu, khi gặp nhau ở thư viện, họ làm gì?",
+        "promptRu": "Что они́ де́лали снача́ла, когда́ встреча́лись в библиоте́ке?",
         "options": [
           {
             "text": "Chỉ chào nhau",
@@ -1616,6 +1618,7 @@
           "voice": "xenia"
         },
         "prompt": "Khi cãi nhau, họ thế nào?",
+        "promptRu": "Что быва́ет, когда́ они́ ссо́рятся?",
         "options": [
           {
             "text": "Làm lành nhanh",
@@ -1652,7 +1655,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Chuyện giận nhau và làm lành",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "bạn thân",
+          "voice": "kseniya"
+        },
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "sinh viên",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lan",
+          "ru": "Линь, что случи́лось? Ты с А́нной поссо́рилась?",
+          "say": "Линь, чё случи́лось? Ты с А́нной поссо́рилась?",
+          "vi": "Linh, có chuyện gì thế? Cậu cãi nhau với Anna à?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Да, бы́ло недоразуме́ние. Она́ говори́т, что я её не подождала́.",
+          "say": "Да, бы́ло недоразуме́ние. Она́ грит, что я её не подождала́.",
+          "vi": "Ừ, có chút hiểu lầm. Bạn ấy bảo mình đã không đợi bạn ấy."
+        },
+        {
+          "speaker": "lan",
+          "ru": "И что, вы сейча́с не здоро́ваетесь?",
+          "say": "И чё, вы щас не здоро́ваетесь?",
+          "vi": "Thế sao, giờ hai người không chào nhau à?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Здоро́ваемся, но я не зна́ю, как извини́ться.",
+          "vi": "Vẫn chào, nhưng mình không biết xin lỗi thế nào."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Про́сто позвони́ и скажи́ пра́вду. Вы же давно́ зна́ете друг дру́га.",
+          "vi": "Cứ gọi điện và nói thật thôi. Hai người quen nhau lâu rồi mà."
+        },
+        {
+          "speaker": "lin",
+          "ru": "Ла́дно, сего́дня позвоню́.",
+          "say": "Ла́дно, сёдня позвоню́.",
+          "vi": "Được rồi, hôm nay mình sẽ gọi."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "грит",
+          "standard": "говори́т",
+          "note": "говори́т rút còn một âm tiết."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "сёдня",
+          "standard": "сего́дня",
+          "note": "сего́дня mất âm г giữa từ."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-06.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Почему́ они́ поссо́рились?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Vì sao hai bạn giận nhau?",
+          "options": [
+            {
+              "text": "Linh đã không đợi Anna",
+              "correct": true,
+              "explain": "«Она́ грит, что я её не подождала́»."
+            },
+            {
+              "text": "Linh quên sinh nhật Anna",
+              "correct": false,
+              "explain": "Bài không nói đến sinh nhật."
+            },
+            {
+              "text": "Anna không trả tiền",
+              "correct": false,
+              "explain": "Bài không nói đến tiền."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-06.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что реши́ла сде́лать Линь?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Linh định làm gì?",
+          "options": [
+            {
+              "text": "Hôm nay gọi điện cho Anna",
+              "correct": true,
+              "explain": "«Сёдня позвоню́» — сёдня = сего́дня."
+            },
+            {
+              "text": "Đợi Anna gọi trước",
+              "correct": false,
+              "explain": "Linh nói mình sẽ gọi."
+            },
+            {
+              "text": "Viết thư xin lỗi",
+              "correct": false,
+              "explain": "Lan khuyên gọi điện, không phải viết thư."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Ла́дно, сёдня позвоню́.",
+        "answers": ["Ла́дно, сего́дня позвоню́."],
+        "explain": "Nghe thấy: «сёдня» = сего́дня. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: kể về một tình bạn",

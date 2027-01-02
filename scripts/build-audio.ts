@@ -9,6 +9,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, relative } from 'node:path';
+import { FAST_SUFFIX, NATURAL_TEMPO } from '../content/schema';
 import { audioKey } from '../src/lib/hash';
 import { CONTENT, ROOT, collectAudio, loadContent } from './lib/content';
 import { loadMorph } from './lib/dict';
@@ -55,7 +56,7 @@ if (bad.length) {
 }
 const AUDIO = join(ROOT, 'public', 'audio');
 const wanted = new Set<string>();
-const jobs: { voice: string; text: string; say: string; out: string }[] = [];
+const jobs: { voice: string; text: string; say: string; out: string; tempo: number }[] = [];
 // `--redo <chuỗi>`: sinh lại các đoạn có chứa chuỗi này (ví dụ sau khi thêm một ngoại lệ phát âm).
 const redoAt = process.argv.indexOf('--redo');
 const redo = redoAt > 0 ? process.argv[redoAt + 1]?.normalize('NFC').toLowerCase() : undefined;
@@ -64,7 +65,9 @@ for (const it of items) {
   wanted.add(out);
   if (!existsSync(out) || (redo && it.text.normalize('NFC').toLowerCase().includes(redo)))
     jobs.push({
-      voice: it.voice,
+      // Giọng đọc nhanh («Nghe tốc độ tự nhiên»): cùng giọng Silero, ffmpeg tăng tốc, giữ cao độ.
+      voice: it.voice.endsWith(FAST_SUFFIX) ? it.voice.slice(0, -FAST_SUFFIX.length) : it.voice,
+      tempo: it.voice.endsWith(FAST_SUFFIX) ? NATURAL_TEMPO : 1,
       text: it.text,
       say: toSileroText(sayText(it.text)),
       out: relative(ROOT, out),

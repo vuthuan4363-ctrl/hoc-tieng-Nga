@@ -1533,6 +1533,7 @@
           "voice": "kseniya"
         },
         "prompt": "Linh phải đợi ở đâu?",
+        "promptRu": "Где Линь должна́ ждать?",
         "options": [
           {
             "text": "Ở cửa số hai",
@@ -1564,6 +1565,7 @@
           "voice": "kseniya"
         },
         "prompt": "Va li lớn sẽ để ở đâu?",
+        "promptRu": "Куда́ поло́жат большо́й чемода́н?",
         "options": [
           {
             "text": "Ở ghế sau",
@@ -1595,6 +1597,7 @@
           "voice": "kseniya"
         },
         "prompt": "Về ký túc xá mất bao lâu?",
+        "promptRu": "Ско́лько вре́мени е́хать до общежи́тия?",
         "options": [
           {
             "text": "Khoảng hai mươi phút",
@@ -1631,7 +1634,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Gọi taxi ra ga",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "marina",
+          "name": "Мари́на",
+          "role": "bạn cùng phòng",
+          "voice": "xenia"
+        },
+        {
+          "id": "lin",
+          "name": "Линь",
+          "role": "sinh viên",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "marina",
+          "ru": "Линь, такси́ вы́звала? Мы сейча́с опозда́ем!",
+          "say": "Линь, такси́ вы́звала? Мы щас опозда́ем!",
+          "vi": "Linh, gọi taxi chưa? Bọn mình sắp muộn rồi!"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Вы́звала. Води́тель говори́т, подъе́дет че́рез три мину́ты.",
+          "say": "Вы́звала. Води́тель грит, подъе́дет че́рез три мину́ты.",
+          "vi": "Gọi rồi. Tài xế bảo ba phút nữa tới."
+        },
+        {
+          "speaker": "marina",
+          "ru": "А чемода́н куда́? В бага́жник?",
+          "vi": "Thế va li để đâu? Cho vào cốp à?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Да. Мари́на, не забу́дь пристегну́ться!",
+          "say": "Да. Мари́н, не забу́дь пристегну́ться!",
+          "vi": "Ừ. Marina, nhớ thắt dây an toàn nhé!"
+        },
+        {
+          "speaker": "marina",
+          "ru": "Коне́чно. Ско́лько е́хать до вокза́ла?",
+          "say": "Коне́чно. Ско́ка е́хать до вокза́ла?",
+          "vi": "Tất nhiên. Đi đến ga mất bao lâu?"
+        },
+        {
+          "speaker": "lin",
+          "ru": "Мину́т два́дцать, е́сли нет про́бок.",
+          "vi": "Chừng hai mươi phút, nếu không tắc đường."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "грит",
+          "standard": "говори́т",
+          "note": "говори́т rút còn một âm tiết."
+        },
+        {
+          "spoken": "Мари́н",
+          "standard": "Мари́на",
+          "note": "gọi người quen, tên đuôi -а/-я thường rụng nguyên âm cuối (cách gọi thân mật)."
+        },
+        {
+          "spoken": "ско́ка",
+          "standard": "ско́лько",
+          "note": "ско́лько mất âm л."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-10.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Когда́ подъе́дет такси́?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Bao lâu nữa taxi tới?",
+          "options": [
+            {
+              "text": "Ba phút nữa",
+              "correct": true,
+              "explain": "«Подъе́дет че́рез три мину́ты»."
+            },
+            {
+              "text": "Hai mươi phút nữa",
+              "correct": false,
+              "explain": "Hai mươi phút là thời gian đi đến ga."
+            },
+            {
+              "text": "Mười phút nữa",
+              "correct": false,
+              "explain": "Nghe lại: «три мину́ты»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-10.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Куда́ они́ е́дут?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Hai bạn đi đâu?",
+          "options": [
+            {
+              "text": "Ra ga tàu",
+              "correct": true,
+              "explain": "«До вокза́ла»."
+            },
+            {
+              "text": "Ra sân bay",
+              "correct": false,
+              "explain": "Nghe lại: «вокза́л» là ga tàu."
+            },
+            {
+              "text": "Đến trường",
+              "correct": false,
+              "explain": "Bài không nói đến trường."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Води́тель грит, подъе́дет че́рез три мину́ты.",
+        "answers": ["Води́тель говори́т, подъе́дет че́рез три мину́ты."],
+        "explain": "Nghe thấy: «грит» = говори́т. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: đi taxi",

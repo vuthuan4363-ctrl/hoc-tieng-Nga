@@ -1476,6 +1476,7 @@
           "voice": "baya"
         },
         "prompt": "Tàu khởi hành sau bao lâu?",
+        "promptRu": "Че́рез ско́лько вре́мени отправля́ется по́езд?",
         "options": [
           {
             "text": "Năm phút",
@@ -1507,6 +1508,7 @@
           "voice": "baya"
         },
         "prompt": "Vì sao cần cẩn thận trên sân ga?",
+        "promptRu": "Почему́ на платфо́рме на́до быть осторо́жными?",
         "options": [
           {
             "text": "Vì trơn",
@@ -1538,6 +1540,7 @@
           "voice": "baya"
         },
         "prompt": "Hành khách tuyệt đối không được làm gì?",
+        "promptRu": "Что пассажи́рам ни в ко́ем слу́чае нельзя́ де́лать?",
         "options": [
           {
             "text": "Ra khỏi toa khi tàu đang chạy",
@@ -1574,7 +1577,144 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Dặn dò trước khi đi",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "dasha",
+          "name": "Да́ша",
+          "role": "bạn cùng phòng",
+          "voice": "xenia"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dasha",
+          "ru": "Лан, я ухожу́. Не забу́дь запере́ть дверь!",
+          "vi": "Lan, mình đi đây. Nhớ khoá cửa nhé!"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Хорошо́. А ключ сейча́с где?",
+          "say": "Хорошо́. А ключ щас где?",
+          "vi": "Được. Thế chìa khoá giờ ở đâu?"
+        },
+        {
+          "speaker": "dasha",
+          "ru": "На по́лке. И не проспи́ за́втра, у тебя́ экза́мен в во́семь!",
+          "vi": "Trên kệ. Và mai đừng ngủ quên, cậu thi lúc tám giờ đấy!"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Я буди́льник поста́вила. Ничего́ не случи́тся.",
+          "say": "Я буди́льник поста́вила. Ничё не случи́тся.",
+          "vi": "Mình đặt đồng hồ báo thức rồi. Không có chuyện gì đâu."
+        },
+        {
+          "speaker": "dasha",
+          "ru": "То́лько телефо́н заряди́, хорошо́?",
+          "say": "То́ка телефо́н заряди́, хорошо́?",
+          "vi": "Có điều nhớ sạc điện thoại nhé?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Хорошо́, хорошо́. Иди́ уже́!",
+          "vi": "Rồi, rồi. Đi đi!"
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "ничё",
+          "standard": "ничего́",
+          "note": "ничего́ rút gọn, nghĩa «không sao», «được đấy»."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-15.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Во ско́лько у Лан экза́мен?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Lan thi lúc mấy giờ?",
+          "options": [
+            {
+              "text": "Tám giờ",
+              "correct": true,
+              "explain": "«Экза́мен в во́семь»."
+            },
+            {
+              "text": "Chín giờ",
+              "correct": false,
+              "explain": "Nghe lại: «в во́семь»."
+            },
+            {
+              "text": "Mười giờ",
+              "correct": false,
+              "explain": "Nghe lại: «в во́семь»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-15.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Где ключ?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Chìa khoá ở đâu?",
+          "options": [
+            {
+              "text": "Trên kệ",
+              "correct": true,
+              "explain": "«На по́лке»."
+            },
+            {
+              "text": "Trong túi Dasha",
+              "correct": false,
+              "explain": "Dasha nói «на по́лке»."
+            },
+            {
+              "text": "Trên bàn",
+              "correct": false,
+              "explain": "Nghe lại: «на по́лке»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "А ключ щас где?",
+        "answers": ["А ключ сейча́с где?"],
+        "explain": "Nghe thấy: «щас» = сейча́с. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: dặn dò và cảnh báo",

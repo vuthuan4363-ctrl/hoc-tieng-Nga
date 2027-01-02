@@ -1444,6 +1444,7 @@
           "voice": "xenia"
         },
         "prompt": "Ai cho rằng sinh viên nên đi làm?",
+        "promptRu": "Кто счита́ет, что студе́нтам ну́жно рабо́тать?",
         "options": [
           {
             "text": "Masha",
@@ -1475,6 +1476,7 @@
           "voice": "xenia"
         },
         "prompt": "Lý lẽ của Olya là gì?",
+        "promptRu": "Како́й аргуме́нт у О́ли?",
         "options": [
           {
             "text": "Đi làm cản trở việc học",
@@ -1506,6 +1508,7 @@
           "voice": "xenia"
         },
         "prompt": "Đa số sinh viên nghĩ gì?",
+        "promptRu": "Что ду́мает большинство́ студе́нтов?",
         "options": [
           {
             "text": "Nên làm, nhưng không quá 20 giờ một tuần",
@@ -1542,7 +1545,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Bàn kế hoạch cuối tuần",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "olya",
+          "name": "О́ля",
+          "role": "bạn",
+          "voice": "xenia"
+        },
+        {
+          "id": "masha",
+          "name": "Ма́ша",
+          "role": "bạn",
+          "voice": "baya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "olya",
+          "ru": "Ма́ша, по-мо́ему, в суббо́ту лу́чше пое́хать на приро́ду.",
+          "say": "Маш, по-мо́ему, в суббо́ту лу́чше пое́хать на приро́ду.",
+          "vi": "Masha, theo mình thứ bảy nên đi dã ngoại."
+        },
+        {
+          "speaker": "masha",
+          "ru": "А я про́тив. Говоря́т, бу́дет дождь.",
+          "say": "А я про́тив. Грят, бу́дет дождь.",
+          "vi": "Mình thì không đồng ý. Nghe nói trời sẽ mưa."
+        },
+        {
+          "speaker": "olya",
+          "ru": "Ну и что? Возьмём зонты́.",
+          "say": "Ну и чё? Возьмём зонты́.",
+          "vi": "Thì đã sao? Mang ô theo."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Не зна́ю. Вообще́ я бы пошла́ в музе́й.",
+          "say": "Не зна́ю. Ваще́ я бы пошла́ в музе́й.",
+          "vi": "Mình không biết. Nói chung mình muốn đi bảo tàng hơn."
+        },
+        {
+          "speaker": "olya",
+          "ru": "Дава́й спро́сим Лан. Как большинство́ реши́т, так и сде́лаем.",
+          "vi": "Hỏi Lan đi. Đa số quyết thế nào thì làm thế."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Ла́дно, договори́лись.",
+          "vi": "Được, nhất trí."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "Маш",
+          "standard": "Ма́ша",
+          "note": "gọi người quen, tên đuôi -а/-я thường rụng nguyên âm cuối (cách gọi thân mật)."
+        },
+        {
+          "spoken": "грят",
+          "standard": "говоря́т",
+          "note": "говоря́т rút còn một âm tiết: «nghe nói»."
+        },
+        {
+          "spoken": "ну и чё",
+          "standard": "ну и что",
+          "note": "ну и что nói suồng sã: «thì đã sao»."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-21.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Почему́ Ма́ша про́тив пое́здки?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Masha lo điều gì?",
+          "options": [
+            {
+              "text": "Trời sẽ mưa",
+              "correct": true,
+              "explain": "«Грят, бу́дет дождь» — грят = говоря́т."
+            },
+            {
+              "text": "Đi xa quá",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            },
+            {
+              "text": "Không có tiền",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-21.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Как они́ реша́т?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Hai bạn quyết định thế nào?",
+          "options": [
+            {
+              "text": "Hỏi Lan, theo ý đa số",
+              "correct": true,
+              "explain": "«Как большинство́ реши́т, так и сде́лаем»."
+            },
+            {
+              "text": "Đi bảo tàng",
+              "correct": false,
+              "explain": "Chưa quyết, còn hỏi Lan."
+            },
+            {
+              "text": "Ở nhà",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Грят, бу́дет дождь.",
+        "answers": ["Говоря́т, бу́дет дождь."],
+        "explain": "Nghe thấy: «Грят» = Говоря́т. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: tham gia thảo luận",

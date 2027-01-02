@@ -1217,3 +1217,32 @@ Mỗi mục: quyết định — lý do — hệ quả.
         tiếng Việt. B1 bổ sung dần (PLAN-B1 mục 7).
     - **Dạng bài «Nghe tốc độ tự nhiên»** (có nuốt âm) từ B1, chỉ mở sau khi học xong từ của Unit: ghi vào PLAN-B1 mục 7,
       làm ở khối 3b-7 cho cả B1; PLAN-B2 (soạn sau khi xong B1) có dạng bài này từ Unit đầu tiên.
+
+77. **«Nghe tốc độ tự nhiên» cho B1-01…B1-30 và câu hỏi tiếng Nga cho bài nghe B1** (PR 3b-7b, 2027-01-02; theo
+    PLAN-B1 mục 7 và mục 76 ở trên).
+    - **Dữ liệu:** trường tuỳ chọn `listening.natural` của Unit (`content/schema/index.ts`): người nói, 4–8 lượt
+      (`ru` bản chuẩn, `say` bản «nói» khi câu có chỗ nuốt âm, `vi`), bảng `reductions` (dạng nghe thấy → dạng chuẩn,
+      ghi chú tiếng Việt), 2–4 câu hỏi hiểu và một câu chép chính tả (`dictation.say` / `answers`). Giao diện dựng câu
+      chép chính tả thành bài `dictation` id `<unit>.nat.d` (`src/lib/natural.ts`), nên Sổ lỗi sai, ôn tập và chấm điểm
+      dùng lại như mọi bài khác. `validate:content` bắt buộc có phần này từ B1.
+    - **Audio:** giọng đọc nhanh là cùng giọng nữ Silero (kseniya, xenia, baya), khoá audio mang hậu tố `-fast`;
+      `build-audio` tăng tốc ×1.2 bằng `atempo` của ffmpeg (giữ cao độ), vẫn MP3 32 kbps mono. Chọn 1.2 ở giữa khoảng
+      1.15–1.25 của kế hoạch. Nút tốc độ 0.5× / 0.75× / 1× vẫn áp dụng lên trên (1× = tốc độ nhanh đã sinh).
+    - **Bản «nói»:** dạng nuốt âm thường gặp trong khẩu ngữ (щас, чё, ничё, здра́сте, сёдня, то́ка, ско́ка, ваще́, тыщ,
+      грит, грят, спаси́б, пожа́луста, чек, мож, када́, зна́ш, чтоб, тож, phụ danh Ива́нна / Никола́вна, gọi tắt tên Маш,
+      Оль, Даш, Мари́н). Vẫn ghi trọng âm để giọng máy đọc đúng; `validate:content` kiểm trọng âm và ё của `say` /
+      `spoken`, **không** kiểm từ điển (dạng nuốt âm không phải mục từ). Dạng nói tắt nhắc lại trong giải thích tiếng
+      Việt cũng được miễn kiểm từ điển. Mọi `spoken` phải có trong `content/verify/spoken-forms.json`; `verify:asr`
+      dùng danh sách này để coi Whisper viết dạng chuẩn («сейчас») hay dạng nói tắt («щас») đều đúng.
+    - **Lời chuẩn:** mọi câu `ru` dùng từ đã có trong từ điển ở cấp ≤ B1 (thêm 11 mục B1: вообще́, кста́ти, показа́ться,
+      удиви́тельный, жа́ловаться, постара́ться, нажа́ть, записа́ть, акт, пла́кать, ви́дно). `verify:stress` đối chiếu cả
+      bản «nói»: Wiktionary ghi «ваще́», nên sửa «ва́ще» → «ваще́».
+    - **Khoá:** `src/lib/naturalLock.ts` (hàm thuần, có unit test): mở khi Unit đã đạt (kể cả nhờ test vượt cấp), hoặc
+      đã xong phần «Từ mới» và mọi thẻ từ của Unit (không tính thẻ tạm ngưng) đã ôn ít nhất một lần. Trước đó phần Nghe
+      hiện thẻ khoá với hai điều kiện, số thẻ đã ôn và nút tới «Từ mới» hoặc «Ôn hôm nay». Bài nằm cuối phần Nghe, sau
+      bài nghe thường; không tính vào điểm hoàn thành phần Nghe.
+    - **Câu hỏi tiếng Nga:** 90 câu hỏi nghe hiểu B1 (`listening.exercises`, dạng đề ТРКИ) có `promptRu` riêng; câu
+      hỏi của «Nghe tốc độ tự nhiên» cũng có `promptRu`. Sáu câu hỏi lặp lại («Câu nào đúng?», «Bạn nghe thấy từ
+      nào?»…) dịch bằng mẫu `promptRuOf` trong `src/lib/taskLang.ts`. Câu hỏi trắc nghiệm còn lại của B1 (luyện tập,
+      kiểm tra cuối Unit) phần lớn hỏi nghĩa tiếng Việt hoặc trích câu tiếng Việt, nên giữ tiếng Việt: xem
+      QUESTIONS mục 21.

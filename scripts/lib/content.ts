@@ -3,6 +3,7 @@
  * dùng chung cho validate, build-content, build-audio, collect-tokens.
  */
 import { tapTexts } from '../../src/lib/tapText';
+import { naturalExercises } from '../../src/lib/natural';
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import type { z } from 'zod';
@@ -15,6 +16,7 @@ import {
   referenceFileSchema,
   storyFileSchema,
   unitSchema,
+  fastVoice,
   LEVELS,
   type DemoFile,
   type ExamFile,
@@ -28,6 +30,7 @@ import {
   type StoryFile,
   type Unit,
   type Voice,
+  type AudioVoice,
 } from '../../content/schema';
 
 export const ROOT = join(import.meta.dirname, '..', '..');
@@ -254,6 +257,11 @@ export function unitExercises(u: Unit): { ex: Exercise; path: string }[] {
   return [
     ...u.practice.map((ex, i) => ({ ex, path: `practice[${i}]` })),
     ...u.listening.exercises.map((ex, i) => ({ ex, path: `listening.exercises[${i}]` })),
+    ...naturalExercises(u).map((ex, i, all) => ({
+      ex,
+      path:
+        i === all.length - 1 ? 'listening.natural.dictation' : `listening.natural.exercises[${i}]`,
+    })),
     ...u.writing.exercises.map((ex, i) => ({ ex, path: `writing.exercises[${i}]` })),
     ...u.summary.test.map((ex, i) => ({ ex, path: `summary.test[${i}]` })),
   ];
@@ -282,7 +290,7 @@ export const DEFAULT_VOICE: Voice = 'kseniya';
 export interface AudioItem {
   /** Thư mục cấp: a0…c2 hoặc "common". */
   bucket: Level | 'common';
-  voice: Voice;
+  voice: AudioVoice;
   text: string;
   source: string;
 }
@@ -374,7 +382,7 @@ export function collectAudio(c: ContentSet, { dedupe = true } = {}): AudioItem[]
   const add = (
     bucket: AudioItem['bucket'],
     source: string,
-    list: { text: string; voice?: Voice }[],
+    list: { text: string; voice?: AudioVoice }[],
   ) => {
     for (const x of list)
       items.push({ bucket, voice: x.voice ?? DEFAULT_VOICE, text: x.text, source });
@@ -398,6 +406,19 @@ export function collectAudio(c: ContentSet, { dedupe = true } = {}): AudioItem[]
       `${file}#listening`,
       u.listening.audio.map((a) => ({ text: a.ru, voice: a.voice })),
     );
+    const nat = u.listening.natural;
+    if (nat) {
+      const nv = new Map(nat.speakers.map((s) => [s.id, s.voice]));
+      // Bản «nói», đọc nhanh: giọng có hậu tố FAST_SUFFIX (build-audio tăng tốc, giữ cao độ).
+      add(
+        L,
+        `${file}#listening.natural`,
+        nat.lines.map((l) => ({
+          text: l.say ?? l.ru,
+          voice: fastVoice(nv.get(l.speaker) ?? DEFAULT_VOICE),
+        })),
+      );
+    }
     add(
       L,
       `${file}#speaking`,

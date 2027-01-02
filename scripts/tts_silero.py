@@ -60,7 +60,9 @@ def main(jobs_path: str) -> int:
                     "ffmpeg", "-loglevel", "error", "-y",
                     "-f", "s16le", "-ar", str(SAMPLE_RATE), "-ac", "1", "-i", str(raw),
                     # 80 ms im lặng ở đầu để trình duyệt không cắt mất âm đầu.
-                    "-af", "adelay=80,loudnorm=I=-18:TP=-2",
+                    # tempo > 1: «Nghe tốc độ tự nhiên», tăng tốc nhưng giữ cao độ (atempo).
+                    "-af", ("atempo=%s," % job["tempo"] if job.get("tempo", 1) != 1 else "")
+                    + "adelay=80,loudnorm=I=-18:TP=-2",
                     "-ac", "1", "-ar", "22050", "-c:a", "libmp3lame", "-b:a", "32k",
                     "-map_metadata", "-1", str(out),
                 ],

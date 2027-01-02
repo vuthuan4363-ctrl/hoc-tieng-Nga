@@ -1540,6 +1540,7 @@
           "voice": "xenia"
         },
         "prompt": "Sinh viên nên mang gì đến?",
+        "promptRu": "Что студе́нты должны́ принести́?",
         "options": [
           {
             "text": "Đồ ăn, thức uống mang từ nhà sang",
@@ -1571,6 +1572,7 @@
           "voice": "xenia"
         },
         "prompt": "Có được dẫn bạn đến không?",
+        "promptRu": "Мо́жно ли привести́ дру́га?",
         "options": [
           {
             "text": "Được, cả bạn ở ký túc xá khác",
@@ -1602,6 +1604,7 @@
           "voice": "xenia"
         },
         "prompt": "Sau buổi liên hoan phải làm gì?",
+        "promptRu": "Что на́до сде́лать по́сле пра́здника?",
         "options": [
           {
             "text": "Đem rác ra và mang bát đĩa về bếp",
@@ -1638,7 +1641,144 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Mang đồ đến bữa tiệc",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "dasha",
+          "name": "Да́ша",
+          "role": "bạn người Nga",
+          "voice": "xenia"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dasha",
+          "ru": "Лан, что ты принесла́? Така́я больша́я су́мка!",
+          "say": "Лан, чё ты принесла́? Така́я больша́я су́мка!",
+          "vi": "Lan, cậu mang gì thế? Túi to thế!"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Фру́кты и торт. А ты сок привезла́?",
+          "vi": "Trái cây và bánh ngọt. Thế cậu có chở nước ép đến không?"
+        },
+        {
+          "speaker": "dasha",
+          "ru": "Привезла́, в маши́не оста́вила. Сейча́с принесу́.",
+          "say": "Привезла́, в маши́не оста́вила. Щас принесу́.",
+          "vi": "Có, để trong xe. Giờ mình mang vào."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Подожди́, я с тобо́й. Одна́ не донесёшь.",
+          "vi": "Đợi đã, mình đi với cậu. Một mình không mang nổi đâu."
+        },
+        {
+          "speaker": "dasha",
+          "ru": "Спаси́бо! А пото́м я отвезу́ ба́бушку домо́й, то́лько напо́мни мне.",
+          "say": "Спаси́б! А пото́м я отвезу́ ба́бушку домо́й, то́ка напо́мни мне.",
+          "vi": "Cảm ơn! Lát nữa mình đưa bà về nhà, nhớ nhắc mình nhé."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "щас",
+          "standard": "сейча́с",
+          "note": "сейча́с nói nhanh còn một âm tiết — rất hay gặp."
+        },
+        {
+          "spoken": "спаси́б",
+          "standard": "спаси́бо",
+          "note": "спаси́бо mất nguyên âm cuối."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-11.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что принесла́ Лан?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Lan mang gì đến?",
+          "options": [
+            {
+              "text": "Trái cây và bánh ngọt",
+              "correct": true,
+              "explain": "«Фру́кты и торт»."
+            },
+            {
+              "text": "Nước ép",
+              "correct": false,
+              "explain": "Nước ép là Dasha chở đến."
+            },
+            {
+              "text": "Hoa",
+              "correct": false,
+              "explain": "Bài không nói đến hoa."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-11.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Где сок?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Nước ép đang ở đâu?",
+          "options": [
+            {
+              "text": "Trong xe",
+              "correct": true,
+              "explain": "«В маши́не оста́вила»."
+            },
+            {
+              "text": "Ở nhà Dasha",
+              "correct": false,
+              "explain": "Dasha đã chở đến rồi."
+            },
+            {
+              "text": "Trong túi của Lan",
+              "correct": false,
+              "explain": "Túi của Lan có trái cây và bánh."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Щас принесу́.",
+        "answers": ["Сейча́с принесу́."],
+        "explain": "Nghe thấy: «Щас» = Сейча́с. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: mang, dẫn, chở",

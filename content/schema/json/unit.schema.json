@@ -266,6 +266,97 @@
             "$ref": "#/$defs/__schema22"
           }
         },
+        "natural": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "$ref": "#/$defs/__schema2"
+            },
+            "speakers": {
+              "minItems": 2,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema11"
+              }
+            },
+            "lines": {
+              "minItems": 4,
+              "maxItems": 8,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema47"
+              }
+            },
+            "reductions": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema48"
+              }
+            },
+            "exercises": {
+              "minItems": 2,
+              "maxItems": 4,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema22"
+              }
+            },
+            "dictation": {
+              "type": "object",
+              "properties": {
+                "say": {
+                  "$ref": "#/$defs/__schema1"
+                },
+                "answers": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/__schema1"
+                  }
+                },
+                "explain": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "voice": {
+                  "$ref": "#/$defs/__schema7"
+                }
+              },
+              "required": [
+                "say",
+                "answers",
+                "explain"
+              ],
+              "additionalProperties": false
+            },
+            "reviewed": {
+              "$ref": "#/$defs/__schema8"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/__schema9"
+            },
+            "reviewNote": {
+              "$ref": "#/$defs/__schema10"
+            }
+          },
+          "required": [
+            "title",
+            "intro",
+            "speakers",
+            "lines",
+            "reductions",
+            "exercises",
+            "dictation",
+            "reviewed",
+            "reviewer"
+          ],
+          "additionalProperties": false
+        },
         "reviewed": {
           "$ref": "#/$defs/__schema8"
         },
@@ -302,14 +393,14 @@
           "minItems": 3,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema47"
+            "$ref": "#/$defs/__schema49"
           }
         },
         "tasks": {
           "minItems": 1,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema48"
+            "$ref": "#/$defs/__schema50"
           }
         },
         "reviewed": {
@@ -416,7 +507,7 @@
               "minItems": 1,
               "type": "array",
               "items": {
-                "$ref": "#/$defs/__schema49"
+                "$ref": "#/$defs/__schema51"
               }
             }
           },
@@ -608,7 +699,7 @@
             "minItems": 3,
             "type": "array",
             "items": {
-              "$ref": "#/$defs/__schema50"
+              "$ref": "#/$defs/__schema52"
             }
           },
           "reviewed": {
@@ -2626,6 +2717,49 @@
     "__schema47": {
       "type": "object",
       "properties": {
+        "speaker": {
+          "$ref": "#/$defs/__schema0"
+        },
+        "ru": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "say": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "vi": {
+          "$ref": "#/$defs/__schema2"
+        }
+      },
+      "required": [
+        "speaker",
+        "ru",
+        "vi"
+      ],
+      "additionalProperties": false
+    },
+    "__schema48": {
+      "type": "object",
+      "properties": {
+        "spoken": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "standard": {
+          "$ref": "#/$defs/__schema1"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "spoken",
+        "standard"
+      ],
+      "additionalProperties": false
+    },
+    "__schema49": {
+      "type": "object",
+      "properties": {
         "ru": {
           "$ref": "#/$defs/__schema1"
         },
@@ -2642,17 +2776,17 @@
       ],
       "additionalProperties": false
     },
-    "__schema48": {
+    "__schema50": {
       "type": "string",
       "minLength": 1
     },
-    "__schema49": {
+    "__schema51": {
       "type": "array",
       "items": {
         "type": "string"
       }
     },
-    "__schema50": {
+    "__schema52": {
       "type": "object",
       "properties": {
         "id": {
@@ -2669,7 +2803,7 @@
           "maxItems": 4,
           "type": "array",
           "items": {
-            "$ref": "#/$defs/__schema51"
+            "$ref": "#/$defs/__schema53"
           }
         }
       },
@@ -2680,7 +2814,7 @@
       ],
       "additionalProperties": false
     },
-    "__schema51": {
+    "__schema53": {
       "type": "object",
       "properties": {
         "ru": {

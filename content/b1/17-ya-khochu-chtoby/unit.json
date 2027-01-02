@@ -1513,6 +1513,7 @@
           "voice": "xenia"
         },
         "prompt": "Mấy giờ phải có mặt ở trường?",
+        "promptRu": "Во ско́лько на́до быть в университе́те?",
         "options": [
           {
             "text": "Tám giờ",
@@ -1544,6 +1545,7 @@
           "voice": "xenia"
         },
         "prompt": "Ai cũng phải mang theo gì?",
+        "promptRu": "Что ка́ждый до́лжен взять с собо́й?",
         "options": [
           {
             "text": "Hộ chiếu",
@@ -1575,6 +1577,7 @@
           "voice": "xenia"
         },
         "prompt": "Vì sao phải báo trước nếu không đi?",
+        "promptRu": "Почему́ ну́жно зара́нее сказа́ть, е́сли вы не пое́дете?",
         "options": [
           {
             "text": "Để cô giáo khỏi chờ",
@@ -1611,7 +1614,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Nhờ trông nhà",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "dasha",
+          "name": "Да́ша",
+          "role": "bạn người Nga",
+          "voice": "xenia"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dasha",
+          "ru": "Лан, я уезжа́ю на неде́лю. Мне ну́жно, что́бы кто́-то покорми́л ко́шку.",
+          "say": "Лан, я уезжа́ю на неде́лю. Мне ну́жно, чтоб кто́-то покорми́л ко́шку.",
+          "vi": "Lan, mình đi một tuần. Mình cần ai đó cho mèo ăn."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Без пробле́м. Ско́лько раз в день?",
+          "say": "Без пробле́м. Ско́ка раз в день?",
+          "vi": "Không vấn đề gì. Mấy lần một ngày?"
+        },
+        {
+          "speaker": "dasha",
+          "ru": "Два ра́за. И ещё, пожа́луйста, вынима́й газе́ты из почто́вого я́щика.",
+          "say": "Два ра́за. И ещё, пожа́луста, вынима́й газе́ты из почто́вого я́щика.",
+          "vi": "Hai lần. Và nữa, nhờ cậu lấy báo ra khỏi hộp thư nhé."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Хорошо́. А цветы́?",
+          "vi": "Được. Thế còn hoa?"
+        },
+        {
+          "speaker": "dasha",
+          "ru": "Вообще́ не на́до, я их к сосе́дке отнесла́.",
+          "say": "Ваще́ не на́до, я их к сосе́дке отнесла́.",
+          "vi": "Không cần đâu, mình mang sang nhà bác hàng xóm rồi."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Поняла́. Отдыха́й споко́йно!",
+          "vi": "Hiểu rồi. Cứ đi chơi yên tâm nhé!"
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "чтоб",
+          "standard": "что́бы",
+          "note": "что́бы rút gọn (cũng gặp trong văn viết)."
+        },
+        {
+          "spoken": "ско́ка",
+          "standard": "ско́лько",
+          "note": "ско́лько mất âm л."
+        },
+        {
+          "spoken": "пожа́луста",
+          "standard": "пожа́луйста",
+          "note": "пожа́луйста mất âm й."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-17.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Ско́лько раз в день на́до корми́ть ко́шку?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Phải cho mèo ăn mấy lần một ngày?",
+          "options": [
+            {
+              "text": "Hai lần",
+              "correct": true,
+              "explain": "«Два ра́за»."
+            },
+            {
+              "text": "Một lần",
+              "correct": false,
+              "explain": "Nghe lại: «два ра́за»."
+            },
+            {
+              "text": "Ba lần",
+              "correct": false,
+              "explain": "Nghe lại: «два ра́за»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-17.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что с цвета́ми?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Còn hoa thì sao?",
+          "options": [
+            {
+              "text": "Đã mang sang nhà hàng xóm",
+              "correct": true,
+              "explain": "«Я их к сосе́дке отнесла́»."
+            },
+            {
+              "text": "Phải tưới mỗi ngày",
+              "correct": false,
+              "explain": "Dasha nói «ваще́ не на́до» — không cần."
+            },
+            {
+              "text": "Dasha mang theo",
+              "correct": false,
+              "explain": "Dasha mang sang nhà hàng xóm."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Ско́ка раз в день?",
+        "answers": ["Ско́лько раз в день?"],
+        "explain": "Nghe thấy: «Ско́ка» = Ско́лько. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: nhờ và truyền lời nhờ",

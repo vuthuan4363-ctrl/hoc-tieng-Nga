@@ -7,6 +7,23 @@
 Chủ dự án yêu cầu (2026-12-27) soạn liên tục hết B1, mỗi khối một nhánh tách từ nhánh trước; gửi link compare của nhánh
 mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 71).
 
+### PR 3b-7b «B1 · Nghe tốc độ tự nhiên» (nhánh `b1-nghe-tu-nhien`, tách từ `b1-van-hoa`, đã gộp `toc-do-audio-de-bai`)
+
+- [x] Gộp nhánh `toc-do-audio-de-bai` (tốc độ audio, đề bài tiếng Nga theo cấp) vào B1: mục quyết định của nhánh đó đổi
+      số thành 76 (trùng số 73 với khối 3b-5); thêm 13 lời đề tiếng Nga cho các dạng đề mới của B1-18…B1-30.
+- [x] Dạng bài «Nghe tốc độ tự nhiên» (DECISIONS mục 77): schema `listening.natural`, dựng câu chép chính tả thành bài
+      tập thường, giọng nữ đọc nhanh ×1.2 (ffmpeg `atempo`, giữ cao độ), khoá đến khi học xong từ và ôn hết thẻ từ mới
+      của Unit, bảng «Nghe thấy — viết chuẩn», danh sách dạng nói tắt `content/verify/spoken-forms.json` dùng chung cho
+      validate và Whisper.
+- [x] 30 bài cho B1-01…B1-30: 5–6 lượt mỗi bài, 27 dạng nói tắt, 2 câu hỏi hiểu và 1 câu chép chính tả mỗi bài; 210
+      file audio mới; 11 mục từ B1 mới.
+- [x] `promptRu` cho 90 câu hỏi nghe hiểu B1 và 60 câu hỏi của bài nghe nhanh; 6 mẫu câu hỏi lặp lại dịch bằng code.
+      Câu hỏi trắc nghiệm hỏi nghĩa tiếng Việt giữ tiếng Việt (QUESTIONS mục 21).
+- [x] Kiểm thử: unit test khoá và bài chép chính tả, e2e `natural.spec.ts` (khoá / mở, 375 và 1280).
+- [x] Soát: Whisper 199/199 file bài nghe nhanh đạt (so với bản «nói», coi dạng chuẩn và dạng nói tắt là một); kiểm chéo
+      0 cảnh báo chưa xử lý (24 câu dịch ngược và 1 cảnh báo dấu phẩy của LanguageTool đã đọc, ghi lý do); `verify:stress` 0
+      chờ sửa; ảnh `docs/screenshots/b1-nghe-tu-nhien/`.
+
 ### PR 3b-7 «B1 · Văn hoá và ôn tập» (nhánh `b1-van-hoa`, tách từ `b1-truyen-thong`)
 
 - [x] 5 Unit B1 đủ 11 phần (DECISIONS mục 75): B1-26 «Теа́тр и кино́» (khen, chê, khuyên; ли gián tiếp; ИК-5), B1-27

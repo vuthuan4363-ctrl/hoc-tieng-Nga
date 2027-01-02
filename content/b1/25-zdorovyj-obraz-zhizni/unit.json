@@ -1447,6 +1447,7 @@
           "voice": "xenia"
         },
         "prompt": "Lời khuyên đầu tiên là gì?",
+        "promptRu": "Како́й пе́рвый сове́т?",
         "options": [
           {
             "text": "Ngủ đủ giấc",
@@ -1478,6 +1479,7 @@
           "voice": "xenia"
         },
         "prompt": "Theo bác sĩ, ngủ nhiều giúp gì?",
+        "promptRu": "Чем, по мне́нию врача́, помога́ет хоро́ший сон?",
         "options": [
           {
             "text": "Trí nhớ tốt hơn",
@@ -1509,6 +1511,7 @@
           "voice": "xenia"
         },
         "prompt": "Bác sĩ cho rằng vấn đề quan trọng nhất của giới trẻ là gì?",
+        "promptRu": "Что врач счита́ет гла́вной пробле́мой молодёжи?",
         "options": [
           {
             "text": "Ngồi máy tính quá lâu",
@@ -1545,7 +1548,144 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Ngủ không đủ",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "masha",
+          "name": "Ма́ша",
+          "role": "bạn cùng phòng",
+          "voice": "baya"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "masha",
+          "ru": "Лан, ты что, опя́ть без за́втрака?",
+          "say": "Лан, ты чё, опя́ть без за́втрака?",
+          "vi": "Lan, sao thế, lại nhịn ăn sáng à?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Да, не успе́ла. Я вообще́ не высыпа́юсь.",
+          "say": "Да, не успе́ла. Я ваще́ не высыпа́юсь.",
+          "vi": "Ừ, không kịp. Mình chẳng bao giờ ngủ đủ."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Ско́лько ты спишь?",
+          "say": "Ско́ка ты спишь?",
+          "vi": "Cậu ngủ bao nhiêu tiếng?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Часо́в пять, не бо́льше.",
+          "vi": "Chừng năm tiếng, không hơn."
+        },
+        {
+          "speaker": "masha",
+          "ru": "Так нельзя́! На́до спать хотя́ бы семь часо́в, тогда́ бу́дешь бо́драя.",
+          "vi": "Không được đâu! Phải ngủ ít nhất bảy tiếng, lúc đó mới tỉnh táo."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Зна́ю, зна́ю. С понеде́льника начну́.",
+          "vi": "Biết rồi, biết rồi. Từ thứ hai mình sẽ bắt đầu."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        },
+        {
+          "spoken": "ско́ка",
+          "standard": "ско́лько",
+          "note": "ско́лько mất âm л."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-25.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Ско́лько спит Лан?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Lan ngủ bao nhiêu tiếng?",
+          "options": [
+            {
+              "text": "Khoảng năm tiếng",
+              "correct": true,
+              "explain": "«Часо́в пять»."
+            },
+            {
+              "text": "Bảy tiếng",
+              "correct": false,
+              "explain": "Bảy tiếng là Masha khuyên."
+            },
+            {
+              "text": "Tám tiếng",
+              "correct": false,
+              "explain": "Nghe lại: «часо́в пять»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-25.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что случи́лось у Лан у́тром?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Sáng nay Lan có chuyện gì?",
+          "options": [
+            {
+              "text": "Không kịp ăn sáng",
+              "correct": true,
+              "explain": "«Опя́ть без за́втрака? — Да, не успе́ла»."
+            },
+            {
+              "text": "Đến lớp muộn",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            },
+            {
+              "text": "Bị ốm",
+              "correct": false,
+              "explain": "Bài không nói vậy."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Ско́ка ты спишь?",
+        "answers": ["Ско́лько ты спишь?"],
+        "explain": "Nghe thấy: «Ско́ка» = Ско́лько. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: lối sống của bạn",

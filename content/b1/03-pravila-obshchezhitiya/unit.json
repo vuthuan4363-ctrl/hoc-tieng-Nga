@@ -1544,6 +1544,7 @@
           "voice": "xenia"
         },
         "prompt": "Thứ tư có chuyện gì?",
+        "promptRu": "Что бу́дет в сре́ду?",
         "options": [
           {
             "text": "Không có nước nóng từ mười đến bốn giờ",
@@ -1575,6 +1576,7 @@
           "voice": "xenia"
         },
         "prompt": "Sinh viên phải làm gì vào thứ sáu?",
+        "promptRu": "Что студе́нты должны́ сде́лать в пя́тницу?",
         "options": [
           {
             "text": "Dọn phòng của mình",
@@ -1606,6 +1608,7 @@
           "voice": "xenia"
         },
         "prompt": "Khi ra khỏi phòng phải làm gì?",
+        "promptRu": "Что на́до сде́лать, когда́ вы ухо́дите из ко́мнаты?",
         "options": [
           {
             "text": "Tắt đèn và ấm điện",
@@ -1642,7 +1645,150 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Gặp quản lý ký túc xá ở hành lang",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        },
+        {
+          "id": "vera",
+          "name": "Ве́ра Ива́новна",
+          "role": "quản lý ký túc xá",
+          "voice": "xenia"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "lan",
+          "ru": "Здра́вствуйте, Ве́ра Ива́новна!",
+          "say": "Здра́сте, Ве́ра Ива́нна!",
+          "vi": "Cháu chào cô Vera Ivanovna!"
+        },
+        {
+          "speaker": "vera",
+          "ru": "Здра́вствуйте. Лан, что у вас вчера́ бы́ло? Так шу́мно!",
+          "say": "Здра́сте. Лан, чё у вас вчера́ бы́ло? Так шу́мно!",
+          "vi": "Chào cháu. Lan, tối qua phòng cháu có chuyện gì thế? Ồn quá!"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Извини́те, у подру́ги был день рожде́ния. Мы не зна́ли, что по́сле оди́ннадцати нельзя́ шуме́ть.",
+          "vi": "Cháu xin lỗi, hôm qua sinh nhật bạn cháu. Bọn cháu không biết sau mười một giờ không được làm ồn."
+        },
+        {
+          "speaker": "vera",
+          "ru": "Пра́вила для всех. То́лько в э́тот раз я никому́ не скажу́.",
+          "say": "Пра́вила для всех. То́ка в э́тот раз я никому́ не скажу́.",
+          "vi": "Nội quy là cho tất cả mọi người. Có điều lần này cô không nói với ai đâu."
+        },
+        {
+          "speaker": "lan",
+          "ru": "Спаси́бо! Бо́льше не бу́дем, обеща́ю.",
+          "say": "Спаси́б! Бо́льше не бу́дем, обеща́ю.",
+          "vi": "Cháu cảm ơn cô! Bọn cháu sẽ không thế nữa, cháu hứa."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "здра́сте",
+          "standard": "здра́вствуйте",
+          "note": "здра́вствуйте nói nhanh mất cụm -вст-: cách chào bình thường, không thất lễ."
+        },
+        {
+          "spoken": "Ве́ра Ива́нна",
+          "standard": "Ве́ра Ива́новна",
+          "note": "phụ danh Ива́новна nói nhanh thành Ива́нна — bình thường, lịch sự."
+        },
+        {
+          "spoken": "чё",
+          "standard": "что",
+          "note": "что nói suồng sã giữa bạn bè; với người lạ, thầy cô không nói vậy."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        },
+        {
+          "spoken": "спаси́б",
+          "standard": "спаси́бо",
+          "note": "спаси́бо mất nguyên âm cuối."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-03.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Почему́ вчера́ бы́ло шу́мно?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Vì sao tối qua phòng Lan ồn?",
+          "options": [
+            {
+              "text": "Có sinh nhật bạn",
+              "correct": true,
+              "explain": "«У подру́ги был день рожде́ния»."
+            },
+            {
+              "text": "Đang sửa phòng",
+              "correct": false,
+              "explain": "Bài không nói đến sửa phòng."
+            },
+            {
+              "text": "Xem bóng đá",
+              "correct": false,
+              "explain": "Bài không nói đến bóng đá."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-03.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Что реши́ла Ве́ра Ива́новна?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Cô quản lý quyết định thế nào?",
+          "options": [
+            {
+              "text": "Lần này không báo với ai",
+              "correct": true,
+              "explain": "«В э́тот раз я никому́ не скажу́»."
+            },
+            {
+              "text": "Phạt tiền cả phòng",
+              "correct": false,
+              "explain": "Cô không nói đến phạt."
+            },
+            {
+              "text": "Báo lên trường",
+              "correct": false,
+              "explain": "Ngược lại: «никому́ не скажу́»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Здра́сте, Ве́ра Ива́нна!",
+        "answers": ["Здра́вствуйте, Ве́ра Ива́новна!"],
+        "explain": "Nghe thấy: «Здра́сте» = Здра́вствуйте, «Ве́ра Ива́нна» = Ве́ра Ива́новна. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: hỏi về nội quy",

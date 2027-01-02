@@ -1466,6 +1466,7 @@
           "voice": "xenia"
         },
         "prompt": "Phim mới thuộc thể loại nào?",
+        "promptRu": "Како́го жа́нра но́вый фильм?",
         "options": [
           {
             "text": "Phim tâm lý",
@@ -1497,6 +1498,7 @@
           "voice": "xenia"
         },
         "prompt": "Phim kể về điều gì?",
+        "promptRu": "О чём фильм?",
         "options": [
           {
             "text": "Một gia đình chuyển từ làng lên thành phố",
@@ -1528,6 +1530,7 @@
           "voice": "xenia"
         },
         "prompt": "Khán giả ở liên hoan phim phản ứng thế nào?",
+        "promptRu": "Как зри́тели на фестива́ле встре́тили фильм?",
         "options": [
           {
             "text": "Vỗ tay mười phút",
@@ -1564,7 +1567,144 @@
       }
     ],
     "reviewed": false,
-    "reviewer": null
+    "reviewer": null,
+    "natural": {
+      "title": "Nghe tốc độ tự nhiên: Sau buổi xem kịch",
+      "intro": "Hội thoại ngắn dùng lại từ của bài, đọc nhanh như người Nga nói ngoài đời, có vài chỗ nuốt âm. Nghe hai, ba lần trước khi xem lời. Chữ trên màn hình viết theo chuẩn; bảng «Nghe thấy — viết chuẩn» chỉ ra các chỗ nói tắt.",
+      "speakers": [
+        {
+          "id": "olya",
+          "name": "О́ля",
+          "role": "bạn",
+          "voice": "xenia"
+        },
+        {
+          "id": "lan",
+          "name": "Лан",
+          "role": "sinh viên",
+          "voice": "kseniya"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "olya",
+          "ru": "Лан, ну как спекта́кль?",
+          "vi": "Lan, vở kịch thế nào?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Вообще́ потряса́ющий! Актри́са в гла́вной ро́ли так сыгра́ла!",
+          "say": "Ваще́ потряса́ющий! Актри́са в гла́вной ро́ли так сыгра́ла!",
+          "vi": "Tuyệt vời luôn! Nữ diễn viên chính diễn hay lắm!"
+        },
+        {
+          "speaker": "olya",
+          "ru": "А сюже́т не сли́шком сло́жный?",
+          "vi": "Thế cốt truyện có phức tạp quá không?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "Нет. То́лько пе́рвый акт немно́го дли́нный, в антра́кте я чуть не ушла́.",
+          "say": "Нет. То́ка пе́рвый акт немно́го дли́нный, в антра́кте я чуть не ушла́.",
+          "vi": "Không. Chỉ có màn một hơi dài, lúc nghỉ giữa giờ mình suýt bỏ về."
+        },
+        {
+          "speaker": "olya",
+          "ru": "Ничего́ себе́! А пото́м?",
+          "say": "Ничё себе́! А пото́м?",
+          "vi": "Chà! Thế rồi sao?"
+        },
+        {
+          "speaker": "lan",
+          "ru": "А по́сле антра́кта — шеде́вр. Я пла́кала.",
+          "vi": "Sau giờ nghỉ thì là kiệt tác. Mình đã khóc."
+        }
+      ],
+      "reductions": [
+        {
+          "spoken": "ваще́",
+          "standard": "вообще́",
+          "note": "вообще́ rút gọn, nghĩa «hoàn toàn», «nói chung»."
+        },
+        {
+          "spoken": "то́ка",
+          "standard": "то́лько",
+          "note": "то́лько mất âm л."
+        },
+        {
+          "spoken": "ничё",
+          "standard": "ничего́",
+          "note": "ничего́ rút gọn, nghĩa «không sao», «được đấy»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-26.n01",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Как Лан оце́нивает спекта́кль?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Lan đánh giá vở kịch thế nào?",
+          "options": [
+            {
+              "text": "Tuyệt vời",
+              "correct": true,
+              "explain": "«Ваще́ потряса́ющий!»"
+            },
+            {
+              "text": "Nhàm chán",
+              "correct": false,
+              "explain": "Chỉ màn một hơi dài; Lan gọi cả vở là tuyệt vời."
+            },
+            {
+              "text": "Khó hiểu",
+              "correct": false,
+              "explain": "Lan nói cốt truyện không phức tạp."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        },
+        {
+          "id": "b1-26.n02",
+          "type": "mcq",
+          "instruction": "Chọn đáp án đúng theo bài nghe tốc độ tự nhiên.",
+          "instructionRu": "Вы́берите пра́вильный отве́т по диало́гу.",
+          "promptRu": "Кака́я часть немно́го дли́нная?",
+          "skill": "listening",
+          "difficulty": 2,
+          "prompt": "Phần nào hơi dài?",
+          "options": [
+            {
+              "text": "Màn một",
+              "correct": true,
+              "explain": "«Пе́рвый акт немно́го дли́нный»."
+            },
+            {
+              "text": "Màn cuối",
+              "correct": false,
+              "explain": "Sau giờ nghỉ là «шеде́вр»."
+            },
+            {
+              "text": "Giờ nghỉ",
+              "correct": false,
+              "explain": "Nghe lại: «пе́рвый акт»."
+            }
+          ],
+          "reviewed": false,
+          "reviewer": null
+        }
+      ],
+      "dictation": {
+        "say": "Ваще́ потряса́ющий!",
+        "answers": ["Вообще́ потряса́ющий!"],
+        "explain": "Nghe thấy: «Ваще́» = Вообще́. Khi viết, luôn dùng dạng chuẩn."
+      },
+      "reviewed": false,
+      "reviewer": null
+    }
   },
   "speaking": {
     "title": "Nói: kể về một bộ phim",

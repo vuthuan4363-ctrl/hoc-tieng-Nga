@@ -2,6 +2,7 @@
  * Tải dữ liệu nội dung đã biên dịch (public/data) — cùng origin, cache trong bộ nhớ.
  * Service worker cache các file này theo từng cấp để học offline.
  */
+import { naturalExercises } from './natural';
 import type {
   AudioCredit,
   AudioIndexGroup,
@@ -308,6 +309,7 @@ export async function findExercise(id: string, unitId: string | null): Promise<E
     const all = [
       ...u.practice,
       ...u.listening.exercises,
+      ...naturalExercises(u),
       ...u.writing.exercises,
       ...u.summary.test,
     ];

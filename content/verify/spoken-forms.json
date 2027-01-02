@@ -1,0 +1,113 @@
+{
+  "$comment": "Dạng nói tắt được phép trong «Nghe tốc độ tự nhiên» (DECISIONS mục 77). validate-content yêu cầu mọi reductions[].spoken có ở đây; verify:asr coi Whisper nghe ra dạng chuẩn hay dạng nói tắt đều đúng.",
+  "forms": [
+    {
+      "spoken": "ваще",
+      "standard": "вообще"
+    },
+    {
+      "spoken": "вера иванна",
+      "standard": "вера ивановна"
+    },
+    {
+      "spoken": "грит",
+      "standard": "говорит"
+    },
+    {
+      "spoken": "грят",
+      "standard": "говорят"
+    },
+    {
+      "spoken": "даш",
+      "standard": "даша"
+    },
+    {
+      "spoken": "елена николавна",
+      "standard": "елена николаевна"
+    },
+    {
+      "spoken": "здрасте",
+      "standard": "здравствуйте"
+    },
+    {
+      "spoken": "знаш",
+      "standard": "знаешь"
+    },
+    {
+      "spoken": "када",
+      "standard": "когда"
+    },
+    {
+      "spoken": "марин",
+      "standard": "марина"
+    },
+    {
+      "spoken": "маш",
+      "standard": "маша"
+    },
+    {
+      "spoken": "мож",
+      "standard": "может"
+    },
+    {
+      "spoken": "ничё",
+      "standard": "ничего"
+    },
+    {
+      "spoken": "ну и чё",
+      "standard": "ну и что"
+    },
+    {
+      "spoken": "оль",
+      "standard": "оля"
+    },
+    {
+      "spoken": "пожалуста",
+      "standard": "пожалуйста"
+    },
+    {
+      "spoken": "скока",
+      "standard": "сколько"
+    },
+    {
+      "spoken": "спасиб",
+      "standard": "спасибо"
+    },
+    {
+      "spoken": "сёдня",
+      "standard": "сегодня"
+    },
+    {
+      "spoken": "тож",
+      "standard": "тоже"
+    },
+    {
+      "spoken": "тока",
+      "standard": "только"
+    },
+    {
+      "spoken": "тыщ",
+      "standard": "тысяч"
+    },
+    {
+      "spoken": "чек",
+      "standard": "человек"
+    },
+    {
+      "spoken": "чтоб",
+      "standard": "чтобы"
+    },
+    {
+      "spoken": "чё",
+      "standard": "что"
+    },
+    {
+      "spoken": "чё-то",
+      "standard": "что-то"
+    },
+    {
+      "spoken": "щас",
+      "standard": "сейчас"
+    }
+  ]
+}

@@ -135,3 +135,15 @@ Những điểm chưa rõ. Trong lúc chờ, agent đã chọn phương án an t
     hằng ngày, nên cụm khẩu ngữ hay bị báo «không gặp»; mỗi cảnh báo vẫn được đọc và ghi lý do. **Câu hỏi:** anh có muốn
     mở host `downloads.tatoeba.org` (bản xuất chính thức của Tatoeba, CC BY 2.0 FR) để thêm câu khẩu ngữ không? Nếu
     có, bước 7 sẽ đếm thêm trên kho đó; không cần đổi gì khác.
+21. **Câu hỏi trắc nghiệm B1 còn bằng tiếng Việt** (3b-7b, 2027-01-02). B1 hiện đề bằng tiếng Nga (DECISIONS mục 76).
+    Đã có `promptRu` cho 90 câu hỏi nghe hiểu và câu hỏi «Nghe tốc độ tự nhiên», cùng 6 mẫu câu hỏi lặp lại. Còn 201
+    câu hỏi trắc nghiệm trong phần Luyện tập và Kiểm tra cuối Unit không có bản tiếng Nga. Phần lớn hỏi nghĩa tiếng
+    Việt («„Недоразуме́ние" là:») hoặc trích câu tiếng Việt cần dịch («Câu nào nghĩa là „Taxi đi vòng…"?»); nếu
+    chuyển sang tiếng Nga thì mất mục đích của câu. **Đã làm theo phương án đề xuất:** giữ tiếng Việt cho các câu này;
+    câu nào hỏi về tiếng Nga (ngữ điệu, trọng âm, cách) sẽ thêm `promptRu` khi duyệt từng khối B1. **Câu hỏi:** anh có
+    muốn dịch hết sang tiếng Nga (kể cả câu hỏi nghĩa, khi đó đáp án cũng phải chuyển sang tiếng Nga) không?
+22. **Giọng máy đọc dạng nuốt âm** (3b-7b, 2027-01-02). «Nghe tốc độ tự nhiên» dùng giọng Silero đọc bản «nói»
+    (щас, чё, здра́сте…) ở tốc độ ×1.2. Whisper nghe lại được (xem VERIFY-REPORT), nhưng giọng máy nói nhanh vẫn rõ
+    hơn người thật. **Đề xuất:** người duyệt bản ngữ nghe 30 bài (mỗi bài khoảng 20 giây) và ghi chỗ nào không giống
+    cách nói thật; nếu có bản thu người thật (`public/audio/human/`), bài này nên được ưu tiên thu trước. Trong lúc chờ, nội
+    dung ở trạng thái `reviewed: false` như mọi nội dung khác.
