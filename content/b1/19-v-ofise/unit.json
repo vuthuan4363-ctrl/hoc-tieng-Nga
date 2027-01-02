@@ -1,0 +1,1881 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-19",
+  "level": "b1",
+  "order": 19,
+  "titleRu": "В о́фисе",
+  "titleVi": "Ở văn phòng · đặt, để, treo; dạng ngắn",
+  "minutes": 60,
+  "art": "desk",
+  "topics": ["văn phòng", "đồ dùng", "sắp xếp"],
+  "goals": [
+    "Nói đồ vật đứng, nằm, treo ở đâu và đặt chúng vào đâu.",
+    "Phân biệt trạng thái (где? cách 6) và hành động (куда́? cách 4).",
+    "Dùng dạng ngắn откры́т, закры́т, гото́в, свобо́ден, за́нят.",
+    "Đọc phụ âm đôi và [ʂː] ở chỗ nối từ."
+  ],
+  "vocab": [
+    {
+      "id": "veshat",
+      "ru": "ве́шать",
+      "ipa": "ˈvʲeʂətʲ",
+      "vi": ["treo (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "povesit",
+      "forms": {
+        "pres1sg": "ве́шаю",
+        "pres2sg": "ве́шаешь",
+        "pres3pl": "ве́шают",
+        "pastM": "ве́шал",
+        "pastF": "ве́шала",
+        "pastPl": "ве́шали"
+      },
+      "note": "ве́шаю, ве́шаешь. Kết quả: висе́ть.",
+      "examples": [
+        {
+          "ru": "Мы ве́шаем ку́ртки на ве́шалку.",
+          "vi": "Chúng mình treo áo khoác lên mắc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povesit",
+      "ru": "пове́сить",
+      "ipa": "pɐˈvʲesʲɪtʲ",
+      "vi": ["treo (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "veshat",
+      "forms": {
+        "pres1sg": "пове́шу",
+        "pres2sg": "пове́сишь",
+        "pres3pl": "пове́сят",
+        "pastM": "пове́сил",
+        "pastF": "пове́сила",
+        "pastPl": "пове́сили"
+      },
+      "note": "пове́шу, пове́сишь. Chú ý с → ш ở ngôi 1.",
+      "examples": [
+        {
+          "ru": "Пове́сь ку́ртку на ве́шалку.",
+          "vi": "Treo áo khoác lên mắc đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sazhat",
+      "ru": "сажа́ть",
+      "ipa": "sɐˈʐatʲ",
+      "vi": ["trồng (cây); cho ngồi (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "posadit",
+      "forms": {
+        "pres1sg": "сажа́ю",
+        "pres2sg": "сажа́ешь",
+        "pres3pl": "сажа́ют",
+        "pastM": "сажа́л",
+        "pastF": "сажа́ла",
+        "pastPl": "сажа́ли"
+      },
+      "note": "сажа́ю, сажа́ешь. Kết quả: сиде́ть (người), расти́ (cây).",
+      "examples": [
+        {
+          "ru": "Весно́й ба́бушка сажа́ет цветы́.",
+          "vi": "Mùa xuân bà trồng hoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "posadit",
+      "ru": "посади́ть",
+      "ipa": "pəsɐˈdʲitʲ",
+      "vi": ["trồng; xếp cho ngồi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "sazhat",
+      "forms": {
+        "pres1sg": "посажу́",
+        "pres2sg": "поса́дишь",
+        "pres3pl": "поса́дят",
+        "pastM": "посади́л",
+        "pastF": "посади́ла",
+        "pastPl": "посади́ли"
+      },
+      "note": "посажу́, поса́дишь. Chú ý д → ж.",
+      "examples": [
+        {
+          "ru": "Нас посади́ли за оди́н стол.",
+          "vi": "Người ta xếp chúng mình ngồi cùng một bàn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otkryt-short",
+      "ru": "откры́т",
+      "ipa": "ɐtˈkrɨt",
+      "vi": ["mở, đang mở (dạng ngắn)"],
+      "pos": "adj",
+      "note": "откры́т, откры́та, откры́то, откры́ты. Dạng ngắn của откры́тый, chỉ trạng thái.",
+      "examples": [
+        {
+          "ru": "Ку́хня откры́та с восьми́ до восьми́.",
+          "vi": "Bếp mở từ tám giờ sáng đến tám giờ tối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zakryt-short",
+      "ru": "закры́т",
+      "ipa": "zɐˈkrɨt",
+      "vi": ["đóng, đang đóng (dạng ngắn)"],
+      "pos": "adj",
+      "note": "закры́т, закры́та, закры́то, закры́ты.",
+      "examples": [
+        {
+          "ru": "Магази́н закры́т на ремо́нт.",
+          "vi": "Cửa hàng đóng cửa để sửa chữa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gotov",
+      "ru": "гото́в",
+      "ipa": "ɡɐˈtof",
+      "vi": ["sẵn sàng, xong (dạng ngắn)"],
+      "pos": "adj",
+      "note": "гото́в, гото́ва, гото́во, гото́вы. Обе́д гото́в: cơm xong rồi.",
+      "examples": [
+        {
+          "ru": "Ты гото́ва? — Гото́ва!",
+          "vi": "Cậu sẵn sàng chưa? — Rồi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svoboden",
+      "ru": "свобо́ден",
+      "ipa": "svɐˈbodʲɪn",
+      "vi": ["rảnh, trống (dạng ngắn)"],
+      "pos": "adj",
+      "note": "свобо́ден, свобо́дна, свобо́дно, свобо́дны. Dạng ngắn của свобо́дный.",
+      "examples": [
+        {
+          "ru": "Э́тот стул свобо́ден?",
+          "vi": "Ghế này còn trống không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "printer",
+      "ru": "при́нтер",
+      "ipa": "ˈprʲintɛr",
+      "vi": ["máy in"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "при́нтера",
+        "nomPl": "при́нтеры"
+      },
+      "note": "е đọc gần [ɛ], т không mềm.",
+      "examples": [
+        {
+          "ru": "При́нтер стои́т в коридо́ре.",
+          "vi": "Máy in đặt ở hành lang."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "papka",
+      "ru": "па́пка",
+      "ipa": "ˈpapkə",
+      "vi": ["cặp đựng giấy tờ, thư mục"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "па́пки",
+        "nomPl": "па́пки"
+      },
+      "examples": [
+        {
+          "ru": "Па́пки лежа́т на по́лке.",
+          "vi": "Các cặp hồ sơ nằm trên giá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "monitor",
+      "ru": "монито́р",
+      "ipa": "mənʲɪˈtor",
+      "vi": ["màn hình"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "монито́ра",
+        "nomPl": "монито́ры"
+      },
+      "examples": [
+        {
+          "ru": "Монито́р стои́т на столе́.",
+          "vi": "Màn hình đặt trên bàn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "klaviatura",
+      "ru": "клавиату́ра",
+      "ipa": "kɫəvʲɪɐˈturə",
+      "vi": ["bàn phím"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "клавиату́ры",
+        "nomPl": "клавиату́ры"
+      },
+      "examples": [
+        {
+          "ru": "Клавиату́ра лежи́т пе́ред монито́ром.",
+          "vi": "Bàn phím nằm trước màn hình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "veshalka",
+      "ru": "ве́шалка",
+      "ipa": "ˈvʲeʂəɫkə",
+      "vi": ["cây mắc áo, móc treo"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ве́шалки",
+        "nomPl": "ве́шалки"
+      },
+      "examples": [
+        {
+          "ru": "Ве́шалка стои́т в углу́.",
+          "vi": "Cây mắc áo đặt ở góc phòng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podokonnik",
+      "ru": "подоко́нник",
+      "ipa": "pədɐˈkonʲːɪk",
+      "vi": ["bậu cửa sổ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "подоко́нника",
+        "nomPl": "подоко́нники"
+      },
+      "note": "под + окно́: phần dưới cửa sổ.",
+      "examples": [
+        {
+          "ru": "Цветы́ стоя́т на подоко́ннике.",
+          "vi": "Hoa đặt trên bậu cửa sổ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gorshok",
+      "ru": "горшо́к",
+      "ipa": "ɡɐrˈʂok",
+      "vi": ["chậu (hoa)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "горшка́",
+        "nomPl": "горшки́"
+      },
+      "note": "о rơi khi biến cách: горшо́к → горшка́.",
+      "examples": [
+        {
+          "ru": "Я принесла́ цвето́к в горшке́.",
+          "vi": "Mình mang một chậu hoa đến."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ramka",
+      "ru": "ра́мка",
+      "ipa": "ˈramkə",
+      "vi": ["khung (ảnh)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ра́мки",
+        "nomPl": "ра́мки"
+      },
+      "examples": [
+        {
+          "ru": "Ра́мка с фо́то стои́т на столе́.",
+          "vi": "Khung ảnh đặt trên bàn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "besporyadok",
+      "ru": "беспоря́док",
+      "ipa": "bʲɪspɐˈrʲadək",
+      "vi": ["sự bừa bộn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "беспоря́дка"
+      },
+      "note": "без + поря́док. о rơi: беспоря́дка.",
+      "examples": [
+        {
+          "ru": "У тебя́ на столе́ беспоря́док.",
+          "vi": "Bàn cậu bừa bộn quá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kofevarka",
+      "ru": "кофева́рка",
+      "ipa": "kəfʲɪˈvarkə",
+      "vi": ["máy pha cà phê"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "кофева́рки",
+        "nomPl": "кофева́рки"
+      },
+      "note": "ко́фе + вари́ть.",
+      "examples": [
+        {
+          "ru": "На ку́хне есть кофева́рка.",
+          "vi": "Trong bếp có máy pha cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kuler",
+      "ru": "ку́лер",
+      "ipa": "ˈkulʲɪr",
+      "vi": ["cây nước nóng lạnh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ку́лера",
+        "nomPl": "ку́леры"
+      },
+      "examples": [
+        {
+          "ru": "Ку́лер с водо́й стои́т у окна́.",
+          "vi": "Cây nước đặt cạnh cửa sổ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "navesti-poryadok",
+      "ru": "навести́ поря́док",
+      "ipa": "nɐˈvʲesʲtʲɪ pɐˈrʲadək",
+      "vi": ["dọn dẹp cho gọn"],
+      "pos": "phrase",
+      "note": "наведу́, наведёшь поря́док.",
+      "examples": [
+        {
+          "ru": "Пора́ навести́ поря́док на столе́.",
+          "vi": "Đến lúc dọn bàn cho gọn rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skrepka",
+      "ru": "скре́пка",
+      "ipa": "ˈskrʲepkə",
+      "vi": ["cái kẹp giấy"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "скре́пки",
+        "nomPl": "скре́пки"
+      },
+      "examples": [
+        {
+          "ru": "Скре́пки лежа́т в я́щике.",
+          "vi": "Kẹp giấy để trong ngăn kéo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nizhnij",
+      "ru": "ни́жний",
+      "ipa": "ˈnʲiʐnʲɪj",
+      "vi": ["ở dưới, (tầng, ngăn) dưới"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ни́жняя",
+        "neut": "ни́жнее",
+        "plural": "ни́жние"
+      },
+      "note": "Tính từ mềm: ни́жняя, ни́жнее, ни́жние.",
+      "examples": [
+        {
+          "ru": "Положи́ су́мку в ни́жний я́щик.",
+          "vi": "Để túi vào ngăn kéo dưới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "verkhnij",
+      "ru": "ве́рхний",
+      "ipa": "ˈvʲerxnʲɪj",
+      "vi": ["ở trên, (tầng, ngăn) trên"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ве́рхняя",
+        "neut": "ве́рхнее",
+        "plural": "ве́рхние"
+      },
+      "note": "Tính từ mềm: ве́рхняя, ве́рхнее, ве́рхние.",
+      "examples": [
+        {
+          "ru": "Бума́га лежи́т на ве́рхней по́лке.",
+          "vi": "Giấy để trên ngăn giá trên cùng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "knopka",
+      "ru": "кно́пка",
+      "ipa": "ˈknopkə",
+      "vi": ["nút bấm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "кно́пки",
+        "nomPl": "кно́пки"
+      },
+      "examples": [
+        {
+          "ru": "Кно́пка внизу́, спра́ва.",
+          "vi": "Nút ở dưới, bên phải."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rabochee-mesto",
+      "ru": "рабо́чее ме́сто",
+      "ipa": "rɐˈbot͡ɕɪje ˈmʲestə",
+      "vi": ["chỗ làm việc"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "Вот твоё рабо́чее ме́сто.",
+          "vi": "Đây là chỗ làm việc của cậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ngày đầu ở văn phòng",
+    "situation": "Ngày đầu đi thực tập, Lan được chị Olya, đồng nghiệp ở văn phòng, chỉ chỗ làm việc và các đồ dùng.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên thực tập",
+        "voice": "kseniya"
+      },
+      {
+        "id": "olya",
+        "name": "О́ля",
+        "role": "đồng nghiệp",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "olya",
+        "ru": "Лан, приве́т! Вот твоё рабо́чее ме́сто: стол, кре́сло, компью́тер.",
+        "vi": "Lan, chào cậu! Đây là chỗ làm việc của cậu: bàn, ghế, máy tính."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! А куда́ мо́жно пове́сить ку́ртку?",
+        "vi": "Cảm ơn chị! Thế em treo áo khoác ở đâu ạ?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Ве́шалка стои́т в углу́, у две́ри. Пове́сь ку́ртку туда́.",
+        "vi": "Cây mắc áo ở góc, cạnh cửa. Cậu treo áo ở đó nhé."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А су́мку куда́ положи́ть?",
+        "vi": "Còn túi thì em để đâu ạ?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Положи́ её в ни́жний я́щик стола́. Он закрыва́ется на ключ.",
+        "vi": "Để vào ngăn kéo dưới của bàn. Ngăn đó khoá được."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́. А монито́р не рабо́тает?",
+        "vi": "Vâng. Màn hình không chạy ạ?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Рабо́тает. Кно́пка внизу́, спра́ва.",
+        "vi": "Chạy đấy. Nút ở dưới, bên phải."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ага́, вот. А где при́нтер?",
+        "vi": "À, đây rồi. Máy in ở đâu ạ?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "При́нтер стои́т в коридо́ре. Бума́га лежи́т ря́дом, на ве́рхней по́лке.",
+        "vi": "Máy in ở hành lang. Giấy để bên cạnh, trên ngăn trên cùng."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А ку́хня у вас есть?",
+        "vi": "Ở đây có bếp không ạ?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Есть. Там кофева́рка и ку́лер. Ку́хня откры́та с восьми́ до восьми́.",
+        "vi": "Có. Trong đó có máy pha cà phê và cây nước. Bếp mở từ tám giờ sáng đến tám giờ tối."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я принесла́ цвето́к в горшке́. Мо́жно поста́вить его́ на подоко́нник?",
+        "vi": "Em mang một chậu hoa. Em đặt lên bậu cửa sổ được không ạ?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Коне́чно, ставь! Там мно́го со́лнца. Ой, а на столе́ у тебя́ беспоря́док: па́пки лежа́т везде́!",
+        "vi": "Tất nhiên, cứ đặt đi! Ở đó nhiều nắng. Ôi, bàn cậu bừa quá: cặp hồ sơ để khắp nơi!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Э́то не мои́! Они́ уже́ лежа́ли тут.",
+        "vi": "Không phải của em đâu! Chúng nằm đó từ trước rồi."
+      },
+      {
+        "speaker": "olya",
+        "ru": "А, э́то па́пки Ди́мы. Сейча́с уберу́. Ну всё, ты гото́ва?",
+        "vi": "À, đó là hồ sơ của Dima. Chị dọn ngay. Xong rồi, cậu sẵn sàng chưa?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Гото́ва! С чего́ начина́ть?",
+        "vi": "Sẵn sàng ạ! Em bắt đầu từ đâu ạ?"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Đặt ở đâu / nằm ở đâu: стоя́ть – ста́вить, лежа́ть – класть, висе́ть – ве́шать",
+      "id": "b1-19.g.stoyat-stavit",
+      "summary": "Tiếng Nga có ba cặp: một động từ chỉ trạng thái (đồ vật ĐANG ở đâu, trả lời где?, + cách 6) và một động từ chỉ hành động (ai ĐẶT đồ vật vào đâu, trả lời куда́?, + cách 4). Đứng thẳng: стоя́ть – ста́вить / поста́вить. Nằm ngang: лежа́ть – класть / положи́ть. Treo: висе́ть – ве́шать / пове́сить. Cùng mẫu: сиде́ть – сажа́ть / посади́ть.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Trạng thái và hành động",
+          "head": ["Trạng thái (где? + cách 6)", "Hành động (куда́? + cách 4)"],
+          "rows": [
+            ["Ва́за стои́т на столе́.", "Я ста́влю / поста́влю ва́зу на стол."],
+            ["Кни́га лежи́т на по́лке.", "Я кладу́ / положу́ кни́гу на по́лку."],
+            ["Карти́на виси́т на стене́.", "Я ве́шаю / пове́шу карти́ну на сте́ну."],
+            ["Гость сиди́т за столо́м.", "Мы сажа́ем / поса́дим го́стя за стол."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đứng hay nằm?",
+          "text": "Tiếng Nga chọn theo tư thế đồ vật: chai, cốc, máy in, cây mắc áo, đồ có chân thì «đứng» (стоя́ть). Sách nằm ngang, giấy, điện thoại, chìa khoá thì «nằm» (лежа́ть). Sách dựng đứng trên giá thì nói стоя́т. Đồ trong túi, trong ngăn kéo thường «nằm»."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "класть không có dạng положи́ть ở НСВ",
+          "text": "Cặp thể là класть (НСВ: кладу́, кладёшь) – положи́ть (СВ: положу́, поло́жишь). Không nói «ложи́ть». Mệnh lệnh: клади́ (НСВ), положи́ (СВ)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ве́шалка стои́т в углу́. Пове́сь ку́ртку туда́.",
+              "vi": "Cây mắc áo ở góc. Treo áo khoác ở đó đi."
+            },
+            {
+              "ru": "Положи́ су́мку в ни́жний я́щик.",
+              "vi": "Để túi vào ngăn kéo dưới."
+            },
+            {
+              "ru": "Мо́жно поста́вить цвето́к на подоко́нник?",
+              "vi": "Em đặt chậu hoa lên bậu cửa sổ được không?"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng chung «để», «đặt», «có»: «Máy in để ở hành lang», «Để túi vào ngăn kéo». Tiếng Nga bắt buộc chọn theo tư thế (đứng, nằm, treo) và phân biệt trạng thái (где? cách 6) với hành động (куда́? cách 4).",
+        "Người Việt hay nói «Телефо́н стои́т на столе́» cho điện thoại nằm trên bàn. Người Nga nói лежи́т, vì điện thoại nằm ngang."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Dạng ngắn chỉ trạng thái: откры́т, закры́т, гото́в, свобо́ден, за́нят",
+      "id": "b1-19.g.short-adj",
+      "summary": "Một số tính từ có dạng ngắn, dùng làm vị ngữ để nói trạng thái lúc này: Магази́н откры́т. Обе́д гото́в. Э́тот стул свобо́ден? Dạng ngắn đổi theo giống, số: откры́т (đực), откры́та (cái), откры́то (trung), откры́ты (số nhiều). Quá khứ và tương lai thêm быть: Магази́н был закры́т. Я бу́ду свобо́дна в пять.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bốn dạng",
+          "head": ["Đực", "Cái", "Trung", "Số nhiều"],
+          "rows": [
+            ["откры́т", "откры́та", "откры́то", "откры́ты"],
+            ["закры́т", "закры́та", "закры́то", "закры́ты"],
+            ["гото́в", "гото́ва", "гото́во", "гото́вы"],
+            ["свобо́ден", "свобо́дна", "свобо́дно", "свобо́дны"],
+            ["за́нят", "занята́", "за́нято", "за́няты"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Trọng âm có thể đổi",
+          "text": "Chú ý за́нят nhưng занята́. Dạng ngắn số ít giống cái đôi khi nhấn ở đuôi."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ку́хня откры́та с восьми́ до восьми́.",
+              "vi": "Bếp mở từ tám giờ sáng đến tám giờ tối."
+            },
+            {
+              "ru": "Магази́н закры́т на ремо́нт.",
+              "vi": "Cửa hàng đóng cửa để sửa chữa."
+            },
+            {
+              "ru": "Ты гото́ва? — Гото́ва!",
+              "vi": "Cậu sẵn sàng chưa? — Rồi!"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «Cửa hàng mở», «Cơm xong rồi». Tiếng Nga dùng dạng ngắn và nó phải hợp giống với danh từ: ку́хня откры́та, магази́н откры́т, окно́ откры́то."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Phụ âm đôi và tổ hợp [ʂː]",
+    "id": "b1-19.pr.double",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Phụ âm đôi trong từ (подоко́нник, ва́нна, отве́тственный) đọc dài hơn một chút, không ngắt thành hai âm tiết: подоко́нник [pədɐˈkonʲːɪk]."
+      },
+      {
+        "kind": "p",
+        "text": "Khi giới từ с hoặc из đứng trước từ bắt đầu bằng [ʂ], hai phụ âm nhập thành một [ʂː] dài: с ша́пкой [ʂːapkəj], из шка́фа [ɪʂːkafə]."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt không có phụ âm đôi. Đừng tách подоко́нник thành hai âm «н» rời nhau; chỉ cần giữ âm «н» lâu hơn một chút."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Цветы́ стоя́т на подоко́ннике.",
+        "vi": "Hoa đặt trên bậu cửa sổ."
+      },
+      {
+        "ru": "Возьми́ па́пку из шка́фа.",
+        "vi": "Lấy cặp hồ sơ trong tủ ra."
+      },
+      {
+        "ru": "Он пришёл с ша́пкой в рука́х.",
+        "vi": "Anh ấy đến, tay cầm mũ."
+      },
+      {
+        "ru": "Нам нужны́ отве́тственные сотру́дники.",
+        "vi": "Chúng tôi cần nhân viên có trách nhiệm."
+      }
+    ],
+    "exercises": ["b1-19.p17", "b1-19.p18", "b1-19.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-19.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "при́нтер",
+          "right": "máy in"
+        },
+        {
+          "left": "па́пка",
+          "right": "cặp hồ sơ"
+        },
+        {
+          "left": "ве́шалка",
+          "right": "cây mắc áo"
+        },
+        {
+          "left": "подоко́нник",
+          "right": "bậu cửa sổ"
+        },
+        {
+          "left": "горшо́к",
+          "right": "chậu hoa"
+        },
+        {
+          "left": "скре́пка",
+          "right": "kẹp giấy"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "беспоря́док",
+          "right": "sự bừa bộn"
+        },
+        {
+          "left": "кно́пка",
+          "right": "nút bấm"
+        },
+        {
+          "left": "клавиату́ра",
+          "right": "bàn phím"
+        },
+        {
+          "left": "кофева́рка",
+          "right": "máy pha cà phê"
+        },
+        {
+          "left": "ра́мка",
+          "right": "khung ảnh"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 1,
+      "text": "Кни́га [[0]] на столе́.",
+      "translation": "Quyển sách nằm trên bàn.",
+      "gaps": [
+        {
+          "answers": ["лежи́т"],
+          "options": ["лежи́т", "кладёт", "стои́т"],
+          "traps": [
+            {
+              "answer": "кладёт",
+              "explain": "Trạng thái (где?) → лежи́т; кладёт là hành động."
+            },
+            {
+              "answer": "стои́т",
+              "explain": "Sách nằm ngang trên bàn → лежи́т."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 1,
+      "text": "[[0]] ку́ртку на ве́шалку.",
+      "translation": "Treo áo khoác lên mắc đi.",
+      "gaps": [
+        {
+          "answers": ["Пове́сь"],
+          "options": ["Пове́сь", "Виси́", "Положи́"],
+          "traps": [
+            {
+              "answer": "Виси́",
+              "explain": "Hành động (куда́?) → пове́сь."
+            },
+            {
+              "answer": "Положи́",
+              "explain": "Áo khoác treo lên mắc → пове́сь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "text": "При́нтер [[0]] в коридо́ре.",
+      "translation": "Máy in đặt ở hành lang.",
+      "gaps": [
+        {
+          "answers": ["стои́т"],
+          "options": ["стои́т", "лежи́т", "ста́вит"],
+          "traps": [
+            {
+              "answer": "лежи́т",
+              "explain": "Máy in đứng trên chân → стои́т."
+            },
+            {
+              "answer": "ста́вит",
+              "explain": "Trạng thái → стои́т."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "text": "Положи́ су́мку в ни́жний [[0]].",
+      "translation": "Để túi vào ngăn kéo dưới.",
+      "gaps": [
+        {
+          "answers": ["я́щик"],
+          "options": ["я́щик", "я́щике", "я́щика"],
+          "traps": [
+            {
+              "answer": "я́щике",
+              "explain": "Hành động (куда́?) → cách 4: в я́щик."
+            },
+            {
+              "answer": "я́щика",
+              "explain": "Hành động (куда́?) → cách 4: в я́щик."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "text": "Карти́на виси́т на [[0]].",
+      "translation": "Bức tranh treo trên tường.",
+      "gaps": [
+        {
+          "answers": ["стене́"],
+          "options": ["стене́", "сте́ну"],
+          "traps": [
+            {
+              "answer": "сте́ну",
+              "explain": "Trạng thái (где?) → cách 6: на стене́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.short-adj",
+      "difficulty": 2,
+      "text": "Ку́хня [[0]] с восьми́ до восьми́.",
+      "translation": "Bếp mở từ tám giờ sáng đến tám giờ tối.",
+      "gaps": [
+        {
+          "answers": ["откры́та"],
+          "options": ["откры́та", "откры́т", "откры́то"],
+          "traps": [
+            {
+              "answer": "откры́т",
+              "explain": "ку́хня giống cái → откры́та."
+            },
+            {
+              "answer": "откры́то",
+              "explain": "ку́хня giống cái → откры́та."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.short-adj",
+      "difficulty": 2,
+      "text": "Магази́н [[0]] на ремо́нт.",
+      "translation": "Cửa hàng đóng cửa để sửa chữa.",
+      "gaps": [
+        {
+          "answers": ["закры́т"],
+          "options": ["закры́т", "закры́та", "закры́ты"],
+          "traps": [
+            {
+              "answer": "закры́та",
+              "explain": "магази́н giống đực → закры́т."
+            },
+            {
+              "answer": "закры́ты",
+              "explain": "магази́н số ít → закры́т."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p10",
+      "type": "inflect",
+      "instruction": "Viết dạng ngắn đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.short-adj",
+      "difficulty": 2,
+      "text": "Мы [[0]] нача́ть.",
+      "translation": "Chúng mình sẵn sàng bắt đầu.",
+      "gaps": [
+        {
+          "base": "гото́в",
+          "form": "số nhiều",
+          "answers": ["гото́вы"],
+          "traps": [
+            {
+              "answer": "гото́в",
+              "explain": "Chủ ngữ мы → số nhiều: гото́вы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "prompt": "Điện thoại nằm trên bàn. Câu đúng là:",
+      "options": [
+        {
+          "text": "Телефо́н лежи́т на столе́.",
+          "correct": true,
+          "explain": "Điện thoại nằm ngang → лежи́т."
+        },
+        {
+          "text": "Телефо́н стои́т на столе́.",
+          "correct": false,
+          "explain": "Điện thoại không «đứng»."
+        },
+        {
+          "text": "Телефо́н кладёт на стол.",
+          "correct": false,
+          "explain": "кладёт là hành động của người."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "prompt": "«Mình đặt bình hoa lên bàn» là:",
+      "options": [
+        {
+          "text": "Я поста́вила ва́зу на стол.",
+          "correct": true,
+          "explain": "Bình hoa đứng; hành động → поста́вить + на стол (cách 4)."
+        },
+        {
+          "text": "Я поста́вила ва́зу на столе́.",
+          "correct": false,
+          "explain": "Hành động (куда́?) → cách 4: на стол."
+        },
+        {
+          "text": "Ва́за стоя́ла на стол.",
+          "correct": false,
+          "explain": "Trạng thái (где?) → на столе́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "source": "Ва́за стои́т на столе́.",
+      "task": "Nói ai đó đã đặt bình hoa lên bàn (bắt đầu: Я…).",
+      "answers": ["Я поста́вила ва́зу на стол.", "Я поста́вил ва́зу на стол."],
+      "traps": [
+        {
+          "answer": "Я поста́вила ва́зу на столе́.",
+          "explain": "Hành động (куда́?) → cách 4: на стол."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "explain": "Điện thoại nằm ngang → положи́ть, không phải поста́вить.",
+      "sentence": "Я поста́вила телефо́н на стол.",
+      "errorIndex": 1,
+      "corrections": ["положи́ла"],
+      "translation": "Mình đã để điện thoại lên bàn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "sentence": "Пове́сь ку́ртку на ве́шалку.",
+      "translation": "Treo áo khoác lên mắc đi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-19.g.stoyat-stavit",
+      "difficulty": 2,
+      "prompt": "Giấy để trên ngăn giá trên cùng.",
+      "answers": ["Бума́га лежи́т на ве́рхней по́лке.", "На ве́рхней по́лке лежи́т бума́га."],
+      "traps": [
+        {
+          "answer": "Бума́га стои́т на ве́рхней по́лке.",
+          "explain": "Giấy nằm → лежи́т."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Цветы́ стоя́т на подоко́ннике."
+      },
+      "prompt": "Hai chữ н trong «подоко́ннике» đọc thế nào?",
+      "options": [
+        {
+          "text": "Một [nʲ] dài hơn một chút",
+          "correct": true,
+          "explain": "Phụ âm đôi đọc kéo dài, không tách."
+        },
+        {
+          "text": "Hai âm н tách rời với một khoảng ngắt",
+          "correct": false,
+          "explain": "Không ngắt giữa hai н."
+        },
+        {
+          "text": "Một [n] ngắn như thường",
+          "correct": false,
+          "explain": "Phụ âm đôi dài hơn một chút."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "подоко́нник, ве́шалка, клавиату́ра, монито́р, кофева́рка, беспоря́док, пове́сь, посади́ть.",
+      "words": [
+        "подоко́нник",
+        "ве́шалка",
+        "клавиату́ра",
+        "монито́р",
+        "кофева́рка",
+        "беспоря́док",
+        "пове́сь",
+        "посади́ть"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "«из шка́фа» đọc thế nào ở chỗ nối?",
+      "options": [
+        {
+          "text": "Một [ʂː] dài: [ɪʂːkafə]",
+          "correct": true,
+          "explain": "з + ш ở chỗ nối thành [ʂː]."
+        },
+        {
+          "text": "[ɪz ʂkafə] có ngắt",
+          "correct": false,
+          "explain": "Giới từ đọc liền với từ sau."
+        },
+        {
+          "text": "[ɪs ʂkafə]",
+          "correct": false,
+          "explain": "з và ш hoà thành một âm dài."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Пора́ навести́ [[0]] на столе́.",
+      "translation": "Đến lúc dọn bàn cho gọn rồi.",
+      "gaps": [
+        {
+          "answers": ["поря́док"],
+          "options": ["поря́док", "беспоря́док", "ра́мку"],
+          "traps": [
+            {
+              "answer": "беспоря́док",
+              "explain": "Cụm cố định: навести́ поря́док."
+            },
+            {
+              "answer": "ра́мку",
+              "explain": "Cụm cố định: навести́ поря́док."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Э́тот стул свобо́ден?» nghĩa là:",
+      "options": [
+        {
+          "text": "Ghế này còn trống không?",
+          "correct": true,
+          "explain": "свобо́ден: trống, rảnh."
+        },
+        {
+          "text": "Ghế này có miễn phí không?",
+          "correct": false,
+          "explain": "Miễn phí là беспла́тно."
+        },
+        {
+          "text": "Ghế này có chắc không?",
+          "correct": false,
+          "explain": "Không liên quan."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Вот твоё рабо́чее ме́сто: стол, кре́сло, компью́тер.",
+        "Ве́шалка стои́т в углу́, у две́ри.",
+        "При́нтер стои́т в коридо́ре.",
+        "Мо́жно поста́вить его́ на подоко́нник?",
+        "Ну всё, ты гото́ва?"
+      ],
+      "translation": [
+        "Đây là chỗ làm việc của cậu: bàn, ghế, máy tính.",
+        "Cây mắc áo ở góc, cạnh cửa.",
+        "Máy in ở hành lang.",
+        "Em đặt lên bậu cửa sổ được không ạ?",
+        "Xong rồi, cậu sẵn sàng chưa?"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Моя́ ко́мната ма́ленькая, но удо́бная. У окна́ стои́т стол, на нём лежа́т кни́ги и тетра́ди. Над столо́м виси́т карти́на, кото́рую мне подари́ла ба́бушка. На подоко́ннике стоя́т цветы́ в горшка́х. Шкаф стои́т в углу́, а ку́ртки я ве́шаю на ве́шалку у две́ри.",
+      "translation": "Phòng mình nhỏ nhưng tiện. Cạnh cửa sổ có cái bàn, trên đó có sách và vở. Phía trên bàn treo bức tranh bà tặng mình. Trên bậu cửa sổ có mấy chậu hoa. Tủ đặt ở góc, còn áo khoác thì mình treo lên mắc cạnh cửa.",
+      "statements": [
+        {
+          "text": "Bức tranh treo phía trên bàn.",
+          "answer": "true",
+          "explain": "Над столо́м виси́т карти́на."
+        },
+        {
+          "text": "Tủ đặt cạnh cửa sổ.",
+          "answer": "false",
+          "explain": "Шкаф стои́т в углу́."
+        },
+        {
+          "text": "Phòng có hai cửa sổ.",
+          "answer": "ni",
+          "explain": "Bài không nói có mấy cửa sổ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-19.g.short-adj",
+      "difficulty": 2,
+      "prompt": "Cửa hàng đóng cửa để sửa chữa.",
+      "answers": ["Магази́н закры́т на ремо́нт."],
+      "traps": [
+        {
+          "answer": "Магази́н закры́та на ремо́нт.",
+          "explain": "магази́н giống đực → закры́т."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-19.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn vào phòng họp đông người và muốn ngồi. Bạn hỏi:",
+      "options": [
+        {
+          "text": "Извини́те, э́то ме́сто свобо́дно?",
+          "correct": true,
+          "explain": "Câu hỏi lịch sự, dạng ngắn свобо́дно hợp với ме́сто (trung)."
+        },
+        {
+          "text": "Э́то ме́сто свобо́ден?",
+          "correct": false,
+          "explain": "ме́сто giống trung → свобо́дно."
+        },
+        {
+          "text": "Я ста́влю себя́ здесь.",
+          "correct": false,
+          "explain": "Không nói vậy; ngồi là сесть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thông báo sửa văn phòng",
+    "intro": "Một thông báo gửi nhân viên trước ngày văn phòng sửa chữa.",
+    "audio": [
+      {
+        "ru": "Внима́ние, сотру́дники! В пя́тницу у нас в о́фисе ремо́нт. Пожа́луйста, до четверга́ убери́те все ве́щи со столо́в. Па́пки положи́те в шкафы́, цветы́ поста́вьте на ку́хню, карти́ны и фо́то сними́те со стен. Ку́хня в пя́тницу бу́дет закры́та, но кофева́рка бу́дет стоя́ть в коридо́ре. Ве́шалки мы то́же вы́несем в коридо́р. В понеде́льник всё бу́дет гото́во. Спаси́бо!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chú ý, các bạn đồng nghiệp! Thứ sáu văn phòng chúng ta sửa chữa. Trước thứ năm, xin dọn hết đồ trên bàn. Cặp hồ sơ để vào tủ, hoa mang vào bếp, tranh và ảnh tháo khỏi tường. Thứ sáu bếp sẽ đóng cửa, nhưng máy pha cà phê sẽ để ngoài hành lang. Các cây mắc áo chúng tôi cũng sẽ mang ra hành lang. Thứ hai mọi thứ sẽ xong. Xin cảm ơn!",
+    "exercises": [
+      {
+        "id": "b1-19.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Внима́ние, сотру́дники! В пя́тницу у нас в о́фисе ремо́нт. Пожа́луйста, до четверга́ убери́те все ве́щи со столо́в. Па́пки положи́те в шкафы́, цветы́ поста́вьте на ку́хню, карти́ны и фо́то сними́те со стен. Ку́хня в пя́тницу бу́дет закры́та, но кофева́рка бу́дет стоя́ть в коридо́ре. Ве́шалки мы то́же вы́несем в коридо́р. В понеде́льник всё бу́дет гото́во. Спаси́бо!",
+          "voice": "xenia"
+        },
+        "prompt": "Khi nào văn phòng sửa chữa?",
+        "options": [
+          {
+            "text": "Thứ sáu",
+            "correct": true,
+            "explain": "В пя́тницу у нас в о́фисе ремо́нт."
+          },
+          {
+            "text": "Thứ năm",
+            "correct": false,
+            "explain": "Thứ năm là hạn dọn đồ."
+          },
+          {
+            "text": "Thứ hai",
+            "correct": false,
+            "explain": "Thứ hai mọi thứ sẽ xong."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние, сотру́дники! В пя́тницу у нас в о́фисе ремо́нт. Пожа́луйста, до четверга́ убери́те все ве́щи со столо́в. Па́пки положи́те в шкафы́, цветы́ поста́вьте на ку́хню, карти́ны и фо́то сними́те со стен. Ку́хня в пя́тницу бу́дет закры́та, но кофева́рка бу́дет стоя́ть в коридо́ре. Ве́шалки мы то́же вы́несем в коридо́р. В понеде́льник всё бу́дет гото́во. Спаси́бо!",
+          "voice": "xenia"
+        },
+        "prompt": "Hoa phải mang đi đâu?",
+        "options": [
+          {
+            "text": "Vào bếp",
+            "correct": true,
+            "explain": "цветы́ поста́вьте на ку́хню."
+          },
+          {
+            "text": "Ra hành lang",
+            "correct": false,
+            "explain": "Ra hành lang là máy pha cà phê và mắc áo."
+          },
+          {
+            "text": "Vào tủ",
+            "correct": false,
+            "explain": "Vào tủ là cặp hồ sơ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние, сотру́дники! В пя́тницу у нас в о́фисе ремо́нт. Пожа́луйста, до четверга́ убери́те все ве́щи со столо́в. Па́пки положи́те в шкафы́, цветы́ поста́вьте на ку́хню, карти́ны и фо́то сними́те со стен. Ку́хня в пя́тницу бу́дет закры́та, но кофева́рка бу́дет стоя́ть в коридо́ре. Ве́шалки мы то́же вы́несем в коридо́р. В понеде́льник всё бу́дет гото́во. Спаси́бо!",
+          "voice": "xenia"
+        },
+        "prompt": "Thứ sáu uống cà phê ở đâu được?",
+        "options": [
+          {
+            "text": "Ở hành lang",
+            "correct": true,
+            "explain": "кофева́рка бу́дет стоя́ть в коридо́ре."
+          },
+          {
+            "text": "Trong bếp",
+            "correct": false,
+            "explain": "Bếp sẽ đóng cửa."
+          },
+          {
+            "text": "Không có cà phê",
+            "correct": false,
+            "explain": "Máy pha cà phê vẫn có ở hành lang."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Па́пки положи́те в шкафы́.",
+          "voice": "xenia"
+        },
+        "answers": ["Па́пки положи́те в шкафы́."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: chỗ làm việc của tôi",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý стои́т / лежи́т / виси́т (где?) và поста́вь / положи́ / пове́сь (куда́?).",
+    "lines": [
+      {
+        "ru": "Ве́шалка стои́т в углу́.",
+        "vi": "Cây mắc áo ở góc."
+      },
+      {
+        "ru": "Пове́сь ку́ртку на ве́шалку.",
+        "vi": "Treo áo khoác lên mắc đi."
+      },
+      {
+        "ru": "Бума́га лежи́т на ве́рхней по́лке.",
+        "vi": "Giấy để trên ngăn trên cùng."
+      },
+      {
+        "ru": "Мо́жно поста́вить цвето́к на подоко́нник?",
+        "vi": "Đặt chậu hoa lên bậu cửa sổ được không?"
+      },
+      {
+        "ru": "Ку́хня откры́та с восьми́ до восьми́.",
+        "vi": "Bếp mở từ tám giờ sáng đến tám giờ tối."
+      }
+    ],
+    "tasks": [
+      "Tả bàn học hoặc chỗ làm việc của bạn: cái gì đứng, nằm, treo ở đâu (ít nhất sáu câu).",
+      "Một người bạn đến ở nhờ. Chỉ cho bạn ấy đặt túi, treo áo, để giày ở đâu (dùng mệnh lệnh поста́вь, положи́, пове́сь).",
+      "Hỏi và trả lời về giờ mở cửa: thư viện, căng tin, phòng tập… dùng откры́т / закры́т."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: tả phòng của bạn",
+    "exercises": [
+      {
+        "id": "b1-19.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 70–110 từ tả phòng ở ký túc xá hoặc chỗ làm việc của bạn. Dùng ít nhất năm động từ стоя́ть / лежа́ть / висе́ть và ít nhất hai câu ста́вить / класть / ве́шать (bạn thường đặt đồ ở đâu).",
+        "sample": "Моя́ ко́мната в общежи́тии небольша́я, но мне в ней хорошо́. У окна́ стои́т стол, на нём стои́т компью́тер и лежа́т тетра́ди. Над столо́м виси́т календа́рь, а ря́дом — фо́то мое́й семьи́ в ра́мке. На подоко́ннике стои́т цвето́к в горшке́, его́ мне подари́ла сосе́дка. Кни́ги стоя́т на по́лке, а словари́ лежа́т на столе́. Ку́ртку я всегда́ ве́шаю на ве́шалку у две́ри, а су́мку кладу́ под стол. Ве́чером я навожу́ поря́док: кладу́ ру́чки в я́щик и ста́влю ча́шку на ку́хню. Моя́ ко́мната всегда́ откры́та для друзе́й!",
+        "sampleTranslation": "Phòng ký túc xá của mình không lớn, nhưng mình thấy dễ chịu. Cạnh cửa sổ có cái bàn, trên đó có máy tính và mấy quyển vở. Phía trên bàn treo cuốn lịch, bên cạnh là ảnh gia đình mình đóng khung. Trên bậu cửa sổ có chậu hoa chị hàng xóm tặng. Sách dựng trên giá, còn từ điển để trên bàn. Áo khoác mình luôn treo lên mắc cạnh cửa, túi thì để dưới gầm bàn. Buổi tối mình dọn dẹp: cất bút vào ngăn kéo, mang cốc ra bếp. Phòng mình lúc nào cũng mở cửa đón bạn bè!",
+        "criteria": [
+          "Có ít nhất năm câu стоя́ть / лежа́ть / висе́ть + где? (cách 6) đúng tư thế đồ vật.",
+          "Có ít nhất hai câu ста́вить / класть / ве́шать + куда́? (cách 4).",
+          "Dạng ngắn (откры́т, гото́в…) nếu có thì hợp giống, số.",
+          "Từ 70 từ trở lên."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-19.g.stoyat-stavit",
+        "difficulty": 2,
+        "prompt": "Treo bức tranh lên tường đi.",
+        "answers": ["Пове́сь карти́ну на сте́ну.", "Пове́сьте карти́ну на сте́ну."],
+        "traps": [
+          {
+            "answer": "Пове́сь карти́ну на стене́.",
+            "explain": "Hành động (куда́?) → cách 4: на сте́ну."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: văn phòng và nơi làm việc ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở nhiều văn phòng Nga có lệ «чаепи́тие» (uống trà chung): đồng nghiệp mang bánh đến nhân dịp sinh nhật hay ngày lễ, cùng ngồi uống trà trong bếp. Người mới thường được mời góp mặt ngay tuần đầu."
+      },
+      {
+        "kind": "p",
+        "text": "Mùa đông, áo khoác dày không mang vào phòng làm việc mà treo ở mắc áo hoặc phòng gửi đồ (гардеро́б). Ở nhà hát, bảo tàng, trường học, phòng khám, để áo khoác ở гардеро́б là quy định bắt buộc."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam ít khi phải gửi áo khoác. Ở Nga, mang áo khoác vào phòng xem kịch bị coi là thiếu lịch sự. Quai treo nhỏ ở cổ áo khoác cũng gọi là ве́шалка, nên áo nào cũng nên có quai này."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Tư thế", "Trạng thái (где? + cách 6)", "Hành động (куда́? + cách 4)"],
+      "rows": [
+        ["đứng", "стоя́ть: стои́т на столе́", "ста́вить / поста́вить на стол"],
+        ["nằm", "лежа́ть: лежи́т на по́лке", "класть / положи́ть на по́лку"],
+        ["treo", "висе́ть: виси́т на стене́", "ве́шать / пове́сить на сте́ну"],
+        ["ngồi", "сиде́ть: сиди́т за столо́м", "сажа́ть / посади́ть за стол"],
+        ["dạng ngắn", "откры́т, закры́т, гото́в, свобо́ден, за́нят", "hợp giống, số: ку́хня откры́та"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-19.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-19.g.stoyat-stavit",
+        "difficulty": 1,
+        "text": "Ча́шка [[0]] на столе́.",
+        "translation": "Cái cốc đặt trên bàn.",
+        "gaps": [
+          {
+            "answers": ["стои́т"],
+            "options": ["стои́т", "лежи́т"],
+            "traps": [
+              {
+                "answer": "лежи́т",
+                "explain": "Cốc đứng → стои́т."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-19.g.stoyat-stavit",
+        "difficulty": 1,
+        "text": "[[0]] ключи́ в су́мку.",
+        "translation": "Bỏ chìa khoá vào túi đi.",
+        "gaps": [
+          {
+            "answers": ["Положи́"],
+            "options": ["Положи́", "Поста́вь"],
+            "traps": [
+              {
+                "answer": "Поста́вь",
+                "explain": "Chìa khoá nằm → положи́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-19.g.stoyat-stavit",
+        "difficulty": 2,
+        "text": "Календа́рь виси́т на [[0]].",
+        "translation": "Cuốn lịch treo trên tường.",
+        "gaps": [
+          {
+            "answers": ["стене́"],
+            "options": ["стене́", "сте́ну"],
+            "traps": [
+              {
+                "answer": "сте́ну",
+                "explain": "где? → cách 6."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-19.g.stoyat-stavit",
+        "difficulty": 2,
+        "text": "Я пове́сила календа́рь на [[0]].",
+        "translation": "Mình đã treo cuốn lịch lên tường.",
+        "gaps": [
+          {
+            "answers": ["сте́ну"],
+            "options": ["сте́ну", "стене́"],
+            "traps": [
+              {
+                "answer": "стене́",
+                "explain": "куда́? → cách 4."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-19.g.short-adj",
+        "difficulty": 2,
+        "text": "Обе́д [[0]]!",
+        "translation": "Cơm xong rồi!",
+        "gaps": [
+          {
+            "answers": ["гото́в"],
+            "options": ["гото́в", "гото́ва"],
+            "traps": [
+              {
+                "answer": "гото́ва",
+                "explain": "обе́д giống đực → гото́в."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«подоко́нник» là:",
+        "options": [
+          {
+            "text": "bậu cửa sổ",
+            "correct": true,
+            "explain": "под + окно́."
+          },
+          {
+            "text": "rèm cửa",
+            "correct": false,
+            "explain": "Rèm cửa là што́ра."
+          },
+          {
+            "text": "khung cửa",
+            "correct": false,
+            "explain": "Không đúng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-19.g.short-adj",
+        "difficulty": 2,
+        "prompt": "«Bác sĩ đang bận» là:",
+        "options": [
+          {
+            "text": "Врач за́нят.",
+            "correct": true,
+            "explain": "врач giống đực → за́нят."
+          },
+          {
+            "text": "Врач занята́.",
+            "correct": false,
+            "explain": "Dạng cái занята́ dùng khi chủ ngữ giống cái."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-19.g.stoyat-stavit",
+        "difficulty": 2,
+        "source": "Кни́га лежи́т на по́лке.",
+        "task": "Nói bạn đã đặt quyển sách lên giá (bắt đầu: Я…).",
+        "answers": [
+          "Я положи́ла кни́гу на по́лку.",
+          "Я положи́л кни́гу на по́лку.",
+          "Я поста́вила кни́гу на по́лку.",
+          "Я поста́вил кни́гу на по́лку."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-19.g.short-adj",
+        "difficulty": 2,
+        "prompt": "Thư viện mở cửa đến tám giờ.",
+        "answers": ["Библиоте́ка откры́та до восьми́.", "Библиоте́ка откры́та до восьми́ часо́в."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-19.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-19.g.stoyat-stavit",
+        "difficulty": 2,
+        "explain": "Hành động treo (куда́?) → пове́сила.",
+        "sentence": "Я висе́ла ку́ртку на ве́шалку.",
+        "errorIndex": 1,
+        "corrections": ["пове́сила", "ве́шала"],
+        "translation": "Mình đã treo áo khoác lên mắc.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

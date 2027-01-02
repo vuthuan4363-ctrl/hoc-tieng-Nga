@@ -1,0 +1,2261 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-09",
+  "level": "b1",
+  "order": 9,
+  "titleRu": "Как пройти́?",
+  "titleVi": "Đi đường nào? · про-, пере-, об-; ми́мо, че́рез, вокру́г",
+  "minutes": 60,
+  "art": "map",
+  "topics": ["đi lại", "chỉ đường", "thành phố"],
+  "goals": [
+    "Hỏi đường lịch sự và hiểu lời chỉ đường chi tiết.",
+    "Chỉ đường bằng пройти́, перейти́, обойти́, поверну́ть ở mệnh lệnh thức.",
+    "Dùng ми́мо, вокру́г + cách 2, че́рез + cách 4, по + cách 3.",
+    "Đọc đúng trọng âm quá khứ: прошла́, перешли́, обошла́."
+  ],
+  "vocab": [
+    {
+      "id": "projti",
+      "ru": "пройти́",
+      "ipa": "prɐjˈtʲi",
+      "vi": ["đi qua, đi ngang qua (СВ)", "đi được (một quãng)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пройду́",
+        "pres2sg": "пройдёшь",
+        "pres3pl": "пройду́т",
+        "pastM": "прошёл",
+        "pastF": "прошла́",
+        "pastPl": "прошли́"
+      },
+      "note": "пройду́, пройдёшь; quá khứ: прошёл, прошла́, прошли́. НСВ: проходи́ть. «Как пройти́ к…?» = Đi đến… thế nào?",
+      "examples": [
+        {
+          "ru": "Пройди́те ми́мо апте́ки и поверни́те нале́во.",
+          "vi": "Anh chị đi ngang qua hiệu thuốc rồi rẽ trái."
+        },
+        {
+          "ru": "Мы прошли́ уже́ пятьсо́т ме́тров.",
+          "vi": "Chúng tôi đã đi được năm trăm mét rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obojti",
+      "ru": "обойти́",
+      "ipa": "ɐbɐjˈtʲi",
+      "vi": ["đi vòng qua, đi vòng quanh (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "obhodit",
+      "forms": {
+        "pres1sg": "обойду́",
+        "pres2sg": "обойдёшь",
+        "pres3pl": "обойду́т",
+        "pastM": "обошёл",
+        "pastF": "обошла́",
+        "pastPl": "обошли́"
+      },
+      "note": "обойду́, обойдёшь; quá khứ: обошёл, обошла́, обошли́. обойти́ что: đi vòng tránh vật cản.",
+      "examples": [
+        {
+          "ru": "Осторо́жно, там лу́жа. Обойди́ её!",
+          "vi": "Cẩn thận, chỗ đó có vũng nước. Đi vòng qua đi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obhodit",
+      "ru": "обходи́ть",
+      "ipa": "ɐbxɐˈdʲitʲ",
+      "vi": ["đi vòng qua (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "obojti",
+      "forms": {
+        "pres1sg": "обхожу́",
+        "pres2sg": "обхо́дишь",
+        "pres3pl": "обхо́дят",
+        "pastM": "обходи́л",
+        "pastF": "обходи́ла",
+        "pastPl": "обходи́ли"
+      },
+      "note": "обхожу́, обхо́дишь. СВ: обойти́.",
+      "examples": [
+        {
+          "ru": "Здесь стро́йка, все обхо́дят её по друго́й стороне́ у́лицы.",
+          "vi": "Ở đây đang xây dựng, mọi người đều đi vòng sang phía bên kia đường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "proezzhat",
+      "ru": "проезжа́ть",
+      "ipa": "prəɪˈʐːatʲ",
+      "vi": ["đi (xe) qua, chạy ngang qua (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "проезжа́ю",
+        "pres2sg": "проезжа́ешь",
+        "pres3pl": "проезжа́ют",
+        "pastM": "проезжа́л",
+        "pastF": "проезжа́ла",
+        "pastPl": "проезжа́ли"
+      },
+      "note": "проезжа́ю, проезжа́ешь. СВ: прое́хать. прое́хать остано́вку: lỡ quá bến.",
+      "examples": [
+        {
+          "ru": "Авто́бус проезжа́ет ми́мо на́шего до́ма.",
+          "vi": "Xe buýt chạy ngang qua nhà chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obekhat",
+      "ru": "объе́хать",
+      "ipa": "ɐbˈjjexətʲ",
+      "vi": ["đi (xe) vòng qua, tránh (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "obezzhat",
+      "forms": {
+        "pres1sg": "объе́ду",
+        "pres2sg": "объе́дешь",
+        "pres3pl": "объе́дут",
+        "pastM": "объе́хал",
+        "pastF": "объе́хала",
+        "pastPl": "объе́хали"
+      },
+      "note": "объе́ду, объе́дешь. Viết ъ giữa об- và е: об + е́хать = объе́хать.",
+      "examples": [
+        {
+          "ru": "Такси́ объе́хало про́бку по ма́ленькой у́лице.",
+          "vi": "Taxi đi vòng tránh chỗ tắc qua một con phố nhỏ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obezzhat",
+      "ru": "объезжа́ть",
+      "ipa": "ɐbjɪˈʐːatʲ",
+      "vi": ["đi (xe) vòng qua (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "obekhat",
+      "forms": {
+        "pres1sg": "объезжа́ю",
+        "pres2sg": "объезжа́ешь",
+        "pres3pl": "объезжа́ют",
+        "pastM": "объезжа́л",
+        "pastF": "объезжа́ла",
+        "pastPl": "объезжа́ли"
+      },
+      "note": "объезжа́ю, объезжа́ешь. СВ: объе́хать.",
+      "examples": [
+        {
+          "ru": "И́з-за ремо́нта авто́бусы объезжа́ют центр.",
+          "vi": "Vì sửa đường, xe buýt đi vòng tránh trung tâm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pereekhat",
+      "ru": "перее́хать",
+      "ipa": "pʲɪrʲɪˈjexətʲ",
+      "vi": ["đi (xe) qua, sang bên kia (СВ)", "chuyển nhà (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "перее́ду",
+        "pres2sg": "перее́дешь",
+        "pres3pl": "перее́дут",
+        "pastM": "перее́хал",
+        "pastF": "перее́хала",
+        "pastPl": "перее́хали"
+      },
+      "note": "перее́ду, перее́дешь. НСВ: переезжа́ть.",
+      "examples": [
+        {
+          "ru": "Мы перее́хали мост и уви́дели вокза́л.",
+          "vi": "Chúng tôi qua cầu và nhìn thấy nhà ga."
+        },
+        {
+          "ru": "Мы перее́хали в но́вую кварти́ру.",
+          "vi": "Chúng tôi đã chuyển sang căn hộ mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povorot",
+      "ru": "поворо́т",
+      "ipa": "pəvɐˈrot",
+      "vi": ["chỗ rẽ, khúc quanh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "поворо́та",
+        "nomPl": "поворо́ты"
+      },
+      "examples": [
+        {
+          "ru": "По́сле второ́го поворо́та бу́дет библиоте́ка.",
+          "vi": "Sau chỗ rẽ thứ hai sẽ là thư viện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povernut",
+      "ru": "поверну́ть",
+      "ipa": "pəvʲɪrˈnutʲ",
+      "vi": ["rẽ, quay (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "povorachivat",
+      "forms": {
+        "pres1sg": "поверну́",
+        "pres2sg": "повернёшь",
+        "pres3pl": "поверну́т",
+        "pastM": "поверну́л",
+        "pastF": "поверну́ла",
+        "pastPl": "поверну́ли"
+      },
+      "note": "поверну́, повернёшь. НСВ: повора́чивать.",
+      "examples": [
+        {
+          "ru": "Поверни́те напра́во у светофо́ра.",
+          "vi": "Rẽ phải ở chỗ đèn giao thông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povorachivat",
+      "ru": "повора́чивать",
+      "ipa": "pəvɐˈrat͡ɕɪvətʲ",
+      "vi": ["rẽ, quay (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "povernut",
+      "forms": {
+        "pres1sg": "повора́чиваю",
+        "pres2sg": "повора́чиваешь",
+        "pres3pl": "повора́чивают",
+        "pastM": "повора́чивал",
+        "pastF": "повора́чивала",
+        "pastPl": "повора́чивали"
+      },
+      "note": "повора́чиваю, повора́чиваешь. СВ: поверну́ть.",
+      "examples": [
+        {
+          "ru": "Здесь нельзя́ повора́чивать нале́во.",
+          "vi": "Ở đây không được rẽ trái."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skver",
+      "ru": "сквер",
+      "ipa": "skvʲer",
+      "vi": ["vườn hoa nhỏ, công viên nhỏ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "скве́ра",
+        "nomPl": "скве́ры"
+      },
+      "note": "Nhỏ hơn парк, thường ở giữa các dãy phố.",
+      "examples": [
+        {
+          "ru": "Пройди́те че́рез сквер.",
+          "vi": "Anh chị đi xuyên qua vườn hoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kvartal",
+      "ru": "кварта́л",
+      "ipa": "kvɐrˈtaɫ",
+      "vi": ["khu phố, dãy nhà (giữa bốn con đường)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "кварта́ла",
+        "nomPl": "кварта́лы"
+      },
+      "examples": [
+        {
+          "ru": "Библиоте́ка в двух кварта́лах от метро́.",
+          "vi": "Thư viện cách ga tàu điện ngầm hai dãy phố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "metr",
+      "ru": "метр",
+      "ipa": "mʲetr",
+      "vi": ["mét"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ме́тра",
+        "nomPl": "ме́тры"
+      },
+      "note": "5 ме́тров, 100 ме́тров (cách 2 số nhiều).",
+      "examples": [
+        {
+          "ru": "Пройди́те ещё сто ме́тров.",
+          "vi": "Anh chị đi thêm một trăm mét nữa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shag",
+      "ru": "шаг",
+      "ipa": "ʂak",
+      "vi": ["bước (chân)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ша́га",
+        "nomPl": "шаги́"
+      },
+      "note": "в двух шага́х: rất gần.",
+      "examples": [
+        {
+          "ru": "Апте́ка в двух шага́х от до́ма.",
+          "vi": "Hiệu thuốc cách nhà có hai bước chân (rất gần)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vperedi",
+      "ru": "впереди́",
+      "ipa": "fpʲɪrʲɪˈdʲi",
+      "vi": ["ở phía trước"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Впереди́ вы уви́дите большо́е се́рое зда́ние.",
+          "vi": "Phía trước anh chị sẽ thấy một toà nhà lớn màu xám."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozadi",
+      "ru": "позади́",
+      "ipa": "pəzɐˈdʲi",
+      "vi": ["ở phía sau; đã qua"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Са́мое тру́дное уже́ позади́.",
+          "vi": "Phần khó nhất đã qua rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ukazatel",
+      "ru": "указа́тель",
+      "ipa": "ʊkɐˈzatʲɪlʲ",
+      "vi": ["biển chỉ đường"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "указа́теля",
+        "nomPl": "указа́тели"
+      },
+      "examples": [
+        {
+          "ru": "Иди́те по указа́телям «Вы́ход в го́род».",
+          "vi": "Đi theo biển chỉ dẫn «Lối ra thành phố»."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zabor",
+      "ru": "забо́р",
+      "ipa": "zɐˈbor",
+      "vi": ["hàng rào"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "забо́ра",
+        "nomPl": "забо́ры"
+      },
+      "examples": [
+        {
+          "ru": "На тротуа́ре стои́т забо́р.",
+          "vi": "Trên vỉa hè có hàng rào."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "strojka",
+      "ru": "стро́йка",
+      "ipa": "ˈstrojkə",
+      "vi": ["công trường xây dựng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "стро́йки",
+        "nomPl": "стро́йки"
+      },
+      "examples": [
+        {
+          "ru": "Ря́дом с метро́ сейча́с стро́йка.",
+          "vi": "Cạnh ga tàu điện ngầm bây giờ đang có công trường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dvor",
+      "ru": "двор",
+      "ipa": "dvor",
+      "vi": ["sân (trong khu nhà)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "двора́",
+        "nomPl": "дворы́"
+      },
+      "note": "во дворе́: trong sân.",
+      "examples": [
+        {
+          "ru": "Мо́жно пройти́ че́рез двор, так быстре́е.",
+          "vi": "Có thể đi xuyên qua sân, như thế nhanh hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pereulok",
+      "ru": "переу́лок",
+      "ipa": "pʲɪrʲɪˈuɫək",
+      "vi": ["ngõ, phố nhỏ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "переу́лка",
+        "nomPl": "переу́лки"
+      },
+      "note": "Số nhiều: переу́лки (о rơi mất).",
+      "examples": [
+        {
+          "ru": "Поверни́те нале́во, в переу́лок.",
+          "vi": "Rẽ trái vào ngõ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trotuar",
+      "ru": "тротуа́р",
+      "ipa": "trətʊˈar",
+      "vi": ["vỉa hè"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "тротуа́ра",
+        "nomPl": "тротуа́ры"
+      },
+      "examples": [
+        {
+          "ru": "Иди́те по тротуа́ру, не по доро́ге!",
+          "vi": "Đi trên vỉa hè, đừng đi dưới lòng đường!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zametit",
+      "ru": "заме́тить",
+      "ipa": "zɐˈmʲetʲɪtʲ",
+      "vi": ["nhận ra, để ý thấy (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "заме́чу",
+        "pres2sg": "заме́тишь",
+        "pres3pl": "заме́тят",
+        "pastM": "заме́тил",
+        "pastF": "заме́тила",
+        "pastPl": "заме́тили"
+      },
+      "note": "заме́чу, заме́тишь. НСВ: замеча́ть.",
+      "examples": [
+        {
+          "ru": "Я не заме́тила поворо́т и прошла́ да́льше.",
+          "vi": "Tôi không để ý chỗ rẽ và đi quá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "luzha",
+      "ru": "лу́жа",
+      "ipa": "ˈɫuʐə",
+      "vi": ["vũng nước"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "лу́жи",
+        "nomPl": "лу́жи"
+      },
+      "examples": [
+        {
+          "ru": "По́сле дождя́ на у́лице везде́ лу́жи.",
+          "vi": "Sau mưa, ngoài đường chỗ nào cũng có vũng nước."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "navigator",
+      "ru": "навига́тор",
+      "ipa": "nəvʲɪˈɡatər",
+      "vi": ["ứng dụng chỉ đường, thiết bị dẫn đường"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "навига́тора",
+        "nomPl": "навига́торы"
+      },
+      "examples": [
+        {
+          "ru": "Посмотри́ доро́гу в навига́торе.",
+          "vi": "Xem đường trên ứng dụng chỉ đường đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Hỏi đường đến thư viện",
+    "situation": "Linh lần đầu đến thư viện thành phố. Ra khỏi ga tàu điện ngầm, Linh hỏi đường một người phụ nữ đi ngang qua.",
+    "speakers": [
+      {
+        "id": "lin",
+        "name": "Линь",
+        "role": "học viên khoa dự bị",
+        "voice": "baya"
+      },
+      {
+        "id": "zhen",
+        "name": "Же́нщина",
+        "role": "người đi đường",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lin",
+        "ru": "Извини́те, вы не подска́жете, как пройти́ к городско́й библиоте́ке?",
+        "vi": "Xin lỗi, chị có thể chỉ giúp em đường đến thư viện thành phố không ạ?"
+      },
+      {
+        "speaker": "zhen",
+        "ru": "Вы пешко́м? Э́то недалеко́, мину́т де́сять. Иди́те пря́мо по э́той у́лице.",
+        "vi": "Em đi bộ à? Không xa đâu, khoảng mười phút. Em cứ đi thẳng theo phố này."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Пря́мо. А пото́м?",
+        "vi": "Đi thẳng. Rồi sau đó ạ?"
+      },
+      {
+        "speaker": "zhen",
+        "ru": "Пройди́те ми́мо апте́ки и ми́мо кио́ска. У светофо́ра перейди́те у́лицу.",
+        "vi": "Đi ngang qua hiệu thuốc và qua ki-ốt. Đến đèn giao thông thì sang đường."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А что бу́дет на друго́й стороне́?",
+        "vi": "Bên kia đường có gì ạ?"
+      },
+      {
+        "speaker": "zhen",
+        "ru": "Там сквер. Пройди́те че́рез сквер, так быстре́е. Но е́сли сквер закры́т, обойди́те его́ спра́ва.",
+        "vi": "Ở đó có một vườn hoa. Em đi xuyên qua vườn hoa, như thế nhanh hơn. Nhưng nếu vườn hoa đóng cửa thì đi vòng bên phải."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Хорошо́. А пото́м куда́?",
+        "vi": "Vâng. Rồi sau đó đi đâu ạ?"
+      },
+      {
+        "speaker": "zhen",
+        "ru": "По́сле скве́ра бу́дет стро́йка, на тротуа́ре забо́р. Её на́до обойти́. Пото́м поверни́те нале́во, в переу́лок.",
+        "vi": "Sau vườn hoa có một công trường, trên vỉa hè có hàng rào. Phải đi vòng qua nó. Sau đó rẽ trái vào ngõ."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Нале́во, в переу́лок. А библиоте́ку я не пропущу́?",
+        "vi": "Rẽ trái vào ngõ. Em có đi quá thư viện không ạ?"
+      },
+      {
+        "speaker": "zhen",
+        "ru": "Нет, её тру́дно не заме́тить. Впереди́ вы уви́дите большо́е се́рое зда́ние. Э́то и есть библиоте́ка.",
+        "vi": "Không đâu, khó mà không thấy được. Phía trước em sẽ thấy một toà nhà lớn màu xám. Đó chính là thư viện."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Спаси́бо! А на авто́бусе мо́жно дое́хать?",
+        "vi": "Em cảm ơn! Đi xe buýt có đến được không ạ?"
+      },
+      {
+        "speaker": "zhen",
+        "ru": "Мо́жно, но сейча́с авто́бусы объезжа́ют весь кварта́л и́з-за ремо́нта. Пешко́м быстре́е.",
+        "vi": "Được, nhưng bây giờ xe buýt phải đi vòng cả khu phố vì sửa đường. Đi bộ nhanh hơn."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Поня́тно. Е́сли заблужу́сь, посмотрю́ в навига́торе.",
+        "vi": "Em hiểu rồi. Nếu bị lạc, em sẽ xem ứng dụng chỉ đường."
+      },
+      {
+        "speaker": "zhen",
+        "ru": "Пра́вильно. Ой, осторо́жно! Впереди́ лу́жа, обойди́те её.",
+        "vi": "Đúng đấy. Ối, cẩn thận! Phía trước có vũng nước, em đi vòng qua nhé."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Ой, спаси́бо! Большо́е спаси́бо за по́мощь!",
+        "vi": "Ôi, em cảm ơn! Cảm ơn chị rất nhiều vì đã giúp!"
+      },
+      {
+        "speaker": "zhen",
+        "ru": "Не за что. Счастли́вого пути́!",
+        "vi": "Không có gì. Chúc em đi đường may mắn!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Tiền tố про-, пере-, об- với идти́ và е́хать",
+      "id": "b1-09.g.pro-pere-ob",
+      "summary": "про- là đi ngang qua, đi xuyên qua hoặc đi được một quãng (пройти́ ми́мо апте́ки, пройти́ сто ме́тров); còn là «đi quá, lỡ» (прое́хать остано́вку). пере- là sang bên kia (перейти́ у́лицу, перее́хать мост), cũng là «chuyển nhà». об- là đi vòng để tránh hoặc đi vòng quanh (обойти́ лу́жу, обойти́ вокру́г до́ма). Mỗi cặp: tiền tố + идти́ → СВ, tiền tố + ходи́ть → НСВ; với xe: tiền tố + е́хать → СВ, tiền tố + -езжа́ть → НСВ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba tiền tố",
+          "head": ["Tiền tố", "Nghĩa", "Đi bộ (СВ / НСВ)", "Đi xe (СВ / НСВ)"],
+          "rows": [
+            [
+              "про-",
+              "ngang qua, xuyên qua; đi được (bao xa); đi quá",
+              "пройти́ / проходи́ть",
+              "прое́хать / проезжа́ть"
+            ],
+            ["пере-", "sang bên kia; chuyển chỗ", "перейти́ / переходи́ть", "перее́хать / переезжа́ть"],
+            ["об-", "vòng tránh, vòng quanh", "обойти́ / обходи́ть", "объе́хать / объезжа́ть"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Đi kèm gì?",
+          "head": ["Động từ", "Đi kèm", "Ví dụ"],
+          "rows": [
+            [
+              "пройти́",
+              "ми́мо + cách 2; че́рез + cách 4; quãng đường",
+              "Пройди́те ми́мо апте́ки. Пройди́те сто ме́тров."
+            ],
+            ["перейти́", "cách 4 hoặc че́рез + cách 4", "Перейди́те у́лицу. Перейди́те че́рез мост."],
+            ["обойти́", "cách 4; вокру́г + cách 2", "Обойди́те лу́жу. Мы обошли́ вокру́г до́ма."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "об- + идти́ = обойти́, об- + е́хать = объе́хать",
+          "text": "Trước -йти, об- thêm о: обойти́. Trước е́хать phải viết ъ: объе́хать, объезжа́ть. Đọc [ɐbˈjjexətʲ], có âm [j] rõ."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "про- còn là «đi quá, lỡ»",
+          "text": "Я прое́хала свою́ остано́вку = Tôi lỡ quá bến của mình. Я прошла́ поворо́т = Tôi đi quá chỗ rẽ."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Пройди́те ми́мо апте́ки и поверни́те нале́во.",
+              "vi": "Đi ngang qua hiệu thuốc rồi rẽ trái."
+            },
+            {
+              "ru": "Мы перешли́ у́лицу у светофо́ра.",
+              "vi": "Chúng tôi sang đường ở chỗ đèn giao thông."
+            },
+            {
+              "ru": "Такси́ объе́хало про́бку.",
+              "vi": "Taxi đi vòng tránh chỗ tắc."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng nhiều động từ khác nhau: «đi qua», «sang», «đi vòng», «lỡ quá». Tiếng Nga giữ một gốc (идти́, е́хать) và đổi tiền tố. Học thuộc nghĩa của tiền tố là đoán được nghĩa của cả nhóm động từ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "ми́мо, че́рез, вокру́г, по",
+      "id": "b1-09.g.mimo-cherez-vokrug",
+      "summary": "ми́мо + cách 2: ngang qua, không dừng. че́рез + cách 4: xuyên qua, băng qua (че́рез сквер, че́рез у́лицу); cũng là «sau (bao lâu)»: че́рез пять мину́т. вокру́г + cách 2: vòng quanh. по + cách 3: dọc theo, trên bề mặt (по у́лице, по тротуа́ру).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Giới từ chỉ đường đi",
+          "head": ["Giới từ", "Cách", "Ví dụ", "Nghĩa"],
+          "rows": [
+            ["ми́мо", "cách 2", "ми́мо апте́ки, ми́мо кио́ска", "ngang qua hiệu thuốc, qua ki-ốt"],
+            ["че́рез", "cách 4", "че́рез сквер, че́рез двор", "xuyên qua vườn hoa, qua sân"],
+            [
+              "вокру́г",
+              "cách 2",
+              "вокру́г до́ма, вокру́г скве́ра",
+              "vòng quanh ngôi nhà, quanh vườn hoa"
+            ],
+            ["по", "cách 3", "по у́лице, по тротуа́ру", "dọc theo phố, trên vỉa hè"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "че́рез + cách 4, không phải cách 6",
+          "text": "Người học hay nói «че́рез па́рке». Đúng: че́рез парк (cách 4, giống cách 1 với danh từ bất động vật giống đực), че́рез пло́щадь, че́рез у́лицу."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Мы прошли́ че́рез двор.",
+              "vi": "Chúng tôi đi xuyên qua sân."
+            },
+            {
+              "ru": "Авто́бус прое́хал ми́мо остано́вки.",
+              "vi": "Xe buýt chạy qua bến mà không dừng."
+            },
+            {
+              "ru": "Де́ти бе́гают вокру́г фонта́на.",
+              "vi": "Bọn trẻ chạy quanh đài phun nước."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Qua» trong tiếng Việt có thể là ми́мо (ngang qua), че́рез (xuyên qua) hoặc пере- (sang bên kia). Hãy hình dung đường đi: không vào bên trong là ми́мо, đi bên trong là че́рез."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm quá khứ: прошла́, перешла́, обошла́",
+    "id": "b1-09.pr.past-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Quá khứ của пройти́, перейти́, обойти́ theo шёл, шла: giống đực không có đuôi, trọng âm rơi vào ё (прошёл); giống cái, trung và số nhiều có trọng âm ở đuôi (прошла́, прошло́, прошли́). Với е́хать thì trọng âm đứng yên ở gốc: прое́хал, прое́хала, прое́хали."
+      },
+      {
+        "kind": "table",
+        "caption": "So sánh",
+        "head": ["Giống đực", "Giống cái", "Số nhiều"],
+        "rows": [
+          ["прошёл", "прошла́", "прошли́"],
+          ["перешёл", "перешла́", "перешли́"],
+          ["обошёл", "обошла́", "обошли́"],
+          ["прое́хал", "прое́хала", "прое́хали"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay nhấn đều các âm tiết hoặc nhấn vào про. Hãy đọc про nhẹ và ngắn, dồn sức vào шла́: [prɐˈʂla]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Я прошла́ ми́мо апте́ки.",
+        "vi": "Tôi đi ngang qua hiệu thuốc."
+      },
+      {
+        "ru": "Мы перешли́ у́лицу.",
+        "vi": "Chúng tôi sang đường."
+      },
+      {
+        "ru": "Она́ обошла́ лу́жу.",
+        "vi": "Cô ấy đi vòng qua vũng nước."
+      },
+      {
+        "ru": "Он прошёл сто ме́тров и поверну́л нале́во.",
+        "vi": "Anh ấy đi một trăm mét rồi rẽ trái."
+      }
+    ],
+    "exercises": ["b1-09.p17", "b1-09.p18", "b1-09.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-09.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "поворо́т",
+          "right": "chỗ rẽ"
+        },
+        {
+          "left": "тротуа́р",
+          "right": "vỉa hè"
+        },
+        {
+          "left": "переу́лок",
+          "right": "ngõ"
+        },
+        {
+          "left": "забо́р",
+          "right": "hàng rào"
+        },
+        {
+          "left": "лу́жа",
+          "right": "vũng nước"
+        },
+        {
+          "left": "указа́тель",
+          "right": "biển chỉ đường"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 2,
+      "pairs": [
+        {
+          "left": "пройти́ ми́мо",
+          "right": "đi ngang qua"
+        },
+        {
+          "left": "перейти́",
+          "right": "sang bên kia"
+        },
+        {
+          "left": "обойти́",
+          "right": "đi vòng tránh"
+        },
+        {
+          "left": "прое́хать остано́вку",
+          "right": "lỡ quá bến"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 1,
+      "text": "[[0]] у́лицу у светофо́ра.",
+      "translation": "Sang đường ở chỗ đèn giao thông.",
+      "gaps": [
+        {
+          "answers": ["Перейди́те"],
+          "options": ["Перейди́те", "Обойди́те", "Пройди́те"],
+          "traps": [
+            {
+              "answer": "Обойди́те",
+              "explain": "обойти́ là đi vòng tránh, không phải sang bên kia đường."
+            },
+            {
+              "answer": "Пройди́те",
+              "explain": "пройти́ у́лицу là đi dọc hết phố; «sang đường» là перейти́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 1,
+      "text": "Осторо́жно, лу́жа! [[0]] её!",
+      "translation": "Cẩn thận, vũng nước! Đi vòng qua nó!",
+      "gaps": [
+        {
+          "answers": ["Обойди́"],
+          "options": ["Обойди́", "Перейди́", "Пройди́"],
+          "traps": [
+            {
+              "answer": "Перейди́",
+              "explain": "перейти́ лу́жу là bước ngang qua vũng nước, ngược với ý tránh nó."
+            },
+            {
+              "answer": "Пройди́",
+              "explain": "Muốn tránh vật cản → обойти́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 2,
+      "text": "Я чита́ла и [[0]] свою́ остано́вку.",
+      "translation": "Tôi mải đọc nên lỡ quá bến của mình.",
+      "gaps": [
+        {
+          "answers": ["прое́хала"],
+          "options": ["прое́хала", "перее́хала", "объе́хала"],
+          "traps": [
+            {
+              "answer": "перее́хала",
+              "explain": "перее́хать là sang bên kia hoặc chuyển nhà."
+            },
+            {
+              "answer": "объе́хала",
+              "explain": "объе́хать là đi vòng tránh."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p06",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 2,
+      "text": "Ка́ждый день я [[0]] ми́мо э́того кафе́.",
+      "translation": "Ngày nào tôi cũng đi ngang qua quán cà phê này.",
+      "gaps": [
+        {
+          "answers": ["прохожу́"],
+          "options": ["прохожу́", "пройду́", "прошла́"],
+          "traps": [
+            {
+              "answer": "пройду́",
+              "explain": "Việc lặp lại hằng ngày → НСВ: прохожу́."
+            },
+            {
+              "answer": "прошла́",
+              "explain": "Câu ở hiện tại (ка́ждый день) → прохожу́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 2,
+      "text": "Мы [[0]] в но́вую кварти́ру в ма́е.",
+      "translation": "Chúng tôi chuyển sang căn hộ mới vào tháng Năm.",
+      "gaps": [
+        {
+          "answers": ["перее́хали"],
+          "options": ["перее́хали", "прое́хали", "объе́хали"],
+          "traps": [
+            {
+              "answer": "прое́хали",
+              "explain": "прое́хать là đi qua; «chuyển nhà» là перее́хать."
+            },
+            {
+              "answer": "объе́хали",
+              "explain": "объе́хать là đi vòng tránh."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p08",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+      "difficulty": 1,
+      "text": "Пройди́те [[0]] апте́ки и поверни́те нале́во.",
+      "translation": "Đi ngang qua hiệu thuốc rồi rẽ trái.",
+      "gaps": [
+        {
+          "answers": ["ми́мо"],
+          "options": ["ми́мо", "че́рез", "по"],
+          "traps": [
+            {
+              "answer": "че́рез",
+              "explain": "че́рез + cách 4; апте́ки là cách 2, và không đi xuyên qua hiệu thuốc."
+            },
+            {
+              "answer": "по",
+              "explain": "по + cách 3: по апте́ке là đi lại trong hiệu thuốc."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+      "difficulty": 2,
+      "text": "Мы прошли́ че́рез [[0]].",
+      "translation": "Chúng tôi đi xuyên qua vườn hoa.",
+      "gaps": [
+        {
+          "answers": ["сквер"],
+          "options": ["сквер", "скве́ре", "скве́ра"],
+          "traps": [
+            {
+              "answer": "скве́ре",
+              "explain": "че́рез + cách 4: сквер. скве́ре là cách 6."
+            },
+            {
+              "answer": "скве́ра",
+              "explain": "скве́ра là cách 2, đi với ми́мо, вокру́г."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+      "difficulty": 2,
+      "text": "Де́ти бе́гают вокру́г [[0]].",
+      "translation": "Bọn trẻ chạy quanh đài phun nước.",
+      "gaps": [
+        {
+          "answers": ["фонта́на"],
+          "options": ["фонта́на", "фонта́н", "фонта́ну"],
+          "traps": [
+            {
+              "answer": "фонта́н",
+              "explain": "вокру́г + cách 2: фонта́на."
+            },
+            {
+              "answer": "фонта́ну",
+              "explain": "вокру́г + cách 2, không phải cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p11",
+      "type": "inflect",
+      "instruction": "Viết danh từ ở dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+      "difficulty": 2,
+      "text": "Иди́те по [[0]], пото́м пройди́те ми́мо [[1]] и че́рез [[2]].",
+      "translation": "Đi dọc theo vỉa hè, rồi đi ngang qua công trường và xuyên qua sân.",
+      "gaps": [
+        {
+          "base": "тротуа́р",
+          "form": "cách 3",
+          "answers": ["тротуа́ру"],
+          "traps": [
+            {
+              "answer": "тротуа́ре",
+              "explain": "по + cách 3: тротуа́ру."
+            }
+          ]
+        },
+        {
+          "base": "стро́йка",
+          "form": "cách 2",
+          "answers": ["стро́йки"],
+          "traps": [
+            {
+              "answer": "стро́йку",
+              "explain": "ми́мо + cách 2: стро́йки."
+            }
+          ]
+        },
+        {
+          "base": "двор",
+          "form": "cách 4",
+          "answers": ["двор"],
+          "traps": [
+            {
+              "answer": "дворе́",
+              "explain": "че́рез + cách 4: двор."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 2,
+      "prompt": "Câu nào nghĩa là «Taxi đi vòng tránh chỗ tắc»?",
+      "options": [
+        {
+          "text": "Такси́ объе́хало про́бку.",
+          "correct": true,
+          "explain": "объе́хать что: đi xe vòng tránh."
+        },
+        {
+          "text": "Такси́ перее́хало про́бку.",
+          "correct": false,
+          "explain": "перее́хать: sang bên kia; không hợp với про́бка."
+        },
+        {
+          "text": "Такси́ обошло́ про́бку.",
+          "correct": false,
+          "explain": "обойти́ là đi bộ; taxi đi xe → объе́хать."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 2,
+      "source": "Я прохожу́ ми́мо апте́ки.",
+      "task": "Chuyển sang quá khứ, СВ, chủ ngữ nữ (một lần, đã xong).",
+      "answers": ["Я прошла́ ми́мо апте́ки."],
+      "traps": [
+        {
+          "answer": "Я проходи́ла ми́мо апте́ки.",
+          "explain": "Một lần, đã xong → СВ: прошла́."
+        },
+        {
+          "answer": "Я прошёл ми́мо апте́ки.",
+          "explain": "Chủ ngữ nữ → прошла́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+      "difficulty": 2,
+      "explain": "че́рез + cách 4: парк.",
+      "sentence": "Мы пошли́ домо́й че́рез па́рке.",
+      "errorIndex": 4,
+      "corrections": ["парк"],
+      "translation": "Chúng tôi về nhà qua công viên.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 2,
+      "sentence": "По́сле скве́ра поверни́те нале́во, в переу́лок.",
+      "translation": "Sau vườn hoa, rẽ trái vào ngõ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-09.g.pro-pere-ob",
+      "difficulty": 2,
+      "prompt": "Đi thêm một trăm mét nữa rồi sang đường.",
+      "answers": [
+        "Пройди́те ещё сто ме́тров и перейди́те у́лицу.",
+        "Пройди́ ещё сто ме́тров и перейди́ у́лицу.",
+        "Пройди́те ещё сто ме́тров, пото́м перейди́те у́лицу.",
+        "Пройди́ ещё сто ме́тров, пото́м перейди́ у́лицу."
+      ],
+      "traps": [
+        {
+          "answer": "Иди́те ещё сто ме́тров и перейди́те у́лицу.",
+          "explain": "Đi được một quãng đường → пройти́: пройди́те сто ме́тров."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Она́ прошла́ ми́мо апте́ки."
+      },
+      "prompt": "Trọng âm của прошла́ ở đâu?",
+      "options": [
+        {
+          "text": "прошла́ (ở шла)",
+          "correct": true,
+          "explain": "Quá khứ giống cái của пройти́ nhấn ở đuôi: прошла́."
+        },
+        {
+          "text": "про́шла (ở про)",
+          "correct": false,
+          "explain": "про đọc nhẹ, không nhấn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "прошла́, перешли́, обошла́, прое́хала, поверну́ла, перее́хали, повора́чивать, переу́лок.",
+      "words": [
+        "прошла́",
+        "перешли́",
+        "обошла́",
+        "прое́хала",
+        "поверну́ла",
+        "перее́хали",
+        "повора́чивать",
+        "переу́лок"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong nhóm nào cả ba dạng đều nhấn ở đuôi?",
+      "options": [
+        {
+          "text": "прошла́, перешли́, обошло́",
+          "correct": true,
+          "explain": "Quá khứ của -йти: giống cái, trung, số nhiều nhấn ở đuôi."
+        },
+        {
+          "text": "прое́хала, перее́хали, объе́хало",
+          "correct": false,
+          "explain": "Quá khứ của е́хать nhấn ở gốc (е́)."
+        },
+        {
+          "text": "прошёл, перешёл, обошёл",
+          "correct": false,
+          "explain": "Giống đực nhấn ở ё, không có đuôi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Иди́те по [[0]] «Вы́ход в го́род».",
+      "translation": "Đi theo biển chỉ dẫn «Lối ra thành phố».",
+      "gaps": [
+        {
+          "answers": ["указа́телям"],
+          "options": ["указа́телям", "поворо́там", "забо́рам"],
+          "traps": [
+            {
+              "answer": "поворо́там",
+              "explain": "поворо́т: chỗ rẽ."
+            },
+            {
+              "answer": "забо́рам",
+              "explain": "забо́р: hàng rào."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Апте́ка в двух шага́х от до́ма» nghĩa là gì?",
+      "options": [
+        {
+          "text": "Hiệu thuốc ở rất gần nhà.",
+          "correct": true,
+          "explain": "в двух шага́х: rất gần."
+        },
+        {
+          "text": "Hiệu thuốc cách nhà hai dãy phố.",
+          "correct": false,
+          "explain": "Hai dãy phố là в двух кварта́лах."
+        },
+        {
+          "text": "Hiệu thuốc ở sau nhà.",
+          "correct": false,
+          "explain": "Sau nhà là за до́мом."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các chỉ dẫn theo đúng đường đi trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Иди́те пря́мо по э́той у́лице.",
+        "Пройди́те ми́мо апте́ки и ми́мо кио́ска.",
+        "У светофо́ра перейди́те у́лицу.",
+        "Пройди́те че́рез сквер.",
+        "Поверни́те нале́во, в переу́лок."
+      ],
+      "translation": [
+        "Đi thẳng theo phố này.",
+        "Đi ngang qua hiệu thuốc và ki-ốt.",
+        "Đến đèn giao thông thì sang đường.",
+        "Đi xuyên qua vườn hoa.",
+        "Rẽ trái vào ngõ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Ни́на живёт в общежи́тии. Ка́ждое у́тро она́ прохо́дит че́рез двор, перехо́дит у́лицу и идёт ми́мо стро́йки к метро́. Вчера́ у стро́йки поста́вили забо́р, и тепе́рь все обхо́дят её по друго́й стороне́ у́лицы. Ни́на говори́т, что доро́га ста́ла длинне́е на пять мину́т.",
+      "translation": "Nina sống ở ký túc xá. Sáng nào cô ấy cũng đi xuyên qua sân, sang đường và đi ngang qua công trường để đến ga tàu điện ngầm. Hôm qua người ta dựng hàng rào ở công trường, và bây giờ mọi người đi vòng sang phía bên kia đường. Nina nói rằng đường đi dài thêm năm phút.",
+      "statements": [
+        {
+          "text": "Nina đi xuyên qua sân mỗi sáng.",
+          "answer": "true",
+          "explain": "Ка́ждое у́тро она́ прохо́дит че́рез двор."
+        },
+        {
+          "text": "Bây giờ Nina đi xe buýt đến ga.",
+          "answer": "false",
+          "explain": "Mọi người đi bộ vòng sang bên kia đường (обхо́дят), không nói về xe buýt."
+        },
+        {
+          "text": "Công trường sẽ xong vào mùa hè.",
+          "answer": "ni",
+          "explain": "Bài không nói khi nào công trường xong."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+      "difficulty": 2,
+      "prompt": "Chúng tôi đi xuyên qua sân và đi ngang qua công trường.",
+      "answers": [
+        "Мы прошли́ че́рез двор и ми́мо стро́йки.",
+        "Мы прошли́ че́рез двор и прошли́ ми́мо стро́йки.",
+        "Мы прохо́дим че́рез двор и ми́мо стро́йки.",
+        "Мы прошли́ че́рез двор, а пото́м ми́мо стро́йки."
+      ],
+      "traps": [
+        {
+          "answer": "Мы прошли́ че́рез дво́ра и ми́мо стро́йки.",
+          "explain": "че́рез + cách 4: двор."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn muốn hỏi đường lịch sự đến thư viện. Bạn nói:",
+      "options": [
+        {
+          "text": "Извини́те, вы не подска́жете, как пройти́ к библиоте́ке?",
+          "correct": true,
+          "explain": "Câu hỏi đường lịch sự, quen dùng."
+        },
+        {
+          "text": "Где библиоте́ка? Говори́!",
+          "correct": false,
+          "explain": "Mệnh lệnh ở ngôi ты với người lạ là bất lịch sự."
+        },
+        {
+          "text": "Извини́те, как прое́хать к библиоте́ке пешко́м?",
+          "correct": false,
+          "explain": "прое́хать là đi xe, mâu thuẫn với пешко́м."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: lời nhắn chỉ đường đến ký túc xá",
+    "intro": "Một bạn cùng ký túc xá gửi tin nhắn thoại chỉ đường cho Linh.",
+    "audio": [
+      {
+        "ru": "Приве́т, Линь! Объясня́ю, как дойти́ до общежи́тия. Ты вы́йдешь из метро́ и уви́дишь большо́й магази́н. Пройди́ ми́мо магази́на, пото́м перейди́ у́лицу по подзе́мному перехо́ду. Да́льше иди́ пря́мо метро́в две́сти. Спра́ва бу́дет большо́й двор. Пройди́ че́рез двор — так быстре́е. Общежи́тие — э́то зелёное зда́ние за дворо́м. Е́сли заблу́дишься, позвони́ мне!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chào Linh! Mình giải thích cách đi đến ký túc xá nhé. Cậu ra khỏi ga tàu điện ngầm sẽ thấy một cửa hàng lớn. Đi ngang qua cửa hàng, rồi sang đường bằng hầm đi bộ. Sau đó đi thẳng khoảng hai trăm mét. Bên phải sẽ có một khoảng sân lớn. Đi xuyên qua sân, như thế nhanh hơn. Ký túc xá là toà nhà màu xanh lá ở sau sân. Nếu bị lạc thì gọi cho mình nhé!",
+    "exercises": [
+      {
+        "id": "b1-09.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Приве́т, Линь! Объясня́ю, как дойти́ до общежи́тия. Ты вы́йдешь из метро́ и уви́дишь большо́й магази́н. Пройди́ ми́мо магази́на, пото́м перейди́ у́лицу по подзе́мному перехо́ду. Да́льше иди́ пря́мо метро́в две́сти. Спра́ва бу́дет большо́й двор. Пройди́ че́рез двор — так быстре́е. Общежи́тие — э́то зелёное зда́ние за дворо́м. Е́сли заблу́дишься, позвони́ мне!",
+          "voice": "xenia"
+        },
+        "prompt": "Ra khỏi ga, Linh sẽ thấy gì?",
+        "options": [
+          {
+            "text": "Một cửa hàng lớn",
+            "correct": true,
+            "explain": "уви́дишь большо́й магази́н."
+          },
+          {
+            "text": "Một hiệu thuốc",
+            "correct": false,
+            "explain": "Bài không nói về hiệu thuốc."
+          },
+          {
+            "text": "Ký túc xá",
+            "correct": false,
+            "explain": "Ký túc xá ở cuối đường."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т, Линь! Объясня́ю, как дойти́ до общежи́тия. Ты вы́йдешь из метро́ и уви́дишь большо́й магази́н. Пройди́ ми́мо магази́на, пото́м перейди́ у́лицу по подзе́мному перехо́ду. Да́льше иди́ пря́мо метро́в две́сти. Спра́ва бу́дет большо́й двор. Пройди́ че́рез двор — так быстре́е. Общежи́тие — э́то зелёное зда́ние за дворо́м. Е́сли заблу́дишься, позвони́ мне!",
+          "voice": "xenia"
+        },
+        "prompt": "Linh sang đường bằng cách nào?",
+        "options": [
+          {
+            "text": "Bằng hầm đi bộ",
+            "correct": true,
+            "explain": "перейди́ у́лицу по подзе́мному перехо́ду."
+          },
+          {
+            "text": "Ở chỗ đèn giao thông",
+            "correct": false,
+            "explain": "Bài nói hầm đi bộ."
+          },
+          {
+            "text": "Không cần sang đường",
+            "correct": false,
+            "explain": "Có sang đường: перейди́ у́лицу."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т, Линь! Объясня́ю, как дойти́ до общежи́тия. Ты вы́йдешь из метро́ и уви́дишь большо́й магази́н. Пройди́ ми́мо магази́на, пото́м перейди́ у́лицу по подзе́мному перехо́ду. Да́льше иди́ пря́мо метро́в две́сти. Спра́ва бу́дет большо́й двор. Пройди́ че́рез двор — так быстре́е. Общежи́тие — э́то зелёное зда́ние за дворо́м. Е́сли заблу́дишься, позвони́ мне!",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao nên đi xuyên qua sân?",
+        "options": [
+          {
+            "text": "Vì như thế nhanh hơn",
+            "correct": true,
+            "explain": "так быстре́е."
+          },
+          {
+            "text": "Vì đường kia đang sửa",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          },
+          {
+            "text": "Vì sân rất đẹp",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Пройди́ че́рез двор.",
+          "voice": "xenia"
+        },
+        "answers": ["Пройди́ че́рез двор."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: chỉ đường",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý trọng âm ở đuôi: прошла́, перешли́.",
+    "lines": [
+      {
+        "ru": "Извини́те, вы не подска́жете, как пройти́ к библиоте́ке?",
+        "vi": "Xin lỗi, chị chỉ giúp đường đến thư viện được không?"
+      },
+      {
+        "ru": "Иди́те пря́мо, пото́м поверни́те нале́во.",
+        "vi": "Đi thẳng, rồi rẽ trái."
+      },
+      {
+        "ru": "Пройди́те ми́мо апте́ки и перейди́те у́лицу.",
+        "vi": "Đi ngang qua hiệu thuốc rồi sang đường."
+      },
+      {
+        "ru": "Пройди́те че́рез сквер, так быстре́е.",
+        "vi": "Đi xuyên qua vườn hoa, như thế nhanh hơn."
+      },
+      {
+        "ru": "Я прошла́ поворо́т и заблуди́лась.",
+        "vi": "Tôi đi quá chỗ rẽ và bị lạc."
+      }
+    ],
+    "tasks": [
+      "Chỉ đường từ ga tàu điện ngầm (hoặc bến xe buýt) gần nhất đến nhà bạn, dùng ít nhất ba trong số пройти́, перейти́, обойти́, поверну́ть.",
+      "Đóng vai: một người hỏi đường đến hiệu thuốc, bạn trả lời bằng ми́мо, че́рез, по.",
+      "Kể về một lần bạn bị lạc: bạn đã đi qua đâu, lỡ chỗ rẽ nào, hỏi ai."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: chỉ đường cho bạn",
+    "exercises": [
+      {
+        "id": "b1-09.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Một người bạn sắp đến chơi lần đầu. Viết tin nhắn 70–100 từ chỉ đường từ ga tàu điện ngầm (hoặc bến xe buýt) đến nhà bạn. Dùng ít nhất ba động từ có tiền tố (пройти́, перейти́, обойти́, поверну́ть…) và ba giới từ ми́мо, че́рез, по, вокру́г.",
+        "sample": "Приве́т! Вот как дойти́ до моего́ до́ма. Ты вы́йдешь из метро́ и пойдёшь пря́мо по у́лице. Пройди́ ми́мо апте́ки и ми́мо кафе́. У светофо́ра перейди́ у́лицу. Там бу́дет сквер — пройди́ че́рез него́, так быстре́е. Пото́м поверни́ нале́во, в переу́лок. Сейча́с там стро́йка, на тротуа́ре забо́р, обойди́ его́. Мой дом — второ́й спра́ва, жёлтый, его́ тру́дно не заме́тить. Вход со двора́. Е́сли заблу́дишься, посмотри́ в навига́торе и́ли позвони́ мне. До встре́чи!",
+        "sampleTranslation": "Chào cậu! Đây là cách đến nhà mình. Cậu ra khỏi ga tàu điện ngầm rồi đi thẳng theo phố. Đi ngang qua hiệu thuốc và quán cà phê. Đến đèn giao thông thì sang đường. Ở đó có một vườn hoa, cậu đi xuyên qua, như thế nhanh hơn. Rồi rẽ trái vào ngõ. Bây giờ ở đó có công trường, trên vỉa hè có hàng rào, cậu đi vòng qua nhé. Nhà mình là ngôi nhà thứ hai bên phải, màu vàng, rất dễ thấy. Lối vào từ trong sân. Nếu bị lạc thì xem ứng dụng chỉ đường hoặc gọi mình. Hẹn gặp nhé!",
+        "criteria": [
+          "Có ít nhất ba động từ có tiền tố, đúng nghĩa (про-, пере-, об-, по-).",
+          "Giới từ đi đúng cách: ми́мо, вокру́г + cách 2; че́рез + cách 4; по + cách 3.",
+          "Dùng mệnh lệnh thức СВ cho từng bước (пройди́, перейди́, поверни́).",
+          "Có mốc để nhận ra đường (cửa hàng, đèn giao thông, màu nhà…).",
+          "Từ 70 từ trở lên."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-09.g.pro-pere-ob",
+        "difficulty": 2,
+        "prompt": "Tôi lỡ quá bến và đi bộ quay lại.",
+        "answers": [
+          "Я прое́хала остано́вку и пошла́ наза́д пешко́м.",
+          "Я прое́хал остано́вку и пошёл наза́д пешко́м.",
+          "Я прое́хала свою́ остано́вку и пошла́ наза́д пешко́м.",
+          "Я прое́хал свою́ остано́вку и пошёл наза́д пешко́м.",
+          "Я прое́хала остано́вку и верну́лась пешко́м.",
+          "Я прое́хал остано́вку и верну́лся пешко́м."
+        ],
+        "traps": [
+          {
+            "answer": "Я перее́хала остано́вку и пошла́ наза́д пешко́м.",
+            "explain": "«Lỡ quá bến» là прое́хать остано́вку."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: hỏi đường và địa chỉ ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Khi hỏi đường, người Nga hay mở đầu bằng «Извини́те, вы не подска́жете…?» (Xin lỗi, anh / chị có thể chỉ giúp…?). Câu hỏi có не nghe mềm và lịch sự hơn «Где…?». Người được hỏi thường chỉ đường rất chi tiết, kèm mốc: hiệu thuốc, đèn giao thông, màu của toà nhà."
+      },
+      {
+        "kind": "p",
+        "text": "Địa chỉ ở các thành phố lớn của Nga thường có số nhà và thêm ко́рпус (toà, khu) hoặc строе́ние (công trình phụ), ví dụ «дом 5, ко́рпус 2». Nhiều toà chung cư có lối vào từ trong sân (вход со двора́), nên khách lần đầu hay đi vòng quanh nhà mới tìm ra cửa."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, người ta hay chỉ đường theo ngõ, ngách, số nhà và «rẽ ở quán…». Ở Nga, mốc hay dùng là ga tàu điện ngầm, bến xe buýt, sân và dãy phố (кварта́л): «два кварта́ла пря́мо» là đi thẳng hai dãy phố."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["пройти́ / проходи́ть ми́мо + cách 2", "đi ngang qua", "Пройди́те ми́мо апте́ки."],
+        ["пройти́ че́рез + cách 4", "đi xuyên qua", "Пройди́те че́рез сквер."],
+        ["прое́хать остано́вку", "lỡ quá bến", "Я прое́хала остано́вку."],
+        ["перейти́ / перее́хать + cách 4", "sang bên kia", "Перейди́те у́лицу. Мы перее́хали мост."],
+        ["перее́хать в + cách 4", "chuyển nhà", "Мы перее́хали в но́вую кварти́ру."],
+        ["обойти́ / объе́хать + cách 4", "đi vòng tránh", "Обойди́те лу́жу. Такси́ объе́хало про́бку."],
+        ["вокру́г + cách 2; по + cách 3", "vòng quanh; dọc theo", "вокру́г до́ма; по тротуа́ру"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-09.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-09.g.pro-pere-ob",
+        "difficulty": 1,
+        "text": "[[0]] у́лицу то́лько на зелёный свет!",
+        "translation": "Chỉ sang đường khi đèn xanh!",
+        "gaps": [
+          {
+            "answers": ["Переходи́те"],
+            "options": ["Переходи́те", "Обходи́те", "Проходи́те"],
+            "traps": [
+              {
+                "answer": "Обходи́те",
+                "explain": "обходи́ть là đi vòng tránh."
+              },
+              {
+                "answer": "Проходи́те",
+                "explain": "Sang đường → переходи́ть."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-09.g.pro-pere-ob",
+        "difficulty": 2,
+        "text": "Я не заме́тила поворо́т и [[0]] да́льше.",
+        "translation": "Tôi không để ý chỗ rẽ và đi quá.",
+        "gaps": [
+          {
+            "answers": ["прошла́"],
+            "options": ["прошла́", "перешла́", "обошла́"],
+            "traps": [
+              {
+                "answer": "перешла́",
+                "explain": "перешла́ là sang bên kia."
+              },
+              {
+                "answer": "обошла́",
+                "explain": "обошла́ là đi vòng tránh."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-09.g.pro-pere-ob",
+        "difficulty": 2,
+        "text": "Такси́ [[0]] про́бку.",
+        "translation": "Taxi đi vòng tránh chỗ tắc.",
+        "gaps": [
+          {
+            "answers": ["объе́хало"],
+            "options": ["объе́хало", "объезжа́ло", "обошло́"],
+            "traps": [
+              {
+                "answer": "объезжа́ло",
+                "explain": "Một lần, đã xong → СВ: объе́хало."
+              },
+              {
+                "answer": "обошло́",
+                "explain": "Xe đi → объе́хать, không phải обойти́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t04",
+        "type": "gap",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+        "difficulty": 1,
+        "text": "Мы прошли́ [[0]] сквер.",
+        "translation": "Chúng tôi đi xuyên qua vườn hoa.",
+        "gaps": [
+          {
+            "answers": ["че́рез"],
+            "options": ["че́рез", "ми́мо", "вокру́г"],
+            "traps": [
+              {
+                "answer": "ми́мо",
+                "explain": "ми́мо + cách 2: ми́мо скве́ра."
+              },
+              {
+                "answer": "вокру́г",
+                "explain": "вокру́г + cách 2: вокру́г скве́ра."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+        "difficulty": 2,
+        "text": "Авто́бус прое́хал ми́мо [[0]].",
+        "translation": "Xe buýt chạy ngang qua bến.",
+        "gaps": [
+          {
+            "answers": ["остано́вки"],
+            "options": ["остано́вки", "остано́вку", "остано́вке"],
+            "traps": [
+              {
+                "answer": "остано́вку",
+                "explain": "ми́мо + cách 2: остано́вки."
+              },
+              {
+                "answer": "остано́вке",
+                "explain": "ми́мо + cách 2, không phải cách 6."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Тротуа́р» là:",
+        "options": [
+          {
+            "text": "vỉa hè",
+            "correct": true,
+            "explain": "тротуа́р: vỉa hè."
+          },
+          {
+            "text": "ngõ",
+            "correct": false,
+            "explain": "Ngõ là переу́лок."
+          },
+          {
+            "text": "sân",
+            "correct": false,
+            "explain": "Sân là двор."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Trái nghĩa với впереди́ là:",
+        "options": [
+          {
+            "text": "позади́",
+            "correct": true,
+            "explain": "впереди́ (phía trước) ↔ позади́ (phía sau)."
+          },
+          {
+            "text": "напро́тив",
+            "correct": false,
+            "explain": "напро́тив: đối diện."
+          },
+          {
+            "text": "ря́дом",
+            "correct": false,
+            "explain": "ря́дом: bên cạnh."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-09.g.pro-pere-ob",
+        "difficulty": 2,
+        "source": "Мы перехо́дим у́лицу.",
+        "task": "Chuyển sang quá khứ, СВ (một lần, đã xong).",
+        "answers": ["Мы перешли́ у́лицу."],
+        "traps": [
+          {
+            "answer": "Мы переходи́ли у́лицу.",
+            "explain": "Một lần, đã xong → СВ: перешли́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+        "difficulty": 2,
+        "prompt": "Đi ngang qua hiệu thuốc rồi rẽ phải.",
+        "answers": [
+          "Пройди́те ми́мо апте́ки и поверни́те напра́во.",
+          "Пройди́ ми́мо апте́ки и поверни́ напра́во.",
+          "Пройди́те ми́мо апте́ки, пото́м поверни́те напра́во.",
+          "Пройди́ ми́мо апте́ки, пото́м поверни́ напра́во."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-09.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-09.g.mimo-cherez-vokrug",
+        "difficulty": 2,
+        "explain": "вокру́г + cách 2: до́ма.",
+        "sentence": "Мы обошли́ вокру́г до́му.",
+        "errorIndex": 3,
+        "corrections": ["до́ма"],
+        "translation": "Chúng tôi đi vòng quanh ngôi nhà.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "motion": [
+    {
+      "id": "b1-09.m01",
+      "route": "pass",
+      "mode": "foot",
+      "text": "Я [[0]] ми́мо апте́ки и не зашла́.",
+      "translation": "Tôi đi ngang qua hiệu thuốc mà không ghé vào.",
+      "verb": "projti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "прошла́",
+          "correct": true,
+          "explain": "Đi ngang qua, không dừng → прошла́ ми́мо."
+        },
+        {
+          "text": "перешла́",
+          "correct": false,
+          "explain": "перешла́ là sang bên kia."
+        },
+        {
+          "text": "обошла́",
+          "correct": false,
+          "explain": "обошла́ là đi vòng tránh."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.m02",
+      "route": "pass",
+      "mode": "vehicle",
+      "text": "Авто́бус [[0]] ми́мо на́шего до́ма ка́ждые де́сять мину́т.",
+      "translation": "Cứ mười phút xe buýt lại chạy ngang qua nhà chúng tôi.",
+      "verb": "proezzhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "проезжа́ет",
+          "correct": true,
+          "explain": "Đi xe ngang qua, lặp lại → проезжа́ет (НСВ)."
+        },
+        {
+          "text": "прохо́дит",
+          "correct": false,
+          "explain": "прохо́дит là đi bộ; xe chạy qua → проезжа́ет."
+        },
+        {
+          "text": "прое́дет",
+          "correct": false,
+          "explain": "Lặp lại mỗi mười phút → НСВ: проезжа́ет."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.m03",
+      "route": "cross",
+      "mode": "foot",
+      "text": "Мы [[0]] у́лицу у светофо́ра.",
+      "translation": "Chúng tôi sang đường ở chỗ đèn giao thông.",
+      "verb": "perejti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "перешли́",
+          "correct": true,
+          "explain": "Sang bên kia đường → перешли́."
+        },
+        {
+          "text": "прошли́",
+          "correct": false,
+          "explain": "прошли́ у́лицу là đi dọc hết phố."
+        },
+        {
+          "text": "обошли́",
+          "correct": false,
+          "explain": "обошли́ là đi vòng tránh."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.m04",
+      "route": "cross",
+      "mode": "vehicle",
+      "text": "Мы [[0]] мост и уви́дели вокза́л.",
+      "translation": "Chúng tôi qua cầu và nhìn thấy nhà ga.",
+      "verb": "pereekhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "перее́хали",
+          "correct": true,
+          "explain": "Đi xe sang bên kia cầu → перее́хали."
+        },
+        {
+          "text": "перешли́",
+          "correct": false,
+          "explain": "перешли́ là đi bộ; ở đây đi xe."
+        },
+        {
+          "text": "объе́хали",
+          "correct": false,
+          "explain": "объе́хали là đi vòng tránh."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.m05",
+      "route": "circle",
+      "mode": "foot",
+      "text": "На тротуа́ре была́ лу́жа, и я её [[0]].",
+      "translation": "Trên vỉa hè có vũng nước, và tôi đi vòng qua nó.",
+      "verb": "obojti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "обошла́",
+          "correct": true,
+          "explain": "Đi vòng tránh vật cản → обошла́."
+        },
+        {
+          "text": "прошла́",
+          "correct": false,
+          "explain": "прошла́ лу́жу: đi thẳng qua vũng nước, bị ướt chân."
+        },
+        {
+          "text": "перешла́",
+          "correct": false,
+          "explain": "перешла́ là sang bên kia."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.m06",
+      "route": "circle",
+      "mode": "vehicle",
+      "text": "Такси́ [[0]] про́бку по ма́ленькой у́лице.",
+      "translation": "Taxi đi vòng tránh chỗ tắc qua một con phố nhỏ.",
+      "verb": "obekhat",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "объе́хало",
+          "correct": true,
+          "explain": "Xe đi vòng tránh → объе́хало."
+        },
+        {
+          "text": "обошло́",
+          "correct": false,
+          "explain": "обойти́ là đi bộ."
+        },
+        {
+          "text": "прое́хало",
+          "correct": false,
+          "explain": "прое́хало про́бку: chạy qua chỗ tắc, không tránh."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.m07",
+      "route": "pass",
+      "mode": "foot",
+      "text": "Не [[0]] ми́мо, зайди́ к нам на чай!",
+      "translation": "Đừng đi ngang qua, ghé vào nhà mình uống trà đi!",
+      "verb": "projti",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "проходи́",
+          "correct": true,
+          "explain": "Lời mời, phủ định → НСВ: не проходи́ ми́мо."
+        },
+        {
+          "text": "пройди́",
+          "correct": false,
+          "explain": "Mệnh lệnh phủ định thường dùng НСВ: не проходи́."
+        },
+        {
+          "text": "переходи́",
+          "correct": false,
+          "explain": "переходи́ là sang bên kia."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-09.m08",
+      "route": "circle",
+      "mode": "foot",
+      "text": "Пе́ред стро́йкой забо́р, его́ на́до [[0]].",
+      "translation": "Trước công trường có hàng rào, phải đi vòng qua nó.",
+      "verb": "obhodit",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "обойти́",
+          "correct": true,
+          "explain": "Một lần, cần đi vòng tránh → обойти́."
+        },
+        {
+          "text": "пройти́",
+          "correct": false,
+          "explain": "Không đi xuyên qua hàng rào được."
+        },
+        {
+          "text": "перейти́",
+          "correct": false,
+          "explain": "перейти́ забо́р không dùng; muốn tránh → обойти́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/json/lexicon.schema.json",
   "level": "b1",
-  "description": "Từ bổ sung cấp B1 dùng trong ngân hàng câu hỏi xếp lớp. Khi soạn các Unit B1, chuyển từ tương ứng vào unit.json.",
+  "description": "Từ bổ sung cấp B1: từ trong ngân hàng câu hỏi xếp lớp và từ dùng trong Unit B1 nhưng không nằm trong danh sách từ mới của Unit. Khi một từ trở thành từ mới của Unit, chuyển nó vào unit.json.",
   "entries": [
     {
       "id": "uchastvovat",
@@ -38,44 +38,11 @@
       "reviewer": null
     },
     {
-      "id": "uspet",
-      "ru": "успе́ть",
-      "ipa": "ʊˈspʲetʲ",
-      "vi": ["kịp"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "успе́ю",
-        "pres2sg": "успе́ешь",
-        "pres3pl": "успе́ют"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
       "id": "vpervye",
       "ru": "впервы́е",
       "ipa": "fpʲɪrˈvɨjə",
       "vi": ["lần đầu tiên"],
       "pos": "adv",
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
-      "id": "spetsialnost",
-      "ru": "специа́льность",
-      "ipa": "spʲɪt͡sɨˈalʲnəsʲtʲ",
-      "vi": ["chuyên ngành"],
-      "pos": "noun",
-      "gender": "f",
-      "forms": {
-        "genSg": "специа́льности",
-        "nomPl": "специа́льности"
-      },
       "examples": [],
       "tags": [],
       "reviewed": false,
@@ -143,23 +110,6 @@
       "reviewer": null
     },
     {
-      "id": "podoyti",
-      "ru": "подойти́",
-      "ipa": "pədɐjˈtʲi",
-      "vi": ["đi lại gần"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "подойду́",
-        "pres2sg": "подойдёшь",
-        "pres3pl": "подойду́т"
-      },
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
       "id": "otkryvatsya",
       "ru": "открыва́ться",
       "ipa": "ɐtkrɨˈvat͡sə",
@@ -204,23 +154,6 @@
       "ipa": "xɐˈtʲa",
       "vi": ["mặc dù", "хотя́ бы: ít nhất, dù chỉ"],
       "pos": "conj",
-      "examples": [],
-      "tags": [],
-      "reviewed": false,
-      "reviewer": null
-    },
-    {
-      "id": "privyknut",
-      "ru": "привы́кнуть",
-      "ipa": "prʲɪˈvɨknʊtʲ",
-      "vi": ["quen với"],
-      "pos": "verb",
-      "aspect": "pf",
-      "forms": {
-        "pres1sg": "привы́кну",
-        "pres2sg": "привы́кнешь",
-        "pres3pl": "привы́кнут"
-      },
       "examples": [],
       "tags": [],
       "reviewed": false,
@@ -328,6 +261,3367 @@
         "pres2sg": "посове́туешь",
         "pres3pl": "посове́туют"
       },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lin",
+      "ru": "Линь",
+      "ipa": "lʲinʲ",
+      "vi": ["Linh (tên người Việt)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekonomika",
+      "ru": "эконо́мика",
+      "ipa": "ɛkɐˈnomʲɪkə",
+      "vi": ["kinh tế, kinh tế học"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "эконо́мики"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "grazhdanka",
+      "ru": "гражда́нка",
+      "ipa": "ɡrɐʐˈdankə",
+      "vi": ["công dân (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "forms": {
+        "genSg": "гражда́нки",
+        "nomPl": "гражда́нки"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "normalno",
+      "ru": "норма́льно",
+      "ipa": "nɐrˈmalʲnə",
+      "vi": ["bình thường, ổn"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "budushchij",
+      "ru": "бу́дущий",
+      "ipa": "ˈbudʊɕːɪj",
+      "vi": ["tương lai, sắp tới"],
+      "pos": "adj",
+      "forms": {
+        "fem": "бу́дущая",
+        "neut": "бу́дущее",
+        "plural": "бу́дущие"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "test",
+      "ru": "тест",
+      "ipa": "tɛst",
+      "vi": ["bài kiểm tra, bài test"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "те́ста",
+        "nomPl": "те́сты"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rech",
+      "ru": "речь",
+      "ipa": "rʲet͡ɕ",
+      "vi": ["lời nói, tiếng nói", "bài phát biểu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ре́чи"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kholod",
+      "ru": "хо́лод",
+      "ipa": "ˈxoɫət",
+      "vi": ["cái lạnh, giá lạnh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "хо́лода"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pyatnadtsatyj",
+      "ru": "пятна́дцатый",
+      "ipa": "pʲɪtˈnat͡sətɨj",
+      "vi": ["thứ mười lăm"],
+      "pos": "num",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchenie",
+      "ru": "уче́ние",
+      "ipa": "ʊˈt͡ɕenʲɪje",
+      "vi": ["sự học"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "уче́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhe",
+      "ru": "же",
+      "ipa": "ʐɨ",
+      "vi": ["chính, mà (tiểu từ nhấn mạnh)"],
+      "pos": "part",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peresdacha",
+      "ru": "пересда́ча",
+      "ipa": "pʲɪrʲɪˈzdat͡ɕə",
+      "vi": ["kỳ thi lại"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пересда́чи",
+        "nomPl": "пересда́чи"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sozhalenie",
+      "ru": "сожале́ние",
+      "ipa": "səʐɐˈlʲenʲɪje",
+      "vi": ["sự tiếc (к сожале́нию: rất tiếc)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "сожале́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "naprimer",
+      "ru": "наприме́р",
+      "ipa": "nəprʲɪˈmʲer",
+      "vi": ["ví dụ"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvazhenie",
+      "ru": "уваже́ние",
+      "ipa": "ʊvɐˈʐenʲɪje",
+      "vi": ["sự kính trọng (С уваже́нием: Trân trọng)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "уваже́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vosemnadtsatyj",
+      "ru": "восемна́дцатый",
+      "ipa": "vəsʲɪmˈnat͡sətɨj",
+      "vi": ["thứ mười tám"],
+      "pos": "num",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zachyotnyj",
+      "ru": "зачётный",
+      "ipa": "zɐˈt͡ɕɵtnɨj",
+      "vi": ["thuộc bài kiểm tra (зачётная кни́жка: sổ điểm)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "зачётная",
+        "neut": "зачётное",
+        "plural": "зачётные"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "knizhka",
+      "ru": "кни́жка",
+      "ipa": "ˈknʲiʂkə",
+      "vi": ["cuốn sổ, cuốn sách nhỏ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "кни́жки",
+        "nomPl": "кни́жки"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zachyotka",
+      "ru": "зачётка",
+      "ipa": "zɐˈt͡ɕɵtkə",
+      "vi": ["sổ điểm của sinh viên (khẩu ngữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "зачётки",
+        "nomPl": "зачётки"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mnogie",
+      "ru": "мно́гие",
+      "ipa": "ˈmnoɡʲɪje",
+      "vi": ["nhiều (người, cái)"],
+      "pos": "pron",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dekan",
+      "ru": "дека́н",
+      "ipa": "dʲɪˈkan",
+      "vi": ["trưởng khoa"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "дека́на"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pogovorit",
+      "ru": "поговори́ть",
+      "ipa": "pəɡəvɐˈrʲitʲ",
+      "vi": ["nói chuyện (một lúc)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поговорю́",
+        "pres2sg": "поговори́шь",
+        "pres3pl": "поговоря́т",
+        "pastM": "поговори́л",
+        "pastF": "поговори́ла",
+        "pastPl": "поговори́ли"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "goryachij",
+      "ru": "горя́чий",
+      "ipa": "ɡɐˈrʲæt͡ɕɪj",
+      "vi": ["nóng (nước, đồ ăn)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "горя́чая",
+        "neut": "горя́чее",
+        "plural": "горя́чие"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prosit",
+      "ru": "проси́ть",
+      "ipa": "prɐˈsʲitʲ",
+      "vi": ["xin, đề nghị, nhờ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "прошу́",
+        "pres2sg": "про́сишь",
+        "pres3pl": "про́сят",
+        "pastM": "проси́л",
+        "pastF": "проси́ла",
+        "pastPl": "проси́ли"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "proverit",
+      "ru": "прове́рить",
+      "ipa": "prɐˈvʲerʲɪtʲ",
+      "vi": ["kiểm tra"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "прове́рю",
+        "pres2sg": "прове́ришь",
+        "pres3pl": "прове́рят",
+        "pastM": "прове́рил",
+        "pastF": "прове́рила",
+        "pastPl": "прове́рили"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ponimanie",
+      "ru": "понима́ние",
+      "ipa": "pənʲɪˈmanʲɪje",
+      "vi": ["sự hiểu, sự thông cảm"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "понима́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vklyuchat",
+      "ru": "включа́ть",
+      "ipa": "fklʲʊˈt͡ɕætʲ",
+      "vi": ["bật (đèn, máy)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "включа́ю",
+        "pres2sg": "включа́ешь",
+        "pres3pl": "включа́ют",
+        "pastM": "включа́л",
+        "pastF": "включа́ла",
+        "pastPl": "включа́ли"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "soglasnyj",
+      "ru": "согла́сный",
+      "ipa": "sɐˈɡlasnɨj",
+      "vi": ["đồng ý (dạng đầy đủ, ít dùng)"],
+      "pos": "adj",
+      "note": "Thường chỉ dùng dạng ngắn: согла́сен, согла́сна, согла́сны.",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyazannyj",
+      "ru": "обя́занный",
+      "ipa": "ɐˈbʲazənːɨj",
+      "vi": ["có nghĩa vụ (dạng đầy đủ, ít dùng)"],
+      "pos": "adj",
+      "note": "Thường chỉ dùng dạng ngắn: обя́зан, обя́зана, обя́заны.",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "programma",
+      "ru": "програ́мма",
+      "ipa": "prɐˈɡramːə",
+      "vi": ["chương trình", "phần mềm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "програ́ммы",
+        "nomPl": "програ́ммы"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kha",
+      "ru": "Ха",
+      "ipa": "xa",
+      "vi": ["Hà (tên nữ người Việt)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spetsialitet",
+      "ru": "специалите́т",
+      "ipa": "spʲɪt͡sɨəlʲɪˈtɛt",
+      "vi": ["chương trình đại học dài hạn (khoảng 5–6 năm, như ngành y)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "специалите́та"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "srednij",
+      "ru": "сре́дний",
+      "ipa": "ˈsrʲednʲɪj",
+      "vi": ["trung bình, giữa"],
+      "pos": "adj",
+      "forms": {
+        "fem": "сре́дняя",
+        "neut": "сре́днее",
+        "plural": "сре́дние"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tolstyj",
+      "ru": "то́лстый",
+      "ipa": "ˈtoɫstɨj",
+      "vi": ["béo, dày"],
+      "pos": "adj",
+      "forms": {
+        "fem": "то́лстая",
+        "neut": "то́лстое",
+        "plural": "то́лстые"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "paren",
+      "ru": "па́рень",
+      "ipa": "ˈparʲɪnʲ",
+      "vi": ["chàng trai, cậu thanh niên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "па́рня",
+        "nomPl": "па́рни"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dobrota",
+      "ru": "доброта́",
+      "ipa": "dəbrɐˈta",
+      "vi": ["lòng tốt"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "доброты́"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trud",
+      "ru": "труд",
+      "ipa": "trut",
+      "vi": ["lao động, công sức"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "труда́"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sporit",
+      "ru": "спо́рить",
+      "ipa": "ˈsporʲɪtʲ",
+      "vi": ["tranh cãi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "спо́рю",
+        "pres2sg": "спо́ришь",
+        "pres3pl": "спо́рят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chuvstvo",
+      "ru": "чу́вство",
+      "ipa": "ˈt͡ɕustvə",
+      "vi": ["cảm giác, tình cảm"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "чу́вства",
+        "nomPl": "чу́вства"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otlichnyj",
+      "ru": "отли́чный",
+      "ipa": "ɐtˈlʲit͡ɕnɨj",
+      "vi": ["xuất sắc, tuyệt"],
+      "pos": "adj",
+      "forms": {
+        "fem": "отли́чная",
+        "neut": "отли́чное",
+        "plural": "отли́чные"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "anton",
+      "ru": "Анто́н",
+      "ipa": "ɐnˈton",
+      "vi": ["Anton (tên nam)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bespolezno",
+      "ru": "бесполе́зно",
+      "ipa": "bʲɪspɐˈlʲeznə",
+      "vi": ["vô ích"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zamechatelnyj",
+      "ru": "замеча́тельный",
+      "ipa": "zəmʲɪˈt͡ɕatʲɪlʲnɨj",
+      "vi": ["tuyệt vời"],
+      "pos": "adj",
+      "forms": {
+        "fem": "замеча́тельная",
+        "neut": "замеча́тельное",
+        "plural": "замеча́тельные"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zamechatelno",
+      "ru": "замеча́тельно",
+      "ipa": "zəmʲɪˈt͡ɕatʲɪlʲnə",
+      "vi": ["tuyệt vời, rất hay"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podruzhitsya",
+      "ru": "подружи́ться",
+      "ipa": "pədrʊˈʐɨt͡sə",
+      "vi": ["kết bạn"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подружу́сь",
+        "pres2sg": "подру́жишься",
+        "pres3pl": "подру́жатся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-tvoemu",
+      "ru": "по-тво́ему",
+      "ipa": "pɐ-tvˈojɪmʊ",
+      "vi": ["theo bạn (ý bạn)"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "iz-za",
+      "ru": "и́з-за",
+      "ipa": "ˈizzə",
+      "vi": ["vì (nguyên nhân, thường là xấu)", "từ phía sau"],
+      "pos": "prep",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pri",
+      "ru": "при",
+      "ipa": "prʲi",
+      "vi": ["khi, lúc; bên cạnh, thuộc về"],
+      "pos": "prep",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dazhe",
+      "ru": "да́же",
+      "ipa": "ˈdaʐɨ",
+      "vi": ["thậm chí, ngay cả"],
+      "pos": "part",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dasha",
+      "ru": "Да́ша",
+      "ipa": "ˈdaʂə",
+      "vi": ["Dasha (tên nữ, tên gọi thân mật của Darya)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "misha",
+      "ru": "Ми́ша",
+      "ipa": "ˈmʲiʂə",
+      "vi": ["Misha (tên nam, tên gọi thân mật của Mikhail)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "porog",
+      "ru": "поро́г",
+      "ipa": "pɐˈrok",
+      "vi": ["ngưỡng cửa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "поро́га"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "priyatel",
+      "ru": "прия́тель",
+      "ipa": "prʲɪˈjætʲɪlʲ",
+      "vi": ["bạn (không thân lắm)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "прия́теля",
+        "nomPl": "прия́тели"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poznakomit",
+      "ru": "познако́мить",
+      "ipa": "pəznɐˈkomʲɪtʲ",
+      "vi": ["giới thiệu (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "познако́млю",
+        "pres2sg": "познако́мишь",
+        "pres3pl": "познако́мят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozdorovatsya",
+      "ru": "поздоро́ваться",
+      "ipa": "pəzdɐˈrovət͡sə",
+      "vi": ["chào (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поздоро́ваюсь",
+        "pres2sg": "поздоро́ваешься",
+        "pres3pl": "поздоро́ваются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poproshchatsya",
+      "ru": "попроща́ться",
+      "ipa": "pəprɐˈɕːat͡sə",
+      "vi": ["chào tạm biệt (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "попроща́юсь",
+        "pres2sg": "попроща́ешься",
+        "pres3pl": "попроща́ются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rasstavatsya",
+      "ru": "расстава́ться",
+      "ipa": "rəstɐˈvat͡sə",
+      "vi": ["chia tay, xa nhau (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "расстаю́сь",
+        "pres2sg": "расстаёшься",
+        "pres3pl": "расстаю́тся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozhenitsya",
+      "ru": "пожени́ться",
+      "ipa": "pəʐɨˈnʲit͡sə",
+      "vi": ["cưới nhau (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres3pl": "поже́нятся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "proshchat",
+      "ru": "проща́ть",
+      "ipa": "prɐˈɕːatʲ",
+      "vi": ["tha thứ (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "проща́ю",
+        "pres2sg": "проща́ешь",
+        "pres3pl": "проща́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obidetsya",
+      "ru": "оби́деться",
+      "ipa": "ɐˈbʲidʲɪt͡sə",
+      "vi": ["giận, phật ý (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "оби́жусь",
+        "pres2sg": "оби́дишься",
+        "pres3pl": "оби́дятся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vernost",
+      "ru": "ве́рность",
+      "ipa": "ˈvʲernəsʲtʲ",
+      "vi": ["lòng chung thuỷ, sự trung thành"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ве́рности"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vkus",
+      "ru": "вкус",
+      "ipa": "fkus",
+      "vi": ["vị; khẩu vị, sở thích"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вку́са",
+        "nomPl": "вку́сы"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "galina",
+      "ru": "Гали́на",
+      "ipa": "ɡɐˈlʲinə",
+      "vi": ["Galina (tên nữ)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dvoe",
+      "ru": "дво́е",
+      "ipa": "ˈdvojɪ",
+      "vi": ["hai (người, đứa: số tập hợp)"],
+      "pos": "num",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vospitat",
+      "ru": "воспита́ть",
+      "ipa": "vəspʲɪˈtatʲ",
+      "vi": ["nuôi dạy (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "воспита́ю",
+        "pres2sg": "воспита́ешь",
+        "pres3pl": "воспита́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tet",
+      "ru": "Тет",
+      "ipa": "tɛt",
+      "vi": ["Tết (Nguyên đán)"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-drugomu",
+      "ru": "по-друго́му",
+      "ipa": "pə-drʊˈɡomʊ",
+      "vi": ["theo cách khác"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "situatsiya",
+      "ru": "ситуа́ция",
+      "ipa": "sʲɪtʊˈat͡sɨjə",
+      "vi": ["tình huống, hoàn cảnh"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ситуа́ции",
+        "nomPl": "ситуа́ции"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vmesto",
+      "ru": "вме́сто",
+      "ipa": "ˈvmʲestə",
+      "vi": ["thay cho, thay vì"],
+      "pos": "prep",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "evropa",
+      "ru": "Евро́па",
+      "ipa": "jɪˈvropə",
+      "vi": ["châu Âu"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "germaniya",
+      "ru": "Герма́ния",
+      "ipa": "ɡʲɪrˈmanʲɪjə",
+      "vi": ["nước Đức"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shvetsiya",
+      "ru": "Шве́ция",
+      "ipa": "ˈʂvʲet͡sɨjə",
+      "vi": ["Thuỵ Điển"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stokgolm",
+      "ru": "Стокго́льм",
+      "ipa": "stɐkˈɡolʲm",
+      "vi": ["Stockholm (thủ đô Thuỵ Điển)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sofya",
+      "ru": "Со́фья",
+      "ipa": "ˈsofʲjə",
+      "vi": ["Sofya (tên nữ)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sonya",
+      "ru": "Со́ня",
+      "ipa": "ˈsonʲə",
+      "vi": ["Sonya (tên gọi thân mật của Sofya)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vasilevna",
+      "ru": "Васи́льевна",
+      "ipa": "vɐˈsʲilʲjɪvnə",
+      "vi": ["Vasilyevna (phụ danh nữ: con gái của Vasily)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vladimir",
+      "ru": "Влади́мир",
+      "ipa": "vɫɐˈdʲimʲɪr",
+      "vi": ["Vladimir (tên nam)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kovalevskij",
+      "ru": "Ковале́вский",
+      "ipa": "kəvɐˈlʲefskʲɪj",
+      "vi": ["Kovalevsky (họ, nam)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kovalevskaya",
+      "ru": "Ковале́вская",
+      "ipa": "kəvɐˈlʲefskəjə",
+      "vi": ["Kovalevskaya (họ, nữ)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pavlova",
+      "ru": "Па́влова",
+      "ipa": "ˈpavɫəvə",
+      "vi": ["Pavlova (họ, nữ)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mariinskij",
+      "ru": "Марии́нский",
+      "ipa": "mərʲɪˈinskʲɪj",
+      "vi": ["Mariinsky (tên nhà hát ở Petersburg)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "Марии́нская",
+        "neut": "Марии́нское",
+        "plural": "Марии́нские"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "parizhskij",
+      "ru": "пари́жский",
+      "ipa": "pɐˈrʲiʂskʲɪj",
+      "vi": ["thuộc Paris"],
+      "pos": "adj",
+      "forms": {
+        "fem": "пари́жская",
+        "neut": "пари́жское",
+        "plural": "пари́жские"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peterburgskij",
+      "ru": "петербу́ргский",
+      "ipa": "pʲɪtʲɪrˈburkskʲɪj",
+      "vi": ["thuộc Petersburg"],
+      "pos": "adj",
+      "forms": {
+        "fem": "петербу́ргская",
+        "neut": "петербу́ргское",
+        "plural": "петербу́ргские"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shvedskij",
+      "ru": "шве́дский",
+      "ipa": "ˈʂvʲet͡skʲɪj",
+      "vi": ["thuộc Thuỵ Điển"],
+      "pos": "adj",
+      "forms": {
+        "fem": "шве́дская",
+        "neut": "шве́дское",
+        "plural": "шве́дские"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-nemetski",
+      "ru": "по-неме́цки",
+      "ipa": "pə-nʲɪˈmʲet͡skʲɪ",
+      "vi": ["bằng tiếng Đức"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pyatidesyatyj",
+      "ru": "пятидеся́тый",
+      "ipa": "pʲɪtʲɪdʲɪˈsʲatɨj",
+      "vi": ["thứ năm mươi"],
+      "pos": "num",
+      "forms": {
+        "fem": "пятидеся́тая",
+        "neut": "пятидеся́тое",
+        "plural": "пятидеся́тые"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podozhdat",
+      "ru": "подожда́ть",
+      "ipa": "pədɐʐˈdatʲ",
+      "vi": ["đợi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подожду́",
+        "pres2sg": "подождёшь",
+        "pres3pl": "подожду́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bumaga",
+      "ru": "бума́га",
+      "ipa": "bʊˈmaɡə",
+      "vi": ["giấy"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "бума́ги"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vozmozhno",
+      "ru": "возмо́жно",
+      "ipa": "vɐzˈmoʐnə",
+      "vi": ["có thể; có lẽ"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doktor",
+      "ru": "до́ктор",
+      "ipa": "ˈdoktər",
+      "vi": ["bác sĩ; tiến sĩ"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "до́ктора",
+        "nomPl": "доктора́"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dokazyvat",
+      "ru": "дока́зывать",
+      "ipa": "dɐˈkazɨvətʲ",
+      "vi": ["chứng minh (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "дока́зываю",
+        "pres2sg": "дока́зываешь",
+        "pres3pl": "дока́зывают"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zvanie",
+      "ru": "зва́ние",
+      "ipa": "ˈzvanʲɪje",
+      "vi": ["danh hiệu, chức danh"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "зва́ния",
+        "nomPl": "зва́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "interes",
+      "ru": "интере́с",
+      "ipa": "ɪnʲtʲɪˈrʲes",
+      "vi": ["sự quan tâm, hứng thú"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "интере́са",
+        "nomPl": "интере́сы"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "neizvestnyj",
+      "ru": "неизве́стный",
+      "ipa": "nʲɪɪˈzvʲesnɨj",
+      "vi": ["không ai biết, vô danh"],
+      "pos": "adj",
+      "forms": {
+        "fem": "неизве́стная",
+        "neut": "неизве́стное",
+        "plural": "неизве́стные"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozavtrakat",
+      "ru": "поза́втракать",
+      "ipa": "pɐˈzaftrəkətʲ",
+      "vi": ["ăn sáng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поза́втракаю",
+        "pres2sg": "поза́втракаешь",
+        "pres3pl": "поза́втракают"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poobedat",
+      "ru": "пообе́дать",
+      "ipa": "pəɐˈbʲedətʲ",
+      "vi": ["ăn trưa (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пообе́даю",
+        "pres2sg": "пообе́даешь",
+        "pres3pl": "пообе́дают"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchenik",
+      "ru": "учени́к",
+      "ipa": "ʊt͡ɕɪˈnʲik",
+      "vi": ["học sinh (nam)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "ученика́",
+        "nomPl": "ученики́"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "predlozhit",
+      "ru": "предложи́ть",
+      "ipa": "prʲɪdɫɐˈʐɨtʲ",
+      "vi": ["đề nghị, mời (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "предложу́",
+        "pres2sg": "предло́жишь",
+        "pres3pl": "предло́жат"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chlen-korrespondent",
+      "ru": "член-корреспонде́нт",
+      "ipa": "t͡ɕlʲen-kərʲɪspɐnˈdʲent",
+      "vi": ["viện sĩ thông tấn"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "general",
+      "ru": "генера́л",
+      "ipa": "ɡʲɪnʲɪˈraɫ",
+      "vi": ["tướng (quân đội)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "генера́ла",
+        "nomPl": "генера́лы"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "balet",
+      "ru": "бале́т",
+      "ipa": "bɐˈlʲet",
+      "vi": ["ba lê"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бале́та"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "baletnyj",
+      "ru": "бале́тный",
+      "ipa": "bɐˈlʲetnɨj",
+      "vi": ["thuộc ba lê"],
+      "pos": "adj",
+      "forms": {
+        "fem": "бале́тная",
+        "neut": "бале́тное",
+        "plural": "бале́тные"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povesti",
+      "ru": "повести́",
+      "ipa": "pəvʲɪˈsʲtʲi",
+      "vi": ["dẫn đi, đưa đi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поведу́",
+        "pres2sg": "поведёшь",
+        "pres3pl": "поведу́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pytatsya",
+      "ru": "пыта́ться",
+      "ipa": "pɨˈtat͡sə",
+      "vi": ["cố gắng, thử"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "пыта́юсь",
+        "pres2sg": "пыта́ешься",
+        "pres3pl": "пыта́ются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lech",
+      "ru": "лечь",
+      "ipa": "lʲet͡ɕ",
+      "vi": ["nằm xuống (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "ля́гу",
+        "pres2sg": "ля́жешь",
+        "pres3pl": "ля́гут"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obnimat",
+      "ru": "обнима́ть",
+      "ipa": "ɐbnʲɪˈmatʲ",
+      "vi": ["ôm (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "обнима́ю",
+        "pres2sg": "обнима́ешь",
+        "pres3pl": "обнима́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obnyatsya",
+      "ru": "обня́ться",
+      "ipa": "ɐbˈnʲat͡sə",
+      "vi": ["ôm nhau (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres3pl": "обни́мутся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gorodskoj",
+      "ru": "городско́й",
+      "ipa": "ɡərɐt͡sˈkoj",
+      "vi": ["thuộc thành phố"],
+      "pos": "adj",
+      "forms": {
+        "fem": "городска́я",
+        "neut": "городско́е",
+        "plural": "городски́е"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zamechat",
+      "ru": "замеча́ть",
+      "ipa": "zəmʲɪˈt͡ɕætʲ",
+      "vi": ["nhận ra, để ý (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "замеча́ю",
+        "pres2sg": "замеча́ешь",
+        "pres3pl": "замеча́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kiosk",
+      "ru": "кио́ск",
+      "ipa": "kʲɪˈosk",
+      "vi": ["ki-ốt, quầy nhỏ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "кио́ска",
+        "nomPl": "кио́ски"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "korpus",
+      "ru": "ко́рпус",
+      "ipa": "ˈkorpʊs",
+      "vi": ["toà nhà (trong một khu); thân"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ко́рпуса",
+        "nomPl": "корпуса́"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pereezzhat",
+      "ru": "переезжа́ть",
+      "ipa": "pʲɪrʲɪɪˈʐːatʲ",
+      "vi": ["đi (xe) sang bên kia; chuyển nhà (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "переезжа́ю",
+        "pres2sg": "переезжа́ешь",
+        "pres3pl": "переезжа́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podskazat",
+      "ru": "подсказа́ть",
+      "ipa": "pətskɐˈzatʲ",
+      "vi": ["gợi ý, chỉ giúp (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подскажу́",
+        "pres2sg": "подска́жешь",
+        "pres3pl": "подска́жут"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stroenie",
+      "ru": "строе́ние",
+      "ipa": "strɐˈjenʲɪje",
+      "vi": ["công trình, toà nhà phụ"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "строе́ния",
+        "nomPl": "строе́ния"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "postavit",
+      "ru": "поста́вить",
+      "ipa": "pɐˈstavʲɪtʲ",
+      "vi": ["đặt (đứng), dựng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поста́влю",
+        "pres2sg": "поста́вишь",
+        "pres3pl": "поста́вят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "marina",
+      "ru": "Мари́на",
+      "ipa": "mɐˈrʲinə",
+      "vi": ["Marina (tên nữ)"],
+      "pos": "name",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tanya",
+      "ru": "Та́ня",
+      "ipa": "ˈtanʲə",
+      "vi": ["Tanya (tên nữ, tên gọi thân mật của Tatyana)"],
+      "pos": "name",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyvezti",
+      "ru": "вы́везти",
+      "ipa": "ˈvɨvʲɪsʲtʲɪ",
+      "vi": ["chở ra ngoài (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "вы́везу",
+        "pres2sg": "вы́везешь",
+        "pres3pl": "вы́везут"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyvesti",
+      "ru": "вы́вести",
+      "ipa": "ˈvɨvʲɪsʲtʲɪ",
+      "vi": ["dẫn ra ngoài (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "вы́веду",
+        "pres2sg": "вы́ведешь",
+        "pres3pl": "вы́ведут"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otvodit",
+      "ru": "отводи́ть",
+      "ipa": "ɐtvɐˈdʲitʲ",
+      "vi": ["dẫn (ai) đến nơi khác (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отвожу́",
+        "pres2sg": "отво́дишь",
+        "pres3pl": "отво́дят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otvozit",
+      "ru": "отвози́ть",
+      "ipa": "ɐtvɐˈzʲitʲ",
+      "vi": ["chở đến nơi khác (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отвожу́",
+        "pres2sg": "отво́зишь",
+        "pres3pl": "отво́зят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otnosit",
+      "ru": "относи́ть",
+      "ipa": "ɐtnɐˈsʲitʲ",
+      "vi": ["đem đến chỗ khác (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отношу́",
+        "pres2sg": "отно́сишь",
+        "pres3pl": "отно́сят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvozit",
+      "ru": "увози́ть",
+      "ipa": "ʊvɐˈzʲitʲ",
+      "vi": ["chở đi (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "увожу́",
+        "pres2sg": "уво́зишь",
+        "pres3pl": "уво́зят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "unosit",
+      "ru": "уноси́ть",
+      "ipa": "ʊnɐˈsʲitʲ",
+      "vi": ["mang đi (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "уношу́",
+        "pres2sg": "уно́сишь",
+        "pres3pl": "уно́сят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvodit",
+      "ru": "уводи́ть",
+      "ipa": "ʊvɐˈdʲitʲ",
+      "vi": ["dẫn đi (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "увожу́",
+        "pres2sg": "уво́дишь",
+        "pres3pl": "уво́дят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "olya",
+      "ru": "О́ля",
+      "ipa": "ˈolʲə",
+      "vi": ["Olya (tên nữ, tên gọi thân mật của Olga)"],
+      "pos": "name",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dima",
+      "ru": "Ди́ма",
+      "ipa": "ˈdʲimə",
+      "vi": ["Dima (tên nam, tên gọi thân mật của Dmitri)"],
+      "pos": "name",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "starosta",
+      "ru": "ста́роста",
+      "ipa": "ˈstarəstə",
+      "vi": ["lớp trưởng (cả nam và nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podnimatsya",
+      "ru": "поднима́ться",
+      "ipa": "pədnʲɪˈmat͡sə",
+      "vi": ["đi lên (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "podnyatsya",
+      "forms": {
+        "pres1sg": "поднима́юсь",
+        "pres2sg": "поднима́ешься",
+        "pres3pl": "поднима́ются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spuskatsya",
+      "ru": "спуска́ться",
+      "ipa": "spʊˈskat͡sə",
+      "vi": ["đi xuống (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "spustitsya",
+      "forms": {
+        "pres1sg": "спуска́юсь",
+        "pres2sg": "спуска́ешься",
+        "pres3pl": "спуска́ются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sbezhatsya",
+      "ru": "сбежа́ться",
+      "ipa": "zbʲɪˈʐat͡sə",
+      "vi": ["chạy dồn về một chỗ (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "сбегу́сь",
+        "pres2sg": "сбежи́шься",
+        "pres3pl": "сбегу́тся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "um",
+      "ru": "ум",
+      "ipa": "um",
+      "vi": ["trí khôn, trí óc"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vypit",
+      "ru": "вы́пить",
+      "ipa": "ˈvɨpʲɪtʲ",
+      "vi": ["uống (hết) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "вы́пью",
+        "pres2sg": "вы́пьешь",
+        "pres3pl": "вы́пьют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skoryj",
+      "ru": "ско́рый",
+      "ipa": "ˈskorɨj",
+      "vi": ["nhanh, sắp tới"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "son",
+      "ru": "сон",
+      "ipa": "son",
+      "vi": ["giấc ngủ; giấc mơ"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vsyakij",
+      "ru": "вся́кий",
+      "ipa": "ˈfsʲakʲɪj",
+      "vi": ["mọi, bất kỳ"],
+      "pos": "pron",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sluchaj",
+      "ru": "слу́чай",
+      "ipa": "ˈsɫut͡ɕəj",
+      "vi": ["trường hợp; chuyện xảy ra"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "koj",
+      "ru": "кой",
+      "ipa": "koj",
+      "vi": ["nào (từ cổ, chỉ còn trong cụm ни в ко́ем слу́чае)"],
+      "pos": "pron",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bespokoitsya",
+      "ru": "беспоко́иться",
+      "ipa": "bʲɪspɐˈkoɪt͡sə",
+      "vi": ["lo lắng (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "беспоко́юсь",
+        "pres2sg": "беспоко́ишься",
+        "pres3pl": "беспоко́ятся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ladno",
+      "ru": "ла́дно",
+      "ipa": "ˈɫadnə",
+      "vi": ["thôi được, ừ"],
+      "pos": "part",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kazhetsya",
+      "ru": "ка́жется",
+      "ipa": "ˈkaʐɨt͡sə",
+      "vi": ["hình như"],
+      "pos": "part",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obychnyj",
+      "ru": "обы́чный",
+      "ipa": "ɐˈbɨt͡ɕnɨj",
+      "vi": ["bình thường"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "neznakomyj",
+      "ru": "незнако́мый",
+      "ipa": "nʲɪznɐˈkomɨj",
+      "vi": ["lạ, không quen"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ostryj",
+      "ru": "о́стрый",
+      "ipa": "ˈostrɨj",
+      "vi": ["sắc; cay"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razogret",
+      "ru": "разогре́ть",
+      "ipa": "rəzɐˈɡrʲetʲ",
+      "vi": ["hâm nóng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "разогре́ю",
+        "pres2sg": "разогре́ешь",
+        "pres3pl": "разогре́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razbivat",
+      "ru": "разбива́ть",
+      "ipa": "rəzbʲɪˈvatʲ",
+      "vi": ["làm vỡ (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "разбива́ю",
+        "pres2sg": "разбива́ешь",
+        "pres3pl": "разбива́ют"
+      },
+      "aspectPair": "razbit",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ronyat",
+      "ru": "роня́ть",
+      "ipa": "rɐˈnʲatʲ",
+      "vi": ["đánh rơi (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "роня́ю",
+        "pres2sg": "роня́ешь",
+        "pres3pl": "роня́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zaryazhat",
+      "ru": "заряжа́ть",
+      "ipa": "zərʲɪˈʐatʲ",
+      "vi": ["sạc (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "заряжа́ю",
+        "pres2sg": "заряжа́ешь",
+        "pres3pl": "заряжа́ют"
+      },
+      "aspectPair": "zaryadit",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prolivat",
+      "ru": "пролива́ть",
+      "ipa": "prəlʲɪˈvatʲ",
+      "vi": ["làm đổ (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "пролива́ю",
+        "pres2sg": "пролива́ешь",
+        "pres3pl": "пролива́ют"
+      },
+      "aspectPair": "prolit",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prosypat",
+      "ru": "просыпа́ть",
+      "ipa": "prəsɨˈpatʲ",
+      "vi": ["ngủ quên (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "просыпа́ю",
+        "pres2sg": "просыпа́ешь",
+        "pres3pl": "просыпа́ют"
+      },
+      "aspectPair": "prospat",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zadat",
+      "ru": "зада́ть",
+      "ipa": "zɐˈdatʲ",
+      "vi": ["đặt (câu hỏi), giao (bài) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "зада́м",
+        "pres2sg": "зада́шь",
+        "pres3pl": "зададу́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "usnut",
+      "ru": "усну́ть",
+      "ipa": "ʊˈsnutʲ",
+      "vi": ["ngủ thiếp đi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "усну́",
+        "pres2sg": "уснёшь",
+        "pres3pl": "усну́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stavit",
+      "ru": "ста́вить",
+      "ipa": "ˈstavʲɪtʲ",
+      "vi": ["đặt, để (đứng) (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ста́влю",
+        "pres2sg": "ста́вишь",
+        "pres3pl": "ста́вят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "popast",
+      "ru": "попа́сть",
+      "ipa": "pɐˈpastʲ",
+      "vi": ["lọt vào, đến được (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "попаду́",
+        "pres2sg": "попадёшь",
+        "pres3pl": "попаду́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pomerit",
+      "ru": "поме́рить",
+      "ipa": "pɐˈmʲerʲɪtʲ",
+      "vi": ["mặc thử (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поме́рю",
+        "pres2sg": "поме́ришь",
+        "pres3pl": "поме́рят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokurit",
+      "ru": "покури́ть",
+      "ipa": "pəkʊˈrʲitʲ",
+      "vi": ["hút (thuốc) một lúc (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "покурю́",
+        "pres2sg": "поку́ришь",
+        "pres3pl": "поку́рят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "patsientka",
+      "ru": "пацие́нтка",
+      "ipa": "pət͡sɨˈjentkə",
+      "vi": ["bệnh nhân (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prosba",
+      "ru": "про́сьба",
+      "ipa": "ˈprozʲbə",
+      "vi": ["lời nhờ, yêu cầu"],
+      "pos": "noun",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prisest",
+      "ru": "присе́сть",
+      "ipa": "prʲɪˈsʲesʲtʲ",
+      "vi": ["ngồi xuống một lát (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "прися́ду",
+        "pres2sg": "прися́дешь",
+        "pres3pl": "прися́дут"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dorozhka",
+      "ru": "доро́жка",
+      "ipa": "dɐˈroʂkə",
+      "vi": ["lối đi nhỏ; (на доро́жку) trước khi lên đường"],
+      "pos": "noun",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zapiska",
+      "ru": "запи́ска",
+      "ipa": "zɐˈpʲiskə",
+      "vi": ["mẩu giấy nhắn"],
+      "pos": "noun",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rasstegnut",
+      "ru": "расстегну́ть",
+      "ipa": "rəsʲtʲɪɡˈnutʲ",
+      "vi": ["cởi (khuy, khoá kéo) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "расстегну́",
+        "pres2sg": "расстегнёшь",
+        "pres3pl": "расстегну́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razdetsya",
+      "ru": "разде́ться",
+      "ipa": "rɐzˈdʲet͡sə",
+      "vi": ["cởi áo khoác, cởi đồ (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "разде́нусь",
+        "pres2sg": "разде́нешься",
+        "pres3pl": "разде́нутся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pospat",
+      "ru": "поспа́ть",
+      "ipa": "pɐˈspatʲ",
+      "vi": ["ngủ một giấc (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "посплю́",
+        "pres2sg": "поспи́шь",
+        "pres3pl": "поспя́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "provetrivat",
+      "ru": "прове́тривать",
+      "ipa": "prɐˈvʲetrʲɪvətʲ",
+      "vi": ["mở cửa cho thoáng (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "прове́триваю",
+        "pres2sg": "прове́триваешь",
+        "pres3pl": "прове́тривают"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otpravlyatsya",
+      "ru": "отправля́ться",
+      "ipa": "ətprɐˈvlʲat͡sə",
+      "vi": ["(tàu, xe) khởi hành (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отправля́юсь",
+        "pres2sg": "отправля́ешься",
+        "pres3pl": "отправля́ются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ostavlyat",
+      "ru": "оставля́ть",
+      "ipa": "əstɐˈvlʲatʲ",
+      "vi": ["để lại (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "оставля́ю",
+        "pres2sg": "оставля́ешь",
+        "pres3pl": "оставля́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khram",
+      "ru": "храм",
+      "ipa": "xram",
+      "vi": ["đền, nhà thờ"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rybak",
+      "ru": "рыба́к",
+      "ipa": "rɨˈbak",
+      "vi": ["người đánh cá"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uletet",
+      "ru": "улете́ть",
+      "ipa": "ʊlʲɪˈtʲetʲ",
+      "vi": ["bay đi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "улечу́",
+        "pres2sg": "улети́шь",
+        "pres3pl": "улетя́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "soglashatsya",
+      "ru": "соглаша́ться",
+      "ipa": "səɡɫɐˈʂat͡sə",
+      "vi": ["đồng ý (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "соглаша́юсь",
+        "pres2sg": "соглаша́ешься",
+        "pres3pl": "соглаша́ются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "volshebnitsa",
+      "ru": "волше́бница",
+      "ipa": "vɐlˈʂɛbnʲɪt͡sə",
+      "vi": ["bà tiên, nữ phù thuỷ (tốt)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zolotoj",
+      "ru": "золото́й",
+      "ipa": "zəɫɐˈtoj",
+      "vi": ["bằng vàng, màu vàng kim"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "koryto",
+      "ru": "коры́то",
+      "ipa": "kɐˈrɨtə",
+      "vi": ["cái máng (gỗ)"],
+      "pos": "noun",
+      "gender": "n",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bespokoit",
+      "ru": "беспоко́ить",
+      "ipa": "bʲɪspɐˈkoɪtʲ",
+      "vi": ["làm lo lắng; làm phiền, (bệnh) làm khó chịu (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "беспоко́ю",
+        "pres2sg": "беспоко́ишь",
+        "pres3pl": "беспоко́ят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pochtovyj",
+      "ru": "почто́вый",
+      "ipa": "pɐt͡ɕˈtovɨj",
+      "vi": ["thuộc bưu điện, thư từ"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "yashchik",
+      "ru": "я́щик",
+      "ipa": "ˈjæɕːɪk",
+      "vi": ["cái hộp, thùng; ngăn kéo"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "udovolstvie",
+      "ru": "удово́льствие",
+      "ipa": "ʊdɐˈvolʲstvʲɪje",
+      "vi": ["niềm vui thích"],
+      "pos": "noun",
+      "gender": "n",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "suzdal",
+      "ru": "Су́здаль",
+      "ipa": "ˈsuzdəlʲ",
+      "vi": ["Suzdal (thành phố cổ gần Moskva)"],
+      "pos": "name",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poest",
+      "ru": "пое́сть",
+      "ipa": "pɐˈjesʲtʲ",
+      "vi": ["ăn một chút (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пое́м",
+        "pres2sg": "пое́шь",
+        "pres3pl": "поедя́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svyaz",
+      "ru": "связь",
+      "ipa": "svʲasʲ",
+      "vi": ["mối liên hệ", "в связи́ с + cách 5: do, vì (văn trang trọng)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "свя́зи"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nesmotrya",
+      "ru": "несмотря́",
+      "ipa": "nʲɪsmɐˈtrʲa",
+      "vi": ["mặc dù (несмотря́ на + cách 4)"],
+      "pos": "prep",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stroit",
+      "ru": "стро́ить",
+      "ipa": "ˈstroɪtʲ",
+      "vi": ["xây dựng (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "стро́ю",
+        "pres2sg": "стро́ишь",
+        "pres3pl": "стро́ят"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rukovodit",
+      "ru": "руководи́ть",
+      "ipa": "rʊkəvɐˈdʲitʲ",
+      "vi": ["lãnh đạo, phụ trách (+ cách 5) (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "руковожу́",
+        "pres2sg": "руководи́шь",
+        "pres3pl": "руководя́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "posetit",
+      "ru": "посети́ть",
+      "ipa": "pəsʲɪˈtʲitʲ",
+      "vi": ["đến thăm (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "посещу́",
+        "pres2sg": "посети́шь",
+        "pres3pl": "посетя́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "issledovat",
+      "ru": "иссле́довать",
+      "ipa": "ɪˈsʲlʲedəvətʲ",
+      "vi": ["nghiên cứu"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "иссле́дую",
+        "pres2sg": "иссле́дуешь",
+        "pres3pl": "иссле́дуют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zrenie",
+      "ru": "зре́ние",
+      "ipa": "ˈzrʲenʲɪje",
+      "vi": ["thị lực; (то́чка зре́ния) quan điểm"],
+      "pos": "noun",
+      "gender": "n",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tochka",
+      "ru": "то́чка",
+      "ipa": "ˈtot͡ɕkə",
+      "vi": ["điểm; dấu chấm"],
+      "pos": "noun",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spor",
+      "ru": "спор",
+      "ipa": "spor",
+      "vi": ["cuộc tranh cãi"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otdykh",
+      "ru": "о́тдых",
+      "ipa": "ˈoddɨx",
+      "vi": ["sự nghỉ ngơi"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "imet",
+      "ru": "име́ть",
+      "ipa": "ɪˈmʲetʲ",
+      "vi": ["có (văn viết, trang trọng: име́ть пра́во)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "име́ю",
+        "pres2sg": "име́ешь",
+        "pres3pl": "име́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "znachit",
+      "ru": "зна́чит",
+      "ipa": "ˈznat͡ɕɪt",
+      "vi": ["vậy là, nghĩa là"],
+      "pos": "part",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nekotoryj",
+      "ru": "не́который",
+      "ipa": "ˈnʲekətərɨj",
+      "vi": ["một số, vài"],
+      "pos": "pron",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pomoshchnik",
+      "ru": "помо́щник",
+      "ipa": "pɐˈmoɕːnʲɪk",
+      "vi": ["người phụ tá, trợ lý"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "neplokho",
+      "ru": "непло́хо",
+      "ipa": "nʲɪˈpɫoxə",
+      "vi": ["khá tốt, không tệ"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "knizhnyj",
+      "ru": "кни́жный",
+      "ipa": "ˈknʲiʐnɨj",
+      "vi": ["thuộc về sách (кни́жный магази́н: hiệu sách)"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vanna",
+      "ru": "ва́нна",
+      "ipa": "ˈvanːə",
+      "vi": ["bồn tắm"],
+      "pos": "noun",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "snyat",
+      "ru": "снять",
+      "ipa": "snʲatʲ",
+      "vi": ["cởi (mũ, áo); tháo xuống; thuê (nhà) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "сниму́",
+        "pres2sg": "сни́мешь",
+        "pres3pl": "сни́мут"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podpisyvat",
+      "ru": "подпи́сывать",
+      "ipa": "pɐtˈpʲisɨvətʲ",
+      "vi": ["ký (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "подпи́сываю",
+        "pres2sg": "подпи́сываешь",
+        "pres3pl": "подпи́сывают"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "neobkhodimyj",
+      "ru": "необходи́мый",
+      "ipa": "nʲɪɐpxɐˈdʲimɨj",
+      "vi": ["cần thiết"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obrashchenie",
+      "ru": "обраще́ние",
+      "ipa": "ɐbrɐˈɕːenʲɪje",
+      "vi": ["lời gọi (đầu thư); sự liên hệ"],
+      "pos": "noun",
+      "gender": "n",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ustavat",
+      "ru": "устава́ть",
+      "ipa": "ʊstɐˈvatʲ",
+      "vi": ["mệt (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "устаю́",
+        "pres2sg": "устаёшь",
+        "pres3pl": "устаю́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nepolnyj",
+      "ru": "непо́лный",
+      "ipa": "nʲɪˈpoɫnɨj",
+      "vi": ["không đầy đủ (непо́лный рабо́чий день: bán thời gian)"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vechernij",
+      "ru": "вече́рний",
+      "ipa": "vʲɪˈt͡ɕernʲɪj",
+      "vi": ["buổi tối"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "utrennij",
+      "ru": "у́тренний",
+      "ipa": "ˈutrʲɪnʲːɪj",
+      "vi": ["buổi sáng"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "smena",
+      "ru": "сме́на",
+      "ipa": "ˈsmʲenə",
+      "vi": ["ca làm việc"],
+      "pos": "noun",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rabochij",
+      "ru": "рабо́чий",
+      "ipa": "rɐˈbot͡ɕɪj",
+      "vi": ["thuộc về công việc; (danh từ) công nhân"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zapolnyat",
+      "ru": "заполня́ть",
+      "ipa": "zəpɐɫˈnʲatʲ",
+      "vi": ["điền (mẫu đơn) (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "заполня́ю",
+        "pres2sg": "заполня́ешь",
+        "pres3pl": "заполня́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zapolnyatsya",
+      "ru": "заполня́ться",
+      "ipa": "zəpɐɫˈnʲat͡sə",
+      "vi": ["được điền (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "заполня́юсь",
+        "pres2sg": "заполня́ешься",
+        "pres3pl": "заполня́ются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "opozdanie",
+      "ru": "опозда́ние",
+      "ipa": "ɐpɐˈzdanʲɪje",
+      "vi": ["sự đến muộn"],
+      "pos": "noun",
+      "gender": "n",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "govoritsya",
+      "ru": "говори́ться",
+      "ipa": "ɡəvɐˈrʲit͡sə",
+      "vi": ["được nói (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "говорю́сь",
+        "pres2sg": "говори́шься",
+        "pres3pl": "говоря́тся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sdavatsya",
+      "ru": "сдава́ться",
+      "ipa": "zdɐˈvat͡sə",
+      "vi": ["được cho thuê (сдаётся кварти́ра); đầu hàng (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сдаю́сь",
+        "pres2sg": "сдаёшься",
+        "pres3pl": "сдаю́тся"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prinimatsya",
+      "ru": "принима́ться",
+      "ipa": "prʲɪnʲɪˈmat͡sə",
+      "vi": ["được nhận (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "принима́юсь",
+        "pres2sg": "принима́ешься",
+        "pres3pl": "принима́ются"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "soobshchat",
+      "ru": "сообща́ть",
+      "ipa": "sə.ɐpˈɕːatʲ",
+      "vi": ["thông báo (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сообща́ю",
+        "pres2sg": "сообща́ешь",
+        "pres3pl": "сообща́ют"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokupatelnica",
+      "ru": "покупа́тельница",
+      "ipa": "pəkʊˈpatʲɪlʲnʲɪt͡sə",
+      "vi": ["người mua (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhitelnica",
+      "ru": "жи́тельница",
+      "ipa": "ˈʐɨtʲɪlʲnʲɪt͡sə",
+      "vi": ["cư dân (nữ)"],
+      "pos": "noun",
+      "gender": "f",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ispytatelnyj",
+      "ru": "испыта́тельный",
+      "ipa": "ɪspɨˈtatʲɪlʲnɨj",
+      "vi": ["thử, thử thách (испыта́тельный срок: thời gian thử việc)"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chaepitie",
+      "ru": "чаепи́тие",
+      "ipa": "t͡ɕɪjɪˈpʲitʲɪje",
+      "vi": ["buổi uống trà"],
+      "pos": "noun",
+      "gender": "n",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "garderob",
+      "ru": "гардеро́б",
+      "ipa": "ɡərdʲɪˈrop",
+      "vi": ["phòng gửi áo khoác; tủ quần áo"],
+      "pos": "noun",
+      "gender": "m",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "aga",
+      "ru": "ага́",
+      "ipa": "ɐˈɣa",
+      "vi": ["à, ừ (khẩu ngữ)"],
+      "pos": "interj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lozhit",
+      "ru": "ложи́ть",
+      "ipa": "ɫɐˈʐɨtʲ",
+      "vi": ["dạng KHÔNG chuẩn, nên tránh (đúng: класть / положи́ть)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "besplatno",
+      "ru": "беспла́тно",
+      "ipa": "bʲɪˈspɫatnə",
+      "vi": ["miễn phí"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shtora",
+      "ru": "што́ра",
+      "ipa": "ˈʂtorə",
+      "vi": ["rèm cửa"],
+      "pos": "noun",
+      "gender": "f",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "navesti",
+      "ru": "навести́",
+      "ipa": "nɐˈvʲestʲɪ",
+      "vi": ["dẫn tới; (навести́ поря́док) dọn dẹp cho gọn (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "наведу́",
+        "pres2sg": "наведёшь",
+        "pres3pl": "наведу́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "navodit",
+      "ru": "наводи́ть",
+      "ipa": "nəvɐˈdʲitʲ",
+      "vi": ["dẫn tới; (наводи́ть поря́док) dọn dẹp cho gọn (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "навожу́",
+        "pres2sg": "наводи́шь",
+        "pres3pl": "наводя́т"
+      },
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nguyen",
+      "ru": "Нгуе́н",
+      "ipa": "ŋɡʊˈjen",
+      "vi": ["Nguyễn (họ người Việt)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nebolshoj",
+      "ru": "небольшо́й",
+      "ipa": "nʲɪbɐlʲˈʂoj",
+      "vi": ["không lớn, nho nhỏ"],
+      "pos": "adj",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nikolaevich",
+      "ru": "Никола́евич",
+      "ipa": "nʲɪkɐˈɫajɪvʲɪt͡ɕ",
+      "vi": ["Nikolaevich (phụ danh)"],
+      "pos": "name",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poslat",
+      "ru": "посла́ть",
+      "ipa": "pɐˈsɫatʲ",
+      "vi": ["gửi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пошлю́",
+        "pres2sg": "пошлёшь",
+        "pres3pl": "пошлю́т"
+      },
+      "aspectPair": "posylat",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "posylat",
+      "ru": "посыла́ть",
+      "ipa": "pəsɨˈɫatʲ",
+      "vi": ["gửi (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "посыла́ю",
+        "pres2sg": "посыла́ешь",
+        "pres3pl": "посыла́ют"
+      },
+      "aspectPair": "poslat",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "glupo",
+      "ru": "глу́по",
+      "ipa": "ˈɡɫupə",
+      "vi": ["ngốc nghếch, vô lý"],
+      "pos": "adv",
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bibliotekar",
+      "ru": "библиоте́карь",
+      "ipa": "bʲɪblʲɪɐˈtʲekərʲ",
+      "vi": ["thủ thư"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "examples": [],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ustalost",
+      "ru": "уста́лость",
+      "ipa": "ʊˈstaɫəsʲtʲ",
+      "vi": ["sự mệt mỏi"],
+      "pos": "noun",
+      "gender": "f",
       "examples": [],
       "tags": [],
       "reviewed": false,

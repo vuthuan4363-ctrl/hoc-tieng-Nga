@@ -1,0 +1,1922 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-15",
+  "level": "b1",
+  "order": 15,
+  "titleRu": "Не забу́дь!",
+  "titleVi": "Đừng quên nhé! · thể động từ trong phủ định",
+  "minutes": 60,
+  "art": "suitcase",
+  "topics": ["nhắc việc", "cảnh báo", "đi xa"],
+  "goals": [
+    "Nhắc việc và dặn dò trước chuyến đi.",
+    "Phân biệt lời khuyên «đừng làm» (не + НСВ) và lời cảnh báo «coi chừng» (не + СВ).",
+    "Chọn đúng thể trong câu phủ định ở quá khứ, tương lai và sau не на́до.",
+    "Hỏi «… chưa?» bằng ngữ điệu ИК-3."
+  ],
+  "vocab": [
+    {
+      "id": "razbit",
+      "ru": "разби́ть",
+      "ipa": "rɐzˈbʲitʲ",
+      "vi": ["làm vỡ (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "разобью́",
+        "pres2sg": "разобьёшь",
+        "pres3pl": "разобью́т",
+        "pastM": "разби́л",
+        "pastF": "разби́ла",
+        "pastPl": "разби́ли"
+      },
+      "note": "разобью́, разобьёшь; mệnh lệnh: разбе́й.",
+      "examples": [
+        {
+          "ru": "Осторо́жно, не разбе́й ча́шку!",
+          "vi": "Cẩn thận, coi chừng làm vỡ cốc!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "aspectPair": "razbivat"
+    },
+    {
+      "id": "obzhechsya",
+      "ru": "обже́чься",
+      "ipa": "ɐbˈʐɛt͡ɕː",
+      "vi": ["bị bỏng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "обожгу́сь",
+        "pres2sg": "обожжёшься",
+        "pres3pl": "обожгу́тся",
+        "pastM": "обжёгся",
+        "pastF": "обожгла́сь",
+        "pastPl": "обожгли́сь"
+      },
+      "note": "обожгу́сь, обожжёшься; quá khứ: обжёгся, обожгла́сь; mệnh lệnh: обожги́сь.",
+      "examples": [
+        {
+          "ru": "Чай о́чень горя́чий, не обожги́сь!",
+          "vi": "Trà nóng lắm, coi chừng bỏng!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "porezatsya",
+      "ru": "поре́заться",
+      "ipa": "pɐˈrʲezət͡sə",
+      "vi": ["bị đứt tay (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "поре́жусь",
+        "pres2sg": "поре́жешься",
+        "pres3pl": "поре́жутся",
+        "pastM": "поре́зался",
+        "pastF": "поре́залась",
+        "pastPl": "поре́зались"
+      },
+      "note": "поре́жусь, поре́жешься; mệnh lệnh: поре́жься.",
+      "examples": [
+        {
+          "ru": "Нож о́стрый, смотри́ не поре́жься.",
+          "vi": "Dao sắc đấy, coi chừng đứt tay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ispachkatsya",
+      "ru": "испа́чкаться",
+      "ipa": "ɪsˈpat͡ɕkət͡sə",
+      "vi": ["bị bẩn, lấm (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "испа́чкаюсь",
+        "pres2sg": "испа́чкаешься",
+        "pres3pl": "испа́чкаются",
+        "pastM": "испа́чкался",
+        "pastF": "испа́чкалась",
+        "pastPl": "испа́чкались"
+      },
+      "note": "испа́чкаюсь, испа́чкаешься.",
+      "examples": [
+        {
+          "ru": "Не сади́сь на зе́млю, испа́чкаешься!",
+          "vi": "Đừng ngồi xuống đất, bẩn quần áo bây giờ!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "promoknut",
+      "ru": "промо́кнуть",
+      "ipa": "prɐˈmoknʊtʲ",
+      "vi": ["bị ướt sũng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "промо́кну",
+        "pres2sg": "промо́кнешь",
+        "pres3pl": "промо́кнут"
+      },
+      "note": "промо́кну, промо́кнешь; quá khứ: промо́к, промо́кла.",
+      "examples": [
+        {
+          "ru": "Возьми́ зо́нтик, а то промо́кнешь.",
+          "vi": "Cầm ô đi, không thì ướt hết."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zamyorznut",
+      "ru": "замёрзнуть",
+      "ipa": "zɐˈmʲorznʊtʲ",
+      "vi": ["bị lạnh cóng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "замёрзну",
+        "pres2sg": "замёрзнешь",
+        "pres3pl": "замёрзнут",
+        "pastM": "замёрз",
+        "pastF": "замёрзла",
+        "pastPl": "замёрзли"
+      },
+      "note": "замёрзну, замёрзнешь; quá khứ: замёрз, замёрзла.",
+      "examples": [
+        {
+          "ru": "Наде́нь перча́тки, а то замёрзнешь.",
+          "vi": "Đeo găng tay vào, không thì lạnh cóng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pereputat",
+      "ru": "перепу́тать",
+      "ipa": "pʲɪrʲɪˈputətʲ",
+      "vi": ["nhầm lẫn (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "перепу́таю",
+        "pres2sg": "перепу́таешь",
+        "pres3pl": "перепу́тают",
+        "pastM": "перепу́тал",
+        "pastF": "перепу́тала",
+        "pastPl": "перепу́тали"
+      },
+      "note": "перепу́таю, перепу́таешь.",
+      "examples": [
+        {
+          "ru": "Не перепу́тай по́езд: наш уезжа́ет в во́семь.",
+          "vi": "Đừng nhầm tàu: tàu của mình chạy lúc tám giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prospat",
+      "ru": "проспа́ть",
+      "ipa": "prɐˈspatʲ",
+      "vi": ["ngủ quên, ngủ dậy muộn (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "просплю́",
+        "pres2sg": "проспи́шь",
+        "pres3pl": "проспя́т",
+        "pastM": "проспа́л",
+        "pastF": "проспала́",
+        "pastPl": "проспа́ли"
+      },
+      "note": "просплю́, проспи́шь; quá khứ: проспа́л, проспала́.",
+      "examples": [
+        {
+          "ru": "Поста́вь буди́льник, не проспи́!",
+          "vi": "Đặt báo thức đi, đừng ngủ quên!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "aspectPair": "prosypat"
+    },
+    {
+      "id": "slomat",
+      "ru": "слома́ть",
+      "ipa": "sɫɐˈmatʲ",
+      "vi": ["làm gãy, làm hỏng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "слома́ю",
+        "pres2sg": "слома́ешь",
+        "pres3pl": "слома́ют",
+        "pastM": "слома́л",
+        "pastF": "слома́ла",
+        "pastPl": "слома́ли"
+      },
+      "note": "слома́ю, слома́ешь.",
+      "examples": [
+        {
+          "ru": "Не сади́сь на э́тот стул, слома́ешь!",
+          "vi": "Đừng ngồi lên cái ghế này, gãy bây giờ!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prolit",
+      "ru": "проли́ть",
+      "ipa": "prɐˈlʲitʲ",
+      "vi": ["làm đổ (chất lỏng) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пролью́",
+        "pres2sg": "прольёшь",
+        "pres3pl": "пролью́т",
+        "pastM": "про́лил",
+        "pastF": "пролила́",
+        "pastPl": "про́лили"
+      },
+      "note": "пролью́, прольёшь; quá khứ: про́лил, пролила́; mệnh lệnh: проле́й.",
+      "examples": [
+        {
+          "ru": "Неси́ аккура́тно, не проле́й суп.",
+          "vi": "Bưng cẩn thận, coi chừng đổ súp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "aspectPair": "prolivat"
+    },
+    {
+      "id": "zaryadit",
+      "ru": "заряди́ть",
+      "ipa": "zərʲɪˈdʲitʲ",
+      "vi": ["sạc (pin, điện thoại) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "заряжу́",
+        "pres2sg": "заряди́шь",
+        "pres3pl": "зарядя́т",
+        "pastM": "заряди́л",
+        "pastF": "заряди́ла",
+        "pastPl": "заряди́ли"
+      },
+      "note": "заряжу́, заряди́шь (cũng nói заряди́шь).",
+      "examples": [
+        {
+          "ru": "Не забу́дь заряди́ть телефо́н.",
+          "vi": "Đừng quên sạc điện thoại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null,
+      "aspectPair": "zaryazhat"
+    },
+    {
+      "id": "zaperet",
+      "ru": "запере́ть",
+      "ipa": "zəpʲɪˈrʲetʲ",
+      "vi": ["khoá (cửa) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "запру́",
+        "pres2sg": "запрёшь",
+        "pres3pl": "запру́т",
+        "pastM": "за́пер",
+        "pastF": "заперла́",
+        "pastPl": "за́перли"
+      },
+      "note": "запру́, запрёшь; quá khứ: за́пер, заперла́, за́перли; mệnh lệnh: запри́.",
+      "examples": [
+        {
+          "ru": "Когда́ бу́дешь уходи́ть, запри́ дверь.",
+          "vi": "Khi đi thì khoá cửa nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "napominanie",
+      "ru": "напомина́ние",
+      "ipa": "nəpəmʲɪˈnanʲɪje",
+      "vi": ["lời nhắc, nhắc việc"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "напомина́ния",
+        "nomPl": "напомина́ния"
+      },
+      "examples": [
+        {
+          "ru": "Я поста́вила напомина́ние в телефо́не.",
+          "vi": "Mình đã đặt nhắc việc trong điện thoại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ostorozhnyj",
+      "ru": "осторо́жный",
+      "ipa": "əstɐˈroʐnɨj",
+      "vi": ["cẩn thận, thận trọng"],
+      "pos": "adj",
+      "forms": {
+        "fem": "осторо́жная",
+        "neut": "осторо́жное",
+        "plural": "осторо́жные"
+      },
+      "note": "Dạng ngắn: осторо́жен, осторо́жна. Будь осторо́жен / осторо́жна!",
+      "examples": [
+        {
+          "ru": "Будь осторо́жна на доро́ге!",
+          "vi": "Đi đường cẩn thận nhé!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "akkuratno",
+      "ru": "аккура́тно",
+      "ipa": "ɐkʊˈratnə",
+      "vi": ["cẩn thận, gọn gàng"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Пиши́ аккура́тно.",
+          "vi": "Viết cẩn thận nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "budilnik",
+      "ru": "буди́льник",
+      "ipa": "bʊˈdʲilʲnʲɪk",
+      "vi": ["đồng hồ báo thức"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "буди́льника",
+        "nomPl": "буди́льники"
+      },
+      "note": "поста́вить буди́льник на (giờ): đặt báo thức.",
+      "examples": [
+        {
+          "ru": "Я поста́вила буди́льник на шесть.",
+          "vi": "Mình đặt báo thức lúc sáu giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perchatka",
+      "ru": "перча́тка",
+      "ipa": "pʲɪrˈt͡ɕatkə",
+      "vi": ["găng tay (một chiếc)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "перча́тки",
+        "nomPl": "перча́тки"
+      },
+      "note": "Thường dùng số nhiều: перча́тки.",
+      "examples": [
+        {
+          "ru": "Я потеря́ла одну́ перча́тку.",
+          "vi": "Mình làm mất một chiếc găng tay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dokument",
+      "ru": "докуме́нт",
+      "ipa": "dəkʊˈmʲent",
+      "vi": ["giấy tờ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "докуме́нта",
+        "nomPl": "докуме́нты"
+      },
+      "examples": [
+        {
+          "ru": "Не забу́дь докуме́нты и па́спорт.",
+          "vi": "Đừng quên giấy tờ và hộ chiếu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "goryacho",
+      "ru": "горячо́",
+      "ipa": "ɡərʲɪˈt͡ɕo",
+      "vi": ["nóng (bỏng)"],
+      "pos": "pred",
+      "examples": [
+        {
+          "ru": "Осторо́жно, горячо́!",
+          "vi": "Cẩn thận, nóng đấy!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kran",
+      "ru": "кран",
+      "ipa": "kran",
+      "vi": ["vòi nước"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "кра́на",
+        "nomPl": "кра́ны"
+      },
+      "examples": [
+        {
+          "ru": "Ты не закры́ла кран!",
+          "vi": "Cậu chưa khoá vòi nước!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "utyug",
+      "ru": "утю́г",
+      "ipa": "ʊˈtʲuk",
+      "vi": ["bàn là"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "утюга́",
+        "nomPl": "утюги́"
+      },
+      "examples": [
+        {
+          "ru": "Ты вы́ключила утю́г?",
+          "vi": "Cậu đã tắt bàn là chưa?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plita",
+      "ru": "плита́",
+      "ipa": "plʲɪˈta",
+      "vi": ["bếp (nấu ăn)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "плиты́",
+        "nomPl": "пли́ты"
+      },
+      "examples": [
+        {
+          "ru": "Не забу́дь вы́ключить плиту́.",
+          "vi": "Đừng quên tắt bếp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "smotri-ne",
+      "ru": "смотри́, не…",
+      "ipa": "smɐˈtrʲi nʲe",
+      "vi": ["coi chừng kẻo…, liệu mà đừng…"],
+      "pos": "phrase",
+      "note": "смотри́ + не + mệnh lệnh СВ: lời cảnh báo thân mật.",
+      "examples": [
+        {
+          "ru": "Смотри́, не опозда́й на по́езд!",
+          "vi": "Coi chừng lỡ tàu đấy!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ni-v-koem-sluchae",
+      "ru": "ни в ко́ем слу́чае",
+      "ipa": "nʲɪ‿f‿ˈkojɪm ˈsɫut͡ɕəje",
+      "vi": ["tuyệt đối không, dù thế nào cũng không"],
+      "pos": "phrase",
+      "note": "Đi với не: ни в ко́ем слу́чае не…",
+      "examples": [
+        {
+          "ru": "Ни в ко́ем слу́чае не открыва́й дверь незнако́мым.",
+          "vi": "Tuyệt đối không mở cửa cho người lạ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "na-vsyakij-sluchaj",
+      "ru": "на вся́кий слу́чай",
+      "ipa": "nɐ‿ˈfsʲakʲɪj ˈsɫut͡ɕəj",
+      "vi": ["phòng khi, để cho chắc"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "Возьми́ зо́нтик на вся́кий слу́чай.",
+          "vi": "Cầm ô theo phòng khi trời mưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Trước chuyến đi",
+    "situation": "Tối trước khi Lan đi tàu sang Kazan thăm Masha, bạn cùng phòng Dasha nhắc Lan đủ thứ.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "dasha",
+        "name": "Да́ша",
+        "role": "bạn cùng phòng người Nga",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "dasha",
+        "ru": "Лан, ты всё собрала́? По́езд в семь утра́, смотри́, не проспи́!",
+        "vi": "Lan, cậu chuẩn bị xong hết chưa? Tàu lúc bảy giờ sáng, coi chừng ngủ quên đấy!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Не беспоко́йся, я поста́вила буди́льник на пять.",
+        "vi": "Đừng lo, mình đặt báo thức lúc năm giờ rồi."
+      },
+      {
+        "speaker": "dasha",
+        "ru": "А биле́т? Не забу́дь биле́т и па́спорт!",
+        "vi": "Còn vé? Đừng quên vé và hộ chiếu!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Они́ в су́мке. А телефо́н я сейча́с заряжу́.",
+        "vi": "Trong túi rồi. Điện thoại thì mình sạc ngay bây giờ."
+      },
+      {
+        "speaker": "dasha",
+        "ru": "В Каза́ни сейча́с хо́лодно. Возьми́ перча́тки, а то замёрзнешь.",
+        "vi": "Ở Kazan bây giờ lạnh. Mang găng tay đi, không thì lạnh cóng."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́. А зо́нтик брать?",
+        "vi": "Được. Thế có mang ô không?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Возьми́ на вся́кий слу́чай. Говоря́т, бу́дет дождь.",
+        "vi": "Mang theo cho chắc. Nghe nói sẽ mưa."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ой, а пода́рок для Ма́ши! Где он?",
+        "vi": "Ôi, còn quà cho Masha! Nó đâu rồi?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "На по́лке. То́лько неси́ аккура́тно, не разбе́й: там ча́шки.",
+        "vi": "Trên giá. Nhưng mang cẩn thận, coi chừng vỡ: trong đó là cốc."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я бу́ду осторо́жна. Да́ша, а ты не забу́дешь полива́ть мои́ цветы́?",
+        "vi": "Mình sẽ cẩn thận. Dasha, cậu sẽ không quên tưới hoa của mình chứ?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Не забу́ду, обеща́ю. Но ты мне напо́мни в суббо́ту.",
+        "vi": "Mình không quên đâu, hứa đấy. Nhưng thứ bảy cậu nhắc mình nhé."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я поста́влю тебе́ напомина́ние. И ещё: е́сли бу́дешь гла́дить, не забу́дь вы́ключить утю́г!",
+        "vi": "Mình sẽ đặt nhắc việc cho cậu. Còn nữa: nếu cậu là quần áo thì đừng quên tắt bàn là!"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Ну, кто кому́ напомина́ет! Ты в про́шлый раз забы́ла закры́ть кран.",
+        "vi": "Ơ hay, ai nhắc ai đây! Lần trước cậu quên khoá vòi nước đấy."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Пра́вда. Ла́дно, когда́ бу́дешь уходи́ть, запри́ дверь.",
+        "vi": "Đúng thật. Thôi được, khi đi thì cậu khoá cửa nhé."
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Обяза́тельно. Счастли́вого пути́! И не опозда́й на по́езд!",
+        "vi": "Nhất định rồi. Chúc đi đường bình an! Và đừng để lỡ tàu nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Не + mệnh lệnh СВ: lời cảnh báo",
+      "id": "b1-15.g.warning-pf",
+      "summary": "Ở B1-14, «đừng làm gì» là не + НСВ (Не открыва́й окно́). Nhưng khi cảnh báo một điều không mong muốn, người kia có thể làm mà không cố ý (làm rơi, làm vỡ, ngã, quên, đến muộn, bị cảm), dùng не + СВ: Не урони́! Не упади́! Не забу́дь! Не опозда́й! Câu thường đi với Осторо́жно! hoặc Смотри́, не… Nghĩa: «coi chừng kẻo…».",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Khuyên đừng làm hay cảnh báo?",
+          "head": ["не + НСВ (đừng làm, việc cố ý)", "не + СВ (coi chừng kẻo, việc không cố ý)"],
+          "rows": [
+            ["Не открыва́й окно́.", "Не урони́ ча́шку."],
+            ["Не пей холо́дное.", "Не обожги́сь, чай горя́чий."],
+            ["Не звони́ так по́здно.", "Не забу́дь позвони́ть ма́ме."],
+            ["Не ходи́ туда́.", "Не упади́, там ско́льзко."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Những động từ hay gặp trong lời cảnh báo",
+          "text": "урони́ть, упа́сть, разби́ть, проли́ть, обже́чься, поре́заться, замёрзнуть, промо́кнуть, простуди́ться, опозда́ть, проспа́ть, забы́ть, потеря́ть, перепу́тать. Không ai cố ý làm những việc này, nên phủ định của chúng là lời cảnh báo."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Не забу́дь + nguyên thể СВ",
+          "text": "Не забу́дь купи́ть хлеб. Не забу́дь вы́ключить утю́г. Nguyên thể sau не забу́дь thường là СВ vì nói một việc cụ thể cần làm xong."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Осторо́жно, не разбе́й ча́шку!",
+              "vi": "Cẩn thận, coi chừng làm vỡ cốc!"
+            },
+            {
+              "ru": "Возьми́ перча́тки, а то замёрзнешь.",
+              "vi": "Mang găng tay đi, không thì lạnh cóng."
+            },
+            {
+              "ru": "Смотри́, не опозда́й на по́езд!",
+              "vi": "Coi chừng lỡ tàu đấy!"
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt phân biệt bằng từ: «đừng mở cửa» (khuyên) với «coi chừng làm vỡ», «kẻo ngã» (cảnh báo). Tiếng Nga dùng cùng не, chỉ đổi thể động từ.",
+        "«…không thì…», «…kẻo…» trong tiếng Việt tương ứng với а то + tương lai СВ: Оде́нься, а то замёрзнешь."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Thể động từ trong câu phủ định",
+      "id": "b1-15.g.negation-aspect",
+      "summary": "Quá khứ: не + НСВ = chưa từng làm, hoặc không hề làm (Я не чита́ла э́ту кни́гу); не + СВ = việc được chờ đợi đã không xảy ra (Он обеща́л, но не позвони́л). Tương lai: не + СВ = hứa, khẳng định sẽ không (Я не забу́ду); не + НСВ = không định làm (Я не бу́ду звони́ть). Sau не на́до, не ну́жно, не сто́ит dùng НСВ: Не на́до звони́ть.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Phủ định ở quá khứ và tương lai",
+          "head": ["Câu", "Nghĩa"],
+          "rows": [
+            ["Я не смотре́ла э́тот фильм.", "mình chưa xem phim này (НСВ)"],
+            ["Она́ обеща́ла, но не пришла́.", "đã hẹn mà không đến (СВ)"],
+            ["Не беспоко́йся, я не забу́ду.", "hứa sẽ không quên (СВ)"],
+            ["Я не бу́ду ему́ звони́ть.", "mình không định gọi (НСВ)"],
+            ["Не на́до ничего́ покупа́ть.", "không cần mua gì (НСВ)"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Sau не на́до dùng НСВ",
+          "text": "Sai: Не на́до купи́ть. Đúng: Не на́до покупа́ть. Ngược lại, на́до + СВ vẫn bình thường: На́до купи́ть хлеб."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ты не забу́дешь полива́ть мои́ цветы́? — Не забу́ду, обеща́ю.",
+              "vi": "Cậu sẽ không quên tưới hoa chứ? — Không quên đâu, hứa đấy."
+            },
+            {
+              "ru": "Ты в про́шлый раз забы́ла закры́ть кран.",
+              "vi": "Lần trước cậu quên khoá vòi nước đấy."
+            },
+            {
+              "ru": "Не на́до ничего́ покупа́ть, у нас всё есть.",
+              "vi": "Không cần mua gì đâu, nhà mình có đủ rồi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt «chưa xem» và «không đến» là hai từ khác nhau (chưa, không). Tiếng Nga đều là не, nhưng «chưa từng» dùng НСВ, còn «đã không làm điều được chờ đợi» dùng СВ."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ИК-2 và ИК-3 trong lời nhắc",
+    "id": "b1-15.pr.reminders",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Lời nhắc dạng mệnh lệnh đọc ИК-2, trọng tâm ở động từ hoặc ở từ quan trọng nhất: Не забу́дь биле́т! (nhấn биле́т nếu điều cần nhớ là vé)."
+      },
+      {
+        "kind": "p",
+        "text": "Lời nhắc dạng câu hỏi «có… chưa?» không có từ để hỏi, nên đọc ИК-3: giọng lên rõ ở âm tiết nhấn của từ được hỏi rồi hạ ngay: Утю́г вы́ключила? Биле́т взяла́?"
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt hỏi bằng «chưa?» ở cuối câu. Tiếng Nga không có từ này: chính giọng lên ở từ được hỏi (ИК-3) làm câu thành câu hỏi. Nếu đọc giọng hạ, câu thành câu kể: «Cậu đã tắt bàn là.»"
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Не забу́дь биле́т!",
+        "vi": "Đừng quên vé!",
+        "ik": [
+          {
+            "word": "биле́т",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Биле́т взяла́?",
+        "vi": "Lấy vé chưa?",
+        "ik": [
+          {
+            "word": "взяла́",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "ru": "Утю́г вы́ключила?",
+        "vi": "Tắt bàn là chưa?",
+        "ik": [
+          {
+            "word": "вы́ключила",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "ru": "Осторо́жно, не упади́!",
+        "vi": "Cẩn thận, coi chừng ngã!",
+        "ik": [
+          {
+            "word": "упади́",
+            "type": 2
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-15.p17", "b1-15.p18", "b1-15.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-15.p01",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "разби́ть",
+          "right": "làm vỡ"
+        },
+        {
+          "left": "проли́ть",
+          "right": "làm đổ"
+        },
+        {
+          "left": "обже́чься",
+          "right": "bị bỏng"
+        },
+        {
+          "left": "поре́заться",
+          "right": "bị đứt tay"
+        },
+        {
+          "left": "проспа́ть",
+          "right": "ngủ quên"
+        },
+        {
+          "left": "промо́кнуть",
+          "right": "bị ướt sũng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "буди́льник",
+          "right": "đồng hồ báo thức"
+        },
+        {
+          "left": "утю́г",
+          "right": "bàn là"
+        },
+        {
+          "left": "плита́",
+          "right": "bếp"
+        },
+        {
+          "left": "кран",
+          "right": "vòi nước"
+        },
+        {
+          "left": "перча́тки",
+          "right": "găng tay"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p03",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 1,
+      "text": "Осторо́жно, не [[0]] ча́шку!",
+      "translation": "Cẩn thận, coi chừng làm vỡ cốc!",
+      "gaps": [
+        {
+          "answers": ["разбе́й"],
+          "options": ["разбе́й", "разбива́й"],
+          "traps": [
+            {
+              "answer": "разбива́й",
+              "explain": "Làm vỡ là việc không cố ý → cảnh báo dùng не + СВ: не разбе́й."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p04",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 1,
+      "text": "Там ско́льзко, не [[0]]!",
+      "translation": "Ở đó trơn, coi chừng ngã!",
+      "gaps": [
+        {
+          "answers": ["упади́"],
+          "options": ["упади́", "па́дай"],
+          "traps": [
+            {
+              "answer": "па́дай",
+              "explain": "Ngã là việc không cố ý → не упади́ (СВ)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p05",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 2,
+      "text": "Не [[0]] окно́, в ко́мнате хо́лодно.",
+      "translation": "Đừng mở cửa sổ, trong phòng lạnh.",
+      "gaps": [
+        {
+          "answers": ["открыва́й"],
+          "options": ["открыва́й", "откро́й"],
+          "traps": [
+            {
+              "answer": "откро́й",
+              "explain": "Mở cửa là việc cố ý → khuyên đừng làm: не + НСВ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p06",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 2,
+      "text": "Смотри́, не [[0]] на по́езд!",
+      "translation": "Coi chừng lỡ tàu đấy!",
+      "gaps": [
+        {
+          "answers": ["опозда́й"],
+          "options": ["опозда́й", "опа́здывай"],
+          "traps": [
+            {
+              "answer": "опа́здывай",
+              "explain": "Cảnh báo một lần, việc không cố ý → не опозда́й (СВ). Не опа́здывай là lời dặn chung «đừng có đi muộn»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p07",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 2,
+      "text": "Не забу́дь [[0]] телефо́н.",
+      "translation": "Đừng quên sạc điện thoại.",
+      "gaps": [
+        {
+          "answers": ["заряди́ть"],
+          "options": ["заряди́ть", "заряжа́ть"],
+          "traps": [
+            {
+              "answer": "заряжа́ть",
+              "explain": "Một việc cụ thể cần làm xong → nguyên thể СВ: заряди́ть."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p08",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.negation-aspect",
+      "difficulty": 2,
+      "text": "Не на́до ничего́ [[0]], у нас всё есть.",
+      "translation": "Không cần mua gì đâu, nhà mình có đủ rồi.",
+      "gaps": [
+        {
+          "answers": ["покупа́ть"],
+          "options": ["покупа́ть", "купи́ть"],
+          "traps": [
+            {
+              "answer": "купи́ть",
+              "explain": "Sau не на́до dùng НСВ: покупа́ть."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p09",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.negation-aspect",
+      "difficulty": 2,
+      "text": "Он обеща́л, но не [[0]].",
+      "translation": "Anh ấy đã hứa mà không gọi.",
+      "gaps": [
+        {
+          "answers": ["позвони́л"],
+          "options": ["позвони́л", "звони́л"],
+          "traps": [
+            {
+              "answer": "звони́л",
+              "explain": "Việc được chờ đợi không xảy ra → не + СВ: не позвони́л."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p10",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.negation-aspect",
+      "difficulty": 2,
+      "text": "Я никогда́ не [[0]] э́тот фильм.",
+      "translation": "Mình chưa bao giờ xem phim này.",
+      "gaps": [
+        {
+          "answers": ["смотре́ла"],
+          "options": ["смотре́ла", "посмотре́ла"],
+          "traps": [
+            {
+              "answer": "посмотре́ла",
+              "explain": "«Chưa bao giờ» → не + НСВ: не смотре́ла."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p11",
+      "type": "inflect",
+      "instruction": "Viết mệnh lệnh (ты).",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 2,
+      "text": "Чай горя́чий, не [[0]]!",
+      "translation": "Trà nóng, coi chừng bỏng!",
+      "gaps": [
+        {
+          "base": "обже́чься",
+          "form": "mệnh lệnh, ты",
+          "answers": ["обожги́сь"],
+          "traps": [
+            {
+              "answer": "обжеги́сь",
+              "explain": "Gốc đổi: обожгу́сь → обожги́сь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 2,
+      "prompt": "Bạn bưng nồi súp đầy. Bạn của bạn nói:",
+      "options": [
+        {
+          "text": "Неси́ аккура́тно, не проле́й!",
+          "correct": true,
+          "explain": "Làm đổ là không cố ý → не + СВ."
+        },
+        {
+          "text": "Неси́ аккура́тно, не пролива́й!",
+          "correct": false,
+          "explain": "Cảnh báo một lần → không dùng НСВ ở đây."
+        },
+        {
+          "text": "Неси́ аккура́тно, проле́й!",
+          "correct": false,
+          "explain": "Câu này nghĩa là «làm đổ đi!»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 2,
+      "source": "Оде́нься тепло́. Ина́че ты замёрзнешь.",
+      "task": "Nối hai câu bằng а то.",
+      "answers": ["Оде́нься тепло́, а то замёрзнешь.", "Оде́нься тепло́, а то ты замёрзнешь."],
+      "traps": [
+        {
+          "answer": "Оде́нься тепло́, а то замерза́ешь.",
+          "explain": "а то + tương lai СВ: замёрзнешь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-15.g.negation-aspect",
+      "difficulty": 2,
+      "explain": "Sau не на́до dùng НСВ: звони́ть.",
+      "sentence": "Не на́до позвони́ть ему́ сего́дня.",
+      "errorIndex": 2,
+      "corrections": ["звони́ть"],
+      "translation": "Hôm nay không cần gọi cho anh ấy.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 2,
+      "sentence": "Возьми́ зо́нтик на вся́кий слу́чай.",
+      "translation": "Cầm ô theo phòng khi trời mưa.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-15.g.warning-pf",
+      "difficulty": 2,
+      "prompt": "Đặt báo thức đi, đừng ngủ quên!",
+      "answers": [
+        "Поста́вь буди́льник, не проспи́!",
+        "Поста́вь буди́льник, смотри́ не проспи́!",
+        "Поста́вь буди́льник, смотри́, не проспи́!"
+      ],
+      "traps": [
+        {
+          "answer": "Поста́вь буди́льник, не просыпа́й!",
+          "explain": "Cảnh báo việc không cố ý → не + СВ: не проспи́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Утю́г вы́ключила?"
+      },
+      "prompt": "Đây là câu hỏi hay câu kể? Vì sao?",
+      "options": [
+        {
+          "text": "Câu hỏi: giọng lên rồi hạ ở вы́ключила (ИК-3)",
+          "correct": true,
+          "explain": "Câu hỏi không có từ để hỏi → ИК-3."
+        },
+        {
+          "text": "Câu kể: giọng hạ dần",
+          "correct": false,
+          "explain": "Nghe kỹ: giọng lên rõ ở âm tiết nhấn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "буди́льник, напомина́ние, осторо́жно, перча́тки, замёрзнешь, промо́кнешь, аккура́тно, разобью́.",
+      "words": [
+        "буди́льник",
+        "напомина́ние",
+        "осторо́жно",
+        "перча́тки",
+        "замёрзнешь",
+        "промо́кнешь",
+        "аккура́тно",
+        "разобью́"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Câu «Биле́т взяла́?» đọc thế nào?",
+      "options": [
+        {
+          "text": "Lên giọng ở взяла́ rồi hạ (ИК-3)",
+          "correct": true,
+          "explain": "Câu hỏi không có từ để hỏi: ИК-3 ở từ được hỏi."
+        },
+        {
+          "text": "Hạ giọng như câu kể (ИК-1)",
+          "correct": false,
+          "explain": "Hạ giọng thì thành câu kể."
+        },
+        {
+          "text": "Lên giọng ở cuối và giữ cao như tiếng Việt «chưa?»",
+          "correct": false,
+          "explain": "ИК-3 lên ở âm tiết nhấn rồi hạ ngay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Возьми́ зо́нтик, а то [[0]].",
+      "translation": "Cầm ô đi, không thì ướt hết.",
+      "gaps": [
+        {
+          "answers": ["промо́кнешь"],
+          "options": ["промо́кнешь", "проспи́шь", "разобьёшь"],
+          "traps": [
+            {
+              "answer": "проспи́шь",
+              "explain": "проспа́ть là ngủ quên."
+            },
+            {
+              "answer": "разобьёшь",
+              "explain": "разби́ть là làm vỡ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Ни в ко́ем слу́чае не открыва́й дверь» nghĩa là:",
+      "options": [
+        {
+          "text": "Tuyệt đối không mở cửa.",
+          "correct": true,
+          "explain": "ни в ко́ем слу́чае не: tuyệt đối không."
+        },
+        {
+          "text": "Phòng khi cần thì mở cửa.",
+          "correct": false,
+          "explain": "Phòng khi là на вся́кий слу́чай."
+        },
+        {
+          "text": "Mở cửa cẩn thận.",
+          "correct": false,
+          "explain": "Câu này cấm mở cửa."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "По́езд в семь утра́, смотри́, не проспи́!",
+        "Не забу́дь биле́т и па́спорт!",
+        "Возьми́ перча́тки, а то замёрзнешь.",
+        "То́лько неси́ аккура́тно, не разбе́й: там ча́шки.",
+        "Счастли́вого пути́!"
+      ],
+      "translation": [
+        "Tàu lúc bảy giờ sáng, coi chừng ngủ quên đấy!",
+        "Đừng quên vé và hộ chiếu!",
+        "Mang găng tay đi, không thì lạnh cóng.",
+        "Nhưng mang cẩn thận, coi chừng vỡ: trong đó là cốc.",
+        "Chúc đi đường bình an!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Запи́ска от ма́мы: «Ми́ша, я верну́сь по́здно. Суп в холоди́льнике, разогре́й его́, но не обожги́сь. По́сле еды́ не забу́дь вы́ключить плиту́. Уро́ки сде́лай до семи́. Ни в ко́ем слу́чае не открыва́й дверь незнако́мым. Е́сли что́-то случи́тся, сра́зу звони́ мне.»",
+      "translation": "Mẩu giấy của mẹ: «Misha, mẹ về muộn. Súp trong tủ lạnh, con hâm nóng lên, nhưng coi chừng bỏng. Ăn xong đừng quên tắt bếp. Làm bài trước bảy giờ. Tuyệt đối không mở cửa cho người lạ. Có chuyện gì thì gọi mẹ ngay.»",
+      "statements": [
+        {
+          "text": "Mẹ dặn Misha tắt bếp sau khi ăn.",
+          "answer": "true",
+          "explain": "По́сле еды́ не забу́дь вы́ключить плиту́."
+        },
+        {
+          "text": "Misha được mở cửa cho bất kỳ ai.",
+          "answer": "false",
+          "explain": "Ни в ко́ем слу́чае не открыва́й дверь незнако́мым."
+        },
+        {
+          "text": "Bố của Misha sẽ về lúc tám giờ.",
+          "answer": "ni",
+          "explain": "Mẩu giấy không nhắc đến bố."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-15.g.negation-aspect",
+      "difficulty": 2,
+      "prompt": "Đừng lo, mình sẽ không quên.",
+      "answers": [
+        "Не беспоко́йся, я не забу́ду.",
+        "Не волну́йся, я не забу́ду.",
+        "Не беспоко́йтесь, я не забу́ду.",
+        "Не волну́йтесь, я не забу́ду."
+      ],
+      "traps": [
+        {
+          "answer": "Не беспоко́йся, я не бу́ду забыва́ть.",
+          "explain": "Hứa sẽ không quên (một lần) → не забу́ду (СВ)."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-15.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn của bạn sắp đi tàu sớm. Bạn chúc:",
+      "options": [
+        {
+          "text": "Счастли́вого пути́! Не опозда́й!",
+          "correct": true,
+          "explain": "Lời chúc và lời nhắc quen thuộc."
+        },
+        {
+          "text": "Поправля́йся!",
+          "correct": false,
+          "explain": "Đó là lời chúc người ốm."
+        },
+        {
+          "text": "Не опа́здывай никогда́!",
+          "correct": false,
+          "explain": "Câu này là lời răn chung, không hợp lúc chia tay."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thông báo ở nhà ga",
+    "intro": "Loa nhà ga thông báo trước giờ tàu chạy.",
+    "audio": [
+      {
+        "ru": "Внима́ние, пассажи́ры! По́езд «Москва́ — Каза́нь» отправля́ется че́рез пять мину́т. Пожа́луйста, не забу́дьте свои́ ве́щи и прове́рьте биле́ты. Не оставля́йте су́мки без внима́ния. Осторо́жно: на платфо́рме ско́льзко, не упади́те. Ни в ко́ем слу́чае не выходи́те из ваго́на, когда́ по́езд уже́ идёт. Счастли́вого пути́!",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Kính thưa quý khách! Tàu «Moskva — Kazan» sẽ khởi hành sau năm phút nữa. Xin đừng quên hành lý và hãy kiểm tra vé. Đừng để túi xách không có người trông. Cẩn thận: sân ga trơn, coi chừng ngã. Tuyệt đối không ra khỏi toa khi tàu đã chạy. Chúc quý khách thượng lộ bình an!",
+    "exercises": [
+      {
+        "id": "b1-15.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Внима́ние, пассажи́ры! По́езд «Москва́ — Каза́нь» отправля́ется че́рез пять мину́т. Пожа́луйста, не забу́дьте свои́ ве́щи и прове́рьте биле́ты. Не оставля́йте су́мки без внима́ния. Осторо́жно: на платфо́рме ско́льзко, не упади́те. Ни в ко́ем слу́чае не выходи́те из ваго́на, когда́ по́езд уже́ идёт. Счастли́вого пути́!",
+          "voice": "baya"
+        },
+        "prompt": "Tàu khởi hành sau bao lâu?",
+        "options": [
+          {
+            "text": "Năm phút",
+            "correct": true,
+            "explain": "отправля́ется че́рез пять мину́т."
+          },
+          {
+            "text": "Mười lăm phút",
+            "correct": false,
+            "explain": "Bài nói пять мину́т."
+          },
+          {
+            "text": "Một giờ",
+            "correct": false,
+            "explain": "Bài nói пять мину́т."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние, пассажи́ры! По́езд «Москва́ — Каза́нь» отправля́ется че́рез пять мину́т. Пожа́луйста, не забу́дьте свои́ ве́щи и прове́рьте биле́ты. Не оставля́йте су́мки без внима́ния. Осторо́жно: на платфо́рме ско́льзко, не упади́те. Ни в ко́ем слу́чае не выходи́те из ваго́на, когда́ по́езд уже́ идёт. Счастли́вого пути́!",
+          "voice": "baya"
+        },
+        "prompt": "Vì sao cần cẩn thận trên sân ga?",
+        "options": [
+          {
+            "text": "Vì trơn",
+            "correct": true,
+            "explain": "на платфо́рме ско́льзко, не упади́те."
+          },
+          {
+            "text": "Vì đông người",
+            "correct": false,
+            "explain": "Bài không nói đông người."
+          },
+          {
+            "text": "Vì tối",
+            "correct": false,
+            "explain": "Bài không nói trời tối."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние, пассажи́ры! По́езд «Москва́ — Каза́нь» отправля́ется че́рез пять мину́т. Пожа́луйста, не забу́дьте свои́ ве́щи и прове́рьте биле́ты. Не оставля́йте су́мки без внима́ния. Осторо́жно: на платфо́рме ско́льзко, не упади́те. Ни в ко́ем слу́чае не выходи́те из ваго́на, когда́ по́езд уже́ идёт. Счастли́вого пути́!",
+          "voice": "baya"
+        },
+        "prompt": "Hành khách tuyệt đối không được làm gì?",
+        "options": [
+          {
+            "text": "Ra khỏi toa khi tàu đang chạy",
+            "correct": true,
+            "explain": "Ни в ко́ем слу́чае не выходи́те из ваго́на, когда́ по́езд уже́ идёт."
+          },
+          {
+            "text": "Kiểm tra vé",
+            "correct": false,
+            "explain": "Kiểm tra vé là việc nên làm."
+          },
+          {
+            "text": "Mang túi xách",
+            "correct": false,
+            "explain": "Chỉ dặn đừng bỏ túi không người trông."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Не забу́дь биле́т и па́спорт.",
+          "voice": "baya"
+        },
+        "answers": ["Не забу́дь биле́т и па́спорт."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: dặn dò và cảnh báo",
+    "intro": "Nghe mẫu rồi đọc theo. Câu hỏi «… chưa?» lên giọng ở từ được hỏi (ИК-3).",
+    "lines": [
+      {
+        "ru": "Смотри́, не проспи́!",
+        "vi": "Coi chừng ngủ quên đấy!"
+      },
+      {
+        "ru": "Не забу́дь биле́т и па́спорт!",
+        "vi": "Đừng quên vé và hộ chiếu!"
+      },
+      {
+        "ru": "Возьми́ перча́тки, а то замёрзнешь.",
+        "vi": "Mang găng tay đi, không thì lạnh cóng."
+      },
+      {
+        "ru": "Утю́г вы́ключила?",
+        "vi": "Tắt bàn là chưa?"
+      },
+      {
+        "ru": "Не беспоко́йся, я не забу́ду.",
+        "vi": "Đừng lo, mình sẽ không quên."
+      }
+    ],
+    "tasks": [
+      "Bạn của bạn lần đầu đi Moskva mùa đông. Dặn bạn ấy năm điều, có cả lời khuyên (не + НСВ) và lời cảnh báo (не + СВ).",
+      "Đóng vai: bạn đi vắng một tuần, nhờ hàng xóm trông nhà. Nhờ và dặn những gì cần làm, những gì không được quên.",
+      "Kể về một lần bạn quên hoặc làm hỏng việc gì (забы́ла, разби́ла, проспала́…) và chuyện gì đã xảy ra."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: mẩu giấy dặn dò",
+    "exercises": [
+      {
+        "id": "b1-15.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Bạn về Việt Nam hai tuần. Viết mẩu giấy 70–100 từ cho bạn ở cùng: nhờ tưới hoa, nhắc đóng cửa sổ, tắt bếp, khoá cửa; cảnh báo những gì dễ hỏng hoặc dễ quên. Dùng ít nhất ba lời cảnh báo не + СВ, hai lời khuyên не + НСВ và một câu với а то.",
+        "sample": "Да́ша, приве́т! Я уезжа́ю на две неде́ли, вот мои́ про́сьбы. Полива́й, пожа́луйста, цветы́ раз в три дня, но не сли́шком мно́го. Не открыва́й окно́ на ночь: сейча́с хо́лодно, а то просту́дишься. На ку́хне не забу́дь вы́ключить плиту́, когда́ гото́вишь. Ча́шки на по́лке ста́рые, бери́ их аккура́тно, не разбе́й. Е́сли бу́дешь уходи́ть на весь день, запри́ дверь на ключ и не забу́дь закры́ть кран. Ни в ко́ем слу́чае не дава́й ключи́ незнако́мым. Спаси́бо тебе́ огро́мное!",
+        "sampleTranslation": "Chào Dasha! Mình đi hai tuần, đây là mấy điều mình nhờ. Cậu tưới hoa giúp mình ba ngày một lần, nhưng đừng tưới nhiều nước quá. Đừng mở cửa sổ ban đêm: bây giờ lạnh, không thì cảm đấy. Ở bếp, nấu xong đừng quên tắt bếp. Cốc trên giá cũ rồi, lấy cẩn thận, coi chừng vỡ. Nếu cậu đi đâu lâu thì khoá cửa và đừng quên khoá vòi nước. Tuyệt đối không đưa chìa khoá cho người lạ. Cảm ơn cậu nhiều lắm!",
+        "criteria": [
+          "Có ít nhất ba lời cảnh báo не + СВ (не разбе́й, не забу́дь…).",
+          "Có ít nhất hai lời khuyên не + НСВ (не открыва́й…).",
+          "Có một câu với а то + tương lai СВ.",
+          "Có lời cảm ơn ở cuối.",
+          "Từ 70 từ trở lên."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-15.g.warning-pf",
+        "difficulty": 2,
+        "prompt": "Cẩn thận, nóng đấy, coi chừng bỏng!",
+        "answers": [
+          "Осторо́жно, горячо́, не обожги́сь!",
+          "Осторо́жно, горячо́! Не обожги́сь!",
+          "Осторо́жно, горячо́, не обожги́тесь!"
+        ],
+        "traps": [
+          {
+            "answer": "Осторо́жно, горячо́, не обжига́йся!",
+            "explain": "Cảnh báo việc không cố ý → не + СВ: не обожги́сь."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: lời chúc và mê tín khi lên đường",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trước một chuyến đi xa, nhiều gia đình Nga có thói quen «присе́сть на доро́жку»: mọi người ngồi xuống im lặng một lát rồi mới ra cửa. Người ở lại chúc: «Счастли́вого пути́!» hoặc «Хоро́шей доро́ги!»."
+      },
+      {
+        "kind": "p",
+        "text": "Một mê tín phổ biến: nếu đã ra khỏi nhà mà phải quay lại lấy đồ bỏ quên thì không may; người ta nhìn vào gương trước khi đi lại để «giải». Vì vậy người Nga rất hay nhắc nhau «Ничего́ не забы́л?» trước khi đi."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Người Việt cũng có thói quen xem ngày lành để xuất hành và kiêng một số điều khi ra đường. Câu chúc tương đương «Счастли́вого пути́!» là «Thượng lộ bình an!»."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["не + mệnh lệnh НСВ", "đừng làm (việc cố ý)", "Не открыва́й окно́."],
+        ["не + mệnh lệnh СВ", "coi chừng kẻo (việc không cố ý)", "Не урони́! Не опозда́й!"],
+        ["не забу́дь + nguyên thể СВ", "nhắc việc cụ thể", "Не забу́дь вы́ключить утю́г."],
+        ["…, а то + tương lai СВ", "…, không thì…", "Оде́нься, а то замёрзнешь."],
+        ["не + quá khứ НСВ / СВ", "chưa từng / đã không xảy ra", "не смотре́ла / не пришла́"],
+        ["не + tương lai СВ", "hứa sẽ không", "Я не забу́ду."],
+        ["не на́до + НСВ", "không cần", "Не на́до покупа́ть."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-15.t01",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-15.g.warning-pf",
+        "difficulty": 1,
+        "text": "Осторо́жно, не [[0]] телефо́н!",
+        "translation": "Cẩn thận, coi chừng làm rơi điện thoại!",
+        "gaps": [
+          {
+            "answers": ["урони́"],
+            "options": ["урони́", "роня́й"],
+            "traps": [
+              {
+                "answer": "роня́й",
+                "explain": "Làm rơi là không cố ý → не + СВ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t02",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-15.g.warning-pf",
+        "difficulty": 1,
+        "text": "Не [[0]] купи́ть молоко́!",
+        "translation": "Đừng quên mua sữa!",
+        "gaps": [
+          {
+            "answers": ["забу́дь"],
+            "options": ["забу́дь", "забыва́й"],
+            "traps": [
+              {
+                "answer": "забыва́й",
+                "explain": "Nhắc một việc cụ thể → не забу́дь (СВ)."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t03",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-15.g.warning-pf",
+        "difficulty": 2,
+        "text": "Не [[0]] так мно́го, э́то вре́дно.",
+        "translation": "Đừng ăn nhiều thế, có hại đấy.",
+        "gaps": [
+          {
+            "answers": ["ешь"],
+            "options": ["ешь", "съешь"],
+            "traps": [
+              {
+                "answer": "съешь",
+                "explain": "Lời khuyên chung, việc cố ý → не + НСВ: не ешь."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t04",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-15.g.negation-aspect",
+        "difficulty": 2,
+        "text": "Не на́до [[0]] посу́ду, я сама́.",
+        "translation": "Không cần rửa bát đâu, để mình.",
+        "gaps": [
+          {
+            "answers": ["мыть"],
+            "options": ["мыть", "помы́ть"],
+            "traps": [
+              {
+                "answer": "помы́ть",
+                "explain": "Sau не на́до dùng НСВ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t05",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-15.g.negation-aspect",
+        "difficulty": 2,
+        "text": "Мы жда́ли её весь ве́чер, но она́ не [[0]].",
+        "translation": "Chúng mình chờ cô ấy cả buổi tối mà cô ấy không đến.",
+        "gaps": [
+          {
+            "answers": ["пришла́"],
+            "options": ["пришла́", "приходи́ла"],
+            "traps": [
+              {
+                "answer": "приходи́ла",
+                "explain": "Việc được chờ đợi không xảy ra → не + СВ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Возьми́ зо́нтик на вся́кий слу́чай» nghĩa là:",
+        "options": [
+          {
+            "text": "Cầm ô theo phòng khi trời mưa.",
+            "correct": true,
+            "explain": "на вся́кий слу́чай: phòng khi."
+          },
+          {
+            "text": "Tuyệt đối không cầm ô.",
+            "correct": false,
+            "explain": "Đó là ни в ко́ем слу́чае."
+          },
+          {
+            "text": "Cầm ô mọi lúc.",
+            "correct": false,
+            "explain": "Mọi lúc là всегда́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Я проспала́» nghĩa là:",
+        "options": [
+          {
+            "text": "Mình ngủ quên.",
+            "correct": true,
+            "explain": "проспа́ть: ngủ quên, dậy muộn."
+          },
+          {
+            "text": "Mình ngủ ngon.",
+            "correct": false,
+            "explain": "Ngủ ngon là хорошо́ спала́."
+          },
+          {
+            "text": "Mình không ngủ được.",
+            "correct": false,
+            "explain": "Không ngủ được là не могла́ усну́ть."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-15.g.warning-pf",
+        "difficulty": 2,
+        "source": "Наде́нь ша́пку. Ина́че ты просту́дишься.",
+        "task": "Nối hai câu bằng а то.",
+        "answers": ["Наде́нь ша́пку, а то просту́дишься.", "Наде́нь ша́пку, а то ты просту́дишься."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-15.g.warning-pf",
+        "difficulty": 2,
+        "prompt": "Coi chừng lỡ tàu đấy!",
+        "answers": [
+          "Смотри́, не опозда́й на по́езд!",
+          "Смотри́ не опозда́й на по́езд!",
+          "Не опозда́й на по́езд!"
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-15.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-15.g.warning-pf",
+        "difficulty": 2,
+        "explain": "Cảnh báo việc không cố ý dùng не + СВ: не разбе́й.",
+        "sentence": "Неси́ аккура́тно, не разбива́й ча́шки.",
+        "errorIndex": 3,
+        "corrections": ["разбе́й"],
+        "translation": "Mang cẩn thận, coi chừng vỡ cốc.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

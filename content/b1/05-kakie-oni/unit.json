@@ -1,0 +1,2017 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-05",
+  "level": "b1",
+  "order": 5,
+  "titleRu": "Каки́е они́?",
+  "titleVi": "Họ là người thế nào? · кото́рый ở đủ 6 cách",
+  "minutes": 55,
+  "art": "portrait",
+  "topics": ["con người", "tính cách", "ngoại hình"],
+  "goals": [
+    "Tả ngoại hình một người: chiều cao, tóc, nụ cười.",
+    "Nói về tính cách, ưu điểm và khuyết điểm.",
+    "Dùng кото́рый ở đủ 6 cách, kể cả sau giới từ (о кото́рой, с кото́рым, на кото́рого).",
+    "Khen bằng ngữ điệu ИК-5 và phân biệt với câu hỏi ИК-2."
+  ],
+  "vocab": [
+    {
+      "id": "vneshnost",
+      "ru": "вне́шность",
+      "ipa": "ˈvnʲeʂnəsʲtʲ",
+      "vi": ["ngoại hình, vẻ ngoài"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "вне́шности"
+      },
+      "examples": [
+        {
+          "ru": "Вне́шность не так важна́, как хара́ктер.",
+          "vi": "Ngoại hình không quan trọng bằng tính cách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rost",
+      "ru": "рост",
+      "ipa": "rost",
+      "vi": ["chiều cao (người)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ро́ста"
+      },
+      "note": "высо́кого / сре́днего / ни́зкого ро́ста: cao / tầm trung / thấp (cách 2, không cần giới từ).",
+      "examples": [
+        {
+          "ru": "Он высо́кого ро́ста.",
+          "vi": "Anh ấy cao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khudoj",
+      "ru": "худо́й",
+      "ipa": "xʊˈdoj",
+      "vi": ["gầy"],
+      "pos": "adj",
+      "forms": {
+        "fem": "худа́я",
+        "neut": "худо́е",
+        "plural": "худы́е"
+      },
+      "examples": [
+        {
+          "ru": "Мой брат высо́кий и худо́й.",
+          "vi": "Anh trai tôi cao và gầy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polnyj",
+      "ru": "по́лный",
+      "ipa": "ˈpoɫnɨj",
+      "vi": ["đầy đặn, mập (lịch sự); đầy"],
+      "pos": "adj",
+      "forms": {
+        "fem": "по́лная",
+        "neut": "по́лное",
+        "plural": "по́лные"
+      },
+      "note": "Nói về người, по́лный lịch sự hơn то́лстый (béo).",
+      "examples": [
+        {
+          "ru": "Ба́бушка была́ ни́зкого ро́ста и немно́го по́лная.",
+          "vi": "Bà thấp và hơi đầy đặn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "simpatichnyj",
+      "ru": "симпати́чный",
+      "ipa": "sʲɪmpɐˈtʲit͡ɕnɨj",
+      "vi": ["dễ mến, ưa nhìn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "симпати́чная",
+        "neut": "симпати́чное",
+        "plural": "симпати́чные"
+      },
+      "viNote": "Không phải «thông cảm». Nghĩa là trông dễ chịu, ưa nhìn.",
+      "examples": [
+        {
+          "ru": "Како́й симпати́чный па́рень!",
+          "vi": "Anh chàng dễ mến quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kudryavyj",
+      "ru": "кудря́вый",
+      "ipa": "kʊˈdrʲavɨj",
+      "vi": ["xoăn (tóc)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "кудря́вая",
+        "neut": "кудря́вое",
+        "plural": "кудря́вые"
+      },
+      "examples": [
+        {
+          "ru": "У неё кудря́вые во́лосы.",
+          "vi": "Cô ấy có tóc xoăn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ulybka",
+      "ru": "улы́бка",
+      "ipa": "ʊˈɫɨpkə",
+      "vi": ["nụ cười"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "улы́бки",
+        "nomPl": "улы́бки"
+      },
+      "viNote": "Chữ б trước к đọc thành [п].",
+      "examples": [
+        {
+          "ru": "Кака́я у тебя́ краси́вая улы́бка!",
+          "vi": "Bạn có nụ cười đẹp quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "cherta",
+      "ru": "черта́",
+      "ipa": "t͡ɕɪrˈta",
+      "vi": ["nét, đặc điểm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "черты́",
+        "nomPl": "черты́"
+      },
+      "note": "черта́ хара́ктера: nét tính cách. Số nhiều: черты́ лица́ (đường nét khuôn mặt).",
+      "examples": [
+        {
+          "ru": "Доброта́ — гла́вная черта́ хара́ктера.",
+          "vi": "Lòng tốt là nét tính cách quan trọng nhất."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trudolyubivyj",
+      "ru": "трудолюби́вый",
+      "ipa": "trʊdəlʲʊˈbʲivɨj",
+      "vi": ["chăm chỉ, cần cù"],
+      "pos": "adj",
+      "forms": {
+        "fem": "трудолюби́вая",
+        "neut": "трудолюби́вое",
+        "plural": "трудолюби́вые"
+      },
+      "note": "Ghép từ труд (lao động) + люби́ть.",
+      "examples": [
+        {
+          "ru": "Линь о́чень трудолюби́вая: она́ занима́ется ка́ждый день.",
+          "vi": "Linh rất chăm chỉ: ngày nào cũng học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lenivyj",
+      "ru": "лени́вый",
+      "ipa": "lʲɪˈnʲivɨj",
+      "vi": ["lười"],
+      "pos": "adj",
+      "forms": {
+        "fem": "лени́вая",
+        "neut": "лени́вое",
+        "plural": "лени́вые"
+      },
+      "examples": [
+        {
+          "ru": "Мой кот о́чень лени́вый: он спит весь день.",
+          "vi": "Con mèo nhà tôi rất lười: nó ngủ cả ngày."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zastenchivyj",
+      "ru": "засте́нчивый",
+      "ipa": "zɐˈsʲtʲent͡ɕɪvɨj",
+      "vi": ["nhút nhát, rụt rè"],
+      "pos": "adj",
+      "forms": {
+        "fem": "засте́нчивая",
+        "neut": "засте́нчивое",
+        "plural": "засте́нчивые"
+      },
+      "examples": [
+        {
+          "ru": "Снача́ла он был засте́нчивый и почти́ не говори́л.",
+          "vi": "Lúc đầu cậu ấy rụt rè và hầu như không nói."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "grubyj",
+      "ru": "гру́бый",
+      "ipa": "ˈɡrubɨj",
+      "vi": ["thô lỗ, cộc cằn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "гру́бая",
+        "neut": "гру́бое",
+        "plural": "гру́бые"
+      },
+      "examples": [
+        {
+          "ru": "Не на́до быть гру́бым с людьми́.",
+          "vi": "Đừng thô lỗ với mọi người."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "upryamyj",
+      "ru": "упря́мый",
+      "ipa": "ʊˈprʲamɨj",
+      "vi": ["bướng, cứng đầu"],
+      "pos": "adj",
+      "forms": {
+        "fem": "упря́мая",
+        "neut": "упря́мое",
+        "plural": "упря́мые"
+      },
+      "examples": [
+        {
+          "ru": "Он упря́мый: с ним тру́дно спо́рить.",
+          "vi": "Anh ấy cứng đầu: rất khó cãi với anh ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nadyozhnyj",
+      "ru": "надёжный",
+      "ipa": "nɐˈdʲoʐnɨj",
+      "vi": ["đáng tin cậy, chắc chắn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "надёжная",
+        "neut": "надёжное",
+        "plural": "надёжные"
+      },
+      "examples": [
+        {
+          "ru": "Ка́тя — надёжный друг.",
+          "vi": "Katya là một người bạn đáng tin cậy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shchedryj",
+      "ru": "ще́дрый",
+      "ipa": "ˈɕːedrɨj",
+      "vi": ["hào phóng, rộng rãi"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ще́драя",
+        "neut": "ще́дрое",
+        "plural": "ще́дрые"
+      },
+      "examples": [
+        {
+          "ru": "Мой де́душка был о́чень ще́дрым челове́ком.",
+          "vi": "Ông tôi là một người rất hào phóng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhadnyj",
+      "ru": "жа́дный",
+      "ipa": "ˈʐadnɨj",
+      "vi": ["keo kiệt, tham"],
+      "pos": "adj",
+      "forms": {
+        "fem": "жа́дная",
+        "neut": "жа́дное",
+        "plural": "жа́дные"
+      },
+      "examples": [
+        {
+          "ru": "Не будь жа́дным, дай бра́ту конфе́ту!",
+          "vi": "Đừng keo kiệt, cho em một cái kẹo đi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skromnyj",
+      "ru": "скро́мный",
+      "ipa": "ˈskromnɨj",
+      "vi": ["khiêm tốn, giản dị"],
+      "pos": "adj",
+      "forms": {
+        "fem": "скро́мная",
+        "neut": "скро́мное",
+        "plural": "скро́мные"
+      },
+      "examples": [
+        {
+          "ru": "Она́ хорошо́ поёт, но она́ о́чень скро́мная.",
+          "vi": "Cô ấy hát hay nhưng rất khiêm tốn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vnimatelnyj",
+      "ru": "внима́тельный",
+      "ipa": "vnʲɪˈmatʲɪlʲnɨj",
+      "vi": ["chu đáo, chú ý"],
+      "pos": "adj",
+      "forms": {
+        "fem": "внима́тельная",
+        "neut": "внима́тельное",
+        "plural": "внима́тельные"
+      },
+      "examples": [
+        {
+          "ru": "Он о́чень внима́тельный: всегда́ по́мнит дни рожде́ния друзе́й.",
+          "vi": "Anh ấy rất chu đáo: luôn nhớ ngày sinh của bạn bè."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "akkuratnyj",
+      "ru": "аккура́тный",
+      "ipa": "ɐkʊˈratnɨj",
+      "vi": ["gọn gàng, cẩn thận"],
+      "pos": "adj",
+      "forms": {
+        "fem": "аккура́тная",
+        "neut": "аккура́тное",
+        "plural": "аккура́тные"
+      },
+      "examples": [
+        {
+          "ru": "В её ко́мнате всегда́ поря́док: она́ аккура́тная.",
+          "vi": "Phòng cô ấy lúc nào cũng ngăn nắp: cô ấy gọn gàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "yumor",
+      "ru": "ю́мор",
+      "ipa": "ˈjumər",
+      "vi": ["sự hài hước"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ю́мора"
+      },
+      "note": "чу́вство ю́мора: khiếu hài hước.",
+      "examples": [
+        {
+          "ru": "У него́ отли́чное чу́вство ю́мора.",
+          "vi": "Anh ấy rất có khiếu hài hước."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khvastatsya",
+      "ru": "хва́статься",
+      "ipa": "ˈxvastət͡sə",
+      "vi": ["khoe khoang"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "хва́стаюсь",
+        "pres2sg": "хва́стаешься",
+        "pres3pl": "хва́стаются",
+        "pastM": "хва́стался",
+        "pastF": "хва́сталась",
+        "pastPl": "хва́стались"
+      },
+      "note": "хва́статься + cách 5: хва́статься но́вой маши́ной.",
+      "examples": [
+        {
+          "ru": "Ма́ша никогда́ не хва́стается.",
+          "vi": "Masha không bao giờ khoe khoang."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doveryat",
+      "ru": "доверя́ть",
+      "ipa": "dəvʲɪˈrʲætʲ",
+      "vi": ["tin tưởng, tin cậy"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "доверя́ю",
+        "pres2sg": "доверя́ешь",
+        "pres3pl": "доверя́ют",
+        "pastM": "доверя́л",
+        "pastF": "доверя́ла",
+        "pastPl": "доверя́ли"
+      },
+      "note": "доверя́ть + cách 3 (кому́?): доверя́ть дру́гу.",
+      "examples": [
+        {
+          "ru": "Я тебе́ доверя́ю.",
+          "vi": "Mình tin bạn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otnositsya",
+      "ru": "относи́ться",
+      "ipa": "ətnɐˈsʲit͡sə",
+      "vi": ["đối xử; có thái độ với"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "отношу́сь",
+        "pres2sg": "отно́сишься",
+        "pres3pl": "отно́сятся",
+        "pastM": "относи́лся",
+        "pastF": "относи́лась",
+        "pastPl": "относи́лись"
+      },
+      "note": "относи́ться к + cách 3: хорошо́ относи́ться к лю́дям (đối xử tốt với mọi người). Как ты отно́сишься к…? = Bạn nghĩ sao về…?",
+      "examples": [
+        {
+          "ru": "Как ты отно́сишься к спо́рту?",
+          "vi": "Bạn thấy thể thao thế nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nedostatok",
+      "ru": "недоста́ток",
+      "ipa": "nʲɪdɐˈstatək",
+      "vi": ["khuyết điểm, nhược điểm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "недоста́тка",
+        "nomPl": "недоста́тки"
+      },
+      "examples": [
+        {
+          "ru": "У ка́ждого челове́ка есть недоста́тки.",
+          "vi": "Ai cũng có khuyết điểm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dostoinstvo",
+      "ru": "досто́инство",
+      "ipa": "dɐˈstoɪnstvə",
+      "vi": ["ưu điểm; phẩm giá"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "досто́инства",
+        "nomPl": "досто́инства"
+      },
+      "examples": [
+        {
+          "ru": "Её гла́вное досто́инство — доброта́.",
+          "vi": "Ưu điểm lớn nhất của cô ấy là lòng tốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ai trong ảnh thế?",
+    "situation": "Linh xem ảnh buổi liên hoan ở ký túc xá và hỏi Lan về những người bạn Nga trong ảnh.",
+    "speakers": [
+      {
+        "id": "lin",
+        "name": "Линь",
+        "role": "học viên khoa dự bị",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên năm ba",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lin",
+        "ru": "Лан, посмотри́ на фотогра́фию с на́шего пра́здника. Ты всех зна́ешь?",
+        "vi": "Lan ơi, xem ảnh buổi liên hoan của bọn mình này. Cậu có biết hết mọi người không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Почти́ всех. Вот э́та де́вушка с кудря́выми волоса́ми — Ка́тя. Та Ка́тя, о кото́рой я тебе́ расска́зывала.",
+        "vi": "Gần như hết. Cô gái tóc xoăn này là Katya. Katya mà mình đã kể với cậu đấy."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Кака́я у неё краси́вая улы́бка! А кака́я она́ по хара́ктеру?",
+        "vi": "Cô ấy cười đẹp quá! Thế tính cô ấy thế nào?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Весёлая и ще́драя. У неё прекра́сное чу́вство ю́мора. И она́ надёжный челове́к: е́сли обеща́ла, обяза́тельно сде́лает.",
+        "vi": "Vui vẻ và hào phóng. Cô ấy rất có khiếu hài hước. Lại là người đáng tin: đã hứa là nhất định làm."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А па́рень, кото́рому она́ что́-то говори́т?",
+        "vi": "Còn anh chàng mà cô ấy đang nói gì đó với anh ta?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Э́то её брат Анто́н. Он немно́го засте́нчивый, но о́чень внима́тельный. Он всегда́ по́мнит, у кого́ ско́ро день рожде́ния.",
+        "vi": "Đó là anh trai cô ấy, Anton. Anh ấy hơi rụt rè nhưng rất chu đáo. Anh ấy luôn nhớ sắp tới là sinh nhật ai."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А кто э́тот худо́й па́рень в очка́х, ря́дом с кото́рым стои́т Анто́н?",
+        "vi": "Thế anh chàng gầy đeo kính đứng cạnh Anton là ai?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Э́то Макси́м, мой сосе́д по общежи́тию. Он о́чень трудолюби́вый, но упря́мый: е́сли он что́-то реши́л, спо́рить с ним бесполе́зно.",
+        "vi": "Đó là Maxim, hàng xóm ký túc xá của mình. Anh ấy rất chăm chỉ nhưng cứng đầu: đã quyết cái gì thì cãi với anh ấy cũng vô ích."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Ну, у всех есть недоста́тки.",
+        "vi": "Thôi, ai mà chẳng có khuyết điểm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Коне́чно. Гла́вное — как челове́к отно́сится к други́м.",
+        "vi": "Tất nhiên. Quan trọng nhất là người ta đối xử với người khác thế nào."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А де́вушка, у кото́рой в рука́х гита́ра?",
+        "vi": "Còn cô gái đang cầm đàn ghi-ta?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Э́то Ма́ша. Она́ замеча́тельно поёт, но никогда́ не хва́стается. Скро́мная и до́брая.",
+        "vi": "Đó là Masha. Cô ấy hát hay tuyệt, nhưng chẳng bao giờ khoe. Khiêm tốn và tốt bụng."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А тебе́ бы́ло легко́ подружи́ться с ру́сскими?",
+        "vi": "Thế cậu có dễ kết bạn với người Nga không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Снача́ла бы́ло тру́дно. Но е́сли ты внима́тельно отно́сишься к лю́дям, они́ начина́ют тебе́ доверя́ть.",
+        "vi": "Lúc đầu thì khó. Nhưng nếu mình quan tâm đến người khác, họ sẽ bắt đầu tin mình."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А како́й челове́к, по-тво́ему, хоро́ший друг?",
+        "vi": "Theo cậu, người thế nào là bạn tốt?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Тот, кото́рому мо́жно доверя́ть и на кото́рого мо́жно наде́яться.",
+        "vi": "Là người mình có thể tin tưởng và có thể trông cậy."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Согла́сна. Вне́шность не так важна́, как хара́ктер.",
+        "vi": "Mình đồng ý. Ngoại hình không quan trọng bằng tính cách."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "кото́рый ở đủ 6 cách",
+      "id": "b1-05.g.kotoryj-all",
+      "summary": "кото́рый biến đổi như tính từ cứng (но́вый). Giống và số lấy theo danh từ được nói tới; cách lấy theo vai của кото́рый trong mệnh đề phụ. Cách làm: tách câu ra hai, xem đại từ thay cho danh từ ở cách nào (у неё → у кото́рой, ему́ → кото́рому), rồi đổi đại từ thành кото́рый ở đúng cách đó.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Biến cách của кото́рый",
+          "head": ["Cách", "Đực, trung", "Cái", "Số nhiều"],
+          "rows": [
+            ["1", "кото́рый, кото́рое", "кото́рая", "кото́рые"],
+            ["2", "кото́рого", "кото́рой", "кото́рых"],
+            ["3", "кото́рому", "кото́рой", "кото́рым"],
+            [
+              "4",
+              "như cách 1 (đồ vật) hoặc cách 2 (người); trung: кото́рое",
+              "кото́рую",
+              "như cách 1 hoặc cách 2"
+            ],
+            ["5", "кото́рым", "кото́рой", "кото́рыми"],
+            ["6", "о кото́ром", "о кото́рой", "о кото́рых"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Từ hai câu thành một",
+          "head": ["Hai câu", "Một câu"],
+          "rows": [
+            ["Э́то де́вушка. У неё гита́ра.", "Э́то де́вушка, у кото́рой гита́ра."],
+            ["Э́то па́рень. Ка́тя ему́ звони́т.", "Э́то па́рень, кото́рому звони́т Ка́тя."],
+            ["Э́то друг. Я им горжу́сь.", "Э́то друг, кото́рым я горжу́сь."],
+            ["Э́то лю́ди. Я им доверя́ю.", "Э́то лю́ди, кото́рым я доверя́ю."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Cách 3 số nhiều và cách 5 số ít trùng hình thức",
+          "text": "кото́рым vừa là cách 3 số nhiều (лю́ди, кото́рым я доверя́ю) vừa là cách 5 số ít giống đực (друг, кото́рым я горжу́сь). Nhìn danh từ đứng trước để biết."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Э́то Анто́н, кото́рому Ка́тя что́-то говори́т.",
+              "vi": "Đây là Anton, người mà Katya đang nói gì đó với anh ấy."
+            },
+            {
+              "ru": "У меня́ есть подру́га, кото́рой я всё расска́зываю.",
+              "vi": "Tôi có một người bạn mà tôi kể hết mọi chuyện."
+            },
+            {
+              "ru": "Э́то преподава́тель, кото́рого все уважа́ют.",
+              "vi": "Đây là giảng viên mà ai cũng kính trọng."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ có «mà», và thường đẩy giới từ hay đại từ ra cuối: «cô gái mà tôi kể với cậu về cô ấy». Tiếng Nga gom tất cả vào một từ кото́рый đổi đuôi theo cách: о кото́рой.",
+        "Mẹo: tìm đại từ (он, она́, его́, ей, им…) trong câu thứ hai. Cách của đại từ đó chính là cách của кото́рый."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Giới từ đứng trước кото́рый",
+      "id": "b1-05.g.kotoryj-prep",
+      "summary": "Nếu động từ hay cụm từ trong mệnh đề phụ cần giới từ (говори́ть о, рабо́тать с, наде́яться на, у кого́ есть), giới từ đứng ngay trước кото́рый, ở đầu mệnh đề phụ, sau dấu phẩy. Không bao giờ để giới từ ở cuối câu như tiếng Anh hay tiếng Việt.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Giới từ + кото́рый",
+          "head": ["Cụm gốc", "Mệnh đề với кото́рый"],
+          "rows": [
+            ["расска́зывать о ком (cách 6)", "Ка́тя, о кото́рой я расска́зывала"],
+            ["стоя́ть ря́дом с кем (cách 5)", "па́рень, ря́дом с кото́рым стои́т Анто́н"],
+            ["наде́яться на кого́ (cách 4)", "друг, на кото́рого мо́жно наде́яться"],
+            ["у кого́ есть (cách 2)", "де́вушка, у кото́рой в рука́х гита́ра"],
+            ["относи́ться к кому́ (cách 3)", "лю́ди, к кото́рым я хорошо́ отношу́сь"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Thứ tự trong mệnh đề phụ",
+          "text": "Dấu phẩy → (giới từ) → кото́рый → phần còn lại. Chủ ngữ của mệnh đề phụ có thể đứng sau động từ: па́рень, ря́дом с кото́рым стои́т Анто́н."
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Người Việt hay sai",
+          "text": "«Э́то друг, кото́рого я наде́юсь на» là sai: giới từ на phải đứng trước: на кото́рого я наде́юсь. Cũng đừng quên giới từ: «Ка́тя, кото́рой я расска́зывала» thiếu о."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ка́тя — та де́вушка, о кото́рой я тебе́ расска́зывала.",
+              "vi": "Katya là cô gái mà mình đã kể với cậu."
+            },
+            {
+              "ru": "Э́то челове́к, на кото́рого мо́жно наде́яться.",
+              "vi": "Đó là người có thể trông cậy được."
+            },
+            {
+              "ru": "Макси́м — сосе́д, с кото́рым я ча́сто спо́рю.",
+              "vi": "Maxim là người hàng xóm mà tôi hay tranh cãi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «người mà tôi trông cậy vào», giới từ «vào» đứng sau. Tiếng Nga: на кото́рого я наде́юсь, giới từ đứng đầu."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ИК-5 khi khen, chê và ИК-2 khi hỏi",
+    "id": "b1-05.pr.ik5",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Cùng từ како́й, как, nhưng ngữ điệu khác thì nghĩa khác. Câu hỏi «Како́й он?» đọc ИК-2: nhấn mạnh và hạ giọng ngay ở како́й. Câu cảm thán «Како́й он у́мный!» đọc ИК-5: giọng lên ở како́й, giữ cao, rồi hạ xuống sau âm tiết nhấn của từ cuối (у́мный)."
+      },
+      {
+        "kind": "table",
+        "caption": "Hỏi hay khen?",
+        "head": ["Câu", "Ngữ điệu", "Nghĩa"],
+        "rows": [
+          ["Кака́я она́ по хара́ктеру?", "ИК-2", "Cô ấy tính thế nào?"],
+          ["Кака́я она́ до́брая!", "ИК-5", "Cô ấy tốt bụng quá!"],
+          ["Как он поёт?", "ИК-2", "Anh ấy hát thế nào?"],
+          ["Как он замеча́тельно поёт!", "ИК-5", "Anh ấy hát hay tuyệt!"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt khen bằng từ «quá», «thật», «ghê». Tiếng Nga không có những từ đó: chỉ có ngữ điệu ИК-5. Đọc phẳng giọng thì người nghe tưởng bạn đang hỏi hoặc mỉa mai."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Кака́я у неё краси́вая улы́бка!",
+        "vi": "Cô ấy cười đẹp quá!",
+        "ik": [
+          {
+            "word": "Кака́я",
+            "type": 5
+          },
+          {
+            "word": "улы́бка",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "ru": "Како́й он упря́мый!",
+        "vi": "Anh ta cứng đầu quá!",
+        "ik": [
+          {
+            "word": "Како́й",
+            "type": 5
+          },
+          {
+            "word": "упря́мый",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "ru": "Кака́я она́ по хара́ктеру?",
+        "vi": "Cô ấy tính thế nào?",
+        "ik": [
+          {
+            "word": "Кака́я",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Как она́ замеча́тельно поёт!",
+        "vi": "Cô ấy hát hay tuyệt!",
+        "ik": [
+          {
+            "word": "Как",
+            "type": 5
+          },
+          {
+            "word": "поёт",
+            "type": 5
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-05.p17", "b1-05.p18", "b1-05.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-05.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "трудолюби́вый",
+          "right": "chăm chỉ"
+        },
+        {
+          "left": "засте́нчивый",
+          "right": "rụt rè"
+        },
+        {
+          "left": "надёжный",
+          "right": "đáng tin cậy"
+        },
+        {
+          "left": "упря́мый",
+          "right": "cứng đầu"
+        },
+        {
+          "left": "скро́мный",
+          "right": "khiêm tốn"
+        },
+        {
+          "left": "внима́тельный",
+          "right": "chu đáo"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p02",
+      "type": "match",
+      "instruction": "Nối các từ trái nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ще́дрый",
+          "right": "жа́дный"
+        },
+        {
+          "left": "трудолюби́вый",
+          "right": "лени́вый"
+        },
+        {
+          "left": "гру́бый",
+          "right": "ве́жливый"
+        },
+        {
+          "left": "засте́нчивый",
+          "right": "общи́тельный"
+        },
+        {
+          "left": "худо́й",
+          "right": "по́лный"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Người hát hay nhưng không bao giờ khoe là người:",
+      "options": [
+        {
+          "text": "скро́мный",
+          "correct": true,
+          "explain": "скро́мный: khiêm tốn, không khoe khoang."
+        },
+        {
+          "text": "жа́дный",
+          "correct": false,
+          "explain": "жа́дный: keo kiệt."
+        },
+        {
+          "text": "гру́бый",
+          "correct": false,
+          "explain": "гру́бый: thô lỗ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-all",
+      "difficulty": 1,
+      "text": "У меня́ есть друг, [[0]] я всё расска́зываю.",
+      "translation": "Tôi có một người bạn mà tôi kể hết mọi chuyện.",
+      "gaps": [
+        {
+          "answers": ["кото́рому"],
+          "options": ["кото́рому", "кото́рого", "кото́рый"],
+          "traps": [
+            {
+              "answer": "кото́рого",
+              "explain": "расска́зывать кому́? → cách 3: кото́рому."
+            },
+            {
+              "answer": "кото́рый",
+              "explain": "Chủ ngữ của mệnh đề phụ là я; кото́рый cần cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-all",
+      "difficulty": 1,
+      "text": "Э́то де́вушка, у [[0]] краси́вая улы́бка.",
+      "translation": "Đây là cô gái có nụ cười đẹp.",
+      "gaps": [
+        {
+          "answers": ["кото́рой"],
+          "options": ["кото́рой", "кото́рую", "кото́рая"],
+          "traps": [
+            {
+              "answer": "кото́рую",
+              "explain": "Sau у cần cách 2: у неё → у кото́рой."
+            },
+            {
+              "answer": "кото́рая",
+              "explain": "Sau у cần cách 2: у кото́рой."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-all",
+      "difficulty": 2,
+      "text": "Э́то лю́ди, [[0]] я доверя́ю.",
+      "translation": "Đây là những người mà tôi tin tưởng.",
+      "gaps": [
+        {
+          "answers": ["кото́рым"],
+          "options": ["кото́рым", "кото́рых", "кото́рые"],
+          "traps": [
+            {
+              "answer": "кото́рых",
+              "explain": "доверя́ть кому́? → cách 3 số nhiều: кото́рым."
+            },
+            {
+              "answer": "кото́рые",
+              "explain": "Chủ ngữ là я; доверя́ть cần cách 3: кото́рым."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-all",
+      "difficulty": 2,
+      "text": "Ма́ша — подру́га, [[0]] я горжу́сь.",
+      "translation": "Masha là người bạn mà tôi tự hào.",
+      "gaps": [
+        {
+          "answers": ["кото́рой"],
+          "options": ["кото́рой", "кото́рую", "кото́рым"],
+          "traps": [
+            {
+              "answer": "кото́рую",
+              "explain": "горди́ться + cách 5: подру́га → кото́рой."
+            },
+            {
+              "answer": "кото́рым",
+              "explain": "подру́га giống cái → кото́рой."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p08",
+      "type": "gap",
+      "instruction": "Chọn giới từ và dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-prep",
+      "difficulty": 2,
+      "text": "Ка́тя — та де́вушка, [[0]] я тебе́ расска́зывала.",
+      "translation": "Katya là cô gái mà mình đã kể với cậu.",
+      "gaps": [
+        {
+          "answers": ["о кото́рой"],
+          "options": ["о кото́рой", "кото́рой", "кото́рую"],
+          "traps": [
+            {
+              "answer": "кото́рой",
+              "explain": "расска́зывать о ком → cần giới từ о đứng trước: о кото́рой."
+            },
+            {
+              "answer": "кото́рую",
+              "explain": "расска́зывать о ком → о кото́рой (cách 6)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p09",
+      "type": "gap",
+      "instruction": "Chọn giới từ và dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-prep",
+      "difficulty": 2,
+      "text": "Макси́м — сосе́д, [[0]] я ча́сто спо́рю.",
+      "translation": "Maxim là người hàng xóm mà tôi hay tranh cãi.",
+      "gaps": [
+        {
+          "answers": ["с кото́рым"],
+          "options": ["с кото́рым", "кото́рым", "с кото́рого"],
+          "traps": [
+            {
+              "answer": "кото́рым",
+              "explain": "спо́рить с кем → cần giới từ с: с кото́рым."
+            },
+            {
+              "answer": "с кото́рого",
+              "explain": "с «cùng với» đi với cách 5: с кото́рым."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p10",
+      "type": "gap",
+      "instruction": "Chọn giới từ và dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-prep",
+      "difficulty": 2,
+      "text": "Э́то друг, [[0]] мо́жно наде́яться.",
+      "translation": "Đó là người bạn có thể trông cậy được.",
+      "gaps": [
+        {
+          "answers": ["на кото́рого"],
+          "options": ["на кото́рого", "на кото́ром", "кото́рому"],
+          "traps": [
+            {
+              "answer": "на кото́ром",
+              "explain": "наде́яться на кого́ → cách 4, người: на кото́рого."
+            },
+            {
+              "answer": "кото́рому",
+              "explain": "наде́яться cần на + cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p11",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-all",
+      "difficulty": 3,
+      "text": "Анто́н — па́рень, [[0]] все лю́бят. Э́то брат, [[1]] Ка́тя ча́сто звони́т.",
+      "translation": "Anton là chàng trai mà ai cũng quý. Đó là người anh mà Katya hay gọi điện cho.",
+      "gaps": [
+        {
+          "base": "кото́рый",
+          "form": "cách 4, giống đực, người",
+          "answers": ["кото́рого"],
+          "traps": [
+            {
+              "answer": "кото́рый",
+              "explain": "Anton là người → cách 4 = cách 2: кото́рого."
+            }
+          ]
+        },
+        {
+          "base": "кото́рый",
+          "form": "cách 3, giống đực",
+          "answers": ["кото́рому"],
+          "traps": [
+            {
+              "answer": "кото́рого",
+              "explain": "звони́ть кому́? → cách 3: кото́рому."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-prep",
+      "difficulty": 2,
+      "prompt": "Câu nào đúng?",
+      "options": [
+        {
+          "text": "Э́то челове́к, к кото́рому я хорошо́ отношу́сь.",
+          "correct": true,
+          "explain": "относи́ться к кому́ → к кото́рому, giới từ đứng đầu."
+        },
+        {
+          "text": "Э́то челове́к, кото́рому я хорошо́ отношу́сь к.",
+          "correct": false,
+          "explain": "Giới từ không bao giờ đứng cuối câu."
+        },
+        {
+          "text": "Э́то челове́к, кото́рому я хорошо́ отношу́сь.",
+          "correct": false,
+          "explain": "Thiếu giới từ к: относи́ться к кому́."
+        },
+        {
+          "text": "Э́то челове́к, к кото́рого я хорошо́ отношу́сь.",
+          "correct": false,
+          "explain": "к + cách 3: к кото́рому."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-prep",
+      "difficulty": 2,
+      "source": "Э́то мой друг. Я ча́сто ду́маю о нём.",
+      "task": "Nối thành một câu với кото́рый.",
+      "answers": ["Э́то мой друг, о кото́ром я ча́сто ду́маю."],
+      "traps": [
+        {
+          "answer": "Э́то мой друг, кото́ром я ча́сто ду́маю.",
+          "explain": "Giữ giới từ о: о нём → о кото́ром."
+        },
+        {
+          "answer": "Э́то мой друг, о кото́рого я ча́сто ду́маю.",
+          "explain": "о + cách 6: о кото́ром."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p14",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-all",
+      "difficulty": 2,
+      "source": "Э́то де́вушка. У неё кудря́вые во́лосы.",
+      "task": "Nối thành một câu với кото́рый.",
+      "answers": ["Э́то де́вушка, у кото́рой кудря́вые во́лосы."],
+      "traps": [
+        {
+          "answer": "Э́то де́вушка, у кото́рую кудря́вые во́лосы.",
+          "explain": "у + cách 2: у кото́рой."
+        },
+        {
+          "answer": "Э́то де́вушка, кото́рая кудря́вые во́лосы.",
+          "explain": "Cần cấu trúc у кого́: у кото́рой."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p15",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-05.g.kotoryj-all",
+      "difficulty": 2,
+      "explain": "помога́ть кому́? → cách 3: кото́рому.",
+      "sentence": "Э́то друг, кото́рого я всегда́ помога́ю.",
+      "errorIndex": 2,
+      "corrections": ["кото́рому"],
+      "translation": "Đó là người bạn mà tôi luôn giúp đỡ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p16",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-05.g.kotoryj-prep",
+      "difficulty": 2,
+      "sentence": "Э́то челове́к, на кото́рого мо́жно наде́яться.",
+      "translation": "Đó là người có thể trông cậy được.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Како́й он у́мный!"
+      },
+      "prompt": "Người nói đang hỏi hay đang khen?",
+      "options": [
+        {
+          "text": "Đang khen (ИК-5)",
+          "correct": true,
+          "explain": "Giọng lên ở како́й, giữ cao, hạ sau у́м-: ИК-5, cảm thán."
+        },
+        {
+          "text": "Đang hỏi (ИК-2)",
+          "correct": false,
+          "explain": "Câu hỏi sẽ hạ giọng ngay ở како́й và không có giọng cao kéo dài."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Кака́я она́ по хара́ктеру?"
+      },
+      "prompt": "Câu này là:",
+      "options": [
+        {
+          "text": "Câu hỏi (ИК-2)",
+          "correct": true,
+          "explain": "Nhấn và hạ giọng ở кака́я: câu hỏi có từ để hỏi."
+        },
+        {
+          "text": "Câu cảm thán (ИК-5)",
+          "correct": false,
+          "explain": "Không có giọng cao giữ đến cuối như ИК-5."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "вне́шность, худо́й, симпати́чный, кудря́вый, улы́бка, трудолюби́вый, засте́нчивый, надёжный, недоста́ток.",
+      "words": [
+        "вне́шность",
+        "худо́й",
+        "симпати́чный",
+        "кудря́вый",
+        "улы́бка",
+        "трудолюби́вый",
+        "засте́нчивый",
+        "надёжный",
+        "недоста́ток"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "text": "Как ты [[0]] к спо́рту?",
+      "translation": "Bạn thấy thể thao thế nào?",
+      "gaps": [
+        {
+          "answers": ["отно́сишься"],
+          "options": ["отно́сишься", "доверя́ешь", "хва́стаешься"],
+          "traps": [
+            {
+              "answer": "доверя́ешь",
+              "explain": "доверя́ть + cách 3, không có к: доверя́ть дру́гу."
+            },
+            {
+              "answer": "хва́стаешься",
+              "explain": "хва́статься + cách 5: khoe cái gì."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "prompt": "Он о́чень лю́бит хва́статься…",
+      "options": [
+        {
+          "text": "свое́й но́вой маши́ной",
+          "correct": true,
+          "explain": "хва́статься + cách 5."
+        },
+        {
+          "text": "свою́ но́вую маши́ну",
+          "correct": false,
+          "explain": "Cách 4 không đúng: хва́статься чем."
+        },
+        {
+          "text": "о свое́й но́вой маши́не",
+          "correct": false,
+          "explain": "хва́статься không đi với о."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn văn hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "У меня́ есть подру́га, кото́рую зову́т Ка́тя.",
+        "Она́ сре́днего ро́ста, у неё кудря́вые во́лосы.",
+        "По хара́ктеру она́ весёлая и ще́драя.",
+        "Э́то челове́к, кото́рому я всегда́ доверя́ю."
+      ],
+      "translation": [
+        "Tôi có một người bạn tên là Katya.",
+        "Cô ấy cao tầm trung, tóc xoăn.",
+        "Về tính cách, cô ấy vui vẻ và hào phóng.",
+        "Đó là người mà tôi luôn tin tưởng."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Мой ста́рший брат высо́кого ро́ста, худо́й, в очка́х. Он у́чится в техни́ческом университе́те и о́чень трудолюби́вый. Иногда́ он быва́ет упря́мым, но он челове́к, на кото́рого всегда́ мо́жно наде́яться. У него́ хоро́шее чу́вство ю́мора, поэ́тому с ним никогда́ не ску́чно.",
+      "translation": "Anh trai tôi cao, gầy, đeo kính. Anh học ở trường đại học kỹ thuật và rất chăm chỉ. Đôi khi anh cứng đầu, nhưng là người lúc nào cũng có thể trông cậy. Anh có khiếu hài hước nên ở cạnh anh không bao giờ chán.",
+      "statements": [
+        {
+          "text": "Anh trai thấp và đầy đặn.",
+          "answer": "false",
+          "explain": "высо́кого ро́ста, худо́й: cao, gầy."
+        },
+        {
+          "text": "Anh trai là người đáng tin cậy.",
+          "answer": "true",
+          "explain": "челове́к, на кото́рого всегда́ мо́жно наде́яться."
+        },
+        {
+          "text": "Anh trai học ngành xây dựng.",
+          "answer": "ni",
+          "explain": "Chỉ nói trường kỹ thuật, không nói ngành."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-05.g.kotoryj-all",
+      "difficulty": 2,
+      "prompt": "Tôi có một người bạn mà tôi có thể tin tưởng.",
+      "answers": [
+        "У меня́ есть друг, кото́рому я могу́ доверя́ть.",
+        "У меня́ есть подру́га, кото́рой я могу́ доверя́ть.",
+        "У меня́ есть друг, кото́рому мо́жно доверя́ть.",
+        "У меня́ есть подру́га, кото́рой мо́жно доверя́ть."
+      ],
+      "traps": [
+        {
+          "answer": "У меня́ есть друг, кото́рого я могу́ доверя́ть.",
+          "explain": "доверя́ть кому́? → cách 3: кото́рому."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-05.p25",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Ма́ма [[0]] ро́ста, а па́па высо́кий.",
+      "translation": "Mẹ thấp, còn bố thì cao.",
+      "gaps": [
+        {
+          "answers": ["ни́зкого"],
+          "options": ["ни́зкого", "ни́зкий", "ни́зкая"],
+          "traps": [
+            {
+              "answer": "ни́зкий",
+              "explain": "Cụm cố định ở cách 2: ни́зкого ро́ста."
+            },
+            {
+              "answer": "ни́зкая",
+              "explain": "Cụm cố định ở cách 2: ни́зкого ро́ста."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: bạn cùng phòng của tôi",
+    "intro": "Một sinh viên tả bạn cùng phòng: ngoại hình và tính cách.",
+    "audio": [
+      {
+        "ru": "Мою́ сосе́дку по ко́мнате зову́т Све́та. Она́ сре́днего ро́ста, у неё кудря́вые во́лосы и весёлые глаза́. Све́та — челове́к, с кото́рым никогда́ не ску́чно. Она́ трудолюби́вая и аккура́тная, но иногда́ немно́го упря́мая. У неё есть брат, о кото́ром она́ ча́сто расска́зывает. Я ду́маю, что Све́та — подру́га, кото́рой мо́жно доверя́ть.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Bạn cùng phòng của tôi tên là Sveta. Cô ấy cao tầm trung, tóc xoăn, đôi mắt vui tươi. Sveta là người mà ở cạnh thì không bao giờ chán. Cô ấy chăm chỉ và gọn gàng, nhưng đôi khi hơi cứng đầu. Cô ấy có một người anh mà cô ấy hay kể về. Tôi nghĩ Sveta là người bạn có thể tin tưởng.",
+    "exercises": [
+      {
+        "id": "b1-05.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Мою́ сосе́дку по ко́мнате зову́т Све́та. Она́ сре́днего ро́ста, у неё кудря́вые во́лосы и весёлые глаза́. Све́та — челове́к, с кото́рым никогда́ не ску́чно. Она́ трудолюби́вая и аккура́тная, но иногда́ немно́го упря́мая. У неё есть брат, о кото́ром она́ ча́сто расска́зывает. Я ду́маю, что Све́та — подру́га, кото́рой мо́жно доверя́ть.",
+          "voice": "xenia"
+        },
+        "prompt": "Sveta trông thế nào?",
+        "options": [
+          {
+            "text": "Cao tầm trung, tóc xoăn",
+            "correct": true,
+            "explain": "сре́днего ро́ста, у неё кудря́вые во́лосы."
+          },
+          {
+            "text": "Cao, gầy, đeo kính",
+            "correct": false,
+            "explain": "Đó không phải Sveta."
+          },
+          {
+            "text": "Thấp, tóc thẳng",
+            "correct": false,
+            "explain": "Bài nói tóc xoăn, cao tầm trung."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Мою́ сосе́дку по ко́мнате зову́т Све́та. Она́ сре́днего ро́ста, у неё кудря́вые во́лосы и весёлые глаза́. Све́та — челове́к, с кото́рым никогда́ не ску́чно. Она́ трудолюби́вая и аккура́тная, но иногда́ немно́го упря́мая. У неё есть брат, о кото́ром она́ ча́сто расска́зывает. Я ду́маю, что Све́та — подру́га, кото́рой мо́жно доверя́ть.",
+          "voice": "xenia"
+        },
+        "prompt": "Khuyết điểm của Sveta là gì?",
+        "options": [
+          {
+            "text": "Đôi khi hơi cứng đầu",
+            "correct": true,
+            "explain": "иногда́ немно́го упря́мая."
+          },
+          {
+            "text": "Lười",
+            "correct": false,
+            "explain": "Sveta трудолюби́вая: chăm chỉ."
+          },
+          {
+            "text": "Không gọn gàng",
+            "correct": false,
+            "explain": "Sveta аккура́тная: gọn gàng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Мою́ сосе́дку по ко́мнате зову́т Све́та. Она́ сре́днего ро́ста, у неё кудря́вые во́лосы и весёлые глаза́. Све́та — челове́к, с кото́рым никогда́ не ску́чно. Она́ трудолюби́вая и аккура́тная, но иногда́ немно́го упря́мая. У неё есть брат, о кото́ром она́ ча́сто расска́зывает. Я ду́маю, что Све́та — подру́га, кото́рой мо́жно доверя́ть.",
+          "voice": "xenia"
+        },
+        "prompt": "Sveta hay kể về ai?",
+        "options": [
+          {
+            "text": "Về anh trai",
+            "correct": true,
+            "explain": "брат, о кото́ром она́ ча́сто расска́зывает."
+          },
+          {
+            "text": "Về bố mẹ",
+            "correct": false,
+            "explain": "Bài không nói về bố mẹ."
+          },
+          {
+            "text": "Về bạn trai",
+            "correct": false,
+            "explain": "Bài nói về anh trai (брат)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Она́ трудолюби́вая и аккура́тная.",
+          "voice": "xenia"
+        },
+        "answers": ["Она́ трудолюби́вая и аккура́тная."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: tả một người bạn",
+    "intro": "Nghe mẫu rồi đọc theo. Câu cảm thán đọc ИК-5, câu hỏi có từ để hỏi đọc ИК-2.",
+    "lines": [
+      {
+        "ru": "Кака́я она́ по хара́ктеру?",
+        "vi": "Cô ấy tính thế nào?"
+      },
+      {
+        "ru": "Кака́я у неё краси́вая улы́бка!",
+        "vi": "Cô ấy cười đẹp quá!"
+      },
+      {
+        "ru": "Он высо́кого ро́ста, худо́й, в очка́х.",
+        "vi": "Anh ấy cao, gầy, đeo kính."
+      },
+      {
+        "ru": "Э́то челове́к, на кото́рого мо́жно наде́яться.",
+        "vi": "Đó là người có thể trông cậy được."
+      },
+      {
+        "ru": "Вне́шность не так важна́, как хара́ктер.",
+        "vi": "Ngoại hình không quan trọng bằng tính cách."
+      }
+    ],
+    "tasks": [
+      "Tả một người bạn thân: ngoại hình (рост, во́лосы, глаза́), tính cách, một ưu điểm và một khuyết điểm.",
+      "Khen ba người bạn bằng câu cảm thán ИК-5: «Како́й ты…!», «Как ты…!».",
+      "Theo bạn, người thế nào là bạn tốt? Dùng ít nhất hai câu có giới từ + кото́рый."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: chân dung một người bạn",
+    "exercises": [
+      {
+        "id": "b1-05.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 80–120 từ tả một người bạn hoặc người thân: ngoại hình, tính cách, ưu điểm, khuyết điểm, vì sao bạn quý người đó. Dùng кото́рый ở ít nhất ba cách khác nhau, có ít nhất một lần với giới từ.",
+        "sample": "У меня́ есть подру́га, кото́рую зову́т Ка́тя. Мы познако́мились в общежи́тии. Ка́тя сре́днего ро́ста, у неё кудря́вые во́лосы и о́чень краси́вая улы́бка. По хара́ктеру она́ весёлая и ще́драя, у неё прекра́сное чу́вство ю́мора. Её гла́вное досто́инство — она́ надёжный челове́к, на кото́рого всегда́ мо́жно наде́яться. Е́сли она́ обеща́ла помо́чь, она́ обяза́тельно помо́жет. Коне́чно, у неё есть недоста́тки: иногда́ она́ быва́ет немно́го упря́мой. Но э́то челове́к, кото́рому я могу́ рассказа́ть всё. Я о́чень ра́да, что у меня́ есть така́я подру́га.",
+        "sampleTranslation": "Tôi có một người bạn tên là Katya. Chúng tôi quen nhau ở ký túc xá. Katya cao tầm trung, tóc xoăn và có nụ cười rất đẹp. Về tính cách, cô ấy vui vẻ và hào phóng, rất có khiếu hài hước. Ưu điểm lớn nhất của cô ấy là đáng tin cậy, lúc nào cũng có thể trông cậy. Nếu đã hứa giúp, cô ấy nhất định sẽ giúp. Tất nhiên cô ấy cũng có khuyết điểm: đôi khi hơi cứng đầu. Nhưng đó là người mà tôi có thể kể mọi chuyện. Tôi rất vui vì có một người bạn như thế.",
+        "criteria": [
+          "Có кото́рый ở ít nhất ba cách khác nhau, đuôi đúng.",
+          "Có ít nhất một mệnh đề giới từ + кото́рый (о кото́ром, на кото́рого, с кото́рым…).",
+          "Tả cả ngoại hình và tính cách, có ưu điểm và khuyết điểm.",
+          "Dùng đúng cụm … ро́ста (cách 2).",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-05.g.kotoryj-prep",
+        "difficulty": 2,
+        "prompt": "Đây là cô gái mà tôi đã kể với bạn.",
+        "answers": [
+          "Э́то де́вушка, о кото́рой я тебе́ расска́зывала.",
+          "Э́то де́вушка, о кото́рой я тебе́ расска́зывал.",
+          "Э́то де́вушка, о кото́рой я вам расска́зывала.",
+          "Э́то де́вушка, о кото́рой я вам расска́зывал."
+        ],
+        "traps": [
+          {
+            "answer": "Э́то де́вушка, кото́рой я тебе́ расска́зывала.",
+            "explain": "расска́зывать о ком → о кото́рой."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: nụ cười và lời khen",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nhiều người nước ngoài thấy người Nga ít cười với người lạ trên phố, trong cửa hàng hay trên tàu điện ngầm. Với nhiều người Nga, nụ cười dành cho người quen và cho lúc thật sự vui; cười với người lạ không có lý do có thể bị coi là thiếu nghiêm túc. Vì vậy, gương mặt nghiêm không có nghĩa là người đó không thân thiện."
+      },
+      {
+        "kind": "p",
+        "text": "Khi đã quen, người Nga thường rất cởi mở và nhiệt tình. Câu hỏi «Как ты к нему́ отно́сишься?» (Bạn thấy anh ấy thế nào?) rất hay gặp khi nói về người khác."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Khi nói về ngoại hình, người Nga tránh nhận xét thẳng về cân nặng: dùng по́лный thay cho то́лстый, và thường không bình luận «béo lên», «gầy đi» khi gặp lại như người Việt hay làm. Câu đó có thể làm người nghe phật ý."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Cách", "Đực, trung", "Cái", "Số nhiều", "Ví dụ"],
+      "rows": [
+        ["1", "кото́рый, кото́рое", "кото́рая", "кото́рые", "друг, кото́рый помога́ет"],
+        ["2", "кото́рого", "кото́рой", "кото́рых", "де́вушка, у кото́рой гита́ра"],
+        ["3", "кото́рому", "кото́рой", "кото́рым", "лю́ди, кото́рым я доверя́ю"],
+        ["4", "= 1 hoặc 2", "кото́рую", "= 1 hoặc 2", "друг, на кото́рого мо́жно наде́яться"],
+        ["5", "кото́рым", "кото́рой", "кото́рыми", "сосе́д, с кото́рым я спо́рю"],
+        ["6", "кото́ром", "кото́рой", "кото́рых", "Ка́тя, о кото́рой я расска́зывала"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-05.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng của кото́рый.",
+        "skill": "grammar",
+        "grammarPoint": "b1-05.g.kotoryj-all",
+        "difficulty": 1,
+        "text": "Э́то па́рень, [[0]] я звони́ла.",
+        "translation": "Đây là chàng trai mà tôi đã gọi điện.",
+        "gaps": [
+          {
+            "answers": ["кото́рому"],
+            "options": ["кото́рому", "кото́рого", "кото́рым"],
+            "traps": [
+              {
+                "answer": "кото́рого",
+                "explain": "звони́ть кому́? → cách 3."
+              },
+              {
+                "answer": "кото́рым",
+                "explain": "Cần cách 3: кото́рому."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng của кото́рый.",
+        "skill": "grammar",
+        "grammarPoint": "b1-05.g.kotoryj-all",
+        "difficulty": 1,
+        "text": "Э́то подру́га, у [[0]] есть соба́ка.",
+        "translation": "Đây là người bạn có con chó.",
+        "gaps": [
+          {
+            "answers": ["кото́рой"],
+            "options": ["кото́рой", "кото́рая", "кото́рую"],
+            "traps": [
+              {
+                "answer": "кото́рая",
+                "explain": "Sau у cần cách 2."
+              },
+              {
+                "answer": "кото́рую",
+                "explain": "Sau у cần cách 2: у кото́рой."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t03",
+        "type": "gap",
+        "instruction": "Chọn giới từ và dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-05.g.kotoryj-prep",
+        "difficulty": 2,
+        "text": "Э́то го́род, [[0]] я роди́лась.",
+        "translation": "Đây là thành phố nơi tôi sinh ra.",
+        "gaps": [
+          {
+            "answers": ["в кото́ром"],
+            "options": ["в кото́ром", "в кото́рый", "кото́ром"],
+            "traps": [
+              {
+                "answer": "в кото́рый",
+                "explain": "Ở đâu → в + cách 6: в кото́ром."
+              },
+              {
+                "answer": "кото́ром",
+                "explain": "Cần giới từ в: в кото́ром."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t04",
+        "type": "gap",
+        "instruction": "Chọn giới từ và dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-05.g.kotoryj-prep",
+        "difficulty": 2,
+        "text": "Э́то друзья́, [[0]] я е́здила на мо́ре.",
+        "translation": "Đây là những người bạn mà tôi đã đi biển cùng.",
+        "gaps": [
+          {
+            "answers": ["с кото́рыми"],
+            "options": ["с кото́рыми", "с кото́рым", "кото́рых"],
+            "traps": [
+              {
+                "answer": "с кото́рым",
+                "explain": "друзья́ số nhiều → с кото́рыми."
+              },
+              {
+                "answer": "кото́рых",
+                "explain": "е́здить с кем → с + cách 5: с кото́рыми."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng của кото́рый.",
+        "skill": "grammar",
+        "grammarPoint": "b1-05.g.kotoryj-all",
+        "difficulty": 2,
+        "text": "Пробле́ма, о [[0]] мы говори́м, о́чень серьёзная.",
+        "translation": "Vấn đề mà chúng ta đang nói rất nghiêm trọng.",
+        "gaps": [
+          {
+            "answers": ["кото́рой"],
+            "options": ["кото́рой", "кото́рую", "кото́ром"],
+            "traps": [
+              {
+                "answer": "кото́рую",
+                "explain": "о + cách 6."
+              },
+              {
+                "answer": "кото́ром",
+                "explain": "пробле́ма giống cái → о кото́рой."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Trái nghĩa với ще́дрый là:",
+        "options": [
+          {
+            "text": "жа́дный",
+            "correct": true,
+            "explain": "ще́дрый (hào phóng) ↔ жа́дный (keo kiệt)."
+          },
+          {
+            "text": "скро́мный",
+            "correct": false,
+            "explain": "скро́мный: khiêm tốn."
+          },
+          {
+            "text": "лени́вый",
+            "correct": false,
+            "explain": "лени́вый ↔ трудолюби́вый."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Надёжный челове́к» là:",
+        "options": [
+          {
+            "text": "người đáng tin cậy",
+            "correct": true,
+            "explain": "надёжный: có thể trông cậy."
+          },
+          {
+            "text": "người nhút nhát",
+            "correct": false,
+            "explain": "Nhút nhát là засте́нчивый."
+          },
+          {
+            "text": "người cứng đầu",
+            "correct": false,
+            "explain": "Cứng đầu là упря́мый."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-05.g.kotoryj-prep",
+        "difficulty": 2,
+        "source": "Э́то мой сосе́д. Я ча́сто спо́рю с ним.",
+        "task": "Nối thành một câu với кото́рый.",
+        "answers": ["Э́то мой сосе́д, с кото́рым я ча́сто спо́рю."],
+        "traps": [
+          {
+            "answer": "Э́то мой сосе́д, кото́рым я ча́сто спо́рю.",
+            "explain": "Giữ giới từ с: с ним → с кото́рым."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Anh ấy cao và gầy.",
+        "answers": ["Он высо́кий и худо́й.", "Он высо́кого ро́ста и худо́й.", "Он худо́й и высо́кий."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-05.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-05.g.kotoryj-all",
+        "difficulty": 2,
+        "explain": "доверя́ть кому́? → cách 3 số nhiều: кото́рым.",
+        "sentence": "Э́то лю́ди, кото́рых я доверя́ю.",
+        "errorIndex": 2,
+        "corrections": ["кото́рым"],
+        "translation": "Đây là những người mà tôi tin tưởng.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

@@ -1,0 +1,2028 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-04",
+  "level": "b1",
+  "order": 4,
+  "titleRu": "Моя́ специа́льность",
+  "titleVi": "Chuyên ngành của tôi · кото́рый ở cách 1 và 4",
+  "minutes": 55,
+  "art": "university",
+  "topics": ["học tập", "ngành học", "nghề nghiệp"],
+  "goals": [
+    "Kể về chuyên ngành của mình và lý do chọn ngành.",
+    "Nói về các bậc học: бакалавриа́т, магистрату́ра, thực tập.",
+    "Nối hai câu bằng кото́рый ở cách 1 và cách 4, đúng giống và số.",
+    "Phân biệt кото́рого / кото́рый (người / đồ vật) ở cách 4.",
+    "Ngắt ngữ đoạn trước кото́рый khi đọc câu dài."
+  ],
+  "vocab": [
+    {
+      "id": "spetsialnost",
+      "ru": "специа́льность",
+      "ipa": "spʲɪt͡sɨˈalʲnəsʲtʲ",
+      "vi": ["chuyên ngành"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "специа́льности",
+        "nomPl": "специа́льности"
+      },
+      "note": "учи́ться по специа́льности «Эконо́мика»; рабо́тать по специа́льности: làm đúng ngành đã học.",
+      "examples": [
+        {
+          "ru": "Кака́я у тебя́ специа́льность?",
+          "vi": "Chuyên ngành của bạn là gì?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekonomist",
+      "ru": "экономи́ст",
+      "ipa": "ɪkənɐˈmʲist",
+      "vi": ["nhà kinh tế, chuyên viên kinh tế"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "экономи́ста",
+        "nomPl": "экономи́сты"
+      },
+      "examples": [
+        {
+          "ru": "Моя́ сестра́ рабо́тает экономи́стом в ба́нке.",
+          "vi": "Chị tôi làm chuyên viên kinh tế ở ngân hàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spetsialist",
+      "ru": "специали́ст",
+      "ipa": "spʲɪt͡sɨɐˈlʲist",
+      "vi": ["chuyên gia, người có chuyên môn"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "специали́ста",
+        "nomPl": "специали́сты"
+      },
+      "note": "специали́ст в о́бласти + cách 2: специали́ст в о́бласти медици́ны.",
+      "examples": [
+        {
+          "ru": "Стране́ нужны́ хоро́шие специали́сты.",
+          "vi": "Đất nước cần những người có chuyên môn giỏi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "neft",
+      "ru": "нефть",
+      "ipa": "nʲefʲtʲ",
+      "vi": ["dầu mỏ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "не́фти"
+      },
+      "examples": [
+        {
+          "ru": "Во Вьетна́ме есть нефть и газ.",
+          "vi": "Ở Việt Nam có dầu mỏ và khí đốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gaz",
+      "ru": "газ",
+      "ipa": "ɡas",
+      "vi": ["khí đốt, khí ga"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "га́за"
+      },
+      "viNote": "Chữ з cuối từ đọc thành [с].",
+      "examples": [
+        {
+          "ru": "В на́шем до́ме на ку́хне газ.",
+          "vi": "Nhà chúng tôi bếp dùng ga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stroitelstvo",
+      "ru": "строи́тельство",
+      "ipa": "strɐˈitʲɪlʲstvə",
+      "vi": ["xây dựng (ngành, việc xây)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "строи́тельства"
+      },
+      "examples": [
+        {
+          "ru": "Он у́чится по специа́льности «Строи́тельство».",
+          "vi": "Anh ấy học chuyên ngành Xây dựng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "meditsina",
+      "ru": "медици́на",
+      "ipa": "mʲɪdʲɪˈt͡sɨnə",
+      "vi": ["y học, ngành y"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "медици́ны"
+      },
+      "examples": [
+        {
+          "ru": "Медици́на — о́чень тру́дная специа́льность.",
+          "vi": "Y là một chuyên ngành rất khó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "informatika",
+      "ru": "информа́тика",
+      "ipa": "ɪnfɐrˈmatʲɪkə",
+      "vi": ["tin học"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "информа́тики"
+      },
+      "examples": [
+        {
+          "ru": "Информа́тика сейча́с о́чень популя́рна.",
+          "vi": "Tin học bây giờ rất được ưa chuộng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "laboratoriya",
+      "ru": "лаборато́рия",
+      "ipa": "ləbərɐˈtorʲɪjə",
+      "vi": ["phòng thí nghiệm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "лаборато́рии",
+        "nomPl": "лаборато́рии"
+      },
+      "examples": [
+        {
+          "ru": "Мы ча́сто рабо́таем в лаборато́рии.",
+          "vi": "Chúng tôi thường làm việc trong phòng thí nghiệm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "praktika",
+      "ru": "пра́ктика",
+      "ipa": "ˈpraktʲɪkə",
+      "vi": ["thực tập; thực hành"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пра́ктики",
+        "nomPl": "пра́ктики"
+      },
+      "note": "е́хать на пра́ктику, быть на пра́ктике.",
+      "examples": [
+        {
+          "ru": "Ле́том у нас пра́ктика на заво́де.",
+          "vi": "Mùa hè chúng tôi thực tập ở nhà máy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "diplom",
+      "ru": "дипло́м",
+      "ipa": "dʲɪˈpɫom",
+      "vi": ["bằng tốt nghiệp; khoá luận tốt nghiệp"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "дипло́ма",
+        "nomPl": "дипло́мы"
+      },
+      "examples": [
+        {
+          "ru": "Че́рез год я получу́ дипло́м.",
+          "vi": "Một năm nữa tôi sẽ nhận bằng tốt nghiệp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bakalavriat",
+      "ru": "бакалавриа́т",
+      "ipa": "bəkəɫəvrʲɪˈat",
+      "vi": ["chương trình cử nhân (đại học)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бакалавриа́та"
+      },
+      "examples": [
+        {
+          "ru": "Бакалавриа́т в Росси́и — четы́ре го́да.",
+          "vi": "Chương trình cử nhân ở Nga kéo dài bốn năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "magistratura",
+      "ru": "магистрату́ра",
+      "ipa": "məɡʲɪstrɐˈturə",
+      "vi": ["chương trình thạc sĩ (cao học)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "магистрату́ры"
+      },
+      "examples": [
+        {
+          "ru": "По́сле бакалавриа́та я хочу́ поступа́ть в магистрату́ру.",
+          "vi": "Sau cử nhân tôi muốn thi vào cao học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "postupat",
+      "ru": "поступа́ть",
+      "ipa": "pəstʊˈpatʲ",
+      "vi": ["thi vào, xin vào học"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "поступа́ю",
+        "pres2sg": "поступа́ешь",
+        "pres3pl": "поступа́ют",
+        "pastM": "поступа́л",
+        "pastF": "поступа́ла",
+        "pastPl": "поступа́ли"
+      },
+      "note": "поступа́ть в / на + cách 4: в университе́т, на факульте́т. СВ: поступи́ть (đã học ở A2).",
+      "examples": [
+        {
+          "ru": "В како́й университе́т ты поступа́ешь?",
+          "vi": "Bạn đang thi vào trường đại học nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchebnyj",
+      "ru": "уче́бный",
+      "ipa": "ʊˈt͡ɕebnɨj",
+      "vi": ["thuộc về học tập"],
+      "pos": "adj",
+      "forms": {
+        "fem": "уче́бная",
+        "neut": "уче́бное",
+        "plural": "уче́бные"
+      },
+      "examples": [
+        {
+          "ru": "Уче́бный год начина́ется пе́рвого сентября́.",
+          "vi": "Năm học bắt đầu ngày mùng một tháng chín."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sposobnyj",
+      "ru": "спосо́бный",
+      "ipa": "spɐˈsobnɨj",
+      "vi": ["có năng khiếu, sáng dạ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "спосо́бная",
+        "neut": "спосо́бное",
+        "plural": "спосо́бные"
+      },
+      "note": "спосо́бный к + cách 3: спосо́бный к языка́м (có năng khiếu ngoại ngữ).",
+      "examples": [
+        {
+          "ru": "Линь — о́чень спосо́бная студе́нтка.",
+          "vi": "Linh là một sinh viên rất sáng dạ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razvivatsya",
+      "ru": "развива́ться",
+      "ipa": "rəzvʲɪˈvat͡sə",
+      "vi": ["phát triển"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "развива́юсь",
+        "pres2sg": "развива́ешься",
+        "pres3pl": "развива́ются",
+        "pastM": "развива́лся",
+        "pastF": "развива́лась",
+        "pastPl": "развива́лись"
+      },
+      "examples": [
+        {
+          "ru": "Го́род бы́стро развива́ется.",
+          "vi": "Thành phố phát triển nhanh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sotrudnichestvo",
+      "ru": "сотру́дничество",
+      "ipa": "sɐˈtrudʲnʲɪt͡ɕɪstvə",
+      "vi": ["sự hợp tác"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "сотру́дничества"
+      },
+      "note": "сотру́дничество ме́жду + cách 5: ме́жду Росси́ей и Вьетна́мом.",
+      "examples": [
+        {
+          "ru": "Сотру́дничество ме́жду Росси́ей и Вьетна́мом о́чень ва́жно.",
+          "vi": "Hợp tác giữa Nga và Việt Nam rất quan trọng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "budushchee",
+      "ru": "бу́дущее",
+      "ipa": "ˈbudʊɕːɪje",
+      "vi": ["tương lai"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "бу́дущего"
+      },
+      "note": "Biến cách như tính từ giống trung: бу́дущего, о бу́дущем.",
+      "examples": [
+        {
+          "ru": "Я ду́маю о бу́дущем.",
+          "vi": "Tôi đang nghĩ về tương lai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "oblast",
+      "ru": "о́бласть",
+      "ipa": "ˈobɫəsʲtʲ",
+      "vi": ["lĩnh vực; tỉnh, vùng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "о́бласти",
+        "nomPl": "о́бласти"
+      },
+      "examples": [
+        {
+          "ru": "Он хоро́ший специали́ст в э́той о́бласти.",
+          "vi": "Anh ấy là chuyên gia giỏi trong lĩnh vực này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "znanie",
+      "ru": "зна́ние",
+      "ipa": "ˈznanʲɪje",
+      "vi": ["kiến thức, sự hiểu biết"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "зна́ния",
+        "nomPl": "зна́ния"
+      },
+      "note": "Hay dùng số nhiều: зна́ния (kiến thức).",
+      "examples": [
+        {
+          "ru": "На пра́ктике мы получа́ем но́вые зна́ния.",
+          "vi": "Khi thực tập chúng tôi có được kiến thức mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "predpriyatie",
+      "ru": "предприя́тие",
+      "ipa": "prʲɪtprʲɪˈjætʲɪje",
+      "vi": ["doanh nghiệp, xí nghiệp"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "предприя́тия",
+        "nomPl": "предприя́тия"
+      },
+      "note": "рабо́тать на предприя́тии (dùng на).",
+      "examples": [
+        {
+          "ru": "Мой па́па рабо́тает на большо́м предприя́тии.",
+          "vi": "Bố tôi làm ở một xí nghiệp lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nauka",
+      "ru": "нау́ка",
+      "ipa": "nɐˈukə",
+      "vi": ["khoa học, ngành khoa học"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "нау́ки",
+        "nomPl": "нау́ки"
+      },
+      "examples": [
+        {
+          "ru": "Эконо́мика — интере́сная нау́ка.",
+          "vi": "Kinh tế học là một ngành khoa học thú vị."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tekhnicheskij",
+      "ru": "техни́ческий",
+      "ipa": "tʲɪxˈnʲit͡ɕɪskʲɪj",
+      "vi": ["kỹ thuật"],
+      "pos": "adj",
+      "forms": {
+        "fem": "техни́ческая",
+        "neut": "техни́ческое",
+        "plural": "техни́ческие"
+      },
+      "examples": [
+        {
+          "ru": "Он у́чится в техни́ческом университе́те.",
+          "vi": "Anh ấy học ở trường đại học kỹ thuật."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lechit",
+      "ru": "лечи́ть",
+      "ipa": "lʲɪˈt͡ɕitʲ",
+      "vi": ["chữa bệnh, điều trị"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "лечу́",
+        "pres2sg": "ле́чишь",
+        "pres3pl": "ле́чат",
+        "pastM": "лечи́л",
+        "pastF": "лечи́ла",
+        "pastPl": "лечи́ли"
+      },
+      "note": "Trọng âm chuyển: лечу́, но ле́чишь, ле́чат.",
+      "examples": [
+        {
+          "ru": "Врач ле́чит дете́й.",
+          "vi": "Bác sĩ chữa bệnh cho trẻ em."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Vì sao em chọn ngành này?",
+    "situation": "Giờ học tiếng Nga ở khoa dự bị. Cô Nina Petrovna hỏi Linh và Lan (đến dự giờ để giúp bạn) về chuyên ngành và dự định.",
+    "speakers": [
+      {
+        "id": "nina",
+        "name": "Ни́на Петро́вна",
+        "role": "giảng viên",
+        "voice": "xenia"
+      },
+      {
+        "id": "lin",
+        "name": "Линь",
+        "role": "học viên khoa dự bị",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên năm ba",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "nina",
+        "ru": "Сего́дня мы говори́м о специа́льностях. Линь, кака́я у вас бу́дет специа́льность?",
+        "vi": "Hôm nay chúng ta nói về chuyên ngành. Linh, chuyên ngành của em sẽ là gì?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Моя́ бу́дущая специа́льность — «Нефть и газ».",
+        "vi": "Chuyên ngành tương lai của em là «Dầu khí»."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Почему́ вы её вы́брали?",
+        "vi": "Tại sao em chọn ngành đó?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Мой па́па — инжене́р, кото́рый мно́го лет рабо́тает на предприя́тии в мо́ре. Он ча́сто расска́зывает о свое́й рабо́те. Я то́же хочу́ стать специали́стом в э́той о́бласти.",
+        "vi": "Bố em là kỹ sư, người đã làm nhiều năm ở một xí nghiệp ngoài biển. Bố hay kể về công việc của mình. Em cũng muốn trở thành người có chuyên môn trong lĩnh vực này."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Хорошо́. А вы, Лан?",
+        "vi": "Tốt lắm. Còn em, Lan?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я учу́сь на тре́тьем ку́рсе. Моя́ специа́льность — эконо́мика. Э́то нау́ка, кото́рая мне о́чень нра́вится.",
+        "vi": "Em học năm thứ ba. Chuyên ngành của em là kinh tế. Đó là ngành khoa học em rất thích."
+      },
+      {
+        "speaker": "nina",
+        "ru": "А что вы бу́дете де́лать по́сле бакалавриа́та?",
+        "vi": "Thế sau khi học xong cử nhân em sẽ làm gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я хочу́ поступа́ть в магистрату́ру. А пото́м рабо́тать в компа́нии, кото́рая занима́ется сотру́дничеством ме́жду Росси́ей и Вьетна́мом.",
+        "vi": "Em muốn thi vào cao học. Rồi sau đó làm ở một công ty chuyên về hợp tác giữa Nga và Việt Nam."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Отли́чно. Линь, а кто ещё у́чится в ва́шей гру́ппе?",
+        "vi": "Rất tốt. Linh, còn ai học trong nhóm của em nữa?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "Есть студе́нтка из Кита́я, кото́рая хо́чет стать врачо́м и лечи́ть дете́й. Она́ бу́дет изуча́ть медици́ну.",
+        "vi": "Có một bạn từ Trung Quốc muốn trở thành bác sĩ và chữa bệnh cho trẻ em. Bạn ấy sẽ học ngành y."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Медици́на — тру́дная специа́льность. Врачи́ у́чатся шесть лет.",
+        "vi": "Y là ngành khó. Bác sĩ phải học sáu năm."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А на мое́й специа́льности есть пра́ктика?",
+        "vi": "Thế ngành của em có thực tập không ạ?"
+      },
+      {
+        "speaker": "nina",
+        "ru": "Коне́чно. Ле́том студе́нты е́дут на пра́ктику на предприя́тие. Там вы полу́чите зна́ния, кото́рые нельзя́ получи́ть в лаборато́рии.",
+        "vi": "Tất nhiên. Mùa hè sinh viên đi thực tập ở xí nghiệp. Ở đó các em sẽ có những kiến thức không thể có được trong phòng thí nghiệm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "И о́пыт, кото́рый пото́м помо́жет найти́ рабо́ту.",
+        "vi": "Và cả kinh nghiệm, thứ sau này giúp tìm được việc làm."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Пра́вильно. Скажи́те, а каки́е специа́льности сейча́с популя́рны во Вьетна́ме?",
+        "vi": "Đúng vậy. Các em cho biết, bây giờ ở Việt Nam ngành nào được ưa chuộng?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Информа́тика, эконо́мика, строи́тельство. Страна́ бы́стро развива́ется, и нужны́ специали́сты, кото́рые хорошо́ зна́ют свою́ о́бласть.",
+        "vi": "Tin học, kinh tế, xây dựng ạ. Đất nước phát triển nhanh, nên cần những người giỏi chuyên môn của mình."
+      },
+      {
+        "speaker": "nina",
+        "ru": "А техни́ческие специа́льности?",
+        "vi": "Thế còn các ngành kỹ thuật?"
+      },
+      {
+        "speaker": "lin",
+        "ru": "То́же. Мно́гие студе́нты из Вьетна́ма, кото́рые учи́лись в Росси́и, пото́м рабо́тали инжене́рами до́ма.",
+        "vi": "Cũng vậy ạ. Nhiều sinh viên Việt Nam từng học ở Nga sau đó về nước làm kỹ sư."
+      },
+      {
+        "speaker": "nina",
+        "ru": "Я ви́жу, вы спосо́бные студе́нтки. Жела́ю вам успе́хов!",
+        "vi": "Cô thấy các em là những sinh viên sáng dạ. Chúc các em thành công!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "кото́рый ở cách 1: «người / cái mà…»",
+      "id": "b1-04.g.kotoryj1",
+      "summary": "кото́рый nối mệnh đề phụ với một danh từ đứng trước. Giống và số của кото́рый theo danh từ đó; cách của кото́рый theo vai của nó trong mệnh đề phụ. Khi кото́рый làm chủ ngữ của mệnh đề phụ, nó ở cách 1: кото́рый (đực), кото́рая (cái), кото́рое (trung), кото́рые (số nhiều). Trước кото́рый luôn có dấu phẩy.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "кото́рый làm chủ ngữ (cách 1)",
+          "head": ["Danh từ", "кото́рый", "Ví dụ"],
+          "rows": [
+            ["инжене́р (đực)", "кото́рый", "Э́то инжене́р, кото́рый рабо́тает в мо́ре."],
+            ["нау́ка (cái)", "кото́рая", "Э́то нау́ка, кото́рая мне нра́вится."],
+            ["предприя́тие (trung)", "кото́рое", "Э́то предприя́тие, кото́рое нахо́дится в Хано́е."],
+            ["специали́сты (số nhiều)", "кото́рые", "Нужны́ специали́сты, кото́рые зна́ют свою́ о́бласть."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Hai câu thành một",
+          "text": "Я зна́ю студе́нтку. Она́ у́чится на медици́не. → Я зна́ю студе́нтку, кото́рая у́чится на медици́не. Đại từ она́ được thay bằng кото́рая (cùng giống, cùng số, cùng cách 1)."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Mệnh đề phụ đứng giữa câu",
+          "text": "Студе́нтка, кото́рая хо́чет стать врачо́м, прие́хала из Кита́я. Mệnh đề phụ được đặt giữa hai dấu phẩy; động từ прие́хала vẫn hoà hợp với студе́нтка."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Мой па́па — инжене́р, кото́рый мно́го лет рабо́тает в мо́ре.",
+              "vi": "Bố tôi là kỹ sư, người làm việc nhiều năm ngoài biển."
+            },
+            {
+              "ru": "Э́то компа́ния, кото́рая занима́ется сотру́дничеством.",
+              "vi": "Đây là công ty làm về hợp tác."
+            },
+            {
+              "ru": "Студе́нты, кото́рые учи́лись в Росси́и, хорошо́ говоря́т по-ру́сски.",
+              "vi": "Những sinh viên từng học ở Nga nói tiếng Nga giỏi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «mà» hoặc «người / cái mà», không đổi hình thức, và thường bỏ được: «sinh viên (mà) học ngành y». Tiếng Nga không bỏ được кото́рый và phải đổi theo giống, số, cách.",
+        "Thứ tự giống tiếng Việt: danh từ đứng trước, mệnh đề phụ đứng sau. Người Việt chủ yếu sai ở đuôi кото́р-."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "кото́рый ở cách 4: «người / cái mà tôi…»",
+      "id": "b1-04.g.kotoryj4",
+      "summary": "Khi кото́рый là bổ ngữ trực tiếp trong mệnh đề phụ (tôi chọn cái gì, tôi biết ai), nó ở cách 4: кото́рую (cái), кото́рое (trung), với giống đực và số nhiều thì phân biệt động vật / bất động vật: кото́рого, кото́рых (người, con vật) nhưng кото́рый, кото́рые (đồ vật). Chủ ngữ của mệnh đề phụ là một từ khác (я, мы, он…).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "кото́рый làm bổ ngữ (cách 4)",
+          "head": ["Danh từ", "кото́рый", "Ví dụ"],
+          "rows": [
+            ["специа́льность (cái)", "кото́рую", "Специа́льность, кото́рую я вы́брала, тру́дная."],
+            [
+              "зна́ние → зна́ния (số nhiều, đồ vật)",
+              "кото́рые",
+              "Зна́ния, кото́рые вы полу́чите, помо́гут вам."
+            ],
+            ["дипло́м (đực, đồ vật)", "кото́рый", "Дипло́м, кото́рый я получу́, бу́дет ну́жен до́ма."],
+            [
+              "преподава́тель (đực, người)",
+              "кото́рого",
+              "Преподава́тель, кото́рого мы лю́бим, рабо́тает здесь давно́."
+            ],
+            [
+              "студе́нты (số nhiều, người)",
+              "кото́рых",
+              "Студе́нты, кото́рых я учи́ла, рабо́тают инжене́рами."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Làm sao biết cách nào?",
+          "text": "Hỏi trong mệnh đề phụ: кото́рый làm gì? Nếu nó tự làm hành động (студе́нтка у́чится) → cách 1. Nếu người khác tác động lên nó (я вы́брала специа́льность) → cách 4. Специа́льность, кото́рая мне нра́вится (cách 1: она́ нра́вится) ≠ Специа́льность, кото́рую я люблю́ (cách 4: я люблю́ её)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Э́то специа́льность, кото́рую я вы́брала.",
+              "vi": "Đây là chuyên ngành mà tôi đã chọn."
+            },
+            {
+              "ru": "Там вы полу́чите зна́ния, кото́рые нельзя́ получи́ть в лаборато́рии.",
+              "vi": "Ở đó các bạn sẽ có những kiến thức mà trong phòng thí nghiệm không thể có được."
+            },
+            {
+              "ru": "Инжене́р, кото́рого я зна́ю, рабо́тает на предприя́тии.",
+              "vi": "Người kỹ sư mà tôi quen làm ở xí nghiệp."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Ngành mà tôi chọn» và «ngành mà tôi thích» giống nhau ở tiếng Việt, nhưng tiếng Nga khác cách: кото́рую я вы́брала (cách 4) và кото́рая мне нра́вится (cách 1, vì нра́виться lấy vật được thích làm chủ ngữ)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Chia ngữ đoạn trong câu có кото́рый",
+    "id": "b1-04.pr.syntagm",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu dài được chia thành các ngữ đoạn. Ngữ đoạn chưa kết thúc ý thường đọc với ИК-3 (giọng lên ở âm tiết nhấn), sau đó ngắt ngắn. Ngữ đoạn cuối câu đọc ИК-1. Chỗ ngắt tự nhiên là ngay trước кото́рый."
+      },
+      {
+        "kind": "table",
+        "caption": "Ngắt trước кото́рый",
+        "head": ["Câu", "Ngữ đoạn 1 (ИК-3)", "Ngữ đoạn 2 (ИК-1)"],
+        "rows": [
+          ["Э́то нау́ка, | кото́рая мне нра́вится.", "нау́ка", "нра́вится"],
+          ["Э́то специа́льность, | кото́рую я вы́брала.", "специа́льность", "вы́брала"],
+          [
+            "Студе́нтка, | кото́рая хо́чет стать врачо́м, | прие́хала из Кита́я.",
+            "Студе́нтка; врачо́м",
+            "Кита́я"
+          ]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay đọc từng từ cách đều nhau, hoặc ngắt sau кото́рый («кото́рый | рабо́тает»). Hãy đọc кото́рый dính với phần sau nó, và ngắt trước nó."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Э́то нау́ка, кото́рая мне нра́вится.",
+        "vi": "Đó là ngành khoa học tôi thích.",
+        "ik": [
+          {
+            "word": "нау́ка",
+            "type": 3
+          },
+          {
+            "word": "нра́вится",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Э́то специа́льность, кото́рую я вы́брала.",
+        "vi": "Đây là chuyên ngành tôi đã chọn.",
+        "ik": [
+          {
+            "word": "специа́льность",
+            "type": 3
+          },
+          {
+            "word": "вы́брала",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Мой па́па — инжене́р, кото́рый рабо́тает в мо́ре.",
+        "vi": "Bố tôi là kỹ sư làm việc ngoài biển.",
+        "ik": [
+          {
+            "word": "инжене́р",
+            "type": 3
+          },
+          {
+            "word": "мо́ре",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Нужны́ специали́сты, кото́рые зна́ют свою́ о́бласть.",
+        "vi": "Cần những người giỏi chuyên môn của mình.",
+        "ik": [
+          {
+            "word": "специали́сты",
+            "type": 3
+          },
+          {
+            "word": "о́бласть",
+            "type": 1
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-04.p17", "b1-04.p18", "b1-04.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-04.p01",
+      "type": "match",
+      "instruction": "Nối chuyên ngành với nghề.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "медици́на",
+          "right": "врач"
+        },
+        {
+          "left": "эконо́мика",
+          "right": "экономи́ст"
+        },
+        {
+          "left": "строи́тельство",
+          "right": "инжене́р"
+        },
+        {
+          "left": "информа́тика",
+          "right": "программи́ст"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "лаборато́рия",
+          "right": "phòng thí nghiệm"
+        },
+        {
+          "left": "предприя́тие",
+          "right": "xí nghiệp"
+        },
+        {
+          "left": "магистрату́ра",
+          "right": "cao học"
+        },
+        {
+          "left": "сотру́дничество",
+          "right": "sự hợp tác"
+        },
+        {
+          "left": "о́бласть",
+          "right": "lĩnh vực"
+        },
+        {
+          "left": "зна́ния",
+          "right": "kiến thức"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj1",
+      "difficulty": 1,
+      "text": "Э́то нау́ка, [[0]] мне о́чень нра́вится.",
+      "translation": "Đó là ngành khoa học tôi rất thích.",
+      "gaps": [
+        {
+          "answers": ["кото́рая"],
+          "options": ["кото́рая", "кото́рую", "кото́рый"],
+          "traps": [
+            {
+              "answer": "кото́рую",
+              "explain": "Ở mệnh đề phụ, нау́ка là chủ ngữ của нра́вится → cách 1: кото́рая."
+            },
+            {
+              "answer": "кото́рый",
+              "explain": "нау́ка giống cái → кото́рая."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj1",
+      "difficulty": 1,
+      "text": "Мой брат — программи́ст, [[0]] рабо́тает в Хано́е.",
+      "translation": "Anh tôi là lập trình viên làm việc ở Hà Nội.",
+      "gaps": [
+        {
+          "answers": ["кото́рый"],
+          "options": ["кото́рый", "кото́рого", "кото́рая"],
+          "traps": [
+            {
+              "answer": "кото́рого",
+              "explain": "Anh ấy tự làm việc (chủ ngữ) → cách 1: кото́рый."
+            },
+            {
+              "answer": "кото́рая",
+              "explain": "программи́ст giống đực → кото́рый."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj1",
+      "difficulty": 2,
+      "text": "Нужны́ специали́сты, [[0]] хорошо́ зна́ют свою́ о́бласть.",
+      "translation": "Cần những người giỏi chuyên môn của mình.",
+      "gaps": [
+        {
+          "answers": ["кото́рые"],
+          "options": ["кото́рые", "кото́рых", "кото́рый"],
+          "traps": [
+            {
+              "answer": "кото́рых",
+              "explain": "специали́сты tự biết (chủ ngữ của зна́ют) → cách 1: кото́рые."
+            },
+            {
+              "answer": "кото́рый",
+              "explain": "специали́сты là số nhiều → кото́рые."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 2,
+      "text": "Специа́льность, [[0]] я вы́брала, о́чень тру́дная.",
+      "translation": "Chuyên ngành tôi chọn rất khó.",
+      "gaps": [
+        {
+          "answers": ["кото́рую"],
+          "options": ["кото́рую", "кото́рая", "кото́рой"],
+          "traps": [
+            {
+              "answer": "кото́рая",
+              "explain": "Chủ ngữ của вы́брала là я; специа́льность là bổ ngữ → cách 4: кото́рую."
+            },
+            {
+              "answer": "кото́рой",
+              "explain": "кото́рой là cách 2, 3, 5 hoặc 6; вы́брать cần cách 4: кото́рую."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 2,
+      "text": "Инжене́р, [[0]] я зна́ю, рабо́тает на предприя́тии.",
+      "translation": "Người kỹ sư mà tôi quen làm ở xí nghiệp.",
+      "gaps": [
+        {
+          "answers": ["кото́рого"],
+          "options": ["кото́рого", "кото́рый", "кото́рому"],
+          "traps": [
+            {
+              "answer": "кото́рый",
+              "explain": "инжене́р là người (động vật) → cách 4 = cách 2: кото́рого."
+            },
+            {
+              "answer": "кото́рому",
+              "explain": "кото́рому là cách 3; знать cần cách 4: кото́рого."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 2,
+      "text": "Дипло́м, [[0]] я получу́, бу́дет ну́жен до́ма.",
+      "translation": "Tấm bằng tôi sẽ nhận sẽ có ích khi về nước.",
+      "gaps": [
+        {
+          "answers": ["кото́рый"],
+          "options": ["кото́рый", "кото́рого", "кото́рое"],
+          "traps": [
+            {
+              "answer": "кото́рого",
+              "explain": "дипло́м là đồ vật → cách 4 = cách 1: кото́рый."
+            },
+            {
+              "answer": "кото́рое",
+              "explain": "дипло́м giống đực → кото́рый."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p09",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng của кото́рый.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 2,
+      "text": "Студе́нты, [[0]] я учи́ла, сейча́с рабо́тают инжене́рами. Зна́ния, [[1]] они́ получи́ли, им помога́ют.",
+      "translation": "Những sinh viên tôi từng dạy bây giờ làm kỹ sư. Kiến thức họ có được giúp ích cho họ.",
+      "gaps": [
+        {
+          "base": "кото́рый",
+          "form": "cách 4, số nhiều, người",
+          "answers": ["кото́рых"],
+          "traps": [
+            {
+              "answer": "кото́рые",
+              "explain": "студе́нты là người → cách 4 = cách 2: кото́рых."
+            }
+          ]
+        },
+        {
+          "base": "кото́рый",
+          "form": "cách 4, số nhiều, đồ vật",
+          "answers": ["кото́рые"],
+          "traps": [
+            {
+              "answer": "кото́рых",
+              "explain": "зна́ния là đồ vật → cách 4 = cách 1: кото́рые."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p10",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 2,
+      "prompt": "Câu nào đúng?",
+      "options": [
+        {
+          "text": "Э́то компа́ния, кото́рую я хорошо́ зна́ю.",
+          "correct": true,
+          "explain": "Я зна́ю компа́нию → cách 4: кото́рую."
+        },
+        {
+          "text": "Э́то компа́ния, кото́рая я хорошо́ зна́ю.",
+          "correct": false,
+          "explain": "Chủ ngữ là я, nên компа́ния là bổ ngữ: кото́рую."
+        },
+        {
+          "text": "Э́то компа́ния, что я хорошо́ зна́ю.",
+          "correct": false,
+          "explain": "Sau danh từ dùng кото́рый, không dùng что như «mà»."
+        },
+        {
+          "text": "Э́то компа́ния, кото́рую я хорошо́ зна́ет.",
+          "correct": false,
+          "explain": "Chủ ngữ я → зна́ю."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p11",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj1",
+      "difficulty": 2,
+      "source": "Я зна́ю студе́нтку. Она́ у́чится на медици́не.",
+      "task": "Nối thành một câu với кото́рый.",
+      "answers": ["Я зна́ю студе́нтку, кото́рая у́чится на медици́не."],
+      "traps": [
+        {
+          "answer": "Я зна́ю студе́нтку, кото́рую у́чится на медици́не.",
+          "explain": "Trong mệnh đề phụ cô ấy là chủ ngữ (у́чится) → кото́рая."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p12",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 3,
+      "source": "Э́то лаборато́рия. Мы её о́чень лю́бим.",
+      "task": "Nối thành một câu với кото́рый.",
+      "answers": ["Э́то лаборато́рия, кото́рую мы о́чень лю́бим."],
+      "traps": [
+        {
+          "answer": "Э́то лаборато́рия, кото́рая мы о́чень лю́бим.",
+          "explain": "её là bổ ngữ cách 4 → кото́рую."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p13",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 2,
+      "explain": "Я вы́брала специа́льность → cách 4: кото́рую.",
+      "sentence": "Специа́льность, кото́рая я вы́брала, интере́сная.",
+      "errorIndex": 1,
+      "corrections": ["кото́рую"],
+      "translation": "Chuyên ngành tôi chọn rất thú vị.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p14",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj1",
+      "difficulty": 2,
+      "sentence": "Э́то компа́ния, кото́рая занима́ется сотру́дничеством.",
+      "translation": "Đây là công ty làm về hợp tác.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-04.g.kotoryj1",
+      "difficulty": 2,
+      "prompt": "Tôi có một người bạn muốn trở thành bác sĩ.",
+      "answers": [
+        "У меня́ есть подру́га, кото́рая хо́чет стать врачо́м.",
+        "У меня́ есть друг, кото́рый хо́чет стать врачо́м."
+      ],
+      "traps": [
+        {
+          "answer": "У меня́ есть друг, кото́рого хо́чет стать врачо́м.",
+          "explain": "Bạn ấy là chủ ngữ của хо́чет → кото́рый."
+        },
+        {
+          "answer": "У меня́ есть друг, кото́рый хо́чет стать врач.",
+          "explain": "стать + cách 5: врачо́м."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 2,
+      "prompt": "Đây là chuyên ngành mà tôi (nữ) đã chọn.",
+      "answers": ["Э́то специа́льность, кото́рую я вы́брала."],
+      "traps": [
+        {
+          "answer": "Э́то специа́льность, кото́рую я вы́брал.",
+          "explain": "Người nói là nữ: вы́брала."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Э́то нау́ка, кото́рая мне нра́вится."
+      },
+      "prompt": "Chỗ ngắt tự nhiên nằm ở đâu?",
+      "options": [
+        {
+          "text": "Trước кото́рая",
+          "correct": true,
+          "explain": "Ngắt sau нау́ка (ИК-3), rồi đọc liền кото́рая мне нра́вится."
+        },
+        {
+          "text": "Sau кото́рая",
+          "correct": false,
+          "explain": "кото́рая đọc dính với phần sau."
+        },
+        {
+          "text": "Sau мне",
+          "correct": false,
+          "explain": "мне đọc dính với нра́вится."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p18",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Студе́нтка, кото́рая хо́чет стать врачо́м, прие́хала из Кита́я."
+      },
+      "prompt": "Câu được chia thành mấy ngữ đoạn?",
+      "options": [
+        {
+          "text": "Ba",
+          "correct": true,
+          "explain": "Студе́нтка | кото́рая хо́чет стать врачо́м | прие́хала из Кита́я."
+        },
+        {
+          "text": "Một",
+          "correct": false,
+          "explain": "Câu dài có mệnh đề phụ ở giữa nên có chỗ ngắt."
+        },
+        {
+          "text": "Năm",
+          "correct": false,
+          "explain": "Không ngắt sau từng từ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p19",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "специа́льность, экономи́ст, специали́ст, медици́на, информа́тика, лаборато́рия, бакалавриа́т, магистрату́ра, нау́ка.",
+      "words": [
+        "специа́льность",
+        "экономи́ст",
+        "специали́ст",
+        "медици́на",
+        "информа́тика",
+        "лаборато́рия",
+        "бакалавриа́т",
+        "магистрату́ра",
+        "нау́ка"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "По́сле бакалавриа́та я хочу́ поступа́ть в [[0]].",
+      "translation": "Sau cử nhân tôi muốn thi vào cao học.",
+      "gaps": [
+        {
+          "answers": ["магистрату́ру"],
+          "options": ["магистрату́ру", "лаборато́рию", "пра́ктику"],
+          "traps": [
+            {
+              "answer": "лаборато́рию",
+              "explain": "Không «thi vào» phòng thí nghiệm. Sau cử nhân là магистрату́ра."
+            },
+            {
+              "answer": "пра́ктику",
+              "explain": "е́хать на пра́ктику, không «поступа́ть в пра́ктику»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p21",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "text": "Мой па́па рабо́тает [[0]] предприя́тии.",
+      "translation": "Bố tôi làm ở xí nghiệp.",
+      "gaps": [
+        {
+          "answers": ["на"],
+          "options": ["на", "в", "у"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Với предприя́тие, заво́д người Nga dùng на."
+            },
+            {
+              "answer": "у",
+              "explain": "у + cách 2 nghĩa «ở chỗ ai»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p22",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Người học ngành y sau này sẽ làm gì?",
+      "options": [
+        {
+          "text": "лечи́ть люде́й",
+          "correct": true,
+          "explain": "Bác sĩ chữa bệnh cho người."
+        },
+        {
+          "text": "рабо́тать в ба́нке",
+          "correct": false,
+          "explain": "Đó thường là việc của экономи́ст."
+        },
+        {
+          "text": "писа́ть програ́ммы",
+          "correct": false,
+          "explain": "Đó là ngành tin học."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p23",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn văn hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Меня́ зову́т Линь, я прие́хала из Вьетна́ма.",
+        "Моя́ бу́дущая специа́льность — «Нефть и газ».",
+        "Я вы́брала её, потому́ что мой па́па — инжене́р.",
+        "По́сле университе́та я хочу́ рабо́тать до́ма, во Вьетна́ме."
+      ],
+      "translation": [
+        "Tôi tên là Linh, tôi từ Việt Nam đến.",
+        "Chuyên ngành tương lai của tôi là «Dầu khí».",
+        "Tôi chọn ngành này vì bố tôi là kỹ sư.",
+        "Sau đại học tôi muốn về làm việc ở Việt Nam."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p24",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Минь у́чится в техни́ческом университе́те на второ́м ку́рсе. Его́ специа́льность — строи́тельство. Минь вы́брал её, потому́ что его́ родно́й го́род бы́стро развива́ется и там нужны́ инжене́ры. Ле́том у него́ бу́дет пра́ктика на большо́м предприя́тии. По́сле бакалавриа́та Минь хо́чет поступа́ть в магистрату́ру.",
+      "translation": "Minh học năm thứ hai ở trường đại học kỹ thuật. Chuyên ngành của cậu là xây dựng. Minh chọn ngành này vì thành phố quê hương cậu đang phát triển nhanh và ở đó cần kỹ sư. Mùa hè cậu sẽ thực tập ở một xí nghiệp lớn. Sau cử nhân Minh muốn thi vào cao học.",
+      "statements": [
+        {
+          "text": "Minh học ngành kinh tế.",
+          "answer": "false",
+          "explain": "Его́ специа́льность — строи́тельство."
+        },
+        {
+          "text": "Mùa hè Minh sẽ đi thực tập.",
+          "answer": "true",
+          "explain": "Ле́том у него́ бу́дет пра́ктика."
+        },
+        {
+          "text": "Bố Minh là kỹ sư.",
+          "answer": "ni",
+          "explain": "Bài không nói về bố của Minh."
+        },
+        {
+          "text": "Minh muốn học cao học.",
+          "answer": "true",
+          "explain": "хо́чет поступа́ть в магистрату́ру."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-04.p25",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-04.g.kotoryj4",
+      "difficulty": 3,
+      "prompt": "«Специа́льность, кото́рая мне нра́вится» và «Специа́льность, кото́рую я люблю́». Vì sao khác cách?",
+      "options": [
+        {
+          "text": "Với нра́виться, vật được thích là chủ ngữ (cách 1); với люби́ть, vật là bổ ngữ (cách 4).",
+          "correct": true,
+          "explain": "Đúng: мне нра́вится специа́льность — специа́льность là chủ ngữ."
+        },
+        {
+          "text": "Vì нра́виться là động từ -ся nên luôn đi với cách 4.",
+          "correct": false,
+          "explain": "нра́виться lấy người thích ở cách 3 và vật được thích ở cách 1."
+        },
+        {
+          "text": "Hai câu đều đúng với cả hai dạng.",
+          "correct": false,
+          "explain": "Cách của кото́рый phụ thuộc vào vai trong mệnh đề phụ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: một cựu sinh viên kể về công việc",
+    "intro": "Một cựu sinh viên giới thiệu chuyên ngành và công việc của mình.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте! Меня́ зову́т Ха. Три го́да наза́д я око́нчила бакалавриа́т по специа́льности «Информа́тика». Тепе́рь я рабо́таю в компа́нии, кото́рая де́лает програ́ммы для больни́ц. Рабо́та, кото́рую я де́лаю, о́чень интере́сная: мы помога́ем врача́м, кото́рые ле́чат люде́й. Ле́том я хочу́ поступа́ть в магистрату́ру, потому́ что мне нужны́ но́вые зна́ния.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Xin chào! Tôi tên là Hà. Ba năm trước tôi tốt nghiệp cử nhân chuyên ngành «Tin học». Bây giờ tôi làm ở một công ty làm phần mềm cho bệnh viện. Công việc tôi làm rất thú vị: chúng tôi giúp các bác sĩ chữa bệnh cho người dân. Mùa hè tôi muốn thi vào cao học, vì tôi cần kiến thức mới.",
+    "exercises": [
+      {
+        "id": "b1-04.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Ха. Три го́да наза́д я око́нчила бакалавриа́т по специа́льности «Информа́тика». Тепе́рь я рабо́таю в компа́нии, кото́рая де́лает програ́ммы для больни́ц. Рабо́та, кото́рую я де́лаю, о́чень интере́сная: мы помога́ем врача́м, кото́рые ле́чат люде́й. Ле́том я хочу́ поступа́ть в магистрату́ру, потому́ что мне нужны́ но́вые зна́ния.",
+          "voice": "xenia"
+        },
+        "prompt": "Hà học chuyên ngành gì?",
+        "options": [
+          {
+            "text": "Tin học",
+            "correct": true,
+            "explain": "по специа́льности «Информа́тика»."
+          },
+          {
+            "text": "Y",
+            "correct": false,
+            "explain": "Hà làm phần mềm cho bệnh viện, nhưng học tin học."
+          },
+          {
+            "text": "Kinh tế",
+            "correct": false,
+            "explain": "Bài không nói về kinh tế."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Ха. Три го́да наза́д я око́нчила бакалавриа́т по специа́льности «Информа́тика». Тепе́рь я рабо́таю в компа́нии, кото́рая де́лает програ́ммы для больни́ц. Рабо́та, кото́рую я де́лаю, о́чень интере́сная: мы помога́ем врача́м, кото́рые ле́чат люде́й. Ле́том я хочу́ поступа́ть в магистрату́ру, потому́ что мне нужны́ но́вые зна́ния.",
+          "voice": "xenia"
+        },
+        "prompt": "Công ty của Hà làm gì?",
+        "options": [
+          {
+            "text": "Làm phần mềm cho bệnh viện",
+            "correct": true,
+            "explain": "компа́ния, кото́рая де́лает програ́ммы для больни́ц."
+          },
+          {
+            "text": "Chữa bệnh cho trẻ em",
+            "correct": false,
+            "explain": "Công ty giúp bác sĩ, không tự chữa bệnh."
+          },
+          {
+            "text": "Xây bệnh viện",
+            "correct": false,
+            "explain": "Công ty làm phần mềm (програ́ммы)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Ха. Три го́да наза́д я око́нчила бакалавриа́т по специа́льности «Информа́тика». Тепе́рь я рабо́таю в компа́нии, кото́рая де́лает програ́ммы для больни́ц. Рабо́та, кото́рую я де́лаю, о́чень интере́сная: мы помога́ем врача́м, кото́рые ле́чат люде́й. Ле́том я хочу́ поступа́ть в магистрату́ру, потому́ что мне нужны́ но́вые зна́ния.",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao Hà muốn học cao học?",
+        "options": [
+          {
+            "text": "Vì cần kiến thức mới",
+            "correct": true,
+            "explain": "потому́ что мне нужны́ но́вые зна́ния."
+          },
+          {
+            "text": "Vì muốn đổi nghề",
+            "correct": false,
+            "explain": "Hà nói công việc rất thú vị."
+          },
+          {
+            "text": "Vì công ty yêu cầu",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Мне нужны́ но́вые зна́ния.",
+          "voice": "xenia"
+        },
+        "answers": ["Мне нужны́ но́вые зна́ния."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: chuyên ngành của bạn",
+    "intro": "Nghe mẫu rồi đọc theo. Ngắt trước кото́рый, đọc кото́рый liền với phần sau.",
+    "lines": [
+      {
+        "ru": "Моя́ специа́льность — эконо́мика.",
+        "vi": "Chuyên ngành của tôi là kinh tế."
+      },
+      {
+        "ru": "Э́то нау́ка, кото́рая мне о́чень нра́вится.",
+        "vi": "Đó là ngành khoa học tôi rất thích."
+      },
+      {
+        "ru": "Я вы́брала э́ту специа́льность, потому́ что мой па́па — инжене́р.",
+        "vi": "Tôi chọn ngành này vì bố tôi là kỹ sư."
+      },
+      {
+        "ru": "По́сле бакалавриа́та я хочу́ поступа́ть в магистрату́ру.",
+        "vi": "Sau cử nhân tôi muốn thi vào cao học."
+      },
+      {
+        "ru": "Стране́ нужны́ специали́сты, кото́рые хорошо́ зна́ют свою́ о́бласть.",
+        "vi": "Đất nước cần những người giỏi chuyên môn."
+      }
+    ],
+    "tasks": [
+      "Kể về chuyên ngành của bạn (hoặc ngành bạn muốn học): tên ngành, vì sao chọn, học bao lâu, có thực tập không.",
+      "Giới thiệu ba người quen bằng câu có кото́рый: «У меня́ есть друг, кото́рый…», «Э́то преподава́тель, кото́рого…».",
+      "Nói ngành nào bây giờ được ưa chuộng ở Việt Nam và vì sao."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: vì sao tôi chọn ngành này",
+    "exercises": [
+      {
+        "id": "b1-04.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 80–120 từ cho trang giới thiệu của nhóm học: chuyên ngành của bạn, vì sao chọn, bạn sẽ học gì, sau khi tốt nghiệp muốn làm gì. Dùng ít nhất bốn câu với кото́рый (cả cách 1 và cách 4).",
+        "sample": "Меня́ зову́т Линь. Моя́ бу́дущая специа́льность — «Нефть и газ». Я вы́брала её, потому́ что мой па́па — инжене́р, кото́рый мно́го лет рабо́тает на предприя́тии в мо́ре. Специа́льность, кото́рую я вы́брала, тру́дная, но о́чень интере́сная. Снача́ла я бу́ду учи́ться четы́ре го́да в бакалавриа́те. Ка́ждое ле́то у нас бу́дет пра́ктика на предприя́тии, где мы полу́чим зна́ния, кото́рые нельзя́ получи́ть в лаборато́рии. По́сле университе́та я хочу́ рабо́тать в компа́нии, кото́рая занима́ется сотру́дничеством ме́жду Росси́ей и Вьетна́мом. Я ду́маю, что на́шей стране́ нужны́ специали́сты, кото́рые хорошо́ зна́ют свою́ о́бласть.",
+        "sampleTranslation": "Tôi tên là Linh. Chuyên ngành tương lai của tôi là «Dầu khí». Tôi chọn ngành này vì bố tôi là kỹ sư, người đã làm nhiều năm ở một xí nghiệp ngoài biển. Chuyên ngành tôi chọn khó nhưng rất thú vị. Trước tiên tôi sẽ học bốn năm cử nhân. Mỗi mùa hè chúng tôi sẽ thực tập ở xí nghiệp, nơi chúng tôi có được những kiến thức không thể có trong phòng thí nghiệm. Sau đại học tôi muốn làm ở một công ty chuyên về hợp tác giữa Nga và Việt Nam. Tôi nghĩ đất nước chúng ta cần những người giỏi chuyên môn.",
+        "criteria": [
+          "Có ít nhất bốn câu với кото́рый, đuôi đúng giống, số và cách.",
+          "Có cả кото́рый ở cách 1 và ở cách 4.",
+          "Có dấu phẩy trước кото́рый (và sau mệnh đề phụ nếu nó ở giữa câu).",
+          "Đủ ý: ngành, lý do, học gì, dự định.",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-04.g.kotoryj4",
+        "difficulty": 2,
+        "prompt": "Người giảng viên mà chúng tôi yêu quý làm việc ở đây.",
+        "answers": [
+          "Преподава́тель, кото́рого мы лю́бим, рабо́тает здесь.",
+          "Здесь рабо́тает преподава́тель, кото́рого мы лю́бим."
+        ],
+        "traps": [
+          {
+            "answer": "Преподава́тель, кото́рый мы лю́бим, рабо́тает здесь.",
+            "explain": "преподава́тель là người → cách 4: кото́рого."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: học đại học ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Đại học ở Nga có các bậc: бакалавриа́т (thường 4 năm), магистрату́ра (thường 2 năm). Một số ngành như y học học liền một chương trình dài hơn, khoảng 6 năm, gọi là специалите́т."
+      },
+      {
+        "kind": "p",
+        "text": "Sinh viên quốc tế thường học một năm ở khoa dự bị (подготови́тельный факульте́т) trước khi vào chuyên ngành. Ở đó, ngoài tiếng Nga, học viên học các môn theo hướng ngành sẽ chọn: khối kỹ thuật, khối y – sinh, khối kinh tế – xã hội."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Khi làm quen, sinh viên Nga hay hỏi «Кака́я у тебя́ специа́льность?» và «Ты на како́м ку́рсе?» (năm thứ mấy). Chuyên ngành ghi trên bằng rất được coi trọng; «рабо́тать по специа́льности» là làm đúng ngành mình học."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Vai trong mệnh đề phụ", "Đực", "Cái", "Trung", "Số nhiều"],
+      "rows": [
+        ["chủ ngữ (cách 1)", "кото́рый", "кото́рая", "кото́рое", "кото́рые"],
+        ["bổ ngữ, đồ vật (cách 4)", "кото́рый", "кото́рую", "кото́рое", "кото́рые"],
+        ["bổ ngữ, người (cách 4)", "кото́рого", "кото́рую", "—", "кото́рых"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-04.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng của кото́рый.",
+        "skill": "grammar",
+        "grammarPoint": "b1-04.g.kotoryj1",
+        "difficulty": 1,
+        "text": "Э́то студе́нтка, [[0]] у́чится на медици́не.",
+        "translation": "Đây là sinh viên học ngành y.",
+        "gaps": [
+          {
+            "answers": ["кото́рая"],
+            "options": ["кото́рая", "кото́рую", "кото́рой"],
+            "traps": [
+              {
+                "answer": "кото́рую",
+                "explain": "Cô ấy là chủ ngữ của у́чится → cách 1."
+              },
+              {
+                "answer": "кото́рой",
+                "explain": "Cần cách 1: кото́рая."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng của кото́рый.",
+        "skill": "grammar",
+        "grammarPoint": "b1-04.g.kotoryj1",
+        "difficulty": 1,
+        "text": "Э́то предприя́тие, [[0]] нахо́дится в мо́ре.",
+        "translation": "Đây là xí nghiệp nằm ngoài biển.",
+        "gaps": [
+          {
+            "answers": ["кото́рое"],
+            "options": ["кото́рое", "кото́рый", "кото́рая"],
+            "traps": [
+              {
+                "answer": "кото́рый",
+                "explain": "предприя́тие giống trung → кото́рое."
+              },
+              {
+                "answer": "кото́рая",
+                "explain": "предприя́тие giống trung → кото́рое."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng của кото́рый.",
+        "skill": "grammar",
+        "grammarPoint": "b1-04.g.kotoryj4",
+        "difficulty": 2,
+        "text": "Кни́га, [[0]] я чита́ю, о нау́ке.",
+        "translation": "Cuốn sách tôi đang đọc nói về khoa học.",
+        "gaps": [
+          {
+            "answers": ["кото́рую"],
+            "options": ["кото́рую", "кото́рая", "кото́рый"],
+            "traps": [
+              {
+                "answer": "кото́рая",
+                "explain": "Chủ ngữ là я → кни́га là bổ ngữ, cách 4."
+              },
+              {
+                "answer": "кото́рый",
+                "explain": "кни́га giống cái → кото́рую."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng của кото́рый.",
+        "skill": "grammar",
+        "grammarPoint": "b1-04.g.kotoryj4",
+        "difficulty": 2,
+        "text": "Друзья́, [[0]] я пригласи́ла, у́чатся со мной.",
+        "translation": "Những người bạn tôi mời học cùng tôi.",
+        "gaps": [
+          {
+            "answers": ["кото́рых"],
+            "options": ["кото́рых", "кото́рые", "кото́рым"],
+            "traps": [
+              {
+                "answer": "кото́рые",
+                "explain": "друзья́ là người → cách 4 = cách 2: кото́рых."
+              },
+              {
+                "answer": "кото́рым",
+                "explain": "кото́рым là cách 3 hoặc 5."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng của кото́рый.",
+        "skill": "grammar",
+        "grammarPoint": "b1-04.g.kotoryj4",
+        "difficulty": 2,
+        "text": "Програ́ммы, [[0]] де́лает на́ша компа́ния, нужны́ больни́цам.",
+        "translation": "Những phần mềm công ty chúng tôi làm cần cho các bệnh viện.",
+        "gaps": [
+          {
+            "answers": ["кото́рые"],
+            "options": ["кото́рые", "кото́рых", "кото́рая"],
+            "traps": [
+              {
+                "answer": "кото́рых",
+                "explain": "програ́ммы là đồ vật → cách 4 = cách 1: кото́рые."
+              },
+              {
+                "answer": "кото́рая",
+                "explain": "Chủ ngữ của де́лает là компа́ния; кото́рый chỉ програ́ммы (số nhiều)."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Магистрату́ра» là:",
+        "options": [
+          {
+            "text": "chương trình thạc sĩ",
+            "correct": true,
+            "explain": "магистрату́ра: cao học."
+          },
+          {
+            "text": "khoa dự bị",
+            "correct": false,
+            "explain": "Khoa dự bị là подготови́тельный факульте́т."
+          },
+          {
+            "text": "phòng thí nghiệm",
+            "correct": false,
+            "explain": "Phòng thí nghiệm là лаборато́рия."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Người chữa bệnh làm ở bệnh viện:",
+        "options": [
+          {
+            "text": "врач",
+            "correct": true,
+            "explain": "врач ле́чит люде́й."
+          },
+          {
+            "text": "экономи́ст",
+            "correct": false,
+            "explain": "экономи́ст làm về kinh tế."
+          },
+          {
+            "text": "программи́ст",
+            "correct": false,
+            "explain": "программи́ст viết phần mềm."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-04.g.kotoryj4",
+        "difficulty": 2,
+        "source": "Э́то инжене́р. Я его́ хорошо́ зна́ю.",
+        "task": "Nối thành một câu với кото́рый.",
+        "answers": ["Э́то инжене́р, кото́рого я хорошо́ зна́ю."],
+        "traps": [
+          {
+            "answer": "Э́то инжене́р, кото́рый я хорошо́ зна́ю.",
+            "explain": "его́ là bổ ngữ chỉ người → кото́рого."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chuyên ngành của bạn là gì?",
+        "answers": [
+          "Кака́я у тебя́ специа́льность?",
+          "Кака́я у вас специа́льность?",
+          "Кака́я твоя́ специа́льность?",
+          "Кака́я ва́ша специа́льность?"
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-04.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-04.g.kotoryj1",
+        "difficulty": 2,
+        "explain": "специали́сты (số nhiều) là chủ ngữ của зна́ют → кото́рые.",
+        "sentence": "Нужны́ специали́сты, кото́рых зна́ют свою́ о́бласть.",
+        "errorIndex": 2,
+        "corrections": ["кото́рые"],
+        "translation": "Cần những người giỏi chuyên môn của mình.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

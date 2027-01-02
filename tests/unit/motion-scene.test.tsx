@@ -27,7 +27,7 @@ describe('MotionScene — hình đường đi', () => {
     expect(MOTION_MODES.every((m) => MODE_LABEL[m].length > 2)).toBe(true);
   });
 
-  it('các hình của 12 kiểu đường đi khác nhau', () => {
+  it('các hình của mọi kiểu đường đi khác nhau', () => {
     const shapes = MOTION_ROUTES.map((route) => {
       const host = document.createElement('div');
       render(<MotionScene route={route} mode="foot" />, host);

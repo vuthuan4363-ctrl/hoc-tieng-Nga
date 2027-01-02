@@ -1,0 +1,2270 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-11",
+  "level": "b1",
+  "order": 11,
+  "titleRu": "Что ты принесла́?",
+  "titleVi": "Mang, dẫn, chở · нести́, вести́, везти́ có tiền tố",
+  "minutes": 60,
+  "art": "gifts",
+  "topics": ["đi lại", "quà", "ký túc xá"],
+  "goals": [
+    "Kể ai mang gì, dẫn ai, chở gì bằng xe.",
+    "Chọn đúng нести́, вести́, везти́ theo đối tượng và cách đi.",
+    "Dùng các tiền tố при-, у-, от-, вы́-, до-, под- với ba động từ này, đúng thể.",
+    "Đọc đúng принёс, привёз, привёл và принесла́, привезла́."
+  ],
+  "vocab": [
+    {
+      "id": "prinosit",
+      "ru": "приноси́ть",
+      "ipa": "prʲɪnɐˈsʲitʲ",
+      "vi": ["mang đến (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "приношу́",
+        "pres2sg": "прино́сишь",
+        "pres3pl": "прино́сят",
+        "pastM": "приноси́л",
+        "pastF": "приноси́ла",
+        "pastPl": "приноси́ли"
+      },
+      "note": "приношу́, прино́сишь. СВ: принести́.",
+      "examples": [
+        {
+          "ru": "Сосе́дка всегда́ прино́сит нам пироги́.",
+          "vi": "Cô hàng xóm lúc nào cũng mang bánh nướng sang cho chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "privezti",
+      "ru": "привезти́",
+      "ipa": "prʲɪvʲɪˈsʲtʲi",
+      "vi": ["chở đến, mang đến (bằng xe) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "privozit",
+      "forms": {
+        "pres1sg": "привезу́",
+        "pres2sg": "привезёшь",
+        "pres3pl": "привезу́т",
+        "pastM": "привёз",
+        "pastF": "привезла́",
+        "pastPl": "привезли́"
+      },
+      "note": "привезу́, привезёшь; quá khứ: привёз, привезла́, привезли́. НСВ: привози́ть.",
+      "examples": [
+        {
+          "ru": "Па́па привёз нас на да́чу на маши́не.",
+          "vi": "Bố chở chúng tôi đến nhà nghỉ quê bằng ô tô."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "privozit",
+      "ru": "привози́ть",
+      "ipa": "prʲɪvɐˈzʲitʲ",
+      "vi": ["chở đến (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "privezti",
+      "forms": {
+        "pres1sg": "привожу́",
+        "pres2sg": "приво́зишь",
+        "pres3pl": "приво́зят",
+        "pastM": "привози́л",
+        "pastF": "привози́ла",
+        "pastPl": "привози́ли"
+      },
+      "note": "привожу́, приво́зишь. СВ: привезти́.",
+      "examples": [
+        {
+          "ru": "Ка́ждую о́сень де́душка приво́зит нам я́блоки.",
+          "vi": "Mùa thu nào ông cũng chở táo đến cho chúng tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "privesti",
+      "ru": "привести́",
+      "ipa": "prʲɪvʲɪˈsʲtʲi",
+      "vi": ["dẫn đến, đưa đến (đi bộ cùng) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "privodit",
+      "forms": {
+        "pres1sg": "приведу́",
+        "pres2sg": "приведёшь",
+        "pres3pl": "приведу́т",
+        "pastM": "привёл",
+        "pastF": "привела́",
+        "pastPl": "привели́"
+      },
+      "note": "приведу́, приведёшь; quá khứ: привёл, привела́, привели́. НСВ: приводи́ть.",
+      "examples": [
+        {
+          "ru": "Ма́ма привела́ сы́на к врачу́.",
+          "vi": "Mẹ dẫn con trai đến bác sĩ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "privodit",
+      "ru": "приводи́ть",
+      "ipa": "prʲɪvɐˈdʲitʲ",
+      "vi": ["dẫn đến (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "privesti",
+      "forms": {
+        "pres1sg": "привожу́",
+        "pres2sg": "приво́дишь",
+        "pres3pl": "приво́дят",
+        "pastM": "приводи́л",
+        "pastF": "приводи́ла",
+        "pastPl": "приводи́ли"
+      },
+      "note": "привожу́, приво́дишь. СВ: привести́.",
+      "examples": [
+        {
+          "ru": "Мо́жно приводи́ть в общежи́тие госте́й?",
+          "vi": "Có được dẫn khách vào ký túc xá không?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "unesti",
+      "ru": "унести́",
+      "ipa": "ʊnʲɪˈsʲtʲi",
+      "vi": ["mang đi, cầm đi mất (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "унесу́",
+        "pres2sg": "унесёшь",
+        "pres3pl": "унесу́т",
+        "pastM": "унёс",
+        "pastF": "унесла́",
+        "pastPl": "унесли́"
+      },
+      "note": "унесу́, унесёшь; quá khứ: унёс, унесла́, унесли́. НСВ: уноси́ть.",
+      "examples": [
+        {
+          "ru": "Кто унёс мою́ ру́чку?",
+          "vi": "Ai cầm mất cái bút của tôi rồi?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvezti",
+      "ru": "увезти́",
+      "ipa": "ʊvʲɪˈsʲtʲi",
+      "vi": ["chở đi (khỏi đây) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "увезу́",
+        "pres2sg": "увезёшь",
+        "pres3pl": "увезу́т",
+        "pastM": "увёз",
+        "pastF": "увезла́",
+        "pastPl": "увезли́"
+      },
+      "note": "увезу́, увезёшь; quá khứ: увёз, увезла́, увезли́. НСВ: увози́ть.",
+      "examples": [
+        {
+          "ru": "Та́ня увезла́ все свои́ ве́щи в но́вую кварти́ру.",
+          "vi": "Tanya đã chở hết đồ của mình sang căn hộ mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uvesti",
+      "ru": "увести́",
+      "ipa": "ʊvʲɪˈsʲtʲi",
+      "vi": ["dẫn đi (khỏi đây) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "уведу́",
+        "pres2sg": "уведёшь",
+        "pres3pl": "уведу́т",
+        "pastM": "увёл",
+        "pastF": "увела́",
+        "pastPl": "увели́"
+      },
+      "note": "уведу́, уведёшь; quá khứ: увёл, увела́, увели́. НСВ: уводи́ть.",
+      "examples": [
+        {
+          "ru": "Учи́тельница увела́ дете́й в парк.",
+          "vi": "Cô giáo dẫn bọn trẻ đi công viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otnesti",
+      "ru": "отнести́",
+      "ipa": "ɐtnʲɪˈsʲtʲi",
+      "vi": ["mang (cái gì) đến chỗ khác, đem đi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "отнесу́",
+        "pres2sg": "отнесёшь",
+        "pres3pl": "отнесу́т",
+        "pastM": "отнёс",
+        "pastF": "отнесла́",
+        "pastPl": "отнесли́"
+      },
+      "note": "отнесу́, отнесёшь; quá khứ: отнёс, отнесла́, отнесли́. НСВ: относи́ть.",
+      "examples": [
+        {
+          "ru": "Отнеси́, пожа́луйста, кни́ги в библиоте́ку.",
+          "vi": "Cậu đem sách trả thư viện giúp mình nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otvezti",
+      "ru": "отвезти́",
+      "ipa": "ɐtvʲɪˈsʲtʲi",
+      "vi": ["chở (ai, cái gì) đến nơi khác (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "отвезу́",
+        "pres2sg": "отвезёшь",
+        "pres3pl": "отвезу́т",
+        "pastM": "отвёз",
+        "pastF": "отвезла́",
+        "pastPl": "отвезли́"
+      },
+      "note": "отвезу́, отвезёшь; quá khứ: отвёз, отвезла́, отвезли́. НСВ: отвози́ть.",
+      "examples": [
+        {
+          "ru": "Я отвезу́ тебя́ на вокза́л.",
+          "vi": "Mình sẽ chở cậu ra ga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otvesti",
+      "ru": "отвести́",
+      "ipa": "ɐtvʲɪˈsʲtʲi",
+      "vi": ["dẫn (ai) đến nơi khác, đưa đi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "отведу́",
+        "pres2sg": "отведёшь",
+        "pres3pl": "отведу́т",
+        "pastM": "отвёл",
+        "pastF": "отвела́",
+        "pastPl": "отвели́"
+      },
+      "note": "отведу́, отведёшь; quá khứ: отвёл, отвела́, отвели́. НСВ: отводи́ть.",
+      "examples": [
+        {
+          "ru": "У́тром па́па отвёл дочь в де́тский сад.",
+          "vi": "Buổi sáng bố đưa con gái đến nhà trẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vynesti",
+      "ru": "вы́нести",
+      "ipa": "ˈvɨnʲɪsʲtʲɪ",
+      "vi": ["mang ra ngoài (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "вы́несу",
+        "pres2sg": "вы́несешь",
+        "pres3pl": "вы́несут",
+        "pastM": "вы́нес",
+        "pastF": "вы́несла",
+        "pastPl": "вы́несли"
+      },
+      "note": "вы́несу, вы́несешь; quá khứ: вы́нес, вы́несла, вы́несли. вы́- luôn nhấn. НСВ: выноси́ть.",
+      "examples": [
+        {
+          "ru": "Вы́неси, пожа́луйста, му́сор.",
+          "vi": "Con đem rác ra ngoài giúp mẹ nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "donesti",
+      "ru": "донести́",
+      "ipa": "dənʲɪˈsʲtʲi",
+      "vi": ["mang đến tận nơi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "донесу́",
+        "pres2sg": "донесёшь",
+        "pres3pl": "донесу́т",
+        "pastM": "донёс",
+        "pastF": "донесла́",
+        "pastPl": "донесли́"
+      },
+      "note": "донесу́, донесёшь; quá khứ: донёс, донесла́, донесли́. донести́ до + cách 2.",
+      "examples": [
+        {
+          "ru": "Я не донесу́ э́ту су́мку до до́ма, она́ о́чень тяжёлая.",
+          "vi": "Mình không mang nổi cái túi này về đến nhà đâu, nó nặng lắm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podvezti",
+      "ru": "подвезти́",
+      "ipa": "pədvʲɪˈsʲtʲi",
+      "vi": ["cho đi nhờ xe, chở giúp một đoạn (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подвезу́",
+        "pres2sg": "подвезёшь",
+        "pres3pl": "подвезу́т",
+        "pastM": "подвёз",
+        "pastF": "подвезла́",
+        "pastPl": "подвезли́"
+      },
+      "note": "подвезу́, подвезёшь; quá khứ: подвёз, подвезла́, подвезли́.",
+      "examples": [
+        {
+          "ru": "Сосе́д подвёз меня́ до метро́.",
+          "vi": "Anh hàng xóm cho tôi đi nhờ đến ga tàu điện ngầm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zabirat",
+      "ru": "забира́ть",
+      "ipa": "zəbʲɪˈratʲ",
+      "vi": ["đón (ai), lấy (cái gì) về (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "zabrat",
+      "forms": {
+        "pres1sg": "забира́ю",
+        "pres2sg": "забира́ешь",
+        "pres3pl": "забира́ют",
+        "pastM": "забира́л",
+        "pastF": "забира́ла",
+        "pastPl": "забира́ли"
+      },
+      "note": "забира́ю, забира́ешь. СВ: забра́ть.",
+      "examples": [
+        {
+          "ru": "Ка́ждый ве́чер ба́бушка забира́ет вну́ка из шко́лы.",
+          "vi": "Tối nào bà cũng đón cháu ở trường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podnyat",
+      "ru": "подня́ть",
+      "ipa": "pɐdˈnʲatʲ",
+      "vi": ["nhấc lên, mang lên (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подниму́",
+        "pres2sg": "подни́мешь",
+        "pres3pl": "подни́мут",
+        "pastM": "по́днял",
+        "pastF": "подняла́",
+        "pastPl": "по́дняли"
+      },
+      "note": "подниму́, подни́мешь; quá khứ: по́днял, подняла́, по́дняли.",
+      "examples": [
+        {
+          "ru": "Помоги́ мне подня́ть коро́бку на пя́тый эта́ж.",
+          "vi": "Giúp mình mang cái thùng lên tầng năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uronit",
+      "ru": "урони́ть",
+      "ipa": "ʊrɐˈnʲitʲ",
+      "vi": ["đánh rơi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "уроню́",
+        "pres2sg": "уро́нишь",
+        "pres3pl": "уро́нят",
+        "pastM": "урони́л",
+        "pastF": "урони́ла",
+        "pastPl": "урони́ли"
+      },
+      "note": "уроню́, уро́нишь.",
+      "examples": [
+        {
+          "ru": "Осторо́жно, не урони́ я́йца!",
+          "vi": "Cẩn thận, đừng làm rơi trứng!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "varene",
+      "ru": "варе́нье",
+      "ipa": "vɐˈrʲenʲje",
+      "vi": ["mứt (nấu từ quả)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "варе́нья"
+      },
+      "note": "Không đếm được: ба́нка варе́нья (một hũ mứt).",
+      "examples": [
+        {
+          "ru": "Ба́бушка сде́лала варе́нье из клубни́ки.",
+          "vi": "Bà làm mứt dâu tây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "urozhaj",
+      "ru": "урожа́й",
+      "ipa": "ʊrɐˈʐaj",
+      "vi": ["vụ thu hoạch, mùa màng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "урожа́я",
+        "nomPl": "урожа́и"
+      },
+      "examples": [
+        {
+          "ru": "В э́том году́ на да́че большо́й урожа́й я́блок.",
+          "vi": "Năm nay ở nhà nghỉ quê được mùa táo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "malina",
+      "ru": "мали́на",
+      "ipa": "mɐˈlʲinə",
+      "vi": ["quả mâm xôi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "мали́ны"
+      },
+      "note": "Không đếm được: мно́го мали́ны.",
+      "examples": [
+        {
+          "ru": "Ле́том в лесу́ мно́го мали́ны.",
+          "vi": "Mùa hè trong rừng có nhiều mâm xôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "korzina",
+      "ru": "корзи́на",
+      "ipa": "kɐrˈzʲinə",
+      "vi": ["cái giỏ, cái làn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "корзи́ны",
+        "nomPl": "корзи́ны"
+      },
+      "examples": [
+        {
+          "ru": "Да́ша принесла́ из ле́са це́лую корзи́ну грибо́в.",
+          "vi": "Dasha mang từ rừng về cả một giỏ nấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "meshok",
+      "ru": "мешо́к",
+      "ipa": "mʲɪˈʂok",
+      "vi": ["cái bao, túi lớn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "мешка́",
+        "nomPl": "мешки́"
+      },
+      "note": "о rơi mất khi biến đổi: мешка́, мешки́.",
+      "examples": [
+        {
+          "ru": "Па́па привёз мешо́к карто́шки.",
+          "vi": "Bố chở về một bao khoai tây."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shchenok",
+      "ru": "щено́к",
+      "ipa": "ɕːɪˈnok",
+      "vi": ["chó con"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "щенка́",
+        "nomPl": "щенки́"
+      },
+      "note": "Số nhiều: щенки́ (hoặc щеня́та). о rơi mất: щенка́.",
+      "examples": [
+        {
+          "ru": "Сосе́ди привезли́ с да́чи щенка́.",
+          "vi": "Nhà hàng xóm mang từ nhà nghỉ quê về một chú chó con."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povodok",
+      "ru": "поводо́к",
+      "ipa": "pəvɐˈdok",
+      "vi": ["dây dắt (chó)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "поводка́",
+        "nomPl": "поводки́"
+      },
+      "examples": [
+        {
+          "ru": "Веди́ соба́ку на поводке́.",
+          "vi": "Dắt chó bằng dây nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "veterinar",
+      "ru": "ветерина́р",
+      "ipa": "vʲɪtʲɪrʲɪˈnar",
+      "vi": ["bác sĩ thú y"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "ветерина́ра",
+        "nomPl": "ветерина́ры"
+      },
+      "examples": [
+        {
+          "ru": "За́втра я поведу́ щенка́ к ветерина́ру.",
+          "vi": "Ngày mai mình sẽ dắt chó con đến bác sĩ thú y."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Quà từ nhà nghỉ quê",
+    "situation": "Chủ nhật, Dasha từ nhà nghỉ quê trở về ký túc xá với rất nhiều túi. Lan gặp Dasha ở cửa cầu thang.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên năm nhất",
+        "voice": "kseniya"
+      },
+      {
+        "id": "dasha",
+        "name": "Да́ша",
+        "role": "bạn cùng ký túc xá",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lan",
+        "ru": "Да́ша, приве́т! Ой, ско́лько у тебя́ су́мок! Что ты принесла́?",
+        "vi": "Dasha, chào cậu! Ôi, cậu có bao nhiêu là túi! Cậu mang gì thế?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Приве́т! Э́то всё с да́чи. Па́па привёз нас на маши́не, но во двор не подъе́хал, поэ́тому су́мки я несла́ сама́.",
+        "vi": "Chào cậu! Toàn đồ từ nhà nghỉ quê đấy. Bố chở mình về bằng ô tô, nhưng không vào sân được nên mình tự xách túi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Дава́й я помогу́. Каки́е тяжёлые! Что там?",
+        "vi": "Để mình giúp. Nặng thế! Trong đó có gì vậy?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Я́блоки, варе́нье и грибы́. В э́том году́ большо́й урожа́й, ба́бушка дала́ нам це́лый мешо́к я́блок.",
+        "vi": "Táo, mứt và nấm. Năm nay được mùa, bà cho cả nhà một bao táo."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Грибы́ вы са́ми собира́ли?",
+        "vi": "Nấm là các cậu tự hái à?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Да, мы с бра́том ходи́ли в лес и принесли́ две корзи́ны. Одну́ я отнесу́ Ве́ре Ива́новне, она́ о́чень лю́бит грибы́.",
+        "vi": "Ừ, mình với em trai vào rừng và mang về hai giỏ. Một giỏ mình sẽ đem sang cho cô Vera Ivanovna, cô ấy rất thích nấm."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А э́то кто? Како́й ма́ленький!",
+        "vi": "Thế còn đây là ai? Bé tí!"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Э́то щено́к. У сосе́дей по да́че родили́сь щенки́, и мы взя́ли одного́. Па́па привёз его́ в го́род, а я привела́ на поводке́ домо́й.",
+        "vi": "Chó con đấy. Nhà hàng xóm ở quê có một lứa chó con, nhà mình nhận một con. Bố chở nó lên thành phố, còn mình dắt nó về nhà bằng dây."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А в общежи́тие мо́жно приводи́ть соба́к?",
+        "vi": "Thế có được dắt chó vào ký túc xá không?"
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Нет, коне́чно. Ве́чером па́па отвезёт его́ к нам домо́й, а за́втра я поведу́ его́ к ветерина́ру.",
+        "vi": "Tất nhiên là không. Tối nay bố sẽ chở nó về nhà mình, còn mai mình dắt nó đến bác sĩ thú y."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Поня́тно. Дава́й я подниму́ я́блоки, а ты возьми́ варе́нье.",
+        "vi": "Hiểu rồi. Để mình mang táo lên, cậu cầm mứt nhé."
+      },
+      {
+        "speaker": "dasha",
+        "ru": "Хорошо́. То́лько осторо́жно, не урони́ мешо́к! И одну́ ба́нку варе́нья забери́ себе́.",
+        "vi": "Được. Nhưng cẩn thận, đừng làm rơi bao nhé! Và cậu lấy một hũ mứt về mà ăn."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! А я тебе́ за́втра принесу́ вьетна́мский чай.",
+        "vi": "Cảm ơn cậu! Mai mình sẽ mang cho cậu trà Việt Nam."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "нести́, вести́, везти́: mang, dẫn, chở",
+      "id": "b1-11.g.nesti-vesti-vezti",
+      "summary": "нести́ là cầm, mang theo người khi đi bộ (đồ vật). вести́ là dẫn, đi cùng (người, con vật) khi đi bộ. везти́ là chở bằng xe (người hoặc đồ). Cả ba có cặp nhiều chiều: носи́ть, води́ть, вози́ть. Ghép với tiền tố, chúng giữ nghĩa của tiền tố như идти́ / е́хать: при- mang đến, у- mang đi mất, от- đem đến chỗ khác, вы́- mang ra, до- mang đến tận, под- chở giúp một đoạn.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba động từ",
+          "head": ["Động từ", "Ai / cái gì", "Cách đi", "Ví dụ"],
+          "rows": [
+            ["нести́ / носи́ть", "đồ vật", "cầm, xách, đi bộ", "нести́ су́мку"],
+            ["вести́ / води́ть", "người, con vật", "dẫn đi bộ cùng", "вести́ ребёнка, вести́ соба́ку"],
+            ["везти́ / вози́ть", "người hoặc đồ", "bằng xe", "везти́ мешо́к, везти́ дете́й"]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Với tiền tố (СВ)",
+          "head": ["Tiền tố", "нести́", "вести́", "везти́"],
+          "rows": [
+            ["при- (đến)", "принести́", "привести́", "привезти́"],
+            ["у- (đi mất)", "унести́", "увести́", "увезти́"],
+            ["от- (đến chỗ khác)", "отнести́", "отвести́", "отвезти́"],
+            ["вы́- (ra ngoài)", "вы́нести", "вы́вести", "вы́везти"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Chọn theo đối tượng và cách đi",
+          "text": "Mang sách đến (cầm tay): принести́ кни́гу. Dẫn bạn đến chơi: привести́ дру́га. Chở mẹ ra ga bằng xe: отвезти́ ма́му на вокза́л. Người học hay dùng принести́ cho người: «принести́ дру́га» là sai."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Я принесла́ тебе́ варе́нье.",
+              "vi": "Mình mang mứt cho cậu."
+            },
+            {
+              "ru": "Ма́ма привела́ сы́на к врачу́.",
+              "vi": "Mẹ dẫn con trai đến bác sĩ."
+            },
+            {
+              "ru": "Па́па привёз мешо́к карто́шки.",
+              "vi": "Bố chở về một bao khoai tây."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt phân biệt «mang / xách», «dẫn / dắt» và «chở» giống tiếng Nga. Khác ở chỗ tiếng Việt thêm «đến», «đi», «ra» sau động từ, còn tiếng Nga gắn tiền tố vào trước: mang đến = принести́, dắt đi = увести́, chở ra = вы́везти."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Cặp thể và quá khứ: принёс, привёл, привёз",
+      "id": "b1-11.g.prefix-pairs",
+      "summary": "НСВ của nhóm này lấy từ động từ nhiều chiều: принести́ / приноси́ть, привести́ / приводи́ть, привезти́ / привози́ть. Quá khứ giống đực có ё và không có -л sau -с, -з: принёс, привёз; nhưng вести́ có -л: привёл. Giống cái, số nhiều nhấn ở đuôi: принесла́, привела́, привезли́ (trừ вы́-: вы́несла).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Quá khứ",
+          "head": ["Động từ", "Giống đực", "Giống cái", "Số nhiều"],
+          "rows": [
+            ["принести́", "принёс", "принесла́", "принесли́"],
+            ["привести́", "привёл", "привела́", "привели́"],
+            ["привезти́", "привёз", "привезла́", "привезли́"],
+            ["вы́нести", "вы́нес", "вы́несла", "вы́несли"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Một lần hay thường xuyên",
+          "text": "Сего́дня па́па привёз я́блоки (một lần, СВ). Ка́ждую о́сень па́па приво́зит я́блоки (lặp lại, НСВ). Mệnh lệnh lịch sự cho việc hằng ngày cũng dùng НСВ: Приноси́те тетра́ди ка́ждый день."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Кто унёс мою́ ру́чку?",
+              "vi": "Ai cầm mất bút của tôi rồi?"
+            },
+            {
+              "ru": "Я отвезу́ тебя́ на вокза́л.",
+              "vi": "Mình sẽ chở cậu ra ga."
+            },
+            {
+              "ru": "Сосе́дка ча́сто прино́сит нам пироги́.",
+              "vi": "Cô hàng xóm hay mang bánh nướng sang cho chúng tôi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt không đổi hình thức động từ theo thời. Ở tiếng Nga, quá khứ của нести́, везти́ rất ngắn (принёс, привёз) và chữ ё luôn được nhấn: đừng đọc thành [e]."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Chữ ё và trọng âm ở đuôi: принёс, принесла́",
+    "id": "b1-11.pr.yo-past",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Chữ ё luôn mang trọng âm. Ở giống đực, trọng âm nằm trên ё: принёс [prʲɪˈnʲos], привёз [prʲɪˈvʲos], привёл [prʲɪˈvʲoɫ]. Sang giống cái và số nhiều, ё trở lại thành е không nhấn, trọng âm chuyển xuống đuôi: принесла́ [prʲɪnʲɪˈsɫa], привезли́ [prʲɪvʲɪˈzʲlʲi]."
+      },
+      {
+        "kind": "p",
+        "text": "з, с cuối từ: привёз đọc [prʲɪˈvʲos], з thành [s] vì đứng cuối từ."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Sách báo tiếng Nga hay viết е thay cho ё. Khi đọc принёс, привёз, hãy nhớ chữ ё ở đó và đọc [o] có nhấn, dù trên giấy có dấu hai chấm hay không."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Он принёс цветы́.",
+        "vi": "Anh ấy mang hoa đến."
+      },
+      {
+        "ru": "Она́ принесла́ варе́нье.",
+        "vi": "Cô ấy mang mứt đến."
+      },
+      {
+        "ru": "Па́па привёз мешо́к карто́шки.",
+        "vi": "Bố chở về một bao khoai tây."
+      },
+      {
+        "ru": "Ма́ма привела́ сы́на к врачу́.",
+        "vi": "Mẹ dẫn con trai đến bác sĩ."
+      }
+    ],
+    "exercises": ["b1-11.p17", "b1-11.p18", "b1-11.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-11.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "варе́нье",
+          "right": "mứt"
+        },
+        {
+          "left": "гриб",
+          "right": "nấm"
+        },
+        {
+          "left": "корзи́на",
+          "right": "cái giỏ"
+        },
+        {
+          "left": "мешо́к",
+          "right": "cái bao"
+        },
+        {
+          "left": "щено́к",
+          "right": "chó con"
+        },
+        {
+          "left": "поводо́к",
+          "right": "dây dắt chó"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "pairs": [
+        {
+          "left": "принести́",
+          "right": "mang đến (cầm tay)"
+        },
+        {
+          "left": "привести́",
+          "right": "dẫn đến"
+        },
+        {
+          "left": "привезти́",
+          "right": "chở đến"
+        },
+        {
+          "left": "вы́нести",
+          "right": "mang ra ngoài"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p03",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 1,
+      "text": "Ма́ма [[0]] сы́на к врачу́.",
+      "translation": "Mẹ dẫn con trai đến bác sĩ.",
+      "gaps": [
+        {
+          "answers": ["привела́"],
+          "options": ["привела́", "принесла́", "привезла́"],
+          "traps": [
+            {
+              "answer": "принесла́",
+              "explain": "принести́ dùng cho đồ vật cầm tay; dẫn người → привести́."
+            },
+            {
+              "answer": "привезла́",
+              "explain": "привезти́ là chở bằng xe; câu không nói đi xe."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p04",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 1,
+      "text": "Па́па [[0]] нас на да́чу на маши́не.",
+      "translation": "Bố chở chúng tôi đến nhà nghỉ quê bằng ô tô.",
+      "gaps": [
+        {
+          "answers": ["привёз"],
+          "options": ["привёз", "привёл", "принёс"],
+          "traps": [
+            {
+              "answer": "привёл",
+              "explain": "привести́ là dẫn đi bộ; на маши́не → привезти́."
+            },
+            {
+              "answer": "принёс",
+              "explain": "принести́ là cầm tay mang đến."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p05",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 1,
+      "text": "Я [[0]] тебе́ варе́нье с да́чи.",
+      "translation": "Mình mang cho cậu hũ mứt từ nhà nghỉ quê.",
+      "gaps": [
+        {
+          "answers": ["принесла́"],
+          "options": ["принесла́", "привела́", "вы́несла"],
+          "traps": [
+            {
+              "answer": "привела́",
+              "explain": "привести́ dùng cho người, con vật."
+            },
+            {
+              "answer": "вы́несла",
+              "explain": "вы́нести là mang ra ngoài."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p06",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "text": "[[0]], пожа́луйста, му́сор.",
+      "translation": "Đem rác ra ngoài giúp nhé.",
+      "gaps": [
+        {
+          "answers": ["Вы́неси"],
+          "options": ["Вы́неси", "Принеси́", "Отведи́"],
+          "traps": [
+            {
+              "answer": "Принеси́",
+              "explain": "принести́ là mang đến; rác thì mang ra ngoài → вы́нести."
+            },
+            {
+              "answer": "Отведи́",
+              "explain": "отвести́ là dẫn người, con vật."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p07",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "text": "Кто [[0]] мою́ ру́чку? Она́ была́ на столе́.",
+      "translation": "Ai cầm mất bút của tôi rồi? Nó vừa ở trên bàn.",
+      "gaps": [
+        {
+          "answers": ["унёс"],
+          "options": ["унёс", "принёс", "донёс"],
+          "traps": [
+            {
+              "answer": "принёс",
+              "explain": "принёс là mang đến; bút đã mất → унёс."
+            },
+            {
+              "answer": "донёс",
+              "explain": "донести́ là mang đến tận nơi."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p08",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "text": "Сосе́д [[0]] меня́ до метро́, бы́ло о́чень удо́бно.",
+      "translation": "Anh hàng xóm cho tôi đi nhờ xe đến ga, rất tiện.",
+      "gaps": [
+        {
+          "answers": ["подвёз"],
+          "options": ["подвёз", "привёл", "подошёл"],
+          "traps": [
+            {
+              "answer": "привёл",
+              "explain": "привести́ là dẫn đi bộ; đi nhờ xe → подвезти́."
+            },
+            {
+              "answer": "подошёл",
+              "explain": "подойти́ là tự đi bộ lại gần, không chở ai."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p09",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.prefix-pairs",
+      "difficulty": 2,
+      "text": "Ка́ждую о́сень де́душка [[0]] нам я́блоки.",
+      "translation": "Mùa thu nào ông cũng chở táo đến cho chúng tôi.",
+      "gaps": [
+        {
+          "answers": ["приво́зит"],
+          "options": ["приво́зит", "привезёт", "привёз"],
+          "traps": [
+            {
+              "answer": "привезёт",
+              "explain": "Lặp lại mỗi năm → НСВ: приво́зит."
+            },
+            {
+              "answer": "привёз",
+              "explain": "Câu ở hiện tại → приво́зит."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p10",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.prefix-pairs",
+      "difficulty": 2,
+      "text": "Мо́жно [[0]] в общежи́тие госте́й?",
+      "translation": "Có được dẫn khách vào ký túc xá không?",
+      "gaps": [
+        {
+          "answers": ["приводи́ть"],
+          "options": ["приводи́ть", "привести́", "приноси́ть"],
+          "traps": [
+            {
+              "answer": "привести́",
+              "explain": "Hỏi về quy định chung → НСВ: приводи́ть."
+            },
+            {
+              "answer": "приноси́ть",
+              "explain": "Khách là người → приводи́ть."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p11",
+      "type": "inflect",
+      "instruction": "Viết động từ ở quá khứ.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.prefix-pairs",
+      "difficulty": 2,
+      "text": "Вчера́ Лан [[0]] торт, а Ми́ша [[1]] свою́ сестру́.",
+      "translation": "Hôm qua Lan mang bánh đến, còn Misha dẫn em gái mình đến.",
+      "gaps": [
+        {
+          "base": "принести́",
+          "form": "quá khứ, giống cái",
+          "answers": ["принесла́"],
+          "traps": [
+            {
+              "answer": "принёс",
+              "explain": "Lan là nữ → принесла́."
+            }
+          ]
+        },
+        {
+          "base": "привести́",
+          "form": "quá khứ, giống đực",
+          "answers": ["привёл"],
+          "traps": [
+            {
+              "answer": "привёз",
+              "explain": "привёз là của привезти́ (chở)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "prompt": "Câu nào nghĩa là «Mình sẽ chở cậu ra ga»?",
+      "options": [
+        {
+          "text": "Я отвезу́ тебя́ на вокза́л.",
+          "correct": true,
+          "explain": "Chở người bằng xe đến nơi khác → отвезти́."
+        },
+        {
+          "text": "Я отнесу́ тебя́ на вокза́л.",
+          "correct": false,
+          "explain": "отнести́ là cầm tay mang đi; không dùng cho người."
+        },
+        {
+          "text": "Я отведу́ тебя́ на вокза́л.",
+          "correct": false,
+          "explain": "отвести́ là dẫn đi bộ, không phải chở bằng xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.prefix-pairs",
+      "difficulty": 2,
+      "source": "Па́па приво́зит я́блоки.",
+      "task": "Chuyển sang quá khứ, СВ (một lần, đã xong).",
+      "answers": ["Па́па привёз я́блоки."],
+      "traps": [
+        {
+          "answer": "Па́па привози́л я́блоки.",
+          "explain": "Một lần, đã xong → СВ: привёз."
+        },
+        {
+          "answer": "Па́па привезла́ я́блоки.",
+          "explain": "па́па là nam → привёз."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "explain": "Dẫn người đến → привести́: привела́.",
+      "sentence": "Ле́на принесла́ на пра́здник своего́ дру́га.",
+      "errorIndex": 1,
+      "corrections": ["привела́"],
+      "translation": "Lena dẫn bạn trai đến buổi tiệc.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "sentence": "У́тром па́па отвёл дочь в де́тский сад.",
+      "translation": "Buổi sáng bố đưa con gái đến nhà trẻ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "prompt": "Ngày mai mình sẽ mang cho cậu trà Việt Nam.",
+      "answers": [
+        "За́втра я принесу́ тебе́ вьетна́мский чай.",
+        "Я принесу́ тебе́ за́втра вьетна́мский чай.",
+        "За́втра я тебе́ принесу́ вьетна́мский чай."
+      ],
+      "traps": [
+        {
+          "answer": "За́втра я приношу́ тебе́ вьетна́мский чай.",
+          "explain": "Việc một lần ở tương lai → СВ: принесу́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Он принёс цветы́."
+      },
+      "prompt": "Bạn nghe thấy dạng nào?",
+      "options": [
+        {
+          "text": "принёс",
+          "correct": true,
+          "explain": "Có [o] nhấn: [prʲɪˈnʲos]."
+        },
+        {
+          "text": "принесла́",
+          "correct": false,
+          "explain": "принесла́ có thêm âm tiết -ла́ ở cuối."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "принесла́, привезли́, привела́, вы́несла, отвезу́, приво́зит, урожа́й, варе́нье.",
+      "words": [
+        "принесла́",
+        "привезли́",
+        "привела́",
+        "вы́несла",
+        "отвезу́",
+        "приво́зит",
+        "урожа́й",
+        "варе́нье"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "привёз đọc thế nào?",
+      "options": [
+        {
+          "text": "[prʲɪˈvʲos]: nhấn ё, з cuối thành [s]",
+          "correct": true,
+          "explain": "ё luôn nhấn; з cuối từ vô thanh hoá thành [s]."
+        },
+        {
+          "text": "[ˈprʲivʲɪz]: nhấn при",
+          "correct": false,
+          "explain": "при không nhấn; ё mới nhấn."
+        },
+        {
+          "text": "[prʲɪˈvʲez]: đọc е",
+          "correct": false,
+          "explain": "Chữ là ё, đọc [o]; з cuối từ thành [s]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Мы ходи́ли в лес за [[0]].",
+      "translation": "Chúng tôi vào rừng hái nấm.",
+      "gaps": [
+        {
+          "answers": ["гриба́ми"],
+          "options": ["гриба́ми", "корзи́нами", "мешка́ми"],
+          "traps": [
+            {
+              "answer": "корзи́нами",
+              "explain": "идти́ за + cách 5: đi lấy cái gì; vào rừng là để hái nấm."
+            },
+            {
+              "answer": "мешка́ми",
+              "explain": "мешо́к: cái bao; không phải thứ hái trong rừng."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Большо́й урожа́й» nghĩa là:",
+      "options": [
+        {
+          "text": "được mùa",
+          "correct": true,
+          "explain": "урожа́й: vụ thu hoạch."
+        },
+        {
+          "text": "cái giỏ lớn",
+          "correct": false,
+          "explain": "Cái giỏ là корзи́на."
+        },
+        {
+          "text": "mứt ngon",
+          "correct": false,
+          "explain": "Mứt là варе́нье."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Па́па привёз нас на маши́не.",
+        "Мы с бра́том ходи́ли в лес и принесли́ две корзи́ны.",
+        "Па́па привёз его́ в го́род, а я привела́ на поводке́ домо́й.",
+        "Ве́чером па́па отвезёт его́ к нам домо́й.",
+        "А я тебе́ за́втра принесу́ вьетна́мский чай."
+      ],
+      "translation": [
+        "Bố chở mình về bằng ô tô.",
+        "Mình với em trai vào rừng và mang về hai giỏ.",
+        "Bố chở nó lên thành phố, còn mình dắt nó về nhà bằng dây.",
+        "Tối nay bố sẽ chở nó về nhà mình.",
+        "Mai mình sẽ mang cho cậu trà Việt Nam."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В суббо́ту Ми́ша переезжа́л в но́вую кварти́ру. Друг привёз его́ ве́щи на маши́не, а Ми́ша и его́ брат по́дняли коро́бки на пя́тый эта́ж. Ли́фта в до́ме нет. Ве́чером сосе́дка принесла́ им пиро́г и сказа́ла: «Добро́ пожа́ловать!»",
+      "translation": "Thứ bảy Misha chuyển sang căn hộ mới. Một người bạn chở đồ của cậu ấy bằng ô tô, còn Misha và anh trai mang các thùng lên tầng năm. Nhà không có thang máy. Buổi tối, cô hàng xóm mang bánh nướng sang và nói: «Chào mừng!»",
+      "statements": [
+        {
+          "text": "Đồ đạc của Misha được chở bằng ô tô.",
+          "answer": "true",
+          "explain": "Друг привёз его́ ве́щи на маши́не."
+        },
+        {
+          "text": "Misha đi thang máy lên tầng năm.",
+          "answer": "false",
+          "explain": "Ли́фта в до́ме нет."
+        },
+        {
+          "text": "Misha trả tiền cho người bạn.",
+          "answer": "ni",
+          "explain": "Bài không nói gì về tiền."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+      "difficulty": 2,
+      "prompt": "Buổi sáng bố đưa con gái đến nhà trẻ.",
+      "answers": [
+        "У́тром па́па отвёл дочь в де́тский сад.",
+        "У́тром па́па отвёз дочь в де́тский сад.",
+        "Па́па у́тром отвёл дочь в де́тский сад."
+      ],
+      "traps": [
+        {
+          "answer": "У́тром па́па отнёс дочь в де́тский сад.",
+          "explain": "отнести́ là bế, cầm tay mang đi; đưa (dẫn) con → отвести́, chở → отвезти́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn muốn nhờ bạn cùng phòng đem sách trả thư viện. Bạn nói:",
+      "options": [
+        {
+          "text": "Отнеси́, пожа́луйста, кни́ги в библиоте́ку.",
+          "correct": true,
+          "explain": "Mang đồ đến chỗ khác → отнести́."
+        },
+        {
+          "text": "Отведи́, пожа́луйста, кни́ги в библиоте́ку.",
+          "correct": false,
+          "explain": "отвести́ dùng cho người, con vật."
+        },
+        {
+          "text": "Унеси́ кни́ги!",
+          "correct": false,
+          "explain": "унести́ là mang đi mất; lại thiếu пожа́луйста."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thông báo ở ký túc xá",
+    "intro": "Cô quản lý ký túc xá đọc thông báo về một buổi liên hoan.",
+    "audio": [
+      {
+        "ru": "Внима́ние! В суббо́ту в общежи́тии бу́дет пра́здник «О́сень». Приноси́те с собо́й то, что вы привезли́ из до́ма: варе́нье, фру́кты, чай. Мо́жно приводи́ть друзе́й из друго́го общежи́тия. Тяжёлые столы́ и сту́лья принесу́т ребя́та. По́сле пра́здника, пожа́луйста, вы́несите му́сор и отнеси́те посу́ду обра́тно на ку́хню.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chú ý! Thứ bảy, ở ký túc xá sẽ có buổi liên hoan «Mùa thu». Các em mang theo những gì đã mang từ nhà sang: mứt, hoa quả, trà. Có thể dẫn bạn từ ký túc xá khác đến. Bàn ghế nặng thì các bạn nam sẽ mang đến. Sau buổi liên hoan, các em nhớ đem rác ra ngoài và mang bát đĩa trả lại bếp.",
+    "exercises": [
+      {
+        "id": "b1-11.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Внима́ние! В суббо́ту в общежи́тии бу́дет пра́здник «О́сень». Приноси́те с собо́й то, что вы привезли́ из до́ма: варе́нье, фру́кты, чай. Мо́жно приводи́ть друзе́й из друго́го общежи́тия. Тяжёлые столы́ и сту́лья принесу́т ребя́та. По́сле пра́здника, пожа́луйста, вы́несите му́сор и отнеси́те посу́ду обра́тно на ку́хню.",
+          "voice": "xenia"
+        },
+        "prompt": "Sinh viên nên mang gì đến?",
+        "options": [
+          {
+            "text": "Đồ ăn, thức uống mang từ nhà sang",
+            "correct": true,
+            "explain": "варе́нье, фру́кты, чай."
+          },
+          {
+            "text": "Bàn ghế",
+            "correct": false,
+            "explain": "Bàn ghế là việc của các bạn nam."
+          },
+          {
+            "text": "Không cần mang gì",
+            "correct": false,
+            "explain": "Приноси́те с собо́й…"
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние! В суббо́ту в общежи́тии бу́дет пра́здник «О́сень». Приноси́те с собо́й то, что вы привезли́ из до́ма: варе́нье, фру́кты, чай. Мо́жно приводи́ть друзе́й из друго́го общежи́тия. Тяжёлые столы́ и сту́лья принесу́т ребя́та. По́сле пра́здника, пожа́луйста, вы́несите му́сор и отнеси́те посу́ду обра́тно на ку́хню.",
+          "voice": "xenia"
+        },
+        "prompt": "Có được dẫn bạn đến không?",
+        "options": [
+          {
+            "text": "Được, cả bạn ở ký túc xá khác",
+            "correct": true,
+            "explain": "Мо́жно приводи́ть друзе́й из друго́го общежи́тия."
+          },
+          {
+            "text": "Không được",
+            "correct": false,
+            "explain": "Bài nói мо́жно."
+          },
+          {
+            "text": "Chỉ bạn cùng phòng",
+            "correct": false,
+            "explain": "Bài nói bạn từ ký túc xá khác."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние! В суббо́ту в общежи́тии бу́дет пра́здник «О́сень». Приноси́те с собо́й то, что вы привезли́ из до́ма: варе́нье, фру́кты, чай. Мо́жно приводи́ть друзе́й из друго́го общежи́тия. Тяжёлые столы́ и сту́лья принесу́т ребя́та. По́сле пра́здника, пожа́луйста, вы́несите му́сор и отнеси́те посу́ду обра́тно на ку́хню.",
+          "voice": "xenia"
+        },
+        "prompt": "Sau buổi liên hoan phải làm gì?",
+        "options": [
+          {
+            "text": "Đem rác ra và mang bát đĩa về bếp",
+            "correct": true,
+            "explain": "вы́несите му́сор и отнеси́те посу́ду обра́тно на ку́хню."
+          },
+          {
+            "text": "Mang bàn ghế về phòng",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          },
+          {
+            "text": "Rửa bát ở nhà ăn",
+            "correct": false,
+            "explain": "Bài nói mang bát đĩa về bếp."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Вы́несите му́сор.",
+          "voice": "xenia"
+        },
+        "answers": ["Вы́несите му́сор."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: mang, dẫn, chở",
+    "intro": "Nghe mẫu rồi đọc theo. Nhấn ё ở принёс, привёз và đuôi ở принесла́.",
+    "lines": [
+      {
+        "ru": "Что ты принесла́?",
+        "vi": "Cậu mang gì đến thế?"
+      },
+      {
+        "ru": "Па́па привёз нас на маши́не.",
+        "vi": "Bố chở chúng tôi bằng ô tô."
+      },
+      {
+        "ru": "Я приведу́ дру́га на пра́здник.",
+        "vi": "Mình sẽ dẫn bạn đến buổi liên hoan."
+      },
+      {
+        "ru": "Вы́неси, пожа́луйста, му́сор.",
+        "vi": "Đem rác ra ngoài giúp nhé."
+      },
+      {
+        "ru": "Я отвезу́ тебя́ на вокза́л.",
+        "vi": "Mình sẽ chở cậu ra ga."
+      }
+    ],
+    "tasks": [
+      "Kể bạn đã mang gì từ Việt Nam sang Nga (hoặc từ quê lên thành phố) và tặng cho ai.",
+      "Nhờ bạn cùng phòng ba việc: đem rác ra, mang sách trả thư viện, dẫn khách lên phòng.",
+      "Kể về một lần chuyển nhà: ai chở đồ, ai mang thùng lên, ai dẫn bạn đến chơi."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: chuẩn bị liên hoan",
+    "exercises": [
+      {
+        "id": "b1-11.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Lớp bạn tổ chức liên hoan. Viết tin nhắn 60–90 từ cho cả nhóm: ai mang gì, ai chở gì bằng xe, có được dẫn bạn không, sau buổi liên hoan ai đem rác ra và mang đồ trả lại. Dùng ít nhất bốn động từ khác nhau trong nhóm нести́, вести́, везти́ có tiền tố.",
+        "sample": "Приве́т всем! В пя́тницу у нас пра́здник в аудито́рии сто два. Лан принесёт вьетна́мский чай, Ми́ша привезёт на маши́не фру́кты и сок. Я принесу́ торт. Мо́жно приводи́ть друзе́й, но напиши́те мне, ско́лько вас бу́дет. Сту́лья мы принесём из сосе́дней аудито́рии. По́сле пра́здника Ми́ша вы́несет му́сор, а Лан и я отнесём сту́лья обра́тно. Е́сли ну́жно, Ми́ша мо́жет подвезти́ кого́-нибудь до метро́. До пя́тницы!",
+        "sampleTranslation": "Chào cả nhà! Thứ sáu lớp mình liên hoan ở phòng 102. Lan sẽ mang trà Việt Nam, Misha sẽ chở hoa quả và nước ép bằng ô tô. Mình sẽ mang bánh. Có thể dẫn bạn đến, nhưng nhắn cho mình biết có bao nhiêu người. Ghế thì mình sẽ mang từ phòng bên cạnh sang. Sau buổi liên hoan, Misha sẽ đem rác ra, còn Lan và mình mang ghế trả lại. Nếu cần, Misha có thể chở ai đó ra ga. Hẹn thứ sáu!",
+        "criteria": [
+          "Có ít nhất bốn động từ khác nhau trong nhóm нести́, вести́, везти́ có tiền tố.",
+          "Chọn đúng động từ theo đối tượng: đồ vật (нести́), người (вести́), bằng xe (везти́).",
+          "Dùng đúng thể: tương lai СВ cho việc một lần (принесу́, привезёт).",
+          "Có đủ các ý: ai mang gì, dẫn bạn, dọn dẹp.",
+          "Từ 60 từ trở lên."
+        ],
+        "minWords": 60,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+        "difficulty": 2,
+        "prompt": "Ai đã cầm mất cái bút của tôi?",
+        "answers": ["Кто унёс мою́ ру́чку?", "Кто у меня́ унёс ру́чку?"],
+        "traps": [
+          {
+            "answer": "Кто взял мою́ ру́чку?",
+            "explain": "Câu đúng nhưng bài này luyện tiền tố у-: унёс."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: да́ча và quà từ quê",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nhiều gia đình Nga có да́ча: một ngôi nhà nhỏ có vườn ở ngoại ô, thường đi lại bằng tàu điện ngoại ô (электри́чка) hoặc ô tô. Mùa hè và mùa thu, người ta trồng rau, hái quả, vào rừng hái nấm (ходи́ть за гриба́ми), rồi nấu mứt và muối dưa để ăn cả mùa đông."
+      },
+      {
+        "kind": "p",
+        "text": "Về thành phố, người ta hay mang rau quả, mứt từ да́ча biếu hàng xóm, đồng nghiệp. Hũ mứt nhà làm (дома́шнее варе́нье) là món quà giản dị nhưng được quý. Đi hái nấm thì phải biết rõ nấm nào ăn được: người Nga thường học điều này từ nhỏ cùng ông bà."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Giống như người Việt về quê mang gạo, rau, trái cây lên thành phố, người Nga mang «quà da-cha». Khác là ở Nga, mùa trồng trọt ngắn nên thu hoạch dồn vào cuối hè và đầu thu."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        [
+          "нести́ / вести́ / везти́",
+          "mang (đồ) / dẫn (người) / chở (xe)",
+          "нести́ су́мку, вести́ ребёнка, везти́ мешо́к"
+        ],
+        ["при- + …", "mang, dẫn, chở đến", "принесла́, привела́, привёз"],
+        ["у- + …", "mang, chở đi mất", "унёс, увезла́"],
+        ["от- + …", "đem, đưa, chở đến chỗ khác", "отнеси́ кни́ги, отвёл в сад, отвезу́ на вокза́л"],
+        ["вы́- + …", "mang ra ngoài", "вы́неси му́сор"],
+        [
+          "до- / под- + …",
+          "mang đến tận / chở giúp một đoạn",
+          "не донесу́ до до́ма; подвёз до метро́"
+        ],
+        [
+          "НСВ: -носи́ть, -води́ть, -вози́ть",
+          "thường xuyên, quy định",
+          "прино́сит, приводи́ть госте́й, приво́зит"
+        ]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-11.t01",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+        "difficulty": 1,
+        "text": "Я [[0]] тебе́ кни́гу за́втра.",
+        "translation": "Mai mình mang sách cho cậu.",
+        "gaps": [
+          {
+            "answers": ["принесу́"],
+            "options": ["принесу́", "приведу́", "привезу́"],
+            "traps": [
+              {
+                "answer": "приведу́",
+                "explain": "привести́ dùng cho người."
+              },
+              {
+                "answer": "привезу́",
+                "explain": "Một cuốn sách thì cầm tay → принести́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t02",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+        "difficulty": 1,
+        "text": "Ле́на [[0]] на пра́здник своего́ бра́та.",
+        "translation": "Lena dẫn anh trai đến buổi liên hoan.",
+        "gaps": [
+          {
+            "answers": ["привела́"],
+            "options": ["привела́", "принесла́", "вы́несла"],
+            "traps": [
+              {
+                "answer": "принесла́",
+                "explain": "Người → привести́."
+              },
+              {
+                "answer": "вы́несла",
+                "explain": "вы́нести là mang ra ngoài."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t03",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+        "difficulty": 2,
+        "text": "Друг [[0]] мои́ ве́щи на маши́не.",
+        "translation": "Bạn chở đồ của tôi bằng ô tô.",
+        "gaps": [
+          {
+            "answers": ["привёз"],
+            "options": ["привёз", "привёл", "принёс"],
+            "traps": [
+              {
+                "answer": "привёл",
+                "explain": "на маши́не → привезти́."
+              },
+              {
+                "answer": "принёс",
+                "explain": "на маши́не → привезти́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t04",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-11.g.prefix-pairs",
+        "difficulty": 2,
+        "text": "Сосе́дка ча́сто [[0]] нам пироги́.",
+        "translation": "Cô hàng xóm hay mang bánh nướng sang cho chúng tôi.",
+        "gaps": [
+          {
+            "answers": ["прино́сит"],
+            "options": ["прино́сит", "принесёт", "принесла́"],
+            "traps": [
+              {
+                "answer": "принесёт",
+                "explain": "ча́сто → НСВ: прино́сит."
+              },
+              {
+                "answer": "принесла́",
+                "explain": "Câu ở hiện tại, lặp lại → прино́сит."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t05",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+        "difficulty": 2,
+        "text": "[[0]], пожа́луйста, му́сор.",
+        "translation": "Đem rác ra ngoài giúp nhé.",
+        "gaps": [
+          {
+            "answers": ["Вы́неси"],
+            "options": ["Вы́неси", "Унеси́", "Подвези́"],
+            "traps": [
+              {
+                "answer": "Унеси́",
+                "explain": "унести́ là mang đi mất; mang ra ngoài → вы́нести."
+              },
+              {
+                "answer": "Подвези́",
+                "explain": "подвезти́ là chở giúp."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Щено́к» là:",
+        "options": [
+          {
+            "text": "chó con",
+            "correct": true,
+            "explain": "щено́к: chó con."
+          },
+          {
+            "text": "mèo",
+            "correct": false,
+            "explain": "Mèo là ко́шка."
+          },
+          {
+            "text": "dây dắt chó",
+            "correct": false,
+            "explain": "Dây dắt chó là поводо́к."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Подвезти́ дру́га до метро́» nghĩa là:",
+        "options": [
+          {
+            "text": "cho bạn đi nhờ xe đến ga",
+            "correct": true,
+            "explain": "подвезти́: chở giúp một đoạn."
+          },
+          {
+            "text": "dẫn bạn đi bộ đến ga",
+            "correct": false,
+            "explain": "Dẫn đi bộ là отвести́."
+          },
+          {
+            "text": "đón bạn ở ga",
+            "correct": false,
+            "explain": "Đón là встре́тить, забра́ть."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-11.g.prefix-pairs",
+        "difficulty": 2,
+        "source": "Ма́ма приво́дит сы́на в шко́лу.",
+        "task": "Chuyển sang quá khứ, СВ (một lần, đã xong).",
+        "answers": ["Ма́ма привела́ сы́на в шко́лу."],
+        "traps": [
+          {
+            "answer": "Ма́ма приводи́ла сы́на в шко́лу.",
+            "explain": "Một lần, đã xong → СВ: привела́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+        "difficulty": 2,
+        "prompt": "Mình sẽ chở cậu ra ga.",
+        "answers": ["Я отвезу́ тебя́ на вокза́л.", "Я тебя́ отвезу́ на вокза́л."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-11.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-11.g.nesti-vesti-vezti",
+        "difficulty": 2,
+        "explain": "Chở bằng xe → привезти́: привёз.",
+        "sentence": "Па́па принёс нас на да́чу на маши́не.",
+        "errorIndex": 1,
+        "corrections": ["привёз"],
+        "translation": "Bố chở chúng tôi đến nhà nghỉ quê bằng ô tô.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "motion": [
+    {
+      "id": "b1-11.m01",
+      "route": "arrive",
+      "mode": "carry",
+      "text": "Я [[0]] тебе́ варе́нье с да́чи.",
+      "translation": "Mình mang cho cậu hũ mứt từ nhà nghỉ quê.",
+      "verb": "prinesti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "принесла́",
+          "correct": true,
+          "explain": "Cầm tay mang đến → принесла́."
+        },
+        {
+          "text": "привела́",
+          "correct": false,
+          "explain": "привести́ dùng cho người, con vật."
+        },
+        {
+          "text": "унесла́",
+          "correct": false,
+          "explain": "унести́ là mang đi mất."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.m02",
+      "route": "arrive",
+      "mode": "cargo",
+      "text": "Па́па [[0]] мешо́к карто́шки на маши́не.",
+      "translation": "Bố chở về một bao khoai tây bằng ô tô.",
+      "verb": "privezti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "привёз",
+          "correct": true,
+          "explain": "Chở bằng xe đến → привёз."
+        },
+        {
+          "text": "принёс",
+          "correct": false,
+          "explain": "Đi xe → привезти́, không phải принести́."
+        },
+        {
+          "text": "увёз",
+          "correct": false,
+          "explain": "увезти́ là chở đi mất."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.m03",
+      "route": "arrive",
+      "mode": "lead",
+      "text": "Ма́ма [[0]] сы́на к врачу́.",
+      "translation": "Mẹ dẫn con trai đến bác sĩ.",
+      "verb": "privesti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "привела́",
+          "correct": true,
+          "explain": "Dẫn người đi bộ đến → привела́."
+        },
+        {
+          "text": "принесла́",
+          "correct": false,
+          "explain": "принести́ dùng cho đồ vật."
+        },
+        {
+          "text": "привезла́",
+          "correct": false,
+          "explain": "Câu không nói đi xe."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.m04",
+      "route": "leave",
+      "mode": "cargo",
+      "text": "Та́ня [[0]] все свои́ ве́щи в но́вую кварти́ру.",
+      "translation": "Tanya đã chở hết đồ của mình sang căn hộ mới.",
+      "verb": "uvezti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "увезла́",
+          "correct": true,
+          "explain": "Chở đi khỏi đây → увезла́."
+        },
+        {
+          "text": "привезла́",
+          "correct": false,
+          "explain": "привезти́ là chở đến đây."
+        },
+        {
+          "text": "унесла́",
+          "correct": false,
+          "explain": "Chở hết đồ đạc bằng xe → увезти́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.m05",
+      "route": "exit",
+      "mode": "carry",
+      "text": "Не забу́дь [[0]] му́сор!",
+      "translation": "Đừng quên đem rác ra ngoài nhé!",
+      "verb": "vynesti",
+      "difficulty": 1,
+      "options": [
+        {
+          "text": "вы́нести",
+          "correct": true,
+          "explain": "Mang ra ngoài → вы́нести."
+        },
+        {
+          "text": "унести́",
+          "correct": false,
+          "explain": "унести́ là mang đi mất."
+        },
+        {
+          "text": "принести́",
+          "correct": false,
+          "explain": "принести́ là mang đến."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.m06",
+      "route": "leave",
+      "mode": "carry",
+      "text": "Кто [[0]] мою́ ру́чку? Она́ была́ здесь.",
+      "translation": "Ai cầm mất cái bút của tôi rồi? Nó vừa ở đây.",
+      "verb": "unesti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "унёс",
+          "correct": true,
+          "explain": "Cầm đi mất → унёс."
+        },
+        {
+          "text": "увёз",
+          "correct": false,
+          "explain": "увезти́ là chở bằng xe."
+        },
+        {
+          "text": "вы́нес",
+          "correct": false,
+          "explain": "вы́нести là mang ra ngoài."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.m07",
+      "route": "approach",
+      "mode": "cargo",
+      "text": "Сосе́д [[0]] меня́ до метро́.",
+      "translation": "Anh hàng xóm cho tôi đi nhờ đến ga tàu điện ngầm.",
+      "verb": "podvezti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "подвёз",
+          "correct": true,
+          "explain": "Chở giúp một đoạn → подвёз."
+        },
+        {
+          "text": "привёз",
+          "correct": false,
+          "explain": "привёз là chở đến nơi (đích chính), không phải cho đi nhờ một đoạn."
+        },
+        {
+          "text": "подъе́хал",
+          "correct": false,
+          "explain": "подъе́хать là tự lái xe tới gần, không chở ai."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.m08",
+      "route": "away",
+      "mode": "lead",
+      "text": "У́тром па́па [[0]] дочь в де́тский сад.",
+      "translation": "Buổi sáng bố đưa con gái đến nhà trẻ.",
+      "verb": "otvesti",
+      "difficulty": 2,
+      "options": [
+        {
+          "text": "отвёл",
+          "correct": true,
+          "explain": "Dẫn đến một chỗ khác rồi về → отвёл."
+        },
+        {
+          "text": "отнёс",
+          "correct": false,
+          "explain": "отнести́ dùng cho đồ vật."
+        },
+        {
+          "text": "увёл",
+          "correct": false,
+          "explain": "увести́ là dẫn đi mất."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-11.m09",
+      "route": "reach",
+      "mode": "carry",
+      "text": "Су́мка о́чень тяжёлая, я её не [[0]] до до́ма.",
+      "translation": "Cái túi nặng lắm, mình không mang nổi về đến nhà.",
+      "verb": "donesti",
+      "difficulty": 3,
+      "options": [
+        {
+          "text": "донесу́",
+          "correct": true,
+          "explain": "Mang đến tận nơi → донести́ до + cách 2."
+        },
+        {
+          "text": "принесу́",
+          "correct": false,
+          "explain": "принести́ không đi với до."
+        },
+        {
+          "text": "отнесу́",
+          "correct": false,
+          "explain": "отнести́ là đem đến chỗ khác; «không mang nổi đến tận» → донести́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "reviewed": false,
+  "reviewer": null
+}

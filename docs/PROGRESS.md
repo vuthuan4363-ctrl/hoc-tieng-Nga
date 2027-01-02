@@ -1,10 +1,123 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #42 đã gộp (A2 đủ 24 Unit và thư viện đọc A2, thi thử Ба́зовый, mã mời ký số); kế hoạch B1 đã duyệt (2026-12-26)
+## Trạng thái: PR #2 đến #44 đã gộp (A2 đủ 24 Unit, thư viện đọc A2, thi thử Ба́зовый, mã mời ký số, hội thoại nhập vai, công cụ soát câu); B1 đang soạn theo kế hoạch đã duyệt
 
 ## PR đang làm
 
-### PR 3b-0 «Công cụ soát câu» (nhánh `cong-cu-soat`, tách từ `hoi-thoai-nhap-vai`)
+Chủ dự án yêu cầu (2026-12-27) soạn liên tục hết B1, mỗi khối một nhánh tách từ nhánh trước; gửi link compare của nhánh
+mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 71).
+
+### PR 3b-5 «B1 · Công việc» (nhánh `b1-cong-viec`, tách từ `b1-menh-lenh`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 74): B1-18 «Ищу́ рабо́ту» (-ся bị động; hậu tố -тель, -ница, -чик / -щик,
+      -ист), B1-19 «В о́фисе» (стоя́ть – ста́вить, лежа́ть – класть, висе́ть – ве́шать; dạng ngắn trạng thái), B1-20
+      «Официа́льное письмо́» (thư trang trọng, từ ngữ hành chính), B1-21 «По-мо́ему…» (хотя́, несмотря́ на, одна́ко; bày
+      tỏ, phản bác ý kiến). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu; chỉ giọng nữ; `reviewed: false`.
+- [x] 7 từ chuyển từ lexicon B2 về B1 (уважа́емый, несмотря́, одна́ко, вы́вод, сомнева́ться, большинство́, связь).
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 5 trọng âm sai trong bản nháp, đã sửa trước khi sinh
+      audio; verify:cross 5 bước 0 cảnh báo chưa xử lý (sửa «звоню́ о вака́нсии» thành «звоню́ по объявле́нию о вака́нсии», thêm dấu phẩy «Но, с мое́й то́чки зре́ния»; ghi lý do cho họ Нгуе́н, một cảnh báo dấu phẩy sai của LanguageTool và 15 câu dịch ngược do mô hình dịch hụt); Whisper 9122/9342 file đạt (97,6 %); 9 trong 484 file mới chưa đạt: 7 từ đơn
+      (стол, чаепи́тие, стро́иться, што́ра, уве́ренный, ру́сском, посла́ть) và 2 bài viết mẫu dài mà Whisper bỏ mất đoạn giữa;
+      cần nghe lại ở `#/admin/audio`.
+- [x] tsc, lint, prettier, vitest (607), build đều qua; e2e 385 qua, 1 bỏ qua (375 và 1280 px).
+- [x] Khối duyệt mẫu `b1-cong-viec` gồm B1-18…B1-21. Ảnh `docs/screenshots/b1-cong-viec/`.
+- [ ] Văn hoá B1-18…21: 8 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- [ ] Sau khi nhánh `toc-do-audio-de-bai` gộp: gộp `main` vào nhánh B1, thêm `promptRu` cho câu hỏi B1.
+- Tiếp theo: khối 3b-6, B1-22…B1-25, nhánh `b1-truyen-thong`.
+
+### PR 3b-4 «B1 · Mệnh lệnh, phủ định, giả định, что́бы» (nhánh `b1-menh-lenh`, tách từ `b1-chuyen-dong-2`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 72): B1-14 «Сове́ты врача́» (thể của mệnh lệnh; не + НСВ), B1-15 «Не забу́дь!»
+      (не + СВ cảnh báo; не на́до + НСВ), B1-16 «Е́сли бы я была́…» (е́сли бы, бы trong lời ước, khuyên, nhờ), B1-17 «Я хочу́,
+      что́бы…» (что́бы + quá khứ / nguyên thể; mục đích; что́бы / что / что бы). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra
+      cuối 10 câu; chỉ giọng nữ; `reviewed: false`.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 6 trọng âm sai và 2 dạng không chuẩn trong bản nháp,
+      đã sửa trước khi sinh audio; verify:cross 5 bước 0 cảnh báo chưa xử lý (sửa 1 câu lệch bản dịch ở B1-14, ghi lý do
+      cho 16 câu dịch ngược do mô hình dịch hụt lời thoại ngắn); Whisper 8667/8879 file đạt; 11 trong 505 file mới chưa đạt, phần lớn là từ đơn (кото́м, поруче́ние, посте́ль, попа́сть, вся́кий, откро́й, неви́димой, лотере́я), «Вы́нь ключ из су́мки» bị nghe liền thành «Выключи сумки» (cách đọc nối tự nhiên); cần nghe lại ở `#/admin/audio`.
+- [x] tsc, lint, prettier, vitest (607), build đều qua; e2e 385 qua, 1 bỏ qua (375 và 1280 px).
+- [x] Khối duyệt mẫu `b1-menh-lenh` gồm B1-14…B1-17. Ảnh `docs/screenshots/b1-menh-lenh/`.
+- [ ] Văn hoá B1-14…17: 9 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- Tiếp theo: khối 3b-5 (đã làm, xem trên).
+
+### PR 3b-3b «B1 · Chuyển động có tiền tố, phần 2» (nhánh `b1-chuyen-dong-2`, tách từ `b1-chuyen-dong-1`)
+
+- [x] 2 Unit B1 đủ 11 phần (DECISIONS mục 71): B1-12 «Встре́ча выпускнико́в» (с-…-ся, раз-…-ся; съе́здить / сходи́ть /
+      сбе́гать; сойти́, спусти́ться / подня́ться; с + phụ âm hữu thanh đọc [z]), B1-13 «Вре́мя лети́т» (nghĩa bóng của động
+      từ chuyển động, cụm cố định; ngữ điệu kể chuyện). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu; B1-12 có 8
+      vòng cho trò «Động từ chuyển động»; chỉ giọng nữ; `reviewed: false`.
+- [x] Trò «Động từ chuyển động»: 2 kiểu đường đi mới `gather` (tụ về một chỗ) và `scatter` (toả ra nhiều hướng); đủ sáu
+      cảnh про-, об-, под-, от-, с-, раз- theo PLAN-B1 mục 7.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 2 trọng âm sai của bài mới (Ха́ное, сво́их), đã sửa
+      trước khi sinh audio; verify:cross 5 bước 0 cảnh báo chưa xử lý (ghi lý do cho 7 câu dịch ngược do mô hình dịch hụt
+      lời thoại và cụm «расходи́ться до утра́» là trạng ngữ thời gian); Whisper toàn bộ 8173/8374 file đạt.
+- [x] Khối duyệt mẫu `b1-chuyen-dong` gồm B1-09…13. Ảnh `docs/screenshots/b1-chuyen-dong-2/`.
+- [ ] Văn hoá B1-12, 13: 5 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- [ ] Whisper không đạt 6 file một từ: ра́зных (nghe thành «в ра́зных»), отста́ть, отстаю́т, отстава́ть, спеши́ть, чат; cần
+      người nghe ở `#/admin/audio`.
+- Tiếp theo: khối 3b-4 (đã làm, xem trên).
+
+### PR 3b-3a «B1 · Chuyển động có tiền tố, phần 1» (nhánh `b1-chuyen-dong-1`, tách từ `b1-con-nguoi`)
+
+- [x] Tách 3b-3 làm hai PR (DECISIONS mục 70). Phần này: 3 Unit B1 đủ 11 phần — B1-09 «Как пройти́?» (про-, пере-, об-;
+      ми́мо, че́рез, вокру́г), B1-10 «Подъе́хать к до́му» (под-, от-, до-; к / от với người; ъ sau tiền tố), B1-11 «Что ты
+      принесла́?» (нести́ / вести́ / везти́ có tiền tố). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, 8–9 vòng cho
+      trò «Động từ chuyển động»; chỉ giọng nữ; `reviewed: false`.
+- [x] Trò «Động từ chuyển động»: 4 kiểu đường đi mới (про- đi ngang qua, об- đi vòng, под- tới gần, от- rời ra xa), hình
+      SVG và chú thích riêng, test đơn vị.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 4 trọng âm sai của bài mới, đã sửa trước khi sinh
+      audio, không còn dạng lệch chờ sửa; verify:cross 5 bước 0 cảnh báo chưa xử lý (ghi lý do cho 14 câu dịch ngược do mô
+      hình dịch hụt lời thoại và cụm «вызыва́ть че́рез приложе́ние»); Whisper toàn bộ 7960/8156 file đạt; ba Unit không có câu
+      luyện ИК mới.
+- [x] Khối duyệt mẫu `b1-chuyen-dong`. Ảnh `docs/screenshots/b1-chuyen-dong-1/`.
+- [ ] Văn hoá B1-09…11: 6 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- [ ] Whisper không đạt 7 file một từ: поверни́те, щено́к, подсказа́ть, парко́вка (từ đơn, cần người nghe ở
+      `#/admin/audio`); увезти́, отвезти́, привезти́ bị nghe thành увести́, отвести́, привести́ — hai dạng này đọc giống nhau
+      (з trước т thành [s]), nên đây không phải lỗi audio.
+- Tiếp theo: 3b-3b (đã làm, xem trên).
+
+### PR 3b-2 «B1 · Con người» (nhánh `b1-con-nguoi`, tách từ `b1-hoc-tap`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 69): B1-05 «Каки́е они́?» (кото́рый ở đủ 6 cách), B1-06 «Мы познако́мились в
+      Москве́» (-ся tương hỗ, друг дру́га), B1-07 «Жизнь замеча́тельной же́нщины» (liên từ thời gian; tiểu sử Со́фья
+      Ковале́вская, bài nghe А́нна Па́влова), B1-08 «Семья́ и поколе́ния» (свой, весь, ка́ждый, любо́й). Mỗi Unit 25 từ mới,
+      25 bài luyện, kiểm tra cuối 10 câu; chỉ giọng nữ; `reviewed: false`. Lexicon B1 thêm từ phụ (tên riêng, tên nước…).
+- [x] Sửa lỗi tồn từ 3b-1 do verify:stress bắt: середи́на, Хано́е, родно́й, измени́вшие; lựa chọn gõ nhầm «за́нята» ở B1-03
+      (đổi thành за́нято). Đính chính câu «không có dạng lệch» ở DECISIONS 68 và mục 3b-1 dưới đây.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress không còn dạng lệch chờ sửa (18 dạng đã sửa theo nguồn, 1
+      biến thể подде́рживать / поддержива́ть có ghi chú); verify:cross 5 bước 0 cảnh báo chưa xử lý (ghi lý do cho 4 cảnh báo
+      LanguageTool sai: dấu phẩy trong «не так…, как», чле́ном-корреспонде́нтом, hai mệnh đề кото́рый cố ý; và 4 câu dịch
+      ngược do mô hình chọn từ khác); Whisper toàn bộ 7594/7783 file đạt; ИК: 12 câu mới có `ik`, 9 đạt.
+- [x] Khối duyệt mẫu `b1-con-nguoi`. Ảnh `docs/screenshots/b1-con-nguoi/`.
+- [ ] **Văn hoá và tiểu sử B1-07 chưa đối chiếu nguồn** (`docs/sources/b1.md`, 14 dòng mới «chưa kiểm»): ru.wikisource.org
+      trả lỗi 429 suốt phiên, trang khác bị mạng chặn. Năm tháng về Ковале́вская, Па́влова cần người kiểm trước khi duyệt.
+- [ ] Whisper không đạt 10 file một từ (пе́нсия, в пе́нсии, ссо́ра, черта́, обы́чай, свое́й, Да́шей, прости́ть, шко́лой,
+      тем): từ đơn ngắn, cần người nghe ở `#/admin/audio`.
+- [ ] ИК không đạt 3 câu mới, giữ audio gốc: «А вы?», «А твой брат?» (ИК-4 lên chưa đủ), «По́сле того́ как я сдала́
+      экза́мены, я пое́хала домо́й.» (không định được mốc từ).
+- Tiếp theo: 3b-3a (đã làm, xem trên).
+
+### PR 3b-1 «B1 · Học tập» (nhánh `b1-hoc-tap`, tách từ `cong-cu-soat`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 68): B1-01 «Подготови́тельный факульте́т», B1-02 «Расписа́ние и экза́мены»,
+      B1-03 «Пра́вила общежи́тия» (tính từ ngắn ⁺, нельзя́ + НСВ / СВ), B1-04 «Моя́ специа́льность» (кото́рый ở cách 1, 4).
+      Mỗi Unit 25 từ mới, 25–27 bài luyện, kiểm tra cuối 10 câu; hội thoại chỉ giọng nữ; `reviewed: false`.
+- [x] Nhân vật mới Линь (học viên dự bị), Lan vẫn là sinh viên năm ba như ở A2 (lệch so với PLAN-B1, lý do ở DECISIONS 68).
+- [x] Ngân hàng xếp lớp B2 (40 câu, có 10 câu nghe), `content/lexicon/b2.json`; lexicon B1 thêm từ dùng trong bài.
+- [x] `levels.json`: B1 `unitsPlanned: 30`. CURRICULUM: bảng Unit B1 và ba phần ngữ pháp ⁺.
+- [x] Soát: validate --strict sạch; verify:stress còn 8 dạng lệch chưa sửa (phát hiện và sửa ở 3b-2); verify:cross (5 bước) 0 cảnh báo chưa xử lý
+      (sửa 1 lỗi giống «коменда́нт разреши́ла»; ghi lý do cho 15 câu dịch ngược, 1 cảnh báo văn phong, 1 cụm từ); Whisper 561/567 file mới đạt; ИК: 38 câu có `ik`, 35 đạt sau khi chỉnh.
+- [x] Khối duyệt mẫu `b1-hoc-tap` trong `content/verify/review-blocks.json`.
+- [x] e2e xếp lớp: làm đúng hết nay gợi ý B1 (nội dung tới B1, ngân hàng tới B2). Toàn bộ e2e: 385 đạt, 1 bỏ qua; ảnh `docs/screenshots/b1-hoc-tap/`.
+- [ ] **Văn hoá chưa đối chiếu hai nguồn** (`docs/sources/b1.md`, 11 dữ kiện «chưa kiểm»): mạng lúc soạn không mở được
+      trang tham khảo.
+- [ ] Whisper không đạt 6 file một từ: вслух (nghe «слух», в trước с đọc [ф] nên gần như nuốt), пересда́ть (nghe
+      «перездать», đúng là с trước д đọc [з]), но́вой, пяти́, за, зна́ют (từ đơn ngắn, đuôi không nhấn). Cần người nghe lại ở
+      `#/admin/audio`.
+- [ ] ИК không đạt 2 câu, giữ audio gốc: «Я из Вьетна́ма. А вы?» (ИК-4 lên chưa đủ 3 nửa cung), «Сего́дня двена́дцатое
+      декабря́.» (không định được mốc từ).
+- [ ] Chờ người đọc mẫu khối B1 (B1-01 duyệt toàn bộ theo PLAN-B1 mục 8.3).
+- Tiếp theo: 3b-2 (đã làm, xem trên).
+
+### PR 3b-0 «Công cụ soát câu» (PR #44, đã gộp)
 
 - [x] Bước 6 LanguageTool 6.8 tiếng Nga (cục bộ), bước 7 kho câu Wikipedia, bước 8 dịch ngược opus-mt, bước 9 độ khó
       văn bản, bước 2b dạng từ trong bảng; lệnh `npm run verify:cross` (DECISIONS mục 67, `docs/VERIFY.md`).
@@ -18,7 +131,7 @@
 - [ ] Chờ người đọc mẫu A2 (chưa có người duyệt bản ngữ; QUESTIONS câu 20 hỏi về Tatoeba).
 - Tiếp theo (sau khi 3a-9 và PR này gộp): 3b-1, nội dung B1 khối đầu.
 
-### PR 3a-9 «Hội thoại nhập vai» (nhánh `hoi-thoai-nhap-vai`)
+### PR 3a-9 «Hội thoại nhập vai» (PR #43, đã gộp)
 
 - [x] Schema `roleplay` trong Unit, validate cấu trúc rẽ nhánh, audio hai giọng nữ, minh hoạ `game-roleplay`
       (DECISIONS mục 66).

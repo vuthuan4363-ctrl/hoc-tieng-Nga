@@ -1,0 +1,1945 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-18",
+  "level": "b1",
+  "order": 18,
+  "titleRu": "Ищу́ рабо́ту",
+  "titleVi": "Tìm việc làm thêm · bị động -ся, hậu tố -тель",
+  "minutes": 60,
+  "art": "work",
+  "topics": ["việc làm", "phỏng vấn", "nghề nghiệp"],
+  "goals": [
+    "Đọc và hiểu tin tuyển dụng, gọi điện hỏi về việc làm thêm.",
+    "Dùng động từ -ся mang nghĩa bị động và câu «người ta».",
+    "Nhận ra và tạo danh từ chỉ người bằng -тель, -ница.",
+    "Giới thiệu kỹ năng, ngôn ngữ, kinh nghiệm của mình."
+  ],
+  "vocab": [
+    {
+      "id": "stazhirovka",
+      "ru": "стажиро́вка",
+      "ipa": "stəʐɨˈrofkə",
+      "vi": ["thực tập"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "стажиро́вки",
+        "nomPl": "стажиро́вки"
+      },
+      "note": "проходи́ть стажиро́вку: đi thực tập.",
+      "examples": [
+        {
+          "ru": "Ле́том у меня́ стажиро́вка в ба́нке.",
+          "vi": "Hè này mình đi thực tập ở ngân hàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podrabotka",
+      "ru": "подрабо́тка",
+      "ipa": "pədrɐˈbotkə",
+      "vi": ["việc làm thêm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "подрабо́тки",
+        "nomPl": "подрабо́тки"
+      },
+      "examples": [
+        {
+          "ru": "Я ищу́ подрабо́тку по вечера́м.",
+          "vi": "Mình tìm việc làm thêm buổi tối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dolzhnost",
+      "ru": "до́лжность",
+      "ipa": "ˈdoɫʐnəsʲtʲ",
+      "vi": ["chức vụ, vị trí công việc"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "до́лжности",
+        "nomPl": "до́лжности"
+      },
+      "examples": [
+        {
+          "ru": "На каку́ю до́лжность вы хоти́те?",
+          "vi": "Anh chị muốn ứng tuyển vị trí nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trebovatsya",
+      "ru": "тре́боваться",
+      "ipa": "ˈtrʲebəvət͡sə",
+      "vi": ["cần (tuyển), được yêu cầu (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "тре́буюсь",
+        "pres2sg": "тре́буешься",
+        "pres3pl": "тре́буются",
+        "pastM": "тре́бовался",
+        "pastF": "тре́бовалась",
+        "pastPl": "тре́бовались"
+      },
+      "note": "Hay dùng ngôi 3: тре́буется, тре́буются. Cách nói quen thuộc trong tin tuyển dụng.",
+      "examples": [
+        {
+          "ru": "В кафе́ тре́буется официа́нт.",
+          "vi": "Quán cà phê cần tuyển bồi bàn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stroitel",
+      "ru": "строи́тель",
+      "ipa": "strɐˈitʲɪlʲ",
+      "vi": ["thợ xây, kỹ sư xây dựng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "строи́теля",
+        "nomPl": "строи́тели"
+      },
+      "note": "стро́ить + -тель.",
+      "examples": [
+        {
+          "ru": "Мой оте́ц — строи́тель.",
+          "vi": "Bố mình là kỹ sư xây dựng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kurer",
+      "ru": "курье́р",
+      "ipa": "kʊˈrʲjer",
+      "vi": ["người giao hàng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "курье́ра",
+        "nomPl": "курье́ры"
+      },
+      "examples": [
+        {
+          "ru": "Курье́р привёз посы́лку.",
+          "vi": "Người giao hàng đã mang bưu kiện đến."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "administrator",
+      "ru": "администра́тор",
+      "ipa": "ədmʲɪnʲɪˈstratər",
+      "vi": ["người quản lý ca, lễ tân"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "администра́тора",
+        "nomPl": "администра́торы"
+      },
+      "examples": [
+        {
+          "ru": "Администра́тор встреча́ет посети́телей.",
+          "vi": "Lễ tân đón khách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rabotodatel",
+      "ru": "работода́тель",
+      "ipa": "rəbətɐˈdatʲɪlʲ",
+      "vi": ["người tuyển dụng, chủ lao động"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "работода́теля",
+        "nomPl": "работода́тели"
+      },
+      "note": "рабо́та + дава́ть + -тель: người cho việc làm.",
+      "examples": [
+        {
+          "ru": "Работода́тели це́нят о́пыт.",
+          "vi": "Nhà tuyển dụng coi trọng kinh nghiệm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rukovoditel",
+      "ru": "руководи́тель",
+      "ipa": "rʊkəvɐˈdʲitʲɪlʲ",
+      "vi": ["người lãnh đạo, trưởng (nhóm, dự án)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "руководи́теля",
+        "nomPl": "руководи́тели"
+      },
+      "note": "руководи́ть + -тель. Nữ: cũng nói руководи́тель.",
+      "examples": [
+        {
+          "ru": "Мой руководи́тель дал мне хоро́ший сове́т.",
+          "vi": "Trưởng nhóm của mình đã cho mình một lời khuyên hay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "issledovatel",
+      "ru": "иссле́дователь",
+      "ipa": "ɪˈsʲlʲedəvətʲɪlʲ",
+      "vi": ["nhà nghiên cứu"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "иссле́дователя",
+        "nomPl": "иссле́дователи"
+      },
+      "note": "иссле́довать + -тель.",
+      "examples": [
+        {
+          "ru": "Она́ хо́чет стать иссле́дователем.",
+          "vi": "Chị ấy muốn trở thành nhà nghiên cứu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokupatel",
+      "ru": "покупа́тель",
+      "ipa": "pəkʊˈpatʲɪlʲ",
+      "vi": ["người mua, khách hàng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "покупа́теля",
+        "nomPl": "покупа́тели"
+      },
+      "note": "покупа́ть + -тель. Nữ: покупа́тельница.",
+      "examples": [
+        {
+          "ru": "В суббо́ту в магази́не мно́го покупа́телей.",
+          "vi": "Thứ bảy cửa hàng đông khách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "posetitel",
+      "ru": "посети́тель",
+      "ipa": "pəsʲɪˈtʲitʲɪlʲ",
+      "vi": ["khách (đến thăm, đến quán)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "посети́теля",
+        "nomPl": "посети́тели"
+      },
+      "note": "посети́ть + -тель.",
+      "examples": [
+        {
+          "ru": "Музе́й открыва́ется для посети́телей в де́сять.",
+          "vi": "Bảo tàng mở cửa đón khách lúc mười giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhitel",
+      "ru": "жи́тель",
+      "ipa": "ˈʐɨtʲɪlʲ",
+      "vi": ["cư dân, người dân"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "жи́теля",
+        "nomPl": "жи́тели"
+      },
+      "note": "жить + -тель. Nữ: жи́тельница.",
+      "examples": [
+        {
+          "ru": "Жи́тели до́ма собрали́сь во дворе́.",
+          "vi": "Cư dân toà nhà tụ tập trong sân."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zritel",
+      "ru": "зри́тель",
+      "ipa": "ˈzrʲitʲɪlʲ",
+      "vi": ["khán giả"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "зри́теля",
+        "nomPl": "зри́тели"
+      },
+      "note": "Gốc cổ nghĩa là «nhìn» (cùng gốc với зре́ние) + -тель.",
+      "examples": [
+        {
+          "ru": "Зри́тели до́лго не уходи́ли.",
+          "vi": "Khán giả mãi không về."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zapolnit",
+      "ru": "запо́лнить",
+      "ipa": "zɐˈpoɫnʲɪtʲ",
+      "vi": ["điền (mẫu đơn) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "запо́лню",
+        "pres2sg": "запо́лнишь",
+        "pres3pl": "запо́лнят",
+        "pastM": "запо́лнил",
+        "pastF": "запо́лнила",
+        "pastPl": "запо́лнили"
+      },
+      "note": "запо́лню, запо́лнишь. НСВ: заполня́ть.",
+      "examples": [
+        {
+          "ru": "Запо́лните, пожа́луйста, анке́ту.",
+          "vi": "Anh chị điền giúp phiếu thông tin."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "anketa",
+      "ru": "анке́та",
+      "ipa": "ɐnˈkʲetə",
+      "vi": ["phiếu thông tin, bảng câu hỏi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "анке́ты",
+        "nomPl": "анке́ты"
+      },
+      "examples": [
+        {
+          "ru": "Анке́та заполня́ется на ру́сском языке́.",
+          "vi": "Phiếu được điền bằng tiếng Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "navyk",
+      "ru": "на́вык",
+      "ipa": "ˈnavɨk",
+      "vi": ["kỹ năng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "на́выка",
+        "nomPl": "на́выки"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ есть на́выки рабо́ты с компью́тером.",
+          "vi": "Mình có kỹ năng dùng máy tính."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uverennyj",
+      "ru": "уве́ренный",
+      "ipa": "ʊˈvʲerʲɪnːɨj",
+      "vi": ["tự tin, chắc chắn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "уве́ренная",
+        "neut": "уве́ренное",
+        "plural": "уве́ренные"
+      },
+      "note": "Dạng ngắn hay dùng hơn: Я уве́рен, что всё полу́чится (nữ nói thêm -а).",
+      "examples": [
+        {
+          "ru": "Будь уве́ренной в себе́!",
+          "vi": "Hãy tự tin vào bản thân!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otvetstvennyj",
+      "ru": "отве́тственный",
+      "ipa": "ɐtˈvʲet͡stvʲɪnːɨj",
+      "vi": ["có trách nhiệm"],
+      "pos": "adj",
+      "forms": {
+        "fem": "отве́тственная",
+        "neut": "отве́тственное",
+        "plural": "отве́тственные"
+      },
+      "examples": [
+        {
+          "ru": "Нам нужны́ отве́тственные сотру́дники.",
+          "vi": "Chúng tôi cần nhân viên có trách nhiệm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stroitsya",
+      "ru": "стро́иться",
+      "ipa": "ˈstroɪt͡sə",
+      "vi": ["được xây (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "стро́юсь",
+        "pres2sg": "стро́ишься",
+        "pres3pl": "стро́ятся",
+        "pastM": "стро́ился",
+        "pastF": "стро́илась",
+        "pastPl": "стро́ились"
+      },
+      "note": "стро́ится, стро́ятся. Nghĩa bị động của стро́ить.",
+      "examples": [
+        {
+          "ru": "Ря́дом с на́шим общежи́тием стро́ится но́вая шко́ла.",
+          "vi": "Cạnh ký túc xá của mình đang xây một trường học mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prodavatsya",
+      "ru": "продава́ться",
+      "ipa": "prədɐˈvat͡sə",
+      "vi": ["được bán (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "продаю́сь",
+        "pres2sg": "продаёшься",
+        "pres3pl": "продаю́тся",
+        "pastM": "продава́лся",
+        "pastF": "продава́лась",
+        "pastPl": "продава́лись"
+      },
+      "note": "продаётся, продаю́тся. Biển báo: «Продаётся» (Cần bán).",
+      "examples": [
+        {
+          "ru": "Где продаю́тся биле́ты?",
+          "vi": "Vé bán ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "schitatsya",
+      "ru": "счита́ться",
+      "ipa": "ɕːɪˈtat͡sə",
+      "vi": ["được coi là (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "счита́юсь",
+        "pres2sg": "счита́ешься",
+        "pres3pl": "счита́ются",
+        "pastM": "счита́лся",
+        "pastF": "счита́лась",
+        "pastPl": "счита́лись"
+      },
+      "note": "счита́ется + cách 5: счита́ется лу́чшим.",
+      "examples": [
+        {
+          "ru": "Э́та профе́ссия счита́ется о́чень тру́дной.",
+          "vi": "Nghề này được coi là rất vất vả."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polzovatsya",
+      "ru": "по́льзоваться",
+      "ipa": "ˈpolʲzəvət͡sə",
+      "vi": ["dùng, sử dụng (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "по́льзуюсь",
+        "pres2sg": "по́льзуешься",
+        "pres3pl": "по́льзуются",
+        "pastM": "по́льзовался",
+        "pastF": "по́льзовалась",
+        "pastPl": "по́льзовались"
+      },
+      "note": "по́льзуюсь, по́льзуешься + cách 5.",
+      "examples": [
+        {
+          "ru": "Я ка́ждый день по́льзуюсь интерне́том.",
+          "vi": "Ngày nào mình cũng dùng internet."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vladet",
+      "ru": "владе́ть",
+      "ipa": "vɫɐˈdʲetʲ",
+      "vi": ["thông thạo (ngôn ngữ, kỹ năng); sở hữu (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "владе́ю",
+        "pres2sg": "владе́ешь",
+        "pres3pl": "владе́ют",
+        "pastM": "владе́л",
+        "pastF": "владе́ла",
+        "pastPl": "владе́ли"
+      },
+      "note": "владе́ю, владе́ешь + cách 5.",
+      "examples": [
+        {
+          "ru": "Я свобо́дно владе́ю англи́йским языко́м.",
+          "vi": "Mình thông thạo tiếng Anh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ispytatelnyj-srok",
+      "ru": "испыта́тельный срок",
+      "ipa": "ɪspɨˈtatʲɪlʲnɨj srok",
+      "vi": ["thời gian thử việc"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "Испыта́тельный срок — оди́н ме́сяц.",
+          "vi": "Thời gian thử việc là một tháng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Gọi điện xin việc làm thêm",
+    "situation": "Linh đọc được tin tuyển lễ tân bán thời gian ở một quán cà phê và gọi điện hỏi chị Marina, người phụ trách tuyển người.",
+    "speakers": [
+      {
+        "id": "linh",
+        "name": "Линь",
+        "role": "sinh viên Việt Nam",
+        "voice": "baya"
+      },
+      {
+        "id": "marina",
+        "name": "Мари́на",
+        "role": "người phụ trách tuyển người",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "marina",
+        "ru": "Здра́вствуйте! Слу́шаю вас.",
+        "vi": "Xin chào! Tôi nghe đây."
+      },
+      {
+        "speaker": "linh",
+        "ru": "Здра́вствуйте! Я прочита́ла объявле́ние, что вам тре́буется администра́тор на непо́лный день. Вака́нсия ещё откры́та?",
+        "vi": "Chào chị! Em đọc được thông báo là bên chị cần tuyển lễ tân bán thời gian. Vị trí đó còn tuyển không ạ?"
+      },
+      {
+        "speaker": "marina",
+        "ru": "Да, откры́та. Вы студе́нтка?",
+        "vi": "Còn em. Em là sinh viên à?"
+      },
+      {
+        "speaker": "linh",
+        "ru": "Да, я учу́сь на тре́тьем ку́рсе. Ищу́ подрабо́тку по вечера́м и в выходны́е.",
+        "vi": "Vâng, em học năm thứ ba. Em tìm việc làm thêm buổi tối và cuối tuần."
+      },
+      {
+        "speaker": "marina",
+        "ru": "Хорошо́. У нас две сме́ны: у́тренняя и вече́рняя.",
+        "vi": "Được. Bên chị có hai ca: ca sáng và ca tối."
+      },
+      {
+        "speaker": "linh",
+        "ru": "Мне подхо́дит вече́рняя. А что де́лает администра́тор?",
+        "vi": "Ca tối hợp với em ạ. Lễ tân thì làm những việc gì ạ?"
+      },
+      {
+        "speaker": "marina",
+        "ru": "Встреча́ет посети́телей, отвеча́ет на звонки́. У нас говоря́т на трёх языка́х. Вы владе́ете англи́йским?",
+        "vi": "Đón khách, trả lời điện thoại. Ở chỗ chị dùng ba thứ tiếng. Em có thạo tiếng Anh không?"
+      },
+      {
+        "speaker": "linh",
+        "ru": "Да, свобо́дно. И, коне́чно, вьетна́мским. Ле́том я рабо́тала официа́нткой, так что о́пыт есть.",
+        "vi": "Có ạ, em nói lưu loát. Và tất nhiên là cả tiếng Việt. Hè vừa rồi em làm bồi bàn, nên em có kinh nghiệm."
+      },
+      {
+        "speaker": "marina",
+        "ru": "Отли́чно! Нам нужны́ отве́тственные сотру́дники. Запо́лните, пожа́луйста, анке́ту.",
+        "vi": "Tốt lắm! Bên chị cần nhân viên có trách nhiệm. Em điền giúp chị phiếu thông tin nhé."
+      },
+      {
+        "speaker": "linh",
+        "ru": "Анке́та заполня́ется на ру́сском?",
+        "vi": "Phiếu điền bằng tiếng Nga ạ?"
+      },
+      {
+        "speaker": "marina",
+        "ru": "Да, на ру́сском. А резюме́ мо́жно на англи́йском.",
+        "vi": "Ừ, bằng tiếng Nga. Còn sơ yếu lý lịch thì viết tiếng Anh cũng được."
+      },
+      {
+        "speaker": "linh",
+        "ru": "Поня́тно. А испыта́тельный срок есть?",
+        "vi": "Em hiểu rồi. Có thời gian thử việc không ạ?"
+      },
+      {
+        "speaker": "marina",
+        "ru": "Да, оди́н ме́сяц. Зарпла́ту пла́тят два ра́за в ме́сяц.",
+        "vi": "Có, một tháng. Lương trả hai lần một tháng."
+      },
+      {
+        "speaker": "linh",
+        "ru": "Спаси́бо! Я сего́дня же запо́лню анке́ту.",
+        "vi": "Cảm ơn chị! Ngay hôm nay em sẽ điền phiếu."
+      },
+      {
+        "speaker": "marina",
+        "ru": "Хорошо́, ждём. Уда́чи!",
+        "vi": "Được, chị chờ nhé. Chúc em may mắn!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Động từ -ся mang nghĩa bị động",
+      "id": "b1-18.g.sya-passive",
+      "summary": "Với động từ НСВ, thêm -ся có thể cho nghĩa bị động: стро́ить (xây) → стро́иться (được xây). Chủ ngữ là vật chịu hành động, người làm thường không nói (hoặc nói ở cách 5, trong văn trang trọng). Hay gặp trong thông báo, biển hiệu, tin tuyển dụng: Тре́буется официа́нт. Продаётся кварти́ра. Анке́та заполня́ется на ру́сском. Cách nói khác, rất phổ biến trong khẩu ngữ: động từ ngôi 3 số nhiều không có chủ ngữ — Здесь говоря́т по-ру́сски. Зарпла́ту пла́тят два ра́за в ме́сяц.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chủ động → bị động với -ся",
+          "head": ["Chủ động", "Bị động (-ся)"],
+          "rows": [
+            ["Рабо́чие стро́ят шко́лу.", "Шко́ла стро́ится."],
+            ["Здесь продаю́т биле́ты.", "Здесь продаю́тся биле́ты."],
+            ["Анке́ту заполня́ют на ру́сском.", "Анке́та заполня́ется на ру́сском."],
+            ["Э́ту профе́ссию счита́ют тру́дной.", "Э́та профе́ссия счита́ется тру́дной."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Chỉ với НСВ",
+          "text": "Nghĩa bị động bằng -ся chỉ dùng với động từ НСВ. Với СВ, dùng phân từ bị động ngắn: Шко́ла постро́ена (sẽ học kỹ ở B2)."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đuôi hợp với chủ ngữ mới",
+          "text": "Chủ ngữ đổi thì đuôi động từ đổi theo: биле́т продаётся, биле́ты продаю́тся. Người Việt hay quên đổi số nhiều."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "В кафе́ тре́буется официа́нт.",
+              "vi": "Quán cà phê cần tuyển bồi bàn."
+            },
+            {
+              "ru": "Ря́дом с на́шим общежи́тием стро́ится но́вая шко́ла.",
+              "vi": "Cạnh ký túc xá của mình đang xây một trường học mới."
+            },
+            {
+              "ru": "Здесь говоря́т по-ру́сски.",
+              "vi": "Ở đây người ta nói tiếng Nga."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt thường nói «Quán cần tuyển bồi bàn», «Vé bán ở quầy», không cần chữ «được, bị». Tiếng Nga cũng hay dùng cách gọn tương tự, nhưng phải có -ся (Биле́ты продаю́тся) hoặc động từ ngôi 3 số nhiều (Биле́ты продаю́т).",
+        "«Được» trong tiếng Việt mang nghĩa tốt, «bị» mang nghĩa xấu. -ся trong tiếng Nga trung tính: không có nghĩa tốt hay xấu."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Hậu tố chỉ người: -тель, -ница, -чик / -щик, -ист",
+      "id": "b1-18.g.suffix-tel",
+      "summary": "Nhiều danh từ chỉ người làm nghề được tạo từ động từ bằng -тель: учи́ть → учи́тель, писа́ть → писа́тель, води́ть → води́тель, стро́ить → строи́тель, покупа́ть → покупа́тель. Dạng nữ: -тельница (учи́тельница, писа́тельница). Ngoài ra: -чик / -щик (перево́дчик, лётчик), -ист (журнали́ст, экономи́ст, программи́ст), -ница / -ка cho nữ (продавщи́ца, официа́нтка, студе́нтка).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Động từ → người làm",
+          "head": ["Động từ", "Người (nam)", "Người (nữ)"],
+          "rows": [
+            ["учи́ть", "учи́тель", "учи́тельница"],
+            ["писа́ть", "писа́тель", "писа́тельница"],
+            ["покупа́ть", "покупа́тель", "покупа́тельница"],
+            ["переводи́ть", "перево́дчик", "перево́дчица"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Trọng âm",
+          "text": "Danh từ -тель giữ trọng âm của động từ gốc hoặc nhấn ngay trước -тель: учи́тель, писа́тель, строи́тель, руководи́тель. Trong mọi dạng biến cách trọng âm không đổi: учи́теля, учи́телю."
+        },
+        {
+          "kind": "note",
+          "tone": "vi",
+          "title": "Dạng nữ",
+          "text": "Với nhiều nghề trang trọng, người Nga dùng dạng nam cho cả phụ nữ: Она́ — руководи́тель, Она́ — врач. Dạng -ница nghe tự nhiên ở учи́тельница, писа́тельница."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Мой оте́ц — строи́тель.",
+              "vi": "Bố mình là kỹ sư xây dựng."
+            },
+            {
+              "ru": "Она́ хо́чет стать иссле́дователем.",
+              "vi": "Chị ấy muốn trở thành nhà nghiên cứu."
+            },
+            {
+              "ru": "Работода́тели це́нят о́пыт.",
+              "vi": "Nhà tuyển dụng coi trọng kinh nghiệm."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt ghép từ trước: «người mua», «nhà nghiên cứu», «thợ xây». Tiếng Nga gắn hậu tố vào sau gốc động từ: покупа́тель (покупа́ть + -тель), иссле́дователь, строи́тель. Nhận ra -тель giúp đoán nghĩa từ mới."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm trong danh từ -тель",
+    "id": "b1-18.pr.tel-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong danh từ -тель, -тель không bao giờ mang trọng âm. Nguyên âm được nhấn nằm ở gốc: учи́тель, писа́тель, води́тель, строи́тель, покупа́тель, руководи́тель, иссле́дователь."
+      },
+      {
+        "kind": "p",
+        "text": "Âm -тель [tʲɪlʲ] đọc nhẹ, е giảm thành [ɪ], л mềm ở cuối."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay đọc nặng âm cuối «-ten» như một âm tiết riêng. Hãy để trọng âm ở gốc và đọc -тель thật nhẹ."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "учи́тель, писа́тель, води́тель",
+        "vi": "giáo viên, nhà văn, tài xế"
+      },
+      {
+        "ru": "строи́тель, покупа́тель, посети́тель",
+        "vi": "thợ xây, người mua, khách"
+      },
+      {
+        "ru": "руководи́тель, иссле́дователь, работода́тель",
+        "vi": "trưởng nhóm, nhà nghiên cứu, nhà tuyển dụng"
+      },
+      {
+        "ru": "В кафе́ тре́буется официа́нт.",
+        "vi": "Quán cà phê cần tuyển bồi bàn."
+      }
+    ],
+    "exercises": ["b1-18.p17", "b1-18.p18", "b1-18.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-18.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "стажиро́вка",
+          "right": "thực tập"
+        },
+        {
+          "left": "подрабо́тка",
+          "right": "việc làm thêm"
+        },
+        {
+          "left": "анке́та",
+          "right": "phiếu thông tin"
+        },
+        {
+          "left": "на́вык",
+          "right": "kỹ năng"
+        },
+        {
+          "left": "до́лжность",
+          "right": "vị trí công việc"
+        },
+        {
+          "left": "испыта́тельный срок",
+          "right": "thời gian thử việc"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p02",
+      "type": "match",
+      "instruction": "Nối người với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "строи́тель",
+          "right": "thợ xây"
+        },
+        {
+          "left": "курье́р",
+          "right": "người giao hàng"
+        },
+        {
+          "left": "зри́тель",
+          "right": "khán giả"
+        },
+        {
+          "left": "посети́тель",
+          "right": "khách đến"
+        },
+        {
+          "left": "работода́тель",
+          "right": "nhà tuyển dụng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 1,
+      "text": "В кафе́ [[0]] официа́нт.",
+      "translation": "Quán cà phê cần tuyển bồi bàn.",
+      "gaps": [
+        {
+          "answers": ["тре́буется"],
+          "options": ["тре́буется", "тре́буются", "тре́бует"],
+          "traps": [
+            {
+              "answer": "тре́буются",
+              "explain": "Chủ ngữ số ít (официа́нт) → тре́буется."
+            },
+            {
+              "answer": "тре́бует",
+              "explain": "Cần -ся cho nghĩa bị động."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 1,
+      "text": "Где [[0]] биле́ты?",
+      "translation": "Vé bán ở đâu?",
+      "gaps": [
+        {
+          "answers": ["продаю́тся"],
+          "options": ["продаю́тся", "продаётся", "продаю́т"],
+          "traps": [
+            {
+              "answer": "продаётся",
+              "explain": "Chủ ngữ số nhiều (биле́ты) → продаю́тся."
+            },
+            {
+              "answer": "продаю́т",
+              "explain": "Với биле́ты làm chủ ngữ cần -ся."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "text": "Ря́дом с до́мом [[0]] но́вый мост.",
+      "translation": "Cạnh nhà đang xây một cây cầu mới.",
+      "gaps": [
+        {
+          "answers": ["стро́ится"],
+          "options": ["стро́ится", "стро́ит", "стро́ятся"],
+          "traps": [
+            {
+              "answer": "стро́ит",
+              "explain": "Cầu không tự xây → bị động с -ся."
+            },
+            {
+              "answer": "стро́ятся",
+              "explain": "Chủ ngữ số ít (мост)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "text": "Э́та профе́ссия счита́ется [[0]].",
+      "translation": "Nghề này được coi là vất vả.",
+      "gaps": [
+        {
+          "answers": ["тру́дной"],
+          "options": ["тру́дной", "тру́дная", "тру́дную"],
+          "traps": [
+            {
+              "answer": "тру́дная",
+              "explain": "счита́ться + cách 5: тру́дной."
+            },
+            {
+              "answer": "тру́дную",
+              "explain": "счита́ться + cách 5, không phải cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "text": "Я свобо́дно владе́ю англи́йским [[0]].",
+      "translation": "Mình thông thạo tiếng Anh.",
+      "gaps": [
+        {
+          "answers": ["языко́м"],
+          "options": ["языко́м", "язы́к", "языка́"],
+          "traps": [
+            {
+              "answer": "язы́к",
+              "explain": "владе́ть + cách 5: языко́м."
+            },
+            {
+              "answer": "языка́",
+              "explain": "владе́ть + cách 5: языко́м."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.suffix-tel",
+      "difficulty": 2,
+      "text": "Тот, кто покупа́ет, — э́то [[0]].",
+      "translation": "Người mua là «покупа́тель».",
+      "gaps": [
+        {
+          "answers": ["покупа́тель"],
+          "options": ["покупа́тель", "продаве́ц", "посети́тель"],
+          "traps": [
+            {
+              "answer": "продаве́ц",
+              "explain": "продаве́ц là người bán."
+            },
+            {
+              "answer": "посети́тель",
+              "explain": "посети́тель là khách đến thăm."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.suffix-tel",
+      "difficulty": 2,
+      "text": "Тот, кто руководи́т прое́ктом, — э́то [[0]].",
+      "translation": "Người lãnh đạo dự án là «руководи́тель».",
+      "gaps": [
+        {
+          "answers": ["руководи́тель"],
+          "options": ["руководи́тель", "строи́тель", "зри́тель"],
+          "traps": [
+            {
+              "answer": "строи́тель",
+              "explain": "строи́тель: người xây."
+            },
+            {
+              "answer": "зри́тель",
+              "explain": "зри́тель: khán giả."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p10",
+      "type": "inflect",
+      "instruction": "Viết động từ ở dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "text": "Анке́ты [[0]] на ру́сском языке́.",
+      "translation": "Các phiếu được điền bằng tiếng Nga.",
+      "gaps": [
+        {
+          "base": "заполня́ться",
+          "form": "hiện tại, ngôi 3 số nhiều",
+          "answers": ["заполня́ются"],
+          "traps": [
+            {
+              "answer": "заполня́ется",
+              "explain": "Chủ ngữ số nhiều (анке́ты)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "prompt": "«Ở đây người ta nói tiếng Nga» là:",
+      "options": [
+        {
+          "text": "Здесь говоря́т по-ру́сски.",
+          "correct": true,
+          "explain": "Động từ ngôi 3 số nhiều không chủ ngữ: «người ta»."
+        },
+        {
+          "text": "Здесь говори́т по-ру́сски.",
+          "correct": false,
+          "explain": "Thiếu chủ ngữ thì cần ngôi 3 số nhiều."
+        },
+        {
+          "text": "Здесь говоря́тся по-ру́сски.",
+          "correct": false,
+          "explain": "по-ру́сски là trạng từ, không làm chủ ngữ được."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p12",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.suffix-tel",
+      "difficulty": 2,
+      "prompt": "Từ nào KHÔNG chỉ người?",
+      "options": [
+        {
+          "text": "стажиро́вка",
+          "correct": true,
+          "explain": "стажиро́вка: kỳ thực tập."
+        },
+        {
+          "text": "строи́тель",
+          "correct": false,
+          "explain": "строи́тель: thợ xây."
+        },
+        {
+          "text": "жи́тель",
+          "correct": false,
+          "explain": "жи́тель: cư dân."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "source": "Здесь продаю́т газе́ты.",
+      "task": "Chuyển sang câu bị động với -ся.",
+      "answers": ["Здесь продаю́тся газе́ты.", "Газе́ты продаю́тся здесь."],
+      "traps": [
+        {
+          "answer": "Здесь продаётся газе́ты.",
+          "explain": "газе́ты số nhiều → продаю́тся."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "explain": "Chủ ngữ số nhiều (сотру́дники) → тре́буются.",
+      "sentence": "В компа́нию тре́буется но́вые сотру́дники.",
+      "errorIndex": 2,
+      "corrections": ["тре́буются"],
+      "translation": "Công ty cần tuyển nhân viên mới.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "sentence": "Анке́та заполня́ется на ру́сском языке́.",
+      "translation": "Phiếu được điền bằng tiếng Nga.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-18.g.sya-passive",
+      "difficulty": 2,
+      "prompt": "Cạnh ký túc xá đang xây một trường học mới.",
+      "answers": [
+        "Ря́дом с общежи́тием стро́ится но́вая шко́ла.",
+        "Ря́дом с общежи́тием стро́ят но́вую шко́лу.",
+        "Ря́дом с на́шим общежи́тием стро́ится но́вая шко́ла."
+      ],
+      "traps": [
+        {
+          "answer": "Ря́дом с общежи́тием стро́ит но́вая шко́ла.",
+          "explain": "Trường không tự xây → стро́ится."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "руководи́тель"
+      },
+      "prompt": "Trọng âm của «руководи́тель» rơi vào âm tiết nào?",
+      "options": [
+        {
+          "text": "Âm tiết thứ tư, ngay trước -тель (ru-ko-vo-DI-tel)",
+          "correct": true,
+          "explain": "Đúng: руководи́тель, như руководи́ть."
+        },
+        {
+          "text": "Âm tiết thứ ba (ru-ko-VO-di-tel)",
+          "correct": false,
+          "explain": "Nghe lại: âm «о» ở đây bị đọc lướt, nhấn ở «и»."
+        },
+        {
+          "text": "Âm cuối -тель",
+          "correct": false,
+          "explain": "Hậu tố -тель không bao giờ được nhấn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "учи́тель, писа́тель, строи́тель, покупа́тель, посети́тель, иссле́дователь, работода́тель, зри́тель.",
+      "words": [
+        "учи́тель",
+        "писа́тель",
+        "строи́тель",
+        "покупа́тель",
+        "посети́тель",
+        "иссле́дователь",
+        "работода́тель",
+        "зри́тель"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Âm cuối -тель trong «учи́тель» đọc thế nào?",
+      "options": [
+        {
+          "text": "Nhẹ, không nhấn: [tʲɪlʲ]",
+          "correct": true,
+          "explain": "-тель luôn không nhấn, е giảm."
+        },
+        {
+          "text": "Nhấn mạnh: [ˈtʲelʲ]",
+          "correct": false,
+          "explain": "-тель không bao giờ mang trọng âm."
+        },
+        {
+          "text": "[tel] với л cứng",
+          "correct": false,
+          "explain": "л ở cuối là âm mềm [lʲ]."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Я ка́ждый день [[0]] интерне́том.",
+      "translation": "Ngày nào mình cũng dùng internet.",
+      "gaps": [
+        {
+          "answers": ["по́льзуюсь"],
+          "options": ["по́льзуюсь", "владе́ю", "счита́юсь"],
+          "traps": [
+            {
+              "answer": "владе́ю",
+              "explain": "владе́ть: thông thạo, sở hữu."
+            },
+            {
+              "answer": "счита́юсь",
+              "explain": "счита́ться: được coi là."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Продаётся кварти́ра» trên tờ thông báo nghĩa là:",
+      "options": [
+        {
+          "text": "Cần bán căn hộ.",
+          "correct": true,
+          "explain": "продаётся: được bán."
+        },
+        {
+          "text": "Cần mua căn hộ.",
+          "correct": false,
+          "explain": "Mua là покупа́ть."
+        },
+        {
+          "text": "Cho thuê căn hộ.",
+          "correct": false,
+          "explain": "Cho thuê là сдаётся."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Я прочита́ла объявле́ние, что вам тре́буется администра́тор на непо́лный день.",
+        "Да, я учу́сь на тре́тьем ку́рсе.",
+        "Вы владе́ете англи́йским?",
+        "Запо́лните, пожа́луйста, анке́ту.",
+        "Хорошо́, ждём. Уда́чи!"
+      ],
+      "translation": [
+        "Em đọc được thông báo là bên chị cần tuyển lễ tân bán thời gian.",
+        "Vâng, em học năm thứ ba.",
+        "Em có thạo tiếng Anh không?",
+        "Em điền giúp chị phiếu thông tin nhé.",
+        "Được, chị chờ nhé. Chúc em may mắn!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Объявле́ние. В кни́жный магази́н тре́буется продаве́ц на выходны́е. Ну́жно уме́ть по́льзоваться компью́тером. О́пыт рабо́ты не ну́жен. Испыта́тельный срок — две неде́ли. Анке́ты заполня́ются до конца́ ме́сяца.",
+      "translation": "Thông báo. Hiệu sách cần tuyển người bán hàng làm cuối tuần. Cần biết dùng máy tính. Không cần kinh nghiệm. Thời gian thử việc hai tuần. Phiếu nhận điền đến cuối tháng.",
+      "statements": [
+        {
+          "text": "Cần người có kinh nghiệm bán hàng.",
+          "answer": "false",
+          "explain": "О́пыт рабо́ты не ну́жен."
+        },
+        {
+          "text": "Thử việc hai tuần.",
+          "answer": "true",
+          "explain": "Испыта́тельный срок — две неде́ли."
+        },
+        {
+          "text": "Lương trả theo giờ.",
+          "answer": "ni",
+          "explain": "Thông báo không nói về lương."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-18.g.suffix-tel",
+      "difficulty": 2,
+      "prompt": "Chị ấy muốn trở thành nhà nghiên cứu.",
+      "answers": ["Она́ хо́чет стать иссле́дователем."],
+      "traps": [
+        {
+          "answer": "Она́ хо́чет стать иссле́дователь.",
+          "explain": "стать + cách 5: иссле́дователем."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-18.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn gọi điện hỏi về một tin tuyển dụng. Bạn mở đầu:",
+      "options": [
+        {
+          "text": "Здра́вствуйте! Я звоню́ по объявле́нию о вака́нсии администра́тора.",
+          "correct": true,
+          "explain": "Nói rõ mục đích cuộc gọi."
+        },
+        {
+          "text": "Приве́т! Дай рабо́ту.",
+          "correct": false,
+          "explain": "Quá suồng sã với người lạ."
+        },
+        {
+          "text": "Я не владе́ю компью́тером.",
+          "correct": false,
+          "explain": "Không hợp để mở đầu."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: lời khuyên của nhà tuyển dụng",
+    "intro": "Chị Marina, trưởng một nhóm trong công ty lớn, khuyên sinh viên cách đi phỏng vấn xin việc.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте! Меня́ зову́т Мари́на, я руководи́тель гру́ппы в компа́нии, где рабо́тают пятьсо́т челове́к. Я ча́сто провожу́ собесе́дования и хочу́ дать вам не́сколько сове́тов. Пе́рвое: пиши́те коро́ткое резюме́, не бо́льше одно́й страни́цы. Второ́е: на собесе́довании говори́те о свои́х на́выках, а не то́лько об о́пыте. Студе́нтов без о́пыта мы то́же берём, е́сли они́ отве́тственные. И тре́тье: приходи́те во́время! Опозда́ние у нас счита́ется большо́й оши́бкой.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Xin chào! Tôi tên là Marina, tôi là trưởng nhóm ở một công ty có năm trăm người làm việc. Tôi hay phỏng vấn ứng viên và muốn cho các bạn vài lời khuyên. Thứ nhất: viết sơ yếu lý lịch ngắn, không quá một trang. Thứ hai: khi phỏng vấn, hãy nói về kỹ năng của mình, chứ không chỉ về kinh nghiệm. Chúng tôi cũng nhận sinh viên chưa có kinh nghiệm nếu họ có trách nhiệm. Và thứ ba: hãy đến đúng giờ! Ở chỗ chúng tôi, đến muộn bị coi là một lỗi lớn.",
+    "exercises": [
+      {
+        "id": "b1-18.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Мари́на, я руководи́тель гру́ппы в компа́нии, где рабо́тают пятьсо́т челове́к. Я ча́сто провожу́ собесе́дования и хочу́ дать вам не́сколько сове́тов. Пе́рвое: пиши́те коро́ткое резюме́, не бо́льше одно́й страни́цы. Второ́е: на собесе́довании говори́те о свои́х на́выках, а не то́лько об о́пыте. Студе́нтов без о́пыта мы то́же берём, е́сли они́ отве́тственные. И тре́тье: приходи́те во́время! Опозда́ние у нас счита́ется большо́й оши́бкой.",
+          "voice": "xenia"
+        },
+        "prompt": "Sơ yếu lý lịch nên dài bao nhiêu?",
+        "options": [
+          {
+            "text": "Không quá một trang",
+            "correct": true,
+            "explain": "не бо́льше одно́й страни́цы."
+          },
+          {
+            "text": "Hai trang",
+            "correct": false,
+            "explain": "Bài nói một trang."
+          },
+          {
+            "text": "Càng dài càng tốt",
+            "correct": false,
+            "explain": "Bài nói viết ngắn."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Мари́на, я руководи́тель гру́ппы в компа́нии, где рабо́тают пятьсо́т челове́к. Я ча́сто провожу́ собесе́дования и хочу́ дать вам не́сколько сове́тов. Пе́рвое: пиши́те коро́ткое резюме́, не бо́льше одно́й страни́цы. Второ́е: на собесе́довании говори́те о свои́х на́выках, а не то́лько об о́пыте. Студе́нтов без о́пыта мы то́же берём, е́сли они́ отве́тственные. И тре́тье: приходи́те во́время! Опозда́ние у нас счита́ется большо́й оши́бкой.",
+          "voice": "xenia"
+        },
+        "prompt": "Công ty có nhận sinh viên chưa có kinh nghiệm không?",
+        "options": [
+          {
+            "text": "Có, nếu họ có trách nhiệm",
+            "correct": true,
+            "explain": "Студе́нтов без о́пыта мы то́же берём, е́сли они́ отве́тственные."
+          },
+          {
+            "text": "Không bao giờ",
+            "correct": false,
+            "explain": "Bài nói có nhận."
+          },
+          {
+            "text": "Chỉ nhận người thạo tiếng Anh",
+            "correct": false,
+            "explain": "Bài không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Мари́на, я руководи́тель гру́ппы в компа́нии, где рабо́тают пятьсо́т челове́к. Я ча́сто провожу́ собесе́дования и хочу́ дать вам не́сколько сове́тов. Пе́рвое: пиши́те коро́ткое резюме́, не бо́льше одно́й страни́цы. Второ́е: на собесе́довании говори́те о свои́х на́выках, а не то́лько об о́пыте. Студе́нтов без о́пыта мы то́же берём, е́сли они́ отве́тственные. И тре́тье: приходи́те во́время! Опозда́ние у нас счита́ется большо́й оши́бкой.",
+          "voice": "xenia"
+        },
+        "prompt": "Điều gì bị coi là lỗi lớn?",
+        "options": [
+          {
+            "text": "Đến muộn",
+            "correct": true,
+            "explain": "Опозда́ние у нас счита́ется большо́й оши́бкой."
+          },
+          {
+            "text": "Không có kinh nghiệm",
+            "correct": false,
+            "explain": "Bài nói vẫn nhận."
+          },
+          {
+            "text": "Viết sơ yếu lý lịch dài",
+            "correct": false,
+            "explain": "Đó là lời khuyên, không phải «lỗi lớn»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "В кафе́ тре́буется официа́нт.",
+          "voice": "xenia"
+        },
+        "answers": ["В кафе́ тре́буется официа́нт."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: giới thiệu bản thân khi xin việc",
+    "intro": "Nghe mẫu rồi đọc theo. Danh từ -тель nhấn ở gốc; -ся đọc [sə].",
+    "lines": [
+      {
+        "ru": "Я ищу́ подрабо́тку по вечера́м.",
+        "vi": "Mình tìm việc làm thêm buổi tối."
+      },
+      {
+        "ru": "Я свобо́дно владе́ю англи́йским языко́м.",
+        "vi": "Mình thông thạo tiếng Anh."
+      },
+      {
+        "ru": "У меня́ есть на́выки рабо́ты с компью́тером.",
+        "vi": "Mình có kỹ năng dùng máy tính."
+      },
+      {
+        "ru": "Ле́том у меня́ стажиро́вка в ба́нке.",
+        "vi": "Hè này mình đi thực tập ở ngân hàng."
+      },
+      {
+        "ru": "Я уве́рен в себе́.",
+        "vi": "Tôi tự tin vào bản thân."
+      }
+    ],
+    "tasks": [
+      "Bạn gọi điện hỏi về một việc làm thêm. Hỏi ít nhất bốn câu: giờ làm, công việc, lương, thời gian thử việc.",
+      "Giới thiệu bản thân trong một buổi phỏng vấn (1 phút): học gì, có kỹ năng gì, thông thạo ngôn ngữ nào.",
+      "Nói về một nghề bạn muốn làm: người làm nghề đó gọi là gì, nghề đó có được coi là khó không (счита́ется…)."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: thư xin việc ngắn",
+    "exercises": [
+      {
+        "id": "b1-18.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết một thư ngắn 70–110 từ ứng tuyển việc làm thêm hoặc thực tập. Nói vị trí bạn muốn, bạn học gì, kỹ năng, ngôn ngữ, thời gian bạn có thể làm. Dùng ít nhất hai động từ -ся bị động hoặc «người ta» và ít nhất ba danh từ chỉ người.",
+        "sample": "Здра́вствуйте! Меня́ зову́т Лан, я студе́нтка тре́тьего ку́рса. Я прочита́ла объявле́ние, что вам тре́буется помо́щник администра́тора на непо́лный день. Я свобо́дно владе́ю вьетна́мским и англи́йским языка́ми и непло́хо говорю́ по-ру́сски. У меня́ есть на́выки рабо́ты с компью́тером. Ле́том я рабо́тала официа́нткой, поэ́тому зна́ю, как разгова́ривать с посети́телями и покупа́телями. Я отве́тственная и всегда́ прихожу́ во́время. Я могу́ рабо́тать по вечера́м и в выходны́е. Я слы́шала, что в ва́шем кафе́ говоря́т на ра́зных языка́х, и мне э́то о́чень интере́сно. Анке́ту я уже́ запо́лнила. Спаси́бо! Лан.",
+        "sampleTranslation": "Xin chào! Tôi tên là Lan, sinh viên năm thứ ba. Tôi đọc được thông báo là quý quán cần tuyển trợ lý lễ tân bán thời gian. Tôi thông thạo tiếng Việt và tiếng Anh, nói tiếng Nga khá. Tôi có kỹ năng dùng máy tính. Hè vừa rồi tôi làm bồi bàn, nên biết cách nói chuyện với khách. Tôi có trách nhiệm và luôn đến đúng giờ. Tôi có thể làm buổi tối và cuối tuần. Tôi nghe nói ở quán người ta dùng nhiều thứ tiếng, và tôi rất thích điều đó. Tôi đã điền phiếu thông tin. Xin cảm ơn! Lan.",
+        "criteria": [
+          "Có vị trí ứng tuyển, việc học, kỹ năng, ngôn ngữ, thời gian có thể làm.",
+          "Có ít nhất hai câu bị động -ся hoặc «người ta» (động từ ngôi 3 số nhiều).",
+          "Có ít nhất ba danh từ chỉ người, đúng cách (với посети́телями, стать + cách 5…).",
+          "Văn phong lịch sự, từ 70 từ trở lên."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-18.g.sya-passive",
+        "difficulty": 2,
+        "prompt": "Nghề này được coi là rất vất vả.",
+        "answers": [
+          "Э́та профе́ссия счита́ется о́чень тру́дной.",
+          "Э́та рабо́та счита́ется о́чень тру́дной."
+        ],
+        "traps": [
+          {
+            "answer": "Э́та профе́ссия счита́ется о́чень тру́дная.",
+            "explain": "счита́ться + cách 5: тру́дной."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: sinh viên nước ngoài đi làm thêm ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Sinh viên nước ngoài học chính quy ở Nga thường được phép làm thêm trong thời gian rảnh, nhưng quy định cụ thể (giấy tờ, nơi làm, số giờ) thay đổi theo thời gian. Trước khi nhận việc, hãy hỏi phòng hợp tác quốc tế của trường."
+      },
+      {
+        "kind": "p",
+        "text": "Khi phỏng vấn ở Nga, người ta thường hỏi «Расскажи́те о себе́» (Hãy kể về bản thân). Sơ yếu lý lịch thường ngắn và có ảnh. Đến đúng giờ được coi là rất quan trọng."
+      },
+      {
+        "kind": "p",
+        "text": "Việc làm thêm phổ biến của sinh viên: phục vụ quán cà phê, giao hàng, dạy kèm, phiên dịch, làm ở các hội chợ."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam sinh viên cũng hay làm thêm ở quán cà phê hay dạy kèm. Ở Nga, phải chú ý giấy tờ hợp pháp: đừng nhận việc chỉ qua lời hứa miệng."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["động từ НСВ + -ся", "bị động", "Шко́ла стро́ится."],
+        ["ngôi 3 số nhiều, không chủ ngữ", "«người ta»", "Здесь говоря́т по-ру́сски."],
+        ["тре́буется / тре́буются", "cần tuyển", "Тре́буется официа́нт."],
+        ["счита́ться + cách 5", "được coi là", "счита́ется тру́дной"],
+        ["по́льзоваться, владе́ть + cách 5", "dùng; thông thạo", "владе́ю англи́йским языко́м"],
+        ["gốc động từ + -тель", "người làm", "учи́тель, строи́тель, покупа́тель"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-18.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-18.g.sya-passive",
+        "difficulty": 1,
+        "text": "В магази́н [[0]] продаве́ц.",
+        "translation": "Cửa hàng cần tuyển người bán hàng.",
+        "gaps": [
+          {
+            "answers": ["тре́буется"],
+            "options": ["тре́буется", "тре́буются"],
+            "traps": [
+              {
+                "answer": "тре́буются",
+                "explain": "продаве́ц số ít."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-18.g.sya-passive",
+        "difficulty": 1,
+        "text": "Здесь [[0]] цветы́.",
+        "translation": "Ở đây có bán hoa.",
+        "gaps": [
+          {
+            "answers": ["продаю́тся"],
+            "options": ["продаю́тся", "продаётся"],
+            "traps": [
+              {
+                "answer": "продаётся",
+                "explain": "цветы́ số nhiều."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-18.g.sya-passive",
+        "difficulty": 2,
+        "text": "Он счита́ется хоро́шим [[0]].",
+        "translation": "Anh ấy được coi là một tài xế giỏi.",
+        "gaps": [
+          {
+            "answers": ["води́телем"],
+            "options": ["води́телем", "води́тель"],
+            "traps": [
+              {
+                "answer": "води́тель",
+                "explain": "счита́ться + cách 5."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-18.g.suffix-tel",
+        "difficulty": 2,
+        "text": "Тот, кто живёт в го́роде, — [[0]] го́рода.",
+        "translation": "Người sống trong thành phố là cư dân thành phố.",
+        "gaps": [
+          {
+            "answers": ["жи́тель"],
+            "options": ["жи́тель", "зри́тель"],
+            "traps": [
+              {
+                "answer": "зри́тель",
+                "explain": "зри́тель: khán giả."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-18.g.sya-passive",
+        "difficulty": 2,
+        "text": "Здесь [[0]] по-англи́йски.",
+        "translation": "Ở đây người ta nói tiếng Anh.",
+        "gaps": [
+          {
+            "answers": ["говоря́т"],
+            "options": ["говоря́т", "говори́т"],
+            "traps": [
+              {
+                "answer": "говори́т",
+                "explain": "«Người ta» → ngôi 3 số nhiều."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«испыта́тельный срок» là:",
+        "options": [
+          {
+            "text": "thời gian thử việc",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "kỳ thực tập",
+            "correct": false,
+            "explain": "Đó là стажиро́вка."
+          },
+          {
+            "text": "việc làm thêm",
+            "correct": false,
+            "explain": "Đó là подрабо́тка."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Người đến bảo tàng gọi là:",
+        "options": [
+          {
+            "text": "посети́тель",
+            "correct": true,
+            "explain": "посети́ть + -тель."
+          },
+          {
+            "text": "покупа́тель",
+            "correct": false,
+            "explain": "Người mua."
+          },
+          {
+            "text": "строи́тель",
+            "correct": false,
+            "explain": "Người xây."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-18.g.sya-passive",
+        "difficulty": 2,
+        "source": "Здесь стро́ят но́вый университе́т.",
+        "task": "Chuyển sang câu bị động với -ся.",
+        "answers": ["Здесь стро́ится но́вый университе́т.", "Но́вый университе́т стро́ится здесь."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-18.g.sya-passive",
+        "difficulty": 2,
+        "prompt": "Mình thông thạo tiếng Anh.",
+        "answers": [
+          "Я свобо́дно владе́ю англи́йским языко́м.",
+          "Я владе́ю англи́йским языко́м.",
+          "Я хорошо́ владе́ю англи́йским языко́м."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-18.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-18.g.sya-passive",
+        "difficulty": 2,
+        "explain": "Chủ ngữ số ít (анке́та) → заполня́ется.",
+        "sentence": "Анке́та заполня́ются на ру́сском языке́.",
+        "errorIndex": 1,
+        "corrections": ["заполня́ется"],
+        "translation": "Phiếu được điền bằng tiếng Nga.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

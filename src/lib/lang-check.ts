@@ -33,7 +33,7 @@ export const LATIN_ALLOW = new Set([
   'apache', 'playwright', 'lighthouse', 'workbox', 'core', 'free', 'software', 'wiktionary',
   'tatoeba', 'whisper', 'praat', 'parselmouth', 'openrussian', 'lingua', 'libre', 'wikimedia',
   // Tên người, địa danh, tên chữ cái Hy Lạp, chuyển tự Latin của câu Nga (в парк → «vơ park»).
-  'maxim', 'maria', 'saint', 'petersburg', 'london', 'gardens', 'sigma', 'park',
+  'maxim', 'maria', 'marina', 'saint', 'petersburg', 'london', 'gardens', 'sigma', 'park',
   // Tên trình duyệt, hệ điều hành; từ mượn kỹ thuật.
   'safari', 'chrome', 'firefox', 'android', 'iphone', 'cookie', 'tab',
 ]);

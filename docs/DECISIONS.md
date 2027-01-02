@@ -991,3 +991,138 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Không** đóng gói công cụ nào vào app; trang duyệt chỉ đọc file mẫu tĩnh (`data/common/review-sample.json`, cache
       lúc chạy khi mở trang, không tải trước cho người học).
     - **Tatoeba không dùng** (QUESTIONS câu 20).
+
+68. **B1 bắt đầu: khối «Học tập» B1-01…B1-04, ngân hàng xếp lớp B2, từ điển B2** (PR 3b-1, 2026-12-27; theo
+    `docs/PLAN-B1.md`).
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25–27 bài luyện, bài kiểm tra cuối 10 câu, hội thoại 180–210 từ, chỉ
+      giọng nữ (kseniya, xenia, baya). Tính từ ngắn ⁺ (B1-03) dạy theo mục 3 của kế hoạch; `content/config/levels.json`
+      đặt `unitsPlanned: 30` cho B1.
+    - **Mạch truyện:** kế hoạch ghi «Lan vào khoa dự bị». Nhưng ở A2 Lan đã giới thiệu mình là sinh viên năm ba, nên
+      ở B1 Lan vẫn là sinh viên năm ba và kèm một nhân vật mới, **Линь**, học viên khoa dự bị. Giữ được sự liền mạch với
+      A2 mà vẫn có người mới đến để giới thiệu trường, lịch thi, nội quy.
+    - **Ngân hàng xếp lớp B2** (`content/placement/b2.json`, 40 câu: 10 từ vựng, 10 ngữ pháp, 10 đọc trên 4 đoạn, 10 nghe
+      có audio): `validate:content` yêu cầu ngân hàng của cấp kế tiếp ngay khi một cấp có nội dung (như A2 → B1 trước
+      đây). Câu B2 cần một số từ chưa có trong Unit nào, nên thêm **`content/lexicon/b2.json`**; từ nào sau này vào Unit
+      B2 thì chuyển sang Unit đó.
+    - **Từ điển B1** (`content/lexicon/b1.json`): từ dùng trong ví dụ, ghi chú, bài nghe mà không nằm trong 25 từ mới (tên
+      riêng, số thứ tự, từ thường gặp như проси́ть, горя́чий). успе́ть, привы́кнуть, специа́льность chuyển từ lexicon vào
+      từ mới của B1-01, B1-04; пятна́дцатый, мно́гие, програ́мма chuyển từ lexicon B2 xuống B1 vì bài B1 dùng.
+    - **Soát:** validate --strict sạch; verify:stress: dạng của пересда́ть, специалите́т không có trong nguồn nào, giữ theo
+      сдать. (Đính chính ở PR 3b-2: lúc đẩy nhánh 3b-1, báo cáo vẫn còn 8 dạng lệch chưa sửa, như сере́дина → середи́на; xem mục 69.)
+      verify:cross: LanguageTool bắt «Коменда́нт разреши́ла» (văn viết chuẩn cần giống đực) → đổi chủ ngữ thành
+      Ве́ра Ива́новна ở 4 chỗ và sửa ghi chú từ коменда́нт; 1 cảnh báo văn phong (hai кото́рый trong bài nghe B1-04, cố ý)
+      và cụm «сдать с пе́рвого ра́за» ghi lý do; dịch ngược báo 15 câu B1, đọc lại đều do mô hình dịch sai ngày tháng
+      hoặc từ chuyên ngành, ghi lý do vào `content/verify/backtranslate-ignore.json`; Whisper và ИК xem `docs/PROGRESS.md` mục 3b-1.
+    - **Văn hoá:** chưa đối chiếu được hai nguồn cho từng dữ kiện (mạng lúc soạn không mở được trang tham khảo). Ghi
+      rõ trong `docs/sources/b1.md`, viết dữ kiện chung chung, không có số liệu; chờ người kiểm.
+    - **Duyệt mẫu:** thêm khối `b1-hoc-tap` vào `content/verify/review-blocks.json`. Theo mục 8.3, Unit đầu khối (B1-01)
+      duyệt toàn bộ.
+69. **B1 khối «Con người»: B1-05…B1-08** (PR 3b-2, 2026-12-27; theo `docs/PLAN-B1.md`).
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, bài kiểm tra cuối 10 câu, chỉ giọng nữ: B1-05
+      «Каки́е они́?» (кото́рый ở đủ 6 cách, giới từ trước кото́рый; ИК-5 khi khen chê), B1-06 «Мы познако́мились в
+      Москве́» (-ся tương hỗ, друг дру́га; đuôi -тся / -ться), B1-07 «Жизнь замеча́тельной же́нщины» (пока́, пока́ не, как
+      то́лько, по́сле того́ как, до того́ как, пе́ред тем как; ngữ điệu câu phức dài), B1-08 «Семья́ и поколе́ния» (свой ở
+      đủ 6 cách, весь, ка́ждый, любо́й; ИК-3 và ИК-4 trong câu hỏi).
+    - **B1-07 là tiểu sử người thật** (nhà toán học Со́фья Ковале́вская, 1850–1891; bài nghe về А́нна Па́влова). Chọn vì
+      kế hoạch cần một tiểu sử để dạy liên từ thời gian, và người học Việt ít biết về hai người phụ nữ này. Chỉ dùng dữ
+      kiện phổ thông, không trích văn bản nào. Chưa đối chiếu được nguồn (ru.wikisource.org trả lỗi 429 suốt phiên
+      soạn), nên mọi năm tháng ghi «chưa kiểm» trong `docs/sources/b1.md`, kèm gợi ý nguồn hết bản quyền để kiểm.
+    - **Từ vựng:** trùng отноше́ние với A2-24 nên B1-06 dùng знако́мить; пока́ đã có ở A1 nên không làm từ mới ở B1-07,
+      chỉ dạy nghĩa liên từ trong phần ngữ pháp. Từ phụ (tên riêng, tên nước, động từ trong ví dụ) thêm vào
+      `content/lexicon/b1.json`.
+    - **Sửa lỗi tồn từ 3b-1** (verify:stress bắt): середи́на (B1-02, 4 dạng), Хано́е, родно́й (B1-04), измени́вшие (ngân
+      hàng xếp lớp B2). Ở B1-03, lựa chọn sai thứ ba của câu kiểm tra 4 bị gõ nhầm thành «за́нята» (trùng đáp án đúng nếu
+      bỏ trọng âm); đổi thành за́нято cho khớp lời giải thích đã viết. Câu «không có dạng lệch» ở mục 68 là sai, đã
+      đính chính.
+    - **Biến thể:** nguồn còn ghi поддержива́ть; ghi chú ở B1-06 nói rõ cách nhấn phổ biến là подде́рживать.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-2.
+    - **Duyệt mẫu:** thêm khối `b1-con-nguoi`; Unit đầu khối (B1-05) duyệt toàn bộ.
+
+70. **B1 khối «Chuyển động có tiền tố», phần 1: B1-09…B1-11** (PR 3b-3a, 2026-12-27; theo `docs/PLAN-B1.md`).
+    - **Tách 3b-3 làm hai PR**, như kế hoạch cho phép: 3b-3a gồm B1-09, B1-10, B1-11 và bốn cảnh mới про- / об- / под- /
+      от-; 3b-3b gồm B1-12, B1-13 và cảnh с- / раз-. Lý do: năm Unit cùng lúc cộng audio và soát quá lớn cho một lần duyệt.
+    - **Ba Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-09 «Как пройти́?»
+      (про-, пере-, об-; ми́мо, вокру́г + cách 2, че́рез + cách 4; trọng âm quá khứ прошла́), B1-10 «Подъе́хать к до́му»
+      (под-, от-, до-; к / от với người; ъ sau tiền tố), B1-11 «Что ты принесла́?» (нести́ / вести́ / везти́ có tiền tố; ё
+      trong принёс, привёз). Mỗi Unit có 8–9 vòng cho trò «Động từ chuyển động».
+    - **Trò chơi:** thêm 4 kiểu đường đi `pass` (про-), `circle` (об-), `approach` (под-), `away` (от-) vào schema
+      `motionRound`, mỗi kiểu một hình SVG và chú thích tiếng Việt riêng; test đơn vị kiểm 12 kiểu hình khác nhau.
+    - **Từ vựng:** пройти́, подойти́ chuyển từ `content/lexicon/b1.json` sang từ mới. принести́ ở lại `lexicon/a2.json` vì
+      truyện đọc A2 đã dùng; B1-11 dạy nó trong phần ngữ pháp. гриб đã có ở A0-03 nên B1-11 dùng мали́на. Các động từ НСВ
+      chỉ nhắc trong ghi chú (относи́ть, уноси́ть…) thêm vào lexicon B1. B1-07 bỏ «прошло́» (đổi thành «где она́ жила́ в
+      де́тстве») để không dùng пройти́ trước khi học. Thêm 'marina' vào danh sách tên riêng Latin được phép.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện 4 trọng âm sai của chính bài mới (жда́ла, положи́м, сумо́к, забра́ла)
+      trước khi sinh audio cuối; đã sửa thành ждала́, поло́жим, су́мок, забрала́. «про́шла» là lựa chọn sai cố ý.
+    - **Văn hoá:** địa chỉ ко́рпус / строе́ние, taxi qua ứng dụng, dây an toàn ghế sau, да́ча và đi hái nấm. Ghi «chưa
+      kiểm» trong `docs/sources/b1.md`.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-3a. **Duyệt mẫu:** thêm khối `b1-chuyen-dong`; Unit đầu khối (B1-09) duyệt
+      toàn bộ.
+
+71. **B1 khối «Chuyển động có tiền tố», phần 2: B1-12, B1-13** (PR 3b-3b, 2026-12-27; theo `docs/PLAN-B1.md`).
+    - **Chủ dự án yêu cầu làm liên tục** (2026-12-27): soạn hết B1 không dừng giữa các khối, mỗi khối một nhánh tách từ
+      nhánh trước, chỉ gửi link compare của nhánh mới nhất sau mỗi 2–3 khối để mở một PR gộp. Câu hỏi không gấp ghi vào
+      `docs/QUESTIONS.md` và làm theo phương án đề xuất.
+    - **Hai Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-12 «Встре́ча
+      выпускнико́в» (с-…-ся tụ lại, раз-…-ся toả ra; съе́здить / сходи́ть / сбе́гать «đi một chuyến rồi về»; сойти́,
+      спусти́ться / подня́ться; с trước phụ âm hữu thanh đọc [z]), B1-13 «Вре́мя лети́т» (nghĩa bóng: идёт дождь, вре́мя
+      лети́т, (кому́) идёт, часы́ спеша́т / отстаю́т; cụm cố định вы́йти за́муж, прийти́ в го́лову, уйти́ на пе́нсию…; ngữ điệu
+      kể chuyện). B1-12 có 8 vòng cho trò «Động từ chuyển động»; B1-13 không có vòng vì nghĩa bóng không vẽ được thành
+      đường đi.
+    - **Trò chơi:** thêm 2 kiểu đường đi `gather` (с-…-ся: nhiều mũi tên dồn về một điểm) và `scatter` (раз-…-ся: toả ra
+      từ một điểm). Đủ sáu cảnh про-, об-, под-, от-, с-, раз- mà PLAN-B1 mục 7 đề ra.
+    - **Cặp thể:** съе́хаться / разъе́хаться và спусти́ться / подня́ться là cặp nghĩa ngược, không phải cặp thể, nên không
+      đánh dấu `aspectPair`; cặp thể thật (поднима́ться, спуска́ться) thêm vào lexicon B1.
+    - **Minh hoạ:** mỗi Unit trong một cấp phải có hình riêng; B1-12 dùng `guests`, B1-13 dùng `weather`.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện Ха́ное, сво́их trong bài viết mẫu B1-13; đã sửa thành Хано́е, свои́х
+      trước khi sinh audio.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-3b. **Duyệt mẫu:** khối `b1-chuyen-dong` nay gồm B1-09…B1-13.
+
+72. **B1 khối «Mệnh lệnh, phủ định, giả định, что́бы»: B1-14…B1-17** (PR 3b-4, 2026-12-27; theo `docs/PLAN-B1.md`).
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-14 «Сове́ты
+      врача́» (thể của mệnh lệnh: СВ cho một việc cụ thể, НСВ cho thói quen, lời mời, lời giục; не + НСВ khi cấm hoặc
+      khuyên đừng; ИК-2 trong mệnh lệnh), B1-15 «Не забу́дь!» (не + СВ là lời cảnh báo điều không cố ý: не упади́!,
+      смотри́ не…; не на́до + НСВ; ИК-2 / ИК-3), B1-16 «Е́сли бы я была́…» (е́сли бы + quá khứ cho điều không có thật, so
+      với е́сли + tương lai của A2-19; бы trong lời ước, lời khuyên, lời nhờ lịch sự; бы không nhấn), B1-17 «Я хочу́,
+      что́бы…» (cùng chủ ngữ → nguyên thể, khác chủ ngữ → что́бы + quá khứ; lời nhờ gián tiếp; что́бы chỉ mục đích; что́бы
+      / что / что бы; ч + т đọc [ʂt]).
+    - **Minh hoạ:** `clinic`, `suitcase`, `space`, `neighbors` (mỗi Unit trong cấp một hình riêng).
+    - **Cặp thể:** разби́ть, проли́ть, заряди́ть, проспа́ть ở B1-15 trỏ tới dạng НСВ mới thêm vào lexicon B1 (разбива́ть,
+      пролива́ть, заряжа́ть, просыпа́ть) để cặp hai chiều. пожела́ть, покорми́ть không đánh dấu cặp vì dạng НСВ (жела́ть,
+      корми́ть) đã có ở A2 mà chưa trỏ lại; không sửa bài A2 trong khối này.
+    - **Dạng từ:** pymorphy3 chỉ biết quá khứ «промокну́л» cho промо́кнуть, trong khi dạng chuẩn là промо́к, промо́кла
+      (từ điển chính tả). Không ghi bảng quá khứ của từ này để khỏi báo sai; dạng chuẩn nêu trong ghi chú của từ.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện 6 trọng âm sai trong bản nháp (По́нятно, остали́сь, подаро́к,
+      проветри́вайте, просту́диться, са́ма) và 2 dạng không chuẩn (заря́дишь, заря́дят); đã sửa thành Поня́тно, оста́лись,
+      пода́рок, прове́тривайте, простуди́ться, сама́, заряди́шь, зарядя́т trước khi sinh audio. Validator bắt «Ха-ха» không
+      dấu và «что-то» thiếu trọng âm; đã viết lại câu hoặc thêm dấu (что́-то).
+    - **Văn hoá:** bảo hiểm y tế và giấy chứng nhận ốm, số 103 / 112, chữa cảm dân gian; «присе́сть на доро́жку»; truyện
+      «Ска́зка о рыбаке́ и ры́бке» (Пу́шкин, 1833, hết bản quyền; chỉ kể tóm tắt, không trích); điều ước đêm Giao thừa; giấy
+      báo tiền nhà, tục cho mèo vào nhà mới trước. Ghi «chưa kiểm» trong `docs/sources/b1.md`.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-4. **Duyệt mẫu:** thêm khối `b1-menh-lenh`; Unit đầu khối (B1-14) duyệt
+      toàn bộ.
+
+73. **B1 khối «Công việc»: B1-18…B1-21** (PR 3b-5, 2026-12-27; theo `docs/PLAN-B1.md`). Mục 73 dành cho nhánh
+    `toc-do-audio-de-bai` (tốc độ audio, đề bài tiếng Nga) tách từ `main`.
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-18 «Ищу́
+      рабо́ту» (-ся mang nghĩa bị động: здесь говоря́т → говори́тся, дом стро́ится; hậu tố chỉ người -тель, -ница, -чик /
+      -щик, -ист; trọng âm của danh từ -тель), B1-19 «В о́фисе» (стоя́ть – ста́вить, лежа́ть – класть, висе́ть – ве́шать;
+      dạng ngắn chỉ trạng thái; phụ âm đôi và [ʂː]), B1-20 «Официа́льное письмо́» (bố cục thư trang trọng, cặp từ thường
+      ngày → trang trọng; ngắt nhịp khi đọc thư), B1-21 «По-мо́ему…» (хотя́, несмотря́ на, одна́ко; bày tỏ, đồng ý, phản
+      bác; ИК-3 khi hỏi lại).
+    - **Minh hoạ:** `work`, `desk`, `message`, `speech`.
+    - **Chuyển cấp từ vựng:** уважа́емый, несмотря́, одна́ко, вы́вод, сомнева́ться, большинство́, связь nằm trong lexicon B2
+      (thêm ở 3b-1 cho ngân hàng xếp lớp B2) nhưng là từ học ở B1-20, B1-21. Đã bỏ khỏi `content/lexicon/b2.json`: sáu từ
+      trở thành từ mới trong Unit, несмотря́ và связь chuyển sang lexicon B1. Vì vậy 7 audio câu xếp lớp B2 có chứa các từ
+      này được sinh lại trong thư mục `public/audio/b1` (cùng nội dung, thư mục theo cấp từ khó nhất).
+    - **Validator:** «из-за», «из-под» được phép không có dấu trọng âm (giới từ ghép không nhấn, trọng âm rơi vào từ
+      sau), như обо, изо đã có. Từ «ложи́ть» có trong lexicon B1 với ghi chú «dạng KHÔNG chuẩn, nên tránh» vì bài B1-19
+      nhắc người học tránh nó; mục từ không có bảng dạng.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện 5 trọng âm sai trong bản nháp (наве́сти, наво́дишь, наво́дят,
+      благода́рю, у́стал); đã sửa thành навести́, наводи́шь, наводя́т, благодарю́, уста́л trước khi sinh audio. Validator bắt
+      hai mục từ trùng id với A2 (откры́т, закры́т dạng ngắn trùng id động từ откры́ть, закры́ть): đổi id thành
+      `otkryt-short`, `zakryt-short`. Câu nghe trọng âm руководи́тель có ba lựa chọn trùng nhau khi bỏ dấu: đổi sang chọn
+      âm tiết được nhấn.
+    - **Văn hoá:** làm thêm của sinh viên nước ngoài, phỏng vấn; чаепи́тие và гардеро́б ở văn phòng; заявле́ние, viết hoa
+      Вы; ста́роста và thói quen tranh luận. Ghi «chưa kiểm» trong `docs/sources/b1.md`.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-5. **Duyệt mẫu:** thêm khối `b1-cong-viec`; Unit đầu khối (B1-18) duyệt
+      toàn bộ.

@@ -1,0 +1,2036 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-02",
+  "level": "b1",
+  "order": 2,
+  "titleRu": "Расписа́ние и экза́мены",
+  "titleVi": "Lịch học, thi cử · ngày tháng, с… по…, số đếm ở cách 2, 6",
+  "minutes": 55,
+  "art": "clock",
+  "topics": ["học tập", "thi cử", "thời gian"],
+  "goals": [
+    "Hỏi và nói ngày tháng: Како́е сего́дня число́? Како́го числа́ экза́мен?",
+    "Nói khoảng thời gian với с… по… và с… до…, в середи́не, за… до….",
+    "Dùng số đếm ở cách 2 và cách 6: о́коло трёх часо́в, о пяти́ экза́менах.",
+    "Hiểu lịch thi, thông báo của văn phòng khoa; viết thư xin đổi lịch thi.",
+    "Nghe được số khi nói nhanh: двена́дцать, шестна́дцать, два́дцать."
+  ],
+  "vocab": [
+    {
+      "id": "zachyot",
+      "ru": "зачёт",
+      "ipa": "zɐˈt͡ɕɵt",
+      "vi": ["bài kiểm tra đạt / không đạt (không chấm điểm)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "зачёта",
+        "nomPl": "зачёты"
+      },
+      "note": "сдать зачёт: qua bài kiểm tra; получи́ть зачёт: được ghi «đạt».",
+      "examples": [
+        {
+          "ru": "Сего́дня у нас зачёт по исто́рии.",
+          "vi": "Hôm nay chúng tôi có bài kiểm tra lịch sử (đạt / không đạt)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peresdavat",
+      "ru": "пересдава́ть",
+      "ipa": "pʲɪrʲɪzdɐˈvatʲ",
+      "vi": ["thi lại"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "peresdat",
+      "forms": {
+        "pres1sg": "пересдаю́",
+        "pres2sg": "пересдаёшь",
+        "pres3pl": "пересдаю́т",
+        "pastM": "пересдава́л",
+        "pastF": "пересдава́ла",
+        "pastPl": "пересдава́ли"
+      },
+      "note": "Chia như дава́ть: пересдаю́, пересдаёшь, пересдаю́т (mất -ва-).",
+      "examples": [
+        {
+          "ru": "Мно́гие студе́нты пересдаю́т э́тот экза́мен.",
+          "vi": "Nhiều sinh viên phải thi lại môn này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "peresdat",
+      "ru": "пересда́ть",
+      "ipa": "pʲɪrʲɪˈzdatʲ",
+      "vi": ["thi lại (và qua)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "peresdavat",
+      "forms": {
+        "pres1sg": "пересда́м",
+        "pres2sg": "пересда́шь",
+        "pres3pl": "пересдаду́т",
+        "pastM": "пересда́л",
+        "pastF": "пересдала́",
+        "pastPl": "пересда́ли"
+      },
+      "note": "Chia như дать: пересда́м, пересда́шь, пересда́ст, пересдади́м, пересдади́те, пересдаду́т.",
+      "examples": [
+        {
+          "ru": "Я пересдала́ экза́мен на «хорошо́».",
+          "vi": "Tôi đã thi lại và được điểm «khá»."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ustnyj",
+      "ru": "у́стный",
+      "ipa": "ˈusnɨj",
+      "vi": ["vấn đáp, nói"],
+      "pos": "adj",
+      "forms": {
+        "fem": "у́стная",
+        "neut": "у́стное",
+        "plural": "у́стные"
+      },
+      "viNote": "Chữ т đứng giữa с và н không đọc: [ˈusnɨj].",
+      "examples": [
+        {
+          "ru": "За́втра у меня́ у́стный экза́мен.",
+          "vi": "Ngày mai tôi thi vấn đáp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pismennyj",
+      "ru": "пи́сьменный",
+      "ipa": "ˈpʲisʲmʲɪnːɨj",
+      "vi": ["viết (bằng văn bản)"],
+      "pos": "adj",
+      "forms": {
+        "fem": "пи́сьменная",
+        "neut": "пи́сьменное",
+        "plural": "пи́сьменные"
+      },
+      "note": "пи́сьменный стол: bàn làm việc, bàn học.",
+      "examples": [
+        {
+          "ru": "Пи́сьменный экза́мен дли́тся три часа́.",
+          "vi": "Bài thi viết kéo dài ba tiếng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rezultat",
+      "ru": "результа́т",
+      "ipa": "rʲɪzʊlʲˈtat",
+      "vi": ["kết quả"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "результа́та",
+        "nomPl": "результа́ты"
+      },
+      "examples": [
+        {
+          "ru": "Результа́ты экза́мена бу́дут в пя́тницу.",
+          "vi": "Kết quả thi sẽ có vào thứ sáu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ball",
+      "ru": "балл",
+      "ipa": "baɫ",
+      "vi": ["điểm (số điểm)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ба́лла",
+        "nomPl": "ба́ллы"
+      },
+      "note": "балл là số điểm (90 ба́ллов); оце́нка là mức điểm (пять, «отли́чно»).",
+      "examples": [
+        {
+          "ru": "На те́сте я получи́ла девяно́сто ба́ллов.",
+          "vi": "Bài test tôi được chín mươi điểm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "para",
+      "ru": "па́ра",
+      "ipa": "ˈparə",
+      "vi": ["tiết học đôi ở đại học (90 phút)", "đôi, cặp"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "па́ры",
+        "nomPl": "па́ры"
+      },
+      "note": "Ở đại học Nga, một «па́ра» gồm hai tiết 45 phút. пе́рвая па́ра: ca học đầu tiên.",
+      "examples": [
+        {
+          "ru": "Сего́дня у нас три па́ры.",
+          "vi": "Hôm nay chúng tôi có ba tiết đôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dekanat",
+      "ru": "декана́т",
+      "ipa": "dʲɪkɐˈnat",
+      "vi": ["văn phòng khoa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "декана́та"
+      },
+      "note": "дека́н: trưởng khoa; декана́т: văn phòng của khoa.",
+      "examples": [
+        {
+          "ru": "Расписа́ние мо́жно узна́ть в декана́те.",
+          "vi": "Có thể xem thời khoá biểu ở văn phòng khoa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "konsultatsiya",
+      "ru": "консульта́ция",
+      "ipa": "kənsʊlʲˈtat͡sɨjə",
+      "vi": ["buổi giải đáp (trước kỳ thi), sự tư vấn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "консульта́ции",
+        "nomPl": "консульта́ции"
+      },
+      "examples": [
+        {
+          "ru": "Консульта́ция бу́дет за два дня до экза́мена.",
+          "vi": "Buổi giải đáp sẽ diễn ra hai ngày trước kỳ thi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "seredina",
+      "ru": "середи́на",
+      "ipa": "sʲɪˈrʲedʲɪnə",
+      "vi": ["giữa (thời gian, không gian)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "середи́ны"
+      },
+      "note": "в нача́ле / в середи́не / в конце́ + cách 2: в середи́не ма́я.",
+      "examples": [
+        {
+          "ru": "Пересда́ть мо́жно в середи́не февраля́.",
+          "vi": "Có thể thi lại vào giữa tháng hai."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prodolzhatsya",
+      "ru": "продолжа́ться",
+      "ipa": "prədɐɫˈʐat͡sə",
+      "vi": ["kéo dài, tiếp diễn"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres3pl": "продолжа́ются",
+        "pastM": "продолжа́лся",
+        "pastF": "продолжа́лась",
+        "pastPl": "продолжа́лись"
+      },
+      "note": "Việc tự tiếp diễn → -ся: Ле́кция продолжа́ется. Người làm tiếp → продолжа́ть: Преподава́тель продолжа́ет ле́кцию.",
+      "examples": [
+        {
+          "ru": "Се́ссия продолжа́ется ме́сяц.",
+          "vi": "Kỳ thi kéo dài một tháng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dlitsya",
+      "ru": "дли́ться",
+      "ipa": "ˈdlʲit͡sə",
+      "vi": ["kéo dài (bao lâu)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres3pl": "для́тся",
+        "pastM": "дли́лся",
+        "pastF": "дли́лась",
+        "pastPl": "дли́лись"
+      },
+      "note": "Thường dùng ngôi 3 với từ chỉ thời lượng ở cách 4: дли́тся час, дли́лся ме́сяц.",
+      "examples": [
+        {
+          "ru": "Па́ра дли́тся девяно́сто мину́т.",
+          "vi": "Một tiết đôi kéo dài chín mươi phút."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "data",
+      "ru": "да́та",
+      "ipa": "ˈdatə",
+      "vi": ["ngày tháng (cụ thể)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "да́ты",
+        "nomPl": "да́ты"
+      },
+      "examples": [
+        {
+          "ru": "Кака́я да́та экза́мена?",
+          "vi": "Kỳ thi vào ngày nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odinnadtsatyj",
+      "ru": "оди́ннадцатый",
+      "ipa": "ɐˈdʲinːət͡sətɨj",
+      "vi": ["thứ mười một"],
+      "pos": "num",
+      "viNote": "Chữ д trong -дцат- không đọc rõ: [ɐˈdʲinːət͡sətɨj].",
+      "examples": [
+        {
+          "ru": "Экза́мен оди́ннадцатого января́.",
+          "vi": "Kỳ thi vào ngày mười một tháng một."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dvenadtsatyj",
+      "ru": "двена́дцатый",
+      "ipa": "dvʲɪˈnat͡sətɨj",
+      "vi": ["thứ mười hai"],
+      "pos": "num",
+      "examples": [
+        {
+          "ru": "Двена́дцатое декабря́ — мой день рожде́ния.",
+          "vi": "Ngày mười hai tháng mười hai là sinh nhật tôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "povtorenie",
+      "ru": "повторе́ние",
+      "ipa": "pəftɐˈrʲenʲɪje",
+      "vi": ["sự ôn tập"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "повторе́ния"
+      },
+      "note": "Câu tục ngữ quen thuộc của học sinh Nga.",
+      "examples": [
+        {
+          "ru": "Повторе́ние — мать уче́ния.",
+          "vi": "Ôn tập là mẹ của sự học (tục ngữ)."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podgotovka",
+      "ru": "подгото́вка",
+      "ipa": "pədɡɐˈtofkə",
+      "vi": ["sự chuẩn bị, ôn thi"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "подгото́вки"
+      },
+      "note": "подгото́вка к + cách 3: к экза́мену, к се́ссии.",
+      "examples": [
+        {
+          "ru": "На подгото́вку к экза́мену ну́жно мно́го вре́мени.",
+          "vi": "Ôn thi cần nhiều thời gian."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zimnij",
+      "ru": "зи́мний",
+      "ipa": "ˈzʲimnʲɪj",
+      "vi": ["thuộc mùa đông"],
+      "pos": "adj",
+      "forms": {
+        "fem": "зи́мняя",
+        "neut": "зи́мнее",
+        "plural": "зи́мние"
+      },
+      "note": "Tính từ mềm như ле́тний: зи́мняя, зи́мнее, зи́мние.",
+      "examples": [
+        {
+          "ru": "Зи́мняя се́ссия начина́ется в январе́.",
+          "vi": "Kỳ thi mùa đông bắt đầu vào tháng một."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "srok",
+      "ru": "срок",
+      "ipa": "srok",
+      "vi": ["thời hạn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сро́ка",
+        "nomPl": "сро́ки"
+      },
+      "note": "в срок: đúng hạn.",
+      "examples": [
+        {
+          "ru": "Срок сда́чи рабо́ты — пя́тница.",
+          "vi": "Hạn nộp bài là thứ sáu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poseshchat",
+      "ru": "посеща́ть",
+      "ipa": "pəsʲɪˈɕːatʲ",
+      "vi": ["tham dự, đến (lớp, bảo tàng)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "посеща́ю",
+        "pres2sg": "посеща́ешь",
+        "pres3pl": "посеща́ют",
+        "pastM": "посеща́л",
+        "pastF": "посеща́ла",
+        "pastPl": "посеща́ли"
+      },
+      "note": "Văn trang trọng hơn ходи́ть на: посеща́ть заня́тия = ходи́ть на заня́тия.",
+      "examples": [
+        {
+          "ru": "Я посеща́ю все ле́кции.",
+          "vi": "Tôi đi học đầy đủ các buổi giảng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "propuskat",
+      "ru": "пропуска́ть",
+      "ipa": "prəpʊˈskatʲ",
+      "vi": ["bỏ (buổi học), nghỉ"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "propustit",
+      "forms": {
+        "pres1sg": "пропуска́ю",
+        "pres2sg": "пропуска́ешь",
+        "pres3pl": "пропуска́ют",
+        "pastM": "пропуска́л",
+        "pastF": "пропуска́ла",
+        "pastPl": "пропуска́ли"
+      },
+      "examples": [
+        {
+          "ru": "Не пропуска́й ле́кции!",
+          "vi": "Đừng bỏ buổi giảng!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "propustit",
+      "ru": "пропусти́ть",
+      "ipa": "prəpʊˈsʲtʲitʲ",
+      "vi": ["bỏ lỡ, nghỉ (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "propuskat",
+      "forms": {
+        "pres1sg": "пропущу́",
+        "pres2sg": "пропу́стишь",
+        "pres3pl": "пропу́стят",
+        "pastM": "пропусти́л",
+        "pastF": "пропусти́ла",
+        "pastPl": "пропусти́ли"
+      },
+      "note": "Ngôi 1: пропущу́ (с và т đổi thành щ).",
+      "examples": [
+        {
+          "ru": "Я пропусти́ла одно́ заня́тие.",
+          "vi": "Tôi đã nghỉ một buổi học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "udovletvoritelno",
+      "ru": "удовлетвори́тельно",
+      "ipa": "ʊdəvlʲɪtvɐˈrʲitʲɪlʲnə",
+      "vi": ["đạt, trung bình (điểm 3)"],
+      "pos": "adv",
+      "note": "Thang điểm Nga: пять — «отли́чно», четы́ре — «хорошо́», три — «удовлетвори́тельно», два — không đạt.",
+      "examples": [
+        {
+          "ru": "Он сдал экза́мен на «удовлетвори́тельно».",
+          "vi": "Cậu ấy thi được điểm «trung bình»."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polovina",
+      "ru": "полови́на",
+      "ipa": "pəɫɐˈvʲinə",
+      "vi": ["một nửa"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "полови́ны"
+      },
+      "note": "полови́на + cách 2. Động từ sau полови́на thường ở giống cái số ít: полови́на сдала́.",
+      "examples": [
+        {
+          "ru": "Полови́на гру́ппы уже́ сдала́ зачёт.",
+          "vi": "Một nửa nhóm đã qua bài kiểm tra."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Lịch thi học kỳ",
+    "situation": "Masha và Lan là bạn cùng nhóm năm ba. Lịch thi học kỳ mùa đông vừa có.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên năm ba",
+        "voice": "kseniya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng nhóm",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Лан, ты ви́дела расписа́ние се́ссии? Его́ уже́ мо́жно посмотре́ть в декана́те.",
+        "vi": "Lan ơi, cậu xem lịch thi chưa? Xem ở văn phòng khoa được rồi đấy."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Нет ещё. Когда́ начина́ется се́ссия?",
+        "vi": "Chưa. Khi nào bắt đầu kỳ thi?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Снача́ла зачёты: с двена́дцатого по два́дцать восьмо́е декабря́. А экза́мены — с девя́того по тридца́тое января́.",
+        "vi": "Đầu tiên là các bài kiểm tra: từ mười hai đến hết hai mươi tám tháng mười hai. Còn thi thì từ mùng chín đến hết ba mươi tháng một."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ско́лько у нас экза́менов?",
+        "vi": "Mình có bao nhiêu môn thi?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Четы́ре экза́мена и пять зачётов. Пе́рвый экза́мен, по исто́рии, — девя́того января́ в де́сять утра́.",
+        "vi": "Bốn môn thi và năm bài kiểm tra. Môn thi đầu tiên, lịch sử, vào mùng chín tháng một lúc mười giờ sáng."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Э́то у́стный экза́мен?",
+        "vi": "Môn đó thi vấn đáp à?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Да, у́стный. Берёшь биле́т, гото́вишься полчаса́ и отвеча́ешь. А экза́мен по эконо́мике пи́сьменный, он дли́тся три часа́.",
+        "vi": "Ừ, vấn đáp. Bốc đề, chuẩn bị nửa tiếng rồi trả lời. Còn môn kinh tế thi viết, kéo dài ba tiếng."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Три часа́! А когда́ консульта́ции?",
+        "vi": "Ba tiếng! Thế khi nào có buổi giải đáp?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Обы́чно за два дня до экза́мена. Консульта́ция по исто́рии — седьмо́го января́.",
+        "vi": "Thường là hai ngày trước khi thi. Buổi giải đáp môn lịch sử vào mùng bảy tháng một."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Седьмо́го? Но седьмо́го — пра́здник, Рождество́!",
+        "vi": "Mùng bảy á? Nhưng hôm đó là ngày lễ, Giáng sinh mà!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ой, пра́вда. Наве́рное, восьмо́го. Я спрошу́ в декана́те.",
+        "vi": "Ồ, đúng thật. Chắc là mùng tám. Mình sẽ hỏi văn phòng khoa."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А е́сли я не сдам экза́мен?",
+        "vi": "Nhỡ mình thi trượt thì sao?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Мо́жно пересда́ть в середи́не февраля́. Но лу́чше сдать с пе́рвого ра́за!",
+        "vi": "Có thể thi lại vào giữa tháng hai. Nhưng tốt nhất là đỗ ngay từ lần đầu!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "А зачёт — э́то то же са́мое, что экза́мен?",
+        "vi": "Thế bài kiểm tra có giống thi không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Нет. На зачёте нет оце́нок, говоря́т то́лько «сдал» и́ли «не сдал». А на экза́мене оце́нки от двух до пяти́: пять — «отли́чно», три — «удовлетвори́тельно».",
+        "vi": "Không. Bài kiểm tra không chấm điểm, chỉ nói «đạt» hay «không đạt». Còn thi thì điểm từ hai đến năm: năm là «giỏi», ba là «trung bình»."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Поня́тно. Тогда́ повторе́ние на́до начина́ть уже́ сейча́с.",
+        "vi": "Hiểu rồi. Vậy là phải bắt đầu ôn ngay từ bây giờ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Коне́чно! И не пропуска́й ле́кции: преподава́тели всё по́мнят.",
+        "vi": "Tất nhiên! Và đừng bỏ buổi giảng nào nhé: thầy cô nhớ hết đấy."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Дава́й занима́ться вме́сте по суббо́там, с десяти́ до двух?",
+        "vi": "Hay là thứ bảy nào mình cũng học cùng nhau, từ mười giờ đến hai giờ?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Дава́й! В библиоте́ке, в два́дцать пе́рвой аудито́рии.",
+        "vi": "Được! Ở thư viện, phòng hai mươi mốt."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Ngày tháng: Како́е число́? Како́го числа́? с… по…",
+      "id": "b1-02.g.dates",
+      "summary": "Hỏi hôm nay là ngày bao nhiêu: Како́е сего́дня число́? — Сего́дня девя́тое января́ (số thứ tự giống trung, cách 1 + tháng ở cách 2). Hỏi việc xảy ra ngày nào: Како́го числа́ экза́мен? — Девя́того января́ (số thứ tự ở cách 2, không có giới từ). Khoảng thời gian: с + cách 2 … по + cách 4 (tính cả ngày cuối): с двена́дцатого по два́дцать восьмо́е декабря́; с + cách 2 … до + cách 2 (đến trước mốc): с десяти́ до двух.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hỏi và trả lời về ngày",
+          "head": ["Câu hỏi", "Mẫu", "Ví dụ"],
+          "rows": [
+            [
+              "Како́е сего́дня число́?",
+              "số thứ tự (giống trung, cách 1) + tháng cách 2",
+              "Сего́дня пе́рвое сентября́."
+            ],
+            ["Како́го числа́…?", "số thứ tự cách 2 + tháng cách 2", "Экза́мен девя́того января́."],
+            ["Когда́? (năm)", "в + số thứ tự cách 6 + году́", "в две ты́сячи два́дцать шесто́м году́"],
+            [
+              "Когда́? (ngày, tháng, năm)",
+              "tất cả ở cách 2",
+              "девя́того января́ две ты́сячи два́дцать седьмо́го го́да"
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Khoảng thời gian",
+          "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+          "rows": [
+            [
+              "с + cách 2 … по + cách 4",
+              "từ… đến hết (tính cả ngày cuối)",
+              "с девя́того по тридца́тое января́"
+            ],
+            [
+              "с + cách 2 … до + cách 2",
+              "từ… đến (trước mốc)",
+              "с десяти́ до двух; с понеде́льника до пя́тницы"
+            ],
+            ["в нача́ле / в середи́не / в конце́ + cách 2", "đầu / giữa / cuối", "в середи́не февраля́"],
+            ["за + cách 4 + до + cách 2", "(bao lâu) trước…", "за два дня до экза́мена"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Chỉ đổi số cuối",
+          "text": "Ở số thứ tự ghép, chỉ từ cuối có dạng số thứ tự và đổi đuôi: два́дцать восьмо́е, два́дцать восьмо́го; две ты́сячи два́дцать шесто́й, в две ты́сячи два́дцать шесто́м году́."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Како́го числа́ консульта́ция? — Восьмо́го января́.",
+              "vi": "Buổi giải đáp vào ngày nào? — Mùng tám tháng một."
+            },
+            {
+              "ru": "Зачёты бу́дут с двена́дцатого по два́дцать восьмо́е декабря́.",
+              "vi": "Các bài kiểm tra sẽ diễn ra từ mười hai đến hết hai mươi tám tháng mười hai."
+            },
+            {
+              "ru": "Пересда́ть мо́жно в середи́не февраля́.",
+              "vi": "Có thể thi lại vào giữa tháng hai."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «ngày chín tháng một» với số đếm; tiếng Nga dùng số thứ tự («ngày thứ chín của tháng một»): девя́тое января́. Tháng luôn ở cách 2.",
+        "«Từ… đến…» tiếng Việt chỉ có một cách nói; tiếng Nga phân biệt по (tính cả ngày cuối) và до (dừng trước mốc). Lịch thi, lịch nghỉ thường dùng с… по…."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Số đếm ở cách 2 và cách 6",
+      "id": "b1-02.g.numcases",
+      "summary": "Sau giới từ cần cách 2 (с, до, от, о́коло, бо́льше, ме́ньше) hoặc cách 6 (в, на, о), số đếm cũng đổi đuôi. два / две → двух, три → трёх, четы́ре → четырёх; từ пять đến два́дцать, три́дцать đuôi -ь đổi thành -и́: пяти́, десяти́, двадцати́. Danh từ đi sau ở cách 2 hoặc cách 6 số nhiều: о́коло двух часо́в, на трёх экза́менах.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Đuôi cách 2 và cách 6 của số",
+          "head": ["Cách 1", "Cách 2", "Cách 6"],
+          "rows": [
+            ["два, две", "двух", "о двух"],
+            ["три", "трёх", "о трёх"],
+            ["четы́ре", "четырёх", "о четырёх"],
+            ["пять", "пяти́", "о пяти́"],
+            ["де́сять", "десяти́", "о десяти́"],
+            ["два́дцать", "двадцати́", "о двадцати́"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Danh từ đi sau số",
+          "text": "Khi số đứng ở cách 1 hoặc cách 4, danh từ sau 2–4 ở cách 2 số ít (два экза́мена), sau 5 trở lên ở cách 2 số nhiều (пять зачётов). Khi số ở cách khác, danh từ theo cùng cách đó, số nhiều: из пяти́ экза́менов, на трёх экза́менах."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ле́кция начина́ется в два часа́ и дли́тся до четырёх.",
+              "vi": "Buổi giảng bắt đầu lúc hai giờ và kéo dài đến bốn giờ."
+            },
+            {
+              "ru": "Я сдала́ три экза́мена из четырёх.",
+              "vi": "Tôi đã thi đỗ ba môn trong bốn môn."
+            },
+            {
+              "ru": "Мы говори́ли о пяти́ но́вых кни́гах.",
+              "vi": "Chúng tôi nói về năm cuốn sách mới."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt không đổi hình thức số đếm. Tiếng Nga đổi cả số lẫn danh từ đi sau: о́коло двух часо́в (khoảng hai tiếng).",
+        "Khi nói nhanh, người Nga hay nuốt âm: двена́дцать nghe như [двинацыть], два́дцать như [дватцыть]. Nghe số là kỹ năng cần luyện riêng."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Nghe và đọc số khi nói nhanh",
+    "id": "b1-02.pr.numbers",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Trong số đếm, nhiều phụ âm không đọc hoặc đọc khác chữ viết. Nhớ các cách đọc này giúp bạn nghe được lịch, giờ, số phòng trong thông báo."
+      },
+      {
+        "kind": "table",
+        "caption": "Viết — đọc",
+        "head": ["Viết", "Đọc", "Ghi chú"],
+        "rows": [
+          ["двена́дцать", "[dvʲɪˈnat͡sətʲ]", "д trước ц không đọc"],
+          ["два́дцать", "[ˈdvat͡sətʲ]", "д trước ц không đọc"],
+          ["шестна́дцать", "[ʂɨˈsnat͡sətʲ]", "т giữa с và н không đọc"],
+          ["пятьдеся́т", "[pʲɪdʲːɪˈsʲat]", "т mềm trước д đọc thành [дʲ]"],
+          ["сего́дня", "[sʲɪˈvodʲnʲə]", "г đọc [в]"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay đọc tách đủ từng chữ. Hãy đọc д và ц liền thành một âm [ц]. Trọng âm của số cũng hay đổi theo cách: пять — пяти́, де́сять — десяти́."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Сего́дня двена́дцатое декабря́.",
+        "vi": "Hôm nay là ngày mười hai tháng mười hai.",
+        "ik": [
+          {
+            "word": "декабря́",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Экза́мен девя́того января́?",
+        "vi": "Thi vào mùng chín tháng một à?",
+        "ik": [
+          {
+            "word": "девя́того",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "ru": "Како́го числа́ консульта́ция?",
+        "vi": "Buổi giải đáp vào ngày nào?",
+        "ik": [
+          {
+            "word": "Како́го",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Мы занима́емся с десяти́ до двух.",
+        "vi": "Chúng tôi học từ mười giờ đến hai giờ.",
+        "ik": [
+          {
+            "word": "двух",
+            "type": 1
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-02.p15", "b1-02.p16", "b1-02.p17", "b1-02.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-02.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "зачёт",
+          "right": "kiểm tra đạt / không đạt"
+        },
+        {
+          "left": "декана́т",
+          "right": "văn phòng khoa"
+        },
+        {
+          "left": "консульта́ция",
+          "right": "buổi giải đáp"
+        },
+        {
+          "left": "срок",
+          "right": "thời hạn"
+        },
+        {
+          "left": "балл",
+          "right": "số điểm"
+        },
+        {
+          "left": "подгото́вка",
+          "right": "sự chuẩn bị"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "у́стный",
+          "right": "vấn đáp"
+        },
+        {
+          "left": "пи́сьменный",
+          "right": "viết"
+        },
+        {
+          "left": "пропуска́ть",
+          "right": "bỏ (buổi học)"
+        },
+        {
+          "left": "посеща́ть",
+          "right": "tham dự"
+        },
+        {
+          "left": "пересда́ть",
+          "right": "thi lại"
+        },
+        {
+          "left": "дли́ться",
+          "right": "kéo dài"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p03",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.dates",
+      "difficulty": 1,
+      "prompt": "Како́е сего́дня число́? (hôm nay mùng một tháng chín)",
+      "options": [
+        {
+          "text": "Сего́дня пе́рвое сентября́.",
+          "correct": true,
+          "explain": "Số thứ tự giống trung cách 1 + tháng cách 2."
+        },
+        {
+          "text": "Сего́дня пе́рвого сентября́.",
+          "correct": false,
+          "explain": "пе́рвого dùng khi trả lời «Како́го числа́?» (việc xảy ra vào ngày nào)."
+        },
+        {
+          "text": "Сего́дня оди́н сентя́брь.",
+          "correct": false,
+          "explain": "Ngày dùng số thứ tự (пе́рвое), tháng ở cách 2 (сентября́)."
+        },
+        {
+          "text": "Сего́дня пе́рвое сентя́брь.",
+          "correct": false,
+          "explain": "Tháng phải ở cách 2: сентября́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p04",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.dates",
+      "difficulty": 1,
+      "prompt": "Како́го числа́ экза́мен? (mùng chín tháng một)",
+      "options": [
+        {
+          "text": "Девя́того января́.",
+          "correct": true,
+          "explain": "Trả lời «Како́го числа́?»: số thứ tự cách 2, không giới từ."
+        },
+        {
+          "text": "Девя́тое января́.",
+          "correct": false,
+          "explain": "Dạng cách 1 dùng để nói «hôm nay là ngày…»."
+        },
+        {
+          "text": "В девя́тое января́.",
+          "correct": false,
+          "explain": "Không dùng giới từ в với ngày: девя́того января́."
+        },
+        {
+          "text": "Девя́того янва́рь.",
+          "correct": false,
+          "explain": "Tháng phải ở cách 2: января́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p05",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.dates",
+      "difficulty": 2,
+      "text": "Се́ссия продолжа́ется с девя́того [[0]] тридца́тое января́.",
+      "translation": "Kỳ thi kéo dài từ mùng chín đến hết ngày ba mươi tháng một.",
+      "gaps": [
+        {
+          "answers": ["по"],
+          "options": ["по", "до", "на"],
+          "traps": [
+            {
+              "answer": "до",
+              "explain": "Sau до cần cách 2 (до тридца́того). тридца́тое là cách 4 → по."
+            },
+            {
+              "answer": "на",
+              "explain": "Khoảng thời gian «từ… đến hết…» là с… по…."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.dates",
+      "difficulty": 2,
+      "text": "Мы занима́емся с десяти́ до [[0]].",
+      "translation": "Chúng tôi học từ mười giờ đến hai giờ.",
+      "gaps": [
+        {
+          "answers": ["двух"],
+          "options": ["двух", "два", "двум"],
+          "traps": [
+            {
+              "answer": "два",
+              "explain": "Sau до cần cách 2: до двух."
+            },
+            {
+              "answer": "двум",
+              "explain": "двум là cách 3; до + cách 2: двух."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.dates",
+      "difficulty": 2,
+      "text": "Пересда́ча бу́дет в [[0]] февраля́.",
+      "translation": "Kỳ thi lại sẽ vào giữa tháng hai.",
+      "gaps": [
+        {
+          "answers": ["середи́не"],
+          "options": ["середи́не", "середи́на", "середи́ну"],
+          "traps": [
+            {
+              "answer": "середи́на",
+              "explain": "Sau в (khi nào?) cần cách 6: в середи́не."
+            },
+            {
+              "answer": "середи́ну",
+              "explain": "Đây là cách 4; «vào giữa» là в середи́не."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p08",
+      "type": "inflect",
+      "instruction": "Viết số trong ngoặc ở dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.dates",
+      "difficulty": 2,
+      "text": "Экза́мен бу́дет [[0]] января́.",
+      "translation": "Kỳ thi sẽ vào ngày mười một tháng một.",
+      "gaps": [
+        {
+          "base": "оди́ннадцатый",
+          "form": "Како́го числа́?",
+          "answers": ["оди́ннадцатого"],
+          "traps": [
+            {
+              "answer": "оди́ннадцатое",
+              "explain": "Trả lời «Како́го числа́?» cần cách 2: оди́ннадцатого."
+            },
+            {
+              "answer": "оди́ннадцать",
+              "explain": "Ngày tháng dùng số thứ tự."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.numcases",
+      "difficulty": 2,
+      "text": "Экза́мен дли́тся о́коло [[0]] часо́в.",
+      "translation": "Bài thi kéo dài khoảng ba tiếng.",
+      "gaps": [
+        {
+          "answers": ["трёх"],
+          "options": ["трёх", "три", "тремя́"],
+          "traps": [
+            {
+              "answer": "три",
+              "explain": "Sau о́коло cần cách 2: о́коло трёх часо́в."
+            },
+            {
+              "answer": "тремя́",
+              "explain": "тремя́ là cách 5; о́коло + cách 2."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.numcases",
+      "difficulty": 2,
+      "text": "Я сдала́ три экза́мена из [[0]].",
+      "translation": "Tôi thi đỗ ba môn trong bốn môn.",
+      "gaps": [
+        {
+          "answers": ["четырёх"],
+          "options": ["четырёх", "четы́ре", "четырём"],
+          "traps": [
+            {
+              "answer": "четы́ре",
+              "explain": "Sau из cần cách 2: из четырёх."
+            },
+            {
+              "answer": "четырём",
+              "explain": "четырём là cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p11",
+      "type": "inflect",
+      "instruction": "Viết số trong ngoặc ở dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.numcases",
+      "difficulty": 3,
+      "text": "Мы говори́ли о [[0]] экза́менах.",
+      "translation": "Chúng tôi nói về năm môn thi.",
+      "gaps": [
+        {
+          "base": "пять",
+          "form": "cách 6",
+          "answers": ["пяти́"],
+          "traps": [
+            {
+              "answer": "пять",
+              "explain": "Sau о (cách 6) số cũng đổi: о пяти́."
+            },
+            {
+              "answer": "пятя́х",
+              "explain": "Số пять ở cách 6 có đuôi -и́: о пяти́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p12",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.numcases",
+      "difficulty": 2,
+      "prompt": "«На экза́мене оце́нки от двух до пяти́». Câu này nghĩa là gì?",
+      "options": [
+        {
+          "text": "Ở kỳ thi, điểm từ hai đến năm.",
+          "correct": true,
+          "explain": "от двух до пяти́: từ hai đến năm (cách 2 sau от, до)."
+        },
+        {
+          "text": "Thi kéo dài từ hai đến năm giờ.",
+          "correct": false,
+          "explain": "Câu nói về оце́нки (điểm), không nói về giờ."
+        },
+        {
+          "text": "Có từ hai đến năm môn thi.",
+          "correct": false,
+          "explain": "Câu nói về điểm, không nói số môn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p13",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-02.g.dates",
+      "difficulty": 2,
+      "explain": "Trả lời «Како́го числа́?» dùng số thứ tự ở cách 2: девя́того.",
+      "sentence": "Экза́мен бу́дет девя́тое января́.",
+      "errorIndex": 2,
+      "corrections": ["девя́того"],
+      "translation": "Kỳ thi sẽ vào mùng chín tháng một.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p14",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "text": "Он ча́сто [[0]] ле́кции, поэ́тому вчера́ не сдал зачёт.",
+      "translation": "Cậu ấy hay bỏ buổi giảng, vì thế hôm qua không qua bài kiểm tra.",
+      "gaps": [
+        {
+          "ipf": "пропуска́л",
+          "pf": "пропусти́л",
+          "answer": "ipf",
+          "explainIpf": "Đúng: ча́сто chỉ việc lặp lại → НСВ.",
+          "explainPf": "ча́сто (thường xuyên) đi với НСВ: пропуска́л."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p15",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Экза́мен двена́дцатого января́."
+      },
+      "prompt": "Kỳ thi vào ngày nào?",
+      "options": [
+        {
+          "text": "Ngày mười hai tháng một",
+          "correct": true,
+          "explain": "двена́дцатого: [ц] ở giữa, ngày mười hai."
+        },
+        {
+          "text": "Ngày hai mươi tháng một",
+          "correct": false,
+          "explain": "Hai mươi là двадца́того; nghe lại: двена́дцатого."
+        },
+        {
+          "text": "Ngày mười hai tháng mười hai",
+          "correct": false,
+          "explain": "января́ là tháng một."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p16",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Ле́кция в шестна́дцатой аудито́рии."
+      },
+      "prompt": "Buổi giảng ở phòng số mấy?",
+      "options": [
+        {
+          "text": "16",
+          "correct": true,
+          "explain": "шестна́дцатой: т giữa с và н không đọc."
+        },
+        {
+          "text": "60",
+          "correct": false,
+          "explain": "Nghe lại: шестна́дцатой là 16."
+        },
+        {
+          "text": "6",
+          "correct": false,
+          "explain": "6 là шесто́й."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p17",
+      "type": "minimal-pair",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "pair": ["пяти́", "пя́тый"],
+      "play": 0,
+      "explainPair": "пяти́ (cách 2, 6 của пять) nhấn ở cuối; пя́тый (thứ năm) nhấn ở đầu.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "оди́ннадцатый, двена́дцатый, пересда́ть, удовлетвори́тельно, консульта́ция, середи́на, полови́на, декана́т.",
+      "words": [
+        "оди́ннадцатый",
+        "двена́дцатый",
+        "пересда́ть",
+        "удовлетвори́тельно",
+        "консульта́ция",
+        "середи́на",
+        "полови́на",
+        "декана́т"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p19",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Kỳ nghỉ từ hai mươi lăm tháng một đến hết mùng bảy tháng hai.",
+      "answers": [
+        "Кани́кулы с два́дцать пя́того января́ по седьмо́е февраля́.",
+        "Кани́кулы бу́дут с два́дцать пя́того января́ по седьмо́е февраля́."
+      ],
+      "traps": [
+        {
+          "answer": "Кани́кулы с два́дцать пя́того января́ до седьмо́е февраля́.",
+          "explain": "Sau до cần cách 2 (до седьмо́го); «đến hết» dùng по + cách 4: по седьмо́е."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Bài thi viết kéo dài ba tiếng.",
+      "answers": [
+        "Пи́сьменный экза́мен дли́тся три часа́.",
+        "Пи́сьменный экза́мен продолжа́ется три часа́."
+      ],
+      "traps": [
+        {
+          "answer": "Пи́сьменный экза́мен дли́тся три часо́в.",
+          "explain": "Sau три dùng cách 2 số ít: три часа́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p21",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Консульта́ция бу́дет за два дня до экза́мена.",
+      "alternatives": ["За два дня до экза́мена бу́дет консульта́ция."],
+      "translation": "Buổi giải đáp sẽ diễn ra hai ngày trước kỳ thi.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Како́го числа́ экза́мен по исто́рии?",
+        "Девя́того января́, в де́сять утра́.",
+        "А консульта́ция когда́?",
+        "За два дня до экза́мена, седьмо́го."
+      ],
+      "translation": [
+        "Thi lịch sử vào ngày nào?",
+        "Mùng chín tháng một, lúc mười giờ sáng.",
+        "Thế còn buổi giải đáp khi nào?",
+        "Hai ngày trước khi thi, mùng bảy."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p23",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Па́ра» ở trường đại học Nga là gì?",
+      "options": [
+        {
+          "text": "một ca học 90 phút (hai tiết)",
+          "correct": true,
+          "explain": "Một па́ра gồm hai tiết 45 phút."
+        },
+        {
+          "text": "bài kiểm tra theo cặp",
+          "correct": false,
+          "explain": "Ở trường đại học, па́ра là ca học 90 phút."
+        },
+        {
+          "text": "nhóm hai sinh viên",
+          "correct": false,
+          "explain": "Ở đây па́ра không có nghĩa «đôi bạn»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p24",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Зи́мняя се́ссия у Лан начина́ется девя́того января́. У неё четы́ре экза́мена и пять зачётов. Экза́мен по исто́рии у́стный, а по эконо́мике — пи́сьменный, он дли́тся три часа́. Лан посеща́ет все ле́кции и занима́ется с подру́гой по суббо́там. Е́сли она́ не сдаст экза́мен, его́ мо́жно пересда́ть в середи́не февраля́.",
+      "translation": "Kỳ thi mùa đông của Lan bắt đầu từ mùng chín tháng một. Cô có bốn môn thi và năm bài kiểm tra. Môn lịch sử thi vấn đáp, còn môn kinh tế thi viết, kéo dài ba tiếng. Lan đi học đầy đủ và học cùng bạn vào các ngày thứ bảy. Nếu thi trượt, có thể thi lại vào giữa tháng hai.",
+      "statements": [
+        {
+          "text": "Lan có năm môn thi.",
+          "answer": "false",
+          "explain": "четы́ре экза́мена и пять зачётов: bốn môn thi, năm bài kiểm tra."
+        },
+        {
+          "text": "Môn kinh tế thi viết.",
+          "answer": "true",
+          "explain": "по эконо́мике — пи́сьменный."
+        },
+        {
+          "text": "Lan hay bỏ buổi giảng.",
+          "answer": "false",
+          "explain": "Лан посеща́ет все ле́кции."
+        },
+        {
+          "text": "Lan muốn được điểm «giỏi» môn lịch sử.",
+          "answer": "ni",
+          "explain": "Đoạn văn không nói Lan muốn điểm gì."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-02.p25",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-02.g.dates",
+      "difficulty": 2,
+      "text": "Ле́кции бу́дут с пе́рвого [[0]] деся́тое ма́рта.",
+      "translation": "Các buổi giảng sẽ diễn ra từ mùng một đến hết mùng mười tháng ba.",
+      "gaps": [
+        {
+          "answers": ["по"],
+          "options": ["по", "до", "на"],
+          "traps": [
+            {
+              "answer": "до",
+              "explain": "Sau до ngày phải ở cách 2 (до деся́того); ở đây деся́тое là cách 4 → по."
+            },
+            {
+              "answer": "на",
+              "explain": "Khoảng thời gian «từ… đến hết…» dùng с… по… ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thông báo của văn phòng khoa",
+    "intro": "Văn phòng khoa thông báo thay đổi lịch thi.",
+    "audio": [
+      {
+        "ru": "Внима́ние, студе́нты тре́тьего ку́рса! Экза́мен по эконо́мике бу́дет не девя́того, а оди́ннадцатого января́. Он начнётся в де́вять часо́в в аудито́рии сто пять и бу́дет дли́ться три часа́. Консульта́ция по эконо́мике — девя́того января́ в двена́дцать часо́в. Пересда́ть экза́мен мо́жно бу́дет с пятна́дцатого по двадца́тое февраля́. Результа́ты вы узна́ете в декана́те.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Các sinh viên năm ba chú ý! Thi kinh tế sẽ không vào mùng chín mà vào ngày mười một tháng một. Giờ thi bắt đầu lúc chín giờ ở phòng một trăm linh năm và kéo dài ba tiếng. Buổi giải đáp môn kinh tế vào mùng chín tháng một lúc mười hai giờ. Có thể thi lại từ mười lăm đến hết hai mươi tháng hai. Kết quả các bạn xem ở văn phòng khoa.",
+    "exercises": [
+      {
+        "id": "b1-02.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Внима́ние, студе́нты тре́тьего ку́рса! Экза́мен по эконо́мике бу́дет не девя́того, а оди́ннадцатого января́. Он начнётся в де́вять часо́в в аудито́рии сто пять и бу́дет дли́ться три часа́. Консульта́ция по эконо́мике — девя́того января́ в двена́дцать часо́в. Пересда́ть экза́мен мо́жно бу́дет с пятна́дцатого по двадца́тое февраля́. Результа́ты вы узна́ете в декана́те.",
+          "voice": "xenia"
+        },
+        "prompt": "Thi kinh tế vào ngày nào?",
+        "options": [
+          {
+            "text": "Ngày mười một tháng một",
+            "correct": true,
+            "explain": "не девя́того, а оди́ннадцатого января́."
+          },
+          {
+            "text": "Mùng chín tháng một",
+            "correct": false,
+            "explain": "Mùng chín là ngày cũ, nay có buổi giải đáp."
+          },
+          {
+            "text": "Ngày mười lăm tháng hai",
+            "correct": false,
+            "explain": "Từ mười lăm tháng hai là thời gian thi lại."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние, студе́нты тре́тьего ку́рса! Экза́мен по эконо́мике бу́дет не девя́того, а оди́ннадцатого января́. Он начнётся в де́вять часо́в в аудито́рии сто пять и бу́дет дли́ться три часа́. Консульта́ция по эконо́мике — девя́того января́ в двена́дцать часо́в. Пересда́ть экза́мен мо́жно бу́дет с пятна́дцатого по двадца́тое февраля́. Результа́ты вы узна́ете в декана́те.",
+          "voice": "xenia"
+        },
+        "prompt": "Bài thi kéo dài bao lâu?",
+        "options": [
+          {
+            "text": "Ba tiếng",
+            "correct": true,
+            "explain": "бу́дет дли́ться три часа́."
+          },
+          {
+            "text": "Chín tiếng",
+            "correct": false,
+            "explain": "в де́вять часо́в là giờ bắt đầu."
+          },
+          {
+            "text": "Hai tiếng",
+            "correct": false,
+            "explain": "Nghe lại: три часа́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние, студе́нты тре́тьего ку́рса! Экза́мен по эконо́мике бу́дет не девя́того, а оди́ннадцатого января́. Он начнётся в де́вять часо́в в аудито́рии сто пять и бу́дет дли́ться три часа́. Консульта́ция по эконо́мике — девя́того января́ в двена́дцать часо́в. Пересда́ть экза́мен мо́жно бу́дет с пятна́дцатого по двадца́тое февраля́. Результа́ты вы узна́ете в декана́те.",
+          "voice": "xenia"
+        },
+        "prompt": "Thi lại khi nào?",
+        "options": [
+          {
+            "text": "Từ mười lăm đến hết hai mươi tháng hai",
+            "correct": true,
+            "explain": "с пятна́дцатого по двадца́тое февраля́."
+          },
+          {
+            "text": "Từ mùng năm đến mười tháng hai",
+            "correct": false,
+            "explain": "Nghe lại: с пятна́дцатого по двадца́тое."
+          },
+          {
+            "text": "Không được thi lại",
+            "correct": false,
+            "explain": "Thông báo nói có thể thi lại."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Результа́ты вы узна́ете в декана́те.",
+          "voice": "xenia"
+        },
+        "answers": ["Результа́ты вы узна́ете в декана́те."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: hỏi và kể về lịch thi",
+    "intro": "Nghe mẫu rồi đọc theo. Đọc số liền, nuốt д trong -дцать.",
+    "lines": [
+      {
+        "ru": "Како́го числа́ экза́мен по исто́рии?",
+        "vi": "Thi lịch sử vào ngày nào?"
+      },
+      {
+        "ru": "Се́ссия бу́дет с девя́того по тридца́тое января́.",
+        "vi": "Kỳ thi sẽ từ mùng chín đến hết ba mươi tháng một."
+      },
+      {
+        "ru": "Пи́сьменный экза́мен дли́тся три часа́.",
+        "vi": "Bài thi viết kéo dài ba tiếng."
+      },
+      {
+        "ru": "Консульта́ция за два дня до экза́мена.",
+        "vi": "Buổi giải đáp hai ngày trước khi thi."
+      },
+      {
+        "ru": "Я сдала́ три экза́мена из четырёх.",
+        "vi": "Tôi đã thi đỗ ba môn trong bốn môn."
+      }
+    ],
+    "tasks": [
+      "Kể về kỳ thi gần nhất của bạn: khi nào, mấy môn, thi viết hay vấn đáp, kéo dài bao lâu, kết quả thế nào.",
+      "Đóng vai: một bạn hỏi lịch thi (Како́го числа́…? Ско́лько дли́тся…? Когда́ консульта́ция?), bạn kia trả lời theo lịch tự nghĩ ra.",
+      "Đọc to ngày sinh của năm người trong gia đình bạn (ngày, tháng, năm)."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: thư nhờ đổi lịch thi",
+    "exercises": [
+      {
+        "id": "b1-02.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Bạn trùng lịch: mùng chín tháng một bạn phải về Việt Nam vì việc gia đình. Viết thư 80–120 từ gửi văn phòng khoa: chào, giới thiệu (tên, năm, nhóm), nói lý do, hỏi có thể thi vào ngày khác không và khi nào có buổi giải đáp, cảm ơn.",
+        "sample": "Здра́вствуйте! Меня́ зову́т Лан, я студе́нтка тре́тьего ку́рса. Экза́мен по исто́рии у нас бу́дет девя́того января́. К сожале́нию, с седьмо́го по пятна́дцатое января́ я бу́ду во Вьетна́ме: у меня́ ва́жные семе́йные дела́. Мо́жно ли сдать э́тот экза́мен в друго́й день, наприме́р, восемна́дцатого и́ли девятна́дцатого января́? Я посеща́ла все ле́кции и сдала́ все зачёты в срок. Скажи́те, пожа́луйста, когда́ бу́дет консульта́ция и мо́жно ли прийти́ на неё ра́ньше? Спаси́бо большо́е! С уваже́нием, Лан.",
+        "sampleTranslation": "Kính gửi văn phòng khoa! Em tên là Lan, sinh viên năm ba. Môn lịch sử của chúng em thi vào mùng chín tháng một. Rất tiếc, từ mùng bảy đến hết mười lăm tháng một em sẽ ở Việt Nam vì có việc gia đình quan trọng. Em có thể thi môn này vào ngày khác không, ví dụ ngày mười tám hoặc mười chín tháng một? Em đã đi học đầy đủ và qua tất cả các bài kiểm tra đúng hạn. Xin cho em biết khi nào có buổi giải đáp và em có thể đến sớm hơn không? Em xin cảm ơn! Trân trọng, Lan.",
+        "criteria": [
+          "Có ít nhất ba ngày tháng viết đúng (số thứ tự, tháng ở cách 2).",
+          "Dùng đúng с… по… hoặc с… до….",
+          "Có câu hỏi lịch sự: Мо́жно ли…? Скажи́те, пожа́луйста…",
+          "Mở đầu và kết thư trang trọng (Здра́вствуйте! … С уваже́нием, …).",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Hôm nay là ngày mười hai tháng mười hai.",
+        "answers": ["Сего́дня двена́дцатое декабря́."],
+        "traps": [
+          {
+            "answer": "Сего́дня двена́дцатого декабря́.",
+            "explain": "Nói «hôm nay là ngày…» dùng cách 1: двена́дцатое."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: kỳ thi ở đại học Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Mỗi năm học ở đại học Nga thường có hai kỳ thi (се́ссия): kỳ mùa đông vào tháng một và kỳ mùa hè vào tháng sáu. Trước các môn thi là các bài kiểm tra зачёт: chỉ ghi «đạt» hoặc «không đạt». Thường phải qua hết các зачёт mới được thi."
+      },
+      {
+        "kind": "p",
+        "text": "Điểm thi theo thang năm bậc: 5 «отли́чно» (giỏi), 4 «хорошо́» (khá), 3 «удовлетвори́тельно» (trung bình), 2 không đạt. Điểm được ghi vào sổ điểm của sinh viên (зачётная кни́жка, gọi tắt là зачётка). Nhiều môn thi vấn đáp: sinh viên bốc một phiếu câu hỏi (биле́т), chuẩn bị rồi trả lời trước giáo viên."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, đa số môn thi viết, điểm theo thang mười. Ở Nga, thi vấn đáp rất phổ biến: ngoài kiến thức, bạn cần trình bày mạch lạc bằng tiếng Nga. Hãy luyện nói to câu trả lời khi ôn thi."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Điểm", "Mẫu", "Ví dụ"],
+      "rows": [
+        ["hôm nay", "số thứ tự cách 1 + tháng cách 2", "Сего́дня девя́тое января́."],
+        ["vào ngày", "số thứ tự cách 2 + tháng cách 2", "Экза́мен девя́того января́."],
+        ["từ… đến hết", "с + cách 2 … по + cách 4", "с девя́того по тридца́тое"],
+        ["từ… đến", "с + cách 2 … до + cách 2", "с десяти́ до двух"],
+        ["đầu / giữa / cuối", "в нача́ле / в середи́не / в конце́ + cách 2", "в середи́не февраля́"],
+        ["số ở cách 2", "двух, трёх, четырёх, пяти́", "о́коло трёх часо́в"],
+        ["số ở cách 6", "о двух, о пяти́", "на трёх экза́менах"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-02.t01",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-02.g.dates",
+        "difficulty": 1,
+        "prompt": "Како́е сего́дня число́? (mùng năm tháng ba)",
+        "options": [
+          {
+            "text": "Сего́дня пя́тое ма́рта.",
+            "correct": true,
+            "explain": "Cách 1 giống trung + tháng cách 2."
+          },
+          {
+            "text": "Сего́дня пя́того ма́рта.",
+            "correct": false,
+            "explain": "пя́того trả lời «Како́го числа́?»."
+          },
+          {
+            "text": "Сего́дня пять ма́рта.",
+            "correct": false,
+            "explain": "Ngày dùng số thứ tự."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t02",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-02.g.dates",
+        "difficulty": 1,
+        "prompt": "Како́го числа́ зачёт? (ngày hai mươi tháng mười hai)",
+        "options": [
+          {
+            "text": "Двадца́того декабря́.",
+            "correct": true,
+            "explain": "Số thứ tự cách 2, không giới từ."
+          },
+          {
+            "text": "Двадца́тое декабря́.",
+            "correct": false,
+            "explain": "Cần cách 2: двадца́того."
+          },
+          {
+            "text": "В двадца́том декабре́.",
+            "correct": false,
+            "explain": "Không dùng в với ngày."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t03",
+        "type": "gap",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-02.g.dates",
+        "difficulty": 2,
+        "text": "Кани́кулы с пе́рвого [[0]] деся́тое ию́ля.",
+        "translation": "Kỳ nghỉ từ mùng một đến hết mùng mười tháng bảy.",
+        "gaps": [
+          {
+            "answers": ["по"],
+            "options": ["по", "до", "в"],
+            "traps": [
+              {
+                "answer": "до",
+                "explain": "Sau до cần cách 2 (до деся́того); деся́тое là cách 4 → по."
+              },
+              {
+                "answer": "в",
+                "explain": "Khoảng thời gian: с… по…."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-02.g.numcases",
+        "difficulty": 2,
+        "text": "Ле́кция бу́дет до [[0]] часо́в.",
+        "translation": "Buổi giảng kéo dài đến năm giờ.",
+        "gaps": [
+          {
+            "answers": ["пяти́"],
+            "options": ["пяти́", "пять", "пятью́"],
+            "traps": [
+              {
+                "answer": "пять",
+                "explain": "Sau до cần cách 2: пяти́."
+              },
+              {
+                "answer": "пятью́",
+                "explain": "пятью́ là cách 5."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-02.g.numcases",
+        "difficulty": 2,
+        "text": "Мы ждём о́коло [[0]] мину́т.",
+        "translation": "Chúng tôi chờ khoảng hai mươi phút.",
+        "gaps": [
+          {
+            "answers": ["двадцати́"],
+            "options": ["двадцати́", "два́дцать", "двадцатью́"],
+            "traps": [
+              {
+                "answer": "два́дцать",
+                "explain": "Sau о́коло cần cách 2."
+              },
+              {
+                "answer": "двадцатью́",
+                "explain": "двадцатью́ là cách 5."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t06",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-02.g.dates",
+        "difficulty": 2,
+        "text": "Пересда́ча в [[0]] ию́ня.",
+        "translation": "Thi lại vào cuối tháng sáu.",
+        "gaps": [
+          {
+            "answers": ["конце́"],
+            "options": ["конце́", "коне́ц", "конца́"],
+            "traps": [
+              {
+                "answer": "коне́ц",
+                "explain": "Sau в (khi nào?) cần cách 6: в конце́."
+              },
+              {
+                "answer": "конца́",
+                "explain": "Đây là cách 2; cần в конце́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Bài kiểm tra chỉ ghi «đạt / không đạt» là:",
+        "options": [
+          {
+            "text": "зачёт",
+            "correct": true,
+            "explain": "зачёт: đạt / không đạt."
+          },
+          {
+            "text": "экза́мен",
+            "correct": false,
+            "explain": "Thi (экза́мен) có điểm từ 2 đến 5."
+          },
+          {
+            "text": "консульта́ция",
+            "correct": false,
+            "explain": "консульта́ция là buổi giải đáp."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t08",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Điểm 3 ở Nga gọi là:",
+        "options": [
+          {
+            "text": "удовлетвори́тельно",
+            "correct": true,
+            "explain": "Ba: удовлетвори́тельно (trung bình)."
+          },
+          {
+            "text": "отли́чно",
+            "correct": false,
+            "explain": "отли́чно là điểm 5."
+          },
+          {
+            "text": "хорошо́",
+            "correct": false,
+            "explain": "хорошо́ là điểm 4."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Thi vào mùng chín tháng một.",
+        "answers": ["Экза́мен девя́того января́.", "Экза́мен бу́дет девя́того января́."],
+        "traps": [
+          {
+            "answer": "Экза́мен девя́тое января́.",
+            "explain": "Việc xảy ra vào ngày nào → cách 2: девя́того."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-02.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-02.g.numcases",
+        "difficulty": 2,
+        "explain": "Sau из cần cách 2: из четырёх.",
+        "sentence": "Я сдала́ три экза́мена из четы́ре.",
+        "errorIndex": 5,
+        "corrections": ["четырёх"],
+        "translation": "Tôi thi đỗ ba môn trong bốn môn.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

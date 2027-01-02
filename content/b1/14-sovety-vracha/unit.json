@@ -1,0 +1,1954 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-14",
+  "level": "b1",
+  "order": 14,
+  "titleRu": "Сове́ты врача́",
+  "titleVi": "Lời khuyên của bác sĩ · mệnh lệnh hai thể",
+  "minutes": 60,
+  "art": "clinic",
+  "topics": ["sức khoẻ", "lời khuyên", "bác sĩ"],
+  "goals": [
+    "Kể triệu chứng khi bị cảm và hiểu lời dặn của bác sĩ.",
+    "Chọn đúng thể cho mệnh lệnh: yêu cầu cụ thể, lời khuyên chung, lời mời.",
+    "Khuyên «đừng làm gì» bằng не + НСВ.",
+    "Nói mệnh lệnh lịch sự với ИК-2 nhẹ nhàng."
+  ],
+  "vocab": [
+    {
+      "id": "kashlyat",
+      "ru": "ка́шлять",
+      "ipa": "ˈkaʂlʲɪtʲ",
+      "vi": ["ho (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ка́шляю",
+        "pres2sg": "ка́шляешь",
+        "pres3pl": "ка́шляют",
+        "pastM": "ка́шлял",
+        "pastF": "ка́шляла",
+        "pastPl": "ка́шляли"
+      },
+      "note": "ка́шляю, ка́шляешь. Danh từ: ка́шель (A1).",
+      "examples": [
+        {
+          "ru": "Я ка́шляю уже́ три дня.",
+          "vi": "Mình ho đã ba ngày rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chikhat",
+      "ru": "чиха́ть",
+      "ipa": "t͡ɕɪˈxatʲ",
+      "vi": ["hắt hơi (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "чиха́ю",
+        "pres2sg": "чиха́ешь",
+        "pres3pl": "чиха́ют",
+        "pastM": "чиха́л",
+        "pastF": "чиха́ла",
+        "pastPl": "чиха́ли"
+      },
+      "note": "чиха́ю, чиха́ешь. Khi ai hắt hơi, người Nga nói: Бу́дь здоро́в! / Бу́дьте здоро́вы!",
+      "examples": [
+        {
+          "ru": "Ты чиха́ешь весь день. Ты не просты́ла?",
+          "vi": "Cậu hắt hơi cả ngày. Cậu không bị cảm chứ?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nasmork",
+      "ru": "на́сморк",
+      "ipa": "ˈnasmərk",
+      "vi": ["sổ mũi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "на́сморка"
+      },
+      "note": "у меня́ на́сморк: tôi bị sổ mũi (không dùng động từ).",
+      "examples": [
+        {
+          "ru": "У меня́ на́сморк и боли́т го́рло.",
+          "vi": "Mình bị sổ mũi và đau họng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prostuditsya",
+      "ru": "простуди́ться",
+      "ipa": "prəstʊˈdʲit͡sə",
+      "vi": ["bị cảm lạnh (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "простужу́сь",
+        "pres2sg": "просту́дишься",
+        "pres3pl": "просту́дятся",
+        "pastM": "простуди́лся",
+        "pastF": "простуди́лась",
+        "pastPl": "простуди́лись"
+      },
+      "note": "простужу́сь, просту́дишься. Gần nghĩa với просты́ть (A2-21).",
+      "examples": [
+        {
+          "ru": "Не гуля́й без ша́пки, просту́дишься!",
+          "vi": "Đừng đi ra ngoài không đội mũ, cảm bây giờ!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "popravitsya",
+      "ru": "попра́виться",
+      "ipa": "pɐˈpravʲɪt͡sə",
+      "vi": ["khỏi bệnh, bình phục; (cũng có nghĩa) lên cân (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "popravlyatsya",
+      "forms": {
+        "pres1sg": "попра́влюсь",
+        "pres2sg": "попра́вишься",
+        "pres3pl": "попра́вятся",
+        "pastM": "попра́вился",
+        "pastF": "попра́вилась",
+        "pastPl": "попра́вились"
+      },
+      "note": "попра́влюсь, попра́вишься. Câu chúc người ốm: Поправля́йся! / Поправля́йтесь! (НСВ).",
+      "examples": [
+        {
+          "ru": "Поправля́йтесь скоре́е!",
+          "vi": "Mau khoẻ lại nhé!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "popravlyatsya",
+      "ru": "поправля́ться",
+      "ipa": "pəprɐˈvlʲat͡sə",
+      "vi": ["đang bình phục (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "popravitsya",
+      "forms": {
+        "pres1sg": "поправля́юсь",
+        "pres2sg": "поправля́ешься",
+        "pres3pl": "поправля́ются",
+        "pastM": "поправля́лся",
+        "pastF": "поправля́лась",
+        "pastPl": "поправля́лись"
+      },
+      "note": "поправля́юсь, поправля́ешься. СВ: попра́виться.",
+      "examples": [
+        {
+          "ru": "Ба́бушка поправля́ется, ей уже́ лу́чше.",
+          "vi": "Bà đang khoẻ lại, bà đỡ hơn rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyzdorovet",
+      "ru": "вы́здороветь",
+      "ipa": "ˈvɨzdərəvʲɪtʲ",
+      "vi": ["khỏi hẳn bệnh (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vyzdoravlivat",
+      "forms": {
+        "pres1sg": "вы́здоровею",
+        "pres2sg": "вы́здоровеешь",
+        "pres3pl": "вы́здоровеют",
+        "pastM": "вы́здоровел",
+        "pastF": "вы́здоровела",
+        "pastPl": "вы́здоровели"
+      },
+      "note": "вы́здоровею, вы́здоровеешь. Trọng âm luôn ở вы́-. НСВ: выздора́вливать.",
+      "examples": [
+        {
+          "ru": "Че́рез неде́лю вы вы́здоровеете.",
+          "vi": "Một tuần nữa anh chị sẽ khỏi hẳn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyzdoravlivat",
+      "ru": "выздора́вливать",
+      "ipa": "vɨzdɐˈravlʲɪvətʲ",
+      "vi": ["đang khỏi dần (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vyzdorovet",
+      "forms": {
+        "pres1sg": "выздора́вливаю",
+        "pres2sg": "выздора́вливаешь",
+        "pres3pl": "выздора́вливают",
+        "pastM": "выздора́вливал",
+        "pastF": "выздора́вливала",
+        "pastPl": "выздора́вливали"
+      },
+      "note": "выздора́вливаю, выздора́вливаешь. СВ: вы́здороветь.",
+      "examples": [
+        {
+          "ru": "Он ме́дленно выздора́вливает.",
+          "vi": "Anh ấy đang khỏi dần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "merit",
+      "ru": "ме́рить",
+      "ipa": "ˈmʲerʲɪtʲ",
+      "vi": ["đo; mặc thử (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "izmerit",
+      "forms": {
+        "pres1sg": "ме́рю",
+        "pres2sg": "ме́ришь",
+        "pres3pl": "ме́рят",
+        "pastM": "ме́рил",
+        "pastF": "ме́рила",
+        "pastPl": "ме́рили"
+      },
+      "note": "ме́рю, ме́ришь. СВ: изме́рить (đo), поме́рить (mặc thử).",
+      "examples": [
+        {
+          "ru": "Ме́рьте температу́ру у́тром и ве́чером.",
+          "vi": "Đo nhiệt độ buổi sáng và buổi tối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "izmerit",
+      "ru": "изме́рить",
+      "ipa": "ɪzˈmʲerʲɪtʲ",
+      "vi": ["đo (một lần, có kết quả) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "merit",
+      "forms": {
+        "pres1sg": "изме́рю",
+        "pres2sg": "изме́ришь",
+        "pres3pl": "изме́рят",
+        "pastM": "изме́рил",
+        "pastF": "изме́рила",
+        "pastPl": "изме́рили"
+      },
+      "note": "изме́рю, изме́ришь. Mệnh lệnh: изме́рь, изме́рьте.",
+      "examples": [
+        {
+          "ru": "Изме́рьте, пожа́луйста, температу́ру.",
+          "vi": "Anh chị đo nhiệt độ giúp tôi nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gradusnik",
+      "ru": "гра́дусник",
+      "ipa": "ˈɡradʊsnʲɪk",
+      "vi": ["nhiệt kế"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "гра́дусника",
+        "nomPl": "гра́дусники"
+      },
+      "examples": [
+        {
+          "ru": "Возьми́ гра́дусник и изме́рь температу́ру.",
+          "vi": "Lấy nhiệt kế đo nhiệt độ đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "prinyat",
+      "ru": "приня́ть",
+      "ipa": "prʲɪˈnʲatʲ",
+      "vi": ["uống (thuốc), nhận (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "приму́",
+        "pres2sg": "при́мешь",
+        "pres3pl": "при́мут",
+        "pastM": "при́нял",
+        "pastF": "приняла́",
+        "pastPl": "при́няли"
+      },
+      "note": "приму́, при́мешь; quá khứ: при́нял, приняла́, при́няли. НСВ: принима́ть (A2-21). Uống thuốc: принима́ть / приня́ть лека́рство (không dùng пить).",
+      "examples": [
+        {
+          "ru": "Прими́те э́ту табле́тку пе́ред сном.",
+          "vi": "Uống viên thuốc này trước khi ngủ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poloskat",
+      "ru": "полоска́ть",
+      "ipa": "pəɫɐˈskatʲ",
+      "vi": ["súc (miệng, họng) (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "полощу́",
+        "pres2sg": "поло́щешь",
+        "pres3pl": "поло́щут",
+        "pastM": "полоска́л",
+        "pastF": "полоска́ла",
+        "pastPl": "полоска́ли"
+      },
+      "note": "полощу́, поло́щешь. Mệnh lệnh: полощи́, полощи́те.",
+      "examples": [
+        {
+          "ru": "Полощи́те го́рло тёплой водо́й.",
+          "vi": "Súc họng bằng nước ấm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "postel",
+      "ru": "посте́ль",
+      "ipa": "pɐˈsʲtʲelʲ",
+      "vi": ["giường nằm, chăn đệm"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "посте́ли"
+      },
+      "note": "лежа́ть в посте́ли: nằm nghỉ (khi ốm).",
+      "examples": [
+        {
+          "ru": "Вам ну́жно три дня лежа́ть в посте́ли.",
+          "vi": "Anh chị cần nằm nghỉ trên giường ba ngày."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "limon",
+      "ru": "лимо́н",
+      "ipa": "lʲɪˈmon",
+      "vi": ["chanh vàng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "лимо́на",
+        "nomPl": "лимо́ны"
+      },
+      "examples": [
+        {
+          "ru": "Пе́йте чай с лимо́ном и мёдом.",
+          "vi": "Uống trà chanh mật ong nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vitamin",
+      "ru": "витами́н",
+      "ipa": "vʲɪtɐˈmʲin",
+      "vi": ["chất bổ, vi-ta-min"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "витами́на",
+        "nomPl": "витами́ны"
+      },
+      "examples": [
+        {
+          "ru": "Зимо́й ну́жно есть бо́льше витами́нов.",
+          "vi": "Mùa đông cần ăn nhiều chất bổ hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vredno",
+      "ru": "вре́дно",
+      "ipa": "ˈvrʲednə",
+      "vi": ["có hại"],
+      "pos": "pred",
+      "note": "вре́дно + nguyên thể: làm gì có hại. Trái nghĩa: поле́зно.",
+      "examples": [
+        {
+          "ru": "Кури́ть вре́дно для здоро́вья.",
+          "vi": "Hút thuốc có hại cho sức khoẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polezno",
+      "ru": "поле́зно",
+      "ipa": "pɐˈlʲeznə",
+      "vi": ["có ích, tốt (cho sức khoẻ)"],
+      "pos": "pred",
+      "note": "поле́зно + nguyên thể.",
+      "examples": [
+        {
+          "ru": "Гуля́ть пе́ред сном поле́зно.",
+          "vi": "Đi dạo trước khi ngủ rất tốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dyshat",
+      "ru": "дыша́ть",
+      "ipa": "dɨˈʂatʲ",
+      "vi": ["thở (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "дышу́",
+        "pres2sg": "ды́шишь",
+        "pres3pl": "ды́шат",
+        "pastM": "дыша́л",
+        "pastF": "дыша́ла",
+        "pastPl": "дыша́ли"
+      },
+      "note": "дышу́, ды́шишь. Lời bác sĩ: Дыши́те! — Не дыши́те! (thở — nín thở).",
+      "examples": [
+        {
+          "ru": "Дыши́те ро́вно.",
+          "vi": "Thở đều nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "grud",
+      "ru": "грудь",
+      "ipa": "ɡrutʲ",
+      "vi": ["ngực"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "груди́"
+      },
+      "note": "Cách 6: в груди́.",
+      "examples": [
+        {
+          "ru": "У меня́ боли́т грудь, когда́ я ка́шляю.",
+          "vi": "Mình đau ngực khi ho."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "patsient",
+      "ru": "пацие́нт",
+      "ipa": "pət͡sɨˈjent",
+      "vi": ["bệnh nhân (nam)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "пацие́нта",
+        "nomPl": "пацие́нты"
+      },
+      "note": "Nữ: пацие́нтка.",
+      "examples": [
+        {
+          "ru": "Врач принима́ет пацие́нтов с девяти́ до трёх.",
+          "vi": "Bác sĩ khám bệnh từ chín giờ đến ba giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skoraya",
+      "ru": "ско́рая по́мощь",
+      "ipa": "ˈskorəjə ˈpoməɕː",
+      "vi": ["xe cấp cứu, cấp cứu"],
+      "pos": "phrase",
+      "note": "Ở Nga gọi số 103 (hoặc số chung 112). Nói tắt: ско́рая.",
+      "examples": [
+        {
+          "ru": "Ему́ пло́хо! Вызыва́йте ско́рую по́мощь!",
+          "vi": "Anh ấy bị nặng! Gọi cấp cứu đi!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bolnichnyj",
+      "ru": "больни́чный",
+      "ipa": "bɐlʲˈnʲit͡ɕnɨj",
+      "vi": ["giấy nghỉ ốm"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "больни́чного"
+      },
+      "note": "Biến cách như tính từ: на больни́чном (đang nghỉ ốm).",
+      "examples": [
+        {
+          "ru": "Врач дал мне больни́чный на пять дней.",
+          "vi": "Bác sĩ cho mình nghỉ ốm năm ngày."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "spravka",
+      "ru": "спра́вка",
+      "ipa": "ˈspravkə",
+      "vi": ["giấy chứng nhận"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "спра́вки",
+        "nomPl": "спра́вки"
+      },
+      "examples": [
+        {
+          "ru": "Для университе́та мне нужна́ спра́вка от врача́.",
+          "vi": "Mình cần giấy chứng nhận của bác sĩ để nộp trường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rekomendovat",
+      "ru": "рекомендова́ть",
+      "ipa": "rʲɪkəmʲɪndɐˈvatʲ",
+      "vi": ["khuyên, đề nghị (НСВ và СВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "рекоменду́ю",
+        "pres2sg": "рекоменду́ешь",
+        "pres3pl": "рекоменду́ют",
+        "pastM": "рекомендова́л",
+        "pastF": "рекомендова́ла",
+        "pastPl": "рекомендова́ли"
+      },
+      "note": "рекоменду́ю, рекоменду́ешь. Trang trọng hơn сове́товать.",
+      "examples": [
+        {
+          "ru": "Я рекоменду́ю вам бо́льше гуля́ть.",
+          "vi": "Tôi khuyên anh chị đi dạo nhiều hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Ở phòng khám",
+    "situation": "Lan bị cảm, đến phòng khám ở ký túc xá. Bác sĩ khám và dặn dò.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "doc",
+        "name": "Врач",
+        "role": "bác sĩ",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "doc",
+        "ru": "Здра́вствуйте! Проходи́те, сади́тесь. Что вас беспоко́ит?",
+        "vi": "Chào em! Vào đi, ngồi đi. Em thấy khó chịu ở đâu?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Здра́вствуйте. Я, ка́жется, простуди́лась. Ка́шляю, чиха́ю, у меня́ на́сморк.",
+        "vi": "Em chào bác sĩ. Hình như em bị cảm. Em ho, hắt hơi, bị sổ mũi."
+      },
+      {
+        "speaker": "doc",
+        "ru": "Температу́ру ме́рили?",
+        "vi": "Em đã đo nhiệt độ chưa?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, у́тром бы́ло три́дцать во́семь.",
+        "vi": "Rồi ạ, sáng nay ba mươi tám độ."
+      },
+      {
+        "speaker": "doc",
+        "ru": "Хорошо́. Расстегни́те, пожа́луйста, ку́ртку. Дыши́те… Не дыши́те. Ещё раз. Дыши́те.",
+        "vi": "Được. Em cởi khuy áo khoác ra nhé. Thở đi… Nín thở. Lần nữa nào. Thở đi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Что́-то серьёзное?",
+        "vi": "Có gì nghiêm trọng không ạ?"
+      },
+      {
+        "speaker": "doc",
+        "ru": "Нет, не волну́йтесь. Э́то обы́чная просту́да. Но три дня вам ну́жно лежа́ть в посте́ли.",
+        "vi": "Không, em đừng lo. Đây là cảm thường. Nhưng em cần nằm nghỉ ba ngày."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А на заня́тия мо́жно ходи́ть?",
+        "vi": "Thế em có được đi học không ạ?"
+      },
+      {
+        "speaker": "doc",
+        "ru": "Нет, не ходи́те, пока́ есть температу́ра. Я дам вам больни́чный и спра́вку для университе́та.",
+        "vi": "Không, đừng đi học khi còn sốt. Tôi sẽ cho em giấy nghỉ ốm và giấy chứng nhận nộp trường."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо. А каки́е лека́рства принима́ть?",
+        "vi": "Em cảm ơn. Thế em uống thuốc gì ạ?"
+      },
+      {
+        "speaker": "doc",
+        "ru": "Вот реце́пт. Принима́йте э́ти табле́тки три ра́за в день по́сле еды́. А сего́дня ве́чером прими́те одну́ пе́ред сном.",
+        "vi": "Đây là đơn thuốc. Uống thuốc này ba lần một ngày sau bữa ăn. Còn tối nay uống một viên trước khi ngủ."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Поня́тно. Что ещё вы рекоменду́ете?",
+        "vi": "Em hiểu rồi. Bác sĩ còn khuyên gì nữa ạ?"
+      },
+      {
+        "speaker": "doc",
+        "ru": "Пе́йте бо́льше тёплого: чай с лимо́ном, с мёдом. Полощи́те го́рло. И не пе́йте ничего́ холо́дного!",
+        "vi": "Uống nhiều đồ ấm: trà chanh, trà mật ong. Súc họng. Và đừng uống gì lạnh nhé!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "А е́сли ста́нет ху́же?",
+        "vi": "Thế nếu em thấy tệ hơn ạ?"
+      },
+      {
+        "speaker": "doc",
+        "ru": "Тогда́ сра́зу звони́те. А е́сли бу́дет о́чень пло́хо, вызыва́йте ско́рую. Поправля́йтесь!",
+        "vi": "Thì gọi ngay cho tôi. Còn nếu rất mệt thì gọi cấp cứu. Mau khoẻ nhé!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Mệnh lệnh: chọn thể nào?",
+      "id": "b1-14.g.imperative-aspect",
+      "summary": "СВ: một yêu cầu cụ thể, làm một lần và có kết quả (Изме́рьте температу́ру. Прими́те табле́тку пе́ред сном). НСВ: (1) lời khuyên chung, việc lặp lại (Принима́йте табле́тки три ра́за в день. Пе́йте бо́льше воды́); (2) lời mời lịch sự, khi người kia đã sẵn sàng làm (Проходи́те, сади́тесь, раздева́йтесь); (3) giục bắt đầu hoặc tiếp tục (Дыши́те! Говори́те, я слу́шаю).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Một lần hay nhiều lần?",
+          "head": ["СВ (một lần, kết quả)", "НСВ (thói quen, lời khuyên)"],
+          "rows": [
+            ["Прими́те табле́тку сейча́с.", "Принима́йте табле́тки ка́ждый день."],
+            ["Изме́рьте температу́ру.", "Ме́рьте температу́ру у́тром и ве́чером."],
+            ["Вы́пейте э́тот чай.", "Пе́йте бо́льше тёплого."]
+          ]
+        },
+        {
+          "kind": "table",
+          "caption": "Lời mời: dùng НСВ",
+          "head": ["Tình huống", "Câu"],
+          "rows": [
+            ["khách đứng ở cửa", "Проходи́те, пожа́луйста!"],
+            ["khách chưa ngồi", "Сади́тесь!"],
+            ["khách mặc áo khoác", "Раздева́йтесь."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đừng mời bằng СВ",
+          "text": "Сади́тесь là lời mời thân thiện. Ся́дьте (СВ) nghe như mệnh lệnh: «Ngồi xuống!». Với khách, luôn dùng НСВ."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Принима́йте э́ти табле́тки три ра́за в день.",
+              "vi": "Uống thuốc này ba lần một ngày."
+            },
+            {
+              "ru": "А сего́дня ве́чером прими́те одну́ пе́ред сном.",
+              "vi": "Còn tối nay uống một viên trước khi ngủ."
+            },
+            {
+              "ru": "Проходи́те, сади́тесь.",
+              "vi": "Vào đi, ngồi đi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt làm mềm mệnh lệnh bằng từ: «nhé», «đi», «mời», «hãy». Tiếng Nga làm bằng thể: lời mời và lời khuyên dùng НСВ, yêu cầu cụ thể dùng СВ, rồi thêm пожа́луйста.",
+        "«Uống thuốc» trong tiếng Nga là принима́ть лека́рство, không dùng пить."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Lời khuyên phủ định: не + НСВ",
+      "id": "b1-14.g.negative-advice",
+      "summary": "Khi khuyên hoặc cấm «đừng làm gì», tiếng Nga dùng не + mệnh lệnh НСВ: Не пе́йте холо́дного. Не ходи́те на заня́тия. Не кури́те. Nếu dùng не + СВ, câu thành lời cảnh báo «coi chừng kẻo…» (sẽ học ở B1-15). Cách khuyên khác: Я сове́тую / рекоменду́ю вам + nguyên thể; Вам ну́жно / на́до + nguyên thể; Лу́чше + nguyên thể; вре́дно / поле́зно + nguyên thể.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Khẳng định → phủ định",
+          "head": ["Làm đi", "Đừng làm"],
+          "rows": [
+            ["Вы́пейте лека́рство. (СВ)", "Не пе́йте холо́дного. (НСВ)"],
+            ["Откро́йте окно́. (СВ)", "Не открыва́йте окно́. (НСВ)"],
+            ["Позвони́те мне. (СВ)", "Не звони́те так по́здно. (НСВ)"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không nói «Не вы́пейте»",
+          "text": "Lời khuyên «đừng uống» luôn là Не пе́йте. «Не вы́пейте» không phải lời khuyên bình thường."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Не ходи́те на заня́тия, пока́ есть температу́ра.",
+              "vi": "Đừng đi học khi còn sốt."
+            },
+            {
+              "ru": "Я рекоменду́ю вам бо́льше гуля́ть.",
+              "vi": "Tôi khuyên anh chị đi dạo nhiều hơn."
+            },
+            {
+              "ru": "Кури́ть вре́дно для здоро́вья.",
+              "vi": "Hút thuốc có hại cho sức khoẻ."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ cần thêm «đừng» trước động từ. Tiếng Nga thêm не và đổi động từ sang НСВ: Откро́й → Не открыва́й."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ИК-2 trong mệnh lệnh lịch sự",
+    "id": "b1-14.pr.ik2-imperative",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Mệnh lệnh và lời khuyên đọc với ИК-2: trọng tâm ở động từ, giọng hơi hạ ở âm tiết nhấn và hạ tiếp tới cuối. Sự lịch sự đến từ lời (пожа́луйста, вы, НСВ) và giọng nói nhẹ, không quá to, không nhấn quá mạnh."
+      },
+      {
+        "kind": "p",
+        "text": "Ví dụ: Проходи́те, сади́тесь. (nhẹ, chậm) — Ся́дьте! (mạnh, gọn). Cùng ИК-2, nhưng câu thứ hai nghe như ra lệnh."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay lên giọng cuối câu mệnh lệnh để nghe mềm hơn, giống «nhé?». Trong tiếng Nga, lên giọng cuối biến câu thành câu hỏi. Giữ giọng hạ, chỉ nói nhẹ hơn."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Проходи́те, сади́тесь.",
+        "vi": "Vào đi, ngồi đi.",
+        "ik": [
+          {
+            "word": "Проходи́те",
+            "type": 2
+          },
+          {
+            "word": "сади́тесь",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Изме́рьте, пожа́луйста, температу́ру.",
+        "vi": "Đo nhiệt độ giúp tôi nhé.",
+        "ik": [
+          {
+            "word": "Изме́рьте",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Не пе́йте ничего́ холо́дного.",
+        "vi": "Đừng uống gì lạnh nhé.",
+        "ik": [
+          {
+            "word": "пе́йте",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Поправля́йтесь!",
+        "vi": "Mau khoẻ nhé!",
+        "ik": [
+          {
+            "word": "Поправля́йтесь",
+            "type": 2
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-14.p17", "b1-14.p18", "b1-14.p19"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-14.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "на́сморк",
+          "right": "sổ mũi"
+        },
+        {
+          "left": "гра́дусник",
+          "right": "nhiệt kế"
+        },
+        {
+          "left": "больни́чный",
+          "right": "giấy nghỉ ốm"
+        },
+        {
+          "left": "спра́вка",
+          "right": "giấy chứng nhận"
+        },
+        {
+          "left": "грудь",
+          "right": "ngực"
+        },
+        {
+          "left": "посте́ль",
+          "right": "giường nằm"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p02",
+      "type": "match",
+      "instruction": "Nối động từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "ка́шлять",
+          "right": "ho"
+        },
+        {
+          "left": "чиха́ть",
+          "right": "hắt hơi"
+        },
+        {
+          "left": "дыша́ть",
+          "right": "thở"
+        },
+        {
+          "left": "полоска́ть",
+          "right": "súc"
+        },
+        {
+          "left": "вы́здороветь",
+          "right": "khỏi hẳn bệnh"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p03",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.imperative-aspect",
+      "difficulty": 1,
+      "text": "[[0]] э́ти табле́тки три ра́за в день.",
+      "translation": "Uống thuốc này ba lần một ngày.",
+      "gaps": [
+        {
+          "answers": ["Принима́йте"],
+          "options": ["Принима́йте", "Прими́те"],
+          "traps": [
+            {
+              "answer": "Прими́те",
+              "explain": "Ba lần một ngày là lặp lại → НСВ: принима́йте."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p04",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.imperative-aspect",
+      "difficulty": 1,
+      "text": "Сего́дня ве́чером [[0]] одну́ табле́тку пе́ред сном.",
+      "translation": "Tối nay uống một viên trước khi ngủ.",
+      "gaps": [
+        {
+          "answers": ["прими́те"],
+          "options": ["прими́те", "принима́йте"],
+          "traps": [
+            {
+              "answer": "принима́йте",
+              "explain": "Một viên, một lần, tối nay → СВ: прими́те."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p05",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.imperative-aspect",
+      "difficulty": 2,
+      "text": "[[0]], пожа́луйста, температу́ру. Я подожду́.",
+      "translation": "Đo nhiệt độ giúp tôi nhé. Tôi chờ.",
+      "gaps": [
+        {
+          "answers": ["Изме́рьте"],
+          "options": ["Изме́рьте", "Ме́рьте"],
+          "traps": [
+            {
+              "answer": "Ме́рьте",
+              "explain": "Một lần, ngay bây giờ, có kết quả → СВ: изме́рьте."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p06",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.imperative-aspect",
+      "difficulty": 2,
+      "text": "Здра́вствуйте! [[0]], сади́тесь.",
+      "translation": "Chào anh chị! Mời vào, mời ngồi.",
+      "gaps": [
+        {
+          "answers": ["Проходи́те"],
+          "options": ["Проходи́те", "Пройди́те"],
+          "traps": [
+            {
+              "answer": "Пройди́те",
+              "explain": "Lời mời khách → НСВ: проходи́те."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p07",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.negative-advice",
+      "difficulty": 2,
+      "text": "Не [[0]] на заня́тия, пока́ есть температу́ра.",
+      "translation": "Đừng đi học khi còn sốt.",
+      "gaps": [
+        {
+          "answers": ["ходи́те"],
+          "options": ["ходи́те", "сходи́те", "пойди́те"],
+          "traps": [
+            {
+              "answer": "сходи́те",
+              "explain": "Lời khuyên «đừng» → не + НСВ."
+            },
+            {
+              "answer": "пойди́те",
+              "explain": "Lời khuyên «đừng» → не + НСВ: не ходи́те."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p08",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.negative-advice",
+      "difficulty": 2,
+      "text": "Не [[0]] ничего́ холо́дного.",
+      "translation": "Đừng uống gì lạnh.",
+      "gaps": [
+        {
+          "answers": ["пе́йте"],
+          "options": ["пе́йте", "вы́пейте"],
+          "traps": [
+            {
+              "answer": "вы́пейте",
+              "explain": "Lời khuyên «đừng uống» → не пе́йте (НСВ)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p09",
+      "type": "inflect",
+      "instruction": "Viết mệnh lệnh phủ định (вы).",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.negative-advice",
+      "difficulty": 2,
+      "text": "Откро́йте окно́. → Не [[0]] окно́.",
+      "translation": "Mở cửa sổ ra. → Đừng mở cửa sổ.",
+      "gaps": [
+        {
+          "base": "открыва́ть",
+          "form": "mệnh lệnh, вы",
+          "answers": ["открыва́йте"],
+          "traps": [
+            {
+              "answer": "откро́йте",
+              "explain": "Sau не dùng НСВ: открыва́йте."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p10",
+      "type": "inflect",
+      "instruction": "Viết mệnh lệnh (вы).",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.imperative-aspect",
+      "difficulty": 2,
+      "text": "[[0]] го́рло тёплой водо́й.",
+      "translation": "Súc họng bằng nước ấm.",
+      "gaps": [
+        {
+          "base": "полоска́ть",
+          "form": "mệnh lệnh, вы",
+          "answers": ["Полощи́те"],
+          "traps": [
+            {
+              "answer": "Полоска́йте",
+              "explain": "полоска́ть đổi gốc: полощу́ → полощи́те."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "grammarPoint": "b1-14.g.imperative-aspect",
+      "difficulty": 2,
+      "prompt": "Khách vừa vào nhà, còn mặc áo khoác. Bạn nói lịch sự:",
+      "options": [
+        {
+          "text": "Раздева́йтесь, проходи́те!",
+          "correct": true,
+          "explain": "Lời mời dùng НСВ."
+        },
+        {
+          "text": "Разде́ньтесь, пройди́те!",
+          "correct": false,
+          "explain": "СВ ở đây nghe như ra lệnh."
+        },
+        {
+          "text": "Не раздева́йтесь!",
+          "correct": false,
+          "explain": "Đó là «đừng cởi áo»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p12",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.negative-advice",
+      "difficulty": 2,
+      "prompt": "Câu nào là lời khuyên «đừng hút thuốc»?",
+      "options": [
+        {
+          "text": "Не кури́те.",
+          "correct": true,
+          "explain": "не + НСВ."
+        },
+        {
+          "text": "Не покури́те.",
+          "correct": false,
+          "explain": "Lời khuyên «đừng» dùng НСВ."
+        },
+        {
+          "text": "Покури́те.",
+          "correct": false,
+          "explain": "Đó là «hút một chút đi»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.negative-advice",
+      "difficulty": 2,
+      "source": "Позвони́те мне сего́дня.",
+      "task": "Viết lời khuyên ngược lại: «Đừng gọi cho tôi hôm nay».",
+      "answers": ["Не звони́те мне сего́дня."],
+      "traps": [
+        {
+          "answer": "Не позвони́те мне сего́дня.",
+          "explain": "Lời khuyên «đừng» → не + НСВ: не звони́те."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p14",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-14.g.imperative-aspect",
+      "difficulty": 2,
+      "explain": "Uống thuốc là принима́ть / приня́ть лека́рство.",
+      "sentence": "Пе́йте э́то лека́рство три ра́за в день.",
+      "errorIndex": 0,
+      "corrections": ["Принима́йте"],
+      "translation": "Uống thuốc này ba lần một ngày.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p15",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-14.g.negative-advice",
+      "difficulty": 2,
+      "sentence": "Я рекоменду́ю вам бо́льше гуля́ть.",
+      "translation": "Tôi khuyên anh chị đi dạo nhiều hơn.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p16",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-14.g.negative-advice",
+      "difficulty": 2,
+      "prompt": "Hút thuốc có hại cho sức khoẻ.",
+      "answers": ["Кури́ть вре́дно для здоро́вья.", "Кури́ть вре́дно."],
+      "traps": [
+        {
+          "answer": "Кури́ть поле́зно для здоро́вья.",
+          "explain": "поле́зно là có ích; có hại là вре́дно."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Проходи́те, сади́тесь."
+      },
+      "prompt": "Giọng ở cuối câu đi thế nào?",
+      "options": [
+        {
+          "text": "Hạ xuống, nói nhẹ",
+          "correct": true,
+          "explain": "Mệnh lệnh lịch sự vẫn là ИК-2: giọng hạ."
+        },
+        {
+          "text": "Lên cao như câu hỏi",
+          "correct": false,
+          "explain": "Lên giọng cuối biến câu thành câu hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "вы́здороветь, поправля́йтесь, изме́рьте, полощи́те, гра́дусник, на́сморк, больни́чный, спра́вка.",
+      "words": [
+        "вы́здороветь",
+        "поправля́йтесь",
+        "изме́рьте",
+        "полощи́те",
+        "гра́дусник",
+        "на́сморк",
+        "больни́чный",
+        "спра́вка"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Làm sao để «Сади́тесь» nghe lịch sự?",
+      "options": [
+        {
+          "text": "Nói nhẹ, chậm, giọng hạ ở cuối; có thể thêm пожа́луйста",
+          "correct": true,
+          "explain": "Lịch sự đến từ lời và giọng nhẹ, vẫn là ИК-2."
+        },
+        {
+          "text": "Lên giọng ở cuối câu",
+          "correct": false,
+          "explain": "Lên giọng cuối thành câu hỏi."
+        },
+        {
+          "text": "Nhấn thật mạnh vào động từ",
+          "correct": false,
+          "explain": "Nhấn mạnh làm câu nghe như ra lệnh."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p20",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Ему́ о́чень пло́хо! Вызыва́йте [[0]]!",
+      "translation": "Anh ấy rất nặng! Gọi cấp cứu đi!",
+      "gaps": [
+        {
+          "answers": ["ско́рую"],
+          "options": ["ско́рую", "спра́вку", "посте́ль"],
+          "traps": [
+            {
+              "answer": "спра́вку",
+              "explain": "спра́вка là giấy chứng nhận."
+            },
+            {
+              "answer": "посте́ль",
+              "explain": "посте́ль là giường nằm."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p21",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "Người bạn hắt hơi. Bạn nói:",
+      "options": [
+        {
+          "text": "Бу́дь здоро́в!",
+          "correct": true,
+          "explain": "Câu quen thuộc khi ai hắt hơi."
+        },
+        {
+          "text": "Поправля́йся!",
+          "correct": false,
+          "explain": "Đó là lời chúc người ốm mau khoẻ."
+        },
+        {
+          "text": "Не чиха́й!",
+          "correct": false,
+          "explain": "Câu này bất lịch sự."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Я, ка́жется, простуди́лась.",
+        "Температу́ру ме́рили?",
+        "Э́то обы́чная просту́да.",
+        "Я дам вам больни́чный и спра́вку для университе́та.",
+        "Поправля́йтесь!"
+      ],
+      "translation": [
+        "Hình như em bị cảm.",
+        "Em đã đo nhiệt độ chưa?",
+        "Đây là cảm thường.",
+        "Tôi sẽ cho em giấy nghỉ ốm và giấy chứng nhận nộp trường.",
+        "Mau khoẻ nhé!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p23",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Как не простуди́ться зимо́й? Одева́йтесь тепло́ и не выходи́те на у́лицу без ша́пки. Е́шьте бо́льше овоще́й и фру́ктов: в них мно́го витами́нов. Ча́сто мо́йте ру́ки. Е́сли вы уже́ простуди́лись, не ходи́те на рабо́ту: оста́ньтесь до́ма и пе́йте бо́льше тёплого.",
+      "translation": "Làm thế nào để không bị cảm vào mùa đông? Mặc ấm và đừng ra ngoài mà không đội mũ. Ăn nhiều rau và hoa quả: trong đó có nhiều chất bổ. Rửa tay thường xuyên hơn. Nếu bạn đã bị cảm, đừng đi làm: hãy ở nhà và uống nhiều đồ ấm.",
+      "statements": [
+        {
+          "text": "Bài khuyên ăn nhiều rau quả.",
+          "answer": "true",
+          "explain": "Е́шьте бо́льше овоще́й и фру́ктов."
+        },
+        {
+          "text": "Bài khuyên đi làm dù bị cảm.",
+          "answer": "false",
+          "explain": "не ходи́те на рабо́ту."
+        },
+        {
+          "text": "Bài khuyên uống thuốc kháng sinh.",
+          "answer": "ni",
+          "explain": "Bài không nói đến thuốc."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p24",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-14.g.imperative-aspect",
+      "difficulty": 2,
+      "prompt": "Uống nhiều trà chanh nhé.",
+      "answers": [
+        "Пе́йте бо́льше ча́я с лимо́ном.",
+        "Пе́йте бо́льше ча́ю с лимо́ном.",
+        "Пей бо́льше ча́я с лимо́ном.",
+        "Пей бо́льше ча́ю с лимо́ном."
+      ],
+      "traps": [
+        {
+          "answer": "Вы́пейте бо́льше ча́я с лимо́ном.",
+          "explain": "Lời khuyên chung → НСВ: пе́йте."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-14.p25",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn đến thăm người bạn đang ốm. Lúc ra về, bạn nói:",
+      "options": [
+        {
+          "text": "Поправля́йся!",
+          "correct": true,
+          "explain": "Lời chúc người ốm mau khoẻ."
+        },
+        {
+          "text": "Бу́дь здоро́в!",
+          "correct": false,
+          "explain": "Câu này nói khi ai hắt hơi."
+        },
+        {
+          "text": "Не боле́й!",
+          "correct": false,
+          "explain": "Có người nói vậy khi đùa, nhưng câu quen thuộc lúc chia tay người ốm là Поправля́йся!"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thông báo của phòng y tế",
+    "intro": "Đài phát thanh thành phố đọc lời khuyên về mùa cúm.",
+    "audio": [
+      {
+        "ru": "Внима́ние! В на́шем го́роде начина́ется сезо́н гри́ппа. Врачи́ сове́туют: е́сли у вас температу́ра, не ходи́те на рабо́ту и не отправля́йте дете́й в шко́лу. Остава́йтесь до́ма и вызыва́йте врача́. Не принима́йте лека́рства без реце́пта. Пе́йте бо́льше воды́ и ча́сто прове́тривайте ко́мнату. Бу́дьте здоро́вы!",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Chú ý! Thành phố chúng ta đang vào mùa cúm. Các bác sĩ khuyên: nếu bạn bị sốt, đừng đi làm và đừng cho trẻ đến trường. Hãy ở nhà và gọi bác sĩ. Đừng uống thuốc khi không có đơn. Uống nhiều nước và thường xuyên mở cửa cho phòng thoáng khí. Chúc mọi người khoẻ mạnh!",
+    "exercises": [
+      {
+        "id": "b1-14.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Внима́ние! В на́шем го́роде начина́ется сезо́н гри́ппа. Врачи́ сове́туют: е́сли у вас температу́ра, не ходи́те на рабо́ту и не отправля́йте дете́й в шко́лу. Остава́йтесь до́ма и вызыва́йте врача́. Не принима́йте лека́рства без реце́пта. Пе́йте бо́льше воды́ и ча́сто прове́тривайте ко́мнату. Бу́дьте здоро́вы!",
+          "voice": "baya"
+        },
+        "prompt": "Thông báo nói về gì?",
+        "options": [
+          {
+            "text": "Mùa cúm",
+            "correct": true,
+            "explain": "начина́ется сезо́н гри́ппа."
+          },
+          {
+            "text": "Mùa thi",
+            "correct": false,
+            "explain": "Bài không nói về thi."
+          },
+          {
+            "text": "Lịch khám bệnh",
+            "correct": false,
+            "explain": "Bài không nói về lịch khám."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние! В на́шем го́роде начина́ется сезо́н гри́ппа. Врачи́ сове́туют: е́сли у вас температу́ра, не ходи́те на рабо́ту и не отправля́йте дете́й в шко́лу. Остава́йтесь до́ма и вызыва́йте врача́. Не принима́йте лека́рства без реце́пта. Пе́йте бо́льше воды́ и ча́сто прове́тривайте ко́мнату. Бу́дьте здоро́вы!",
+          "voice": "baya"
+        },
+        "prompt": "Nếu bị sốt thì cần làm gì?",
+        "options": [
+          {
+            "text": "Ở nhà và gọi bác sĩ",
+            "correct": true,
+            "explain": "Остава́йтесь до́ма и вызыва́йте врача́."
+          },
+          {
+            "text": "Tự mua thuốc",
+            "correct": false,
+            "explain": "Не принима́йте лека́рства без реце́пта."
+          },
+          {
+            "text": "Đến bệnh viện ngay",
+            "correct": false,
+            "explain": "Bài khuyên ở nhà và gọi bác sĩ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние! В на́шем го́роде начина́ется сезо́н гри́ппа. Врачи́ сове́туют: е́сли у вас температу́ра, не ходи́те на рабо́ту и не отправля́йте дете́й в шко́лу. Остава́йтесь до́ма и вызыва́йте врача́. Не принима́йте лека́рства без реце́пта. Пе́йте бо́льше воды́ и ча́сто прове́тривайте ко́мнату. Бу́дьте здоро́вы!",
+          "voice": "baya"
+        },
+        "prompt": "Thông báo khuyên KHÔNG làm gì?",
+        "options": [
+          {
+            "text": "Uống thuốc không có đơn",
+            "correct": true,
+            "explain": "Не принима́йте лека́рства без реце́пта."
+          },
+          {
+            "text": "Uống nhiều nước",
+            "correct": false,
+            "explain": "Đây là lời khuyên nên làm."
+          },
+          {
+            "text": "Mở cửa cho thoáng",
+            "correct": false,
+            "explain": "Đây là lời khuyên nên làm."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Пе́йте бо́льше воды́.",
+          "voice": "baya"
+        },
+        "answers": ["Пе́йте бо́льше воды́."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: khuyên người ốm",
+    "intro": "Nghe mẫu rồi đọc theo. Nói nhẹ, giọng hạ ở cuối câu (ИК-2).",
+    "lines": [
+      {
+        "ru": "Проходи́те, сади́тесь.",
+        "vi": "Vào đi, ngồi đi."
+      },
+      {
+        "ru": "Я, ка́жется, простуди́лась.",
+        "vi": "Hình như mình bị cảm."
+      },
+      {
+        "ru": "Принима́йте э́ти табле́тки три ра́за в день.",
+        "vi": "Uống thuốc này ba lần một ngày."
+      },
+      {
+        "ru": "Не пе́йте ничего́ холо́дного.",
+        "vi": "Đừng uống gì lạnh nhé."
+      },
+      {
+        "ru": "Поправля́йтесь!",
+        "vi": "Mau khoẻ nhé!"
+      }
+    ],
+    "tasks": [
+      "Đóng vai bác sĩ: khuyên một sinh viên bị cảm. Dùng ít nhất ba mệnh lệnh НСВ và hai mệnh lệnh СВ, một lời khuyên với не.",
+      "Kể cho bạn cách bạn chữa cảm ở Việt Nam (xông, cháo hành…) và khuyên bạn làm thử.",
+      "Gọi điện cho giảng viên: nói bạn bị ốm, hỏi có cần giấy chứng nhận không."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: lời khuyên cho bạn",
+    "exercises": [
+      {
+        "id": "b1-14.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Bạn cùng phòng của bạn bị cảm, còn bạn phải đi học cả ngày. Viết tin nhắn 70–100 từ để lại cho bạn ấy: nên làm gì, không nên làm gì, uống thuốc thế nào, khi nào gọi cấp cứu. Dùng mệnh lệnh cả hai thể và ít nhất hai câu với не.",
+        "sample": "Ма́ша, я ушла́ на заня́тия, верну́сь в шесть. Лежи́ в посте́ли и не встава́й. Лека́рство на столе́: принима́й по одно́й табле́тке три ра́за в день по́сле еды́. Сейча́с изме́рь температу́ру, гра́дусник в шкафу́. Пей бо́льше тёплого: я сде́лала тебе́ чай с лимо́ном и мёдом. Полощи́ го́рло. Не открыва́й окно́ и не пей ничего́ холо́дного! Е́сли ста́нет ху́же, сра́зу звони́ мне, а е́сли бу́дет о́чень пло́хо, вызыва́й ско́рую. Поправля́йся!",
+        "sampleTranslation": "Masha, mình đi học rồi, sáu giờ mình về. Cậu nằm nghỉ và đừng dậy nhé. Thuốc trên bàn: uống mỗi lần một viên, ba lần một ngày, sau bữa ăn. Bây giờ cậu đo nhiệt độ đi, nhiệt kế trong tủ. Uống nhiều đồ ấm: mình pha cho cậu trà chanh mật ong rồi. Súc họng nhé. Đừng mở cửa sổ và đừng uống gì lạnh! Nếu thấy tệ hơn thì gọi mình ngay, còn nếu rất mệt thì gọi cấp cứu. Mau khoẻ nhé!",
+        "criteria": [
+          "Dùng mệnh lệnh НСВ cho lời khuyên chung và СВ cho việc làm một lần.",
+          "Có ít nhất hai lời khuyên phủ định не + НСВ.",
+          "Nói rõ cách uống thuốc (bao nhiêu lần, khi nào).",
+          "Có lời chúc cuối tin nhắn.",
+          "Từ 70 từ trở lên."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-14.g.negative-advice",
+        "difficulty": 2,
+        "prompt": "Đừng mở cửa sổ.",
+        "answers": ["Не открыва́йте окно́.", "Не открыва́й окно́."],
+        "traps": [
+          {
+            "answer": "Не откро́йте окно́.",
+            "explain": "Lời khuyên «đừng» → не + НСВ: не открыва́йте."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi khám bệnh ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Sinh viên nước ngoài ở Nga thường có bảo hiểm y tế (по́лис) và khám ở phòng khám theo bảo hiểm hoặc phòng y tế của trường. Khi nghỉ học vì ốm, trường thường yêu cầu giấy chứng nhận của bác sĩ (спра́вка)."
+      },
+      {
+        "kind": "p",
+        "text": "Số cấp cứu ở Nga là 103; số khẩn cấp chung là 112. Khi gọi, cần nói rõ địa chỉ, tuổi người bệnh và triệu chứng."
+      },
+      {
+        "kind": "p",
+        "text": "Người Nga hay chữa cảm bằng trà chanh mật ong, sữa nóng với mật ong, và nghỉ ở nhà. Khi ai hắt hơi, mọi người nói «Бу́дь здоро́в!»."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, nhiều người tự ra hiệu thuốc mua thuốc mà không cần đơn. Ở Nga, nhiều loại thuốc chỉ bán khi có đơn của bác sĩ (по реце́пту)."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Khi nào", "Ví dụ"],
+      "rows": [
+        ["Mệnh lệnh СВ", "một lần, cụ thể, có kết quả", "Прими́те табле́тку. Изме́рьте температу́ру."],
+        ["Mệnh lệnh НСВ", "lời khuyên chung, lặp lại", "Принима́йте три ра́за в день."],
+        ["Mệnh lệnh НСВ", "lời mời lịch sự", "Проходи́те, сади́тесь."],
+        ["не + mệnh lệnh НСВ", "khuyên, cấm «đừng»", "Не пе́йте холо́дного."],
+        ["сове́товать / рекомендова́ть + nguyên thể", "khuyên", "Рекоменду́ю бо́льше гуля́ть."],
+        ["вре́дно / поле́зно + nguyên thể", "có hại / có ích", "Кури́ть вре́дно."],
+        ["принима́ть / приня́ть лека́рство", "uống thuốc", "không dùng пить"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-14.t01",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-14.g.imperative-aspect",
+        "difficulty": 1,
+        "text": "[[0]] э́то лека́рство ка́ждый день.",
+        "translation": "Uống thuốc này mỗi ngày.",
+        "gaps": [
+          {
+            "answers": ["Принима́йте"],
+            "options": ["Принима́йте", "Прими́те"],
+            "traps": [
+              {
+                "answer": "Прими́те",
+                "explain": "Mỗi ngày → НСВ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t02",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-14.g.imperative-aspect",
+        "difficulty": 1,
+        "text": "[[0]] температу́ру сейча́с, пожа́луйста.",
+        "translation": "Đo nhiệt độ bây giờ nhé.",
+        "gaps": [
+          {
+            "answers": ["Изме́рьте"],
+            "options": ["Изме́рьте", "Ме́рьте"],
+            "traps": [
+              {
+                "answer": "Ме́рьте",
+                "explain": "Một lần, bây giờ → СВ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t03",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-14.g.imperative-aspect",
+        "difficulty": 2,
+        "text": "Добро́ пожа́ловать! [[0]], пожа́луйста.",
+        "translation": "Chào mừng! Mời ngồi.",
+        "gaps": [
+          {
+            "answers": ["Сади́тесь"],
+            "options": ["Сади́тесь", "Ся́дьте"],
+            "traps": [
+              {
+                "answer": "Ся́дьте",
+                "explain": "Lời mời → НСВ: сади́тесь."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t04",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-14.g.negative-advice",
+        "difficulty": 2,
+        "text": "Не [[0]] так мно́го ко́фе.",
+        "translation": "Đừng uống nhiều cà phê thế.",
+        "gaps": [
+          {
+            "answers": ["пе́йте"],
+            "options": ["пе́йте", "вы́пейте"],
+            "traps": [
+              {
+                "answer": "вы́пейте",
+                "explain": "Lời khuyên «đừng» → не + НСВ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t05",
+        "type": "gap",
+        "instruction": "Chọn thể đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-14.g.negative-advice",
+        "difficulty": 2,
+        "text": "Не [[0]] без ша́пки, на у́лице ми́нус два́дцать.",
+        "translation": "Đừng ra ngoài không đội mũ, ngoài trời âm hai mươi độ.",
+        "gaps": [
+          {
+            "answers": ["выходи́те"],
+            "options": ["выходи́те", "вы́йдите"],
+            "traps": [
+              {
+                "answer": "вы́йдите",
+                "explain": "Lời khuyên «đừng» → не + НСВ."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Больни́чный» là:",
+        "options": [
+          {
+            "text": "giấy nghỉ ốm",
+            "correct": true,
+            "explain": "больни́чный: giấy nghỉ ốm."
+          },
+          {
+            "text": "bệnh viện",
+            "correct": false,
+            "explain": "Bệnh viện là больни́ца."
+          },
+          {
+            "text": "người bệnh",
+            "correct": false,
+            "explain": "Người bệnh là больно́й, пацие́нт."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Кури́ть вре́дно» nghĩa là:",
+        "options": [
+          {
+            "text": "Hút thuốc có hại.",
+            "correct": true,
+            "explain": "вре́дно: có hại."
+          },
+          {
+            "text": "Hút thuốc có ích.",
+            "correct": false,
+            "explain": "Có ích là поле́зно."
+          },
+          {
+            "text": "Cấm hút thuốc.",
+            "correct": false,
+            "explain": "Cấm hút thuốc là кури́ть нельзя́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-14.g.negative-advice",
+        "difficulty": 2,
+        "source": "Позвони́ ему́ сего́дня.",
+        "task": "Viết lời khuyên ngược lại (ты).",
+        "answers": ["Не звони́ ему́ сего́дня."],
+        "traps": [
+          {
+            "answer": "Не позвони́ ему́ сего́дня.",
+            "explain": "не + НСВ: не звони́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-14.g.imperative-aspect",
+        "difficulty": 2,
+        "prompt": "Súc họng bằng nước ấm.",
+        "answers": ["Полощи́те го́рло тёплой водо́й.", "Полощи́ го́рло тёплой водо́й."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-14.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-14.g.negative-advice",
+        "difficulty": 2,
+        "explain": "Lời khuyên «đừng» dùng НСВ: не открыва́й.",
+        "sentence": "Не откро́й окно́, ты просту́дишься.",
+        "errorIndex": 1,
+        "corrections": ["открыва́й"],
+        "translation": "Đừng mở cửa sổ, cậu sẽ bị cảm đấy.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

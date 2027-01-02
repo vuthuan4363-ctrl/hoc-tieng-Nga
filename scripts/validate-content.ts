@@ -331,7 +331,17 @@ for (const L of LEVELS) {
 /* ---------- 3 & 4. tiếng Nga: trọng âm, ё, từ điển, cấp độ ---------- */
 const reportedMissing = new Set<string>();
 /** Giới từ hai âm tiết luôn đọc lướt, không mang trọng âm riêng (обо мне́). */
-const UNSTRESSED_OK = new Set(['обо', 'ото', 'изо', 'подо', 'надо', 'передо', 'предо']);
+const UNSTRESSED_OK = new Set([
+  'из-за',
+  'из-под',
+  'обо',
+  'ото',
+  'изо',
+  'подо',
+  'надо',
+  'передо',
+  'предо',
+]);
 function checkRussian(
   obj: unknown,
   file: string,

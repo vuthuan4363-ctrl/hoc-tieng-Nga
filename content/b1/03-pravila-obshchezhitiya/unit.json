@@ -1,0 +1,2007 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-03",
+  "level": "b1",
+  "order": 3,
+  "titleRu": "Пра́вила общежи́тия",
+  "titleVi": "Nội quy ký túc xá · tính từ ngắn, нельзя́ + НСВ / СВ",
+  "minutes": 55,
+  "art": "dorm",
+  "topics": ["học tập", "ký túc xá", "quyền và nghĩa vụ"],
+  "goals": [
+    "Hiểu và hỏi về nội quy: giờ ra vào, khách, nấu ăn, dọn dẹp.",
+    "Dùng tính từ ngắn до́лжен, ну́жен, гото́в, за́нят, бо́лен, похо́ж, согла́сен, обя́зан đúng giống, số.",
+    "Nói «tôi cần…» đúng: Мне ну́жен / нужна́ / нужны́ + vật cần ở cách 1.",
+    "Phân biệt нельзя́ + НСВ (không được phép) và нельзя́ + СВ (không thể).",
+    "Đặt ИК-2 vào từ quan trọng khi nhắc nhở, yêu cầu."
+  ],
+  "vocab": [
+    {
+      "id": "bolen",
+      "ru": "бо́лен",
+      "ipa": "ˈbolʲɪn",
+      "vi": ["ốm, bị bệnh (vị ngữ)"],
+      "pos": "adj",
+      "note": "Tính từ ngắn của больно́й: он бо́лен, она́ больна́, они́ больны́. Trọng âm chuyển xuống đuôi ở больна́, больны́.",
+      "examples": [
+        {
+          "ru": "Ка́тя сего́дня больна́, её не бу́дет на уро́ке.",
+          "vi": "Hôm nay Katya bị ốm, bạn ấy sẽ không đến lớp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokhozh",
+      "ru": "похо́ж",
+      "ipa": "pɐˈxoʂ",
+      "vi": ["giống (ai, cái gì)"],
+      "pos": "adj",
+      "note": "похо́ж на + cách 4: похо́ж на отца́. Dạng: похо́ж, похо́жа, похо́жи.",
+      "examples": [
+        {
+          "ru": "Ты о́чень похо́жа на ма́му.",
+          "vi": "Bạn rất giống mẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "soglasen",
+      "ru": "согла́сен",
+      "ipa": "sɐˈɡlasʲɪn",
+      "vi": ["đồng ý"],
+      "pos": "adj",
+      "note": "согла́сен с + cách 5 (с кем?). Giống cái thêm -на, số nhiều thêm -ны; trọng âm giữ nguyên.",
+      "examples": [
+        {
+          "ru": "Я согла́сна с ва́ми.",
+          "vi": "Tôi (nữ) đồng ý với anh chị."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyazan",
+      "ru": "обя́зан",
+      "ipa": "ɐˈbʲazən",
+      "vi": ["có nghĩa vụ, buộc phải"],
+      "pos": "adj",
+      "note": "Trang trọng hơn до́лжен; hay gặp trong nội quy, hợp đồng. Giống cái thêm -а, số nhiều thêm -ы; + nguyên mẫu.",
+      "examples": [
+        {
+          "ru": "Ка́ждый студе́нт обя́зан соблюда́ть пра́вила.",
+          "vi": "Mỗi sinh viên đều có nghĩa vụ tuân thủ nội quy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razreshat",
+      "ru": "разреша́ть",
+      "ipa": "rəzrʲɪˈʂatʲ",
+      "vi": ["cho phép"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "razreshit",
+      "forms": {
+        "pres1sg": "разреша́ю",
+        "pres2sg": "разреша́ешь",
+        "pres3pl": "разреша́ют",
+        "pastM": "разреша́л",
+        "pastF": "разреша́ла",
+        "pastPl": "разреша́ли"
+      },
+      "note": "разреша́ть / разреши́ть + cách 3 (кому́?) + nguyên mẫu: разреши́ть студе́нтам отдыха́ть.",
+      "examples": [
+        {
+          "ru": "Здесь не разреша́ют кури́ть.",
+          "vi": "Ở đây không cho phép hút thuốc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razreshit",
+      "ru": "разреши́ть",
+      "ipa": "rəzrʲɪˈʂɨtʲ",
+      "vi": ["cho phép (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "razreshat",
+      "forms": {
+        "pres1sg": "разрешу́",
+        "pres2sg": "разреши́шь",
+        "pres3pl": "разреша́т",
+        "pastM": "разреши́л",
+        "pastF": "разреши́ла",
+        "pastPl": "разреши́ли"
+      },
+      "note": "Разреши́те…: cho phép tôi… (lời xin lịch sự). ",
+      "examples": [
+        {
+          "ru": "Ве́ра Ива́новна разреши́ла мне пригласи́ть госте́й.",
+          "vi": "Cô Vera Ivanovna cho phép tôi mời khách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zapreshchat",
+      "ru": "запреща́ть",
+      "ipa": "zəprʲɪˈɕːatʲ",
+      "vi": ["cấm"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "zapretit",
+      "forms": {
+        "pres1sg": "запреща́ю",
+        "pres2sg": "запреща́ешь",
+        "pres3pl": "запреща́ют",
+        "pastM": "запреща́л",
+        "pastF": "запреща́ла",
+        "pastPl": "запреща́ли"
+      },
+      "examples": [
+        {
+          "ru": "Пра́вила запреща́ют шуме́ть по́сле оди́ннадцати.",
+          "vi": "Nội quy cấm làm ồn sau mười một giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zapretit",
+      "ru": "запрети́ть",
+      "ipa": "zəprʲɪˈtʲitʲ",
+      "vi": ["cấm (một lần, ra lệnh cấm)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "zapreshchat",
+      "forms": {
+        "pres1sg": "запрещу́",
+        "pres2sg": "запрети́шь",
+        "pres3pl": "запретя́т",
+        "pastM": "запрети́л",
+        "pastF": "запрети́ла",
+        "pastPl": "запрети́ли"
+      },
+      "note": "Ngôi 1: запрещу́ (т → щ). запрети́ть + cách 3 + nguyên mẫu НСВ.",
+      "examples": [
+        {
+          "ru": "Врач запрети́л мне пить ко́фе.",
+          "vi": "Bác sĩ cấm tôi uống cà phê."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zapreshcheno",
+      "ru": "запрещено́",
+      "ipa": "zəprʲɪɕːɪˈno",
+      "vi": ["bị cấm, cấm"],
+      "pos": "pred",
+      "note": "Hay gặp trên biển báo: + nguyên mẫu НСВ. Cách nói trang trọng của нельзя́.",
+      "examples": [
+        {
+          "ru": "Кури́ть запрещено́.",
+          "vi": "Cấm hút thuốc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pravo",
+      "ru": "пра́во",
+      "ipa": "ˈpravə",
+      "vi": ["quyền"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "пра́ва",
+        "nomPl": "права́"
+      },
+      "note": "Có quyền: есть пра́во на + cách 4. Số nhiều đổi trọng âm: права́.",
+      "examples": [
+        {
+          "ru": "У студе́нтов есть права́ и обя́занности.",
+          "vi": "Sinh viên có quyền và nghĩa vụ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyazannost",
+      "ru": "обя́занность",
+      "ipa": "ɐˈbʲazənːəsʲtʲ",
+      "vi": ["nghĩa vụ, bổn phận"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "обя́занности",
+        "nomPl": "обя́занности"
+      },
+      "examples": [
+        {
+          "ru": "Убира́ть ку́хню — на́ша о́бщая обя́занность.",
+          "vi": "Dọn bếp là nghĩa vụ chung của chúng ta."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "soblyudat",
+      "ru": "соблюда́ть",
+      "ipa": "səblʲʊˈdatʲ",
+      "vi": ["tuân thủ, giữ (nội quy)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "соблюда́ю",
+        "pres2sg": "соблюда́ешь",
+        "pres3pl": "соблюда́ют",
+        "pastM": "соблюда́л",
+        "pastF": "соблюда́ла",
+        "pastPl": "соблюда́ли"
+      },
+      "note": "соблюда́ть пра́вила, тишину́, поря́док.",
+      "examples": [
+        {
+          "ru": "Все должны́ соблюда́ть пра́вила.",
+          "vi": "Mọi người phải tuân thủ nội quy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "narushat",
+      "ru": "наруша́ть",
+      "ipa": "nərʊˈʂatʲ",
+      "vi": ["vi phạm"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "narushit",
+      "forms": {
+        "pres1sg": "наруша́ю",
+        "pres2sg": "наруша́ешь",
+        "pres3pl": "наруша́ют",
+        "pastM": "наруша́л",
+        "pastF": "наруша́ла",
+        "pastPl": "наруша́ли"
+      },
+      "examples": [
+        {
+          "ru": "Не наруша́йте пра́вила!",
+          "vi": "Đừng vi phạm nội quy!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "narushit",
+      "ru": "нару́шить",
+      "ipa": "nɐˈruʂɨtʲ",
+      "vi": ["vi phạm (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "narushat",
+      "forms": {
+        "pres1sg": "нару́шу",
+        "pres2sg": "нару́шишь",
+        "pres3pl": "нару́шат",
+        "pastM": "нару́шил",
+        "pastF": "нару́шила",
+        "pastPl": "нару́шили"
+      },
+      "examples": [
+        {
+          "ru": "Он нару́шил пра́вило и до́лжен поговори́ть с коменда́нтом.",
+          "vi": "Cậu ấy đã vi phạm nội quy và phải xin lỗi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "komendant",
+      "ru": "коменда́нт",
+      "ipa": "kəmʲɪnˈdant",
+      "vi": ["người quản lý ký túc xá"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "коменда́нта",
+        "nomPl": "коменда́нты"
+      },
+      "note": "Từ giống đực, dùng cả cho phụ nữ. Văn viết chuẩn để động từ, tính từ ở giống đực: наш коменда́нт сказа́л; khi nói, nhiều người dùng giống cái nếu đó là phụ nữ (коменда́нт сказа́ла).",
+      "examples": [
+        {
+          "ru": "Ключ мо́жно получи́ть у коменда́нта.",
+          "vi": "Có thể nhận chìa khoá ở chỗ người quản lý."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nochevat",
+      "ru": "ночева́ть",
+      "ipa": "nət͡ɕɪˈvatʲ",
+      "vi": ["ngủ qua đêm (ở đâu đó)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "ночу́ю",
+        "pres2sg": "ночу́ешь",
+        "pres3pl": "ночу́ют",
+        "pastM": "ночева́л",
+        "pastF": "ночева́ла",
+        "pastPl": "ночева́ли"
+      },
+      "note": "-ева- → -у-: ночу́ю, ночу́ешь, ночу́ют.",
+      "examples": [
+        {
+          "ru": "Го́сти не мо́гут ночева́ть в общежи́тии.",
+          "vi": "Khách không được ngủ qua đêm ở ký túc xá."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "puskat",
+      "ru": "пуска́ть",
+      "ipa": "pʊˈskatʲ",
+      "vi": ["cho vào, cho phép đi"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "пуска́ю",
+        "pres2sg": "пуска́ешь",
+        "pres3pl": "пуска́ют",
+        "pastM": "пуска́л",
+        "pastF": "пуска́ла",
+        "pastPl": "пуска́ли"
+      },
+      "examples": [
+        {
+          "ru": "По́сле ча́са но́чи никого́ не пуска́ют.",
+          "vi": "Sau một giờ đêm không cho ai vào."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "svet",
+      "ru": "свет",
+      "ipa": "svʲet",
+      "vi": ["ánh sáng, đèn (điện)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "све́та"
+      },
+      "examples": [
+        {
+          "ru": "Вы́ключи свет, пожа́луйста.",
+          "vi": "Tắt đèn giúp mình nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyklyuchat",
+      "ru": "выключа́ть",
+      "ipa": "vɨklʲʊˈt͡ɕætʲ",
+      "vi": ["tắt (đèn, máy)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vyklyuchit",
+      "forms": {
+        "pres1sg": "выключа́ю",
+        "pres2sg": "выключа́ешь",
+        "pres3pl": "выключа́ют",
+        "pastM": "выключа́л",
+        "pastF": "выключа́ла",
+        "pastPl": "выключа́ли"
+      },
+      "note": "Trái nghĩa: включа́ть (bật).",
+      "examples": [
+        {
+          "ru": "Я всегда́ выключа́ю свет, когда́ ухожу́.",
+          "vi": "Tôi luôn tắt đèn khi ra ngoài."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vyklyuchit",
+      "ru": "вы́ключить",
+      "ipa": "ˈvɨklʲʊt͡ɕɪtʲ",
+      "vi": ["tắt (một lần)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vyklyuchat",
+      "forms": {
+        "pres1sg": "вы́ключу",
+        "pres2sg": "вы́ключишь",
+        "pres3pl": "вы́ключат",
+        "pastM": "вы́ключил",
+        "pastF": "вы́ключила",
+        "pastPl": "вы́ключили"
+      },
+      "note": "Tiền tố вы́- của СВ luôn nhấn: вы́ключу, вы́ключила.",
+      "examples": [
+        {
+          "ru": "Ты вы́ключила ча́йник?",
+          "vi": "Bạn đã tắt ấm điện chưa?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dezhurnyj",
+      "ru": "дежу́рный",
+      "ipa": "dʲɪˈʐurnɨj",
+      "vi": ["người trực; trực"],
+      "pos": "adj",
+      "forms": {
+        "fem": "дежу́рная",
+        "neut": "дежу́рное",
+        "plural": "дежу́рные"
+      },
+      "note": "Dùng như danh từ: дежу́рный (nam), дежу́рная (nữ); biến cách như tính từ.",
+      "examples": [
+        {
+          "ru": "Спроси́те дежу́рного внизу́.",
+          "vi": "Hãy hỏi người trực ở tầng dưới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zaranee",
+      "ru": "зара́нее",
+      "ipa": "zɐˈranʲɪje",
+      "vi": ["trước (từ sớm)"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Скажи́те дежу́рному зара́нее.",
+          "vi": "Hãy báo trước cho người trực."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chistota",
+      "ru": "чистота́",
+      "ipa": "t͡ɕɪstɐˈta",
+      "vi": ["sự sạch sẽ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "чистоты́"
+      },
+      "examples": [
+        {
+          "ru": "В на́шей ко́мнате всегда́ чистота́.",
+          "vi": "Phòng chúng tôi lúc nào cũng sạch sẽ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bezopasnost",
+      "ru": "безопа́сность",
+      "ipa": "bʲɪzɐˈpasnəsʲtʲ",
+      "vi": ["sự an toàn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "безопа́сности"
+      },
+      "viNote": "Chữ т trong -стн- không đọc.",
+      "examples": [
+        {
+          "ru": "Э́то пра́вило — для ва́шей безопа́сности.",
+          "vi": "Quy định này là vì sự an toàn của các bạn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "elektricheskij",
+      "ru": "электри́ческий",
+      "ipa": "ɪlʲɪkˈtrʲit͡ɕɪskʲɪj",
+      "vi": ["thuộc về điện, chạy điện"],
+      "pos": "adj",
+      "forms": {
+        "fem": "электри́ческая",
+        "neut": "электри́ческое",
+        "plural": "электри́ческие"
+      },
+      "examples": [
+        {
+          "ru": "В ко́мнате мо́жно включа́ть то́лько электри́ческий ча́йник.",
+          "vi": "Trong phòng chỉ được bật ấm điện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Nội quy ký túc xá",
+    "situation": "Linh dọn vào ký túc xá. Lan đưa bạn đến gặp cô quản lý Vera Ivanovna để nghe nội quy và nhận chìa khoá.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên năm ba",
+        "voice": "kseniya"
+      },
+      {
+        "id": "lin",
+        "name": "Линь",
+        "role": "học viên khoa dự bị",
+        "voice": "baya"
+      },
+      {
+        "id": "vera",
+        "name": "Ве́ра Ива́новна",
+        "role": "quản lý ký túc xá",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lan",
+        "ru": "Ве́ра Ива́новна, здра́вствуйте! Э́то Линь, она́ бу́дет жить в ко́мнате три́ста пять.",
+        "vi": "Chào cô Vera Ivanovna! Đây là Linh, bạn ấy sẽ ở phòng ba trăm linh năm ạ."
+      },
+      {
+        "speaker": "vera",
+        "ru": "Здра́вствуйте, Линь. Я коменда́нт общежи́тия. Вы гото́вы узна́ть пра́вила? Их обя́заны соблюда́ть все.",
+        "vi": "Chào em, Linh. Cô là quản lý ký túc xá. Em sẵn sàng tìm hiểu nội quy chưa? Mọi người đều phải tuân thủ."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Да, гото́ва.",
+        "vi": "Dạ, em sẵn sàng ạ."
+      },
+      {
+        "speaker": "vera",
+        "ru": "Вход то́лько по про́пуску. Дежу́рный внизу́ пуска́ет студе́нтов с шести́ утра́ до ча́са но́чи.",
+        "vi": "Vào cửa chỉ bằng thẻ ra vào. Người trực ở tầng dưới cho sinh viên vào từ sáu giờ sáng đến một giờ đêm."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А е́сли я верну́сь по́зже?",
+        "vi": "Thế nếu em về muộn hơn ạ?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "Тогда́ на́до сказа́ть дежу́рному зара́нее.",
+        "vi": "Thì phải báo trước cho người trực."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Мо́жно приглаша́ть госте́й?",
+        "vi": "Có được mời khách không ạ?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "Мо́жно, до оди́ннадцати ве́чера. Но ночева́ть гостя́м нельзя́, э́то запрещено́.",
+        "vi": "Được, đến mười một giờ tối. Nhưng khách không được ngủ lại, việc đó bị cấm."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Поня́тно. А гото́вить в ко́мнате мо́жно?",
+        "vi": "Em hiểu rồi. Thế có được nấu ăn trong phòng không ạ?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "Нет. Для э́того есть ку́хня на ка́ждом этаже́. В ко́мнате мо́жно включа́ть то́лько электри́ческий ча́йник. Э́то вопро́с безопа́сности.",
+        "vi": "Không. Để nấu ăn đã có bếp ở mỗi tầng. Trong phòng chỉ được bật ấm điện. Đây là vấn đề an toàn."
+      },
+      {
+        "speaker": "lan",
+        "ru": "И ещё мы по о́череди убира́ем ку́хню.",
+        "vi": "Với lại tụi em thay phiên nhau dọn bếp nữa."
+      },
+      {
+        "speaker": "vera",
+        "ru": "Пра́вильно. Чистота́ — обя́занность всех. Кто нару́шит пра́вила, до́лжен бу́дет поговори́ть со мной.",
+        "vi": "Đúng vậy. Giữ sạch sẽ là nghĩa vụ của mọi người. Ai vi phạm nội quy sẽ phải nói chuyện với cô."
+      },
+      {
+        "speaker": "lin",
+        "ru": "А каки́е у нас права́?",
+        "vi": "Thế chúng em có những quyền gì ạ?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "У вас есть пра́во на ме́сто в общежи́тии и на ремо́нт в ко́мнате. Е́сли не рабо́тает свет и́ли душ, сра́зу приходи́те ко мне.",
+        "vi": "Các em có quyền có chỗ ở trong ký túc xá và được sửa chữa trong phòng. Nếu đèn hay vòi sen hỏng thì đến gặp cô ngay."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Спаси́бо. Мне нужна́ ещё одна́ вещь: ключ от ко́мнаты.",
+        "vi": "Em cảm ơn. Em còn cần một thứ nữa: chìa khoá phòng."
+      },
+      {
+        "speaker": "vera",
+        "ru": "Вот ваш ключ. Когда́ ухо́дите, выключа́йте свет и закро́йте дверь на ключ.",
+        "vi": "Chìa khoá của em đây. Khi ra ngoài thì tắt đèn và khoá cửa nhé."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Не волну́йся, Линь, пра́вила просты́е.",
+        "vi": "Đừng lo, Linh, nội quy đơn giản thôi."
+      },
+      {
+        "speaker": "lin",
+        "ru": "Я согла́сна. А когда́ вас мо́жно найти́, Ве́ра Ива́новна?",
+        "vi": "Em đồng ý. Thế khi nào em có thể gặp cô ạ, cô Vera Ivanovna?"
+      },
+      {
+        "speaker": "vera",
+        "ru": "Я здесь с девяти́ до шести́. Е́сли я занята́, спроси́те дежу́рного.",
+        "vi": "Cô ở đây từ chín giờ đến sáu giờ. Nếu cô bận thì hỏi người trực nhé."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Tính từ ngắn: до́лжен, ну́жен, гото́в, за́нят, бо́лен…",
+      "id": "b1-03.g.short",
+      "summary": "Tính từ ngắn chỉ làm vị ngữ và đổi theo giống, số của chủ ngữ: он гото́в, она́ гото́ва, оно́ гото́во, они́ гото́вы. Nhiều từ đổi trọng âm ở giống cái và số nhiều: занята́, больна́, должна́, нужна́. Với ну́жен, chủ ngữ là vật cần (ở cách 1), còn người cần ở cách 3: Мне нужна́ кни́га (Tôi cần một cuốn sách). Quá khứ và tương lai thêm быть: была́ занята́, бу́дет гото́в.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Các dạng thường gặp",
+          "head": ["Giống đực", "Giống cái", "Giống trung", "Số nhiều", "Đi với"],
+          "rows": [
+            ["до́лжен", "должна́", "должно́", "должны́", "+ nguyên mẫu"],
+            ["ну́жен", "нужна́", "ну́жно", "нужны́", "кому́? + vật cần (cách 1)"],
+            ["гото́в", "гото́ва", "гото́во", "гото́вы", "к + cách 3; + nguyên mẫu"],
+            ["за́нят", "занята́", "за́нято", "за́няты", "чем? (cách 5)"],
+            ["бо́лен", "больна́", "—", "больны́", "чем? (cách 5)"],
+            ["похо́ж", "похо́жа", "похо́же", "похо́жи", "на + cách 4"],
+            ["согла́сен", "согла́сна", "—", "согла́сны", "с + cách 5"],
+            ["обя́зан", "обя́зана", "—", "обя́заны", "+ nguyên mẫu"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "ну́жен hoà hợp với vật cần, không với người",
+          "text": "Мне ну́жен ключ. Мне нужна́ ко́мната. Мне ну́жно ме́сто. Мне нужны́ де́ньги. Người Việt hay nói «Я нужна́ ключ»: sai, vì người cần đứng ở cách 3 (мне), còn ну́жен hoà hợp với ключ."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ты гото́ва к экза́мену?",
+              "vi": "Bạn đã sẵn sàng cho kỳ thi chưa?"
+            },
+            {
+              "ru": "Ве́ра Ива́новна сейча́с занята́.",
+              "vi": "Cô Vera Ivanovna đang bận."
+            },
+            {
+              "ru": "Нам нужны́ ещё два ключа́.",
+              "vi": "Chúng tôi cần thêm hai chìa khoá."
+            },
+            {
+              "ru": "Вчера́ я была́ больна́ и не пришла́ на уро́к.",
+              "vi": "Hôm qua tôi bị ốm nên không đến lớp."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «tôi cần chìa khoá»: người cần làm chủ ngữ. Tiếng Nga với ну́жен thì vật cần làm chủ ngữ: Мне ну́жен ключ (nghĩa đen «với tôi, chìa khoá là cần»).",
+        "Tiếng Việt không đổi «bận», «ốm», «sẵn sàng» theo người nói; tiếng Nga đổi theo giống và số: я (nữ) занята́, мы за́няты."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "нельзя́ + НСВ (không được phép) và нельзя́ + СВ (không thể)",
+      "id": "b1-03.g.nelzya",
+      "summary": "нельзя́ + nguyên mẫu НСВ: cấm, không được phép: Здесь нельзя́ кури́ть. нельзя́ + nguyên mẫu СВ: không thể làm được (vì hoàn cảnh): Дверь нельзя́ откры́ть — нет ключа́. Văn trang trọng dùng запрещено́ + НСВ. Hỏi xin phép dùng мо́жно: Мо́жно войти́? Trả lời cấm thì dùng нельзя́ (không dùng «не мо́жно»).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai nghĩa của нельзя́",
+          "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+          "rows": [
+            ["нельзя́ + НСВ", "không được phép, cấm", "В ко́мнате нельзя́ гото́вить."],
+            ["нельзя́ + СВ", "không thể (làm được)", "Биле́т нельзя́ купи́ть: ка́сса закры́та."],
+            ["запрещено́ + НСВ", "bị cấm (biển báo, nội quy)", "Кури́ть запрещено́."],
+            ["мо́жно + НСВ / СВ", "được phép; có thể", "Мо́жно приглаша́ть госте́й. Мо́жно взять ключ?"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Cùng động từ, khác thể, khác nghĩa",
+          "text": "Сюда́ нельзя́ входи́ть (НСВ): không được vào đây. Сюда́ нельзя́ войти́ (СВ): không vào được (ví dụ cửa khoá). Khi đọc nội quy, gần như luôn gặp НСВ."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Гостя́м нельзя́ ночева́ть в общежи́тии.",
+              "vi": "Khách không được ngủ lại ký túc xá."
+            },
+            {
+              "ru": "Э́ту дверь нельзя́ откры́ть: ключа́ нет.",
+              "vi": "Không mở được cửa này: không có chìa."
+            },
+            {
+              "ru": "Мо́жно позвони́ть? — Нет, сейча́с нельзя́: идёт уро́к.",
+              "vi": "Gọi điện được không? — Không, bây giờ không được: đang giờ học."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt phân biệt bằng từ: «không được» (cấm) và «không thể» (không làm nổi). Tiếng Nga dùng cùng нельзя́, chỉ đổi thể của động từ đi sau.",
+        "«Không được phép» không nói «не мо́жно»: chỉ có нельзя́."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ИК-2 khi nhắc nhở, yêu cầu, nhấn mạnh",
+    "id": "b1-03.pr.ik2",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "ИК-2 không chỉ dùng cho câu hỏi có từ để hỏi. Khi nhắc nhở, yêu cầu hoặc nhấn mạnh một từ, người Nga đặt ИК-2 vào từ quan trọng: giọng nhấn mạnh, hơi hạ ở âm tiết mang trọng âm."
+      },
+      {
+        "kind": "table",
+        "caption": "ИК-2 ở lời nhắc",
+        "head": ["Câu", "Tâm ИК-2", "Ý"],
+        "rows": [
+          ["Здесь нельзя́ кури́ть!", "нельзя́", "nhấn mạnh lệnh cấm"],
+          ["Вы́ключи свет!", "Вы́ключи", "yêu cầu"],
+          ["Пра́вила на́до соблюда́ть!", "на́до", "nhắc nhở"],
+          ["Э́то запрещено́!", "запрещено́", "nhấn mạnh"]
+        ]
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt thêm «đấy», «nhé», «đi» để nhắc nhở. Tiếng Nga thường không có từ thêm: ngữ điệu ИК-2 làm việc đó. Nếu đọc phẳng, lời nhắc nghe như câu kể bình thường."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Здесь нельзя́ кури́ть!",
+        "vi": "Ở đây không được hút thuốc!",
+        "ik": [
+          {
+            "word": "нельзя́",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Вы́ключи свет!",
+        "vi": "Tắt đèn đi!",
+        "ik": [
+          {
+            "word": "Вы́ключи",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Пра́вила на́до соблюда́ть!",
+        "vi": "Nội quy thì phải tuân thủ!",
+        "ik": [
+          {
+            "word": "на́до",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Ночева́ть гостя́м запрещено́!",
+        "vi": "Khách bị cấm ngủ lại!",
+        "ik": [
+          {
+            "word": "запрещено́",
+            "type": 2
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-03.p16", "b1-03.p17", "b1-03.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-03.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "пра́во",
+          "right": "quyền"
+        },
+        {
+          "left": "обя́занность",
+          "right": "nghĩa vụ"
+        },
+        {
+          "left": "коменда́нт",
+          "right": "quản lý ký túc xá"
+        },
+        {
+          "left": "чистота́",
+          "right": "sự sạch sẽ"
+        },
+        {
+          "left": "безопа́сность",
+          "right": "sự an toàn"
+        },
+        {
+          "left": "дежу́рный",
+          "right": "người trực"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p02",
+      "type": "match",
+      "instruction": "Nối từ trái nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "kind": "pair",
+      "pairs": [
+        {
+          "left": "разреша́ть",
+          "right": "запреща́ть"
+        },
+        {
+          "left": "соблюда́ть",
+          "right": "наруша́ть"
+        },
+        {
+          "left": "выключа́ть",
+          "right": "включа́ть"
+        },
+        {
+          "left": "мо́жно",
+          "right": "нельзя́"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.short",
+      "difficulty": 1,
+      "text": "Мне [[0]] ключ от ко́мнаты.",
+      "translation": "Tôi cần chìa khoá phòng.",
+      "gaps": [
+        {
+          "answers": ["ну́жен"],
+          "options": ["ну́жен", "нужна́", "нужны́"],
+          "traps": [
+            {
+              "answer": "нужна́",
+              "explain": "ну́жен hoà hợp với vật cần: ключ là giống đực → ну́жен."
+            },
+            {
+              "answer": "нужны́",
+              "explain": "ключ là số ít → ну́жен."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.short",
+      "difficulty": 1,
+      "text": "Нам [[0]] но́вые ключи́.",
+      "translation": "Chúng tôi cần chìa khoá mới.",
+      "gaps": [
+        {
+          "answers": ["нужны́"],
+          "options": ["нужны́", "ну́жен", "ну́жно"],
+          "traps": [
+            {
+              "answer": "ну́жен",
+              "explain": "ключи́ là số nhiều → нужны́."
+            },
+            {
+              "answer": "ну́жно",
+              "explain": "ну́жно đi với nguyên mẫu (ну́жно рабо́тать); với vật số nhiều dùng нужны́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.short",
+      "difficulty": 2,
+      "text": "Извини́, сейча́с я [[0]], позвони́ ве́чером.",
+      "translation": "Xin lỗi, bây giờ mình (nữ) đang bận, tối gọi lại nhé.",
+      "gaps": [
+        {
+          "answers": ["занята́"],
+          "options": ["занята́", "за́нят", "за́няты"],
+          "traps": [
+            {
+              "answer": "за́нят",
+              "explain": "Người nói là nữ → занята́ (trọng âm ở đuôi)."
+            },
+            {
+              "answer": "за́няты",
+              "explain": "за́няты là số nhiều hoặc dạng lịch sự với вы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p06",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.short",
+      "difficulty": 2,
+      "text": "Ты о́чень похо́жа [[0]] сестру́.",
+      "translation": "Bạn rất giống chị gái.",
+      "gaps": [
+        {
+          "answers": ["на"],
+          "options": ["на", "с", "к"],
+          "traps": [
+            {
+              "answer": "с",
+              "explain": "похо́ж на + cách 4; с + cách 5 đi với согла́сен."
+            },
+            {
+              "answer": "к",
+              "explain": "к + cách 3 đi với гото́в."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.short",
+      "difficulty": 2,
+      "text": "Я не согла́сна с [[0]].",
+      "translation": "Tôi không đồng ý với bạn.",
+      "gaps": [
+        {
+          "answers": ["тобо́й"],
+          "options": ["тобо́й", "тебя́", "тебе́"],
+          "traps": [
+            {
+              "answer": "тебя́",
+              "explain": "согла́сен с + cách 5: с тобо́й."
+            },
+            {
+              "answer": "тебе́",
+              "explain": "тебе́ là cách 3; cần cách 5: с тобо́й."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p08",
+      "type": "inflect",
+      "instruction": "Viết đúng dạng ngắn của tính từ trong ngoặc.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.short",
+      "difficulty": 2,
+      "text": "Ма́ша сего́дня [[0]], а её сосе́ди [[1]] к экза́мену.",
+      "translation": "Hôm nay Masha bị ốm, còn những người ở cùng phòng thì đã sẵn sàng cho kỳ thi.",
+      "gaps": [
+        {
+          "base": "больно́й",
+          "form": "она́",
+          "answers": ["больна́"],
+          "traps": [
+            {
+              "answer": "бо́лен",
+              "explain": "Chủ ngữ là Ма́ша (nữ) → больна́."
+            },
+            {
+              "answer": "больна́я",
+              "explain": "Vị ngữ dùng dạng ngắn: больна́."
+            }
+          ]
+        },
+        {
+          "base": "гото́вый",
+          "form": "они́",
+          "answers": ["гото́вы"],
+          "traps": [
+            {
+              "answer": "гото́вые",
+              "explain": "Vị ngữ dùng dạng ngắn: гото́вы."
+            },
+            {
+              "answer": "гото́в",
+              "explain": "Chủ ngữ số nhiều (сосе́ди) → гото́вы."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p09",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.short",
+      "difficulty": 2,
+      "prompt": "«Tôi (nữ) cần căn phòng khác.» Câu nào đúng?",
+      "options": [
+        {
+          "text": "Мне нужна́ друга́я ко́мната.",
+          "correct": true,
+          "explain": "Người cần ở cách 3 (мне), нужна́ hoà hợp với ко́мната."
+        },
+        {
+          "text": "Я нужна́ другу́ю ко́мнату.",
+          "correct": false,
+          "explain": "Người cần không làm chủ ngữ: мне нужна́…"
+        },
+        {
+          "text": "Мне ну́жен друга́я ко́мната.",
+          "correct": false,
+          "explain": "ко́мната giống cái → нужна́."
+        },
+        {
+          "text": "Мне ну́жно другу́ю ко́мнату.",
+          "correct": false,
+          "explain": "Vật cần ở cách 1 và hoà hợp: нужна́ друга́я ко́мната."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p10",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.nelzya",
+      "difficulty": 1,
+      "text": "В библиоте́ке нельзя́ [[0]] по телефо́ну.",
+      "translation": "Trong thư viện không được nói chuyện điện thoại.",
+      "gaps": [
+        {
+          "ipf": "разгова́ривать",
+          "pf": "поговори́ть",
+          "answer": "ipf",
+          "explainIpf": "Đúng: lệnh cấm → нельзя́ + НСВ.",
+          "explainPf": "нельзя́ + СВ nghĩa là «không thể». Ở đây là quy định cấm → НСВ разгова́ривать."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p11",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.nelzya",
+      "difficulty": 2,
+      "text": "Окно́ нельзя́ [[0]]: оно́ не открыва́ется.",
+      "translation": "Không mở được cửa sổ: nó không mở ra được.",
+      "gaps": [
+        {
+          "ipf": "открыва́ть",
+          "pf": "откры́ть",
+          "answer": "pf",
+          "explainIpf": "нельзя́ + НСВ là «cấm mở». Câu sau nói cửa sổ không mở ra được → không thể → СВ откры́ть.",
+          "explainPf": "Đúng: không thể làm được → нельзя́ + СВ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p12",
+      "type": "aspect",
+      "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.nelzya",
+      "difficulty": 2,
+      "text": "В ко́мнате нельзя́ [[0]], для э́того есть ку́хня.",
+      "translation": "Không được nấu ăn trong phòng, đã có bếp để nấu.",
+      "gaps": [
+        {
+          "ipf": "гото́вить",
+          "pf": "пригото́вить",
+          "answer": "ipf",
+          "explainIpf": "Đúng: quy định cấm → НСВ.",
+          "explainPf": "нельзя́ пригото́вить = không thể nấu được. Câu nói về quy định → гото́вить."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p13",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.nelzya",
+      "difficulty": 2,
+      "prompt": "«Сюда́ нельзя́ войти́.» Câu này nghĩa là gì?",
+      "options": [
+        {
+          "text": "Không vào được đây (ví dụ cửa khoá).",
+          "correct": true,
+          "explain": "нельзя́ + СВ: không thể."
+        },
+        {
+          "text": "Cấm vào đây.",
+          "correct": false,
+          "explain": "«Cấm vào» là нельзя́ входи́ть (НСВ)."
+        },
+        {
+          "text": "Có thể vào đây.",
+          "correct": false,
+          "explain": "нельзя́ là phủ định."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p14",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.nelzya",
+      "difficulty": 2,
+      "source": "Здесь нельзя́ кури́ть.",
+      "task": "Viết lại như trên biển báo, dùng запрещено́.",
+      "answers": ["Здесь кури́ть запрещено́.", "Кури́ть здесь запрещено́.", "Здесь запрещено́ кури́ть."],
+      "traps": [
+        {
+          "answer": "Здесь запрещено́ покури́ть.",
+          "explain": "запрещено́ đi với nguyên mẫu НСВ: кури́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p15",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-03.g.nelzya",
+      "difficulty": 2,
+      "explain": "«Không được phép» là нельзя́, không nói «не мо́жно».",
+      "sentence": "В ко́мнате не мо́жно гото́вить.",
+      "errorIndex": 2,
+      "corrections": ["нельзя́"],
+      "translation": "Không được nấu ăn trong phòng.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p16",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 1,
+      "audio": {
+        "ru": "Здесь нельзя́ кури́ть!"
+      },
+      "prompt": "Từ nào được nhấn mạnh (ИК-2)?",
+      "options": [
+        {
+          "text": "нельзя́",
+          "correct": true,
+          "explain": "Lệnh cấm: ИК-2 đặt ở нельзя́."
+        },
+        {
+          "text": "Здесь",
+          "correct": false,
+          "explain": "Nghe lại: tâm nhấn ở нельзя́."
+        },
+        {
+          "text": "кури́ть",
+          "correct": false,
+          "explain": "Nghe lại: tâm nhấn ở нельзя́."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p17",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Вы́ключи свет!"
+      },
+      "prompt": "Đây là kiểu câu gì?",
+      "options": [
+        {
+          "text": "Yêu cầu (ИК-2)",
+          "correct": true,
+          "explain": "Mệnh lệnh có ИК-2 ở động từ."
+        },
+        {
+          "text": "Câu hỏi có / không (ИК-3)",
+          "correct": false,
+          "explain": "Không lên giọng cao như câu hỏi."
+        },
+        {
+          "text": "Câu cảm thán (ИК-5)",
+          "correct": false,
+          "explain": "Không có како́й / как."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p18",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "занята́, больна́, должна́, нужна́, обя́зан, согла́сна, права́ (số nhiều), запрещено́.",
+      "words": ["занята́", "больна́", "должна́", "нужна́", "обя́зан", "согла́сна", "права́", "запрещено́"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p19",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Khách không được ngủ lại ký túc xá.",
+      "answers": [
+        "Гостя́м нельзя́ ночева́ть в общежи́тии.",
+        "Го́сти не мо́гут ночева́ть в общежи́тии.",
+        "Гостя́м запрещено́ ночева́ть в общежи́тии."
+      ],
+      "traps": [
+        {
+          "answer": "Гостя́м нельзя́ переночева́ть в общежи́тии.",
+          "explain": "Quy định cấm dùng НСВ: ночева́ть."
+        },
+        {
+          "answer": "Го́сти нельзя́ ночева́ть в общежи́тии.",
+          "explain": "нельзя́: người ở cách 3: гостя́м."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p20",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "difficulty": 2,
+      "prompt": "Tôi (nữ) đồng ý với chị.",
+      "answers": ["Я согла́сна с ва́ми.", "Я согла́сна с тобо́й."],
+      "traps": [
+        {
+          "answer": "Я согла́сен с ва́ми.",
+          "explain": "Người nói là nữ: согла́сна."
+        },
+        {
+          "answer": "Я согла́сна вам.",
+          "explain": "согла́сен с + cách 5: с ва́ми."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p21",
+      "type": "order-words",
+      "instruction": "Sắp xếp các từ thành câu đúng.",
+      "skill": "grammar",
+      "difficulty": 2,
+      "sentence": "Ка́ждый студе́нт обя́зан соблюда́ть пра́вила.",
+      "alternatives": ["Пра́вила обя́зан соблюда́ть ка́ждый студе́нт."],
+      "translation": "Mỗi sinh viên có nghĩa vụ tuân thủ nội quy.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p22",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành đoạn hội thoại hợp lý.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Мо́жно пригласи́ть госте́й?",
+        "Мо́жно, но то́лько до оди́ннадцати.",
+        "А ночева́ть им мо́жно?",
+        "Нет, э́то запрещено́."
+      ],
+      "translation": [
+        "Có được mời khách không ạ?",
+        "Được, nhưng chỉ đến mười một giờ.",
+        "Thế khách có được ngủ lại không ạ?",
+        "Không, việc đó bị cấm."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p23",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«У студе́нтов есть пра́во на ме́сто в общежи́тии.» Từ пра́во nghĩa là gì?",
+      "options": [
+        {
+          "text": "có quyền",
+          "correct": true,
+          "explain": "пра́во: quyền."
+        },
+        {
+          "text": "có nghĩa vụ",
+          "correct": false,
+          "explain": "«Nghĩa vụ» là обя́занность."
+        },
+        {
+          "text": "đi bên phải",
+          "correct": false,
+          "explain": "Ở đây пра́во là «quyền»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p24",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Пра́вила общежи́тия. Вход в общежи́тие — то́лько по про́пуску, с шести́ утра́ до ча́са но́чи. Го́сти мо́гут быть в общежи́тии до оди́ннадцати ве́чера; ночева́ть гостя́м запрещено́. Гото́вить мо́жно то́лько на ку́хне. Студе́нты обя́заны соблюда́ть тишину́ по́сле оди́ннадцати и по о́череди убира́ть ку́хню. Е́сли в ко́мнате что́-то не рабо́тает, на́до сказа́ть коменда́нту.",
+      "translation": "Nội quy ký túc xá. Vào ký túc xá chỉ bằng thẻ, từ sáu giờ sáng đến một giờ đêm. Khách được ở trong ký túc xá đến mười một giờ tối; khách bị cấm ngủ lại. Chỉ được nấu ăn ở bếp. Sinh viên có nghĩa vụ giữ yên lặng sau mười một giờ và thay phiên dọn bếp. Nếu trong phòng có gì không hoạt động, phải báo người quản lý.",
+      "statements": [
+        {
+          "text": "Khách được ngủ lại nếu báo trước.",
+          "answer": "false",
+          "explain": "ночева́ть гостя́м запрещено́: hoàn toàn bị cấm."
+        },
+        {
+          "text": "Sinh viên thay phiên dọn bếp.",
+          "answer": "true",
+          "explain": "по о́череди убира́ть ку́хню."
+        },
+        {
+          "text": "Được nấu ăn trong phòng.",
+          "answer": "false",
+          "explain": "Гото́вить мо́жно то́лько на ку́хне."
+        },
+        {
+          "text": "Mỗi phòng có hai sinh viên.",
+          "answer": "ni",
+          "explain": "Nội quy không nói mỗi phòng mấy người."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-03.p25",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-03.g.short",
+      "difficulty": 2,
+      "prompt": "Trong câu «Мне нужны́ ключи́», từ nào là chủ ngữ?",
+      "options": [
+        {
+          "text": "ключи́",
+          "correct": true,
+          "explain": "Vật cần là chủ ngữ ở cách 1; нужны́ hoà hợp với nó (số nhiều)."
+        },
+        {
+          "text": "мне",
+          "correct": false,
+          "explain": "мне là cách 3: người cần không làm chủ ngữ."
+        },
+        {
+          "text": "нужны́",
+          "correct": false,
+          "explain": "нужны́ là vị ngữ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thông báo trong ký túc xá",
+    "intro": "Một thông báo được đọc qua loa trong ký túc xá.",
+    "audio": [
+      {
+        "ru": "Внима́ние! В сре́ду с десяти́ до четырёх в общежи́тии не бу́дет горя́чей воды́: бу́дет ремо́нт. Про́сим вас всегда́ выключа́ть свет и электри́ческие ча́йники, когда́ вы ухо́дите из ко́мнаты. В пя́тницу все студе́нты обя́заны убра́ть свои́ ко́мнаты. В суббо́ту коменда́нт прове́рит чистоту́. Спаси́бо за понима́ние!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chú ý! Thứ tư từ mười giờ đến bốn giờ ký túc xá sẽ không có nước nóng vì sửa chữa. Đề nghị các bạn luôn tắt đèn và ấm điện khi ra khỏi phòng. Thứ sáu, tất cả sinh viên có nghĩa vụ dọn phòng của mình. Thứ bảy, người quản lý sẽ kiểm tra vệ sinh. Cảm ơn các bạn đã thông cảm!",
+    "exercises": [
+      {
+        "id": "b1-03.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Внима́ние! В сре́ду с десяти́ до четырёх в общежи́тии не бу́дет горя́чей воды́: бу́дет ремо́нт. Про́сим вас всегда́ выключа́ть свет и электри́ческие ча́йники, когда́ вы ухо́дите из ко́мнаты. В пя́тницу все студе́нты обя́заны убра́ть свои́ ко́мнаты. В суббо́ту коменда́нт прове́рит чистоту́. Спаси́бо за понима́ние!",
+          "voice": "xenia"
+        },
+        "prompt": "Thứ tư có chuyện gì?",
+        "options": [
+          {
+            "text": "Không có nước nóng từ mười đến bốn giờ",
+            "correct": true,
+            "explain": "В сре́ду с десяти́ до четырёх… не бу́дет горя́чей воды́."
+          },
+          {
+            "text": "Không có điện cả ngày",
+            "correct": false,
+            "explain": "Thông báo nói về nước nóng, không nói mất điện."
+          },
+          {
+            "text": "Người quản lý kiểm tra phòng",
+            "correct": false,
+            "explain": "Kiểm tra vào thứ bảy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние! В сре́ду с десяти́ до четырёх в общежи́тии не бу́дет горя́чей воды́: бу́дет ремо́нт. Про́сим вас всегда́ выключа́ть свет и электри́ческие ча́йники, когда́ вы ухо́дите из ко́мнаты. В пя́тницу все студе́нты обя́заны убра́ть свои́ ко́мнаты. В суббо́ту коменда́нт прове́рит чистоту́. Спаси́бо за понима́ние!",
+          "voice": "xenia"
+        },
+        "prompt": "Sinh viên phải làm gì vào thứ sáu?",
+        "options": [
+          {
+            "text": "Dọn phòng của mình",
+            "correct": true,
+            "explain": "В пя́тницу все студе́нты обя́заны убра́ть свои́ ко́мнаты."
+          },
+          {
+            "text": "Dọn bếp chung",
+            "correct": false,
+            "explain": "Thông báo nói dọn phòng của mình."
+          },
+          {
+            "text": "Đóng tiền sửa chữa",
+            "correct": false,
+            "explain": "Thông báo không nói về tiền."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Внима́ние! В сре́ду с десяти́ до четырёх в общежи́тии не бу́дет горя́чей воды́: бу́дет ремо́нт. Про́сим вас всегда́ выключа́ть свет и электри́ческие ча́йники, когда́ вы ухо́дите из ко́мнаты. В пя́тницу все студе́нты обя́заны убра́ть свои́ ко́мнаты. В суббо́ту коменда́нт прове́рит чистоту́. Спаси́бо за понима́ние!",
+          "voice": "xenia"
+        },
+        "prompt": "Khi ra khỏi phòng phải làm gì?",
+        "options": [
+          {
+            "text": "Tắt đèn và ấm điện",
+            "correct": true,
+            "explain": "выключа́ть свет и электри́ческие ча́йники."
+          },
+          {
+            "text": "Đưa chìa khoá cho người trực",
+            "correct": false,
+            "explain": "Thông báo không nói về chìa khoá."
+          },
+          {
+            "text": "Đóng cửa sổ",
+            "correct": false,
+            "explain": "Thông báo không nói về cửa sổ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "В суббо́ту коменда́нт прове́рит чистоту́.",
+          "voice": "xenia"
+        },
+        "answers": ["В суббо́ту коменда́нт прове́рит чистоту́."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: hỏi về nội quy",
+    "intro": "Nghe mẫu rồi đọc theo. Ở lời nhắc, nhấn ИК-2 vào từ quan trọng.",
+    "lines": [
+      {
+        "ru": "Мо́жно приглаша́ть госте́й?",
+        "vi": "Có được mời khách không?"
+      },
+      {
+        "ru": "Гостя́м нельзя́ ночева́ть в общежи́тии.",
+        "vi": "Khách không được ngủ lại ký túc xá."
+      },
+      {
+        "ru": "Мне ну́жен ключ от ко́мнаты.",
+        "vi": "Tôi cần chìa khoá phòng."
+      },
+      {
+        "ru": "Извини́те, Ве́ра Ива́новна сейча́с занята́.",
+        "vi": "Xin lỗi, cô Vera Ivanovna đang bận."
+      },
+      {
+        "ru": "Когда́ ухо́дите, выключа́йте свет!",
+        "vi": "Khi ra ngoài thì tắt đèn nhé!"
+      }
+    ],
+    "tasks": [
+      "Đóng vai: bạn là sinh viên mới, hỏi người quản lý về giờ ra vào, khách, nấu ăn, dọn dẹp (dùng мо́жно…? нельзя́…?).",
+      "Kể năm quy định ở trường hoặc nơi bạn ở (ký túc xá, nhà trọ): điều gì phải làm (до́лжен, обя́зан), điều gì bị cấm (нельзя́, запрещено́).",
+      "Nói bạn cần gì cho phòng mới (ну́жен, нужна́, нужны́): ít nhất năm đồ vật."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: nội quy phòng chung",
+    "exercises": [
+      {
+        "id": "b1-03.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Bạn và hai bạn cùng phòng muốn viết nội quy phòng chung. Viết 80–120 từ: giờ yên lặng, khách, dọn dẹp, nấu ăn, điện; điều gì được làm, điều gì cấm, ai phải làm gì. Dùng до́лжен / обя́зан, мо́жно, нельзя́ (+ НСВ) và ít nhất một câu với ну́жен.",
+        "sample": "Пра́вила на́шей ко́мнаты. В на́шей ко́мнате живу́т три студе́нтки, поэ́тому ка́ждый до́лжен ду́мать о други́х. По́сле оди́ннадцати ве́чера нельзя́ шуме́ть и гро́мко разгова́ривать по телефо́ну. Го́сти мо́гут приходи́ть до десяти́, но ну́жно сказа́ть сосе́дкам зара́нее. Ночева́ть гостя́м нельзя́. Ка́ждая из нас обя́зана убира́ть ко́мнату оди́н раз в неде́лю, по о́череди. Гото́вить в ко́мнате нельзя́ — для э́того есть ку́хня. Когда́ ухо́дим, мы выключа́ем свет и электри́ческий ча́йник. Нам ну́жен ещё оди́н ключ — его́ полу́чит Линь у коменда́нта. Е́сли кто́-то не согла́сен с пра́вилами, мы бу́дем обсужда́ть э́то вме́сте.",
+        "sampleTranslation": "Nội quy phòng chúng tôi. Chúng tôi ở ba người, vì vậy mỗi người phải nghĩ đến người khác. Sau mười một giờ tối không được làm ồn và nói chuyện điện thoại to. Khách có thể đến đến mười giờ, nhưng phải báo trước cho bạn cùng phòng. Khách không được ngủ lại. Mỗi người trong chúng tôi có nghĩa vụ dọn phòng một lần một tuần, theo lượt. Không được nấu ăn trong phòng: đã có bếp. Khi ra ngoài, chúng tôi tắt đèn và ấm điện. Chúng tôi cần thêm một chìa khoá: Linh sẽ nhận ở chỗ cô quản lý. Nếu ai không đồng ý với nội quy, chúng tôi sẽ cùng nhau bàn lại.",
+        "criteria": [
+          "Có ít nhất ba câu với нельзя́ / мо́жно, dùng НСВ sau нельзя́ khi nói điều cấm.",
+          "Có до́лжен / обя́зан hoà hợp đúng với chủ ngữ.",
+          "Có ít nhất một câu với ну́жен / нужна́ / нужны́ hoà hợp với vật cần.",
+          "Nội dung đủ các ý: yên lặng, khách, dọn dẹp, nấu ăn, điện.",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chúng tôi cần chìa khoá mới.",
+        "answers": ["Нам ну́жен но́вый ключ.", "Нам нужны́ но́вые ключи́."],
+        "traps": [
+          {
+            "answer": "Мы ну́жен но́вый ключ.",
+            "explain": "Người cần ở cách 3: нам."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: sống trong ký túc xá Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ký túc xá (общежи́тие) thường có người trực ở lối vào và người quản lý (коменда́нт). Vào cửa phải có thẻ (про́пуск); khách thường phải để lại giấy tờ ở chỗ người trực và ra về trước giờ quy định."
+      },
+      {
+        "kind": "p",
+        "text": "Nội quy thường cấm nấu ăn và dùng thiết bị điện công suất lớn trong phòng vì lý do phòng cháy; bếp chung đặt ở mỗi tầng hoặc mỗi khu. Sinh viên thường thay phiên trực vệ sinh bếp và hành lang."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở nhiều ký túc xá Việt Nam, sinh viên quen nấu ăn ngay trong phòng. Ở Nga, nấu trong phòng là vi phạm nội quy và có thể bị nhắc nhở nghiêm. Hãy đọc kỹ nội quy (пра́вила общежи́тия) ngay ngày đầu."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Điểm", "Mẫu", "Ví dụ"],
+      "rows": [
+        ["tính từ ngắn", "hoà hợp với chủ ngữ", "она́ занята́, они́ гото́вы"],
+        ["ну́жен", "кому́ + ну́жен / нужна́ / ну́жно / нужны́ + vật (cách 1)", "Мне нужна́ ко́мната."],
+        ["похо́ж", "на + cách 4", "похо́жа на ма́му"],
+        ["согла́сен", "с + cách 5", "согла́сна с ва́ми"],
+        ["нельзя́ + НСВ", "không được phép", "Здесь нельзя́ кури́ть."],
+        ["нельзя́ + СВ", "không thể", "Дверь нельзя́ откры́ть."],
+        ["запрещено́", "+ НСВ (trang trọng)", "Кури́ть запрещено́."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-03.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-03.g.short",
+        "difficulty": 1,
+        "text": "Мне [[0]] по́мощь.",
+        "translation": "Tôi cần giúp đỡ.",
+        "gaps": [
+          {
+            "answers": ["нужна́"],
+            "options": ["нужна́", "ну́жен", "нужны́"],
+            "traps": [
+              {
+                "answer": "ну́жен",
+                "explain": "по́мощь giống cái → нужна́."
+              },
+              {
+                "answer": "нужны́",
+                "explain": "по́мощь số ít → нужна́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-03.g.short",
+        "difficulty": 1,
+        "text": "Ты [[0]] к экза́мену? — Да, гото́ва.",
+        "translation": "Bạn sẵn sàng cho kỳ thi chưa? — Rồi, mình sẵn sàng.",
+        "gaps": [
+          {
+            "answers": ["гото́ва"],
+            "options": ["гото́ва", "гото́вая", "гото́вы"],
+            "traps": [
+              {
+                "answer": "гото́вая",
+                "explain": "Vị ngữ dùng dạng ngắn."
+              },
+              {
+                "answer": "гото́вы",
+                "explain": "Câu trả lời cho thấy người nghe là nữ, số ít → гото́ва."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t03",
+        "type": "gap",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-03.g.short",
+        "difficulty": 2,
+        "text": "Он о́чень похо́ж [[0]] отца́.",
+        "translation": "Cậu ấy rất giống bố.",
+        "gaps": [
+          {
+            "answers": ["на"],
+            "options": ["на", "с", "от"],
+            "traps": [
+              {
+                "answer": "с",
+                "explain": "похо́ж на + cách 4."
+              },
+              {
+                "answer": "от",
+                "explain": "похо́ж на + cách 4."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-03.g.short",
+        "difficulty": 2,
+        "text": "Вчера́ Ве́ра Ива́новна была́ [[0]].",
+        "translation": "Hôm qua cô Vera Ivanovna bận.",
+        "gaps": [
+          {
+            "answers": ["занята́"],
+            "options": ["занята́", "за́нят", "за́нято"],
+            "traps": [
+              {
+                "answer": "за́нят",
+                "explain": "Chủ ngữ là nữ (была́) → занята́."
+              },
+              {
+                "answer": "за́нято",
+                "explain": "за́нято là giống trung; chủ ngữ nữ → занята́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t05",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "b1-03.g.nelzya",
+        "difficulty": 2,
+        "text": "На ле́кции нельзя́ [[0]].",
+        "translation": "Trong giờ giảng không được nói chuyện.",
+        "gaps": [
+          {
+            "ipf": "разгова́ривать",
+            "pf": "поговори́ть",
+            "answer": "ipf",
+            "explainIpf": "Đúng: quy định cấm → НСВ.",
+            "explainPf": "нельзя́ + СВ = không thể. Quy định cấm → НСВ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t06",
+        "type": "aspect",
+        "instruction": "Chọn thể động từ phù hợp với ngữ cảnh.",
+        "skill": "grammar",
+        "grammarPoint": "b1-03.g.nelzya",
+        "difficulty": 2,
+        "text": "Э́тот текст нельзя́ [[0]] за час: он сли́шком дли́нный.",
+        "translation": "Không thể dịch bài này trong một tiếng: nó quá dài.",
+        "gaps": [
+          {
+            "ipf": "переводи́ть",
+            "pf": "перевести́",
+            "answer": "pf",
+            "explainIpf": "Câu nói về việc không làm nổi (за час) → СВ перевести́.",
+            "explainPf": "Đúng: không thể làm xong → нельзя́ + СВ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Biển «Кури́ть запрещено́» nghĩa là:",
+        "options": [
+          {
+            "text": "Cấm hút thuốc",
+            "correct": true,
+            "explain": "запрещено́: bị cấm."
+          },
+          {
+            "text": "Được hút thuốc",
+            "correct": false,
+            "explain": "Được phép là разрешено́ / мо́жно."
+          },
+          {
+            "text": "Nên bỏ thuốc",
+            "correct": false,
+            "explain": "Biển báo là lệnh cấm."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t08",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "Người quản lý ký túc xá gọi là:",
+        "options": [
+          {
+            "text": "коменда́нт",
+            "correct": true,
+            "explain": "коменда́нт."
+          },
+          {
+            "text": "дека́н",
+            "correct": false,
+            "explain": "дека́н là trưởng khoa."
+          },
+          {
+            "text": "дежу́рный",
+            "correct": false,
+            "explain": "дежу́рный là người trực."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Ở đây không được hút thuốc.",
+        "answers": ["Здесь нельзя́ кури́ть.", "Здесь кури́ть нельзя́.", "Здесь кури́ть запрещено́."],
+        "traps": [
+          {
+            "answer": "Здесь не мо́жно кури́ть.",
+            "explain": "Nói «không được» dùng нельзя́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-03.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-03.g.short",
+        "difficulty": 2,
+        "explain": "ну́жен hoà hợp với vật cần: кни́га giống cái → нужна́.",
+        "sentence": "Мне ну́жен э́та кни́га.",
+        "errorIndex": 1,
+        "corrections": ["нужна́"],
+        "translation": "Tôi cần cuốn sách này.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
