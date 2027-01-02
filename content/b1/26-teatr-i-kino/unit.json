@@ -1,0 +1,1902 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-26",
+  "level": "b1",
+  "order": 26,
+  "titleRu": "Теа́тр и кино́",
+  "titleVi": "Nhà hát và điện ảnh · đánh giá, ли gián tiếp, ИК-5",
+  "minutes": 60,
+  "art": "leisure",
+  "topics": ["điện ảnh", "nhà hát", "sở thích"],
+  "goals": [
+    "Nói về phim, vở diễn: thể loại, cốt truyện, diễn viên.",
+    "Bày tỏ thích, chê, ngưỡng mộ và khuyên xem (сто́ит + nguyên thể).",
+    "Dùng câu hỏi gián tiếp với ли; không nhầm với е́сли.",
+    "Cảm thán tự nhiên với ngữ điệu ИК-5."
+  ],
+  "vocab": [
+    {
+      "id": "spektakl",
+      "ru": "спекта́кль",
+      "ipa": "spʲɪˈktaklʲ",
+      "vi": ["vở diễn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "спекта́кля",
+        "nomPl": "спекта́кли"
+      },
+      "examples": [
+        {
+          "ru": "Спекта́кль начина́ется в семь.",
+          "vi": "Vở diễn bắt đầu lúc bảy giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pesa",
+      "ru": "пье́са",
+      "ipa": "ˈpjesə",
+      "vi": ["vở kịch (kịch bản)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "пье́сы",
+        "nomPl": "пье́сы"
+      },
+      "note": "ь tách: [pjesə]. пье́са là tác phẩm viết, спекта́кль là buổi diễn trên sân khấu.",
+      "examples": [
+        {
+          "ru": "Э́ту пье́су написа́л Че́хов.",
+          "vi": "Vở kịch này do Chekhov viết."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rezhissyor",
+      "ru": "режиссёр",
+      "ipa": "rʲɪʐɨˈsʲor",
+      "vi": ["đạo diễn"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "режиссёра",
+        "nomPl": "режиссёры"
+      },
+      "examples": [
+        {
+          "ru": "Режиссёр снял но́вый фильм.",
+          "vi": "Đạo diễn đã quay một bộ phim mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "komediya",
+      "ru": "коме́дия",
+      "ipa": "kɐˈmʲedʲɪjə",
+      "vi": ["phim hài, hài kịch"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "коме́дии",
+        "nomPl": "коме́дии"
+      },
+      "examples": [
+        {
+          "ru": "Дава́й посмо́трим коме́дию.",
+          "vi": "Mình xem phim hài đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "drama",
+      "ru": "дра́ма",
+      "ipa": "ˈdramə",
+      "vi": ["phim tâm lý, chính kịch"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "дра́мы",
+        "nomPl": "дра́мы"
+      },
+      "examples": [
+        {
+          "ru": "Я не люблю́ гру́стные дра́мы.",
+          "vi": "Mình không thích phim tâm lý buồn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "boevik",
+      "ru": "боеви́к",
+      "ipa": "bəjɪˈvʲik",
+      "vi": ["phim hành động"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "боевика́",
+        "nomPl": "боевики́"
+      },
+      "note": "Trọng âm chuyển sang đuôi: боевика́, боевики́.",
+      "examples": [
+        {
+          "ru": "Брат лю́бит боевики́.",
+          "vi": "Anh trai mình thích phim hành động."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "syuzhet",
+      "ru": "сюже́т",
+      "ipa": "sʲʊˈʐɛt",
+      "vi": ["cốt truyện"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сюже́та",
+        "nomPl": "сюже́ты"
+      },
+      "examples": [
+        {
+          "ru": "У фи́льма интере́сный сюже́т.",
+          "vi": "Phim có cốt truyện hay."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rol",
+      "ru": "роль",
+      "ipa": "rolʲ",
+      "vi": ["vai (diễn)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ро́ли",
+        "nomPl": "ро́ли"
+      },
+      "note": "игра́ть / сыгра́ть роль: đóng vai.",
+      "examples": [
+        {
+          "ru": "Кто игра́ет гла́вную роль?",
+          "vi": "Ai đóng vai chính?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sygrat",
+      "ru": "сыгра́ть",
+      "ipa": "sɨˈɡratʲ",
+      "vi": ["đóng (vai), chơi (xong) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "сыгра́ю",
+        "pres2sg": "сыгра́ешь",
+        "pres3pl": "сыгра́ют",
+        "pastM": "сыгра́л",
+        "pastF": "сыгра́ла",
+        "pastPl": "сыгра́ли"
+      },
+      "note": "сыгра́ю, сыгра́ешь. НСВ: игра́ть.",
+      "examples": [
+        {
+          "ru": "Актри́са прекра́сно сыгра́ла роль.",
+          "vi": "Nữ diễn viên đã đóng vai rất xuất sắc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "snimat",
+      "ru": "снима́ть",
+      "ipa": "snʲɪˈmatʲ",
+      "vi": ["quay (phim); chụp (ảnh) (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "снима́ю",
+        "pres2sg": "снима́ешь",
+        "pres3pl": "снима́ют",
+        "pastM": "снима́л",
+        "pastF": "снима́ла",
+        "pastPl": "снима́ли"
+      },
+      "note": "снима́ю, снима́ешь. СВ: снять (фильм).",
+      "examples": [
+        {
+          "ru": "Где снима́ли э́тот фильм?",
+          "vi": "Phim này được quay ở đâu?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "trogatelnyj",
+      "ru": "тро́гательный",
+      "ipa": "ˈtroɡətʲɪlʲnɨj",
+      "vi": ["cảm động"],
+      "pos": "adj",
+      "forms": {
+        "fem": "тро́гательная",
+        "neut": "тро́гательное",
+        "plural": "тро́гательные"
+      },
+      "examples": [
+        {
+          "ru": "Кака́я тро́гательная исто́рия!",
+          "vi": "Câu chuyện cảm động quá!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "potryasayushchij",
+      "ru": "потряса́ющий",
+      "ipa": "pətrʲɪˈsajʊɕːɪj",
+      "vi": ["tuyệt vời, gây chấn động"],
+      "pos": "adj",
+      "forms": {
+        "fem": "потряса́ющая",
+        "neut": "потряса́ющее",
+        "plural": "потряса́ющие"
+      },
+      "examples": [
+        {
+          "ru": "Э́то был потряса́ющий спекта́кль!",
+          "vi": "Đó là một vở diễn tuyệt vời!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "shedevr",
+      "ru": "шеде́вр",
+      "ipa": "ʂɨˈdɛvr",
+      "vi": ["kiệt tác"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "шеде́вра",
+        "nomPl": "шеде́вры"
+      },
+      "note": "е đọc [ɛ], д không mềm; cuối từ có -вр: không chèn nguyên âm.",
+      "examples": [
+        {
+          "ru": "Э́тот фильм — настоя́щий шеде́вр.",
+          "vi": "Bộ phim này là một kiệt tác thực sự."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "antrakt",
+      "ru": "антра́кт",
+      "ipa": "ɐnˈtrakt",
+      "vi": ["giờ giải lao (giữa hai màn)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "антра́кта",
+        "nomPl": "антра́кты"
+      },
+      "examples": [
+        {
+          "ru": "В антра́кте мы пошли́ в буфе́т.",
+          "vi": "Giờ giải lao chúng mình ra quầy ăn nhẹ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "parter",
+      "ru": "парте́р",
+      "ipa": "pɐrˈtɛr",
+      "vi": ["hàng ghế dưới (gần sân khấu)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "парте́ра"
+      },
+      "note": "е đọc [ɛ], т không mềm.",
+      "examples": [
+        {
+          "ru": "У нас места́ в парте́ре.",
+          "vi": "Chỗ của chúng mình ở hàng ghế dưới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "premera",
+      "ru": "премье́ра",
+      "ipa": "prʲɪˈmʲjerə",
+      "vi": ["buổi công diễn đầu tiên"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "премье́ры",
+        "nomPl": "премье́ры"
+      },
+      "examples": [
+        {
+          "ru": "Премье́ра фи́льма — в пя́тницу.",
+          "vi": "Phim công chiếu vào thứ sáu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kritik",
+      "ru": "кри́тик",
+      "ipa": "ˈkrʲitʲɪk",
+      "vi": ["nhà phê bình"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "кри́тика",
+        "nomPl": "кри́тики"
+      },
+      "examples": [
+        {
+          "ru": "Кри́тики хва́лят э́тот фильм.",
+          "vi": "Các nhà phê bình khen bộ phim này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otzyv",
+      "ru": "о́тзыв",
+      "ipa": "ˈotzɨf",
+      "vi": ["lời nhận xét, đánh giá"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "о́тзыва",
+        "nomPl": "о́тзывы"
+      },
+      "note": "о́тзыв о (cách 6): о́тзыв о фи́льме.",
+      "examples": [
+        {
+          "ru": "Я прочита́ла о́тзывы в Интерне́те.",
+          "vi": "Mình đã đọc các đánh giá trên mạng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "scena",
+      "ru": "сце́на",
+      "ipa": "ˈst͡sɛnə",
+      "vi": ["sân khấu; cảnh (phim)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "сце́ны",
+        "nomPl": "сце́ны"
+      },
+      "examples": [
+        {
+          "ru": "Актёры вы́шли на сце́ну.",
+          "vi": "Các diễn viên bước ra sân khấu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "multfilm",
+      "ru": "мультфи́льм",
+      "ipa": "mʊlʲtˈfʲilʲm",
+      "vi": ["phim hoạt hình"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "мультфи́льма",
+        "nomPl": "мультфи́льмы"
+      },
+      "examples": [
+        {
+          "ru": "В де́тстве я смотре́ла ру́сские мультфи́льмы.",
+          "vi": "Hồi nhỏ mình xem phim hoạt hình Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhanr",
+      "ru": "жанр",
+      "ipa": "ʐanr",
+      "vi": ["thể loại"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "жа́нра",
+        "nomPl": "жа́нры"
+      },
+      "examples": [
+        {
+          "ru": "Како́й жанр ты лю́бишь?",
+          "vi": "Cậu thích thể loại nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "final",
+      "ru": "фина́л",
+      "ipa": "fʲɪˈnaɫ",
+      "vi": ["đoạn kết"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "фина́ла",
+        "nomPl": "фина́лы"
+      },
+      "examples": [
+        {
+          "ru": "Фина́л меня́ удиви́л.",
+          "vi": "Đoạn kết làm mình bất ngờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "aplodirovat",
+      "ru": "аплоди́ровать",
+      "ipa": "ɐpɫɐˈdʲirəvətʲ",
+      "vi": ["vỗ tay (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "аплоди́рую",
+        "pres2sg": "аплоди́руешь",
+        "pres3pl": "аплоди́руют",
+        "pastM": "аплоди́ровал",
+        "pastF": "аплоди́ровала",
+        "pastPl": "аплоди́ровали"
+      },
+      "note": "аплоди́рую, аплоди́руешь. аплоди́ровать + cách 3: аплоди́ровать актёрам.",
+      "examples": [
+        {
+          "ru": "Зри́тели до́лго аплоди́ровали.",
+          "vi": "Khán giả vỗ tay rất lâu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "voskhishchatsya",
+      "ru": "восхища́ться",
+      "ipa": "vəsxʲɪˈɕːat͡sə",
+      "vi": ["khâm phục, say mê (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "восхища́юсь",
+        "pres2sg": "восхища́ешься",
+        "pres3pl": "восхища́ются",
+        "pastM": "восхища́лся",
+        "pastF": "восхища́лась",
+        "pastPl": "восхища́лись"
+      },
+      "note": "восхища́юсь, восхища́ешься. восхища́ться + cách 5.",
+      "examples": [
+        {
+          "ru": "Я восхища́юсь э́той актри́сой.",
+          "vi": "Mình rất ngưỡng mộ nữ diễn viên này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zritelnyj",
+      "ru": "зри́тельный",
+      "ipa": "ˈzrʲitʲɪlʲnɨj",
+      "vi": ["thuộc về khán giả, thị giác"],
+      "pos": "adj",
+      "forms": {
+        "fem": "зри́тельная",
+        "neut": "зри́тельное",
+        "plural": "зри́тельные"
+      },
+      "note": "зри́тельный зал: khán phòng.",
+      "examples": [
+        {
+          "ru": "Зри́тельный зал был по́лон.",
+          "vi": "Khán phòng kín chỗ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Sau buổi diễn",
+    "situation": "Olya và Lan ra khỏi nhà hát sau vở «Вишнёвый сад» của Chekhov và nói về buổi diễn.",
+    "speakers": [
+      {
+        "id": "olya",
+        "name": "О́ля",
+        "role": "bạn cùng tầng",
+        "voice": "xenia"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "olya",
+        "ru": "Ну как, Лан? Тебе́ понра́вился спекта́кль?",
+        "vi": "Thế nào, Lan? Cậu có thích vở diễn không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "О́чень! Како́й потряса́ющий фина́л! Я чуть не запла́кала.",
+        "vi": "Rất thích! Đoạn kết tuyệt quá! Mình suýt khóc."
+      },
+      {
+        "speaker": "olya",
+        "ru": "А я боя́лась, что тебе́ бу́дет ску́чно. Че́хов — не са́мый лёгкий а́втор.",
+        "vi": "Mình đã sợ cậu thấy chán. Chekhov không phải tác giả dễ."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я пье́су чита́ла ра́ньше, поэ́тому всё понима́ла. А актри́са в гла́вной ро́ли — про́сто шеде́вр!",
+        "vi": "Mình đã đọc vở kịch trước rồi, nên hiểu hết. Còn nữ diễn viên vai chính thì đúng là tuyệt tác!"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Да, я давно́ восхища́юсь ей. Она́ и в кино́ снима́ется.",
+        "vi": "Ừ, mình ngưỡng mộ cô ấy lâu rồi. Cô ấy còn đóng phim nữa."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Пра́вда? Интере́сно, есть ли фи́льмы с ней на Интерне́те.",
+        "vi": "Thật à? Không biết trên mạng có phim nào của cô ấy không."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Есть. Но я не зна́ю, понра́вятся ли они́ тебе́. Там в основно́м дра́мы.",
+        "vi": "Có. Nhưng mình không chắc cậu có thích không. Toàn phim tâm lý thôi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я люблю́ дра́мы бо́льше, чем коме́дии. А вот фи́льмы у́жасов — нет!",
+        "vi": "Mình thích phim tâm lý hơn phim hài. Còn phim kinh dị thì không!"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Я то́же. Слу́шай, в антра́кте я ви́дела кри́тика из газе́ты. Интере́сно, что он напи́шет.",
+        "vi": "Mình cũng vậy. Này, lúc giải lao mình thấy một nhà phê bình của tờ báo. Không biết ông ấy sẽ viết gì."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ду́маю, хоро́ший о́тзыв. Зри́тели так до́лго аплоди́ровали!",
+        "vi": "Mình nghĩ là đánh giá tốt. Khán giả vỗ tay lâu thế cơ mà!"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Э́тот спекта́кль сто́ит посмотре́ть ещё раз. Пойдём в ма́е?",
+        "vi": "Vở này đáng xem lại lần nữa. Tháng Năm mình đi nữa nhé?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "С удово́льствием! То́лько возьмём места́ в парте́ре.",
+        "vi": "Rất sẵn lòng! Chỉ là mình lấy chỗ ở hàng ghế dưới nhé."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Nói về phim, vở diễn: thích, chê, khuyên",
+      "id": "b1-26.g.opinion-art",
+      "summary": "Thích: мне (о́чень) понра́вился фильм / понра́вилась пье́са / понра́вилось кино́ / понра́вились актёры: động từ hợp với VẬT được thích, người thích ở cách 3. Khen mạnh: потряса́ющий, тро́гательный, шеде́вр; Я восхища́юсь + cách 5. Chê: Мне бы́ло ску́чно. Фильм мне не понра́вился. Сюже́т сла́бый. Khuyên: Э́тот фильм сто́ит посмотре́ть (đáng xem) / не сто́ит смотре́ть; Сове́тую тебе́ посмотре́ть…",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Mẫu câu đánh giá",
+          "head": ["Mục đích", "Câu mẫu"],
+          "rows": [
+            ["thích", "Мне о́чень понра́вился спекта́кль."],
+            ["khen mạnh", "Како́й потряса́ющий фина́л! Э́то настоя́щий шеде́вр."],
+            ["ngưỡng mộ", "Я восхища́юсь э́той актри́сой."],
+            ["chê nhẹ", "Мне бы́ло немно́го ску́чно. Сюже́т сла́бый."],
+            ["khuyên xem", "Э́тот фильм сто́ит посмотре́ть."],
+            ["khuyên không xem", "Не сто́ит тра́тить вре́мя на э́тот фильм."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "понра́вился hợp với cái gì?",
+          "text": "Động từ hợp với vật được thích (chủ ngữ), không hợp với người: Мне понра́вилась пье́са (пье́са giống cái). Лан понра́вился фильм (фильм giống đực) — dù Лан là nữ."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "сто́ит + nguyên thể СВ",
+          "text": "сто́ит посмотре́ть, сто́ит прочита́ть: «đáng xem, đáng đọc». Khác сто́ит + tiền: Биле́т сто́ит ты́сячу рубле́й."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Тебе́ понра́вился спекта́кль?",
+              "vi": "Cậu có thích vở diễn không?"
+            },
+            {
+              "ru": "Я восхища́юсь э́той актри́сой.",
+              "vi": "Mình rất ngưỡng mộ nữ diễn viên này."
+            },
+            {
+              "ru": "Э́тот спекта́кль сто́ит посмотре́ть ещё раз.",
+              "vi": "Vở này đáng xem lại lần nữa."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «Mình thích vở diễn» — người thích là chủ ngữ. Tiếng Nga: «Мне понра́вился спекта́кль» — vở diễn là chủ ngữ, người ở cách 3. Vì thế đuôi động từ đổi theo vật, không theo người nói.",
+        "«Đáng xem» không dịch bằng до́лжен (phải): dùng сто́ит + nguyên thể."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Câu hỏi gián tiếp với ли (ôn và mở rộng)",
+      "id": "b1-26.g.li",
+      "summary": "Câu hỏi có/không khi đưa vào câu khác dùng ли: «Есть ли фи́льмы с ней?» → Интере́сно, есть ли фи́льмы с ней. Trật tự: từ được hỏi (thường là động từ) đứng ngay đầu mệnh đề, rồi đến ли: Я не зна́ю, понра́вится ли тебе́ фильм. Đừng dùng е́сли ở đây: е́сли chỉ nghĩa «nếu». Câu hỏi có từ để hỏi giữ nguyên từ đó: Скажи́, когда́ начина́ется спекта́кль.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Từ câu hỏi trực tiếp sang gián tiếp",
+          "head": ["Câu hỏi trực tiếp", "Câu gián tiếp"],
+          "rows": [
+            ["Есть биле́ты?", "Спроси́, есть ли биле́ты."],
+            ["Тебе́ понра́вится фильм?", "Я не зна́ю, понра́вится ли тебе́ фильм."],
+            ["Она́ снима́ется в кино́?", "Интере́сно, снима́ется ли она́ в кино́."],
+            ["Когда́ начина́ется спекта́кль?", "Скажи́, когда́ начина́ется спекта́кль."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "ли, không phải е́сли",
+          "text": "Người học qua tiếng Anh hay dịch «if» thành е́сли: «Я не зна́ю, е́сли есть биле́ты» là SAI. Câu đúng: Я не зна́ю, есть ли биле́ты."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "ли đứng sau từ được hỏi",
+          "text": "Muốn hỏi về thời gian thì đưa từ đó lên đầu: Я не зна́ю, сего́дня ли спекта́кль (có phải HÔM NAY không)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Интере́сно, есть ли фи́льмы с ней в Интерне́те.",
+              "vi": "Không biết trên mạng có phim nào của cô ấy không."
+            },
+            {
+              "ru": "Я не зна́ю, понра́вятся ли они́ тебе́.",
+              "vi": "Mình không biết cậu có thích chúng không."
+            },
+            {
+              "ru": "Спроси́, есть ли ещё биле́ты в парте́р.",
+              "vi": "Hỏi xem còn vé hàng ghế dưới không."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «có… không» hoặc «không biết… không»: «Không biết còn vé không». Tiếng Nga bỏ «không» ở cuối, thay bằng ли đặt sau động từ: есть ли биле́ты."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "ИК-5 trong câu cảm thán",
+    "id": "b1-26.pr.ik5",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Câu cảm thán với како́й, как, ско́лько dùng ИК-5: giọng lên cao ở âm tiết được nhấn đầu tiên, giữ cao, rồi hạ xuống sau âm tiết được nhấn cuối cùng. Како́й потряса́ющий фина́л! — lên ở -ко́-, giữ cao đến -на́-, hạ ở cuối."
+      },
+      {
+        "kind": "p",
+        "text": "Nếu đọc bằng ИК-1 (hạ ngay), câu nghe như lời nhận xét bình thường, không có cảm xúc. ИК-5 là cách người Nga tỏ ra thật sự ấn tượng."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt thêm «quá», «thế», «ghê» để cảm thán. Tiếng Nga có како́й / как ở đầu câu và quan trọng hơn là ngữ điệu: giọng phải lên và giữ cao."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Како́й потряса́ющий фина́л!",
+        "vi": "Đoạn kết tuyệt quá!",
+        "ik": [
+          {
+            "word": "Како́й",
+            "type": 5
+          },
+          {
+            "word": "фина́л",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "ru": "Кака́я тро́гательная исто́рия!",
+        "vi": "Câu chuyện cảm động quá!",
+        "ik": [
+          {
+            "word": "Кака́я",
+            "type": 5
+          },
+          {
+            "word": "исто́рия",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "ru": "Как она́ игра́ет!",
+        "vi": "Cô ấy diễn hay quá!",
+        "ik": [
+          {
+            "word": "Как",
+            "type": 5
+          },
+          {
+            "word": "игра́ет",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "ru": "Ско́лько зри́телей!",
+        "vi": "Đông khán giả quá!",
+        "ik": [
+          {
+            "word": "Ско́лько",
+            "type": 5
+          },
+          {
+            "word": "зри́телей",
+            "type": 5
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-26.p16", "b1-26.p17", "b1-26.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-26.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "спекта́кль",
+          "right": "vở diễn"
+        },
+        {
+          "left": "режиссёр",
+          "right": "đạo diễn"
+        },
+        {
+          "left": "сюже́т",
+          "right": "cốt truyện"
+        },
+        {
+          "left": "антра́кт",
+          "right": "giờ giải lao"
+        },
+        {
+          "left": "о́тзыв",
+          "right": "lời đánh giá"
+        },
+        {
+          "left": "мультфи́льм",
+          "right": "phim hoạt hình"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "коме́дия",
+          "right": "phim hài"
+        },
+        {
+          "left": "фильм у́жасов",
+          "right": "phim kinh dị"
+        },
+        {
+          "left": "дра́ма",
+          "right": "phim tâm lý"
+        },
+        {
+          "left": "шеде́вр",
+          "right": "kiệt tác"
+        },
+        {
+          "left": "премье́ра",
+          "right": "buổi công chiếu"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.opinion-art",
+      "difficulty": 1,
+      "text": "Мне о́чень [[0]] пье́са.",
+      "translation": "Mình rất thích vở kịch.",
+      "gaps": [
+        {
+          "answers": ["понра́вилась"],
+          "options": ["понра́вилась", "понра́вился", "понра́вились"],
+          "traps": [
+            {
+              "answer": "понра́вился",
+              "explain": "Động từ hợp với пье́са (giống cái): понра́вилась."
+            },
+            {
+              "answer": "понра́вились",
+              "explain": "пье́са số ít."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.opinion-art",
+      "difficulty": 1,
+      "text": "Ди́ме [[0]] актёры.",
+      "translation": "Dima thích các diễn viên.",
+      "gaps": [
+        {
+          "answers": ["понра́вились"],
+          "options": ["понра́вились", "понра́вился"],
+          "traps": [
+            {
+              "answer": "понра́вился",
+              "explain": "Chủ ngữ là актёры (số nhiều) → понра́вились."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.opinion-art",
+      "difficulty": 2,
+      "text": "Я восхища́юсь э́той [[0]].",
+      "translation": "Mình ngưỡng mộ nữ diễn viên này.",
+      "gaps": [
+        {
+          "answers": ["актри́сой"],
+          "options": ["актри́сой", "актри́су", "актри́се"],
+          "traps": [
+            {
+              "answer": "актри́су",
+              "explain": "восхища́ться + cách 5: актри́сой."
+            },
+            {
+              "answer": "актри́се",
+              "explain": "восхища́ться + cách 5: актри́сой."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.opinion-art",
+      "difficulty": 2,
+      "text": "Зри́тели аплоди́ровали [[0]].",
+      "translation": "Khán giả vỗ tay cho các diễn viên.",
+      "gaps": [
+        {
+          "answers": ["актёрам"],
+          "options": ["актёрам", "актёров", "актёрами"],
+          "traps": [
+            {
+              "answer": "актёров",
+              "explain": "аплоди́ровать + cách 3: актёрам."
+            },
+            {
+              "answer": "актёрами",
+              "explain": "аплоди́ровать + cách 3: актёрам."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.opinion-art",
+      "difficulty": 2,
+      "text": "Э́тот фильм [[0]] посмотре́ть.",
+      "translation": "Bộ phim này đáng xem.",
+      "gaps": [
+        {
+          "answers": ["сто́ит"],
+          "options": ["сто́ит", "до́лжен", "лю́бит"],
+          "traps": [
+            {
+              "answer": "до́лжен",
+              "explain": "до́лжен: phải, không phải «đáng»."
+            },
+            {
+              "answer": "лю́бит",
+              "explain": "Phim không «thích» được."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.li",
+      "difficulty": 1,
+      "text": "Спроси́, есть [[0]] биле́ты.",
+      "translation": "Hỏi xem còn vé không.",
+      "gaps": [
+        {
+          "answers": ["ли"],
+          "options": ["ли", "е́сли", "что"],
+          "traps": [
+            {
+              "answer": "е́сли",
+              "explain": "е́сли là «nếu». Câu hỏi gián tiếp có/không → ли."
+            },
+            {
+              "answer": "что",
+              "explain": "что không chứa ý hỏi «có… không»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p09",
+      "type": "gap",
+      "instruction": "Chọn trật tự đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.li",
+      "difficulty": 2,
+      "text": "Я не зна́ю, [[0]] тебе́ фильм.",
+      "translation": "Mình không biết cậu có thích phim không.",
+      "gaps": [
+        {
+          "answers": ["понра́вится ли"],
+          "options": ["понра́вится ли", "ли понра́вится", "е́сли понра́вится"],
+          "traps": [
+            {
+              "answer": "ли понра́вится",
+              "explain": "ли đứng SAU từ được hỏi."
+            },
+            {
+              "answer": "е́сли понра́вится",
+              "explain": "е́сли = nếu; câu hỏi gián tiếp dùng ли."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p10",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.li",
+      "difficulty": 2,
+      "source": "Она́ снима́ется в кино́?",
+      "task": "Viết thành câu gián tiếp, bắt đầu bằng «Интере́сно, …».",
+      "answers": ["Интере́сно, снима́ется ли она́ в кино́.", "Интере́сно, снима́ется ли она́ в кино́?"],
+      "traps": [
+        {
+          "answer": "Интере́сно, е́сли она́ снима́ется в кино́.",
+          "explain": "Dùng ли, không phải е́сли."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p11",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-26.g.li",
+      "difficulty": 2,
+      "source": "Когда́ начина́ется спекта́кль?",
+      "task": "Viết thành câu gián tiếp, bắt đầu bằng «Скажи́, …».",
+      "answers": ["Скажи́, когда́ начина́ется спекта́кль."],
+      "traps": [
+        {
+          "answer": "Скажи́, когда́ ли начина́ется спекта́кль.",
+          "explain": "Có từ để hỏi (когда́) thì không thêm ли."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p12",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-26.g.opinion-art",
+      "difficulty": 2,
+      "explain": "Động từ hợp với фильм (giống đực): понра́вился.",
+      "sentence": "Мне не понра́вилась э́тот фильм.",
+      "errorIndex": 2,
+      "corrections": ["понра́вился"],
+      "translation": "Mình không thích bộ phim này.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-26.g.opinion-art",
+      "difficulty": 2,
+      "prompt": "Vở này đáng xem.",
+      "answers": ["Э́тот спекта́кль сто́ит посмотре́ть.", "Спекта́кль сто́ит посмотре́ть."],
+      "traps": [
+        {
+          "answer": "Э́тот спекта́кль до́лжен посмотре́ть.",
+          "explain": "«Đáng» → сто́ит + nguyên thể."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-26.g.li",
+      "difficulty": 2,
+      "prompt": "Mình không biết còn vé không.",
+      "answers": ["Я не зна́ю, есть ли биле́ты.", "Я не зна́ю, есть ли ещё биле́ты."],
+      "traps": [
+        {
+          "answer": "Я не зна́ю, е́сли есть биле́ты.",
+          "explain": "Dùng ли: есть ли биле́ты."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p15",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Како́й потряса́ющий фина́л!"
+      },
+      "prompt": "Người nói cảm thấy thế nào?",
+      "options": [
+        {
+          "text": "Rất ấn tượng, thích thú",
+          "correct": true,
+          "explain": "ИК-5: giọng lên và giữ cao, thể hiện cảm xúc mạnh."
+        },
+        {
+          "text": "Đang hỏi đoạn kết thế nào",
+          "correct": false,
+          "explain": "Không phải câu hỏi: како́й ở đây là cảm thán."
+        },
+        {
+          "text": "Thất vọng",
+          "correct": false,
+          "explain": "потряса́ющий là lời khen."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p16",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "спекта́кль, режиссёр, коме́дия, антра́кт, о́тзыв, потряса́ющий, тро́гательный, аплоди́ровать.",
+      "words": [
+        "спекта́кль",
+        "режиссёр",
+        "коме́дия",
+        "антра́кт",
+        "о́тзыв",
+        "потряса́ющий",
+        "тро́гательный",
+        "аплоди́ровать"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p17",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong câu «Кака́я тро́гательная исто́рия!» (ИК-5), giọng hạ xuống ở đâu?",
+      "options": [
+        {
+          "text": "Sau âm tiết được nhấn cuối cùng (-то́-)",
+          "correct": true,
+          "explain": "ИК-5 giữ cao từ -ка́- đến -то́-, rồi hạ."
+        },
+        {
+          "text": "Ngay sau кака́я",
+          "correct": false,
+          "explain": "Hạ ngay là ИК-1, mất cảm xúc."
+        },
+        {
+          "text": "Không hạ, lên ở cuối",
+          "correct": false,
+          "explain": "Lên ở cuối là câu hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p18",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "В [[0]] мы пошли́ в буфе́т.",
+      "translation": "Giờ giải lao chúng mình ra quầy ăn nhẹ.",
+      "gaps": [
+        {
+          "answers": ["антра́кте"],
+          "options": ["антра́кте", "фина́ле", "парте́ре"],
+          "traps": [
+            {
+              "answer": "фина́ле",
+              "explain": "фина́л: đoạn kết."
+            },
+            {
+              "answer": "парте́ре",
+              "explain": "парте́р: hàng ghế dưới."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Кто игра́ет гла́вную роль?» nghĩa là:",
+      "options": [
+        {
+          "text": "Ai đóng vai chính?",
+          "correct": true,
+          "explain": "игра́ть роль: đóng vai."
+        },
+        {
+          "text": "Ai đạo diễn phim?",
+          "correct": false,
+          "explain": "Đạo diễn là режиссёр."
+        },
+        {
+          "text": "Ai chơi trò chính?",
+          "correct": false,
+          "explain": "роль ở đây là vai diễn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p20",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Ну как, Лан? Тебе́ понра́вился спекта́кль?",
+        "О́чень! Како́й потряса́ющий фина́л!",
+        "Да, я давно́ восхища́юсь ей.",
+        "Ду́маю, хоро́ший о́тзыв.",
+        "С удово́льствием! То́лько возьмём места́ в парте́ре."
+      ],
+      "translation": [
+        "Thế nào, Lan? Cậu có thích vở diễn không?",
+        "Rất thích! Đoạn kết tuyệt quá!",
+        "Ừ, mình ngưỡng mộ cô ấy lâu rồi.",
+        "Mình nghĩ là đánh giá tốt.",
+        "Rất sẵn lòng! Chỉ là mình lấy chỗ ở hàng ghế dưới nhé."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "О́тзыв зри́теля. Вчера́ я посмотре́ла но́вую коме́дию. Сюже́т просто́й, но актёры игра́ют прекра́сно, осо́бенно в фина́ле. Зри́тели в за́ле постоя́нно смея́лись. Оди́н ми́нус: фильм дли́нный, почти́ три часа́. Всё равно́ его́ сто́ит посмотре́ть!",
+      "translation": "Đánh giá của một khán giả. Hôm qua tôi xem một bộ phim hài mới. Cốt truyện đơn giản, nhưng diễn viên diễn rất hay, nhất là ở đoạn kết. Khán giả trong phòng cười suốt. Một điểm trừ: phim dài, gần ba tiếng. Dù sao cũng đáng xem!",
+      "statements": [
+        {
+          "text": "Người viết thấy cốt truyện rất phức tạp.",
+          "answer": "false",
+          "explain": "Сюже́т просто́й."
+        },
+        {
+          "text": "Phim dài gần ba tiếng.",
+          "answer": "true",
+          "explain": "почти́ три часа́."
+        },
+        {
+          "text": "Vé xem phim rẻ.",
+          "answer": "ni",
+          "explain": "Bài không nói về giá vé."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p22",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-26.g.opinion-art",
+      "difficulty": 2,
+      "prompt": "Mình rất ngưỡng mộ nữ diễn viên này.",
+      "answers": ["Я восхища́юсь э́той актри́сой.", "Я о́чень восхища́юсь э́той актри́сой."],
+      "traps": [
+        {
+          "answer": "Я восхища́юсь э́ту актри́су.",
+          "explain": "восхища́ться + cách 5: актри́сой."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn xem một bộ phim chán và muốn khuyên bạn bè đừng xem. Bạn nói:",
+      "options": [
+        {
+          "text": "Не сто́ит тра́тить вре́мя на э́тот фильм.",
+          "correct": true,
+          "explain": "не сто́ит: không đáng."
+        },
+        {
+          "text": "Э́тот фильм — настоя́щий шеде́вр!",
+          "correct": false,
+          "explain": "Đó là lời khen."
+        },
+        {
+          "text": "Како́й тро́гательный фильм!",
+          "correct": false,
+          "explain": "Đó là lời khen."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-26.p24",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "text": "Актри́са прекра́сно [[0]] роль.",
+      "translation": "Nữ diễn viên đã đóng vai rất xuất sắc.",
+      "gaps": [
+        {
+          "answers": ["сыгра́ла"],
+          "options": ["сыгра́ла", "сняла́", "аплоди́ровала"],
+          "traps": [
+            {
+              "answer": "сняла́",
+              "explain": "снять фильм: quay phim (việc của đạo diễn)."
+            },
+            {
+              "answer": "аплоди́ровала",
+              "explain": "аплоди́ровать: vỗ tay."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: giới thiệu phim mới",
+    "intro": "Chương trình phát thanh về điện ảnh giới thiệu một bộ phim sắp công chiếu.",
+    "audio": [
+      {
+        "ru": "Вы слу́шаете програ́мму «Неде́ля кино́». В пя́тницу в кинотеа́трах премье́ра но́вого фи́льма молодо́го режиссёра. Э́то тро́гательная дра́ма о семье́, кото́рая переезжа́ет из дере́вни в большо́й го́род. Гла́вную роль сыгра́ла изве́стная театра́льная актри́са. Кри́тики уже́ назва́ли фильм шеде́вром, а зри́тели на фестива́ле аплоди́ровали де́сять мину́т. Мы не зна́ем, понра́вится ли фильм всем, но посмотре́ть его́ то́чно сто́ит.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Các bạn đang nghe chương trình «Tuần lễ điện ảnh». Thứ sáu này các rạp công chiếu phim mới của một đạo diễn trẻ. Đây là một bộ phim tâm lý cảm động về một gia đình chuyển từ làng quê lên thành phố lớn. Vai chính do một nữ diễn viên sân khấu nổi tiếng đảm nhận. Các nhà phê bình đã gọi bộ phim là kiệt tác, còn khán giả ở liên hoan phim vỗ tay mười phút. Chúng tôi không biết mọi người có thích phim không, nhưng chắc chắn là đáng xem.",
+    "exercises": [
+      {
+        "id": "b1-26.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Вы слу́шаете програ́мму «Неде́ля кино́». В пя́тницу в кинотеа́трах премье́ра но́вого фи́льма молодо́го режиссёра. Э́то тро́гательная дра́ма о семье́, кото́рая переезжа́ет из дере́вни в большо́й го́род. Гла́вную роль сыгра́ла изве́стная театра́льная актри́са. Кри́тики уже́ назва́ли фильм шеде́вром, а зри́тели на фестива́ле аплоди́ровали де́сять мину́т. Мы не зна́ем, понра́вится ли фильм всем, но посмотре́ть его́ то́чно сто́ит.",
+          "voice": "xenia"
+        },
+        "prompt": "Phim mới thuộc thể loại nào?",
+        "options": [
+          {
+            "text": "Phim tâm lý",
+            "correct": true,
+            "explain": "тро́гательная дра́ма."
+          },
+          {
+            "text": "Phim hài",
+            "correct": false,
+            "explain": "Không phải коме́дия."
+          },
+          {
+            "text": "Phim kinh dị",
+            "correct": false,
+            "explain": "Không phải фильм у́жасов."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Вы слу́шаете програ́мму «Неде́ля кино́». В пя́тницу в кинотеа́трах премье́ра но́вого фи́льма молодо́го режиссёра. Э́то тро́гательная дра́ма о семье́, кото́рая переезжа́ет из дере́вни в большо́й го́род. Гла́вную роль сыгра́ла изве́стная театра́льная актри́са. Кри́тики уже́ назва́ли фильм шеде́вром, а зри́тели на фестива́ле аплоди́ровали де́сять мину́т. Мы не зна́ем, понра́вится ли фильм всем, но посмотре́ть его́ то́чно сто́ит.",
+          "voice": "xenia"
+        },
+        "prompt": "Phim kể về điều gì?",
+        "options": [
+          {
+            "text": "Một gia đình chuyển từ làng lên thành phố",
+            "correct": true,
+            "explain": "о семье́, кото́рая переезжа́ет из дере́вни в го́род."
+          },
+          {
+            "text": "Một nữ diễn viên nổi tiếng",
+            "correct": false,
+            "explain": "Nữ diễn viên đóng vai chính, không phải nội dung phim."
+          },
+          {
+            "text": "Một liên hoan phim",
+            "correct": false,
+            "explain": "Liên hoan chỉ là nơi chiếu trước."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Вы слу́шаете програ́мму «Неде́ля кино́». В пя́тницу в кинотеа́трах премье́ра но́вого фи́льма молодо́го режиссёра. Э́то тро́гательная дра́ма о семье́, кото́рая переезжа́ет из дере́вни в большо́й го́род. Гла́вную роль сыгра́ла изве́стная театра́льная актри́са. Кри́тики уже́ назва́ли фильм шеде́вром, а зри́тели на фестива́ле аплоди́ровали де́сять мину́т. Мы не зна́ем, понра́вится ли фильм всем, но посмотре́ть его́ то́чно сто́ит.",
+          "voice": "xenia"
+        },
+        "prompt": "Khán giả ở liên hoan phim phản ứng thế nào?",
+        "options": [
+          {
+            "text": "Vỗ tay mười phút",
+            "correct": true,
+            "explain": "аплоди́ровали де́сять мину́т."
+          },
+          {
+            "text": "Bỏ về giữa chừng",
+            "correct": false,
+            "explain": "Không có ý này."
+          },
+          {
+            "text": "Cười suốt",
+            "correct": false,
+            "explain": "Đây là phim tâm lý."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Э́тот фильм сто́ит посмотре́ть.",
+          "voice": "xenia"
+        },
+        "answers": ["Э́тот фильм сто́ит посмотре́ть."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kể về một bộ phim",
+    "intro": "Nghe mẫu rồi đọc theo. Câu cảm thán dùng ИК-5: giọng lên và giữ cao.",
+    "lines": [
+      {
+        "ru": "Тебе́ понра́вился спекта́кль?",
+        "vi": "Cậu có thích vở diễn không?"
+      },
+      {
+        "ru": "Како́й потряса́ющий фина́л!",
+        "vi": "Đoạn kết tuyệt quá!"
+      },
+      {
+        "ru": "Я восхища́юсь э́той актри́сой.",
+        "vi": "Mình ngưỡng mộ nữ diễn viên này."
+      },
+      {
+        "ru": "Интере́сно, есть ли фи́льмы с ней в Интерне́те.",
+        "vi": "Không biết trên mạng có phim nào của cô ấy không."
+      },
+      {
+        "ru": "Э́тот спекта́кль сто́ит посмотре́ть.",
+        "vi": "Vở này đáng xem."
+      }
+    ],
+    "tasks": [
+      "Kể về bộ phim hoặc vở diễn bạn thích nhất: thể loại, cốt truyện, diễn viên, vì sao thích. Dùng ít nhất một câu cảm thán với ИК-5.",
+      "Hỏi bạn về sở thích xem phim và nói lại câu trả lời bằng câu gián tiếp: Ма́ша не зна́ет, понра́вится ли ей…",
+      "Khuyên bạn xem hoặc không xem một phim: сто́ит / не сто́ит."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: đánh giá một bộ phim",
+    "exercises": [
+      {
+        "id": "b1-26.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết một lời đánh giá 80–120 từ về một bộ phim hoặc vở diễn bạn đã xem: thể loại, cốt truyện (ngắn gọn), diễn viên, điểm cộng, điểm trừ, lời khuyên. Dùng понра́виться, сто́ит + nguyên thể và một câu hỏi gián tiếp với ли.",
+        "sample": "Неда́вно я посмотре́ла вьетна́мский фильм о дере́вне. Э́то тро́гательная дра́ма о де́вушке, кото́рая возвраща́ется домо́й по́сле учёбы за грани́цей. Мне о́чень понра́вилась актри́са в гла́вной ро́ли: она́ игра́ет про́сто и че́стно. Ещё в фи́льме потряса́ющая приро́да. Но сюже́т немно́го ме́дленный, и в середи́не мне бы́ло ску́чно. Я не зна́ю, понра́вится ли фильм ру́сским зри́телям, но вьетна́мским студе́нтам за грани́цей его́ то́чно сто́ит посмотре́ть.",
+        "sampleTranslation": "Gần đây mình đã xem một bộ phim Việt Nam về làng quê. Đó là một phim tâm lý cảm động về một cô gái trở về nhà sau khi du học. Mình rất thích nữ diễn viên vai chính: cô diễn giản dị và chân thật. Phim còn có cảnh thiên nhiên tuyệt đẹp. Nhưng cốt truyện hơi chậm, và đoạn giữa mình thấy chán. Mình không biết khán giả Nga có thích phim này không, nhưng sinh viên Việt Nam ở nước ngoài thì chắc chắn nên xem.",
+        "criteria": [
+          "Nêu thể loại, nội dung ngắn gọn, diễn viên.",
+          "Có cả điểm cộng và điểm trừ.",
+          "Dùng đúng понра́виться (hợp với vật), сто́ит + nguyên thể, một câu gián tiếp với ли.",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-26.g.li",
+        "difficulty": 2,
+        "prompt": "Hỏi xem còn vé hàng ghế dưới không.",
+        "answers": ["Спроси́, есть ли биле́ты в парте́р.", "Спроси́, есть ли ещё биле́ты в парте́р."],
+        "traps": [
+          {
+            "answer": "Спроси́, е́сли есть биле́ты в парте́р.",
+            "explain": "Dùng ли, không phải е́сли."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi nhà hát ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Đi nhà hát ở Nga là một dịp trang trọng: nhiều người mặc đẹp, gửi áo khoác ở гардеро́б, trong giờ giải lao (антра́кт) ra буфе́т uống trà, ăn bánh. Cuối buổi, khán giả thường tặng hoa cho diễn viên và vỗ tay rất lâu, nhiều lần mời diễn viên ra chào."
+      },
+      {
+        "kind": "p",
+        "text": "Có câu nói quen thuộc thường gắn với đạo diễn Станисла́вский: «Теа́тр начина́ется с ве́шалки» — nhà hát bắt đầu từ chỗ treo áo. Ý là mọi chi tiết, kể cả chỗ gửi áo, đều thuộc về trải nghiệm."
+      },
+      {
+        "kind": "p",
+        "text": "Nhiều nhà hát bán vé giá rẻ cho sinh viên. Kịch của Chekhov, Ostrovsky, Gogol được diễn thường xuyên, là dịp tốt để nghe tiếng Nga văn học."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam, xem kịch thường thoải mái hơn về trang phục. Ở Nga, vào phòng khi đã bắt đầu diễn hoặc để điện thoại đổ chuông bị coi là rất bất lịch sự."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["(кому́) понра́вился / -ась / -ось / -ись", "thích (hợp với vật)", "Мне понра́вилась пье́са."],
+        ["восхища́ться + cách 5", "ngưỡng mộ", "восхища́юсь актри́сой"],
+        ["аплоди́ровать + cách 3", "vỗ tay cho", "аплоди́ровать актёрам"],
+        ["сто́ит / не сто́ит + nguyên thể", "đáng / không đáng", "сто́ит посмотре́ть"],
+        ["động từ + ли (gián tiếp)", "… có … không", "Я не зна́ю, есть ли биле́ты."],
+        ["ИК-5: Како́й…! Как…!", "cảm thán", "Како́й потряса́ющий фина́л!"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-26.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-26.g.opinion-art",
+        "difficulty": 1,
+        "text": "Мне понра́вился [[0]].",
+        "translation": "Mình thích vở diễn.",
+        "gaps": [
+          {
+            "answers": ["спекта́кль"],
+            "options": ["спекта́кль", "спекта́клю"],
+            "traps": [
+              {
+                "answer": "спекта́клю",
+                "explain": "Vật được thích là chủ ngữ, cách 1."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-26.g.opinion-art",
+        "difficulty": 1,
+        "text": "Ей не [[0]] коме́дия.",
+        "translation": "Cô ấy không thích bộ phim hài.",
+        "gaps": [
+          {
+            "answers": ["понра́вилась"],
+            "options": ["понра́вилась", "понра́вился"],
+            "traps": [
+              {
+                "answer": "понра́вился",
+                "explain": "коме́дия giống cái → понра́вилась."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-26.g.opinion-art",
+        "difficulty": 2,
+        "text": "Я восхища́юсь [[0]].",
+        "translation": "Mình ngưỡng mộ đạo diễn này.",
+        "gaps": [
+          {
+            "answers": ["э́тим режиссёром"],
+            "options": ["э́тим режиссёром", "э́того режиссёра"],
+            "traps": [
+              {
+                "answer": "э́того режиссёра",
+                "explain": "восхища́ться + cách 5."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-26.g.li",
+        "difficulty": 2,
+        "text": "Я не зна́ю, придёт [[0]] Ди́ма.",
+        "translation": "Mình không biết Dima có đến không.",
+        "gaps": [
+          {
+            "answers": ["ли"],
+            "options": ["ли", "е́сли"],
+            "traps": [
+              {
+                "answer": "е́сли",
+                "explain": "Câu hỏi gián tiếp có/không → ли."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-26.g.opinion-art",
+        "difficulty": 2,
+        "text": "Э́ту кни́гу [[0]] прочита́ть.",
+        "translation": "Cuốn sách này đáng đọc.",
+        "gaps": [
+          {
+            "answers": ["сто́ит"],
+            "options": ["сто́ит", "должна́"],
+            "traps": [
+              {
+                "answer": "должна́",
+                "explain": "«Đáng» → сто́ит."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«антра́кт» là:",
+        "options": [
+          {
+            "text": "giờ giải lao giữa hai màn",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "đoạn kết",
+            "correct": false,
+            "explain": "Đoạn kết là фина́л."
+          },
+          {
+            "text": "buổi công chiếu",
+            "correct": false,
+            "explain": "Buổi công chiếu là премье́ра."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-26.g.li",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng chuẩn?",
+        "options": [
+          {
+            "text": "Спроси́, есть ли биле́ты.",
+            "correct": true,
+            "explain": "ли sau động từ."
+          },
+          {
+            "text": "Спроси́, е́сли есть биле́ты.",
+            "correct": false,
+            "explain": "е́сли = nếu."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-26.g.li",
+        "difficulty": 2,
+        "source": "Фильм интере́сный?",
+        "task": "Viết thành câu gián tiếp, bắt đầu bằng «Я не зна́ю, …».",
+        "answers": ["Я не зна́ю, интере́сный ли фильм."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-26.g.opinion-art",
+        "difficulty": 2,
+        "prompt": "Mình thích bộ phim.",
+        "answers": ["Мне понра́вился фильм.", "Мне нра́вится фильм.", "Фильм мне понра́вился."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-26.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-26.g.opinion-art",
+        "difficulty": 2,
+        "explain": "восхища́ться + cách 5: актёром.",
+        "sentence": "Я восхища́юсь э́тим актёра.",
+        "errorIndex": 3,
+        "corrections": ["актёром"],
+        "translation": "Mình ngưỡng mộ nam diễn viên này.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

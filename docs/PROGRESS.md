@@ -7,9 +7,34 @@
 Chủ dự án yêu cầu (2026-12-27) soạn liên tục hết B1, mỗi khối một nhánh tách từ nhánh trước; gửi link compare của nhánh
 mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 71).
 
+### PR 3b-7 «B1 · Văn hoá và ôn tập» (nhánh `b1-van-hoa`, tách từ `b1-truyen-thong`)
+
+- [x] 5 Unit B1 đủ 11 phần (DECISIONS mục 75): B1-26 «Теа́тр и кино́» (khen, chê, khuyên; ли gián tiếp; ИК-5), B1-27
+      «Ру́сские пра́здники» (số đếm ở các cách, о́ба, полтора́, дво́е; ngày tháng), B1-28 «Путеше́ствие по Росси́и» (số lớn ở
+      cách 2; ôn chuyển động khi đi xa; địa danh dài), B1-29 «Моё мне́ние» (từ nối lập luận; ИК-3 ở từ nối), B1-30 «Росси́я,
+      Вьетна́м и я» (ôn toàn bộ B1; cấu trúc đề ТРКИ-1 và mẹo làm bài; ôn ИК-1…ИК-5). 24–25 từ mới, 22–24 bài luyện, kiểm
+      tra cuối 10 câu mỗi Unit; chỉ giọng nữ; `reviewed: false`. B1 nay đủ 30/30 Unit.
+- [x] Bảng tra B1 (`content/reference/b1.json`, 8 mục): tiền tố chuyển động, кото́рый, -ся, động từ vị trí, số đếm ở mọi
+      cách, liên từ, -то / -нибудь, бы / что́бы.
+- [x] `build_lemmas.py` nhận biến thể chuẩn mà pymorphy3 gộp dưới từ gốc khác (дости́чь, гуля́нье, потряса́ющий). 4 từ bỏ
+      khỏi lexicon B2, 3 từ chuyển từ B2 sang B1.
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 9 trọng âm sai trong bản nháp (до́поздна, на́звали,
+      паде́жи, пло́хое, пригла́шаю, пя́ти, распреде́лят, слова́ри, сходи́т), đã sửa trước khi sinh audio; verify:cross 5 bước 0
+      cảnh báo chưa xử lý (bỏ dấu phẩy sau «Тем не ме́нее» ở đầu câu theo LanguageTool; «зал был по́лный» → «по́лон»; ghi lý
+      do cho 13 câu dịch ngược do mô hình dịch hụt lời thoại ngắn); Whisper 10193/10425 file đạt (97,8 %); 555/561 file mới
+      đạt, 6 từ đơn chưa đạt (пяти́, что, пье́са, гуля́нье, пятью́, отча́сти), câu chứa các từ này đều đạt; cần nghe lại ở
+      `#/admin/audio`.
+- [x] tsc, lint, prettier, vitest (607), build đều qua; e2e 385 qua, 1 bỏ qua (375 và 1280 px).
+- [x] Khối duyệt mẫu `b1-van-hoa` gồm B1-26…B1-30. Ảnh `docs/screenshots/b1-van-hoa/`.
+- [ ] Văn hoá B1-26…30: 8 dòng mới «chưa kiểm» trong `docs/sources/b1.md` (gồm ngưỡng đạt ТРКИ-1 khoảng 66 %).
+- [ ] Chưa làm: «Nghe tốc độ tự nhiên» cho B1-01…B1-30 và `promptRu` cho câu hỏi B1 (cần mã của nhánh
+      `toc-do-audio-de-bai`, chưa gộp vào `main`).
+- Tiếp theo: khối 3b-7b «Nghe tốc độ tự nhiên» + đề tiếng Nga B1, nhánh `b1-nghe-tu-nhien` tách từ `b1-van-hoa` có gộp
+  `toc-do-audio-de-bai`; sau đó 3b-8 (thư viện B1), 3b-9 (thi thử ТРКИ-1), 3b-10.
+
 ### PR 3b-6 «B1 · Truyền thông, môi trường, sức khoẻ» (nhánh `b1-truyen-thong`, tách từ `b1-cong-viec`)
 
-- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 75): B1-22 «Что пи́шут в газе́тах?» (trật tự từ, thông tin mới cuối câu;
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 74): B1-22 «Что пи́шут в газе́тах?» (trật tự từ, thông tin mới cuối câu;
       НСВ + -ся bị động, ngôi 3 số nhiều «người ta»; по слова́м, по да́нным), B1-23 «Жизнь в Интерне́те» (-то / -нибудь;
       никто́ не… và не́где, не́когда + nguyên thể), B1-24 «Приро́да и эколо́гия» (из-за, благодаря́, потому́ что, так как;
       поэ́тому, вот почему́), B1-25 «Здоро́вый о́браз жи́зни» (so sánh đầy đủ: cách 2 / чем, как мо́жно, всё + so sánh hơn,
@@ -25,11 +50,11 @@ mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 7
 - [x] tsc, lint, prettier, vitest (607), build đều qua; e2e 383 qua, 1 bỏ qua, 2 lỗi ở test ẩn danh (chữ «KHÔNG AI cả» trong B1-23 bị bắt là «AI»); đã viết lại câu, test ẩn danh chạy lại 8/8 qua (375 và 1280 px). Bộ e2e đầy đủ sẽ chạy lại trước khi bàn giao cùng khối 3b-7.
 - [x] Khối duyệt mẫu `b1-truyen-thong` gồm B1-22…B1-25. Ảnh `docs/screenshots/b1-truyen-thong/`.
 - [ ] Văn hoá B1-22…25: 8 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
-- Tiếp theo: khối 3b-7, B1-26…B1-30 và bảng tra B1, nhánh `b1-van-hoa`.
+- Tiếp theo: khối 3b-7 (đã làm, xem trên).
 
 ### PR 3b-5 «B1 · Công việc» (PR #45, đã gộp)
 
-- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 74): B1-18 «Ищу́ рабо́ту» (-ся bị động; hậu tố -тель, -ница, -чик / -щик,
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 73): B1-18 «Ищу́ рабо́ту» (-ся bị động; hậu tố -тель, -ница, -чик / -щик,
       -ист), B1-19 «В о́фисе» (стоя́ть – ста́вить, лежа́ть – класть, висе́ть – ве́шать; dạng ngắn trạng thái), B1-20
       «Официа́льное письмо́» (thư trang trọng, từ ngữ hành chính), B1-21 «По-мо́ему…» (хотя́, несмотря́ на, одна́ко; bày
       tỏ, phản bác ý kiến). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu; chỉ giọng nữ; `reviewed: false`.

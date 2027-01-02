@@ -1,0 +1,1770 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-29",
+  "level": "b1",
+  "order": 29,
+  "titleRu": "Моё мне́ние",
+  "titleVi": "Ý kiến của tôi · từ nối lập luận, câu phức khi viết luận",
+  "minutes": 60,
+  "art": "compare",
+  "topics": ["học tập", "lập luận", "xã hội"],
+  "goals": [
+    "Nêu và bảo vệ ý kiến về một đề tài xã hội quen thuộc.",
+    "Dùng từ nối: во-пе́рвых, кро́ме того́, с одно́й стороны́… с друго́й стороны́…, тем не ме́нее, таки́м о́бразом.",
+    "Viết bài nêu ý kiến có bố cục ba phần.",
+    "Ngắt giọng đúng khi lập luận: ИК-3 ở từ nối, ИК-1 ở cuối câu."
+  ],
+  "vocab": [
+    {
+      "id": "krome-togo",
+      "ru": "кро́ме того́",
+      "ipa": "ˈkromʲɪ tɐˈvo",
+      "vi": ["ngoài ra, hơn nữa"],
+      "pos": "phrase",
+      "note": "Dùng để thêm một lý do cùng chiều. того́ đọc [tɐˈvo].",
+      "examples": [
+        {
+          "ru": "Кро́ме того́, э́то дёшево.",
+          "vi": "Hơn nữa, cách này rẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "takim-obrazom",
+      "ru": "таки́м о́бразом",
+      "ipa": "tɐˈkʲim ˈobrəzəm",
+      "vi": ["như vậy, vì thế (để kết luận)"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "Таки́м о́бразом, у ка́ждой фо́рмы есть плю́сы и ми́нусы.",
+          "vi": "Như vậy, mỗi hình thức đều có ưu và nhược điểm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "s-odnoj-storony",
+      "ru": "с одно́й стороны́",
+      "ipa": "s‿ɐdˈnoj stərɐˈnɨ",
+      "vi": ["một mặt"],
+      "pos": "phrase",
+      "note": "Luôn đi cặp với с друго́й стороны́.",
+      "examples": [
+        {
+          "ru": "С одно́й стороны́, э́то удо́бно.",
+          "vi": "Một mặt, điều đó tiện lợi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "s-drugoj-storony",
+      "ru": "с друго́й стороны́",
+      "ipa": "s‿drʊˈɡoj stərɐˈnɨ",
+      "vi": ["mặt khác"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "С друго́й стороны́, не хвата́ет обще́ния.",
+          "vi": "Mặt khác, lại thiếu giao tiếp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tem-ne-menee",
+      "ru": "тем не ме́нее",
+      "ipa": "tʲem nʲɪ ˈmʲenʲɪjə",
+      "vi": ["tuy vậy, dù sao"],
+      "pos": "phrase",
+      "note": "Nghĩa gần одна́ко, но; trang trọng hơn, hay đứng đầu câu.",
+      "examples": [
+        {
+          "ru": "Тем не ме́нее я предпочита́ю занима́ться в кла́ссе.",
+          "vi": "Tuy vậy, mình vẫn thích học trên lớp hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sledovatelno",
+      "ru": "сле́довательно",
+      "ipa": "ˈslʲedəvətʲɪlʲnə",
+      "vi": ["do đó, vậy nên"],
+      "pos": "adv",
+      "note": "Văn viết; văn nói thường dùng зна́чит, поэ́тому.",
+      "examples": [
+        {
+          "ru": "Студе́нт не гото́вился, сле́довательно, экза́мен он не сдал.",
+          "vi": "Sinh viên không chuẩn bị, do đó không thi đỗ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ubedit",
+      "ru": "убеди́ть",
+      "ipa": "ʊbʲɪˈdʲitʲ",
+      "vi": ["thuyết phục (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "ubezhdat",
+      "forms": {
+        "pres2sg": "убеди́шь",
+        "pres3pl": "убедя́т",
+        "pastM": "убеди́л",
+        "pastF": "убеди́ла",
+        "pastPl": "убеди́ли"
+      },
+      "note": "убеди́шь, убедя́т (ngôi 1 số ít hầu như không dùng). НСВ: убежда́ть. убеди́ть кого́? в чём?",
+      "examples": [
+        {
+          "ru": "Её аргуме́нты меня́ убеди́ли.",
+          "vi": "Các lập luận của cô ấy đã thuyết phục mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vliyanie",
+      "ru": "влия́ние",
+      "ipa": "vlʲɪˈjanʲɪje",
+      "vi": ["ảnh hưởng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "влия́ния"
+      },
+      "note": "влия́ние на + cách 4.",
+      "examples": [
+        {
+          "ru": "Интерне́т ока́зывает большо́е влия́ние на молодёжь.",
+          "vi": "Internet có ảnh hưởng lớn đến giới trẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vliyat",
+      "ru": "влия́ть",
+      "ipa": "vlʲɪˈjatʲ",
+      "vi": ["ảnh hưởng (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "влия́ю",
+        "pres2sg": "влия́ешь",
+        "pres3pl": "влия́ют",
+        "pastM": "влия́л",
+        "pastF": "влия́ла",
+        "pastPl": "влия́ли"
+      },
+      "note": "влия́ю, влия́ешь. влия́ть на + cách 4. СВ: повлия́ть.",
+      "examples": [
+        {
+          "ru": "Сон влия́ет на па́мять.",
+          "vi": "Giấc ngủ ảnh hưởng đến trí nhớ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polza",
+      "ru": "по́льза",
+      "ipa": "ˈpolʲzə",
+      "vi": ["lợi ích"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "по́льзы"
+      },
+      "note": "В по́льзу + cách 2: ủng hộ điều gì (аргуме́нт в по́льзу…).",
+      "examples": [
+        {
+          "ru": "В э́том есть больша́я по́льза.",
+          "vi": "Điều này có ích lợi lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vred",
+      "ru": "вред",
+      "ipa": "vrʲet",
+      "vi": ["tác hại"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вреда́"
+      },
+      "examples": [
+        {
+          "ru": "Э́то мо́жет принести́ вред здоро́вью.",
+          "vi": "Điều này có thể gây hại cho sức khoẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ochevidno",
+      "ru": "очеви́дно",
+      "ipa": "ɐt͡ɕɪˈvʲidnə",
+      "vi": ["rõ ràng là"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Очеви́дно, что без пра́ктики язы́к не вы́учишь.",
+          "vi": "Rõ ràng là không luyện tập thì không học được ngoại ngữ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "utverzhdat",
+      "ru": "утвержда́ть",
+      "ipa": "ʊtvʲɪrʐˈdatʲ",
+      "vi": ["khẳng định (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "утвержда́ю",
+        "pres2sg": "утвержда́ешь",
+        "pres3pl": "утвержда́ют",
+        "pastM": "утвержда́л",
+        "pastF": "утвержда́ла",
+        "pastPl": "утвержда́ли"
+      },
+      "note": "утвержда́ю, утвержда́ешь. утвержда́ть, что…",
+      "examples": [
+        {
+          "ru": "Не́которые утвержда́ют, что дистанцио́нное обуче́ние лу́чше.",
+          "vi": "Một số người khẳng định rằng học từ xa tốt hơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dovod",
+      "ru": "до́вод",
+      "ipa": "ˈdovət",
+      "vi": ["lý lẽ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "до́вода",
+        "nomPl": "до́воды"
+      },
+      "note": "Gần nghĩa аргуме́нт; до́вод «за» и «про́тив»: lý lẽ ủng hộ và phản đối.",
+      "examples": [
+        {
+          "ru": "Э́то серьёзный до́вод.",
+          "vi": "Đó là một lý lẽ nghiêm túc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vozrazhenie",
+      "ru": "возраже́ние",
+      "ipa": "vəzrɐˈʐɛnʲɪje",
+      "vi": ["ý kiến phản đối"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "возраже́ния",
+        "nomPl": "возраже́ния"
+      },
+      "examples": [
+        {
+          "ru": "У меня́ есть одно́ возраже́ние.",
+          "vi": "Mình có một ý phản đối."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dokazatelstvo",
+      "ru": "доказа́тельство",
+      "ipa": "dəkɐˈzatʲɪlʲstvə",
+      "vi": ["bằng chứng, dẫn chứng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "доказа́тельства",
+        "nomPl": "доказа́тельства"
+      },
+      "note": "привести́ доказа́тельство / приме́р: đưa ra dẫn chứng, ví dụ.",
+      "examples": [
+        {
+          "ru": "Приведи́те доказа́тельства.",
+          "vi": "Hãy đưa ra dẫn chứng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obuchenie",
+      "ru": "обуче́ние",
+      "ipa": "ɐbʊˈt͡ɕɛnʲɪje",
+      "vi": ["sự học, việc dạy học"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "обуче́ния"
+      },
+      "examples": [
+        {
+          "ru": "Обуче́ние в университе́те беспла́тное.",
+          "vi": "Việc học ở trường đại học được miễn phí."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "distantsionnyj",
+      "ru": "дистанцио́нный",
+      "ipa": "dʲɪstənt͡sɨˈonːɨj",
+      "vi": ["từ xa"],
+      "pos": "adj",
+      "forms": {
+        "fem": "дистанцио́нная",
+        "neut": "дистанцио́нное",
+        "plural": "дистанцио́нные"
+      },
+      "examples": [
+        {
+          "ru": "Дистанцио́нное обуче́ние ста́ло популя́рным.",
+          "vi": "Học từ xa đã trở nên phổ biến."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sochinenie",
+      "ru": "сочине́ние",
+      "ipa": "sət͡ɕɪˈnʲenʲɪje",
+      "vi": ["bài luận, bài văn"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "сочине́ния",
+        "nomPl": "сочине́ния"
+      },
+      "examples": [
+        {
+          "ru": "Напиши́те сочине́ние на те́му «Моё мне́ние».",
+          "vi": "Hãy viết bài luận về đề tài «Ý kiến của tôi»."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "esse",
+      "ru": "эссе́",
+      "ipa": "ɛˈsɛ",
+      "vi": ["bài tiểu luận ngắn"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "эссе́"
+      },
+      "note": "Không biến đổi. Cả hai е đọc [ɛ], с đôi đọc [s].",
+      "examples": [
+        {
+          "ru": "В эссе́ на́до вы́сказать своё мне́ние.",
+          "vi": "Trong bài tiểu luận cần nêu ý kiến của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otchasti",
+      "ru": "отча́сти",
+      "ipa": "ɐˈt͡ɕːasʲtʲɪ",
+      "vi": ["một phần"],
+      "pos": "adv",
+      "note": "Chữ т trước ч đọc liền thành [t͡ɕː].",
+      "examples": [
+        {
+          "ru": "Я отча́сти согла́сна с тобо́й.",
+          "vi": "Mình đồng ý với cậu một phần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polnostyu",
+      "ru": "по́лностью",
+      "ipa": "ˈpoɫnəsʲtʲjʊ",
+      "vi": ["hoàn toàn"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я по́лностью с ва́ми согла́сна.",
+          "vi": "Tôi hoàn toàn đồng ý với thầy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podcherknut",
+      "ru": "подчеркну́ть",
+      "ipa": "pət͡ɕɪrkˈnutʲ",
+      "vi": ["nhấn mạnh (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подчеркну́",
+        "pres2sg": "подчеркнёшь",
+        "pres3pl": "подчеркну́т",
+        "pastM": "подчеркну́л",
+        "pastF": "подчеркну́ла",
+        "pastPl": "подчеркну́ли"
+      },
+      "note": "подчеркну́, подчеркнёшь. НСВ: подчёркивать.",
+      "examples": [
+        {
+          "ru": "Хочу́ подчеркну́ть, что э́то моё ли́чное мне́ние.",
+          "vi": "Mình muốn nhấn mạnh rằng đây là ý kiến cá nhân của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchityvat",
+      "ru": "учи́тывать",
+      "ipa": "ʊˈt͡ɕitɨvətʲ",
+      "vi": ["tính đến, xét đến (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "учи́тываю",
+        "pres2sg": "учи́тываешь",
+        "pres3pl": "учи́тывают",
+        "pastM": "учи́тывал",
+        "pastF": "учи́тывала",
+        "pastPl": "учи́тывали"
+      },
+      "note": "учи́тываю, учи́тываешь. СВ: уче́сть.",
+      "examples": [
+        {
+          "ru": "На́до учи́тывать, что не у всех есть хоро́ший Интерне́т.",
+          "vi": "Cần tính đến việc không phải ai cũng có mạng tốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obshchenie",
+      "ru": "обще́ние",
+      "ipa": "ɐpˈɕːenʲɪje",
+      "vi": ["sự giao tiếp"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "обще́ния"
+      },
+      "note": "Chữ б trước щ đọc [p], cả cụm đọc [pɕː].",
+      "examples": [
+        {
+          "ru": "Для изуче́ния языка́ ну́жно живо́е обще́ние.",
+          "vi": "Để học ngoại ngữ cần giao tiếp trực tiếp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Thảo luận trên lớp",
+    "situation": "Giờ học tiếng Nga: cô giáo Elena Nikolaevna cho cả lớp thảo luận về học từ xa. Lan trình bày ý kiến.",
+    "speakers": [
+      {
+        "id": "prep",
+        "name": "Еле́на Никола́евна",
+        "role": "cô giáo",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "prep",
+        "ru": "Сего́дня мы обсужда́ем те́му: «Дистанцио́нное обуче́ние — плюс и́ли ми́нус?» Лан, начни́те, пожа́луйста.",
+        "vi": "Hôm nay chúng ta thảo luận đề tài: «Học từ xa — ưu hay nhược?» Lan, em bắt đầu nhé."
+      },
+      {
+        "speaker": "lan",
+        "ru": "С мое́й то́чки зре́ния, у дистанцио́нного обуче́ния есть не́сколько плю́сов. Во-пе́рвых, э́то удо́бно: не на́до е́хать в университе́т.",
+        "vi": "Theo quan điểm của em, học từ xa có một số ưu điểm. Thứ nhất, nó tiện lợi: không phải đến trường."
+      },
+      {
+        "speaker": "prep",
+        "ru": "Хорошо́. А во-вторы́х?",
+        "vi": "Tốt. Còn thứ hai?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Во-вторы́х, мо́жно занима́ться в любо́е вре́мя. Кро́ме того́, все материа́лы всегда́ под руко́й.",
+        "vi": "Thứ hai, có thể học vào bất cứ lúc nào. Ngoài ra, mọi tài liệu luôn có sẵn."
+      },
+      {
+        "speaker": "prep",
+        "ru": "А есть ли у вас возраже́ния? Мо́жет быть, есть и ми́нусы?",
+        "vi": "Thế em có ý phản đối nào không? Có lẽ cũng có nhược điểm?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Коне́чно. С друго́й стороны́, не хвата́ет живо́го обще́ния. А для изуче́ния языка́ э́то о́чень ва́жно.",
+        "vi": "Tất nhiên. Mặt khác, lại thiếu giao tiếp trực tiếp. Mà với việc học ngoại ngữ thì điều đó rất quan trọng."
+      },
+      {
+        "speaker": "prep",
+        "ru": "Согла́сна. Не́которые утвержда́ют, что до́ма тру́дно занима́ться.",
+        "vi": "Cô đồng ý. Một số người khẳng định rằng ở nhà khó tập trung học."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Я отча́сти согла́сна. Всё зави́сит от челове́ка. Тем не ме́нее я предпочита́ю занима́ться в кла́ссе.",
+        "vi": "Em đồng ý một phần. Mọi thứ tuỳ thuộc vào từng người. Tuy vậy, em vẫn thích học trên lớp hơn."
+      },
+      {
+        "speaker": "prep",
+        "ru": "Почему́?",
+        "vi": "Tại sao?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Потому́ что здесь я могу́ сра́зу зада́ть вопро́с. Хочу́ подчеркну́ть: э́то моё ли́чное мне́ние.",
+        "vi": "Vì ở đây em có thể hỏi ngay. Em muốn nhấn mạnh: đây là ý kiến cá nhân của em."
+      },
+      {
+        "speaker": "prep",
+        "ru": "Отли́чно. Ита́к, како́й вы́вод?",
+        "vi": "Rất tốt. Vậy, kết luận là gì?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Таки́м о́бразом, у ка́ждой фо́рмы есть плю́сы и ми́нусы. Лу́чше всего́ их совмеща́ть.",
+        "vi": "Như vậy, mỗi hình thức đều có ưu và nhược. Tốt nhất là kết hợp cả hai."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Từ nối trong bài nêu ý kiến",
+      "id": "b1-29.g.connectors",
+      "summary": "Một bài nêu ý kiến thường có ba phần. Mở: по-мо́ему, с мое́й то́чки зре́ния, я счита́ю, что… Thân: liệt kê lý do bằng во-пе́рвых, во-вторы́х, в-тре́тьих; thêm lý do cùng chiều bằng кро́ме того́, к тому́ же; so sánh hai mặt bằng с одно́й стороны́… с друго́й стороны́…; phản bác nhẹ bằng одна́ко, тем не ме́нее. Kết: ита́к, таки́м о́бразом, сле́довательно (văn viết), зна́чит (văn nói).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Từ nối theo chức năng",
+          "head": ["Chức năng", "Từ nối"],
+          "rows": [
+            ["nêu quan điểm", "по-мо́ему, с мое́й то́чки зре́ния, я счита́ю, что"],
+            ["liệt kê", "во-пе́рвых, во-вторы́х, в-тре́тьих"],
+            ["thêm ý", "кро́ме того́, к тому́ же, та́кже"],
+            ["hai mặt", "с одно́й стороны́… с друго́й стороны́…"],
+            ["phản bác", "одна́ко, тем не ме́нее, но"],
+            ["kết luận", "ита́к, таки́м о́бразом, сле́довательно"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Dấu phẩy",
+          "text": "Các từ nối này là thành phần chêm: tách bằng dấu phẩy. Во-пе́рвых, э́то удо́бно. Кро́ме того́, э́то дёшево. Таки́м о́бразом, …"
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "таки́м о́бразом không phải «bằng cách này» ở mọi chỗ",
+          "text": "Ở đầu câu, có dấu phẩy: «Như vậy (kết luận)». Trong câu không có dấu phẩy: «Таки́м о́бразом мо́жно бы́стро вы́учить слова́» — «bằng cách này có thể học từ nhanh»."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Во-пе́рвых, э́то удо́бно. Во-вторы́х, мо́жно занима́ться в любо́е вре́мя.",
+              "vi": "Thứ nhất, nó tiện lợi. Thứ hai, có thể học bất cứ lúc nào."
+            },
+            {
+              "ru": "С одно́й стороны́, э́то удо́бно. С друго́й стороны́, не хвата́ет обще́ния.",
+              "vi": "Một mặt, nó tiện lợi. Mặt khác, lại thiếu giao tiếp."
+            },
+            {
+              "ru": "Таки́м о́бразом, у ка́ждой фо́рмы есть плю́сы и ми́нусы.",
+              "vi": "Như vậy, mỗi hình thức đều có ưu và nhược."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt có cặp tương tự: «thứ nhất, thứ hai», «một mặt… mặt khác», «tóm lại». Người Việt dùng đúng ý nhưng hay quên dấu phẩy sau từ nối trong tiếng Nga.",
+        "Đừng lặp mãi и, но: bài thi viết ТРКИ-1 đánh giá cao việc dùng đa dạng từ nối."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Câu phức khi lập luận (ôn)",
+      "id": "b1-29.g.argument-clauses",
+      "summary": "Khi lập luận, các mệnh đề phụ đã học ở B1 được dùng liên tục. Nêu ý người khác: Не́которые утвержда́ют / счита́ют, что… Nhượng bộ: Хотя́ э́то удо́бно, … Điều kiện: Е́сли у студе́нта нет хоро́шего Интерне́та, … Nguyên nhân: …, потому́ что / так как… Mục đích: …, что́бы + nguyên thể. Giải thích danh từ: аргуме́нт, кото́рый… Nhấn mạnh: Хочу́ подчеркну́ть, что… / Ва́жно учи́тывать, что… / Очеви́дно, что…",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Khung câu dùng khi viết",
+          "head": ["Mục đích", "Khung câu"],
+          "rows": [
+            ["nêu ý người khác", "Не́которые утвержда́ют, что…, но я с э́тим не согла́сна."],
+            ["nhượng bộ", "Хотя́ э́то удо́бно, не хвата́ет обще́ния."],
+            ["điều kiện", "Е́сли у студе́нта нет Интерне́та, он не смо́жет занима́ться."],
+            ["nhấn mạnh", "Хочу́ подчеркну́ть, что… / Ва́жно учи́тывать, что…"],
+            ["hiển nhiên", "Очеви́дно, что…"],
+            ["ảnh hưởng", "… влия́ет на + cách 4; ока́зывает влия́ние на + cách 4"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Не́которые утвержда́ют: động từ số nhiều",
+          "text": "не́которые (một số người) là số nhiều: утвержда́ют, счита́ют. Tương tự: мно́гие счита́ют."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Не́которые утвержда́ют, что до́ма тру́дно занима́ться.",
+              "vi": "Một số người khẳng định rằng ở nhà khó học."
+            },
+            {
+              "ru": "На́до учи́тывать, что не у всех есть хоро́ший Интерне́т.",
+              "vi": "Cần tính đến việc không phải ai cũng có mạng tốt."
+            },
+            {
+              "ru": "Сон влия́ет на па́мять.",
+              "vi": "Giấc ngủ ảnh hưởng đến trí nhớ."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Ảnh hưởng đến» → влия́ть на + cách 4 (KHÔNG dùng cách 3 hay в).",
+        "Tiếng Việt «Một số người cho rằng…» — «người» ẩn. Tiếng Nga cũng ẩn: не́которые утвержда́ют, không cần thêm лю́ди."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu khi lập luận",
+    "id": "b1-29.pr.argument-intonation",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Từ nối ở đầu câu (во-пе́рвых, с одно́й стороны́, кро́ме того́) là một cụm ngữ điệu riêng, thường đọc bằng ИК-3: giọng lên ở âm tiết nhấn rồi ngắt. Điều đó báo cho người nghe «còn tiếp». Phần còn lại của câu kết thúc bằng ИК-1 (hạ giọng)."
+      },
+      {
+        "kind": "p",
+        "text": "Câu kết luận (Таки́м о́бразом, …) cũng ngắt sau từ nối, nhưng toàn câu đọc chậm hơn, rõ hơn. Không đọc đều đều mọi từ như đọc danh sách."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt ngắt sau «thứ nhất» bằng khoảng lặng, không đổi cao độ nhiều. Tiếng Nga cần nâng giọng ở -пе́р- trong во-пе́рвых rồi mới ngắt."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Во-пе́рвых, э́то удо́бно.",
+        "vi": "Thứ nhất, điều đó tiện lợi.",
+        "ik": [
+          {
+            "word": "Во-пе́рвых",
+            "type": 3
+          },
+          {
+            "word": "удо́бно",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "С одно́й стороны́, э́то удо́бно.",
+        "vi": "Một mặt, điều đó tiện lợi.",
+        "ik": [
+          {
+            "word": "стороны́",
+            "type": 3
+          },
+          {
+            "word": "удо́бно",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Кро́ме того́, все материа́лы под руко́й.",
+        "vi": "Ngoài ra, mọi tài liệu có sẵn.",
+        "ik": [
+          {
+            "word": "того́",
+            "type": 3
+          },
+          {
+            "word": "руко́й",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Таки́м о́бразом, у ка́ждой фо́рмы есть плю́сы и ми́нусы.",
+        "vi": "Như vậy, mỗi hình thức đều có ưu và nhược.",
+        "ik": [
+          {
+            "word": "о́бразом",
+            "type": 3
+          },
+          {
+            "word": "ми́нусы",
+            "type": 1
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-29.p16", "b1-29.p17", "b1-29.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-29.p01",
+      "type": "match",
+      "instruction": "Nối từ nối với chức năng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "во-пе́рвых",
+          "right": "liệt kê"
+        },
+        {
+          "left": "кро́ме того́",
+          "right": "thêm ý"
+        },
+        {
+          "left": "тем не ме́нее",
+          "right": "phản bác"
+        },
+        {
+          "left": "таки́м о́бразом",
+          "right": "kết luận"
+        },
+        {
+          "left": "с мое́й то́чки зре́ния",
+          "right": "nêu quan điểm"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "по́льза",
+          "right": "lợi ích"
+        },
+        {
+          "left": "вред",
+          "right": "tác hại"
+        },
+        {
+          "left": "влия́ние",
+          "right": "ảnh hưởng"
+        },
+        {
+          "left": "до́вод",
+          "right": "lý lẽ"
+        },
+        {
+          "left": "обще́ние",
+          "right": "sự giao tiếp"
+        },
+        {
+          "left": "сочине́ние",
+          "right": "bài luận"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p03",
+      "type": "gap",
+      "instruction": "Chọn từ nối phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "b1-29.g.connectors",
+      "difficulty": 1,
+      "text": "Во-пе́рвых, э́то удо́бно. [[0]], мо́жно занима́ться в любо́е вре́мя.",
+      "translation": "Thứ nhất, nó tiện lợi. Thứ hai, có thể học bất cứ lúc nào.",
+      "gaps": [
+        {
+          "answers": ["Во-вторы́х"],
+          "options": ["Во-вторы́х", "Таки́м о́бразом", "Тем не ме́нее"],
+          "traps": [
+            {
+              "answer": "Таки́м о́бразом",
+              "explain": "Đây là kết luận, chưa đến lúc."
+            },
+            {
+              "answer": "Тем не ме́нее",
+              "explain": "Hai ý cùng chiều, không phải phản bác."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p04",
+      "type": "gap",
+      "instruction": "Chọn từ nối phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "b1-29.g.connectors",
+      "difficulty": 1,
+      "text": "С одно́й стороны́, э́то дёшево. [[0]], ка́чество плохо́е.",
+      "translation": "Một mặt, cái này rẻ. Mặt khác, chất lượng kém.",
+      "gaps": [
+        {
+          "answers": ["С друго́й стороны́"],
+          "options": ["С друго́й стороны́", "Кро́ме того́", "Во-пе́рвых"],
+          "traps": [
+            {
+              "answer": "Кро́ме того́",
+              "explain": "кро́ме того́ thêm ý cùng chiều, ở đây hai ý ngược nhau."
+            },
+            {
+              "answer": "Во-пе́рвых",
+              "explain": "с одно́й стороны́ đi cặp với с друго́й стороны́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p05",
+      "type": "gap",
+      "instruction": "Chọn từ nối phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "b1-29.g.connectors",
+      "difficulty": 2,
+      "text": "Дистанцио́нное обуче́ние удо́бно. [[0]], я предпочита́ю занима́ться в кла́ссе.",
+      "translation": "Học từ xa tiện lợi. Tuy vậy, mình vẫn thích học trên lớp hơn.",
+      "gaps": [
+        {
+          "answers": ["Тем не ме́нее", "Одна́ко"],
+          "options": ["Тем не ме́нее", "Кро́ме того́", "Во-вторы́х"],
+          "traps": [
+            {
+              "answer": "Кро́ме того́",
+              "explain": "Ý thứ hai ngược với ý thứ nhất → тем не ме́нее."
+            },
+            {
+              "answer": "Во-вторы́х",
+              "explain": "Không phải liệt kê cùng chiều."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p06",
+      "type": "gap",
+      "instruction": "Chọn từ nối phù hợp.",
+      "skill": "grammar",
+      "grammarPoint": "b1-29.g.connectors",
+      "difficulty": 2,
+      "text": "[[0]], у ка́ждой фо́рмы есть плю́сы и ми́нусы.",
+      "translation": "Như vậy, mỗi hình thức đều có ưu và nhược.",
+      "gaps": [
+        {
+          "answers": ["Таки́м о́бразом", "Ита́к"],
+          "options": ["Таки́м о́бразом", "Во-пе́рвых", "С одно́й стороны́"],
+          "traps": [
+            {
+              "answer": "Во-пе́рвых",
+              "explain": "Câu kết luận → таки́м о́бразом."
+            },
+            {
+              "answer": "С одно́й стороны́",
+              "explain": "Câu này kết luận, không mở hai mặt."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-29.g.argument-clauses",
+      "difficulty": 2,
+      "text": "Сон влия́ет на [[0]].",
+      "translation": "Giấc ngủ ảnh hưởng đến trí nhớ.",
+      "gaps": [
+        {
+          "answers": ["па́мять"],
+          "options": ["па́мять", "па́мяти"],
+          "traps": [
+            {
+              "answer": "па́мяти",
+              "explain": "влия́ть на + cách 4: па́мять (giống cái tận cùng -ь: cách 4 = cách 1)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-29.g.argument-clauses",
+      "difficulty": 2,
+      "text": "Не́которые [[0]], что до́ма тру́дно занима́ться.",
+      "translation": "Một số người khẳng định rằng ở nhà khó học.",
+      "gaps": [
+        {
+          "answers": ["утвержда́ют"],
+          "options": ["утвержда́ют", "утвержда́ет"],
+          "traps": [
+            {
+              "answer": "утвержда́ет",
+              "explain": "не́которые là số nhiều → утвержда́ют."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "grammarPoint": "b1-29.g.argument-clauses",
+      "difficulty": 2,
+      "text": "Я [[0]] с ва́ми согла́сна.",
+      "translation": "Tôi hoàn toàn đồng ý với thầy.",
+      "gaps": [
+        {
+          "answers": ["по́лностью"],
+          "options": ["по́лностью", "отча́сти", "очеви́дно"],
+          "traps": [
+            {
+              "answer": "отча́сти",
+              "explain": "отча́сти: một phần, không phải «hoàn toàn»."
+            },
+            {
+              "answer": "очеви́дно",
+              "explain": "очеви́дно: rõ ràng là."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p10",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-29.g.argument-clauses",
+      "difficulty": 2,
+      "source": "Э́то удо́бно. Но не хвата́ет обще́ния.",
+      "task": "Nối thành một câu bắt đầu bằng «Хотя́…».",
+      "answers": ["Хотя́ э́то удо́бно, не хвата́ет обще́ния."],
+      "traps": [
+        {
+          "answer": "Хотя́ э́то удо́бно, но не хвата́ет обще́ния.",
+          "explain": "хотя́ không đi với но."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p11",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-29.g.connectors",
+      "difficulty": 2,
+      "source": "Я ду́маю, что э́то оши́бка.",
+      "task": "Viết lại bắt đầu bằng «С мое́й то́чки зре́ния, …».",
+      "answers": ["С мое́й то́чки зре́ния, э́то оши́бка."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p12",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-29.g.argument-clauses",
+      "difficulty": 2,
+      "explain": "влия́ть на + cách 4: на молодёжь.",
+      "sentence": "Интерне́т влия́ет молодёжи.",
+      "errorIndex": 2,
+      "corrections": ["на молодёжь"],
+      "translation": "Internet ảnh hưởng đến giới trẻ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-29.g.connectors",
+      "difficulty": 2,
+      "prompt": "Ngoài ra, cách này rẻ.",
+      "answers": ["Кро́ме того́, э́то дёшево.", "Кро́ме того́, э́то недо́рого."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-29.g.argument-clauses",
+      "difficulty": 2,
+      "prompt": "Mình muốn nhấn mạnh rằng đây là ý kiến cá nhân của mình.",
+      "answers": [
+        "Я хочу́ подчеркну́ть, что э́то моё ли́чное мне́ние.",
+        "Хочу́ подчеркну́ть, что э́то моё ли́чное мне́ние."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p15",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Во-пе́рвых, э́то удо́бно."
+      },
+      "prompt": "Sau «во-пе́рвых» giọng như thế nào?",
+      "options": [
+        {
+          "text": "Lên ở -пе́р- rồi ngắt (ИК-3)",
+          "correct": true,
+          "explain": "Báo hiệu câu còn tiếp."
+        },
+        {
+          "text": "Hạ xuống như kết thúc câu",
+          "correct": false,
+          "explain": "Hạ giọng ở đây nghe như câu đã hết."
+        },
+        {
+          "text": "Không ngắt, đọc liền",
+          "correct": false,
+          "explain": "Từ nối là một cụm ngữ điệu riêng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p16",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "сле́довательно, очеви́дно, влия́ние, обще́ние, отча́сти, по́лностью, подчеркну́ть, утвержда́ть.",
+      "words": [
+        "сле́довательно",
+        "очеви́дно",
+        "влия́ние",
+        "обще́ние",
+        "отча́сти",
+        "по́лностью",
+        "подчеркну́ть",
+        "утвержда́ть"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p17",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong câu «Таки́м о́бразом, у ка́ждой фо́рмы есть плю́сы и ми́нусы.», chỗ ngắt đầu tiên ở đâu?",
+      "options": [
+        {
+          "text": "Sau таки́м о́бразом",
+          "correct": true,
+          "explain": "Từ nối là cụm riêng, ngắt ở dấu phẩy."
+        },
+        {
+          "text": "Sau таки́м",
+          "correct": false,
+          "explain": "таки́м о́бразом là một cụm, không tách đôi."
+        },
+        {
+          "text": "Sau ка́ждой",
+          "correct": false,
+          "explain": "Không có chỗ ngắt ở đây."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p18",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Её аргуме́нты меня́ убеди́ли» nghĩa là:",
+      "options": [
+        {
+          "text": "Lập luận của cô ấy đã thuyết phục mình.",
+          "correct": true,
+          "explain": "убеди́ть: thuyết phục."
+        },
+        {
+          "text": "Lập luận của cô ấy làm mình bực.",
+          "correct": false,
+          "explain": "Không có ý này."
+        },
+        {
+          "text": "Mình đã thuyết phục cô ấy.",
+          "correct": false,
+          "explain": "Chủ ngữ là аргуме́нты."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p19",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu thành một đoạn nêu ý kiến.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "С мое́й то́чки зре́ния, у дистанцио́нного обуче́ния есть плю́сы.",
+        "Во-пе́рвых, э́то удо́бно.",
+        "Кро́ме того́, все материа́лы под руко́й.",
+        "С друго́й стороны́, не хвата́ет живо́го обще́ния.",
+        "Таки́м о́бразом, у ка́ждой фо́рмы есть плю́сы и ми́нусы."
+      ],
+      "translation": [
+        "Theo quan điểm của mình, học từ xa có những ưu điểm.",
+        "Thứ nhất, nó tiện lợi.",
+        "Ngoài ra, mọi tài liệu có sẵn.",
+        "Mặt khác, lại thiếu giao tiếp trực tiếp.",
+        "Như vậy, mỗi hình thức đều có ưu và nhược."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p20",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Мне́ние студе́нтки. Мно́гие счита́ют, что соцсе́ти прино́сят то́лько вред. Я отча́сти согла́сна. С одно́й стороны́, мы прово́дим в телефо́не сли́шком мно́го вре́мени. С друго́й стороны́, соцсе́ти помога́ют мне обща́ться с семьёй, кото́рая живёт далеко́. Кро́ме того́, там я нахожу́ поле́зные материа́лы для учёбы. Таки́м о́бразом, всё зави́сит от того́, как их испо́льзовать.",
+      "translation": "Ý kiến của một nữ sinh viên. Nhiều người cho rằng mạng xã hội chỉ có hại. Tôi đồng ý một phần. Một mặt, chúng ta dành quá nhiều thời gian cho điện thoại. Mặt khác, mạng xã hội giúp tôi liên lạc với gia đình ở xa. Ngoài ra, ở đó tôi tìm được tài liệu học tập hữu ích. Như vậy, mọi thứ phụ thuộc vào cách sử dụng.",
+      "statements": [
+        {
+          "text": "Người viết hoàn toàn đồng ý rằng mạng xã hội chỉ có hại.",
+          "answer": "false",
+          "explain": "Я отча́сти согла́сна — chỉ đồng ý một phần."
+        },
+        {
+          "text": "Mạng xã hội giúp người viết liên lạc với gia đình.",
+          "answer": "true",
+          "explain": "помога́ют мне обща́ться с семьёй."
+        },
+        {
+          "text": "Người viết dùng điện thoại ba tiếng mỗi ngày.",
+          "answer": "ni",
+          "explain": "Bài không nói con số cụ thể."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p21",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-29.g.argument-clauses",
+      "difficulty": 2,
+      "explain": "не́которые là số nhiều: счита́ют.",
+      "sentence": "Не́которые счита́ет, что э́то вре́дно.",
+      "errorIndex": 1,
+      "corrections": ["счита́ют"],
+      "translation": "Một số người cho rằng điều này có hại.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-29.p22",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn chỉ đồng ý một phần với ý kiến của bạn cùng lớp. Bạn nói:",
+      "options": [
+        {
+          "text": "Я отча́сти с тобо́й согла́сна.",
+          "correct": true,
+          "explain": "отча́сти: một phần."
+        },
+        {
+          "text": "Я по́лностью с тобо́й согла́сна.",
+          "correct": false,
+          "explain": "по́лностью: hoàn toàn."
+        },
+        {
+          "text": "Очеви́дно, ты прав.",
+          "correct": false,
+          "explain": "Câu này đồng ý hoàn toàn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: tranh luận về đồng phục",
+    "intro": "Chương trình phát thanh giới thiệu một cuộc tranh luận: học sinh có cần mặc đồng phục không.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте! Сего́дня в на́шей програ́мме спор: нужна́ ли шко́льная фо́рма? Мно́гие роди́тели счита́ют, что фо́рма — э́то удо́бно. Во-пе́рвых, не на́до ка́ждый день ду́мать, что наде́ть. Во-вторы́х, все де́ти вы́глядят одина́ково, и никто́ не хва́стается дороги́ми веща́ми. Одна́ко шко́льники ча́сто возража́ют. Они́ утвержда́ют, что фо́рма меша́ет им быть сами́ми собо́й. Таки́м о́бразом, у ка́ждой стороны́ есть свои́ до́воды.",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Xin chào! Hôm nay chương trình của chúng tôi có một cuộc tranh luận: có cần đồng phục học sinh không? Nhiều phụ huynh cho rằng đồng phục tiện lợi. Thứ nhất, không phải ngày nào cũng nghĩ mặc gì. Thứ hai, mọi đứa trẻ trông giống nhau, không ai khoe đồ đắt tiền. Tuy nhiên, học sinh thường phản đối. Các em khẳng định rằng đồng phục cản trở các em được là chính mình. Như vậy, mỗi bên đều có lý lẽ của mình.",
+    "exercises": [
+      {
+        "id": "b1-29.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте! Сего́дня в на́шей програ́мме спор: нужна́ ли шко́льная фо́рма? Мно́гие роди́тели счита́ют, что фо́рма — э́то удо́бно. Во-пе́рвых, не на́до ка́ждый день ду́мать, что наде́ть. Во-вторы́х, все де́ти вы́глядят одина́ково, и никто́ не хва́стается дороги́ми веща́ми. Одна́ко шко́льники ча́сто возража́ют. Они́ утвержда́ют, что фо́рма меша́ет им быть сами́ми собо́й. Таки́м о́бразом, у ка́ждой стороны́ есть свои́ до́воды.",
+          "voice": "xenia"
+        },
+        "prompt": "Chương trình tranh luận về điều gì?",
+        "options": [
+          {
+            "text": "Có cần đồng phục học sinh không",
+            "correct": true,
+            "explain": "нужна́ ли шко́льная фо́рма."
+          },
+          {
+            "text": "Có nên học từ xa không",
+            "correct": false,
+            "explain": "Đó là đề tài của hội thoại."
+          },
+          {
+            "text": "Có nên dùng mạng xã hội không",
+            "correct": false,
+            "explain": "Không có ý này."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Сего́дня в на́шей програ́мме спор: нужна́ ли шко́льная фо́рма? Мно́гие роди́тели счита́ют, что фо́рма — э́то удо́бно. Во-пе́рвых, не на́до ка́ждый день ду́мать, что наде́ть. Во-вторы́х, все де́ти вы́глядят одина́ково, и никто́ не хва́стается дороги́ми веща́ми. Одна́ко шко́льники ча́сто возража́ют. Они́ утвержда́ют, что фо́рма меша́ет им быть сами́ми собо́й. Таки́м о́бразом, у ка́ждой стороны́ есть свои́ до́воды.",
+          "voice": "xenia"
+        },
+        "prompt": "Lý do thứ hai của phụ huynh là gì?",
+        "options": [
+          {
+            "text": "Không ai khoe đồ đắt tiền",
+            "correct": true,
+            "explain": "никто́ не хва́стается дороги́ми веща́ми."
+          },
+          {
+            "text": "Đồng phục rẻ",
+            "correct": false,
+            "explain": "Không có ý này."
+          },
+          {
+            "text": "Không phải nghĩ mặc gì",
+            "correct": false,
+            "explain": "Đó là lý do thứ nhất."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Сего́дня в на́шей програ́мме спор: нужна́ ли шко́льная фо́рма? Мно́гие роди́тели счита́ют, что фо́рма — э́то удо́бно. Во-пе́рвых, не на́до ка́ждый день ду́мать, что наде́ть. Во-вторы́х, все де́ти вы́глядят одина́ково, и никто́ не хва́стается дороги́ми веща́ми. Одна́ко шко́льники ча́сто возража́ют. Они́ утвержда́ют, что фо́рма меша́ет им быть сами́ми собо́й. Таки́м о́бразом, у ка́ждой стороны́ есть свои́ до́воды.",
+          "voice": "xenia"
+        },
+        "prompt": "Học sinh nghĩ gì?",
+        "options": [
+          {
+            "text": "Đồng phục cản trở các em là chính mình",
+            "correct": true,
+            "explain": "фо́рма меша́ет им быть сами́ми собо́й."
+          },
+          {
+            "text": "Đồng phục rất đẹp",
+            "correct": false,
+            "explain": "Các em phản đối."
+          },
+          {
+            "text": "Đồng phục tiện lợi",
+            "correct": false,
+            "explain": "Đó là ý kiến của phụ huynh."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Кро́ме того́, э́то дёшево.",
+          "voice": "baya"
+        },
+        "answers": ["Кро́ме того́, э́то дёшево."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: nêu và bảo vệ ý kiến",
+    "intro": "Nghe mẫu rồi đọc theo. Nâng giọng ở từ nối (ИК-3), hạ giọng ở cuối câu (ИК-1).",
+    "lines": [
+      {
+        "ru": "С мое́й то́чки зре́ния, э́то удо́бно.",
+        "vi": "Theo quan điểm của mình, điều đó tiện lợi."
+      },
+      {
+        "ru": "Во-пе́рвых, не на́до е́хать в университе́т.",
+        "vi": "Thứ nhất, không phải đến trường."
+      },
+      {
+        "ru": "С друго́й стороны́, не хвата́ет обще́ния.",
+        "vi": "Mặt khác, lại thiếu giao tiếp."
+      },
+      {
+        "ru": "Я отча́сти согла́сна.",
+        "vi": "Mình đồng ý một phần."
+      },
+      {
+        "ru": "Таки́м о́бразом, у ка́ждой фо́рмы есть плю́сы и ми́нусы.",
+        "vi": "Như vậy, mỗi hình thức đều có ưu và nhược."
+      }
+    ],
+    "tasks": [
+      "Nói 1–2 phút về đề tài «Có nên học từ xa không?»: quan điểm, hai lý do, một ý phản bác, kết luận.",
+      "Chọn một đề tài (đồng phục, mạng xã hội, sống ở ký túc xá) và nói «một mặt… mặt khác…».",
+      "Nghe ý kiến của bạn và phản hồi: đồng ý hoàn toàn, đồng ý một phần hoặc phản đối, có lý do."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: bài nêu ý kiến",
+    "exercises": [
+      {
+        "id": "b1-29.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết bài 100–150 từ nêu ý kiến về đề tài «Мо́жно ли вы́учить язы́к то́лько по Интерне́ту?». Bài có mở (quan điểm), thân (ít nhất hai lý do và một ý phản bác), kết luận. Dùng ít nhất năm từ nối khác nhau.",
+        "sample": "Сего́дня мно́гие у́чат иностра́нные языки́ по Интерне́ту. Мо́жно ли вы́учить язы́к то́лько так? С мое́й то́чки зре́ния, э́то возмо́жно, но тру́дно. Во-пе́рвых, в Интерне́те мно́го поле́зных материа́лов: фи́льмы, пе́сни, словари́. Во-вторы́х, мо́жно занима́ться в любо́е вре́мя. Кро́ме того́, э́то недо́рого. С друго́й стороны́, не хвата́ет живо́го обще́ния, а без пра́ктики тру́дно научи́ться говори́ть. Не́которые утвержда́ют, что мо́жно разгова́ривать с носи́телями языка́ по ви́део. Я отча́сти согла́сна, но тако́й разгово́р не заменя́ет жизнь в стране́. Таки́м о́бразом, Интерне́т — хоро́ший помо́щник, одна́ко ну́жно и живо́е обще́ние.",
+        "sampleTranslation": "Ngày nay nhiều người học ngoại ngữ qua mạng. Có thể học một ngôn ngữ chỉ bằng cách này không? Theo quan điểm của tôi, điều đó có thể nhưng khó. Thứ nhất, trên mạng có nhiều tài liệu hữu ích: phim, bài hát, từ điển. Thứ hai, có thể học vào bất cứ lúc nào. Ngoài ra, cách này không tốn kém. Mặt khác, thiếu giao tiếp trực tiếp, mà không luyện tập thì khó học nói. Một số người khẳng định rằng có thể nói chuyện với người bản ngữ qua video. Tôi đồng ý một phần, nhưng những cuộc nói chuyện như vậy không thay thế được cuộc sống ở nước đó. Như vậy, Internet là trợ thủ tốt, tuy nhiên vẫn cần giao tiếp trực tiếp.",
+        "criteria": [
+          "Có đủ ba phần: mở, thân, kết luận.",
+          "Có ít nhất hai lý do và một ý phản bác.",
+          "Dùng ít nhất năm từ nối khác nhau, có dấu phẩy đúng.",
+          "Từ 100 từ trở lên."
+        ],
+        "minWords": 100,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-29.g.connectors",
+        "difficulty": 2,
+        "prompt": "Một mặt, điều đó tiện lợi. Mặt khác, lại thiếu giao tiếp.",
+        "answers": ["С одно́й стороны́, э́то удо́бно. С друго́й стороны́, не хвата́ет обще́ния."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: tranh luận và bài luận ở trường Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở trường phổ thông Nga, học sinh viết сочине́ние từ rất sớm: bài luận về văn học hoặc đề tài xã hội, có bố cục rõ ràng (mở bài, thân bài, kết luận). Kỳ thi cuối cấp có phần viết luận nêu và chứng minh ý kiến."
+      },
+      {
+        "kind": "p",
+        "text": "Trong lớp học, giáo viên thường hỏi «А как вы счита́ете?» và mong sinh viên nói thẳng quan điểm, kể cả khi không đồng ý với thầy cô. Lập luận có lý do rõ ràng được đánh giá cao hơn câu trả lời ngắn «да» hay «нет»."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Sinh viên Việt Nam hay ngại phản bác thầy cô. Ở Nga, phản bác lịch sự («Я не совсе́м согла́сна, потому́ что…») là bình thường, thậm chí được khuyến khích trong giờ thảo luận."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Phần bài", "Từ nối", "Ví dụ"],
+      "rows": [
+        ["mở", "с мое́й то́чки зре́ния, я счита́ю", "С мое́й то́чки зре́ния, э́то удо́бно."],
+        ["liệt kê", "во-пе́рвых, во-вторы́х, в-тре́тьих", "Во-пе́рвых, …"],
+        ["thêm ý", "кро́ме того́, к тому́ же", "Кро́ме того́, э́то дёшево."],
+        ["hai mặt", "с одно́й стороны́… с друго́й стороны́…", "С друго́й стороны́, не хвата́ет обще́ния."],
+        ["phản bác", "одна́ко, тем не ме́нее", "Тем не ме́нее я предпочита́ю…"],
+        ["kết luận", "ита́к, таки́м о́бразом, сле́довательно", "Таки́м о́бразом, …"],
+        ["ảnh hưởng", "влия́ть на + cách 4", "Сон влия́ет на па́мять."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-29.t01",
+        "type": "gap",
+        "instruction": "Chọn từ nối đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-29.g.connectors",
+        "difficulty": 1,
+        "text": "С одно́й стороны́, э́то удо́бно. [[0]], э́то до́рого.",
+        "translation": "Một mặt, điều đó tiện. Mặt khác, nó đắt.",
+        "gaps": [
+          {
+            "answers": ["С друго́й стороны́"],
+            "options": ["С друго́й стороны́", "Кро́ме того́"],
+            "traps": [
+              {
+                "answer": "Кро́ме того́",
+                "explain": "Hai ý ngược nhau → с друго́й стороны́."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t02",
+        "type": "gap",
+        "instruction": "Chọn từ nối đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-29.g.connectors",
+        "difficulty": 1,
+        "text": "[[0]], у ка́ждой фо́рмы есть плю́сы и ми́нусы.",
+        "translation": "Như vậy, mỗi hình thức có ưu và nhược.",
+        "gaps": [
+          {
+            "answers": ["Таки́м о́бразом", "Ита́к"],
+            "options": ["Таки́м о́бразом", "Во-пе́рвых"],
+            "traps": [
+              {
+                "answer": "Во-пе́рвых",
+                "explain": "Kết luận → таки́м о́бразом."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-29.g.argument-clauses",
+        "difficulty": 2,
+        "text": "Интерне́т влия́ет на [[0]].",
+        "translation": "Internet ảnh hưởng đến giới trẻ.",
+        "gaps": [
+          {
+            "answers": ["молодёжь"],
+            "options": ["молодёжь", "молодёжи"],
+            "traps": [
+              {
+                "answer": "молодёжи",
+                "explain": "влия́ть на + cách 4: молодёжь."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-29.g.argument-clauses",
+        "difficulty": 2,
+        "text": "Мно́гие [[0]], что э́то поле́зно.",
+        "translation": "Nhiều người cho rằng điều này có ích.",
+        "gaps": [
+          {
+            "answers": ["счита́ют"],
+            "options": ["счита́ют", "счита́ет"],
+            "traps": [
+              {
+                "answer": "счита́ет",
+                "explain": "мно́гие là số nhiều."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "Я [[0]] согла́сна: в чём-то ты прав, в чём-то нет.",
+        "translation": "Mình đồng ý một phần: có chỗ cậu đúng, có chỗ không.",
+        "gaps": [
+          {
+            "answers": ["отча́сти"],
+            "options": ["отча́сти", "по́лностью"],
+            "traps": [
+              {
+                "answer": "по́лностью",
+                "explain": "по́лностью: hoàn toàn."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«то́чка зре́ния» là:",
+        "options": [
+          {
+            "text": "quan điểm",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "thị lực",
+            "correct": false,
+            "explain": "Không phải nghĩa này."
+          },
+          {
+            "text": "dấu chấm",
+            "correct": false,
+            "explain": "то́чка đứng riêng mới là dấu chấm."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-29.g.argument-clauses",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng?",
+        "options": [
+          {
+            "text": "Хотя́ э́то удо́бно, не хвата́ет обще́ния.",
+            "correct": true,
+            "explain": "хотя́ không đi với но."
+          },
+          {
+            "text": "Хотя́ э́то удо́бно, но не хвата́ет обще́ния.",
+            "correct": false,
+            "explain": "Thừa но."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-29.g.connectors",
+        "difficulty": 2,
+        "source": "Я ду́маю, что он прав.",
+        "task": "Viết lại bắt đầu bằng «С мое́й то́чки зре́ния, …».",
+        "answers": ["С мое́й то́чки зре́ния, он прав."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-29.g.argument-clauses",
+        "difficulty": 2,
+        "prompt": "Giấc ngủ ảnh hưởng đến trí nhớ.",
+        "answers": ["Сон влия́ет на па́мять."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-29.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-29.g.connectors",
+        "difficulty": 2,
+        "explain": "Sau с одно́й стороны́ cần с друго́й стороны́.",
+        "sentence": "С одно́й стороны́, э́то дёшево. Во-вторы́х, э́то бы́стро.",
+        "errorIndex": 5,
+        "corrections": ["С друго́й стороны́"],
+        "translation": "Một mặt, cái này rẻ. Mặt khác, nó nhanh.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

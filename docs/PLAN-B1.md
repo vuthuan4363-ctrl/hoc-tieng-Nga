@@ -299,7 +299,7 @@ lượng audio. **Mỗi PR chờ anh gộp rồi mới làm PR sau.**
 | 3b-4  | B1-14…B1-17 (mệnh lệnh, phủ định, giả định, что́бы)                                                               | đã làm (nhánh `b1-menh-lenh`), đã gửi link PR gộp 3b-1…3b-4                            |
 | 3b-5  | B1-18…B1-21 (công việc)                                                                                          | đã làm, đã gộp (PR #45)                                                                |
 | 3b-6  | B1-22…B1-25 (truyền thông, môi trường, sức khoẻ)                                                                 | đã làm (nhánh `b1-truyen-thong`)                                                       |
-| 3b-7  | B1-26…B1-30 (văn hoá, ôn tập) + bảng tra B1                                                                      |                                                                                        |
+| 3b-7  | B1-26…B1-30 (văn hoá, ôn tập) + bảng tra B1                                                                      | đã làm (nhánh `b1-van-hoa`; «Nghe tốc độ tự nhiên» và đề tiếng Nga làm ở khối 3b-7b)   |
 | 3b-8  | Thư viện đọc B1 (8 tự soạn, 4 hết bản quyền)                                                                     | cần mở lại ru.wikisource.org nếu đã đóng                                               |
 | 3b-9  | Thi thử ТРКИ-1 + dạng bài `cloze-text` nếu anh duyệt                                                             |                                                                                        |
 | 3b-10 | Ngân hàng xếp lớp B1, cảnh nhập vai B1, kiểm tra cuối giai đoạn                                                  | Định nghĩa hoàn thành (CLAUDE.md mục 13)                                               |

@@ -1,0 +1,1820 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-28",
+  "level": "b1",
+  "order": 28,
+  "titleRu": "Путеше́ствие по Росси́и",
+  "titleVi": "Du lịch khắp nước Nga · số lớn ở cách 2, ôn chuyển động",
+  "minutes": 60,
+  "art": "voyage",
+  "topics": ["du lịch", "địa lý", "thành phố Nga"],
+  "goals": [
+    "Nói về địa lý và các thành phố lớn của Nga bằng số liệu.",
+    "Dùng о́коло, бо́лее, ме́нее + cách 2 với số lớn: о́коло двухсо́т, бо́лее ты́сячи.",
+    "Kể về chuyến đi: đi bằng gì, qua đâu, mất bao lâu (до, че́рез, за).",
+    "Đọc đúng tên địa danh dài và cụm phụ âm cuối: Ирку́тск, Новосиби́рск."
+  ],
+  "vocab": [
+    {
+      "id": "kilometr",
+      "ru": "киломе́тр",
+      "ipa": "kʲɪɫɐˈmʲetr",
+      "vi": ["ki-lô-mét"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "киломе́тра",
+        "nomPl": "киломе́тры"
+      },
+      "examples": [
+        {
+          "ru": "До о́зера о́коло семи́десяти киломе́тров.",
+          "vi": "Đến hồ khoảng bảy mươi ki-lô-mét."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "primerno",
+      "ru": "приме́рно",
+      "ipa": "prʲɪˈmʲernə",
+      "vi": ["khoảng, xấp xỉ"],
+      "pos": "adv",
+      "note": "приме́рно + số ở cách 1 (приме́рно сто), còn о́коло + cách 2 (о́коло ста).",
+      "examples": [
+        {
+          "ru": "По́езд идёт приме́рно семь дней.",
+          "vi": "Tàu chạy khoảng bảy ngày."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "drevnij",
+      "ru": "дре́вний",
+      "ipa": "ˈdrʲevnʲɪj",
+      "vi": ["cổ, cổ kính"],
+      "pos": "adj",
+      "forms": {
+        "fem": "дре́вняя",
+        "neut": "дре́внее",
+        "plural": "дре́вние"
+      },
+      "examples": [
+        {
+          "ru": "Су́здаль — дре́вний ру́сский го́род.",
+          "vi": "Suzdal là một thành phố Nga cổ kính."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sobor",
+      "ru": "собо́р",
+      "ipa": "sɐˈbor",
+      "vi": ["nhà thờ lớn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "собо́ра",
+        "nomPl": "собо́ры"
+      },
+      "examples": [
+        {
+          "ru": "В Кремле́ не́сколько собо́ров.",
+          "vi": "Trong điện Kremlin có mấy nhà thờ lớn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekskursovod",
+      "ru": "экскурсово́д",
+      "ipa": "ɛkskʊrsɐˈvot",
+      "vi": ["hướng dẫn viên tham quan"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "экскурсово́да",
+        "nomPl": "экскурсово́ды"
+      },
+      "examples": [
+        {
+          "ru": "Экскурсово́д расска́зывал о го́роде.",
+          "vi": "Hướng dẫn viên kể về thành phố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dostoprimechatelnost",
+      "ru": "достопримеча́тельность",
+      "ipa": "dəstəprʲɪmʲɪˈt͡ɕatʲɪlʲnəsʲtʲ",
+      "vi": ["danh lam, điểm tham quan"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "достопримеча́тельности",
+        "nomPl": "достопримеча́тельности"
+      },
+      "note": "Từ dài 7 âm tiết, chỉ một trọng âm ở -ча́-: đọc nhẹ, nhanh các âm tiết trước nó.",
+      "examples": [
+        {
+          "ru": "Каки́е достопримеча́тельности ты ви́дела?",
+          "vi": "Cậu đã xem những điểm tham quan nào?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "osnovat",
+      "ru": "основа́ть",
+      "ipa": "ɐsnɐˈvatʲ",
+      "vi": ["thành lập, xây dựng (thành phố) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pastM": "основа́л",
+        "pastF": "основа́ла",
+        "pastPl": "основа́ли"
+      },
+      "note": "Thường dùng ở quá khứ: основа́л, основа́ли; bị động: го́род осно́ван. НСВ: осно́вывать.",
+      "examples": [
+        {
+          "ru": "Петербу́рг основа́ли в ты́сяча семьсо́т тре́тьем году́.",
+          "vi": "Petersburg được xây dựng vào năm 1703."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "glubokij",
+      "ru": "глубо́кий",
+      "ipa": "ɡɫʊˈbokʲɪj",
+      "vi": ["sâu"],
+      "pos": "adj",
+      "forms": {
+        "fem": "глубо́кая",
+        "neut": "глубо́кое",
+        "plural": "глубо́кие"
+      },
+      "examples": [
+        {
+          "ru": "Байка́л — са́мое глубо́кое о́зеро в ми́ре.",
+          "vi": "Baikal là hồ sâu nhất thế giới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "glubina",
+      "ru": "глубина́",
+      "ipa": "ɡɫʊbʲɪˈna",
+      "vi": ["độ sâu"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "глубины́",
+        "nomPl": "глуби́ны"
+      },
+      "note": "глубина́, длина́, высота́: nhấn ở đuôi khi số ít.",
+      "examples": [
+        {
+          "ru": "Глубина́ о́зера — бо́лее полу́тора киломе́тров.",
+          "vi": "Độ sâu của hồ là hơn một ki-lô-mét rưỡi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dlina",
+      "ru": "длина́",
+      "ipa": "dlʲɪˈna",
+      "vi": ["chiều dài"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "длины́"
+      },
+      "examples": [
+        {
+          "ru": "Длина́ доро́ги — о́коло девяти́ ты́сяч киломе́тров.",
+          "vi": "Chiều dài con đường là khoảng chín nghìn ki-lô-mét."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vysota",
+      "ru": "высота́",
+      "ipa": "vɨsɐˈta",
+      "vi": ["độ cao"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "высоты́",
+        "nomPl": "высо́ты"
+      },
+      "examples": [
+        {
+          "ru": "Высота́ горы́ — бо́лее пяти́ ты́сяч ме́тров.",
+          "vi": "Ngọn núi cao hơn năm nghìn mét."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rasstoyanie",
+      "ru": "расстоя́ние",
+      "ipa": "rəsːtɐˈjanʲɪje",
+      "vi": ["khoảng cách"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "расстоя́ния",
+        "nomPl": "расстоя́ния"
+      },
+      "examples": [
+        {
+          "ru": "Расстоя́ние ме́жду города́ми — две́сти киломе́тров.",
+          "vi": "Khoảng cách giữa hai thành phố là hai trăm ki-lô-mét."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pejzazh",
+      "ru": "пейза́ж",
+      "ipa": "pʲɪjˈzaʂ",
+      "vi": ["phong cảnh"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пейза́жа",
+        "nomPl": "пейза́жи"
+      },
+      "examples": [
+        {
+          "ru": "Из окна́ по́езда краси́вые пейза́жи.",
+          "vi": "Từ cửa sổ tàu thấy phong cảnh đẹp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tajga",
+      "ru": "тайга́",
+      "ipa": "tɐjˈɡa",
+      "vi": ["rừng taiga (rừng lá kim phương Bắc)"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "тайги́"
+      },
+      "examples": [
+        {
+          "ru": "За окно́м це́лый день была́ тайга́.",
+          "vi": "Ngoài cửa sổ cả ngày chỉ có rừng taiga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vulkan",
+      "ru": "вулка́н",
+      "ipa": "vʊɫˈkan",
+      "vi": ["núi lửa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вулка́на",
+        "nomPl": "вулка́ны"
+      },
+      "examples": [
+        {
+          "ru": "На Камча́тке мно́го вулка́нов.",
+          "vi": "Ở Kamchatka có nhiều núi lửa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "magistral",
+      "ru": "магистра́ль",
+      "ipa": "məɡʲɪˈstralʲ",
+      "vi": ["tuyến đường chính"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "магистра́ли",
+        "nomPl": "магистра́ли"
+      },
+      "examples": [
+        {
+          "ru": "Транссиби́рская магистра́ль — са́мая дли́нная желе́зная доро́га.",
+          "vi": "Đường sắt xuyên Siberia là tuyến đường sắt dài nhất."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kupe",
+      "ru": "купе́",
+      "ipa": "kʊˈpɛ",
+      "vi": ["khoang tàu (4 chỗ)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "купе́"
+      },
+      "note": "Không biến đổi. е đọc [ɛ], п không mềm.",
+      "examples": [
+        {
+          "ru": "Мы е́хали в купе́.",
+          "vi": "Chúng mình đi khoang bốn giường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poyas",
+      "ru": "по́яс",
+      "ipa": "ˈpojəs",
+      "vi": ["dây lưng; vùng, múi"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "по́яса",
+        "nomPl": "пояса́"
+      },
+      "note": "часово́й по́яс: múi giờ. Số nhiều nhấn ở đuôi: пояса́, поясо́в.",
+      "examples": [
+        {
+          "ru": "В Росси́и оди́ннадцать часовы́х поясо́в.",
+          "vi": "Nước Nga có mười một múi giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "doletet",
+      "ru": "долете́ть",
+      "ipa": "dəlʲɪˈtʲetʲ",
+      "vi": ["bay đến (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "долечу́",
+        "pres2sg": "долети́шь",
+        "pres3pl": "долетя́т",
+        "pastM": "долете́л",
+        "pastF": "долете́ла",
+        "pastPl": "долете́ли"
+      },
+      "note": "долечу́, долети́шь. долете́ть до + cách 2: bay tới.",
+      "examples": [
+        {
+          "ru": "До Владивосто́ка мо́жно долете́ть за де́вять часо́в.",
+          "vi": "Có thể bay đến Vladivostok trong chín tiếng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ural",
+      "ru": "Ура́л",
+      "ipa": "ʊˈraɫ",
+      "vi": ["dãy Ural"],
+      "pos": "name",
+      "gender": "m",
+      "forms": {
+        "genSg": "Ура́ла"
+      },
+      "note": "на Ура́ле: ở vùng Ural.",
+      "examples": [
+        {
+          "ru": "Ура́л де́лит Росси́ю на Евро́пу и А́зию.",
+          "vi": "Dãy Ural chia nước Nga thành phần châu Âu và châu Á."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kavkaz",
+      "ru": "Кавка́з",
+      "ipa": "kɐfˈkas",
+      "vi": ["vùng Kavkaz"],
+      "pos": "name",
+      "gender": "m",
+      "forms": {
+        "genSg": "Кавка́за"
+      },
+      "note": "на Кавка́зе.",
+      "examples": [
+        {
+          "ru": "На Кавка́зе высо́кие го́ры.",
+          "vi": "Ở Kavkaz có những ngọn núi cao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vladivostok",
+      "ru": "Владивосто́к",
+      "ipa": "vɫədʲɪvɐˈstok",
+      "vi": ["Vladivostok"],
+      "pos": "name",
+      "gender": "m",
+      "forms": {
+        "genSg": "Владивосто́ка"
+      },
+      "examples": [
+        {
+          "ru": "Владивосто́к нахо́дится на берегу́ мо́ря.",
+          "vi": "Vladivostok nằm bên bờ biển."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "novosibirsk",
+      "ru": "Новосиби́рск",
+      "ipa": "nəvəsʲɪˈbʲirsk",
+      "vi": ["Novosibirsk"],
+      "pos": "name",
+      "gender": "m",
+      "forms": {
+        "genSg": "Новосиби́рска"
+      },
+      "examples": [
+        {
+          "ru": "Новосиби́рск — са́мый большо́й го́род Сиби́ри.",
+          "vi": "Novosibirsk là thành phố lớn nhất Siberia."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "irkutsk",
+      "ru": "Ирку́тск",
+      "ipa": "ɪrˈkut͡sk",
+      "vi": ["Irkutsk"],
+      "pos": "name",
+      "gender": "m",
+      "forms": {
+        "genSg": "Ирку́тска"
+      },
+      "note": "Cụm -тск đọc [t͡sk]: không chèn nguyên âm.",
+      "examples": [
+        {
+          "ru": "Из Ирку́тска мы пое́хали на Байка́л.",
+          "vi": "Từ Irkutsk chúng mình đi đến hồ Baikal."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekaterinburg",
+      "ru": "Екатеринбу́рг",
+      "ipa": "jɪkətʲɪrʲɪnˈburk",
+      "vi": ["Yekaterinburg"],
+      "pos": "name",
+      "gender": "m",
+      "forms": {
+        "genSg": "Екатеринбу́рга"
+      },
+      "examples": [
+        {
+          "ru": "Екатеринбу́рг нахо́дится на Ура́ле.",
+          "vi": "Yekaterinburg nằm ở vùng Ural."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Lên kế hoạch đi hồ Baikal",
+    "situation": "Lan muốn đi hồ Baikal vào mùa hè. Olya kể về đường đi bằng máy bay và bằng tàu.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "olya",
+        "name": "О́ля",
+        "role": "bạn cùng tầng",
+        "voice": "xenia"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lan",
+        "ru": "О́ля, я хочу́ ле́том пое́хать на Байка́л. Э́то далеко́?",
+        "vi": "Olya, mùa hè mình muốn đi hồ Baikal. Có xa không?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "От Москвы́ — о́коло пяти́ ты́сяч киломе́тров. Мо́жно долете́ть до Ирку́тска приме́рно за шесть часо́в.",
+        "vi": "Từ Moskva khoảng năm nghìn ki-lô-mét. Có thể bay đến Irkutsk trong khoảng sáu tiếng."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А на по́езде?",
+        "vi": "Còn đi tàu thì sao?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "На по́езде — почти́ четы́ре дня. Но е́сли у тебя́ есть вре́мя, э́то настоя́щее путеше́ствие: тайга́, ре́ки, Ура́л…",
+        "vi": "Đi tàu thì gần bốn ngày. Nhưng nếu cậu có thời gian thì đó là một chuyến du lịch thật sự: rừng taiga, sông, dãy Ural…"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ура́л? Мы прое́дем че́рез Екатеринбу́рг?",
+        "vi": "Ural á? Mình sẽ đi qua Yekaterinburg à?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Да, и че́рез Новосиби́рск. Там живёт бо́лее полу́тора миллио́нов челове́к.",
+        "vi": "Ừ, và qua cả Novosibirsk. Ở đó có hơn một triệu rưỡi người."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А пра́вда, что Байка́л са́мое глубо́кое о́зеро в ми́ре?",
+        "vi": "Có thật hồ Baikal là hồ sâu nhất thế giới không?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Пра́вда. Глубина́ — бо́лее ты́сячи шестисо́т ме́тров. И вода́ там о́чень чи́стая.",
+        "vi": "Thật. Độ sâu hơn một nghìn sáu trăm mét. Nước ở đó rất trong."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Как интере́сно! А пото́м, мо́жет быть, полечу́ во Владивосто́к.",
+        "vi": "Thú vị quá! Rồi sau đó, có lẽ mình sẽ bay đến Vladivostok."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Отту́да уже́ бли́зко до Вьетна́ма! Но по́мни: ра́зница с Москво́й — семь часо́в.",
+        "vi": "Từ đó thì gần Việt Nam rồi! Nhưng nhớ nhé: lệch giờ với Moskva là bảy tiếng."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Семь часо́в! Кака́я огро́мная страна́!",
+        "vi": "Bảy tiếng! Đất nước rộng lớn quá!"
+      },
+      {
+        "speaker": "olya",
+        "ru": "В Росси́и оди́ннадцать часовы́х поясо́в. Так что бери́ тёплую оде́жду и хоро́шую ка́рту.",
+        "vi": "Nước Nga có mười một múi giờ. Vậy nên mang áo ấm và một tấm bản đồ tốt nhé."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Số lớn ở các cách: о́коло двухсо́т, бо́лее ты́сячи",
+      "id": "b1-28.g.big-numbers",
+      "summary": "Sau о́коло (khoảng), бо́лее (hơn), ме́нее (kém), от…до, из, без: số và danh từ ở cách 2. Trăm: сто → ста; две́сти → двухсо́т; три́ста → трёхсо́т; пятьсо́т → пятисо́т (cả hai phần đều đổi). ты́сяча, миллио́н là danh từ: бо́лее ты́сячи, бо́лее двух ты́сяч, бо́лее миллио́на, о́коло пяти́ миллио́нов; danh từ đi sau luôn ở cách 2 số nhiều: ты́сячи киломе́тров. приме́рно thì giữ cách 1: приме́рно пять ты́сяч.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cách 2 của số lớn",
+          "head": ["Cách 1", "Cách 2 (о́коло…)"],
+          "rows": [
+            ["сто", "о́коло ста"],
+            ["две́сти", "о́коло двухсо́т"],
+            ["три́ста", "о́коло трёхсо́т"],
+            ["пятьсо́т", "о́коло пятисо́т"],
+            ["ты́сяча", "бо́лее ты́сячи"],
+            ["пять ты́сяч", "о́коло пяти́ ты́сяч"],
+            ["миллио́н", "бо́лее миллио́на"],
+            ["полтора́ миллио́на", "бо́лее полу́тора миллио́нов"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "о́коло hay приме́рно?",
+          "text": "Cùng nghĩa «khoảng», nhưng о́коло đòi cách 2 (о́коло пяти́ ты́сяч), còn приме́рно không đổi cách (приме́рно пять ты́сяч). Trong bài thi ТРКИ-1 hai dạng này hay được hỏi."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Số ghép: mọi phần đều đổi",
+          "text": "о́коло ты́сячи шестисо́т ме́тров (1600): ты́сяча → ты́сячи, шестьсо́т → шестисо́т. Trong văn nói người Nga hay đơn giản hoá, nhưng khi viết nên đổi đủ."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "От Москвы́ — о́коло пяти́ ты́сяч киломе́тров.",
+              "vi": "Từ Moskva khoảng năm nghìn ki-lô-mét."
+            },
+            {
+              "ru": "Там живёт бо́лее полу́тора миллио́нов челове́к.",
+              "vi": "Ở đó có hơn một triệu rưỡi người."
+            },
+            {
+              "ru": "Го́роду бо́лее восьмисо́т лет.",
+              "vi": "Thành phố đã hơn tám trăm năm tuổi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt: «khoảng hai trăm», «hơn một nghìn» — số không đổi. Tiếng Nga: о́коло двухсо́т, бо́лее ты́сячи: cả hai phần của số trăm đều đổi đuôi.",
+        "Người Việt hay dịch «hơn» bằng бо́льше: бо́льше ты́сячи cũng đúng trong văn nói; бо́лее trang trọng hơn, hay gặp trong văn viết, tin tức."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Ôn động từ chuyển động khi đi xa",
+      "id": "b1-28.g.travel-motion",
+      "summary": "Đi bằng phương tiện: е́хать / е́здить (đất liền), лете́ть / лета́ть (bay), плыть / пла́вать (đường thuỷ). Có tiền tố: дое́хать / долете́ть до + cách 2 (đến nơi), прое́хать че́рез + cách 4 (đi qua), перелете́ть (bay qua). Hướng: из / с + cách 2 (từ), в / на + cách 4 (đến), по + cách 3 (đi khắp): путеше́ствовать по Росси́и. Thời gian mất: за + cách 4 (долете́ть за шесть часо́в).",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Câu hỏi – giới từ – cách",
+          "head": ["Hỏi", "Mẫu", "Ví dụ"],
+          "rows": [
+            ["Отку́да?", "из / с + cách 2", "из Москвы́, с Ура́ла"],
+            ["Куда́?", "в / на + cách 4", "в Ирку́тск, на Байка́л"],
+            ["До како́го ме́ста?", "до + cách 2", "долете́ть до Владивосто́ка"],
+            ["Че́рез что?", "че́рез + cách 4", "прое́хать че́рез Ура́л"],
+            ["По како́й стране́?", "по + cách 3", "путеше́ствовать по Сиби́ри"],
+            ["За ско́лько?", "за + cách 4", "за четы́ре дня"]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "на Байка́л, на Ура́л, на Кавка́з",
+          "text": "Hồ, vùng núi, đảo thường đi với на: на Байка́л, на Ура́л, на Кавка́з, на Камча́тку. Thành phố đi với в: в Ирку́тск."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Мо́жно долете́ть до Ирку́тска за шесть часо́в.",
+              "vi": "Có thể bay đến Irkutsk trong sáu tiếng."
+            },
+            {
+              "ru": "Мы прое́дем че́рез Екатеринбу́рг.",
+              "vi": "Chúng mình sẽ đi qua Yekaterinburg."
+            },
+            {
+              "ru": "Ле́том я хочу́ путеше́ствовать по Сиби́ри.",
+              "vi": "Mùa hè mình muốn du lịch khắp Siberia."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «đi» cho mọi phương tiện. Tiếng Nga phải chọn: е́хать (đất liền), лете́ть (bay), плыть (đường thuỷ).",
+        "«Mất sáu tiếng để bay đến» → долете́ть за шесть часо́в: không dùng động từ «mất»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Đọc tên địa danh khó",
+    "id": "b1-28.pr.place-names",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tên thành phố Nga thường dài và có cụm phụ âm cuối: Ирку́тск [ɪrˈkut͡sk], Новосиби́рск [nəvəsʲɪˈbʲirsk], Екатеринбу́рг [jɪkətʲɪrʲɪnˈburk]. Chỉ có MỘT trọng âm; các âm tiết khác đọc nhẹ, o không nhấn đọc gần [ə] hoặc [ɐ]."
+      },
+      {
+        "kind": "p",
+        "text": "Cụm phụ âm cuối đọc liền, không chèn nguyên âm: Ирку́тск là [ɪrˈkut͡sk], không phải «i-ru-cút-xơ-cơ». Chữ г ở cuối từ đọc [k]: Екатеринбу́рг [-burk]."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt quen tách từ thành từng tiếng rõ ràng. Với tên dài, hãy tìm âm tiết nhấn trước (ở Новосиби́рск là -би́-), đọc các âm tiết trước nó thật nhanh và nhẹ."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Ирку́тск, Новосиби́рск, Екатеринбу́рг",
+        "vi": "Irkutsk, Novosibirsk, Yekaterinburg"
+      },
+      {
+        "ru": "Владивосто́к",
+        "vi": "Vladivostok"
+      },
+      {
+        "ru": "Мы прое́дем че́рез Екатеринбу́рг.",
+        "vi": "Chúng mình sẽ đi qua Yekaterinburg."
+      },
+      {
+        "ru": "Из Ирку́тска мы пое́хали на Байка́л.",
+        "vi": "Từ Irkutsk chúng mình đi đến hồ Baikal."
+      }
+    ],
+    "exercises": ["b1-28.p16", "b1-28.p17", "b1-28.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-28.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "глубина́",
+          "right": "độ sâu"
+        },
+        {
+          "left": "длина́",
+          "right": "chiều dài"
+        },
+        {
+          "left": "высота́",
+          "right": "độ cao"
+        },
+        {
+          "left": "расстоя́ние",
+          "right": "khoảng cách"
+        },
+        {
+          "left": "пейза́ж",
+          "right": "phong cảnh"
+        },
+        {
+          "left": "вулка́н",
+          "right": "núi lửa"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "собо́р",
+          "right": "nhà thờ lớn"
+        },
+        {
+          "left": "экскурсово́д",
+          "right": "hướng dẫn viên"
+        },
+        {
+          "left": "достопримеча́тельность",
+          "right": "điểm tham quan"
+        },
+        {
+          "left": "часово́й по́яс",
+          "right": "múi giờ"
+        },
+        {
+          "left": "купе́",
+          "right": "khoang tàu"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.big-numbers",
+      "difficulty": 1,
+      "text": "До о́зера о́коло [[0]] киломе́тров.",
+      "translation": "Đến hồ khoảng hai trăm ki-lô-mét.",
+      "gaps": [
+        {
+          "answers": ["двухсо́т"],
+          "options": ["двухсо́т", "две́сти"],
+          "traps": [
+            {
+              "answer": "две́сти",
+              "explain": "о́коло + cách 2: двухсо́т."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.big-numbers",
+      "difficulty": 1,
+      "text": "Го́роду бо́лее [[0]] лет.",
+      "translation": "Thành phố hơn một nghìn năm tuổi.",
+      "gaps": [
+        {
+          "answers": ["ты́сячи"],
+          "options": ["ты́сячи", "ты́сяча", "ты́сяч"],
+          "traps": [
+            {
+              "answer": "ты́сяча",
+              "explain": "бо́лее + cách 2: ты́сячи."
+            },
+            {
+              "answer": "ты́сяч",
+              "explain": "ты́сяч là cách 2 số nhiều (пять ты́сяч)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.big-numbers",
+      "difficulty": 2,
+      "text": "Там живёт о́коло пяти́ [[0]] челове́к.",
+      "translation": "Ở đó có khoảng năm triệu người.",
+      "gaps": [
+        {
+          "answers": ["миллио́нов"],
+          "options": ["миллио́нов", "миллио́на", "миллио́ны"],
+          "traps": [
+            {
+              "answer": "миллио́на",
+              "explain": "пяти́ + cách 2 số nhiều: миллио́нов."
+            },
+            {
+              "answer": "миллио́ны",
+              "explain": "Sau о́коло cần cách 2."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.big-numbers",
+      "difficulty": 2,
+      "text": "Мы прое́хали о́коло [[0]] киломе́тров.",
+      "translation": "Chúng mình đã đi khoảng một trăm ki-lô-mét.",
+      "gaps": [
+        {
+          "answers": ["ста"],
+          "options": ["ста", "сто"],
+          "traps": [
+            {
+              "answer": "сто",
+              "explain": "о́коло + cách 2: ста."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.big-numbers",
+      "difficulty": 2,
+      "text": "[[0]] пять ты́сяч киломе́тров.",
+      "translation": "Khoảng năm nghìn ki-lô-mét.",
+      "gaps": [
+        {
+          "answers": ["Приме́рно"],
+          "options": ["Приме́рно", "О́коло", "Бо́лее"],
+          "traps": [
+            {
+              "answer": "О́коло",
+              "explain": "о́коло cần cách 2: о́коло пяти́ ты́сяч."
+            },
+            {
+              "answer": "Бо́лее",
+              "explain": "бо́лее cần cách 2 và nghĩa là «hơn»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p08",
+      "type": "gap",
+      "instruction": "Chọn giới từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.travel-motion",
+      "difficulty": 1,
+      "text": "Ле́том я пое́ду [[0]] Байка́л.",
+      "translation": "Mùa hè mình sẽ đi hồ Baikal.",
+      "gaps": [
+        {
+          "answers": ["на"],
+          "options": ["на", "в", "до"],
+          "traps": [
+            {
+              "answer": "в",
+              "explain": "Hồ đi với на: на Байка́л."
+            },
+            {
+              "answer": "до",
+              "explain": "до + cách 2 (до Байка́ла): «đến tận»."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.travel-motion",
+      "difficulty": 2,
+      "text": "Мо́жно долете́ть до [[0]] за де́вять часо́в.",
+      "translation": "Có thể bay đến Vladivostok trong chín tiếng.",
+      "gaps": [
+        {
+          "answers": ["Владивосто́ка"],
+          "options": ["Владивосто́ка", "Владивосто́к", "Владивосто́ке"],
+          "traps": [
+            {
+              "answer": "Владивосто́к",
+              "explain": "до + cách 2: Владивосто́ка."
+            },
+            {
+              "answer": "Владивосто́ке",
+              "explain": "Cách 6 dùng sau в (где?)."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.travel-motion",
+      "difficulty": 2,
+      "text": "Я хочу́ путеше́ствовать по [[0]].",
+      "translation": "Mình muốn du lịch khắp Siberia.",
+      "gaps": [
+        {
+          "answers": ["Сиби́ри"],
+          "options": ["Сиби́ри", "Сиби́рь", "Сиби́рью"],
+          "traps": [
+            {
+              "answer": "Сиби́рь",
+              "explain": "по (khắp) + cách 3: Сиби́ри."
+            },
+            {
+              "answer": "Сиби́рью",
+              "explain": "Cách 5 không đi với по."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p11",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.travel-motion",
+      "difficulty": 2,
+      "text": "Из Владивосто́ка мо́жно [[0]] на корабле́ по мо́рю.",
+      "translation": "Từ Vladivostok có thể đi tàu thuỷ trên biển.",
+      "gaps": [
+        {
+          "answers": ["плыть", "поплы́ть"],
+          "options": ["плыть", "лете́ть", "идти́"],
+          "traps": [
+            {
+              "answer": "лете́ть",
+              "explain": "лете́ть: bay. Đi trên biển → плыть."
+            },
+            {
+              "answer": "идти́",
+              "explain": "идти́: đi bộ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p12",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.big-numbers",
+      "difficulty": 2,
+      "source": "Приме́рно две́сти челове́к.",
+      "task": "Viết lại với о́коло.",
+      "answers": ["О́коло двухсо́т челове́к."],
+      "traps": [
+        {
+          "answer": "О́коло две́сти челове́к.",
+          "explain": "о́коло + cách 2: двухсо́т."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p13",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-28.g.travel-motion",
+      "difficulty": 2,
+      "source": "Мы е́дем в Ирку́тск.",
+      "task": "Nói bạn đi TỪ Irkutsk về.",
+      "answers": ["Мы е́дем из Ирку́тска."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-28.g.big-numbers",
+      "difficulty": 2,
+      "prompt": "Ở đó có hơn một triệu người.",
+      "answers": [
+        "Там живёт бо́лее миллио́на челове́к.",
+        "Там живёт бо́льше миллио́на челове́к.",
+        "Там живу́т бо́лее миллио́на челове́к."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-28.g.travel-motion",
+      "difficulty": 2,
+      "prompt": "Chúng mình sẽ đi qua dãy Ural.",
+      "answers": ["Мы прое́дем че́рез Ура́л.", "Мы бу́дем проезжа́ть че́рез Ура́л."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p16",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Новосиби́рск"
+      },
+      "prompt": "Âm tiết nào được nhấn?",
+      "options": [
+        {
+          "text": "-би́-",
+          "correct": true,
+          "explain": "Новосиби́рск: nhấn ở -би́-, các âm tiết trước đọc nhẹ."
+        },
+        {
+          "text": "Но-",
+          "correct": false,
+          "explain": "Âm tiết đầu không nhấn, đọc gần [nə]."
+        },
+        {
+          "text": "-во-",
+          "correct": false,
+          "explain": "Đây là nguyên âm nối, không nhấn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p17",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "Ирку́тск, Новосиби́рск, Екатеринбу́рг, Владивосто́к, Ура́л, Кавка́з, киломе́тр, достопримеча́тельность.",
+      "words": [
+        "Ирку́тск",
+        "Новосиби́рск",
+        "Екатеринбу́рг",
+        "Владивосто́к",
+        "Ура́л",
+        "Кавка́з",
+        "киломе́тр",
+        "достопримеча́тельность"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p18",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Cuối từ Екатеринбу́рг đọc thế nào?",
+      "options": [
+        {
+          "text": "[-burk], г cuối thành [k]",
+          "correct": true,
+          "explain": "Phụ âm hữu thanh cuối từ bị vô thanh hoá."
+        },
+        {
+          "text": "[-burɡ]",
+          "correct": false,
+          "explain": "г cuối từ không đọc hữu thanh."
+        },
+        {
+          "text": "[-burɡə], thêm nguyên âm",
+          "correct": false,
+          "explain": "Không chèn nguyên âm sau cụm phụ âm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Байка́л — са́мое глубо́кое о́зеро в ми́ре» nghĩa là:",
+      "options": [
+        {
+          "text": "Baikal là hồ sâu nhất thế giới.",
+          "correct": true,
+          "explain": "глубо́кий: sâu."
+        },
+        {
+          "text": "Baikal là hồ lớn nhất thế giới.",
+          "correct": false,
+          "explain": "Lớn là большо́й."
+        },
+        {
+          "text": "Baikal là hồ lạnh nhất thế giới.",
+          "correct": false,
+          "explain": "Lạnh là холо́дный."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p20",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "О́ля, я хочу́ ле́том пое́хать на Байка́л.",
+        "А на по́езде?",
+        "Ура́л? Мы прое́дем че́рез Екатеринбу́рг?",
+        "А пра́вда, что Байка́л са́мое глубо́кое о́зеро в ми́ре?",
+        "Семь часо́в! Кака́я огро́мная страна́!"
+      ],
+      "translation": [
+        "Olya, mùa hè mình muốn đi hồ Baikal.",
+        "Còn đi tàu thì sao?",
+        "Ural á? Mình sẽ đi qua Yekaterinburg à?",
+        "Có thật hồ Baikal là hồ sâu nhất thế giới không?",
+        "Bảy tiếng! Đất nước rộng lớn quá!"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Транссиби́рская магистра́ль соединя́ет Москву́ и Владивосто́к. Её длина́ — бо́лее девяти́ ты́сяч киломе́тров. По́езд идёт приме́рно семь дней и проезжа́ет че́рез Ура́л, Сиби́рь и тайгу́. Мно́гие тури́сты е́дут по магистра́ли, что́бы уви́деть Байка́л. В купе́ четы́ре ме́ста.",
+      "translation": "Đường sắt xuyên Siberia nối Moskva với Vladivostok. Chiều dài của nó là hơn chín nghìn ki-lô-mét. Tàu chạy khoảng bảy ngày, đi qua dãy Ural, Siberia và rừng taiga. Nhiều khách du lịch đi tuyến này để ngắm hồ Baikal. Khoang tàu có bốn chỗ.",
+      "statements": [
+        {
+          "text": "Tuyến đường sắt dài khoảng năm nghìn ki-lô-mét.",
+          "answer": "false",
+          "explain": "бо́лее девяти́ ты́сяч — hơn chín nghìn."
+        },
+        {
+          "text": "Tàu đi qua dãy Ural.",
+          "answer": "true",
+          "explain": "проезжа́ет че́рез Ура́л."
+        },
+        {
+          "text": "Vé tàu rất đắt.",
+          "answer": "ni",
+          "explain": "Bài không nói về giá vé."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-28.g.big-numbers",
+      "difficulty": 2,
+      "explain": "о́коло + cách 2: трёхсо́т.",
+      "sentence": "Там о́коло три́ста домо́в.",
+      "errorIndex": 2,
+      "corrections": ["трёхсо́т"],
+      "translation": "Ở đó có khoảng ba trăm ngôi nhà.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p23",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-28.g.travel-motion",
+      "difficulty": 2,
+      "explain": "Hồ đi với на: на Байка́л.",
+      "sentence": "Мы пое́дем в Байка́л.",
+      "errorIndex": 2,
+      "corrections": ["на"],
+      "translation": "Chúng mình sẽ đi hồ Baikal.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-28.p24",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn muốn hỏi hướng dẫn viên thành phố bao nhiêu tuổi. Bạn nói:",
+      "options": [
+        {
+          "text": "Ско́лько лет э́тому го́роду?",
+          "correct": true,
+          "explain": "Tuổi: кому́? чему́? + ско́лько лет."
+        },
+        {
+          "text": "Како́й э́то го́род?",
+          "correct": false,
+          "explain": "Câu này hỏi thành phố như thế nào."
+        },
+        {
+          "text": "Где э́тот го́род?",
+          "correct": false,
+          "explain": "Câu này hỏi vị trí."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: hướng dẫn viên ở Kazan",
+    "intro": "Một hướng dẫn viên chào đoàn khách trước chuyến tham quan điện Kremlin ở Kazan.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте! Меня́ зову́т Еле́на, я ваш экскурсово́д. Сего́дня мы посмо́трим Каза́нский кремль. Го́роду бо́лее ты́сячи лет. В кремле́ есть дре́вний собо́р и больша́я мече́ть — здесь ря́дом живу́т лю́ди ра́зных рели́гий. Экску́рсия продолжа́ется о́коло двух часо́в. Пото́м у вас бу́дет свобо́дное вре́мя. Пожа́луйста, не опа́здывайте: авто́бус уезжа́ет в четы́ре.",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Xin chào! Tôi tên là Elena, tôi là hướng dẫn viên của các bạn. Hôm nay chúng ta sẽ tham quan điện Kremlin Kazan. Thành phố đã hơn một nghìn năm tuổi. Trong điện có một nhà thờ lớn cổ và một nhà thờ Hồi giáo lớn — ở đây người theo các tôn giáo khác nhau sống cạnh nhau. Chuyến tham quan kéo dài khoảng hai tiếng. Sau đó các bạn có thời gian tự do. Xin đừng đến muộn: xe buýt rời đi lúc bốn giờ.",
+    "exercises": [
+      {
+        "id": "b1-28.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Еле́на, я ваш экскурсово́д. Сего́дня мы посмо́трим Каза́нский кремль. Го́роду бо́лее ты́сячи лет. В кремле́ есть дре́вний собо́р и больша́я мече́ть — здесь ря́дом живу́т лю́ди ра́зных рели́гий. Экску́рсия продолжа́ется о́коло двух часо́в. Пото́м у вас бу́дет свобо́дное вре́мя. Пожа́луйста, не опа́здывайте: авто́бус уезжа́ет в четы́ре.",
+          "voice": "baya"
+        },
+        "prompt": "Thành phố bao nhiêu tuổi?",
+        "options": [
+          {
+            "text": "Hơn một nghìn năm",
+            "correct": true,
+            "explain": "бо́лее ты́сячи лет."
+          },
+          {
+            "text": "Khoảng hai trăm năm",
+            "correct": false,
+            "explain": "Nghe lại: ты́сячи."
+          },
+          {
+            "text": "Bốn trăm năm",
+            "correct": false,
+            "explain": "Bốn là giờ xe buýt đi."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Еле́на, я ваш экскурсово́д. Сего́дня мы посмо́трим Каза́нский кремль. Го́роду бо́лее ты́сячи лет. В кремле́ есть дре́вний собо́р и больша́я мече́ть — здесь ря́дом живу́т лю́ди ра́зных рели́гий. Экску́рсия продолжа́ется о́коло двух часо́в. Пото́м у вас бу́дет свобо́дное вре́мя. Пожа́луйста, не опа́здывайте: авто́бус уезжа́ет в четы́ре.",
+          "voice": "baya"
+        },
+        "prompt": "Chuyến tham quan kéo dài bao lâu?",
+        "options": [
+          {
+            "text": "Khoảng hai tiếng",
+            "correct": true,
+            "explain": "о́коло двух часо́в."
+          },
+          {
+            "text": "Cả ngày",
+            "correct": false,
+            "explain": "Không có ý này."
+          },
+          {
+            "text": "Bốn tiếng",
+            "correct": false,
+            "explain": "Bốn giờ là lúc xe đi."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т Еле́на, я ваш экскурсово́д. Сего́дня мы посмо́трим Каза́нский кремль. Го́роду бо́лее ты́сячи лет. В кремле́ есть дре́вний собо́р и больша́я мече́ть — здесь ря́дом живу́т лю́ди ра́зных рели́гий. Экску́рсия продолжа́ется о́коло двух часо́в. Пото́м у вас бу́дет свобо́дное вре́мя. Пожа́луйста, не опа́здывайте: авто́бус уезжа́ет в четы́ре.",
+          "voice": "baya"
+        },
+        "prompt": "Hướng dẫn viên nhắc điều gì?",
+        "options": [
+          {
+            "text": "Đừng đến muộn, xe đi lúc bốn giờ",
+            "correct": true,
+            "explain": "не опа́здывайте: авто́бус уезжа́ет в четы́ре."
+          },
+          {
+            "text": "Đừng chụp ảnh",
+            "correct": false,
+            "explain": "Không có ý này."
+          },
+          {
+            "text": "Mang theo áo ấm",
+            "correct": false,
+            "explain": "Đó là lời khuyên của Olya trong hội thoại."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Го́роду бо́лее ты́сячи лет.",
+          "voice": "xenia"
+        },
+        "answers": ["Го́роду бо́лее ты́сячи лет."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kể về một chuyến đi",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý tên địa danh: chỉ một âm tiết được nhấn.",
+    "lines": [
+      {
+        "ru": "От Москвы́ — о́коло пяти́ ты́сяч киломе́тров.",
+        "vi": "Từ Moskva khoảng năm nghìn ki-lô-mét."
+      },
+      {
+        "ru": "Мо́жно долете́ть до Ирку́тска за шесть часо́в.",
+        "vi": "Có thể bay đến Irkutsk trong sáu tiếng."
+      },
+      {
+        "ru": "Мы прое́дем че́рез Екатеринбу́рг.",
+        "vi": "Chúng mình sẽ đi qua Yekaterinburg."
+      },
+      {
+        "ru": "Го́роду бо́лее ты́сячи лет.",
+        "vi": "Thành phố hơn một nghìn năm tuổi."
+      },
+      {
+        "ru": "В Росси́и оди́ннадцать часовы́х поясо́в.",
+        "vi": "Nước Nga có mười một múi giờ."
+      }
+    ],
+    "tasks": [
+      "Lên kế hoạch một chuyến đi ở Nga: đi đâu, bằng gì, mất bao lâu, qua những thành phố nào. Dùng до, че́рез, за + thời gian.",
+      "Giới thiệu một địa danh của Việt Nam bằng số liệu: bao nhiêu tuổi, cao / dài bao nhiêu, có bao nhiêu người (о́коло, бо́лее).",
+      "Đóng vai hướng dẫn viên: chào đoàn và nói về thời gian của chuyến tham quan."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: giới thiệu một nơi ở Việt Nam",
+    "exercises": [
+      {
+        "id": "b1-28.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 80–120 từ giới thiệu một thành phố hoặc danh lam của Việt Nam cho bạn Nga: ở đâu, cách đến từ Hà Nội hoặc Moskva, số liệu (tuổi, độ cao, dân số…), nên xem gì. Dùng о́коло, бо́лее + cách 2 và ít nhất một động từ chuyển động có tiền tố.",
+        "sample": "Я сове́тую вам пое́хать в Хало́нг. Э́то зали́в на се́вере Вьетна́ма, о́коло ста семи́десяти киломе́тров от Хано́я. Из Хано́я мо́жно дое́хать туда́ на авто́бусе приме́рно за три часа́. В зали́ве бо́лее полу́тора ты́сяч острово́в, и пейза́жи там потряса́ющие. Лу́чше всего́ поплы́ть на корабле́ и провести́ там день и́ли два. Е́сли вы лети́те из Москвы́, снача́ла вам на́до долете́ть до Хано́я — э́то о́коло девяти́ часо́в.",
+        "sampleTranslation": "Mình khuyên các bạn đến Hạ Long. Đó là một vịnh ở miền Bắc Việt Nam, cách Hà Nội khoảng một trăm bảy mươi ki-lô-mét. Từ Hà Nội có thể đi xe buýt đến đó trong khoảng ba tiếng. Vịnh có hơn một nghìn rưỡi hòn đảo, phong cảnh tuyệt đẹp. Tốt nhất là đi tàu thuỷ và ở đó một hai ngày. Nếu bay từ Moskva, trước tiên bạn phải bay đến Hà Nội — khoảng chín tiếng.",
+        "criteria": [
+          "Nêu vị trí và cách đến.",
+          "Có số liệu với о́коло / бо́лее + cách 2.",
+          "Dùng ít nhất một động từ chuyển động có tiền tố (дое́хать, долете́ть, прое́хать).",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-28.g.big-numbers",
+        "difficulty": 2,
+        "prompt": "Thành phố hơn tám trăm năm tuổi.",
+        "answers": ["Го́роду бо́лее восьмисо́т лет.", "Го́роду бо́льше восьмисо́т лет."],
+        "traps": [
+          {
+            "answer": "Го́роду бо́лее восемьсо́т лет.",
+            "explain": "бо́лее + cách 2: восьмисо́т."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: đi tàu đường dài ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Tàu đường dài là cách du lịch được nhiều người Nga yêu thích. Toa có khoang bốn giường (купе́) và toa giường nằm mở (плацка́рт) rẻ hơn. Trên tàu có nước sôi miễn phí, người ta mang theo mì, bánh mì, trà và làm quen với bạn đồng hành."
+      },
+      {
+        "kind": "p",
+        "text": "Cốc trà trong giá đỡ kim loại (подстака́нник) là hình ảnh quen thuộc của tàu Nga. Đường sắt xuyên Siberia từ Moskva đến Vladivostok dài hơn chín nghìn ki-lô-mét; đi hết tuyến mất khoảng một tuần."
+      },
+      {
+        "kind": "p",
+        "text": "Nga rộng đến mức có mười một múi giờ. Trên vé tàu, giờ có thể ghi theo giờ Moskva hoặc giờ địa phương, vì vậy hãy đọc kỹ."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Tàu Thống Nhất Hà Nội – TP. Hồ Chí Minh đi khoảng 30 tiếng. Ở Nga, một chuyến tàu bốn ngày là chuyện bình thường, và toàn bộ hành trình diễn ra trong cùng một nước."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["о́коло / бо́лее / ме́нее + cách 2", "khoảng / hơn / kém", "о́коло двухсо́т, бо́лее ты́сячи"],
+        ["приме́рно + cách 1", "khoảng", "приме́рно две́сти"],
+        ["сто → ста, две́сти → двухсо́т, пятьсо́т → пятисо́т", "cách 2 của trăm", "о́коло пятисо́т"],
+        ["дое́хать / долете́ть до + cách 2", "đến nơi", "долете́ть до Ирку́тска"],
+        ["прое́хать че́рез + cách 4", "đi qua", "прое́хать че́рез Ура́л"],
+        ["за + cách 4", "mất (bao lâu)", "за шесть часо́в"],
+        ["на Байка́л, на Ура́л, на Кавка́з", "hồ, vùng núi + на", "пое́хать на Байка́л"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-28.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-28.g.big-numbers",
+        "difficulty": 1,
+        "text": "Там о́коло [[0]] жи́телей.",
+        "translation": "Ở đó có khoảng năm trăm cư dân.",
+        "gaps": [
+          {
+            "answers": ["пятисо́т"],
+            "options": ["пятисо́т", "пятьсо́т"],
+            "traps": [
+              {
+                "answer": "пятьсо́т",
+                "explain": "о́коло + cách 2: пятисо́т."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-28.g.big-numbers",
+        "difficulty": 1,
+        "text": "Бо́лее [[0]] тури́стов.",
+        "translation": "Hơn một triệu khách du lịch.",
+        "gaps": [
+          {
+            "answers": ["миллио́на"],
+            "options": ["миллио́на", "миллио́н"],
+            "traps": [
+              {
+                "answer": "миллио́н",
+                "explain": "бо́лее + cách 2: миллио́на."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-28.g.big-numbers",
+        "difficulty": 2,
+        "text": "[[0]] две́сти киломе́тров.",
+        "translation": "Khoảng hai trăm ki-lô-mét.",
+        "gaps": [
+          {
+            "answers": ["Приме́рно"],
+            "options": ["Приме́рно", "О́коло"],
+            "traps": [
+              {
+                "answer": "О́коло",
+                "explain": "о́коло cần cách 2: о́коло двухсо́т."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t04",
+        "type": "gap",
+        "instruction": "Chọn giới từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-28.g.travel-motion",
+        "difficulty": 1,
+        "text": "Мы прое́хали [[0]] Ура́л.",
+        "translation": "Chúng mình đã đi qua dãy Ural.",
+        "gaps": [
+          {
+            "answers": ["че́рез"],
+            "options": ["че́рез", "до"],
+            "traps": [
+              {
+                "answer": "до",
+                "explain": "до: đến. Đi qua → че́рез."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-28.g.travel-motion",
+        "difficulty": 2,
+        "text": "Мы долете́ли до [[0]].",
+        "translation": "Chúng mình đã bay đến Irkutsk.",
+        "gaps": [
+          {
+            "answers": ["Ирку́тска"],
+            "options": ["Ирку́тска", "Ирку́тск"],
+            "traps": [
+              {
+                "answer": "Ирку́тск",
+                "explain": "до + cách 2."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«расстоя́ние» là:",
+        "options": [
+          {
+            "text": "khoảng cách",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "phong cảnh",
+            "correct": false,
+            "explain": "Phong cảnh là пейза́ж."
+          },
+          {
+            "text": "độ cao",
+            "correct": false,
+            "explain": "Độ cao là высота́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-28.g.travel-motion",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng?",
+        "options": [
+          {
+            "text": "Мы пое́дем на Кавка́з.",
+            "correct": true,
+            "explain": "Vùng núi đi với на."
+          },
+          {
+            "text": "Мы пое́дем в Кавка́з.",
+            "correct": false,
+            "explain": "Кавка́з đi với на."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-28.g.big-numbers",
+        "difficulty": 2,
+        "source": "Приме́рно три́ста челове́к.",
+        "task": "Viết lại với о́коло.",
+        "answers": ["О́коло трёхсо́т челове́к."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-28.g.travel-motion",
+        "difficulty": 2,
+        "prompt": "Có thể bay đến Moskva trong chín tiếng.",
+        "answers": [
+          "Мо́жно долете́ть до Москвы́ за де́вять часо́в.",
+          "До Москвы́ мо́жно долете́ть за де́вять часо́в."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-28.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-28.g.big-numbers",
+        "difficulty": 2,
+        "explain": "бо́лее + cách 2: ты́сячи.",
+        "sentence": "Го́роду бо́лее ты́сяча лет.",
+        "errorIndex": 2,
+        "corrections": ["ты́сячи"],
+        "translation": "Thành phố hơn một nghìn năm tuổi.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

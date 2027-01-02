@@ -1151,3 +1151,38 @@ Mỗi mục: quyết định — lý do — hệ quả.
       thùng phân loại rác; ба́ня, закаля́ть, thể thao ở công viên. Ghi «chưa kiểm» trong `docs/sources/b1.md`.
     - **Soát:** xem `docs/PROGRESS.md` mục 3b-6. **Duyệt mẫu:** thêm khối `b1-truyen-thong`; Unit đầu khối (B1-22) duyệt
       toàn bộ.
+75. **B1 khối «Văn hoá và ôn tập»: B1-26…B1-30 và bảng tra B1** (PR 3b-7, 2027-01-02; theo `docs/PLAN-B1.md`).
+    - **Năm Unit** đủ 11 phần, chỉ giọng nữ: B1-26 «Теа́тр и кино́» (понра́виться, восхища́ться + cách 5, аплоди́ровать +
+      cách 3, сто́ит + nguyên thể; câu hỏi gián tiếp với ли, phân biệt với е́сли; ИК-5 trong câu cảm thán), B1-27 «Ру́сские
+      пра́здники» (số đếm ở các cách, о́ба / о́бе, полтора́, дво́е / тро́е; ngày tháng восьмо́е / восьмо́го ма́рта, с… по…),
+      B1-28 «Путеше́ствие по Росси́и» (số lớn ở cách 2: о́коло двухсо́т, бо́лее ты́сячи; ôn động từ chuyển động khi đi xa;
+      đọc tên địa danh dài), B1-29 «Моё мне́ние» (từ nối lập luận, câu phức khi viết luận; ИК-3 ở từ nối), B1-30 «Росси́я,
+      Вьетна́м и я» (ôn toàn bộ B1 theo ý định nói; cấu trúc năm phần của đề ТРКИ-1 và mẹo làm bài; ôn ИК-1…ИК-5).
+      B1-26…B1-29 có 25 từ mới, B1-30 có 24; số bài luyện 22–24 (trong khoảng 15–40 của CLAUDE.md mục 4.4).
+    - **Minh hoạ:** `leisure`, `newyear`, `voyage`, `compare`, `countries` (đã có sẵn, không vẽ mới).
+    - **Bảng tra B1** (`content/reference/b1.json`, 8 mục): tiền tố chuyển động và giới từ đi kèm (kèm нести́, вести́,
+      везти́), кото́рый ở 6 cách, bốn loại động từ -ся, động từ vị trí, số đếm ở mọi cách (1–5, 40, 100, 200, 1000),
+      liên từ thời gian / nguyên nhân / nhượng bộ / mục đích, -то và -нибудь cùng никто́ / не́где, бы và что́бы. Trang
+      Bảng tra tự thêm cấp B1 (danh sách cấp lấy từ dữ liệu); thêm dòng giới thiệu B1.
+    - **Công cụ hình thái:** pymorphy3 gộp ba biến thể chuẩn dưới từ gốc khác (дости́чь → дости́гнуть, гуля́нье →
+      гуля́ние, потряса́ющий → потряса́ть), nên validator báo «không biết» và bỏ qua bảng dạng. `scripts/build_lemmas.py`
+      nay nhận phân tích có chính từ đó ở dạng từ điển (nguyên thể; cách 1 số ít có nhãn V-be; phân từ dùng như tính từ,
+      giống đực cách 1) rồi kiểm bảng dạng như thường. Cả ba bảng dạng đều khớp.
+    - **Chuyển cấp từ vựng:** сле́довательно, убеди́ть, влия́ние, учи́тывать có trong lexicon B2 nhưng là từ mới của B1-29:
+      bỏ khỏi `content/lexicon/b2.json`. а́втор, предпочита́ть, убежда́ть (cặp thể của убеди́ть) chuyển từ lexicon B2 sang
+      B1 vì đã dùng trong bài B1.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện 9 trọng âm sai trong bản nháp (до́поздна, на́звали, паде́жи, пло́хое,
+      пригла́шаю, пя́ти, распреде́лят, слова́ри, сходи́т ở nghĩa «đi xuống»); đã sửa theo OpenRussian và Wiktionary (допоздна́,
+      назва́ли, падежи́, плохо́е, приглаша́ю, пяти́, распределя́т, словари́, схо́дит) trước khi sinh audio. Validator bắt:
+      Рождество́ và то́чка зре́ния đã là từ mới ở A2-08 và B1-21 (bỏ khỏi B1-27, B1-29, thay bằng наро́дный và
+      доказа́тельство); у́жас đã có ở lexicon A2 (thay bằng боеви́к); chữ «tulip» trong phần tiếng Việt (đổi thành «uất kim
+      hương»); ghi chú phát âm có chữ Latin lẫn Kirin («Ир-кút-xcơ») và cách tách âm tiết bằng gạch nối (viết lại bằng
+      IPA); «сожгу́т чу́чело» đổi thành «бу́дут сжига́ть» cho hợp cấp.
+    - **Văn hoá:** đi nhà hát (гардеро́б, антра́кт, «Теа́тр начина́ется с ве́шалки»); kỳ nghỉ đầu năm, Ма́сленица, 9/5, 8/3;
+      tàu xuyên Siberia, купе́ / плацка́рт, 11 múi giờ; сочине́ние ở trường phổ thông; quan hệ giáo dục Việt – Nga và ngưỡng
+      đạt ТРКИ-1 (khoảng 66% mỗi phần, theo mức thường được công bố). Ghi «chưa kiểm» trong `docs/sources/b1.md`.
+    - **Chưa làm trong khối này:** «Nghe tốc độ tự nhiên» cho B1-01…B1-30 và `promptRu` cho câu hỏi B1 cần mã của nhánh
+      `toc-do-audio-de-bai` (bộ chọn tốc độ, `TaskText`, bảng đề chuẩn), nhánh này chưa gộp vào `main`. Làm ở khối 3b-7b
+      trên nhánh tách từ `b1-van-hoa` có gộp `toc-do-audio-de-bai`.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-7. **Duyệt mẫu:** thêm khối `b1-van-hoa`; Unit đầu khối (B1-26) duyệt
+      toàn bộ.

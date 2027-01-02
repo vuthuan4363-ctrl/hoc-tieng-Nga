@@ -92,6 +92,24 @@ def lemma_parse(morph, lemma: str, pos: str, gender: str | None = None, aspect: 
         # Mục từ ghi ở số nhiều (де́ньги, о́вощи, выходны́е): pymorphy3 coi là số nhiều của деньга́, о́вощ,
         # выходно́й. Lấy đúng dạng số nhiều cách 1 đó; inflect() vẫn cho các cách số nhiều.
         cands = [p for p in parses if p.tag.POS == "NOUN" and {"plur", "nomn"} <= p.tag.grammemes]
+    if not cands:
+        # Biến thể chuẩn mà OpenCorpora gộp dưới một từ gốc khác: дости́чь (INFN của дости́гнуть),
+        # гуля́нье (V-be của гуля́ние), потряса́ющий (phân từ dùng như tính từ, Adjx, của потряса́ть).
+        # Chỉ nhận khi chính từ đó là dạng từ điển: nguyên thể, cách 1 số ít, giống đực.
+        if pos == "verb":
+            cands = [p for p in parses if p.tag.POS == "INFN"]
+        elif pos == "noun":
+            cands = [
+                p
+                for p in parses
+                if p.tag.POS == "NOUN" and {"sing", "nomn"} <= p.tag.grammemes and "V-be" in p.tag.grammemes
+            ]
+        elif pos == "adj":
+            cands = [
+                p
+                for p in parses
+                if p.tag.POS == "PRTF" and {"Adjx", "masc", "sing", "nomn"} <= p.tag.grammemes
+            ]
     if want:
         cands = [p for p in cands if p.tag.POS in want] or cands
     if aspect:

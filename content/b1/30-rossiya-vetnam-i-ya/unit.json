@@ -1,0 +1,1844 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-30",
+  "level": "b1",
+  "order": 30,
+  "titleRu": "Росси́я, Вьетна́м и я",
+  "titleVi": "Nga, Việt Nam và tôi · ôn toàn bộ B1, chuẩn bị thi ТРКИ-1",
+  "minutes": 60,
+  "art": "countries",
+  "topics": ["ôn tập", "thi cử", "văn hoá"],
+  "goals": [
+    "Kể về con đường học tiếng Nga và so sánh Nga với Việt Nam.",
+    "Chọn đúng cấu trúc B1 theo ý muốn nói: кото́рый, что́бы, е́сли бы, -ся, chuyển động có tiền tố.",
+    "Biết cấu trúc bài thi ТРКИ-1 và mẹo làm từng phần.",
+    "Ôn năm kiểu ngữ điệu ИК-1…ИК-5."
+  ],
+  "vocab": [
+    {
+      "id": "itog",
+      "ru": "ито́г",
+      "ipa": "ɪˈtok",
+      "vi": ["kết quả cuối, tổng kết"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ито́га",
+        "nomPl": "ито́ги"
+      },
+      "note": "подвести́ ито́ги: tổng kết. в ито́ге: rốt cuộc.",
+      "examples": [
+        {
+          "ru": "Дава́йте подведём ито́ги го́да.",
+          "vi": "Chúng ta hãy tổng kết năm học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uspeshno",
+      "ru": "успе́шно",
+      "ipa": "ʊˈspʲeʂnə",
+      "vi": ["thành công, (đỗ) tốt"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Она́ успе́шно сдала́ экза́мен.",
+          "vi": "Cô ấy đã thi đỗ tốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sertifikat",
+      "ru": "сертифика́т",
+      "ipa": "sʲɪrtʲɪfʲɪˈkat",
+      "vi": ["chứng chỉ"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "сертифика́та",
+        "nomPl": "сертифика́ты"
+      },
+      "examples": [
+        {
+          "ru": "С сертифика́том мо́жно учи́ться в росси́йском университе́те.",
+          "vi": "Có chứng chỉ thì có thể học ở trường đại học Nga."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "blank",
+      "ru": "бланк",
+      "ipa": "bɫank",
+      "vi": ["phiếu, tờ mẫu để điền"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "бла́нка",
+        "nomPl": "бла́нки"
+      },
+      "examples": [
+        {
+          "ru": "Пиши́те отве́ты в бланк.",
+          "vi": "Hãy viết câu trả lời vào phiếu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chernovik",
+      "ru": "чернови́к",
+      "ipa": "t͡ɕɪrnɐˈvʲik",
+      "vi": ["bản nháp"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "черновика́",
+        "nomPl": "черновики́"
+      },
+      "note": "Trọng âm chuyển sang đuôi: черновика́, в черновике́.",
+      "examples": [
+        {
+          "ru": "Снача́ла напиши́ текст в черновике́.",
+          "vi": "Trước tiên hãy viết bài ra nháp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "volnenie",
+      "ru": "волне́ние",
+      "ipa": "vɐɫˈnʲenʲɪje",
+      "vi": ["sự hồi hộp, lo lắng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "волне́ния"
+      },
+      "examples": [
+        {
+          "ru": "Пе́ред экза́меном у меня́ всегда́ волне́ние.",
+          "vi": "Trước kỳ thi mình luôn hồi hộp."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uverennost",
+      "ru": "уве́ренность",
+      "ipa": "ʊˈvʲerʲɪnːəsʲtʲ",
+      "vi": ["sự tự tin"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "уве́ренности"
+      },
+      "examples": [
+        {
+          "ru": "Пра́ктика даёт уве́ренность.",
+          "vi": "Luyện tập mang lại sự tự tin."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dostich",
+      "ru": "дости́чь",
+      "ipa": "dɐˈsʲtʲit͡ɕ",
+      "vi": ["đạt được (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "дости́гну",
+        "pres2sg": "дости́гнешь",
+        "pres3pl": "дости́гнут",
+        "pastM": "дости́г",
+        "pastF": "дости́гла",
+        "pastPl": "дости́гли"
+      },
+      "note": "дости́гну, дости́гнешь; quá khứ: дости́г, дости́гла. дости́чь + cách 2. НСВ: достига́ть.",
+      "examples": [
+        {
+          "ru": "Я дости́гла свое́й це́ли.",
+          "vi": "Mình đã đạt được mục tiêu của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skhodstvo",
+      "ru": "схо́дство",
+      "ipa": "ˈsxot͡stvə",
+      "vi": ["điểm giống nhau"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "схо́дства"
+      },
+      "note": "Chữ д trước с đọc liền thành [t͡s]: [ˈsxot͡stvə].",
+      "examples": [
+        {
+          "ru": "Ме́жду на́шими стра́нами мно́го схо́дства.",
+          "vi": "Giữa hai nước chúng ta có nhiều điểm giống nhau."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "razlichie",
+      "ru": "разли́чие",
+      "ipa": "rɐzˈlʲit͡ɕɪje",
+      "vi": ["điểm khác nhau"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "разли́чия",
+        "nomPl": "разли́чия"
+      },
+      "examples": [
+        {
+          "ru": "Есть и разли́чия: наприме́р, кли́мат.",
+          "vi": "Cũng có những điểm khác: ví dụ, khí hậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "otlichie",
+      "ru": "отли́чие",
+      "ipa": "ɐtˈlʲit͡ɕɪje",
+      "vi": ["sự khác biệt"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "отли́чия",
+        "nomPl": "отли́чия"
+      },
+      "note": "в отли́чие от + cách 2: khác với.",
+      "examples": [
+        {
+          "ru": "В отли́чие от Вьетна́ма, в Росси́и холо́дная зима́.",
+          "vi": "Khác với Việt Nam, ở Nga mùa đông lạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gostepriimnyj",
+      "ru": "гостеприи́мный",
+      "ipa": "ɡəsʲtʲɪprʲɪˈimnɨj",
+      "vi": ["hiếu khách"],
+      "pos": "adj",
+      "forms": {
+        "fem": "гостеприи́мная",
+        "neut": "гостеприи́мное",
+        "plural": "гостеприи́мные"
+      },
+      "examples": [
+        {
+          "ru": "Ру́сские и вьетна́мцы — гостеприи́мные лю́ди.",
+          "vi": "Người Nga và người Việt đều là những người hiếu khách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gostepriimstvo",
+      "ru": "гостеприи́мство",
+      "ipa": "ɡəsʲtʲɪprʲɪˈimstvə",
+      "vi": ["lòng hiếu khách"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "гостеприи́мства"
+      },
+      "examples": [
+        {
+          "ru": "Спаси́бо за гостеприи́мство!",
+          "vi": "Cảm ơn vì đã tiếp đón!"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "raspredelit",
+      "ru": "распредели́ть",
+      "ipa": "rəsprʲɪdʲɪˈlʲitʲ",
+      "vi": ["phân bố, chia (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "распределю́",
+        "pres2sg": "распредели́шь",
+        "pres3pl": "распределя́т",
+        "pastM": "распредели́л",
+        "pastF": "распредели́ла",
+        "pastPl": "распредели́ли"
+      },
+      "note": "распределю́, распредели́шь. НСВ: распределя́ть.",
+      "examples": [
+        {
+          "ru": "На экза́мене на́до пра́вильно распредели́ть вре́мя.",
+          "vi": "Khi thi cần phân bố thời gian hợp lý."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "perechitat",
+      "ru": "перечита́ть",
+      "ipa": "pʲɪrʲɪt͡ɕɪˈtatʲ",
+      "vi": ["đọc lại (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "перечита́ю",
+        "pres2sg": "перечита́ешь",
+        "pres3pl": "перечита́ют",
+        "pastM": "перечита́л",
+        "pastF": "перечита́ла",
+        "pastPl": "перечита́ли"
+      },
+      "note": "перечита́ю, перечита́ешь. пере- ở đây nghĩa là «làm lại». НСВ: перечи́тывать.",
+      "examples": [
+        {
+          "ru": "Перечита́й текст ещё раз.",
+          "vi": "Đọc lại bài một lần nữa nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ugadat",
+      "ru": "угада́ть",
+      "ipa": "ʊɡɐˈdatʲ",
+      "vi": ["đoán đúng (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "угада́ю",
+        "pres2sg": "угада́ешь",
+        "pres3pl": "угада́ют",
+        "pastM": "угада́л",
+        "pastF": "угада́ла",
+        "pastPl": "угада́ли"
+      },
+      "note": "угада́ю, угада́ешь. НСВ: уга́дывать.",
+      "examples": [
+        {
+          "ru": "Е́сли не зна́ешь отве́т, попро́буй угада́ть по конте́ксту.",
+          "vi": "Nếu không biết đáp án, hãy thử đoán theo ngữ cảnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "instruktsiya",
+      "ru": "инстру́кция",
+      "ipa": "ɪnˈstrukt͡sɨjə",
+      "vi": ["hướng dẫn, chỉ dẫn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "инстру́кции",
+        "nomPl": "инстру́кции"
+      },
+      "examples": [
+        {
+          "ru": "Внима́тельно прочита́йте инстру́кцию.",
+          "vi": "Hãy đọc kỹ phần hướng dẫn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chuzhoj",
+      "ru": "чужо́й",
+      "ipa": "t͡ɕʊˈʐoj",
+      "vi": ["của người khác, xa lạ"],
+      "pos": "adj",
+      "forms": {
+        "fem": "чужа́я",
+        "neut": "чужо́е",
+        "plural": "чужи́е"
+      },
+      "note": "Trái nghĩa: свой.",
+      "examples": [
+        {
+          "ru": "Снача́ла Москва́ была́ для меня́ чужи́м го́родом.",
+          "vi": "Lúc đầu Moskva là thành phố xa lạ với mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "odinakovo",
+      "ru": "одина́ково",
+      "ipa": "ɐdʲɪˈnakəvə",
+      "vi": ["giống nhau, như nhau"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Мы не всегда́ ду́маем одина́ково.",
+          "vi": "Chúng ta không phải lúc nào cũng nghĩ giống nhau."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "blagodarnost",
+      "ru": "благода́рность",
+      "ipa": "bɫəɡɐˈdarnəsʲtʲ",
+      "vi": ["lòng biết ơn"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "благода́рности"
+      },
+      "examples": [
+        {
+          "ru": "Я с благода́рностью вспомина́ю свои́х преподава́телей.",
+          "vi": "Mình nhớ về các thầy cô với lòng biết ơn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "iskrennij",
+      "ru": "и́скренний",
+      "ipa": "ˈiskrʲɪnʲːɪj",
+      "vi": ["chân thành"],
+      "pos": "adj",
+      "forms": {
+        "fem": "и́скренняя",
+        "neut": "и́скреннее",
+        "plural": "и́скренние"
+      },
+      "examples": [
+        {
+          "ru": "Спаси́бо за и́скренние слова́.",
+          "vi": "Cảm ơn vì những lời chân thành."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vtoraya-rodina",
+      "ru": "втора́я ро́дина",
+      "ipa": "ftɐˈraja ˈrodʲɪnə",
+      "vi": ["quê hương thứ hai"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "Росси́я ста́ла мое́й второ́й ро́диной.",
+          "vi": "Nước Nga đã trở thành quê hương thứ hai của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "v-itoge",
+      "ru": "в ито́ге",
+      "ipa": "v‿ɪˈtoɡʲɪ",
+      "vi": ["rốt cuộc, kết quả là"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "В ито́ге я привы́кла к зиме́.",
+          "vi": "Rốt cuộc mình đã quen với mùa đông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tem-bolee",
+      "ru": "тем бо́лее",
+      "ipa": "tʲem ˈbolʲɪjə",
+      "vi": ["nhất là, huống chi"],
+      "pos": "phrase",
+      "examples": [
+        {
+          "ru": "Учи́ть язы́к ну́жно ка́ждый день, тем бо́лее пе́ред экза́меном.",
+          "vi": "Cần học ngôn ngữ mỗi ngày, nhất là trước kỳ thi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Trước kỳ thi",
+    "situation": "Vài ngày trước kỳ thi ТРКИ-1, Olya và Lan nhớ lại năm đầu của Lan ở Nga.",
+    "speakers": [
+      {
+        "id": "olya",
+        "name": "О́ля",
+        "role": "bạn cùng tầng",
+        "voice": "xenia"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "olya",
+        "ru": "Лан, ско́ро экза́мен. Ты волну́ешься?",
+        "vi": "Lan, sắp thi rồi. Cậu có hồi hộp không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Немно́го. Но я гото́влюсь уже́ три ме́сяца, так что уве́ренность есть.",
+        "vi": "Một chút. Nhưng mình đã ôn ba tháng rồi, nên cũng tự tin."
+      },
+      {
+        "speaker": "olya",
+        "ru": "По́мнишь, как ты прие́хала? Ты говори́ла то́лько «спаси́бо» и «здра́вствуйте».",
+        "vi": "Cậu có nhớ hồi mới sang không? Cậu chỉ nói được «cảm ơn» và «xin chào»."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Коне́чно, по́мню! Тогда́ Москва́ была́ для меня́ чужи́м го́родом. А тепе́рь Росси́я — моя́ втора́я ро́дина.",
+        "vi": "Tất nhiên là nhớ! Hồi đó Moskva với mình là thành phố xa lạ. Còn giờ nước Nga là quê hương thứ hai của mình."
+      },
+      {
+        "speaker": "olya",
+        "ru": "А что бы́ло са́мым тру́дным?",
+        "vi": "Thế cái gì khó nhất?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Падежи́ и глаго́лы движе́ния! Я и сейча́с иногда́ пу́таю «прие́хать» и «прийти́».",
+        "vi": "Các cách và động từ chuyển động! Đến giờ thỉnh thoảng mình vẫn nhầm «прие́хать» với «прийти́»."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Ничего́, э́то все пу́тают. А как ты гото́вишься к экза́мену?",
+        "vi": "Không sao, ai cũng nhầm. Thế cậu ôn thi thế nào?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ка́ждый день де́лаю оди́н тест и повторя́ю слова́. Преподава́тель сове́тует пра́вильно распредели́ть вре́мя.",
+        "vi": "Mỗi ngày mình làm một bài thi thử và ôn từ. Cô giáo khuyên nên phân bố thời gian hợp lý."
+      },
+      {
+        "speaker": "olya",
+        "ru": "И обяза́тельно внима́тельно чита́й инстру́кцию к ка́ждому зада́нию.",
+        "vi": "Và nhất định phải đọc kỹ hướng dẫn của từng bài."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Да, и пи́сьменное зада́ние снача́ла писа́ть в черновике́. А е́сли сдам, хочу́ поступа́ть в магистрату́ру.",
+        "vi": "Ừ, và bài viết thì viết ra nháp trước. Nếu đỗ, mình muốn học thạc sĩ."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Ты обяза́тельно дости́гнешь свое́й це́ли! Я в тебя́ ве́рю.",
+        "vi": "Cậu nhất định sẽ đạt được mục tiêu! Mình tin cậu."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо, О́ля. Без тебя́ мне бы́ло бы гора́здо трудне́е.",
+        "vi": "Cảm ơn Olya. Không có cậu thì mình đã khó khăn hơn nhiều."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Ôn toàn bộ B1: chọn cấu trúc theo ý",
+      "id": "b1-30.g.b1-review",
+      "summary": "Khi viết hoặc nói ở B1, hãy tự hỏi mình muốn diễn đạt ý gì, rồi chọn cấu trúc. Giải thích danh từ → кото́рый (đúng giống, số của danh từ, cách theo vai trò trong mệnh đề). Mục đích hoặc mong muốn người khác làm → что́бы (+ nguyên thể nếu cùng chủ ngữ, + quá khứ nếu khác). Điều không có thật → е́сли бы + quá khứ. «Được…», «người ta…» → НСВ + -ся hoặc ngôi 3 số nhiều. Đi đến, rời, đi qua → động từ chuyển động có tiền tố. So sánh → -ее + cách 2 hoặc чем. Nhượng bộ → хотя́, несмотря́ на. Nguyên nhân → потому́ что, так как, из-за, благодаря́.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ý muốn nói → cấu trúc B1",
+          "head": ["Ý", "Cấu trúc", "Ví dụ", "Unit"],
+          "rows": [
+            ["giải thích người, vật", "кото́рый", "Подру́га, с кото́рой я живу́, — ру́сская.", "B1-05"],
+            ["mục đích, nhờ vả", "что́бы", "Я хочу́, что́бы ты пришла́.", "B1-17"],
+            ["điều không có thật", "е́сли бы + quá khứ", "Е́сли бы я зна́ла, я бы помогла́.", "B1-16"],
+            [
+              "«được», «người ta»",
+              "НСВ + -ся; ngôi 3 số nhiều",
+              "Здесь говоря́т по-ру́сски.",
+              "B1-18, B1-22"
+            ],
+            [
+              "đến, rời, qua",
+              "động từ chuyển động + tiền tố",
+              "Мы прие́хали, а она́ уже́ ушла́.",
+              "B1-09…B1-13"
+            ],
+            ["so sánh", "-ее + cách 2 / чем", "Вода́ поле́знее со́ка.", "B1-25"],
+            ["nhượng bộ", "хотя́, несмотря́ на", "Хотя́ бы́ло хо́лодно, мы гуля́ли.", "B1-21"],
+            [
+              "nguyên nhân",
+              "из-за, благодаря́, так как",
+              "Благодаря́ подру́ге я не потеря́лась.",
+              "B1-24"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Ba lỗi hay gặp nhất ở B1",
+          "text": "1) Sai cách của кото́рый (dùng cách 1 cho mọi chỗ). 2) Chọn sai thể sau не на́до, нельзя́ và trong mệnh lệnh phủ định. 3) Dùng идти́ / е́хать lẫn lộn khi có tiền tố: прийти́ (đi bộ), прие́хать (đi xe)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Подру́га, с кото́рой я живу́, — ру́сская.",
+              "vi": "Người bạn mà mình ở cùng là người Nga."
+            },
+            {
+              "ru": "Е́сли бы не ты, мне бы́ло бы гора́здо трудне́е.",
+              "vi": "Nếu không có cậu, mình đã khó khăn hơn nhiều."
+            },
+            {
+              "ru": "Хотя́ бы́ло тру́дно, я не сдала́сь.",
+              "vi": "Dù khó khăn, mình đã không bỏ cuộc."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng cùng một «mà», «để», «nếu» cho nhiều ý. Tiếng Nga tách rõ: кото́рый (mà — giải thích), что́бы (để), е́сли / е́сли бы (nếu có thật / không có thật).",
+        "Tiếng Việt không biến đổi từ, nên khi ôn hãy tập trung vào ĐUÔI: đuôi cách, đuôi động từ, đuôi so sánh."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Thi ТРКИ-1: cấu trúc đề và mẹo làm bài",
+      "id": "b1-30.g.torfl-tips",
+      "summary": "Bài thi cấp độ B1 (ТРКИ-1) gồm năm phần thi: Từ vựng – Ngữ pháp, Đọc, Nghe, Viết, Nói. Mỗi phần chấm riêng; cần đạt ngưỡng ở từng phần, không bù điểm phần này cho phần kia. Mẹo chung: đọc kỹ инстру́кция, phân bố thời gian, viết nháp (чернови́к) rồi chép vào бланк, không bỏ trống câu trắc nghiệm (đoán theo ngữ cảnh), đọc lại bài viết để kiểm tra đuôi.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Năm phần thi và mẹo",
+          "head": ["Phần", "Làm gì", "Mẹo"],
+          "rows": [
+            [
+              "Ле́ксика. Грамма́тика",
+              "chọn đáp án đúng trong câu",
+              "Xem từ đi trước và sau chỗ trống: giới từ nào, động từ đòi cách nào."
+            ],
+            [
+              "Чте́ние",
+              "đọc bài, trả lời trắc nghiệm",
+              "Đọc câu hỏi trước, rồi tìm thông tin trong bài; không cần hiểu từng từ."
+            ],
+            [
+              "Ауди́рование",
+              "nghe hội thoại, thông báo",
+              "Bài nghe thường chỉ phát một hoặc hai lần: đọc câu hỏi trước khi nghe."
+            ],
+            [
+              "Письмо́",
+              "viết thư hoặc bài ngắn theo đề",
+              "Trả lời đủ mọi ý đề yêu cầu; dùng từ nối; viết nháp trước."
+            ],
+            [
+              "Говоре́ние",
+              "hội thoại theo tình huống, kể, nêu ý kiến",
+              "Nói thành câu đầy đủ, dùng từ nối; không biết từ thì diễn đạt cách khác."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Ngưỡng đạt",
+          "text": "Theo quy định thường được công bố, mỗi phần cần đạt khoảng 66% số điểm. Thời gian, số câu và ngưỡng có thể thay đổi: luôn xem quy định mới nhất của trung tâm thi trước khi đăng ký."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đề trong app là đề tự soạn",
+          "text": "Bài thi thử ТРКИ-1 trong app chỉ mô phỏng định dạng, không phải đề thi thật."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Внима́тельно прочита́йте инстру́кцию к ка́ждому зада́нию.",
+              "vi": "Hãy đọc kỹ hướng dẫn của từng bài."
+            },
+            {
+              "ru": "На экза́мене на́до пра́вильно распредели́ть вре́мя.",
+              "vi": "Khi thi cần phân bố thời gian hợp lý."
+            },
+            {
+              "ru": "Е́сли не зна́ешь отве́т, попро́буй угада́ть по конте́ксту.",
+              "vi": "Nếu không biết đáp án, hãy thử đoán theo ngữ cảnh."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Thi ở Việt Nam thường tính tổng điểm. ТРКИ tính từng phần: giỏi ngữ pháp nhưng yếu nghe vẫn có thể trượt phần nghe."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ôn ngữ điệu: ИК-1 đến ИК-5",
+    "id": "b1-30.pr.ik-review",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "ИК-1: câu kể, giọng hạ ở âm tiết nhấn cuối. ИК-2: câu hỏi có từ để hỏi, lời gọi, nhấn mạnh; giọng mạnh ở từ được nhấn. ИК-3: câu hỏi có/không và phần chưa hết câu; giọng vọt lên ở âm tiết nhấn. ИК-4: câu hỏi nối «А…?», giọng hạ rồi lên dần. ИК-5: cảm thán với како́й, как; giọng lên và giữ cao."
+      },
+      {
+        "kind": "p",
+        "text": "Trong phần thi Nói, giám khảo đánh giá cả ngữ điệu: câu hỏi có/không mà đọc bằng ИК-1 nghe như câu kể."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt đổi thanh ở từng tiếng; tiếng Nga đổi giọng ở cả câu, tập trung vào một âm tiết nhấn. Khi luyện, hãy tìm âm tiết nhấn của từ mang ý chính trước."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Я гото́влюсь к экза́мену.",
+        "vi": "Mình đang ôn thi.",
+        "ik": [
+          {
+            "word": "экза́мену",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "Как ты гото́вишься к экза́мену?",
+        "vi": "Cậu ôn thi thế nào?",
+        "ik": [
+          {
+            "word": "Как",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Ты волну́ешься?",
+        "vi": "Cậu có hồi hộp không?",
+        "ik": [
+          {
+            "word": "волну́ешься",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "ru": "А ты?",
+        "vi": "Còn cậu?",
+        "ik": [
+          {
+            "word": "ты",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "ru": "Како́й ты молоде́ц!",
+        "vi": "Cậu giỏi quá!",
+        "ik": [
+          {
+            "word": "Како́й",
+            "type": 5
+          },
+          {
+            "word": "молоде́ц",
+            "type": 5
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-30.p16", "b1-30.p17", "b1-30.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-30.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "чернови́к",
+          "right": "bản nháp"
+        },
+        {
+          "left": "бланк",
+          "right": "phiếu trả lời"
+        },
+        {
+          "left": "инстру́кция",
+          "right": "hướng dẫn"
+        },
+        {
+          "left": "сертифика́т",
+          "right": "chứng chỉ"
+        },
+        {
+          "left": "волне́ние",
+          "right": "sự hồi hộp"
+        },
+        {
+          "left": "уве́ренность",
+          "right": "sự tự tin"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "схо́дство",
+          "right": "điểm giống nhau"
+        },
+        {
+          "left": "разли́чие",
+          "right": "điểm khác nhau"
+        },
+        {
+          "left": "гостеприи́мство",
+          "right": "lòng hiếu khách"
+        },
+        {
+          "left": "чужо́й",
+          "right": "xa lạ"
+        },
+        {
+          "left": "втора́я ро́дина",
+          "right": "quê hương thứ hai"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "text": "Подру́га, с [[0]] я живу́, — ру́сская.",
+      "translation": "Người bạn mà mình ở cùng là người Nga.",
+      "gaps": [
+        {
+          "answers": ["кото́рой"],
+          "options": ["кото́рой", "кото́рая", "кото́рую"],
+          "traps": [
+            {
+              "answer": "кото́рая",
+              "explain": "с + cách 5: кото́рой."
+            },
+            {
+              "answer": "кото́рую",
+              "explain": "кото́рую là cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p04",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "text": "Я хочу́, что́бы ты [[0]] ко мне.",
+      "translation": "Mình muốn cậu đến chỗ mình.",
+      "gaps": [
+        {
+          "answers": ["пришла́", "пришёл"],
+          "options": ["пришла́", "придёшь", "прийти́"],
+          "traps": [
+            {
+              "answer": "придёшь",
+              "explain": "Khác chủ ngữ sau что́бы → quá khứ."
+            },
+            {
+              "answer": "прийти́",
+              "explain": "Nguyên thể chỉ khi cùng chủ ngữ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "text": "Е́сли бы я зна́ла, я бы [[0]].",
+      "translation": "Nếu mình biết thì mình đã giúp.",
+      "gaps": [
+        {
+          "answers": ["помогла́"],
+          "options": ["помогла́", "помогу́", "помога́ю"],
+          "traps": [
+            {
+              "answer": "помогу́",
+              "explain": "Sau бы động từ ở quá khứ."
+            },
+            {
+              "answer": "помога́ю",
+              "explain": "Sau бы động từ ở quá khứ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p06",
+      "type": "gap",
+      "instruction": "Chọn động từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "text": "Мы [[0]] на по́езде в семь утра́.",
+      "translation": "Chúng mình đến bằng tàu lúc bảy giờ sáng.",
+      "gaps": [
+        {
+          "answers": ["прие́хали"],
+          "options": ["прие́хали", "пришли́", "уе́хали"],
+          "traps": [
+            {
+              "answer": "пришли́",
+              "explain": "Đi bằng tàu → прие́хать."
+            },
+            {
+              "answer": "уе́хали",
+              "explain": "у-: rời đi, không phải đến."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "text": "[[0]] подру́ге я не потеря́лась.",
+      "translation": "Nhờ bạn mà mình không bị lạc.",
+      "gaps": [
+        {
+          "answers": ["Благодаря́"],
+          "options": ["Благодаря́", "Из-за", "Хотя́"],
+          "traps": [
+            {
+              "answer": "Из-за",
+              "explain": "из-за: nguyên nhân xấu, đi với cách 2."
+            },
+            {
+              "answer": "Хотя́",
+              "explain": "хотя́ mở mệnh đề nhượng bộ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p08",
+      "type": "gap",
+      "instruction": "Chọn thể đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "text": "Не [[0]] дверь, пожа́луйста!",
+      "translation": "Làm ơn đừng mở cửa!",
+      "gaps": [
+        {
+          "answers": ["открыва́й"],
+          "options": ["открыва́й", "откро́й"],
+          "traps": [
+            {
+              "answer": "откро́й",
+              "explain": "Mệnh lệnh phủ định thường dùng НСВ: не открыва́й."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.torfl-tips",
+      "difficulty": 2,
+      "text": "Я дости́гла свое́й [[0]].",
+      "translation": "Mình đã đạt được mục tiêu.",
+      "gaps": [
+        {
+          "answers": ["це́ли"],
+          "options": ["це́ли", "цель", "це́лью"],
+          "traps": [
+            {
+              "answer": "цель",
+              "explain": "дости́чь + cách 2: це́ли."
+            },
+            {
+              "answer": "це́лью",
+              "explain": "Cách 5 không đi với дости́чь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.torfl-tips",
+      "difficulty": 2,
+      "text": "В отли́чие от [[0]], в Росси́и холо́дная зима́.",
+      "translation": "Khác với Việt Nam, ở Nga mùa đông lạnh.",
+      "gaps": [
+        {
+          "answers": ["Вьетна́ма"],
+          "options": ["Вьетна́ма", "Вьетна́м", "Вьетна́ме"],
+          "traps": [
+            {
+              "answer": "Вьетна́м",
+              "explain": "от + cách 2."
+            },
+            {
+              "answer": "Вьетна́ме",
+              "explain": "Cách 6 đi với в, на, о."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p11",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "source": "Я живу́ с подру́гой. Она́ ру́сская.",
+      "task": "Nối thành một câu với кото́рый.",
+      "answers": [
+        "Подру́га, с кото́рой я живу́, ру́сская.",
+        "Подру́га, с кото́рой я живу́, — ру́сская.",
+        "Я живу́ с подру́гой, кото́рая ру́сская."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p12",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "source": "Я не зна́ла. Поэ́тому я не помогла́.",
+      "task": "Viết lại bằng câu điều kiện không có thật (е́сли бы…).",
+      "answers": ["Е́сли бы я зна́ла, я бы помогла́.", "Е́сли бы я зна́ла, я помогла́ бы."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p13",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "explain": "Nguyên nhân tốt, đi với cách 3 → благодаря́.",
+      "sentence": "Из-за подру́ге я не потеря́лась.",
+      "errorIndex": 0,
+      "corrections": ["Благодаря́"],
+      "translation": "Nhờ bạn mà mình không bị lạc.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-30.g.torfl-tips",
+      "difficulty": 2,
+      "prompt": "Hãy đọc kỹ hướng dẫn.",
+      "answers": [
+        "Внима́тельно прочита́йте инстру́кцию.",
+        "Прочита́йте инстру́кцию внима́тельно.",
+        "Внима́тельно прочита́й инстру́кцию."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "prompt": "Nước Nga đã trở thành quê hương thứ hai của mình.",
+      "answers": ["Росси́я ста́ла мое́й второ́й ро́диной."],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p16",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Ты волну́ешься?"
+      },
+      "prompt": "Câu này dùng ngữ điệu nào?",
+      "options": [
+        {
+          "text": "ИК-3: câu hỏi có/không",
+          "correct": true,
+          "explain": "Giọng vọt lên ở -ну́-."
+        },
+        {
+          "text": "ИК-1: câu kể",
+          "correct": false,
+          "explain": "Nếu hạ giọng, câu thành «Cậu đang hồi hộp.»"
+        },
+        {
+          "text": "ИК-5: cảm thán",
+          "correct": false,
+          "explain": "Không có како́й, как."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p17",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "чернови́к, черновика́, сертифика́т, уве́ренность, гостеприи́мство, распредели́ть, дости́гла, инстру́кция.",
+      "words": [
+        "чернови́к",
+        "черновика́",
+        "сертифика́т",
+        "уве́ренность",
+        "гостеприи́мство",
+        "распредели́ть",
+        "дости́гла",
+        "инстру́кция"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p18",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Câu «А ты?» (hỏi lại: còn cậu thì sao?) dùng ngữ điệu nào?",
+      "options": [
+        {
+          "text": "ИК-4",
+          "correct": true,
+          "explain": "Câu hỏi nối bắt đầu bằng а: giọng hạ rồi lên dần."
+        },
+        {
+          "text": "ИК-1",
+          "correct": false,
+          "explain": "ИК-1 dùng cho câu kể."
+        },
+        {
+          "text": "ИК-2",
+          "correct": false,
+          "explain": "ИК-2 dùng cho câu hỏi có từ để hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "reading",
+      "grammarPoint": "b1-30.g.torfl-tips",
+      "difficulty": 2,
+      "prompt": "Trong bài thi ТРКИ-1, nếu điểm phần Nghe thấp nhưng phần Ngữ pháp rất cao thì:",
+      "options": [
+        {
+          "text": "Phần Nghe vẫn có thể không đạt",
+          "correct": true,
+          "explain": "Mỗi phần chấm riêng, không bù điểm."
+        },
+        {
+          "text": "Điểm Ngữ pháp bù cho phần Nghe",
+          "correct": false,
+          "explain": "ТРКИ không cộng điểm giữa các phần."
+        },
+        {
+          "text": "Không cần thi phần Nghe",
+          "correct": false,
+          "explain": "Cả năm phần đều bắt buộc."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p20",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Лан, ско́ро экза́мен. Ты волну́ешься?",
+        "Немно́го. Но я гото́влюсь уже́ три ме́сяца.",
+        "А что бы́ло са́мым тру́дным?",
+        "Падежи́ и глаго́лы движе́ния!",
+        "Спаси́бо, О́ля. Без тебя́ мне бы́ло бы гора́здо трудне́е."
+      ],
+      "translation": [
+        "Lan, sắp thi rồi. Cậu có hồi hộp không?",
+        "Một chút. Nhưng mình đã ôn ba tháng rồi.",
+        "Thế cái gì khó nhất?",
+        "Các cách và động từ chuyển động!",
+        "Cảm ơn Olya. Không có cậu thì mình đã khó khăn hơn nhiều."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Сове́ты пе́ред экза́меном. Накану́не экза́мена не занима́йтесь допоздна́: лу́чше ра́но лечь спать. У́тром хорошо́ поза́втракайте. На экза́мене снача́ла внима́тельно прочита́йте инстру́кцию. Е́сли зада́ние тру́дное, не теря́йте вре́мя: переходи́те к сле́дующему, а пото́м верни́тесь. В конце́ обяза́тельно перечита́йте свои́ отве́ты.",
+      "translation": "Lời khuyên trước kỳ thi. Tối hôm trước đừng học đến khuya: tốt hơn là đi ngủ sớm. Buổi sáng hãy ăn sáng đầy đủ. Khi thi, trước tiên hãy đọc kỹ hướng dẫn. Nếu bài khó, đừng mất thời gian: chuyển sang bài tiếp theo rồi quay lại sau. Cuối giờ nhất định phải đọc lại các câu trả lời.",
+      "statements": [
+        {
+          "text": "Nên học đến khuya vào tối trước kỳ thi.",
+          "answer": "false",
+          "explain": "не занима́йтесь допоздна́."
+        },
+        {
+          "text": "Nếu bài khó thì nên chuyển sang bài khác rồi quay lại.",
+          "answer": "true",
+          "explain": "переходи́те к сле́дующему, а пото́м верни́тесь."
+        },
+        {
+          "text": "Nên mang theo từ điển vào phòng thi.",
+          "answer": "ni",
+          "explain": "Bài không nói về từ điển."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p22",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-30.g.b1-review",
+      "difficulty": 2,
+      "explain": "Đi bằng tàu → прие́хать, không phải прийти́.",
+      "sentence": "Вчера́ я пришла́ из Петербу́рга на по́езде.",
+      "errorIndex": 2,
+      "corrections": ["прие́хала"],
+      "translation": "Hôm qua mình đi tàu từ Petersburg về.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-30.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn muốn cảm ơn gia đình người Nga đã đón bạn đến chơi. Bạn nói:",
+      "options": [
+        {
+          "text": "Спаси́бо за гостеприи́мство!",
+          "correct": true,
+          "explain": "гостеприи́мство: lòng hiếu khách."
+        },
+        {
+          "text": "Спаси́бо за волне́ние!",
+          "correct": false,
+          "explain": "волне́ние: sự hồi hộp."
+        },
+        {
+          "text": "Спаси́бо за инстру́кцию!",
+          "correct": false,
+          "explain": "инстру́кция: hướng dẫn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: thông báo về kỳ thi",
+    "intro": "Cô giáo đọc thông báo cho sinh viên trước kỳ thi.",
+    "audio": [
+      {
+        "ru": "Дороги́е студе́нты! Напомина́ю, что экза́мен ТРКИ-1 начнётся в суббо́ту в де́вять часо́в утра́. Приходи́те зара́нее, за полчаса́. Возьми́те с собо́й па́спорт и ру́чку. Телефо́ны на экза́мене испо́льзовать нельзя́. Снача́ла бу́дет тест по грамма́тике, пото́м чте́ние. По́сле переры́ва — ауди́рование и письмо́. Говоре́ние бу́дет в воскресе́нье. Жела́ю всем успе́ха!",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Các em sinh viên thân mến! Cô nhắc lại: kỳ thi ТРКИ-1 bắt đầu vào thứ bảy lúc chín giờ sáng. Hãy đến sớm, trước nửa tiếng. Mang theo hộ chiếu và bút. Trong giờ thi không được dùng điện thoại. Đầu tiên là bài thi ngữ pháp, sau đó là phần đọc. Sau giờ nghỉ là phần nghe và phần viết. Phần nói sẽ vào chủ nhật. Chúc mọi người thành công!",
+    "exercises": [
+      {
+        "id": "b1-30.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Дороги́е студе́нты! Напомина́ю, что экза́мен ТРКИ-1 начнётся в суббо́ту в де́вять часо́в утра́. Приходи́те зара́нее, за полчаса́. Возьми́те с собо́й па́спорт и ру́чку. Телефо́ны на экза́мене испо́льзовать нельзя́. Снача́ла бу́дет тест по грамма́тике, пото́м чте́ние. По́сле переры́ва — ауди́рование и письмо́. Говоре́ние бу́дет в воскресе́нье. Жела́ю всем успе́ха!",
+          "voice": "baya"
+        },
+        "prompt": "Kỳ thi bắt đầu khi nào?",
+        "options": [
+          {
+            "text": "Thứ bảy, chín giờ sáng",
+            "correct": true,
+            "explain": "в суббо́ту в де́вять часо́в утра́."
+          },
+          {
+            "text": "Chủ nhật, chín giờ sáng",
+            "correct": false,
+            "explain": "Chủ nhật là phần nói."
+          },
+          {
+            "text": "Thứ bảy, tám rưỡi",
+            "correct": false,
+            "explain": "Tám rưỡi là giờ nên có mặt (sớm nửa tiếng)."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Дороги́е студе́нты! Напомина́ю, что экза́мен ТРКИ-1 начнётся в суббо́ту в де́вять часо́в утра́. Приходи́те зара́нее, за полчаса́. Возьми́те с собо́й па́спорт и ру́чку. Телефо́ны на экза́мене испо́льзовать нельзя́. Снача́ла бу́дет тест по грамма́тике, пото́м чте́ние. По́сле переры́ва — ауди́рование и письмо́. Говоре́ние бу́дет в воскресе́нье. Жела́ю всем успе́ха!",
+          "voice": "baya"
+        },
+        "prompt": "Cần mang theo gì?",
+        "options": [
+          {
+            "text": "Hộ chiếu và bút",
+            "correct": true,
+            "explain": "па́спорт и ру́чку."
+          },
+          {
+            "text": "Điện thoại và từ điển",
+            "correct": false,
+            "explain": "Không được dùng điện thoại."
+          },
+          {
+            "text": "Bản nháp và sách",
+            "correct": false,
+            "explain": "Không có ý này."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Дороги́е студе́нты! Напомина́ю, что экза́мен ТРКИ-1 начнётся в суббо́ту в де́вять часо́в утра́. Приходи́те зара́нее, за полчаса́. Возьми́те с собо́й па́спорт и ру́чку. Телефо́ны на экза́мене испо́льзовать нельзя́. Снача́ла бу́дет тест по грамма́тике, пото́м чте́ние. По́сле переры́ва — ауди́рование и письмо́. Говоре́ние бу́дет в воскресе́нье. Жела́ю всем успе́ха!",
+          "voice": "baya"
+        },
+        "prompt": "Phần nói thi khi nào?",
+        "options": [
+          {
+            "text": "Chủ nhật",
+            "correct": true,
+            "explain": "Говоре́ние бу́дет в воскресе́нье."
+          },
+          {
+            "text": "Sau giờ nghỉ ngày thứ bảy",
+            "correct": false,
+            "explain": "Sau giờ nghỉ là nghe và viết."
+          },
+          {
+            "text": "Đầu tiên",
+            "correct": false,
+            "explain": "Đầu tiên là ngữ pháp."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Я дости́гла свое́й це́ли.",
+          "voice": "xenia"
+        },
+        "answers": ["Я дости́гла свое́й це́ли."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: Nga, Việt Nam và tôi",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý ngữ điệu: câu hỏi có/không ИК-3, cảm thán ИК-5.",
+    "lines": [
+      {
+        "ru": "Тогда́ Москва́ была́ для меня́ чужи́м го́родом.",
+        "vi": "Hồi đó Moskva với mình là thành phố xa lạ."
+      },
+      {
+        "ru": "Росси́я ста́ла мое́й второ́й ро́диной.",
+        "vi": "Nước Nga đã trở thành quê hương thứ hai của mình."
+      },
+      {
+        "ru": "В отли́чие от Вьетна́ма, в Росси́и холо́дная зима́.",
+        "vi": "Khác với Việt Nam, ở Nga mùa đông lạnh."
+      },
+      {
+        "ru": "Ру́сские и вьетна́мцы — гостеприи́мные лю́ди.",
+        "vi": "Người Nga và người Việt đều hiếu khách."
+      },
+      {
+        "ru": "Без тебя́ мне бы́ло бы гора́здо трудне́е.",
+        "vi": "Không có cậu thì mình đã khó khăn hơn nhiều."
+      }
+    ],
+    "tasks": [
+      "Kể 2–3 phút về con đường học tiếng Nga của bạn: bắt đầu thế nào, khó nhất là gì, đã đạt được gì, kế hoạch tiếp theo.",
+      "So sánh Nga và Việt Nam: hai điểm giống (схо́дство), hai điểm khác (разли́чие). Dùng в отли́чие от, так же как, а.",
+      "Đóng vai phần thi Nói: trả lời câu hỏi «Почему́ вы у́чите ру́сский язы́к?» bằng ít nhất năm câu có từ nối."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: thư gửi người bạn Nga",
+    "exercises": [
+      {
+        "id": "b1-30.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết thư 100–150 từ cho một người bạn Nga (dạng như phần Viết của ТРКИ-1): kể bạn đã học tiếng Nga bao lâu, cái gì khó, điều gì giúp bạn, nước Nga và Việt Nam giống và khác nhau ở đâu, kế hoạch tương lai. Dùng ít nhất một câu với кото́рый, một câu với е́сли бы và ba từ nối.",
+        "sample": "Дорога́я О́ля! Вот уже́ год, как я учу́ ру́сский язы́к. Снача́ла бы́ло о́чень тру́дно: падежи́, глаго́лы движе́ния, произноше́ние. Во-пе́рвых, мне помогла́ ты, потому́ что ты всегда́ терпели́во исправля́ла мои́ оши́бки. Во-вторы́х, я ка́ждый день смотре́ла ру́сские фи́льмы. Е́сли бы не э́то, я бы не заговори́ла так бы́стро. Росси́я и Вьетна́м о́чень ра́зные: в отли́чие от Вьетна́ма, здесь холо́дная зима́. Тем не ме́нее у нас мно́го схо́дства: мы гостеприи́мные и лю́бим семе́йные пра́здники. Сейча́с я гото́влюсь к экза́мену, кото́рый бу́дет в ма́е. Е́сли сдам, поступлю́ в магистрату́ру. Обнима́ю! Твоя́ Лан.",
+        "sampleTranslation": "Olya thân mến! Đã một năm mình học tiếng Nga. Lúc đầu rất khó: các cách, động từ chuyển động, phát âm. Thứ nhất, cậu đã giúp mình, vì cậu luôn kiên nhẫn sửa lỗi cho mình. Thứ hai, ngày nào mình cũng xem phim Nga. Nếu không có những điều đó, mình đã không nói được nhanh như vậy. Nga và Việt Nam rất khác nhau: khác với Việt Nam, ở đây mùa đông lạnh. Tuy vậy, hai nước có nhiều điểm giống: chúng ta hiếu khách và yêu những ngày lễ gia đình. Giờ mình đang ôn cho kỳ thi vào tháng Năm. Nếu đỗ, mình sẽ học thạc sĩ. Ôm cậu! Lan của cậu.",
+        "criteria": [
+          "Có lời chào và lời kết của thư thân mật.",
+          "Trả lời đủ các ý: thời gian học, khó khăn, điều giúp bạn, giống – khác, kế hoạch.",
+          "Có ít nhất một câu кото́рый, một câu е́сли бы, ba từ nối.",
+          "Từ 100 từ trở lên."
+        ],
+        "minWords": 100,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-30.g.b1-review",
+        "difficulty": 2,
+        "prompt": "Nếu không có cậu, mình đã khó khăn hơn nhiều.",
+        "answers": [
+          "Без тебя́ мне бы́ло бы гора́здо трудне́е.",
+          "Е́сли бы не ты, мне бы́ло бы гора́здо трудне́е."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: người Việt ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Quan hệ giáo dục giữa Việt Nam và Nga có lịch sử lâu dài: từ những năm 1950, rất nhiều sinh viên Việt Nam đã học ở Liên Xô rồi ở Nga, nhiều người trở thành kỹ sư, bác sĩ, nhà khoa học. Ngày nay sinh viên Việt Nam vẫn học ở nhiều thành phố Nga, có học bổng của chính phủ Nga."
+      },
+      {
+        "kind": "p",
+        "text": "Người Nga và người Việt có những điểm chung: coi trọng gia đình, kính trọng người lớn tuổi, hiếu khách, thích mời khách ăn thật nhiều. Khác biệt lớn nhất mà sinh viên Việt thường kể là khí hậu, cách nói thẳng và nhịp sống ở thành phố lớn."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "Lời khuyên",
+        "text": "Cách học tiếng Nga nhanh nhất ở Nga là có bạn Nga: tham gia câu lạc bộ, hoạt động tình nguyện của trường, đi tham quan cùng bạn trong nhóm."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết cấp B1",
+    "table": {
+      "head": ["Chủ đề", "Điểm chính", "Ví dụ"],
+      "rows": [
+        ["кото́рый", "giống, số theo danh từ; cách theo mệnh đề", "Подру́га, с кото́рой я живу́…"],
+        ["что́бы", "mục đích; khác chủ ngữ → quá khứ", "Я хочу́, что́бы ты пришла́."],
+        ["е́сли бы", "điều không có thật", "Е́сли бы я зна́ла, я бы помогла́."],
+        ["-ся bị động", "НСВ + -ся; ngôi 3 số nhiều", "Здесь говоря́т по-ру́сски."],
+        [
+          "chuyển động + tiền tố",
+          "при-, у-, в-, вы-, про-, пере-, под-, от-, до-, с-, раз-",
+          "Мы прие́хали, а она́ ушла́."
+        ],
+        ["số ở các cách", "о́коло двухсо́т, с двумя́ подру́гами", "бо́лее ты́сячи лет"],
+        ["từ nối", "во-пе́рвых, кро́ме того́, таки́м о́бразом", "Таки́м о́бразом, …"],
+        ["ТРКИ-1", "5 phần, chấm riêng từng phần", "Внима́тельно прочита́йте инстру́кцию."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-30.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-30.g.b1-review",
+        "difficulty": 2,
+        "text": "Э́то кни́га, [[0]] я тебе́ говори́ла.",
+        "translation": "Đây là cuốn sách mà mình đã nói với cậu.",
+        "gaps": [
+          {
+            "answers": ["о кото́рой"],
+            "options": ["о кото́рой", "кото́рая", "кото́рую"],
+            "traps": [
+              {
+                "answer": "кото́рая",
+                "explain": "говори́ть о + cách 6: о кото́рой."
+              },
+              {
+                "answer": "кото́рую",
+                "explain": "говори́ть о чём? → о кото́рой."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-30.g.b1-review",
+        "difficulty": 2,
+        "text": "Ма́ма хо́чет, что́бы я [[0]] врачо́м.",
+        "translation": "Mẹ muốn mình trở thành bác sĩ.",
+        "gaps": [
+          {
+            "answers": ["ста́ла", "стал"],
+            "options": ["ста́ла", "стать", "ста́ну"],
+            "traps": [
+              {
+                "answer": "стать",
+                "explain": "Khác chủ ngữ → quá khứ."
+              },
+              {
+                "answer": "ста́ну",
+                "explain": "Sau что́бы không dùng tương lai."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t03",
+        "type": "gap",
+        "instruction": "Chọn động từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-30.g.b1-review",
+        "difficulty": 2,
+        "text": "Она́ [[0]] из ко́мнаты и закры́ла дверь.",
+        "translation": "Cô ấy đi ra khỏi phòng và đóng cửa.",
+        "gaps": [
+          {
+            "answers": ["вы́шла"],
+            "options": ["вы́шла", "вошла́", "пришла́"],
+            "traps": [
+              {
+                "answer": "вошла́",
+                "explain": "в-: đi vào."
+              },
+              {
+                "answer": "пришла́",
+                "explain": "при-: đến."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-30.g.torfl-tips",
+        "difficulty": 1,
+        "text": "Я дости́гла [[0]].",
+        "translation": "Mình đã đạt được mục tiêu.",
+        "gaps": [
+          {
+            "answers": ["це́ли"],
+            "options": ["це́ли", "цель"],
+            "traps": [
+              {
+                "answer": "цель",
+                "explain": "дости́чь + cách 2."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "text": "Снача́ла напиши́ текст в [[0]].",
+        "translation": "Trước tiên hãy viết bài ra nháp.",
+        "gaps": [
+          {
+            "answers": ["черновике́"],
+            "options": ["черновике́", "бла́нке"],
+            "traps": [
+              {
+                "answer": "бла́нке",
+                "explain": "бланк: phiếu trả lời chính thức."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«в отли́чие от Вьетна́ма» nghĩa là:",
+        "options": [
+          {
+            "text": "khác với Việt Nam",
+            "correct": true,
+            "explain": "в отли́чие от + cách 2."
+          },
+          {
+            "text": "giống như Việt Nam",
+            "correct": false,
+            "explain": "Giống như là так же, как."
+          },
+          {
+            "text": "từ Việt Nam",
+            "correct": false,
+            "explain": "Từ Việt Nam là из Вьетна́ма."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-30.g.b1-review",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng?",
+        "options": [
+          {
+            "text": "Е́сли бы я зна́ла, я бы помогла́.",
+            "correct": true,
+            "explain": "е́сли бы + quá khứ, бы + quá khứ."
+          },
+          {
+            "text": "Е́сли бы я зна́ю, я бы помогу́.",
+            "correct": false,
+            "explain": "Sau бы dùng quá khứ."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-30.g.b1-review",
+        "difficulty": 2,
+        "source": "Здесь говоря́т по-ру́сски.",
+        "task": "Viết lại bằng động từ -ся bị động (говори́ться).",
+        "answers": ["Здесь говори́тся по-ру́сски."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-30.g.torfl-tips",
+        "difficulty": 2,
+        "prompt": "Cảm ơn vì đã tiếp đón!",
+        "answers": ["Спаси́бо за гостеприи́мство!"],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-30.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-30.g.b1-review",
+        "difficulty": 2,
+        "explain": "Lời đề nghị lịch sự «đừng làm» dùng НСВ: не закрыва́йте.",
+        "sentence": "Пожа́луйста, не закро́йте дверь.",
+        "errorIndex": 2,
+        "corrections": ["закрыва́йте"],
+        "translation": "Làm ơn đừng đóng cửa.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
