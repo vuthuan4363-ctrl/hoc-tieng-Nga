@@ -1,13 +1,33 @@
 # Tiến độ dự án
 
-## Trạng thái: PR #2 đến #44 đã gộp (A2 đủ 24 Unit, thư viện đọc A2, thi thử Ба́зовый, mã mời ký số, hội thoại nhập vai, công cụ soát câu); B1 đang soạn theo kế hoạch đã duyệt
+## Trạng thái: PR #2 đến #45 đã gộp (A2 đủ 24 Unit, thư viện đọc A2, thi thử Ба́зовый, mã mời ký số, hội thoại nhập vai, công cụ soát câu); B1 đang soạn theo kế hoạch đã duyệt
 
 ## PR đang làm
 
 Chủ dự án yêu cầu (2026-12-27) soạn liên tục hết B1, mỗi khối một nhánh tách từ nhánh trước; gửi link compare của nhánh
 mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 71).
 
-### PR 3b-5 «B1 · Công việc» (nhánh `b1-cong-viec`, tách từ `b1-menh-lenh`)
+### PR 3b-6 «B1 · Truyền thông, môi trường, sức khoẻ» (nhánh `b1-truyen-thong`, tách từ `b1-cong-viec`)
+
+- [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 75): B1-22 «Что пи́шут в газе́тах?» (trật tự từ, thông tin mới cuối câu;
+      НСВ + -ся bị động, ngôi 3 số nhiều «người ta»; по слова́м, по да́нным), B1-23 «Жизнь в Интерне́те» (-то / -нибудь;
+      никто́ не… và не́где, не́когда + nguyên thể), B1-24 «Приро́да и эколо́гия» (из-за, благодаря́, потому́ что, так как;
+      поэ́тому, вот почему́), B1-25 «Здоро́вый о́браз жи́зни» (so sánh đầy đủ: cách 2 / чем, как мо́жно, всё + so sánh hơn,
+      чем… тем…; -е́йший; всех / всего́). Mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu; chỉ giọng nữ;
+      `reviewed: false`.
+- [x] «из-за» viết không dấu ở mọi nơi (lexicon, B1-06, B1-09); bộ kiểm văn bản TTS cho phép «из-за», «из-под» không dấu.
+      Ba từ chuyển từ lexicon B2 về B1-22 (состоя́ться, иссле́дование, обсужда́ться).
+- [x] Soát: validate --strict 0 lỗi, 0 cảnh báo; verify:stress bắt 12 trọng âm sai trong bản nháp (аккау́нт, ка́нала,
+      сорти́рую và các dạng, по́няла, вре́дна, стано́виться, Ха́ное), đã sửa trước khi sinh audio; verify:cross 5 bước 0 cảnh
+      báo chưa xử lý (ghi lý do cho 9 câu dịch ngược do mô hình dịch hụt lời thoại ngắn); Whisper 9592/9819 file đạt
+      (97,7 %); mọi câu mới đều đạt, 7 từ đơn chưa đạt (ходьба́, джаз, по́лдень, ме́нее, пруд, откро́ют, пита́ться), cần nghe
+      lại ở `#/admin/audio`.
+- [x] tsc, lint, prettier, vitest (607), build đều qua; e2e 383 qua, 1 bỏ qua, 2 lỗi ở test ẩn danh (chữ «KHÔNG AI cả» trong B1-23 bị bắt là «AI»); đã viết lại câu, test ẩn danh chạy lại 8/8 qua (375 và 1280 px). Bộ e2e đầy đủ sẽ chạy lại trước khi bàn giao cùng khối 3b-7.
+- [x] Khối duyệt mẫu `b1-truyen-thong` gồm B1-22…B1-25. Ảnh `docs/screenshots/b1-truyen-thong/`.
+- [ ] Văn hoá B1-22…25: 8 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
+- Tiếp theo: khối 3b-7, B1-26…B1-30 và bảng tra B1, nhánh `b1-van-hoa`.
+
+### PR 3b-5 «B1 · Công việc» (PR #45, đã gộp)
 
 - [x] 4 Unit B1 đủ 11 phần (DECISIONS mục 74): B1-18 «Ищу́ рабо́ту» (-ся bị động; hậu tố -тель, -ница, -чик / -щик,
       -ист), B1-19 «В о́фисе» (стоя́ть – ста́вить, лежа́ть – класть, висе́ть – ве́шать; dạng ngắn trạng thái), B1-20
@@ -22,7 +42,7 @@ mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 7
 - [x] Khối duyệt mẫu `b1-cong-viec` gồm B1-18…B1-21. Ảnh `docs/screenshots/b1-cong-viec/`.
 - [ ] Văn hoá B1-18…21: 8 dòng mới «chưa kiểm» trong `docs/sources/b1.md`.
 - [ ] Sau khi nhánh `toc-do-audio-de-bai` gộp: gộp `main` vào nhánh B1, thêm `promptRu` cho câu hỏi B1.
-- Tiếp theo: khối 3b-6, B1-22…B1-25, nhánh `b1-truyen-thong`.
+- Tiếp theo: khối 3b-6 (đã làm, xem trên).
 
 ### PR 3b-4 «B1 · Mệnh lệnh, phủ định, giả định, что́бы» (nhánh `b1-menh-lenh`, tách từ `b1-chuyen-dong-2`)
 

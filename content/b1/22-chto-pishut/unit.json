@@ -1,0 +1,1919 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-22",
+  "level": "b1",
+  "order": 22,
+  "titleRu": "Что пи́шут в газе́тах?",
+  "titleVi": "Báo viết gì? · tin tức, trật tự từ, -ся bị động",
+  "minutes": 60,
+  "art": "interview",
+  "topics": ["tin tức", "báo chí", "sự kiện"],
+  "goals": [
+    "Hiểu tiêu đề và tin ngắn trên báo, bản tin truyền hình.",
+    "Đặt thông tin mới ở cuối câu theo trật tự tự nhiên của tiếng Nga.",
+    "Nói «được…», «người ta…» bằng động từ -ся và động từ số nhiều không chủ ngữ.",
+    "Nêu nguồn tin bằng по слова́м, по да́нным.",
+    "Đọc một tin ngắn với ngắt đoạn và ngữ điệu của người dẫn bản tin."
+  ],
+  "vocab": [
+    {
+      "id": "zagolovok",
+      "ru": "заголо́вок",
+      "ipa": "zəɡɐˈɫovək",
+      "vi": ["tiêu đề (bài báo)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "заголо́вка",
+        "nomPl": "заголо́вки"
+      },
+      "note": "Chú ý: заголо́вок → заголо́вка (о rơi).",
+      "examples": [
+        {
+          "ru": "Я чита́ю то́лько заголо́вки.",
+          "vi": "Mình chỉ đọc tiêu đề thôi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sobytie",
+      "ru": "собы́тие",
+      "ipa": "sɐˈbɨtʲɪje",
+      "vi": ["sự kiện"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "собы́тия",
+        "nomPl": "собы́тия"
+      },
+      "examples": [
+        {
+          "ru": "Э́то гла́вное собы́тие неде́ли.",
+          "vi": "Đây là sự kiện chính của tuần."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vypusk",
+      "ru": "вы́пуск",
+      "ipa": "ˈvɨpʊsk",
+      "vi": ["bản tin, số (báo)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "вы́пуска",
+        "nomPl": "вы́пуски"
+      },
+      "note": "вы́пуск новосте́й: bản tin thời sự.",
+      "examples": [
+        {
+          "ru": "Смотри́те вы́пуск новосте́й в де́вять.",
+          "vi": "Mời xem bản tin lúc chín giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "efir",
+      "ru": "эфи́р",
+      "ipa": "ɪˈfʲir",
+      "vi": ["sóng phát thanh, truyền hình"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "эфи́ра"
+      },
+      "note": "в эфи́ре: đang phát sóng.",
+      "examples": [
+        {
+          "ru": "В эфи́ре вы́пуск новосте́й.",
+          "vi": "Đang phát bản tin thời sự."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "korrespondent",
+      "ru": "корреспонде́нт",
+      "ipa": "kərʲɪspɐnˈdʲent",
+      "vi": ["phóng viên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "корреспонде́нта",
+        "nomPl": "корреспонде́нты"
+      },
+      "note": "е đọc [e] nhưng д trước е vẫn mềm: корреспонде́нт.",
+      "examples": [
+        {
+          "ru": "С на́ми на свя́зи наш корреспонде́нт.",
+          "vi": "Chúng tôi đang kết nối với phóng viên của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "proisshestvie",
+      "ru": "происше́ствие",
+      "ipa": "prəɪˈʂɛstvʲɪje",
+      "vi": ["vụ việc, sự cố"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "происше́ствия",
+        "nomPl": "происше́ствия"
+      },
+      "examples": [
+        {
+          "ru": "Вчера́ в це́нтре бы́ло происше́ствие.",
+          "vi": "Hôm qua ở trung tâm có một sự cố."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mer",
+      "ru": "мэр",
+      "ipa": "mɛr",
+      "vi": ["thị trưởng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "мэ́ра",
+        "nomPl": "мэ́ры"
+      },
+      "examples": [
+        {
+          "ru": "Мэр откры́л но́вый мост.",
+          "vi": "Thị trưởng khánh thành cây cầu mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sostoyatsya",
+      "ru": "состоя́ться",
+      "ipa": "səstɐˈjat͡sə",
+      "vi": ["diễn ra, được tổ chức (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres3pl": "состоя́тся",
+        "pastM": "состоя́лся",
+        "pastF": "состоя́лась",
+        "pastPl": "состоя́лись"
+      },
+      "note": "Chỉ dùng ngôi 3: состои́тся, состоя́тся; состоя́лся, состоя́лась.",
+      "examples": [
+        {
+          "ru": "Конце́рт состои́тся в суббо́ту.",
+          "vi": "Buổi hoà nhạc sẽ diễn ra vào thứ bảy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "issledovanie",
+      "ru": "иссле́дование",
+      "ipa": "ɪˈsʲlʲedəvənʲɪje",
+      "vi": ["nghiên cứu, cuộc khảo sát"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "иссле́дования",
+        "nomPl": "иссле́дования"
+      },
+      "examples": [
+        {
+          "ru": "Иссле́дование показа́ло, что студе́нты ма́ло спят.",
+          "vi": "Nghiên cứu cho thấy sinh viên ngủ ít."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pozhar",
+      "ru": "пожа́р",
+      "ipa": "pɐˈʐar",
+      "vi": ["đám cháy, vụ hoả hoạn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пожа́ра",
+        "nomPl": "пожа́ры"
+      },
+      "examples": [
+        {
+          "ru": "Пожа́р потуши́ли за час.",
+          "vi": "Đám cháy được dập trong một giờ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "postradat",
+      "ru": "пострада́ть",
+      "ipa": "pəstrɐˈdatʲ",
+      "vi": ["bị thương, bị thiệt hại (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "пострада́ю",
+        "pres2sg": "пострада́ешь",
+        "pres3pl": "пострада́ют",
+        "pastM": "пострада́л",
+        "pastF": "пострада́ла",
+        "pastPl": "пострада́ли"
+      },
+      "note": "пострада́ю, пострада́ешь. Câu hay gặp trong tin: Никто́ не пострада́л.",
+      "examples": [
+        {
+          "ru": "Никто́ не пострада́л.",
+          "vi": "Không ai bị thương."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obyavit",
+      "ru": "объяви́ть",
+      "ipa": "ɐbjɪˈvʲitʲ",
+      "vi": ["thông báo, công bố (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "объявлю́",
+        "pres2sg": "объя́вишь",
+        "pres3pl": "объя́вят",
+        "pastM": "объяви́л",
+        "pastF": "объяви́ла",
+        "pastPl": "объяви́ли"
+      },
+      "note": "объявлю́, объя́вишь. объяви́ть о (cách 6). ъ tách: [ɐbj]. НСВ: объявля́ть.",
+      "examples": [
+        {
+          "ru": "Мэ́рия объяви́ла о ремо́нте мо́ста.",
+          "vi": "Toà thị chính thông báo về việc sửa cầu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ozhidatsya",
+      "ru": "ожида́ться",
+      "ipa": "ɐʐɨˈdat͡sə",
+      "vi": ["được dự kiến, sắp có (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres3pl": "ожида́ются",
+        "pastM": "ожида́лся",
+        "pastF": "ожида́лась",
+        "pastPl": "ожида́лись"
+      },
+      "note": "Chỉ dùng ngôi 3: ожида́ется, ожида́ются. -ся mang nghĩa bị động.",
+      "examples": [
+        {
+          "ru": "За́втра ожида́ется снег.",
+          "vi": "Ngày mai dự kiến có tuyết."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "obsuzhdatsya",
+      "ru": "обсужда́ться",
+      "ipa": "əpsʊʐˈdat͡sə",
+      "vi": ["được thảo luận (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres3pl": "обсужда́ются",
+        "pastM": "обсужда́лся",
+        "pastF": "обсужда́лась",
+        "pastPl": "обсужда́лись"
+      },
+      "note": "обсужда́ется, обсужда́ются. -ся bị động của обсужда́ть.",
+      "examples": [
+        {
+          "ru": "В статье́ обсужда́ется пробле́ма тра́нспорта.",
+          "vi": "Bài báo bàn về vấn đề giao thông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "provoditsya",
+      "ru": "проводи́ться",
+      "ipa": "prəvɐˈdʲit͡sə",
+      "vi": ["được tổ chức, được tiến hành (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres3pl": "прово́дятся",
+        "pastM": "проводи́лся",
+        "pastF": "проводи́лась",
+        "pastPl": "проводи́лись"
+      },
+      "note": "прово́дится, прово́дятся. Chú ý trọng âm lùi: проводи́ться → прово́дится.",
+      "examples": [
+        {
+          "ru": "Фестива́ль прово́дится ка́ждый год.",
+          "vi": "Lễ hội được tổ chức hằng năm."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "mestnyj",
+      "ru": "ме́стный",
+      "ipa": "ˈmʲesnɨj",
+      "vi": ["địa phương"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ме́стная",
+        "neut": "ме́стное",
+        "plural": "ме́стные"
+      },
+      "note": "т không đọc: [ˈmʲesnɨj].",
+      "examples": [
+        {
+          "ru": "Я чита́ю ме́стные но́вости.",
+          "vi": "Mình đọc tin địa phương."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vremenno",
+      "ru": "вре́менно",
+      "ipa": "ˈvrʲemʲɪnːə",
+      "vi": ["tạm thời"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Ста́нция вре́менно закры́та.",
+          "vi": "Nhà ga tạm thời đóng cửa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "intervyu",
+      "ru": "интервью́",
+      "ipa": "ɪntɛrˈvʲju",
+      "vi": ["cuộc phỏng vấn (báo chí)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "интервью́"
+      },
+      "note": "Không biến đổi: интервью́ ở mọi cách. дать интервью́: trả lời phỏng vấn.",
+      "examples": [
+        {
+          "ru": "Она́ дала́ интервью́ газе́те.",
+          "vi": "Cô ấy trả lời phỏng vấn một tờ báo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-dannym",
+      "ru": "по да́нным",
+      "ipa": "pə ˈdanːɨm",
+      "vi": ["theo số liệu (của…)"],
+      "pos": "phrase",
+      "note": "по да́нным + cách 2: по да́нным учёных.",
+      "examples": [
+        {
+          "ru": "По да́нным мэ́рии, в па́рке бы́ло пять ты́сяч челове́к.",
+          "vi": "Theo số liệu của toà thị chính, trong công viên có năm nghìn người."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "po-slovam",
+      "ru": "по слова́м",
+      "ipa": "pə sɫɐˈvam",
+      "vi": ["theo lời (của…)"],
+      "pos": "phrase",
+      "note": "по слова́м + cách 2: по слова́м врача́.",
+      "examples": [
+        {
+          "ru": "По слова́м мэ́ра, мост откро́ют в ию́не.",
+          "vi": "Theo lời thị trưởng, cầu sẽ thông xe vào tháng Sáu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "festival",
+      "ru": "фестива́ль",
+      "ipa": "fʲɪstʲɪˈvalʲ",
+      "vi": ["lễ hội, liên hoan"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "фестива́ля",
+        "nomPl": "фестива́ли"
+      },
+      "examples": [
+        {
+          "ru": "В го́роде прохо́дит фестива́ль джа́за.",
+          "vi": "Thành phố đang có liên hoan nhạc jazz."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "uchastnik",
+      "ru": "уча́стник",
+      "ipa": "ʊˈt͡ɕasnʲɪk",
+      "vi": ["người tham gia"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "уча́стника",
+        "nomPl": "уча́стники"
+      },
+      "note": "т không đọc: [ʊˈt͡ɕasnʲɪk]. Nữ: уча́стница.",
+      "examples": [
+        {
+          "ru": "Уча́стники прие́хали из ра́зных стран.",
+          "vi": "Những người tham gia đến từ nhiều nước."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "meropriyatie",
+      "ru": "мероприя́тие",
+      "ipa": "mʲɪrəprʲɪˈjatʲɪje",
+      "vi": ["hoạt động, sự kiện (tổ chức)"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "мероприя́тия",
+        "nomPl": "мероприя́тия"
+      },
+      "examples": [
+        {
+          "ru": "Мероприя́тие начнётся в по́лдень.",
+          "vi": "Sự kiện bắt đầu lúc giữa trưa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dvizhenie",
+      "ru": "движе́ние",
+      "ipa": "dvʲɪˈʐɛnʲɪje",
+      "vi": ["giao thông; chuyển động"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "движе́ния",
+        "nomPl": "движе́ния"
+      },
+      "examples": [
+        {
+          "ru": "В це́нтре сего́дня большо́е движе́ние.",
+          "vi": "Hôm nay ở trung tâm xe cộ rất đông."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "snegopad",
+      "ru": "снегопа́д",
+      "ipa": "snʲɪɡɐˈpat",
+      "vi": ["trận tuyết rơi dày"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "снегопа́да",
+        "nomPl": "снегопа́ды"
+      },
+      "examples": [
+        {
+          "ru": "Вчера́ был си́льный снегопа́д.",
+          "vi": "Hôm qua tuyết rơi rất dày."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Sáng nay báo viết gì?",
+    "situation": "Buổi sáng trong bếp ký túc xá. Masha đọc tin trên điện thoại và kể cho Lan nghe.",
+    "speakers": [
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng phòng",
+        "voice": "baya"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "masha",
+        "ru": "Лан, ты чита́ла сего́дняшние но́вости?",
+        "vi": "Lan ơi, cậu đọc tin hôm nay chưa?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "То́лько заголо́вки. Что пи́шут?",
+        "vi": "Mới đọc tiêu đề thôi. Báo viết gì thế?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "В на́шем райо́не откры́лась но́вая библиоте́ка. Мероприя́тие состоя́лось вчера́, был мэр.",
+        "vi": "Ở quận mình vừa mở một thư viện mới. Lễ khai trương diễn ra hôm qua, có cả thị trưởng."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Здо́рово! А где она́ нахо́дится?",
+        "vi": "Hay quá! Thế nó ở đâu?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ря́дом с метро́. Вот, пи́шут: «Библиоте́ка рабо́тает без выходны́х».",
+        "vi": "Gần ga tàu điện ngầm. Đây, báo viết: «Thư viện làm việc không nghỉ ngày nào»."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Отли́чно, бу́ду там занима́ться. А что ещё?",
+        "vi": "Tuyệt, mình sẽ ra đó học. Còn tin gì nữa?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Вчера́ но́чью на у́лице Пу́шкина был пожа́р. К сча́стью, никто́ не пострада́л.",
+        "vi": "Đêm qua ở phố Pushkin có cháy. May mà không ai bị thương."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ой! А э́то не там, где живёт Ди́ма?",
+        "vi": "Ôi! Có phải chỗ Dima ở không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Нет, Ди́ма живёт в друго́м райо́не. Не волну́йся.",
+        "vi": "Không, Dima ở quận khác. Đừng lo."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́. А пого́ду пи́шут?",
+        "vi": "Thế thì tốt. Có dự báo thời tiết không?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Да. За́втра ожида́ется снегопа́д, поэ́тому на доро́гах бу́дут про́бки.",
+        "vi": "Có. Ngày mai dự kiến tuyết rơi dày, nên đường sẽ tắc."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Зна́чит, за́втра пое́ду на метро́. Спаси́бо за но́вости!",
+        "vi": "Vậy mai mình đi tàu điện ngầm. Cảm ơn cậu đã kể tin!"
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Trật tự từ: thông tin cũ trước, thông tin mới sau",
+      "id": "b1-22.g.word-order",
+      "summary": "Tiếng Nga có trật tự từ khá tự do, nhưng không tuỳ tiện: phần đã biết đứng đầu, phần MỚI đứng cuối câu và mang trọng tâm ngữ điệu. Câu trả lời cho «Где откры́лась библиоте́ка?» là «Библиоте́ка откры́лась в на́шем райо́не». Câu trả lời cho «Что откры́лось в на́шем райо́не?» là «В на́шем райо́не откры́лась библиоте́ка». Trong tin tức, khi báo một sự việc mới, câu thường bắt đầu bằng nơi chốn hoặc thời gian, rồi đến động từ, chủ ngữ đứng cuối: «Вчера́ в це́нтре произошёл пожа́р».",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Cùng một sự việc, hai trật tự",
+          "head": ["Câu hỏi", "Câu trả lời (phần mới in cuối)"],
+          "rows": [
+            ["Где откры́лась библиоте́ка?", "Библиоте́ка откры́лась в на́шем райо́не."],
+            ["Что откры́лось в на́шем райо́не?", "В на́шем райо́не откры́лась библиоте́ка."],
+            ["Когда́ состоя́лся конце́рт?", "Конце́рт состоя́лся вчера́."],
+            ["Что состоя́лось вчера́?", "Вчера́ состоя́лся конце́рт."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Mẫu câu của tin tức",
+          "text": "Thời gian / nơi chốn + động từ + chủ ngữ: Вчера́ в Москве́ откры́лся фестива́ль. В го́роде ожида́ется снегопа́д. Chủ ngữ đứng sau động từ vì nó là thông tin mới."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đặt sai chỗ làm đổi nghĩa nhấn mạnh",
+          "text": "«Фестива́ль откры́лся в Москве́» trả lời câu hỏi «ở đâu?». Nếu người nghe chưa biết gì về lễ hội, câu tự nhiên hơn là «В Москве́ откры́лся фестива́ль»."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Вчера́ в це́нтре произошёл пожа́р.",
+              "vi": "Hôm qua ở trung tâm xảy ra một vụ cháy."
+            },
+            {
+              "ru": "В на́шем райо́не откры́лась библиоте́ка.",
+              "vi": "Ở quận mình vừa mở một thư viện."
+            },
+            {
+              "ru": "Библиоте́ка откры́лась в на́шем райо́не.",
+              "vi": "Thư viện mở ở quận mình (chứ không phải nơi khác)."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt giữ trật tự chủ ngữ trước động từ và dùng từ như «thì», «là», «chính», «có» để nhấn mạnh: «Ở quận mình CÓ một thư viện mới mở». Tiếng Nga không cần từ thêm: chỉ cần đưa phần mới xuống cuối câu.",
+        "Câu kiểu «Có một vụ cháy xảy ra ở trung tâm» tương ứng với mẫu Nga «В це́нтре произошёл пожа́р»: chữ «có» của tiếng Việt báo hiệu thông tin mới, tiếng Nga dùng vị trí cuối câu."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Nói «được…», «người ta…» trong tin tức",
+      "id": "b1-22.g.passive-news",
+      "summary": "Tin tức thường không nói ai làm. Có hai cách: (1) động từ НСВ + -ся ở ngôi 3 mang nghĩa bị động: Фестива́ль прово́дится ка́ждый год. В статье́ обсужда́ется пробле́ма. За́втра ожида́ется снег. (2) động từ ngôi 3 số nhiều không có chủ ngữ («người ta»): В це́нтре постро́или но́вый мост. Пожа́р потуши́ли за час. Cách (2) dùng được với cả СВ và НСВ, rất thường gặp trong lời nói. Thêm nguồn tin bằng по да́нным, по слова́м + cách 2.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai cách không nêu người làm",
+          "head": ["Cách", "Ví dụ", "Nghĩa"],
+          "rows": [
+            [
+              "НСВ + -ся (ngôi 3)",
+              "Фестива́ль прово́дится ка́ждый год.",
+              "Lễ hội được tổ chức hằng năm."
+            ],
+            ["НСВ + -ся (ngôi 3)", "За́втра ожида́ется снег.", "Ngày mai dự kiến có tuyết."],
+            [
+              "ngôi 3 số nhiều, không chủ ngữ",
+              "В це́нтре постро́или мост.",
+              "Người ta đã xây một cây cầu ở trung tâm."
+            ],
+            [
+              "ngôi 3 số nhiều, không chủ ngữ",
+              "Пожа́р потуши́ли за час.",
+              "Đám cháy được dập trong một giờ."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Nguồn tin: по да́нным, по слова́м",
+          "text": "по да́нным + cách 2 (số liệu): по да́нным учёных. по слова́м + cách 2 (lời nói): по слова́м мэ́ра. Đặt ở đầu câu, ngăn bằng dấu phẩy."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không thêm они́",
+          "text": "Khi nói «người ta», KHÔNG thêm они́: «В це́нтре постро́или мост», không nói «Они́ постро́или мост» (câu này có nghĩa là một nhóm người cụ thể đã xây)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Фестива́ль прово́дится ка́ждый год.",
+              "vi": "Lễ hội được tổ chức hằng năm."
+            },
+            {
+              "ru": "Пожа́р потуши́ли за час.",
+              "vi": "Đám cháy được dập trong một giờ."
+            },
+            {
+              "ru": "По слова́м мэ́ра, мост откро́ют в ию́не.",
+              "vi": "Theo lời thị trưởng, cầu sẽ thông xe vào tháng Sáu."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng «được», «bị» hoặc «người ta»: «Đám cháy được dập», «Người ta xây cầu». Tiếng Nga không có từ «được» riêng: dùng đuôi -ся hoặc động từ số nhiều không có chủ ngữ.",
+        "Chữ «bị» (ý không may) không có trong tiếng Nga; «пострада́ть» tự nó đã mang nghĩa «bị thương, bị thiệt hại»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Ngữ điệu đọc tin",
+    "id": "b1-22.pr.news",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Người dẫn bản tin đọc câu dài thành từng đoạn ngắn. Đoạn giữa câu thường kết thúc bằng giọng hơi lên hoặc giữ ngang (ИК-3 nhẹ, ИК-4), đoạn cuối hạ xuống rõ ở âm tiết được nhấn của từ mới (ИК-1): Вчера́ в це́нтре | произошёл пожа́р."
+      },
+      {
+        "kind": "p",
+        "text": "Trọng tâm ngữ điệu rơi vào từ mang thông tin mới, thường ở cuối câu. Vì vậy khi đổi trật tự từ, chỗ hạ giọng cũng đổi: В на́шем райо́не | откры́лась библиоте́ка (hạ ở -те́-)."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt đọc tin thường đều giọng, nhấn theo thanh điệu của từng tiếng. Tiếng Nga cần ngắt đoạn rõ và hạ giọng dứt khoát ở cuối câu; nếu không hạ, người nghe tưởng câu chưa xong."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Вчера́ в це́нтре произошёл пожа́р.",
+        "vi": "Hôm qua ở trung tâm xảy ra một vụ cháy.",
+        "ik": [
+          {
+            "word": "пожа́р",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "В на́шем райо́не откры́лась библиоте́ка.",
+        "vi": "Ở quận mình vừa mở một thư viện.",
+        "ik": [
+          {
+            "word": "библиоте́ка",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "За́втра ожида́ется снегопа́д.",
+        "vi": "Ngày mai dự kiến tuyết rơi dày.",
+        "ik": [
+          {
+            "word": "снегопа́д",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "ru": "К сча́стью, никто́ не пострада́л.",
+        "vi": "May mắn là không ai bị thương.",
+        "ik": [
+          {
+            "word": "пострада́л",
+            "type": 1
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-22.p16", "b1-22.p17", "b1-22.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-22.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "заголо́вок",
+          "right": "tiêu đề"
+        },
+        {
+          "left": "собы́тие",
+          "right": "sự kiện"
+        },
+        {
+          "left": "пожа́р",
+          "right": "đám cháy"
+        },
+        {
+          "left": "корреспонде́нт",
+          "right": "phóng viên"
+        },
+        {
+          "left": "уча́стник",
+          "right": "người tham gia"
+        },
+        {
+          "left": "снегопа́д",
+          "right": "tuyết rơi dày"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "состоя́ться",
+          "right": "diễn ra"
+        },
+        {
+          "left": "пострада́ть",
+          "right": "bị thương"
+        },
+        {
+          "left": "объяви́ть",
+          "right": "thông báo"
+        },
+        {
+          "left": "ожида́ться",
+          "right": "được dự kiến"
+        },
+        {
+          "left": "вре́менно",
+          "right": "tạm thời"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p03",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời tự nhiên.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.word-order",
+      "difficulty": 2,
+      "prompt": "Câu hỏi: «Что откры́лось в на́шем райо́не?»",
+      "options": [
+        {
+          "text": "В на́шем райо́не откры́лась библиоте́ка.",
+          "correct": true,
+          "explain": "Phần mới (библиоте́ка) đứng cuối câu."
+        },
+        {
+          "text": "Библиоте́ка откры́лась в на́шем райо́не.",
+          "correct": false,
+          "explain": "Câu này trả lời câu hỏi «ở đâu?», vì phần mới là в на́шем райо́не."
+        },
+        {
+          "text": "Откры́лась в на́шем райо́не библиоте́ка?",
+          "correct": false,
+          "explain": "Đây là câu hỏi, không phải câu trả lời."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p04",
+      "type": "mcq",
+      "instruction": "Chọn câu trả lời tự nhiên.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.word-order",
+      "difficulty": 2,
+      "prompt": "Câu hỏi: «Когда́ состоя́лся конце́рт?»",
+      "options": [
+        {
+          "text": "Конце́рт состоя́лся вчера́.",
+          "correct": true,
+          "explain": "Phần mới là thời gian, đặt cuối câu."
+        },
+        {
+          "text": "Вчера́ состоя́лся конце́рт.",
+          "correct": false,
+          "explain": "Câu này trả lời «Hôm qua có sự kiện gì?»."
+        },
+        {
+          "text": "Состоя́лся конце́рт.",
+          "correct": false,
+          "explain": "Thiếu thông tin được hỏi: khi nào."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p05",
+      "type": "order-words",
+      "instruction": "Sắp xếp thành câu mở đầu bản tin (thông tin mới ở cuối).",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.word-order",
+      "difficulty": 2,
+      "sentence": "Вчера́ в це́нтре произошёл пожа́р.",
+      "translation": "Hôm qua ở trung tâm xảy ra một vụ cháy.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p06",
+      "type": "order-words",
+      "instruction": "Sắp xếp thành câu báo tin mới.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.word-order",
+      "difficulty": 2,
+      "sentence": "В го́роде откры́лся фестива́ль.",
+      "translation": "Trong thành phố đã khai mạc một lễ hội.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 1,
+      "text": "Фестива́ль [[0]] ка́ждый год.",
+      "translation": "Lễ hội được tổ chức hằng năm.",
+      "gaps": [
+        {
+          "answers": ["прово́дится"],
+          "options": ["прово́дится", "прово́дит", "проводи́л"],
+          "traps": [
+            {
+              "answer": "прово́дит",
+              "explain": "прово́дит cần người làm (ai tổ chức). Ở đây lễ hội «được tổ chức» → -ся."
+            },
+            {
+              "answer": "проводи́л",
+              "explain": "Thiếu -ся, và ка́ждый год cần thì hiện tại."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 1,
+      "text": "За́втра [[0]] снег.",
+      "translation": "Ngày mai dự kiến có tuyết.",
+      "gaps": [
+        {
+          "answers": ["ожида́ется"],
+          "options": ["ожида́ется", "ожида́ют", "ожида́ет"],
+          "traps": [
+            {
+              "answer": "ожида́ют",
+              "explain": "Cũng có thể nói «ожида́ют снег» (người ta chờ tuyết), nhưng trong bản tin thời tiết câu chuẩn là ожида́ется."
+            },
+            {
+              "answer": "ожида́ет",
+              "explain": "ожида́ет cần chủ ngữ là người chờ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 2,
+      "text": "Пожа́р [[0]] за час.",
+      "translation": "Đám cháy được dập trong một giờ.",
+      "gaps": [
+        {
+          "answers": ["потуши́ли"],
+          "options": ["потуши́ли", "потуши́л", "потуши́ть"],
+          "traps": [
+            {
+              "answer": "потуши́л",
+              "explain": "Cần số nhiều không chủ ngữ («người ta»): потуши́ли."
+            },
+            {
+              "answer": "потуши́ть",
+              "explain": "Cần động từ chia ở quá khứ, không phải nguyên thể."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 2,
+      "text": "По слова́м [[0]], мост откро́ют в ию́не.",
+      "translation": "Theo lời thị trưởng, cầu sẽ thông xe vào tháng Sáu.",
+      "gaps": [
+        {
+          "answers": ["мэ́ра"],
+          "options": ["мэ́ра", "мэр", "мэ́ру"],
+          "traps": [
+            {
+              "answer": "мэр",
+              "explain": "по слова́м + cách 2: мэ́ра."
+            },
+            {
+              "answer": "мэ́ру",
+              "explain": "по слова́м + cách 2: мэ́ра."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p11",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 2,
+      "text": "В статье́ [[0]] пробле́ма тра́нспорта.",
+      "translation": "Bài báo bàn về vấn đề giao thông.",
+      "gaps": [
+        {
+          "answers": ["обсужда́ется"],
+          "options": ["обсужда́ется", "обсужда́ют", "обсужда́ет"],
+          "traps": [
+            {
+              "answer": "обсужда́ют",
+              "explain": "Chủ ngữ là пробле́ма (số ít) và nó «được bàn» → обсужда́ется."
+            },
+            {
+              "answer": "обсужда́ет",
+              "explain": "Bài báo không phải người bàn; cần -ся."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p12",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 2,
+      "source": "Ка́ждый год фестива́ль прово́дят в ию́ле.",
+      "task": "Viết lại bằng động từ -ся.",
+      "answers": [
+        "Ка́ждый год фестива́ль прово́дится в ию́ле.",
+        "Фестива́ль прово́дится ка́ждый год в ию́ле.",
+        "Фестива́ль прово́дится в ию́ле ка́ждый год."
+      ],
+      "traps": [
+        {
+          "answer": "Ка́ждый год фестива́ль прово́дит в ию́ле.",
+          "explain": "Thiếu -ся: фестива́ль прово́дится."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p13",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 2,
+      "explain": "по да́нным + cách 2: учёных.",
+      "sentence": "По да́нным учёные, студе́нты ма́ло спят.",
+      "errorIndex": 2,
+      "corrections": ["учёных"],
+      "translation": "Theo số liệu của các nhà khoa học, sinh viên ngủ ít.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 2,
+      "prompt": "Không ai bị thương.",
+      "answers": ["Никто́ не пострада́л."],
+      "traps": [
+        {
+          "answer": "Никто́ пострада́л.",
+          "explain": "Tiếng Nga cần phủ định kép: никто́ НЕ пострада́л."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-22.g.word-order",
+      "difficulty": 2,
+      "prompt": "Hôm qua ở trung tâm xảy ra một vụ cháy.",
+      "answers": [
+        "Вчера́ в це́нтре произошёл пожа́р.",
+        "Вчера́ в це́нтре был пожа́р.",
+        "В це́нтре вчера́ произошёл пожа́р."
+      ],
+      "traps": [
+        {
+          "answer": "Пожа́р произошёл вчера́ в це́нтре.",
+          "explain": "Câu đúng ngữ pháp nhưng đặt пожа́р (thông tin mới) ở đầu. Khi báo tin, đưa пожа́р xuống cuối."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p16",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "В на́шем райо́не откры́лась библиоте́ка."
+      },
+      "prompt": "Giọng hạ xuống rõ nhất ở từ nào?",
+      "options": [
+        {
+          "text": "библиоте́ка",
+          "correct": true,
+          "explain": "Thông tin mới ở cuối câu mang ИК-1."
+        },
+        {
+          "text": "райо́не",
+          "correct": false,
+          "explain": "райо́не kết thúc đoạn đầu, giọng chưa hạ hẳn."
+        },
+        {
+          "text": "откры́лась",
+          "correct": false,
+          "explain": "Động từ ở giữa câu, không mang trọng tâm."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p17",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "заголо́вок, собы́тие, происше́ствие, корреспонде́нт, мероприя́тие, снегопа́д, прово́дится, объя́вишь.",
+      "words": [
+        "заголо́вок",
+        "собы́тие",
+        "происше́ствие",
+        "корреспонде́нт",
+        "мероприя́тие",
+        "снегопа́д",
+        "прово́дится",
+        "объя́вишь"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p18",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Khi đọc câu dài «Вчера́ в це́нтре | произошёл пожа́р», người đọc tin làm gì ở chỗ ngắt?",
+      "options": [
+        {
+          "text": "Giữ giọng ngang hoặc hơi lên, rồi hạ hẳn ở пожа́р",
+          "correct": true,
+          "explain": "Đoạn giữa không hạ hẳn; đoạn cuối hạ (ИК-1)."
+        },
+        {
+          "text": "Hạ hẳn giọng ở це́нтре",
+          "correct": false,
+          "explain": "Hạ hẳn ở giữa làm người nghe tưởng câu đã xong."
+        },
+        {
+          "text": "Lên giọng cao ở пожа́р",
+          "correct": false,
+          "explain": "Lên giọng ở cuối thành câu hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p19",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Смотри́те [[0]] новосте́й в де́вять часо́в.",
+      "translation": "Mời xem bản tin lúc chín giờ.",
+      "gaps": [
+        {
+          "answers": ["вы́пуск"],
+          "options": ["вы́пуск", "заголо́вок", "уча́стник"],
+          "traps": [
+            {
+              "answer": "заголо́вок",
+              "explain": "заголо́вок: tiêu đề bài báo."
+            },
+            {
+              "answer": "уча́стник",
+              "explain": "уча́стник: người tham gia."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p20",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Ста́нция вре́менно закры́та» nghĩa là:",
+      "options": [
+        {
+          "text": "Nhà ga tạm thời đóng cửa.",
+          "correct": true,
+          "explain": "вре́менно: tạm thời."
+        },
+        {
+          "text": "Nhà ga đóng cửa vĩnh viễn.",
+          "correct": false,
+          "explain": "вре́менно là tạm thời."
+        },
+        {
+          "text": "Nhà ga đóng cửa đúng giờ.",
+          "correct": false,
+          "explain": "Không nói giờ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p21",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Лан, ты чита́ла сего́дняшние но́вости?",
+        "То́лько заголо́вки. Что пи́шут?",
+        "В на́шем райо́не откры́лась но́вая библиоте́ка.",
+        "Вчера́ но́чью на у́лице Пу́шкина был пожа́р.",
+        "За́втра ожида́ется снегопа́д."
+      ],
+      "translation": [
+        "Lan ơi, cậu đọc tin hôm nay chưa?",
+        "Mới đọc tiêu đề thôi. Báo viết gì thế?",
+        "Ở quận mình vừa mở một thư viện mới.",
+        "Đêm qua ở phố Pushkin có cháy.",
+        "Ngày mai dự kiến tuyết rơi dày."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p22",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В суббо́ту в городско́м па́рке состоя́лся фестива́ль студе́нческих теа́тров. В нём при́няли уча́стие два́дцать коллекти́вов из ра́зных городо́в. По слова́м организа́торов, фестива́ль посети́ли бо́лее трёх ты́сяч челове́к. Сле́дующий фестива́ль пройдёт в Каза́ни.",
+      "translation": "Thứ bảy, tại công viên thành phố đã diễn ra liên hoan các nhà hát sinh viên. Hai mươi đoàn từ nhiều thành phố đã tham gia. Theo lời ban tổ chức, hơn ba nghìn người đã đến xem liên hoan. Liên hoan lần sau sẽ diễn ra ở Kazan.",
+      "statements": [
+        {
+          "text": "Liên hoan diễn ra ở Kazan.",
+          "answer": "false",
+          "explain": "Liên hoan này ở công viên thành phố; lần SAU mới ở Kazan."
+        },
+        {
+          "text": "Có hơn ba nghìn khán giả.",
+          "answer": "true",
+          "explain": "бо́лее трёх ты́сяч челове́к."
+        },
+        {
+          "text": "Vé vào cửa miễn phí.",
+          "answer": "ni",
+          "explain": "Bài không nói về vé."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p23",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-22.g.passive-news",
+      "difficulty": 2,
+      "prompt": "Lễ hội được tổ chức hằng năm.",
+      "answers": [
+        "Фестива́ль прово́дится ка́ждый год.",
+        "Ка́ждый год прово́дится фестива́ль.",
+        "Фестива́ль прово́дят ка́ждый год."
+      ],
+      "traps": [
+        {
+          "answer": "Фестива́ль прово́дит ка́ждый год.",
+          "explain": "Thiếu -ся: прово́дится."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p24",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn kể cho bạn bè một tin vừa đọc. Câu mở đầu tự nhiên là:",
+      "options": [
+        {
+          "text": "Ты слы́шала? В на́шем райо́не откры́лась библиоте́ка.",
+          "correct": true,
+          "explain": "Hỏi gợi chuyện, rồi báo tin với phần mới ở cuối."
+        },
+        {
+          "text": "Библиоте́ка. Откры́лась. Райо́н.",
+          "correct": false,
+          "explain": "Không phải câu hoàn chỉnh."
+        },
+        {
+          "text": "По да́нным мэ́рии, я чита́ю газе́ту.",
+          "correct": false,
+          "explain": "по да́нным dùng để nêu nguồn số liệu, câu này vô nghĩa."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-22.p25",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "text": "Мэ́рия [[0]] о ремо́нте мо́ста.",
+      "translation": "Toà thị chính thông báo về việc sửa cầu.",
+      "gaps": [
+        {
+          "answers": ["объяви́ла"],
+          "options": ["объяви́ла", "пострада́ла", "состоя́лась"],
+          "traps": [
+            {
+              "answer": "пострада́ла",
+              "explain": "пострада́ть: bị thiệt hại."
+            },
+            {
+              "answer": "состоя́лась",
+              "explain": "состоя́ться: diễn ra, không đi với о + cách 6."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: bản tin địa phương",
+    "intro": "Bản tin buổi tối của đài truyền hình thành phố: ba tin ngắn.",
+    "audio": [
+      {
+        "ru": "До́брый ве́чер! В эфи́ре вы́пуск ме́стных новосте́й. Сего́дня в на́шем го́роде откры́лся но́вый мост че́рез ре́ку. На церемо́нии вы́ступил мэр. По его́ слова́м, мост сократи́т вре́мя в доро́ге на два́дцать мину́т. Вчера́ ве́чером в общежи́тии университе́та произошёл пожа́р. Его́ потуши́ли за полчаса́, никто́ не пострада́л. Тепе́рь о пого́де. За́втра ожида́ется снегопа́д, температу́ра — ми́нус пять гра́дусов. Води́телей про́сят быть осторо́жными. До за́втра!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Chào buổi tối! Đây là bản tin địa phương. Hôm nay ở thành phố chúng ta một cây cầu mới qua sông đã được thông xe. Thị trưởng phát biểu tại buổi lễ. Theo lời ông, cây cầu sẽ rút ngắn thời gian đi đường hai mươi phút. Tối qua trong ký túc xá của trường đại học đã xảy ra cháy. Đám cháy được dập trong nửa giờ, không ai bị thương. Bây giờ là thời tiết. Ngày mai dự kiến có tuyết rơi dày, nhiệt độ âm năm độ. Các tài xế được đề nghị lái xe cẩn thận. Hẹn gặp lại ngày mai!",
+    "exercises": [
+      {
+        "id": "b1-22.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "До́брый ве́чер! В эфи́ре вы́пуск ме́стных новосте́й. Сего́дня в на́шем го́роде откры́лся но́вый мост че́рез ре́ку. На церемо́нии вы́ступил мэр. По его́ слова́м, мост сократи́т вре́мя в доро́ге на два́дцать мину́т. Вчера́ ве́чером в общежи́тии университе́та произошёл пожа́р. Его́ потуши́ли за полчаса́, никто́ не пострада́л. Тепе́рь о пого́де. За́втра ожида́ется снегопа́д, температу́ра — ми́нус пять гра́дусов. Води́телей про́сят быть осторо́жными. До за́втра!",
+          "voice": "xenia"
+        },
+        "prompt": "Hôm nay ở thành phố có gì mới?",
+        "options": [
+          {
+            "text": "Một cây cầu mới thông xe",
+            "correct": true,
+            "explain": "откры́лся но́вый мост."
+          },
+          {
+            "text": "Một thư viện mới mở",
+            "correct": false,
+            "explain": "Bản tin không nói thư viện."
+          },
+          {
+            "text": "Một lễ hội khai mạc",
+            "correct": false,
+            "explain": "Không có tin lễ hội."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "До́брый ве́чер! В эфи́ре вы́пуск ме́стных новосте́й. Сего́дня в на́шем го́роде откры́лся но́вый мост че́рез ре́ку. На церемо́нии вы́ступил мэр. По его́ слова́м, мост сократи́т вре́мя в доро́ге на два́дцать мину́т. Вчера́ ве́чером в общежи́тии университе́та произошёл пожа́р. Его́ потуши́ли за полчаса́, никто́ не пострада́л. Тепе́рь о пого́де. За́втра ожида́ется снегопа́д, температу́ра — ми́нус пять гра́дусов. Води́телей про́сят быть осторо́жными. До за́втра!",
+          "voice": "xenia"
+        },
+        "prompt": "Cây cầu giúp rút ngắn thời gian đi đường bao nhiêu?",
+        "options": [
+          {
+            "text": "20 phút",
+            "correct": true,
+            "explain": "на два́дцать мину́т."
+          },
+          {
+            "text": "30 phút",
+            "correct": false,
+            "explain": "30 phút (полчаса́) là thời gian dập lửa."
+          },
+          {
+            "text": "5 phút",
+            "correct": false,
+            "explain": "Năm là nhiệt độ: ми́нус пять."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "До́брый ве́чер! В эфи́ре вы́пуск ме́стных новосте́й. Сего́дня в на́шем го́роде откры́лся но́вый мост че́рез ре́ку. На церемо́нии вы́ступил мэр. По его́ слова́м, мост сократи́т вре́мя в доро́ге на два́дцать мину́т. Вчера́ ве́чером в общежи́тии университе́та произошёл пожа́р. Его́ потуши́ли за полчаса́, никто́ не пострада́л. Тепе́рь о пого́де. За́втра ожида́ется снегопа́д, температу́ра — ми́нус пять гра́дусов. Води́телей про́сят быть осторо́жными. До за́втра!",
+          "voice": "xenia"
+        },
+        "prompt": "Về vụ cháy, câu nào đúng?",
+        "options": [
+          {
+            "text": "Cháy ở ký túc xá, không ai bị thương",
+            "correct": true,
+            "explain": "в общежи́тии… никто́ не пострада́л."
+          },
+          {
+            "text": "Cháy ở cây cầu mới",
+            "correct": false,
+            "explain": "Cháy ở ký túc xá."
+          },
+          {
+            "text": "Có hai người bị thương",
+            "correct": false,
+            "explain": "никто́ не пострада́л."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "За́втра ожида́ется снегопа́д.",
+          "voice": "xenia"
+        },
+        "answers": ["За́втра ожида́ется снегопа́д."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: kể lại một tin",
+    "intro": "Nghe mẫu rồi đọc theo như người dẫn bản tin: ngắt đoạn, hạ giọng dứt khoát ở từ mới cuối câu.",
+    "lines": [
+      {
+        "ru": "До́брый ве́чер! В эфи́ре вы́пуск новосте́й.",
+        "vi": "Chào buổi tối! Đây là bản tin thời sự."
+      },
+      {
+        "ru": "Вчера́ в це́нтре произошёл пожа́р.",
+        "vi": "Hôm qua ở trung tâm xảy ra một vụ cháy."
+      },
+      {
+        "ru": "К сча́стью, никто́ не пострада́л.",
+        "vi": "May mắn là không ai bị thương."
+      },
+      {
+        "ru": "По слова́м мэ́ра, мост откро́ют в ию́не.",
+        "vi": "Theo lời thị trưởng, cầu sẽ thông xe vào tháng Sáu."
+      },
+      {
+        "ru": "За́втра ожида́ется снегопа́д.",
+        "vi": "Ngày mai dự kiến tuyết rơi dày."
+      }
+    ],
+    "tasks": [
+      "Đọc một tin ngắn như người dẫn bản tin: câu mở đầu «Вчера́ в…» / «Сего́дня в…», chủ ngữ mới ở cuối câu.",
+      "Kể cho bạn một tin về trường hoặc quận của bạn. Dùng ít nhất một động từ -ся (прово́дится, ожида́ется) và một câu «người ta» (постро́или, откры́ли).",
+      "Nêu nguồn tin: по слова́м… / по да́нным…"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: một tin ngắn",
+    "exercises": [
+      {
+        "id": "b1-22.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết một tin ngắn 60–100 từ cho báo của trường về một sự kiện (hội thảo, lễ hội, buổi hoà nhạc). Trả lời: cái gì, ở đâu, khi nào, ai tham gia, kết quả. Dùng ít nhất một câu có động từ -ся và một câu «người ta».",
+        "sample": "В пя́тницу в университе́те состоя́лся фестива́ль вьетна́мской культу́ры. Фестива́ль прово́дится уже́ тре́тий год. В нём при́няли уча́стие студе́нты из Вьетна́ма, Кита́я и Росси́и. В за́ле показа́ли та́нцы, спе́ли пе́сни, а в кафе́ гото́вили фо. По слова́м организа́торов, фестива́ль посети́ли бо́лее двухсо́т челове́к. Сле́дующее мероприя́тие пройдёт в декабре́.",
+        "sampleTranslation": "Thứ sáu, tại trường đại học đã diễn ra lễ hội văn hoá Việt Nam. Lễ hội được tổ chức đến nay là năm thứ ba. Tham gia có sinh viên từ Việt Nam, Trung Quốc và Nga. Trong hội trường có biểu diễn múa, hát, còn ở quán cà phê người ta nấu phở. Theo lời ban tổ chức, hơn hai trăm người đã đến lễ hội. Sự kiện tiếp theo sẽ diễn ra vào tháng Mười hai.",
+        "criteria": [
+          "Trả lời đủ: cái gì, ở đâu, khi nào, ai, kết quả.",
+          "Câu mở đầu đưa sự kiện (thông tin mới) xuống cuối: В пя́тницу в университе́те состоя́лся…",
+          "Có ít nhất một động từ -ся bị động và một câu «người ta» (số nhiều, không có они́).",
+          "Có nguồn tin (по слова́м / по да́нным + cách 2); từ 60 từ trở lên."
+        ],
+        "minWords": 60,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-22.g.passive-news",
+        "difficulty": 2,
+        "prompt": "Theo lời bác sĩ, không ai bị thương.",
+        "answers": ["По слова́м врача́, никто́ не пострада́л."],
+        "traps": [
+          {
+            "answer": "По слова́м врач, никто́ не пострада́л.",
+            "explain": "по слова́м + cách 2: врача́."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: người Nga đọc tin ở đâu",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ngày nay phần lớn người Nga, nhất là người trẻ, đọc tin trên điện thoại: trang tin tức, ứng dụng và kênh tin trong các ứng dụng nhắn tin. Báo giấy vẫn còn, nhưng chủ yếu người lớn tuổi mua ở ki-ốt."
+      },
+      {
+        "kind": "p",
+        "text": "Ở nhiều thành phố, mỗi quận có báo địa phương (райо́нная газе́та), thường được phát miễn phí vào hộp thư. Báo này đưa tin sửa đường, lịch cắt nước nóng mùa hè, lễ hội của quận: rất có ích cho sinh viên nước ngoài mới đến."
+      },
+      {
+        "kind": "p",
+        "text": "Trên truyền hình, bản tin buổi tối «Вре́мя» của Kênh Một (Пе́рвый кана́л) phát lúc 21 giờ từ thời Liên Xô và đến nay vẫn là một trong những chương trình thời sự quen thuộc nhất."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Giống chương trình Thời sự 19 giờ của Việt Nam, bản tin «Вре́мя» là thói quen buổi tối của nhiều gia đình lớn tuổi. Người trẻ ở cả hai nước chủ yếu đọc tin trên mạng."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        [
+          "phần cũ … phần mới",
+          "thông tin mới đặt cuối câu",
+          "В на́шем райо́не откры́лась библиоте́ка."
+        ],
+        [
+          "thời gian / nơi chốn + động từ + chủ ngữ",
+          "câu mở đầu tin tức",
+          "Вчера́ в це́нтре произошёл пожа́р."
+        ],
+        ["НСВ + -ся (ngôi 3)", "«được…»", "Фестива́ль прово́дится ка́ждый год."],
+        ["ngôi 3 số nhiều, không chủ ngữ", "«người ta…»", "Пожа́р потуши́ли за час."],
+        ["по да́нным / по слова́м + cách 2", "theo số liệu / lời của", "по слова́м мэ́ра"],
+        ["состоя́ться, ожида́ться", "chỉ dùng ngôi 3", "Конце́рт состои́тся в суббо́ту."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-22.t01",
+        "type": "mcq",
+        "instruction": "Chọn câu trả lời tự nhiên.",
+        "skill": "grammar",
+        "grammarPoint": "b1-22.g.word-order",
+        "difficulty": 2,
+        "prompt": "Câu hỏi: «Что произошло́ вчера́ в це́нтре?»",
+        "options": [
+          {
+            "text": "Вчера́ в це́нтре произошёл пожа́р.",
+            "correct": true,
+            "explain": "Phần mới (пожа́р) ở cuối."
+          },
+          {
+            "text": "Пожа́р произошёл вчера́.",
+            "correct": false,
+            "explain": "Câu này trả lời «khi nào?»."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-22.g.passive-news",
+        "difficulty": 1,
+        "text": "Конце́рт [[0]] в суббо́ту.",
+        "translation": "Buổi hoà nhạc sẽ diễn ra vào thứ bảy.",
+        "gaps": [
+          {
+            "answers": ["состои́тся"],
+            "options": ["состои́тся", "состоя́тся"],
+            "traps": [
+              {
+                "answer": "состоя́тся",
+                "explain": "Chủ ngữ số ít (конце́рт) → состои́тся."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t03",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-22.g.passive-news",
+        "difficulty": 2,
+        "text": "В статье́ [[0]] пробле́мы тра́нспорта.",
+        "translation": "Bài báo bàn về các vấn đề giao thông.",
+        "gaps": [
+          {
+            "answers": ["обсужда́ются"],
+            "options": ["обсужда́ются", "обсужда́ется"],
+            "traps": [
+              {
+                "answer": "обсужда́ется",
+                "explain": "Chủ ngữ số nhiều (пробле́мы) → обсужда́ются."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-22.g.passive-news",
+        "difficulty": 2,
+        "text": "По да́нным [[0]], студе́нты ма́ло спят.",
+        "translation": "Theo số liệu của các nhà khoa học, sinh viên ngủ ít.",
+        "gaps": [
+          {
+            "answers": ["учёных"],
+            "options": ["учёных", "учёные"],
+            "traps": [
+              {
+                "answer": "учёные",
+                "explain": "по да́нным + cách 2: учёных."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-22.g.passive-news",
+        "difficulty": 2,
+        "text": "В це́нтре [[0]] но́вый мост.",
+        "translation": "Người ta đã xây một cây cầu mới ở trung tâm.",
+        "gaps": [
+          {
+            "answers": ["постро́или"],
+            "options": ["постро́или", "постро́ил"],
+            "traps": [
+              {
+                "answer": "постро́ил",
+                "explain": "«Người ta» → số nhiều: постро́или."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«корреспонде́нт» là:",
+        "options": [
+          {
+            "text": "phóng viên",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "người tham gia",
+            "correct": false,
+            "explain": "Người tham gia là уча́стник."
+          },
+          {
+            "text": "thị trưởng",
+            "correct": false,
+            "explain": "Thị trưởng là мэр."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«Никто́ не пострада́л» nghĩa là:",
+        "options": [
+          {
+            "text": "Không ai bị thương.",
+            "correct": true,
+            "explain": "пострада́ть: bị thương, bị thiệt hại."
+          },
+          {
+            "text": "Không ai đến.",
+            "correct": false,
+            "explain": "Không phải."
+          },
+          {
+            "text": "Mọi người đều vui.",
+            "correct": false,
+            "explain": "Không phải."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-22.g.passive-news",
+        "difficulty": 2,
+        "source": "Фестива́ль прово́дят ка́ждый год.",
+        "task": "Viết lại bằng động từ -ся.",
+        "answers": ["Фестива́ль прово́дится ка́ждый год.", "Ка́ждый год прово́дится фестива́ль."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-22.g.passive-news",
+        "difficulty": 2,
+        "prompt": "Ngày mai dự kiến có tuyết.",
+        "answers": ["За́втра ожида́ется снег.", "За́втра ожида́ется снегопа́д."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-22.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-22.g.passive-news",
+        "difficulty": 2,
+        "explain": "по слова́м + cách 2: мэ́ра.",
+        "sentence": "По слова́м мэр, мост откро́ют в ию́не.",
+        "errorIndex": 2,
+        "corrections": ["мэ́ра"],
+        "translation": "Theo lời thị trưởng, cầu sẽ thông xe vào tháng Sáu.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

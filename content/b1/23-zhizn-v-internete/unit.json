@@ -1,0 +1,1874 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-23",
+  "level": "b1",
+  "order": 23,
+  "titleRu": "Жизнь в Интерне́те",
+  "titleVi": "Cuộc sống trên mạng · -то / -нибудь, никто́ / не́где",
+  "minutes": 60,
+  "art": "phone",
+  "topics": ["Internet", "mạng xã hội", "an toàn mạng"],
+  "goals": [
+    "Nói về thói quen dùng Internet và mạng xã hội.",
+    "Phân biệt -то và -нибудь: «ai đó» có thật và «bất kỳ ai».",
+    "Dùng phủ định kép никто́ не…, ничего́ не… và не́где, не́когда + nguyên thể.",
+    "Cho lời khuyên an toàn trên mạng, nhận ra tin nhắn lừa đảo."
+  ],
+  "vocab": [
+    {
+      "id": "gde-to",
+      "ru": "где́-то",
+      "ipa": "ˈɡdʲetə",
+      "vi": ["ở đâu đó (có thật, nhưng không rõ chỗ)"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я где́-то ви́дела э́того челове́ка.",
+          "vi": "Mình đã thấy người này ở đâu đó rồi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kogda-to",
+      "ru": "когда́-то",
+      "ipa": "kɐɡˈdatə",
+      "vi": ["có một thời, đã từng"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Когда́-то я мно́го сиде́ла в Интерне́те.",
+          "vi": "Có một thời mình ngồi trên mạng rất nhiều."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "gde-nibud",
+      "ru": "где́-нибудь",
+      "ipa": "ˈɡdʲenʲɪbʊtʲ",
+      "vi": ["ở đâu đó (chỗ nào cũng được)"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Дава́й встре́тимся где́-нибудь в це́нтре.",
+          "vi": "Mình gặp nhau ở chỗ nào đó trong trung tâm nhé."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kogda-nibud",
+      "ru": "когда́-нибудь",
+      "ipa": "kɐɡˈdanʲɪbʊtʲ",
+      "vi": ["bao giờ đó, có bao giờ"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Ты когда́-нибудь теря́ла телефо́н?",
+          "vi": "Cậu đã bao giờ làm mất điện thoại chưa?"
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kakoj-nibud",
+      "ru": "како́й-нибудь",
+      "ipa": "kɐˈkojnʲɪbʊtʲ",
+      "vi": ["nào đó (cái nào cũng được)"],
+      "pos": "pron",
+      "note": "Đổi như како́й: како́го-нибудь, како́й-нибудь (giống cái)…",
+      "examples": [
+        {
+          "ru": "Посове́туй мне како́й-нибудь хоро́ший сайт.",
+          "vi": "Giới thiệu cho mình một trang web hay nào đó đi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "negde",
+      "ru": "не́где",
+      "ipa": "ˈnʲeɡdʲɪ",
+      "vi": ["không có chỗ nào (để…)"],
+      "pos": "adv",
+      "note": "не́где + nguyên thể; người ở cách 3: Мне не́где жить.",
+      "examples": [
+        {
+          "ru": "В общежи́тии не́где занима́ться.",
+          "vi": "Trong ký túc xá không có chỗ nào để học."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nekogda",
+      "ru": "не́когда",
+      "ipa": "ˈnʲekəɡdə",
+      "vi": ["không có thời gian (để…)"],
+      "pos": "adv",
+      "note": "не́когда + nguyên thể; người ở cách 3.",
+      "examples": [
+        {
+          "ru": "Мне не́когда отвеча́ть на сообще́ния.",
+          "vi": "Mình không có thời gian trả lời tin nhắn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nekogo",
+      "ru": "не́кого",
+      "ipa": "ˈnʲekəvə",
+      "vi": ["không có ai (để…)"],
+      "pos": "pron",
+      "note": "Người ở cách 3: мне, ей. Không thêm не trước nguyên thể.",
+      "examples": [
+        {
+          "ru": "Мне не́кого спроси́ть.",
+          "vi": "Mình không có ai để hỏi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nechego",
+      "ru": "не́чего",
+      "ipa": "ˈnʲet͡ɕɪvə",
+      "vi": ["không có gì (để…)"],
+      "pos": "pron",
+      "note": "cách 3: не́чему, cách 5: не́чем.",
+      "examples": [
+        {
+          "ru": "Мне не́чего чита́ть.",
+          "vi": "Mình không có gì để đọc."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nigde",
+      "ru": "нигде́",
+      "ipa": "nʲɪɡˈdʲe",
+      "vi": ["không ở đâu cả"],
+      "pos": "adv",
+      "note": "Luôn có не trước động từ: нигде́ не…",
+      "examples": [
+        {
+          "ru": "Я нигде́ не могу́ найти́ паро́ль.",
+          "vi": "Mình không tìm thấy mật khẩu ở đâu cả."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "parol",
+      "ru": "паро́ль",
+      "ipa": "pɐˈrolʲ",
+      "vi": ["mật khẩu"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "паро́ля",
+        "nomPl": "паро́ли"
+      },
+      "examples": [
+        {
+          "ru": "Приду́май сло́жный паро́ль.",
+          "vi": "Hãy đặt một mật khẩu khó."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "akkaunt",
+      "ru": "акка́унт",
+      "ipa": "ɐˈkaʊnt",
+      "vi": ["tài khoản (trên mạng)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "акка́унта",
+        "nomPl": "акка́унты"
+      },
+      "examples": [
+        {
+          "ru": "Кто́-то зашёл в мой акка́унт.",
+          "vi": "Có ai đó đã vào tài khoản của mình."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podpischik",
+      "ru": "подпи́счик",
+      "ipa": "pɐtˈpʲiɕːɪk",
+      "vi": ["người theo dõi (kênh, trang)"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "подпи́счика",
+        "nomPl": "подпи́счики"
+      },
+      "note": "Đọc [pɐtˈpʲiɕːɪk]: hai chữ с và ч đọc liền như щ.",
+      "examples": [
+        {
+          "ru": "У её кана́ла ты́сяча подпи́счиков.",
+          "vi": "Kênh của cô ấy có một nghìn người theo dõi."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sajt",
+      "ru": "сайт",
+      "ipa": "sajt",
+      "vi": ["trang web"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "са́йта",
+        "nomPl": "са́йты"
+      },
+      "examples": [
+        {
+          "ru": "На са́йте университе́та есть расписа́ние.",
+          "vi": "Trên trang web của trường có thời khoá biểu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "post",
+      "ru": "пост",
+      "ipa": "post",
+      "vi": ["bài đăng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "поста́",
+        "nomPl": "посты́"
+      },
+      "note": "Trọng âm chuyển xuống đuôi: пост → поста́, посты́.",
+      "examples": [
+        {
+          "ru": "Она́ вы́ложила но́вый пост.",
+          "vi": "Cô ấy vừa đăng một bài mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "skachat",
+      "ru": "скача́ть",
+      "ipa": "skɐˈt͡ɕatʲ",
+      "vi": ["tải xuống (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "скача́ю",
+        "pres2sg": "скача́ешь",
+        "pres3pl": "скача́ют",
+        "pastM": "скача́л",
+        "pastF": "скача́ла",
+        "pastPl": "скача́ли"
+      },
+      "note": "скача́ю, скача́ешь. НСВ: ска́чивать.",
+      "examples": [
+        {
+          "ru": "Я скача́ла но́вое приложе́ние.",
+          "vi": "Mình đã tải một ứng dụng mới."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "opasnyj",
+      "ru": "опа́сный",
+      "ipa": "ɐˈpasnɨj",
+      "vi": ["nguy hiểm"],
+      "pos": "adj",
+      "forms": {
+        "fem": "опа́сная",
+        "neut": "опа́сное",
+        "plural": "опа́сные"
+      },
+      "examples": [
+        {
+          "ru": "Э́то опа́сная ссы́лка, не открыва́й её.",
+          "vi": "Đây là đường dẫn nguy hiểm, đừng mở."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "moshennik",
+      "ru": "моше́нник",
+      "ipa": "mɐˈʂɛnʲːɪk",
+      "vi": ["kẻ lừa đảo"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "моше́нника",
+        "nomPl": "моше́нники"
+      },
+      "examples": [
+        {
+          "ru": "Моше́нники пи́шут от и́мени ба́нка.",
+          "vi": "Kẻ lừa đảo nhắn tin giả danh ngân hàng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "virus",
+      "ru": "ви́рус",
+      "ipa": "ˈvʲirʊs",
+      "vi": ["vi-rút"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ви́руса",
+        "nomPl": "ви́русы"
+      },
+      "examples": [
+        {
+          "ru": "В компью́тере ви́рус.",
+          "vi": "Trong máy tính có vi-rút."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kommentarij",
+      "ru": "коммента́рий",
+      "ipa": "kəmʲɪnˈtarʲɪj",
+      "vi": ["bình luận"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "коммента́рия",
+        "nomPl": "коммента́рии"
+      },
+      "examples": [
+        {
+          "ru": "Не чита́й злы́е коммента́рии.",
+          "vi": "Đừng đọc những bình luận ác ý."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vzlomat",
+      "ru": "взлома́ть",
+      "ipa": "vzɫɐˈmatʲ",
+      "vi": ["phá khoá; tấn công (tài khoản) (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "взлома́ю",
+        "pres2sg": "взлома́ешь",
+        "pres3pl": "взлома́ют",
+        "pastM": "взлома́л",
+        "pastF": "взлома́ла",
+        "pastPl": "взлома́ли"
+      },
+      "note": "взлома́ю, взлома́ешь. Tổ hợp [vzɫ] đầu từ: không chèn nguyên âm.",
+      "examples": [
+        {
+          "ru": "У Ди́мы взлома́ли акка́унт.",
+          "vi": "Tài khoản của Dima bị tấn công."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "lichnyj",
+      "ru": "ли́чный",
+      "ipa": "ˈlʲit͡ɕnɨj",
+      "vi": ["cá nhân, riêng tư"],
+      "pos": "adj",
+      "forms": {
+        "fem": "ли́чная",
+        "neut": "ли́чное",
+        "plural": "ли́чные"
+      },
+      "examples": [
+        {
+          "ru": "Не пиши́ в Интерне́те ли́чную информа́цию.",
+          "vi": "Đừng viết thông tin cá nhân lên mạng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "podpisatsya",
+      "ru": "подписа́ться",
+      "ipa": "pətpʲɪˈsat͡sə",
+      "vi": ["đăng ký theo dõi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "подпишу́сь",
+        "pres2sg": "подпи́шешься",
+        "pres3pl": "подпи́шутся",
+        "pastM": "подписа́лся",
+        "pastF": "подписа́лась",
+        "pastPl": "подписа́лись"
+      },
+      "note": "подпишу́сь, подпи́шешься. подписа́ться на (cách 4).",
+      "examples": [
+        {
+          "ru": "Я подписа́лась на её кана́л.",
+          "vi": "Mình đã đăng ký theo dõi kênh của cô ấy."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vylozhit",
+      "ru": "вы́ложить",
+      "ipa": "ˈvɨɫəʐɨtʲ",
+      "vi": ["đăng (lên mạng); bày ra (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "вы́ложу",
+        "pres2sg": "вы́ложишь",
+        "pres3pl": "вы́ложат",
+        "pastM": "вы́ложил",
+        "pastF": "вы́ложила",
+        "pastPl": "вы́ложили"
+      },
+      "note": "вы́ложу, вы́ложишь. Trọng âm luôn ở вы́-.",
+      "examples": [
+        {
+          "ru": "Я вы́ложила фо́то с пра́здника.",
+          "vi": "Mình đã đăng ảnh buổi lễ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "polzovatel",
+      "ru": "по́льзователь",
+      "ipa": "ˈpolʲzəvətʲɪlʲ",
+      "vi": ["người dùng"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "по́льзователя",
+        "nomPl": "по́льзователи"
+      },
+      "examples": [
+        {
+          "ru": "Приложе́нием по́льзуются миллио́ны по́льзователей.",
+          "vi": "Hàng triệu người dùng ứng dụng này."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Tin nhắn lạ từ «ngân hàng»",
+    "situation": "Lan nhận được tin nhắn tự xưng là từ ngân hàng, đòi đọc mã xác nhận. Lan hỏi Masha.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng phòng",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lan",
+        "ru": "Ма́ша, мне кто́-то написа́л из ба́нка. Про́сят назва́ть код из сообще́ния.",
+        "vi": "Masha ơi, có ai đó nhắn cho mình từ ngân hàng. Họ đề nghị đọc mã trong tin nhắn."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Стой! Никому́ не говори́ код. Э́то моше́нники.",
+        "vi": "Khoan! Đừng nói mã cho ai cả. Đó là bọn lừa đảo."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Но они́ зна́ют моё и́мя и но́мер ка́рты.",
+        "vi": "Nhưng họ biết tên mình và số thẻ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Банк никогда́ не спра́шивает код. Наве́рное, твой но́мер где́-то нашли́.",
+        "vi": "Ngân hàng không bao giờ hỏi mã. Chắc là số của cậu bị lấy ở đâu đó."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ой, а вчера́ кто́-то пыта́лся зайти́ в мой акка́унт.",
+        "vi": "Ôi, hôm qua còn có ai đó cố vào tài khoản của mình."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Тогда́ сро́чно поменя́й паро́ль. И не открыва́й незнако́мые ссы́лки.",
+        "vi": "Vậy thì đổi mật khẩu ngay. Và đừng mở những đường dẫn lạ."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Хорошо́. А како́й паро́ль лу́чше?",
+        "vi": "Được. Thế mật khẩu thế nào thì tốt?"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Дли́нный и сло́жный. И не бери́ день рожде́ния!",
+        "vi": "Dài và khó đoán. Và đừng lấy ngày sinh!"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Поняла́. Слу́шай, ты мо́жешь сейча́с помо́чь? Мне не́кого бо́льше спроси́ть.",
+        "vi": "Hiểu rồi. Này, giờ cậu giúp mình được không? Mình chẳng còn ai khác để hỏi."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Мне сейча́с не́когда, но че́рез полчаса́ я свобо́дна. Тогда́ всё прове́рим.",
+        "vi": "Giờ mình không rảnh, nhưng nửa tiếng nữa là xong. Lúc đó mình kiểm tra hết."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Спаси́бо! А пока́ я ничего́ не бу́ду открыва́ть.",
+        "vi": "Cảm ơn cậu! Trong lúc chờ, mình sẽ không mở gì cả."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Пра́вильно. И вы́ложи пост для друзе́й: пусть то́же бу́дут осторо́жны.",
+        "vi": "Đúng rồi. Và đăng một bài cho bạn bè: để họ cũng cẩn thận."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "-то và -нибудь: «ai đó», «cái gì đó»",
+      "id": "b1-23.g.to-nibud",
+      "summary": "Cả hai tiểu từ đều dịch là «… đó», nhưng khác nghĩa. -то: có một người, vật, chỗ CỤ THỂ, chỉ là người nói không biết hoặc không nói rõ: Кто́-то звони́л (đã có người gọi). -нибудь: BẤT KỲ ai, cái gì, chỗ nào, chưa xác định; dùng trong câu hỏi, mệnh lệnh, tương lai, câu điều kiện: Позвони́ кому́-нибудь (gọi cho ai cũng được). Mẹo: quá khứ và hiện tại khẳng định thường dùng -то; câu hỏi «đã bao giờ…?» dùng -нибудь.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Chọn -то hay -нибудь",
+          "head": ["Tình huống", "-то", "-нибудь"],
+          "rows": [
+            ["đã xảy ra, có thật", "Кто́-то звони́л.", "—"],
+            ["câu hỏi", "—", "Кто́-нибудь звони́л?"],
+            ["mệnh lệnh, lời nhờ", "—", "Купи́ что́-нибудь."],
+            [
+              "tương lai, dự định",
+              "Я где́-то оста́вила ключи́. (đã xảy ra)",
+              "Я куда́-нибудь пое́ду ле́том."
+            ],
+            [
+              "«có một thời» / «bao giờ»",
+              "Когда́-то я жила́ в Хано́е.",
+              "Ты когда́-нибудь была́ в Москве́?"
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Dịch máy móc «ai đó» dễ sai",
+          "text": "«Ai đó gọi cho cậu đấy» (đã xảy ra) → Тебе́ кто́-то звони́л. «Có ai gọi cho mình không?» (hỏi) → Мне кто́-нибудь звони́л? Không nói «Кто́-то звони́л?» khi muốn hỏi chung."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Đổi theo cách",
+          "text": "Phần đầu đổi, tiểu từ giữ nguyên: кто́-то, кого́-то, кому́-то; что́-нибудь, чего́-нибудь; како́й-то, како́го-то."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Кто́-то пыта́лся зайти́ в мой акка́унт.",
+              "vi": "Có ai đó đã cố vào tài khoản của mình."
+            },
+            {
+              "ru": "Ты когда́-нибудь теря́ла телефо́н?",
+              "vi": "Cậu đã bao giờ làm mất điện thoại chưa?"
+            },
+            {
+              "ru": "Посове́туй мне како́й-нибудь хоро́ший сайт.",
+              "vi": "Giới thiệu cho mình một trang web hay nào đó đi."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt dùng chung «ai đó», «cái gì đó», «đâu đó» cho cả hai nghĩa. Tiếng Nga bắt buộc chọn: người thật nhưng chưa rõ (-то) hay bất kỳ ai (-нибудь).",
+        "Câu hỏi «Có ai… không?» của tiếng Việt gần với -нибудь: Здесь кто́-нибудь есть? (Có ai ở đây không?)."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Phủ định: никто́, нигде́ và не́где, не́когда",
+      "id": "b1-23.g.negative",
+      "summary": "(1) никто́, ничего́, нигде́, никогда́ + НЕ + động từ: phủ định kép bắt buộc. Никто́ не звони́л. Я нигде́ не могу́ найти́ паро́ль. (2) не́где, не́когда, не́кого, не́чего + NGUYÊN THỂ: «không có chỗ / thời gian / ai / gì để làm việc đó». Người ở cách 3: Мне не́когда отвеча́ть. Мне не́кого спроси́ть. Chú ý trọng âm: ни- không nhấn (нигде́, ничего́), не́- luôn nhấn (не́где, не́чего). Có giới từ thì nó chen vào giữa: ни с кем не говори́ть, не́ с кем поговори́ть.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Hai loại từ phủ định",
+          "head": ["Loại", "Ví dụ", "Nghĩa"],
+          "rows": [
+            ["ни- + не + động từ chia", "Я ничего́ не зна́ю.", "Mình không biết gì cả."],
+            ["ни- + не + động từ chia", "Он нигде́ не рабо́тает.", "Anh ấy không làm ở đâu cả."],
+            ["не́- + nguyên thể", "Мне не́чего де́лать.", "Mình chẳng có gì để làm."],
+            ["не́- + nguyên thể", "Ей не́где жить.", "Cô ấy không có chỗ nào để ở."],
+            [
+              "giới từ chen giữa",
+              "Я ни с кем не говори́ла. / Мне не́ с кем поговори́ть.",
+              "Mình không nói với ai. / Mình không có ai để trò chuyện."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Đừng bỏ не",
+          "text": "Người Việt quen nói một lần phủ định nên hay viết «Никто́ звони́л». Câu đúng: Никто́ не звони́л. Với не́где, не́когда thì ngược lại: KHÔNG thêm не vào động từ: Мне не́когда отвеча́ть."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Никто́ не звони́л.",
+              "vi": "Không ai gọi cả."
+            },
+            {
+              "ru": "Мне не́когда отвеча́ть на сообще́ния.",
+              "vi": "Mình không có thời gian trả lời tin nhắn."
+            },
+            {
+              "ru": "В общежи́тии не́где занима́ться.",
+              "vi": "Trong ký túc xá không có chỗ nào để học."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt nói «Không ai gọi» với một chữ «không». Tiếng Nga cần hai: никто́ + не. Đây là lỗi rất hay gặp của người Việt.",
+        "«Không có thời gian để trả lời» tiếng Nga gói gọn trong не́когда + nguyên thể, không cần «có» hay «thời gian»: Мне не́когда отвеча́ть."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm ни- / не́- và ИК-2 khi nhấn mạnh phủ định",
+    "id": "b1-23.pr.negative",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "нигде́ và не́где chỉ khác nhau ở một nguyên âm và chỗ nhấn: нигде́ [nʲɪɡˈdʲe] nhấn ở cuối, không ở đâu cả; не́где [ˈnʲeɡdʲɪ] nhấn ở đầu, không có chỗ để… Tương tự: ничего́ [nʲɪt͡ɕɪˈvo] và не́чего [ˈnʲet͡ɕɪvə]."
+      },
+      {
+        "kind": "p",
+        "text": "Khi muốn nhấn mạnh «chẳng có ai cả!», người nói dùng ИК-2 ở từ phủ định: giọng mạnh hơn và hạ xuống ở âm tiết được nhấn của никто́: Никто́ не звони́л!"
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Tiếng Việt nhấn mạnh bằng từ thêm («chẳng ai cả», «không ai hết»). Tiếng Nga nhấn bằng giọng ở chính từ никто́, ничего́."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "Никто́ не звони́л!",
+        "vi": "Không ai gọi cả!",
+        "ik": [
+          {
+            "word": "Никто́",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "ru": "Мне не́где занима́ться.",
+        "vi": "Mình không có chỗ nào để học."
+      },
+      {
+        "ru": "Я нигде́ не могу́ найти́ паро́ль.",
+        "vi": "Mình không tìm thấy mật khẩu ở đâu cả."
+      },
+      {
+        "ru": "Я ничего́ не бу́ду открыва́ть.",
+        "vi": "Mình sẽ không mở gì cả.",
+        "ik": [
+          {
+            "word": "ничего́",
+            "type": 2
+          }
+        ]
+      }
+    ],
+    "exercises": ["b1-23.p16", "b1-23.p17", "b1-23.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-23.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "паро́ль",
+          "right": "mật khẩu"
+        },
+        {
+          "left": "акка́унт",
+          "right": "tài khoản"
+        },
+        {
+          "left": "моше́нник",
+          "right": "kẻ lừa đảo"
+        },
+        {
+          "left": "подпи́счик",
+          "right": "người theo dõi"
+        },
+        {
+          "left": "коммента́рий",
+          "right": "bình luận"
+        },
+        {
+          "left": "по́льзователь",
+          "right": "người dùng"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "скача́ть",
+          "right": "tải xuống"
+        },
+        {
+          "left": "взлома́ть",
+          "right": "tấn công (tài khoản)"
+        },
+        {
+          "left": "вы́ложить",
+          "right": "đăng lên mạng"
+        },
+        {
+          "left": "подписа́ться",
+          "right": "đăng ký theo dõi"
+        },
+        {
+          "left": "опа́сный",
+          "right": "nguy hiểm"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p03",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.to-nibud",
+      "difficulty": 1,
+      "text": "Тебе́ [[0]] звони́л, пока́ тебя́ не́ было.",
+      "translation": "Lúc cậu đi vắng có ai đó gọi cho cậu.",
+      "gaps": [
+        {
+          "answers": ["кто́-то"],
+          "options": ["кто́-то", "кто́-нибудь", "никто́"],
+          "traps": [
+            {
+              "answer": "кто́-нибудь",
+              "explain": "Việc đã xảy ra, có người thật → -то."
+            },
+            {
+              "answer": "никто́",
+              "explain": "никто́ cần не và có nghĩa ngược lại."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p04",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.to-nibud",
+      "difficulty": 1,
+      "text": "Мне [[0]] звони́л?",
+      "translation": "Có ai gọi cho mình không?",
+      "gaps": [
+        {
+          "answers": ["кто́-нибудь"],
+          "options": ["кто́-нибудь", "кто́-то"],
+          "traps": [
+            {
+              "answer": "кто́-то",
+              "explain": "Câu hỏi chung «có ai không?» → -нибудь."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.to-nibud",
+      "difficulty": 2,
+      "text": "Купи́, пожа́луйста, [[0]] к ча́ю.",
+      "translation": "Mua giúp mình cái gì đó để uống trà nhé.",
+      "gaps": [
+        {
+          "answers": ["что́-нибудь"],
+          "options": ["что́-нибудь", "что́-то", "ничего́"],
+          "traps": [
+            {
+              "answer": "что́-то",
+              "explain": "Lời nhờ, cái gì cũng được → -нибудь."
+            },
+            {
+              "answer": "ничего́",
+              "explain": "ничего́: không gì cả."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p06",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.to-nibud",
+      "difficulty": 2,
+      "text": "Я [[0]] оста́вила ключи́ и тепе́рь не могу́ их найти́.",
+      "translation": "Mình để quên chìa khoá ở đâu đó và giờ không tìm thấy.",
+      "gaps": [
+        {
+          "answers": ["где́-то"],
+          "options": ["где́-то", "где́-нибудь", "нигде́"],
+          "traps": [
+            {
+              "answer": "где́-нибудь",
+              "explain": "Việc đã xảy ra, có một chỗ cụ thể → -то."
+            },
+            {
+              "answer": "нигде́",
+              "explain": "нигде́: không ở đâu cả."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.to-nibud",
+      "difficulty": 2,
+      "text": "Ты [[0]] была́ в Москве́?",
+      "translation": "Cậu đã bao giờ đến Moskva chưa?",
+      "gaps": [
+        {
+          "answers": ["когда́-нибудь"],
+          "options": ["когда́-нибудь", "когда́-то", "никогда́"],
+          "traps": [
+            {
+              "answer": "когда́-то",
+              "explain": "когда́-то: có một thời (kể lại). Câu hỏi «đã bao giờ…?» → когда́-нибудь."
+            },
+            {
+              "answer": "никогда́",
+              "explain": "никогда́ cần не: Я никогда́ не была́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p08",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.negative",
+      "difficulty": 1,
+      "text": "[[0]] не звони́л.",
+      "translation": "Không ai gọi cả.",
+      "gaps": [
+        {
+          "answers": ["Никто́"],
+          "options": ["Никто́", "Не́кого", "Кто́-то"],
+          "traps": [
+            {
+              "answer": "Не́кого",
+              "explain": "не́кого đi với nguyên thể: Не́кого спроси́ть."
+            },
+            {
+              "answer": "Кто́-то",
+              "explain": "кто́-то không đi với не ở đây."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p09",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.negative",
+      "difficulty": 2,
+      "text": "Мне [[0]] отвеча́ть на сообще́ния.",
+      "translation": "Mình không có thời gian trả lời tin nhắn.",
+      "gaps": [
+        {
+          "answers": ["не́когда"],
+          "options": ["не́когда", "никогда́", "когда́-то"],
+          "traps": [
+            {
+              "answer": "никогда́",
+              "explain": "никогда́ cần не + động từ chia: Я никогда́ не отвеча́ю."
+            },
+            {
+              "answer": "когда́-то",
+              "explain": "когда́-то: có một thời."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p10",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.negative",
+      "difficulty": 2,
+      "text": "В общежи́тии [[0]] занима́ться.",
+      "translation": "Trong ký túc xá không có chỗ nào để học.",
+      "gaps": [
+        {
+          "answers": ["не́где"],
+          "options": ["не́где", "нигде́", "где́-то"],
+          "traps": [
+            {
+              "answer": "нигде́",
+              "explain": "нигде́ cần не + động từ chia. Với nguyên thể → не́где."
+            },
+            {
+              "answer": "где́-то",
+              "explain": "где́-то: ở đâu đó."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p11",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.negative",
+      "difficulty": 2,
+      "prompt": "Câu nào đúng chuẩn?",
+      "options": [
+        {
+          "text": "Я ничего́ не зна́ю об э́том.",
+          "correct": true,
+          "explain": "Phủ định kép: ничего́ + не."
+        },
+        {
+          "text": "Я ничего́ зна́ю об э́том.",
+          "correct": false,
+          "explain": "Thiếu не trước động từ."
+        },
+        {
+          "text": "Мне не́чего не зна́ть.",
+          "correct": false,
+          "explain": "не́чего đi với nguyên thể, không thêm не."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p12",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-23.g.negative",
+      "difficulty": 2,
+      "source": "У меня́ нет вре́мени отвеча́ть.",
+      "task": "Viết lại bằng не́когда.",
+      "answers": ["Мне не́когда отвеча́ть."],
+      "traps": [
+        {
+          "answer": "Я не́когда отвеча́ть.",
+          "explain": "Người ở cách 3: мне."
+        },
+        {
+          "answer": "Мне не́когда не отвеча́ть.",
+          "explain": "Không thêm не trước nguyên thể."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p13",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-23.g.negative",
+      "difficulty": 2,
+      "explain": "никто́ cần не trước động từ: Никто́ не пи́шет.",
+      "sentence": "Мне никто́ пи́шет.",
+      "errorIndex": 2,
+      "corrections": ["не пи́шет"],
+      "translation": "Không ai nhắn cho mình cả.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-23.g.negative",
+      "difficulty": 2,
+      "prompt": "Mình không có ai để hỏi.",
+      "answers": ["Мне не́кого спроси́ть."],
+      "traps": [
+        {
+          "answer": "Мне никто́ спроси́ть.",
+          "explain": "Với nguyên thể dùng не́кого."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-23.g.to-nibud",
+      "difficulty": 2,
+      "prompt": "Cậu đã bao giờ làm mất điện thoại chưa?",
+      "answers": [
+        "Ты когда́-нибудь теря́ла телефо́н?",
+        "Ты когда́-нибудь теря́л телефо́н?",
+        "Вы когда́-нибудь теря́ли телефо́н?"
+      ],
+      "traps": [
+        {
+          "answer": "Ты когда́-то теря́ла телефо́н?",
+          "explain": "Câu hỏi «đã bao giờ» → когда́-нибудь."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p16",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn từ bạn nghe thấy.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "Мне не́где занима́ться."
+      },
+      "prompt": "Bạn nghe thấy từ nào?",
+      "options": [
+        {
+          "text": "не́где",
+          "correct": true,
+          "explain": "Nhấn ở âm tiết đầu: [ˈnʲeɡdʲɪ]."
+        },
+        {
+          "text": "нигде́",
+          "correct": false,
+          "explain": "нигде́ nhấn ở cuối, và câu sẽ cần не + động từ chia."
+        },
+        {
+          "text": "где́-то",
+          "correct": false,
+          "explain": "Không nghe thấy -то."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p17",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "не́где, нигде́, не́чего, ничего́, паро́ль, акка́унт, подпи́счик, моше́нник.",
+      "words": ["не́где", "нигде́", "не́чего", "ничего́", "паро́ль", "акка́унт", "подпи́счик", "моше́нник"],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p18",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong câu «Никто́ не звони́л!» (nhấn mạnh: không một ai), giọng mạnh nhất ở đâu?",
+      "options": [
+        {
+          "text": "Ở âm tiết -то́ của никто́ (ИК-2)",
+          "correct": true,
+          "explain": "Từ phủ định mang trọng tâm."
+        },
+        {
+          "text": "Ở не",
+          "correct": false,
+          "explain": "не không mang trọng âm riêng."
+        },
+        {
+          "text": "Ở cuối звони́л, giọng lên",
+          "correct": false,
+          "explain": "Giọng lên ở cuối thành câu hỏi."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p19",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Приду́май сло́жный [[0]].",
+      "translation": "Hãy đặt một mật khẩu khó.",
+      "gaps": [
+        {
+          "answers": ["паро́ль"],
+          "options": ["паро́ль", "пост", "ви́рус"],
+          "traps": [
+            {
+              "answer": "пост",
+              "explain": "пост: bài đăng."
+            },
+            {
+              "answer": "ви́рус",
+              "explain": "ви́рус: vi-rút."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p20",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Я подписа́лась на её кана́л» nghĩa là:",
+      "options": [
+        {
+          "text": "Mình đã đăng ký theo dõi kênh của cô ấy.",
+          "correct": true,
+          "explain": "подписа́ться на: đăng ký theo dõi."
+        },
+        {
+          "text": "Mình đã ký tên lên kênh của cô ấy.",
+          "correct": false,
+          "explain": "подписа́ться на кана́л không phải ký tên."
+        },
+        {
+          "text": "Mình đã xoá kênh của cô ấy.",
+          "correct": false,
+          "explain": "Xoá là удали́ть."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p21",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Ма́ша, мне кто́-то написа́л из ба́нка.",
+        "Стой! Никому́ не говори́ код.",
+        "Ой, а вчера́ кто́-то пыта́лся зайти́ в мой акка́унт.",
+        "Тогда́ сро́чно поменя́й паро́ль.",
+        "Спаси́бо! А пока́ я ничего́ не бу́ду открыва́ть."
+      ],
+      "translation": [
+        "Masha ơi, có ai đó nhắn cho mình từ ngân hàng.",
+        "Khoan! Đừng nói mã cho ai cả.",
+        "Ôi, hôm qua còn có ai đó cố vào tài khoản của mình.",
+        "Vậy thì đổi mật khẩu ngay.",
+        "Cảm ơn cậu! Trong lúc chờ, mình sẽ không mở gì cả."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p22",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "Сове́ты для по́льзователей. Никому́ не говори́те код из сообще́ния, да́же е́сли вам звоня́т «из ба́нка». Не открыва́йте ссы́лки от незнако́мых люде́й. Для ка́ждого акка́унта приду́майте свой паро́ль. Е́сли ваш акка́унт взлома́ли, сра́зу поменя́йте паро́ль и сообщи́те друзья́м.",
+      "translation": "Lời khuyên cho người dùng. Đừng nói mã trong tin nhắn cho ai cả, kể cả khi có người gọi «từ ngân hàng». Đừng mở đường dẫn của người lạ. Mỗi tài khoản hãy đặt một mật khẩu riêng. Nếu tài khoản bị tấn công, hãy đổi mật khẩu ngay và báo cho bạn bè.",
+      "statements": [
+        {
+          "text": "Có thể đọc mã cho nhân viên ngân hàng gọi đến.",
+          "answer": "false",
+          "explain": "Никому́ не говори́те код… да́же е́сли звоня́т «из ба́нка»."
+        },
+        {
+          "text": "Nên dùng mật khẩu khác nhau cho mỗi tài khoản.",
+          "answer": "true",
+          "explain": "Для ка́ждого акка́унта — свой паро́ль."
+        },
+        {
+          "text": "Nên cài phần mềm chống vi-rút.",
+          "answer": "ni",
+          "explain": "Bài không nói về phần mềm chống vi-rút."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p23",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-23.g.negative",
+      "difficulty": 2,
+      "prompt": "Không ai gọi cả.",
+      "answers": ["Никто́ не звони́л."],
+      "traps": [
+        {
+          "answer": "Никто́ звони́л.",
+          "explain": "Cần phủ định kép: никто́ НЕ звони́л."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p24",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn bè rủ đi chơi, nhưng bạn đang rất bận. Bạn nói:",
+      "options": [
+        {
+          "text": "Извини́, мне сейча́с не́когда.",
+          "correct": true,
+          "explain": "не́когда: không có thời gian."
+        },
+        {
+          "text": "Извини́, я никогда́.",
+          "correct": false,
+          "explain": "никогда́ cần động từ và có nghĩa «không bao giờ»."
+        },
+        {
+          "text": "Извини́, мне не́где.",
+          "correct": false,
+          "explain": "не́где: không có chỗ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-23.p25",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "text": "У Ди́мы [[0]] акка́унт.",
+      "translation": "Tài khoản của Dima bị tấn công.",
+      "gaps": [
+        {
+          "answers": ["взлома́ли"],
+          "options": ["взлома́ли", "скача́ли", "подписа́лись"],
+          "traps": [
+            {
+              "answer": "скача́ли",
+              "explain": "скача́ть: tải xuống."
+            },
+            {
+              "answer": "подписа́лись",
+              "explain": "подписа́ться: đăng ký theo dõi."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: sinh viên và Internet",
+    "intro": "Một chương trình phát thanh sinh viên hỏi mọi người dùng Internet bao lâu mỗi ngày.",
+    "audio": [
+      {
+        "ru": "Приве́т всем! С ва́ми «Студе́нческое ра́дио». Сего́дня мы спроси́ли студе́нтов, ско́лько вре́мени они́ прово́дят в Интерне́те. Ка́тя сказа́ла, что сиди́т в телефо́не по шесть часо́в в день, и ей не́когда чита́ть кни́ги. Андре́й, наоборо́т, почти́ не по́льзуется соцсетя́ми: по его́ слова́м, там не́чего де́лать. А у Ли́зы неда́вно взлома́ли акка́унт, и тепе́рь она́ никому́ не даёт свой паро́ль. Ли́за сове́тует всем: е́сли вам пи́шет кто́-то незнако́мый, не открыва́йте ссы́лки!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Xin chào tất cả! Đây là «Đài phát thanh sinh viên». Hôm nay chúng tôi hỏi sinh viên họ dành bao nhiêu thời gian trên mạng. Katya nói cô ngồi với điện thoại sáu tiếng mỗi ngày và không có thời gian đọc sách. Andrey thì ngược lại, gần như không dùng mạng xã hội: theo lời anh, trên đó chẳng có gì để làm. Còn Liza gần đây bị tấn công tài khoản, và giờ cô không đưa mật khẩu cho ai. Liza khuyên mọi người: nếu có ai đó lạ nhắn tin, đừng mở đường dẫn!",
+    "exercises": [
+      {
+        "id": "b1-23.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Приве́т всем! С ва́ми «Студе́нческое ра́дио». Сего́дня мы спроси́ли студе́нтов, ско́лько вре́мени они́ прово́дят в Интерне́те. Ка́тя сказа́ла, что сиди́т в телефо́не по шесть часо́в в день, и ей не́когда чита́ть кни́ги. Андре́й, наоборо́т, почти́ не по́льзуется соцсетя́ми: по его́ слова́м, там не́чего де́лать. А у Ли́зы неда́вно взлома́ли акка́унт, и тепе́рь она́ никому́ не даёт свой паро́ль. Ли́за сове́тует всем: е́сли вам пи́шет кто́-то незнако́мый, не открыва́йте ссы́лки!",
+          "voice": "xenia"
+        },
+        "prompt": "Katya dành bao nhiêu thời gian với điện thoại mỗi ngày?",
+        "options": [
+          {
+            "text": "Sáu tiếng",
+            "correct": true,
+            "explain": "по шесть часо́в в день."
+          },
+          {
+            "text": "Hai tiếng",
+            "correct": false,
+            "explain": "Bài nói sáu tiếng."
+          },
+          {
+            "text": "Không dùng",
+            "correct": false,
+            "explain": "Người gần như không dùng là Andrey."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т всем! С ва́ми «Студе́нческое ра́дио». Сего́дня мы спроси́ли студе́нтов, ско́лько вре́мени они́ прово́дят в Интерне́те. Ка́тя сказа́ла, что сиди́т в телефо́не по шесть часо́в в день, и ей не́когда чита́ть кни́ги. Андре́й, наоборо́т, почти́ не по́льзуется соцсетя́ми: по его́ слова́м, там не́чего де́лать. А у Ли́зы неда́вно взлома́ли акка́унт, и тепе́рь она́ никому́ не даёт свой паро́ль. Ли́за сове́тует всем: е́сли вам пи́шет кто́-то незнако́мый, не открыва́йте ссы́лки!",
+          "voice": "xenia"
+        },
+        "prompt": "Vì sao Andrey ít dùng mạng xã hội?",
+        "options": [
+          {
+            "text": "Anh thấy trên đó chẳng có gì để làm",
+            "correct": true,
+            "explain": "там не́чего де́лать."
+          },
+          {
+            "text": "Anh không có thời gian",
+            "correct": false,
+            "explain": "Người không có thời gian đọc sách là Katya."
+          },
+          {
+            "text": "Tài khoản bị tấn công",
+            "correct": false,
+            "explain": "Người bị tấn công là Liza."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Приве́т всем! С ва́ми «Студе́нческое ра́дио». Сего́дня мы спроси́ли студе́нтов, ско́лько вре́мени они́ прово́дят в Интерне́те. Ка́тя сказа́ла, что сиди́т в телефо́не по шесть часо́в в день, и ей не́когда чита́ть кни́ги. Андре́й, наоборо́т, почти́ не по́льзуется соцсетя́ми: по его́ слова́м, там не́чего де́лать. А у Ли́зы неда́вно взлома́ли акка́унт, и тепе́рь она́ никому́ не даёт свой паро́ль. Ли́за сове́тует всем: е́сли вам пи́шет кто́-то незнако́мый, не открыва́йте ссы́лки!",
+          "voice": "xenia"
+        },
+        "prompt": "Liza khuyên gì?",
+        "options": [
+          {
+            "text": "Đừng mở đường dẫn khi người lạ nhắn",
+            "correct": true,
+            "explain": "не открыва́йте ссы́лки."
+          },
+          {
+            "text": "Đăng nhiều bài hơn",
+            "correct": false,
+            "explain": "Không có lời khuyên này."
+          },
+          {
+            "text": "Dùng điện thoại ít hơn",
+            "correct": false,
+            "explain": "Liza không nói vậy."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Мне сейча́с не́когда.",
+          "voice": "xenia"
+        },
+        "answers": ["Мне сейча́с не́когда."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: thói quen trên mạng",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý: не́где, не́когда nhấn ở âm tiết đầu; никто́, ничего́ nhấn ở cuối.",
+    "lines": [
+      {
+        "ru": "Мне кто́-то написа́л из ба́нка.",
+        "vi": "Có ai đó nhắn cho mình từ ngân hàng."
+      },
+      {
+        "ru": "Никому́ не говори́ код!",
+        "vi": "Đừng nói mã cho ai cả!"
+      },
+      {
+        "ru": "Ты когда́-нибудь теря́ла телефо́н?",
+        "vi": "Cậu đã bao giờ làm mất điện thoại chưa?"
+      },
+      {
+        "ru": "Мне сейча́с не́когда.",
+        "vi": "Giờ mình không rảnh."
+      },
+      {
+        "ru": "Мне не́кого бо́льше спроси́ть.",
+        "vi": "Mình chẳng còn ai khác để hỏi."
+      }
+    ],
+    "tasks": [
+      "Kể mỗi ngày bạn dùng Internet bao lâu, để làm gì. Dùng ít nhất một từ -то và một câu hỏi với -нибудь.",
+      "Hỏi bạn: Ты когда́-нибудь…? (làm mất điện thoại, bị tấn công tài khoản, nhận tin nhắn lừa đảo).",
+      "Cho ba lời khuyên an toàn trên mạng, dùng никому́ не…, ничего́ не…"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: lời khuyên an toàn trên mạng",
+    "exercises": [
+      {
+        "id": "b1-23.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 70–110 từ cho nhóm chat của lớp: kể một chuyện (thật hoặc tưởng tượng) có ai đó muốn lừa bạn trên mạng, rồi cho ba lời khuyên. Dùng -то / -нибудь và ít nhất hai từ phủ định (никто́ не, ничего́ не, не́когда…).",
+        "sample": "Приве́т всем! Вчера́ мне кто́-то написа́л «из ба́нка» и попроси́л код из сообще́ния. Я чуть не отве́тила, но во́время позвони́ла Ма́ше. Она́ сказа́ла, что банк никогда́ не спра́шивает код. Вот мои́ сове́ты. Во-пе́рвых, никому́ не говори́те код и паро́ль. Во-вторы́х, не открыва́йте ссы́лки, е́сли их присла́л кто́-то незнако́мый. В-тре́тьих, е́сли у вас что́-нибудь случи́лось, сра́зу поменя́йте паро́ль. Береги́те себя́!",
+        "sampleTranslation": "Chào mọi người! Hôm qua có ai đó nhắn cho mình «từ ngân hàng» và xin mã trong tin nhắn. Mình suýt trả lời, nhưng kịp gọi cho Masha. Bạn ấy nói ngân hàng không bao giờ hỏi mã. Đây là lời khuyên của mình. Thứ nhất, đừng nói mã và mật khẩu cho ai. Thứ hai, đừng mở đường dẫn nếu người gửi là ai đó lạ. Thứ ba, nếu có chuyện gì xảy ra, hãy đổi mật khẩu ngay. Giữ gìn nhé!",
+        "criteria": [
+          "Có câu chuyện ngắn ở quá khứ dùng -то (кто́-то написа́л…).",
+          "Có ba lời khuyên (mệnh lệnh), dùng phủ định kép đúng: никому́ не…",
+          "Dùng -нибудь đúng chỗ (câu hỏi, điều kiện, mệnh lệnh).",
+          "Từ 70 từ trở lên."
+        ],
+        "minWords": 70,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-23.g.negative",
+        "difficulty": 2,
+        "prompt": "Mình không tìm thấy mật khẩu ở đâu cả.",
+        "answers": [
+          "Я нигде́ не могу́ найти́ паро́ль.",
+          "Я нигде́ не нашла́ паро́ль.",
+          "Я нигде́ не нашёл паро́ль."
+        ],
+        "traps": [
+          {
+            "answer": "Я не́где не могу́ найти́ паро́ль.",
+            "explain": "Với động từ chia dùng нигде́ + не."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: Internet ở Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Ở Nga, người ta dùng nhiều ứng dụng trong nước cho tìm kiếm, bản đồ, gọi xe, giao đồ ăn và ngân hàng. Sinh viên nước ngoài thường phải cài ứng dụng ngân hàng Nga để chuyển tiền và trả tiền ký túc xá."
+      },
+      {
+        "kind": "p",
+        "text": "Lừa đảo qua điện thoại rất phổ biến: kẻ gian giả làm nhân viên ngân hàng, «an ninh ngân hàng» hoặc cảnh sát, rồi xin mã trong tin nhắn. Các ngân hàng Nga nhắc đi nhắc lại: nhân viên thật không bao giờ hỏi mã này."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Ở Việt Nam cũng có kiểu lừa giả danh ngân hàng, công an. Quy tắc giống nhau ở cả hai nước: không đọc mã OTP cho ai, tự gọi lại số chính thức của ngân hàng nếu thấy nghi."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["кто́-то, что́-то, где́-то…", "ai / gì / đâu đó (có thật, chưa rõ)", "Кто́-то звони́л."],
+        ["кто́-нибудь, что́-нибудь…", "bất kỳ ai / gì (hỏi, nhờ, tương lai)", "Кто́-нибудь звони́л?"],
+        ["когда́-то / когда́-нибудь", "có một thời / đã bao giờ", "Ты когда́-нибудь была́ в Москве́?"],
+        ["никто́, ничего́, нигде́ + не", "không ai / gì / đâu cả", "Никто́ не звони́л."],
+        [
+          "(мне) не́где, не́когда, не́кого, не́чего + nguyên thể",
+          "không có chỗ / lúc / ai / gì để…",
+          "Мне не́когда отвеча́ть."
+        ],
+        ["ни- không nhấn, не́- luôn nhấn", "trọng âm", "нигде́ — не́где"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-23.t01",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-23.g.to-nibud",
+        "difficulty": 1,
+        "text": "[[0]] оста́вил тебе́ запи́ску.",
+        "translation": "Có ai đó để lại mảnh giấy cho cậu.",
+        "gaps": [
+          {
+            "answers": ["Кто́-то"],
+            "options": ["Кто́-то", "Кто́-нибудь"],
+            "traps": [
+              {
+                "answer": "Кто́-нибудь",
+                "explain": "Việc đã xảy ra → -то."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t02",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-23.g.to-nibud",
+        "difficulty": 1,
+        "text": "Ты [[0]] чита́ла э́ту кни́гу?",
+        "translation": "Cậu đã bao giờ đọc cuốn sách này chưa?",
+        "gaps": [
+          {
+            "answers": ["когда́-нибудь"],
+            "options": ["когда́-нибудь", "когда́-то"],
+            "traps": [
+              {
+                "answer": "когда́-то",
+                "explain": "Câu hỏi «đã bao giờ» → когда́-нибудь."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-23.g.to-nibud",
+        "difficulty": 2,
+        "text": "Дава́й пойдём [[0]] в кафе́.",
+        "translation": "Mình đi quán cà phê nào đó đi.",
+        "gaps": [
+          {
+            "answers": ["куда́-нибудь"],
+            "options": ["куда́-нибудь", "куда́-то"],
+            "traps": [
+              {
+                "answer": "куда́-то",
+                "explain": "Lời rủ, chỗ nào cũng được → -нибудь."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t04",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-23.g.negative",
+        "difficulty": 2,
+        "text": "Я [[0]] не зна́ю.",
+        "translation": "Mình không biết gì cả.",
+        "gaps": [
+          {
+            "answers": ["ничего́"],
+            "options": ["ничего́", "не́чего"],
+            "traps": [
+              {
+                "answer": "не́чего",
+                "explain": "не́чего đi với nguyên thể. Với động từ chia → ничего́ не."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-23.g.negative",
+        "difficulty": 2,
+        "text": "Ей [[0]] жить.",
+        "translation": "Cô ấy không có chỗ nào để ở.",
+        "gaps": [
+          {
+            "answers": ["не́где"],
+            "options": ["не́где", "нигде́"],
+            "traps": [
+              {
+                "answer": "нигде́",
+                "explain": "Với nguyên thể → не́где."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«моше́нник» là:",
+        "options": [
+          {
+            "text": "kẻ lừa đảo",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "người dùng",
+            "correct": false,
+            "explain": "Người dùng là по́льзователь."
+          },
+          {
+            "text": "người theo dõi",
+            "correct": false,
+            "explain": "Người theo dõi là подпи́счик."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-23.g.negative",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng chuẩn?",
+        "options": [
+          {
+            "text": "Никто́ не пришёл.",
+            "correct": true,
+            "explain": "Phủ định kép."
+          },
+          {
+            "text": "Никто́ пришёл.",
+            "correct": false,
+            "explain": "Thiếu не."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-23.g.negative",
+        "difficulty": 2,
+        "source": "У меня́ нет вре́мени гуля́ть.",
+        "task": "Viết lại bằng не́когда.",
+        "answers": ["Мне не́когда гуля́ть."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-23.g.negative",
+        "difficulty": 2,
+        "prompt": "Mình không có gì để đọc.",
+        "answers": ["Мне не́чего чита́ть."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-23.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-23.g.to-nibud",
+        "difficulty": 2,
+        "explain": "Câu hỏi chung «có ai không?» → кто́-нибудь.",
+        "sentence": "Мне кто́-то звони́л сего́дня?",
+        "errorIndex": 1,
+        "corrections": ["кто́-нибудь"],
+        "translation": "Hôm nay có ai gọi cho mình không?",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

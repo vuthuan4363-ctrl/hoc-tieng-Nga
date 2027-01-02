@@ -23,8 +23,18 @@ export interface TtsIssue {
 
 /** Phần gắn bằng gạch nối luôn đọc lướt, không có trọng âm riêng (како́й-нибудь, кое-кто́). */
 const CLITICS = new Set(['нибудь', 'либо', 'таки', 'кое', 'кой']);
-/** Giới từ hai âm tiết đọc lướt (обо мне́). */
-const UNSTRESSED = new Set(['обо', 'ото', 'изо', 'подо', 'надо', 'передо', 'предо']);
+/** Giới từ hai âm tiết đọc lướt (обо мне́, из-за дождя́). */
+const UNSTRESSED = new Set([
+  'обо',
+  'ото',
+  'изо',
+  'подо',
+  'надо',
+  'передо',
+  'предо',
+  'из-за',
+  'из-под',
+]);
 
 /**
  * @param yo bảng «dạng không ё → dạng có ё» (morph.json, sinh bằng pymorphy3) cho các từ

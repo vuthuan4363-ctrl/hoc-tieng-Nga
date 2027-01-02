@@ -1126,3 +1126,28 @@ Mỗi mục: quyết định — lý do — hệ quả.
       Вы; ста́роста và thói quen tranh luận. Ghi «chưa kiểm» trong `docs/sources/b1.md`.
     - **Soát:** xem `docs/PROGRESS.md` mục 3b-5. **Duyệt mẫu:** thêm khối `b1-cong-viec`; Unit đầu khối (B1-18) duyệt
       toàn bộ.
+
+74. **B1 khối «Truyền thông, môi trường, sức khoẻ»: B1-22…B1-25** (PR 3b-6, 2027-01-02; theo `docs/PLAN-B1.md`).
+    - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-22 «Что пи́шут в
+      газе́тах?» (trật tự từ: thông tin mới ở cuối câu; «được…», «người ta…» bằng НСВ + -ся và ngôi 3 số nhiều không chủ
+      ngữ; по слова́м, по да́нным + cách 2; ngữ điệu đọc tin), B1-23 «Жизнь в Интерне́те» (-то / -нибудь; никто́ не… và
+      не́где, не́когда, не́кого, не́чего + nguyên thể; trọng âm ни- / не́-), B1-24 «Приро́да и эколо́гия» (из-за + cách 2,
+      благодаря́ + cách 3, потому́ что, так как; поэ́тому, поэ́тому и, вот почему́; không dùng hai từ nối «так как…
+      поэ́тому…»; trọng âm danh từ trừu tượng), B1-25 «Здоро́вый о́браз жи́зни» (so sánh hơn + cách 2 / чем, как мо́жно,
+      всё + so sánh hơn, чем…, тем…, на + số lượng; nhận biết -е́йший; всех / всего́; trọng âm so sánh hơn).
+    - **Minh hoạ:** `interview`, `phone`, `nature`, `food`.
+    - **из-за không dấu:** lexicon B1 và hai câu ở B1-06, B1-09 viết «и́з-за». Giới từ này đọc lướt [ɪzzə], trọng âm rơi vào
+      từ sau (validator đã cho phép viết không dấu từ 3b-5). Đã thống nhất viết «из-за» ở mọi nơi, chuyển mục từ sang từ
+      mới của B1-24; bộ kiểm văn bản TTS (`scripts/lib/tts-check.ts`) thêm «из-за», «из-под» vào danh sách giới từ đọc
+      lướt. Audio của các câu liên quan ở B1-06, B1-09 được sinh lại.
+    - **Chuyển cấp từ vựng:** состоя́ться, иссле́дование, обсужда́ться có trong lexicon B2 (ngân hàng xếp lớp B2) nhưng là từ
+      mới của B1-22: đã bỏ khỏi `content/lexicon/b2.json`.
+    - **Lỗi tự bắt khi soạn:** verify:stress phát hiện 12 trọng âm sai trong bản nháp (аккау́нт, ка́нала, сорти́рую và
+      các dạng, по́няла, вре́дна, стано́виться, Ха́ное); đã sửa theo OpenRussian và Wiktionary (акка́унт, кана́ла, сортиру́ю,
+      поняла́, вредна́, станови́ться, Хано́е) trước khi sinh audio. Validator bắt: bài chọn trọng âm у́мнее / умне́е có lựa
+      chọn trùng nhau khi bỏ dấu (đổi thành mô tả chỗ nhấn); id `ves` (вес) trùng với весь ở A2 (đổi thành `ves-massa`);
+      проду́кт đã là từ của A1-07 (bỏ khỏi B1-25); измени́ть thuộc B2 (thay bằng поменя́ть trong bài mẫu).
+    - **Văn hoá:** báo quận phát miễn phí, bản tin «Вре́мя»; ứng dụng ngân hàng và lừa đảo giả danh ngân hàng; суббо́тник,
+      thùng phân loại rác; ба́ня, закаля́ть, thể thao ở công viên. Ghi «chưa kiểm» trong `docs/sources/b1.md`.
+    - **Soát:** xem `docs/PROGRESS.md` mục 3b-6. **Duyệt mẫu:** thêm khối `b1-truyen-thong`; Unit đầu khối (B1-22) duyệt
+      toàn bộ.

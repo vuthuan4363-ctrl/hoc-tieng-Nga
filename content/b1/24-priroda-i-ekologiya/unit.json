@@ -1,0 +1,1862 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-24",
+  "level": "b1",
+  "order": 24,
+  "titleRu": "Приро́да и эколо́гия",
+  "titleVi": "Thiên nhiên và môi trường · из-за, благодаря́, поэ́тому",
+  "minutes": 60,
+  "art": "nature",
+  "topics": ["môi trường", "rác thải", "thiên nhiên"],
+  "goals": [
+    "Nói về vấn đề môi trường, rác thải, tái chế.",
+    "Nêu nguyên nhân bằng из-за, благодаря́, потому́ что, так как.",
+    "Nêu kết quả bằng поэ́тому, поэ́тому и, вот почему́; không dùng hai từ nối trong một câu.",
+    "Đọc đúng trọng âm danh từ trừu tượng dài (-е́ние, -ство, -ия)."
+  ],
+  "vocab": [
+    {
+      "id": "iz-za",
+      "ru": "из-за",
+      "ipa": "ɪzzə",
+      "vi": ["vì, do (nguyên nhân xấu)", "từ phía sau"],
+      "pos": "prep",
+      "note": "из-за + cách 2. Đọc lướt, không nhấn: [ɪzzə], trọng âm rơi vào từ sau.",
+      "examples": [
+        {
+          "ru": "Из-за дождя́ мы оста́лись до́ма.",
+          "vi": "Vì mưa nên chúng mình ở nhà."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "blagodarya",
+      "ru": "благодаря́",
+      "ipa": "bɫəɡədɐˈrʲa",
+      "vi": ["nhờ (nguyên nhân tốt)"],
+      "pos": "prep",
+      "note": "благодаря́ + cách 3 (khác из-за, đi với cách 2).",
+      "examples": [
+        {
+          "ru": "Благодаря́ волонтёрам парк стал чи́стым.",
+          "vi": "Nhờ các tình nguyện viên mà công viên sạch sẽ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "tak-kak",
+      "ru": "так как",
+      "ipa": "tak kak",
+      "vi": ["vì, bởi vì (trang trọng)"],
+      "pos": "conj",
+      "note": "Đứng đầu câu được (khác потому́ что). Không dùng cùng поэ́тому trong một câu.",
+      "examples": [
+        {
+          "ru": "Так как шёл дождь, суббо́тник перенесли́.",
+          "vi": "Vì trời mưa nên buổi lao động tình nguyện được dời lại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekologiya",
+      "ru": "эколо́гия",
+      "ipa": "ɪkɐˈɫoɡʲɪjə",
+      "vi": ["sinh thái, môi trường"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "эколо́гии"
+      },
+      "examples": [
+        {
+          "ru": "Э́то ва́жная пробле́ма эколо́гии.",
+          "vi": "Đây là một vấn đề môi trường quan trọng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pererabotka",
+      "ru": "перерабо́тка",
+      "ipa": "pʲɪrʲɪrɐˈbotkə",
+      "vi": ["sự tái chế"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "перерабо́тки"
+      },
+      "examples": [
+        {
+          "ru": "Пла́стик отправля́ют на перерабо́тку.",
+          "vi": "Nhựa được gửi đi tái chế."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zagryaznenie",
+      "ru": "загрязне́ние",
+      "ipa": "zəɡrʲɪzˈnʲenʲɪje",
+      "vi": ["sự ô nhiễm"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "загрязне́ния"
+      },
+      "examples": [
+        {
+          "ru": "Загрязне́ние во́здуха — серьёзная пробле́ма.",
+          "vi": "Ô nhiễm không khí là một vấn đề nghiêm trọng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vozdukh",
+      "ru": "во́здух",
+      "ipa": "ˈvozdʊx",
+      "vi": ["không khí"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "во́здуха"
+      },
+      "examples": [
+        {
+          "ru": "За го́родом чи́стый во́здух.",
+          "vi": "Ở ngoại thành không khí trong lành."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "plastik",
+      "ru": "пла́стик",
+      "ipa": "ˈpɫastʲɪk",
+      "vi": ["nhựa"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "пла́стика"
+      },
+      "examples": [
+        {
+          "ru": "Не покупа́й ве́щи из пла́стика.",
+          "vi": "Đừng mua đồ bằng nhựa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sortirovat",
+      "ru": "сортирова́ть",
+      "ipa": "sərtʲɪrɐˈvatʲ",
+      "vi": ["phân loại (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "сортиру́ю",
+        "pres2sg": "сортиру́ешь",
+        "pres3pl": "сортиру́ют",
+        "pastM": "сортирова́л",
+        "pastF": "сортирова́ла",
+        "pastPl": "сортирова́ли"
+      },
+      "note": "сортиру́ю, сортиру́ешь. -ова- → -у-.",
+      "examples": [
+        {
+          "ru": "Мы сортиру́ем му́сор.",
+          "vi": "Chúng mình phân loại rác."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "okruzhayushchaya-sreda",
+      "ru": "окружа́ющая среда́",
+      "ipa": "ɐkrʊˈʐajʊɕːəjə srʲɪˈda",
+      "vi": ["môi trường (xung quanh)"],
+      "pos": "phrase",
+      "note": "Cả hai từ đổi theo cách: окружа́ющую среду́ (cách 4).",
+      "examples": [
+        {
+          "ru": "Ну́жно защища́ть окружа́ющую среду́.",
+          "vi": "Cần bảo vệ môi trường."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "steklo",
+      "ru": "стекло́",
+      "ipa": "stʲɪˈkɫo",
+      "vi": ["thuỷ tinh, kính"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "стекла́",
+        "nomPl": "стёкла"
+      },
+      "note": "Số nhiều: стёкла (е → ё, trọng âm lên đầu).",
+      "examples": [
+        {
+          "ru": "Буты́лки из стекла́ мо́жно сдать.",
+          "vi": "Chai thuỷ tinh có thể đem nộp lại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "energiya",
+      "ru": "эне́ргия",
+      "ipa": "ɪˈnʲerɡʲɪjə",
+      "vi": ["năng lượng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "эне́ргии"
+      },
+      "note": "э đọc [ɪ], н trước е mềm: [ɪˈnʲerɡʲɪjə].",
+      "examples": [
+        {
+          "ru": "Со́лнечная эне́ргия не загрязня́ет во́здух.",
+          "vi": "Năng lượng mặt trời không làm ô nhiễm không khí."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "solnechnyj",
+      "ru": "со́лнечный",
+      "ipa": "ˈsoɫnʲɪt͡ɕnɨj",
+      "vi": ["thuộc mặt trời; nắng"],
+      "pos": "adj",
+      "forms": {
+        "fem": "со́лнечная",
+        "neut": "со́лнечное",
+        "plural": "со́лнечные"
+      },
+      "note": "л đầu không đọc: [ˈsonʲɪt͡ɕnɨj].",
+      "examples": [
+        {
+          "ru": "Сего́дня со́лнечный день.",
+          "vi": "Hôm nay trời nắng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "elektrichestvo",
+      "ru": "электри́чество",
+      "ipa": "ɪlʲɪkˈtrʲit͡ɕɪstvə",
+      "vi": ["điện"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "электри́чества"
+      },
+      "examples": [
+        {
+          "ru": "Выключа́й свет, что́бы эконо́мить электри́чество.",
+          "vi": "Tắt đèn để tiết kiệm điện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zashchishchat",
+      "ru": "защища́ть",
+      "ipa": "zəɕːɪˈɕːatʲ",
+      "vi": ["bảo vệ (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "защища́ю",
+        "pres2sg": "защища́ешь",
+        "pres3pl": "защища́ют",
+        "pastM": "защища́л",
+        "pastF": "защища́ла",
+        "pastPl": "защища́ли"
+      },
+      "note": "защища́ю, защища́ешь. защища́ть от (cách 2): защища́ть от загрязне́ния.",
+      "examples": [
+        {
+          "ru": "Волонтёры защища́ют лес.",
+          "vi": "Các tình nguyện viên bảo vệ rừng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zashchita",
+      "ru": "защи́та",
+      "ipa": "zɐˈɕːitə",
+      "vi": ["sự bảo vệ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "защи́ты"
+      },
+      "examples": [
+        {
+          "ru": "Защи́та приро́ды — де́ло ка́ждого.",
+          "vi": "Bảo vệ thiên nhiên là việc của mỗi người."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "volontyor",
+      "ru": "волонтёр",
+      "ipa": "vəɫɐnˈtʲor",
+      "vi": ["tình nguyện viên"],
+      "pos": "noun",
+      "gender": "m",
+      "animate": true,
+      "forms": {
+        "genSg": "волонтёра",
+        "nomPl": "волонтёры"
+      },
+      "examples": [
+        {
+          "ru": "Я хочу́ стать волонтёром.",
+          "vi": "Mình muốn làm tình nguyện viên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vybrasyvat",
+      "ru": "выбра́сывать",
+      "ipa": "vɨˈbrasɨvətʲ",
+      "vi": ["vứt, vứt bỏ (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "aspectPair": "vybrosit",
+      "forms": {
+        "pres1sg": "выбра́сываю",
+        "pres2sg": "выбра́сываешь",
+        "pres3pl": "выбра́сывают",
+        "pastM": "выбра́сывал",
+        "pastF": "выбра́сывала",
+        "pastPl": "выбра́сывали"
+      },
+      "note": "выбра́сываю, выбра́сываешь.",
+      "examples": [
+        {
+          "ru": "Не выбра́сывай батаре́йки в му́сор.",
+          "vi": "Đừng vứt pin vào thùng rác."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vybrosit",
+      "ru": "вы́бросить",
+      "ipa": "ˈvɨbrəsʲɪtʲ",
+      "vi": ["vứt đi (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "aspectPair": "vybrasyvat",
+      "forms": {
+        "pres1sg": "вы́брошу",
+        "pres2sg": "вы́бросишь",
+        "pres3pl": "вы́бросят",
+        "pastM": "вы́бросил",
+        "pastF": "вы́бросила",
+        "pastPl": "вы́бросили"
+      },
+      "note": "вы́брошу, вы́бросишь. Chú ý с → ш.",
+      "examples": [
+        {
+          "ru": "Я вы́бросила ста́рые газе́ты.",
+          "vi": "Mình đã vứt báo cũ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poteplenie",
+      "ru": "потепле́ние",
+      "ipa": "pətʲɪˈplʲenʲɪje",
+      "vi": ["sự ấm lên"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "потепле́ния"
+      },
+      "examples": [
+        {
+          "ru": "Глоба́льное потепле́ние меня́ет кли́мат.",
+          "vi": "Sự nóng lên toàn cầu làm thay đổi khí hậu."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vrednyj",
+      "ru": "вре́дный",
+      "ipa": "ˈvrʲednɨj",
+      "vi": ["có hại"],
+      "pos": "adj",
+      "forms": {
+        "fem": "вре́дная",
+        "neut": "вре́дное",
+        "plural": "вре́дные"
+      },
+      "note": "Dạng ngắn: вре́ден, вредна́. вре́дный для (cách 2).",
+      "examples": [
+        {
+          "ru": "Пла́стик вре́ден для приро́ды.",
+          "vi": "Nhựa có hại cho thiên nhiên."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "poleznyj",
+      "ru": "поле́зный",
+      "ipa": "pɐˈlʲeznɨj",
+      "vi": ["có ích"],
+      "pos": "adj",
+      "forms": {
+        "fem": "поле́зная",
+        "neut": "поле́зное",
+        "plural": "поле́зные"
+      },
+      "note": "Dạng ngắn: поле́зен, поле́зна.",
+      "examples": [
+        {
+          "ru": "Э́то поле́зная привы́чка.",
+          "vi": "Đây là một thói quen có ích."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kontejner",
+      "ru": "конте́йнер",
+      "ipa": "kɐnˈtɛjnər",
+      "vi": ["thùng chứa (rác)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "конте́йнера",
+        "nomPl": "конте́йнеры"
+      },
+      "note": "е đọc [ɛ], т không mềm.",
+      "examples": [
+        {
+          "ru": "Жёлтый конте́йнер — для пла́стика.",
+          "vi": "Thùng màu vàng dành cho nhựa."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ekonomit",
+      "ru": "эконо́мить",
+      "ipa": "ɪkɐˈnomʲɪtʲ",
+      "vi": ["tiết kiệm (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "эконо́млю",
+        "pres2sg": "эконо́мишь",
+        "pres3pl": "эконо́мят",
+        "pastM": "эконо́мил",
+        "pastF": "эконо́мила",
+        "pastPl": "эконо́мили"
+      },
+      "note": "эконо́млю, эконо́мишь. Ngôi 1 thêm л: эконо́млю.",
+      "examples": [
+        {
+          "ru": "Мы эконо́мим во́ду и свет.",
+          "vi": "Chúng mình tiết kiệm nước và điện."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ischezat",
+      "ru": "исчеза́ть",
+      "ipa": "ɪɕːɪˈzatʲ",
+      "vi": ["biến mất, mất dần (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "исчеза́ю",
+        "pres2sg": "исчеза́ешь",
+        "pres3pl": "исчеза́ют",
+        "pastM": "исчеза́л",
+        "pastF": "исчеза́ла",
+        "pastPl": "исчеза́ли"
+      },
+      "note": "исчеза́ю, исчеза́ешь. Đọc [ɪɕːɪˈzatʲ]: hai chữ с và ч đọc liền như щ. СВ: исче́знуть.",
+      "examples": [
+        {
+          "ru": "Из-за загрязне́ния исчеза́ют ре́дкие пти́цы.",
+          "vi": "Vì ô nhiễm mà các loài chim hiếm dần biến mất."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Thùng rác nào?",
+    "situation": "Trong bếp ký túc xá, Olya thấy Lan vứt chai nhựa vào thùng rác chung và giải thích cách phân loại rác.",
+    "speakers": [
+      {
+        "id": "olya",
+        "name": "О́ля",
+        "role": "bạn cùng tầng",
+        "voice": "xenia"
+      },
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "olya",
+        "ru": "Лан, что ты де́лаешь? Э́то же пла́стик! Его́ нельзя́ выбра́сывать в о́бщий конте́йнер.",
+        "vi": "Lan, cậu làm gì thế? Đó là nhựa mà! Không được vứt vào thùng chung."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Ой, извини́. А куда́ на́до?",
+        "vi": "Ôi, xin lỗi. Thế phải vứt vào đâu?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Во дворе́ есть жёлтый конте́йнер для пла́стика и си́ний для бума́ги. Мы сортиру́ем му́сор.",
+        "vi": "Ngoài sân có thùng vàng cho nhựa và thùng xanh cho giấy. Bọn mình phân loại rác."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Поня́тно. А заче́м? Всё равно́ всё увезу́т.",
+        "vi": "Hiểu rồi. Nhưng để làm gì? Đằng nào người ta cũng chở đi hết."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Нет. Пла́стик и бума́гу отправля́ют на перерабо́тку. Благодаря́ э́тому му́сора стано́вится ме́ньше.",
+        "vi": "Không. Nhựa và giấy được gửi đi tái chế. Nhờ vậy mà rác ít đi."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А у нас в Хано́е из-за пла́стика загрязня́ются ре́ки. Поэ́тому я ста́ла носи́ть свою́ су́мку.",
+        "vi": "Còn ở Hà Nội chỗ mình, vì nhựa mà sông bị ô nhiễm. Nên mình bắt đầu mang túi riêng."
+      },
+      {
+        "speaker": "olya",
+        "ru": "Молоде́ц! А в суббо́ту у нас суббо́тник в па́рке. Пойдёшь?",
+        "vi": "Giỏi lắm! Thứ bảy này bọn mình có buổi lao động tình nguyện ở công viên. Cậu đi không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "Коне́чно. А что там бу́дем де́лать?",
+        "vi": "Tất nhiên. Ở đó sẽ làm gì?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Убира́ть му́сор и сажа́ть дере́вья. В про́шлом году́ пришло́ сто волонтёров.",
+        "vi": "Nhặt rác và trồng cây. Năm ngoái có một trăm tình nguyện viên đến."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А е́сли бу́дет дождь?",
+        "vi": "Thế nếu trời mưa thì sao?"
+      },
+      {
+        "speaker": "olya",
+        "ru": "Так как прогно́з хоро́ший, ду́маю, всё бу́дет норма́льно.",
+        "vi": "Vì dự báo tốt, mình nghĩ mọi thứ sẽ ổn."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Отли́чно! Тогда́ я приглашу́ и Ди́му.",
+        "vi": "Tuyệt! Vậy mình sẽ rủ cả Dima."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "Nguyên nhân: из-за, благодаря́, потому́ что, так как",
+      "id": "b1-24.g.cause",
+      "summary": "Với danh từ: из-за + cách 2 khi nguyên nhân dẫn đến kết quả XẤU (Из-за дождя́ мы оста́лись до́ма); благодаря́ + cách 3 khi kết quả TỐT (Благодаря́ волонтёрам парк стал чи́стым). Với mệnh đề: потому́ что (thường đứng giữa câu, sau mệnh đề chính) và так как (trang trọng hơn, đứng được ở đầu câu). Nhắc lại: в связи́ с + cách 5 dùng trong văn bản hành chính.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Bốn cách nói nguyên nhân",
+          "head": ["Cách", "Đi với", "Ví dụ"],
+          "rows": [
+            ["из-за (kết quả xấu)", "cách 2", "Из-за дождя́ мы оста́лись до́ма."],
+            ["благодаря́ (kết quả tốt)", "cách 3", "Благодаря́ волонтёрам парк стал чи́стым."],
+            ["потому́ что", "mệnh đề, sau ý chính", "Мы оста́лись до́ма, потому́ что шёл дождь."],
+            ["так как", "mệnh đề, đầu hoặc giữa câu", "Так как шёл дождь, мы оста́лись до́ма."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Chú ý cách",
+          "text": "из-за + cách 2: из-за дождя́, из-за пла́стика. благодаря́ + cách 3: благодаря́ дру́гу, благодаря́ волонтёрам. Người học hay dùng cách 2 cho cả hai."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Không mở đầu câu bằng потому́ что",
+          "text": "Trong văn viết chuẩn, câu trả lời «Почему́?» có thể bắt đầu bằng потому́ что, nhưng khi nêu nguyên nhân trước rồi mới nói kết quả thì dùng так как: Так как шёл дождь, мы оста́лись до́ма."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Из-за пла́стика загрязня́ются ре́ки.",
+              "vi": "Vì nhựa mà sông bị ô nhiễm."
+            },
+            {
+              "ru": "Благодаря́ перерабо́тке му́сора стано́вится ме́ньше.",
+              "vi": "Nhờ tái chế mà rác ít đi."
+            },
+            {
+              "ru": "Так как прогно́з хоро́ший, суббо́тник бу́дет.",
+              "vi": "Vì dự báo tốt nên buổi lao động sẽ diễn ra."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt phân biệt «vì / do» (trung tính hoặc xấu) và «nhờ» (tốt), giống из-за và благодаря́. Cái khác là tiếng Nga còn đòi đúng cách: из-за + cách 2, благодаря́ + cách 3."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "Kết quả: поэ́тому, поэ́тому и, вот почему́",
+      "id": "b1-24.g.result",
+      "summary": "поэ́тому (vì vậy, nên) mở đầu mệnh đề kết quả: Пла́стик загрязня́ет ре́ки, поэ́тому я ношу́ свою́ су́мку. поэ́тому и nhấn mạnh «chính vì vậy mà»: Я люблю́ приро́ду, поэ́тому и ста́ла волонтёром. вот почему́ đứng ở câu sau, tổng kết: Пла́стик не исчеза́ет сто лет. Вот почему́ его́ на́до перераба́тывать. Nhớ: потому́ что + NGUYÊN NHÂN, поэ́тому + KẾT QUẢ.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Nguyên nhân hay kết quả?",
+          "head": ["Từ nối", "Sau nó là", "Ví dụ"],
+          "rows": [
+            ["потому́ что", "nguyên nhân", "Я ношу́ свою́ су́мку, потому́ что пла́стик вре́ден."],
+            ["поэ́тому", "kết quả", "Пла́стик вре́ден, поэ́тому я ношу́ свою́ су́мку."],
+            ["поэ́тому и", "kết quả (nhấn mạnh)", "Я люблю́ приро́ду, поэ́тому и ста́ла волонтёром."],
+            ["вот почему́", "kết quả (câu sau)", "Пла́стик вре́ден. Вот почему́ я ношу́ свою́ су́мку."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Không dùng hai từ nối trong một câu",
+          "text": "Tiếng Việt nói «Vì… nên…». Tiếng Nga KHÔNG nói «Так как шёл дождь, поэ́тому мы оста́лись до́ма». Chọn một: Так как шёл дождь, мы оста́лись до́ма. hoặc Шёл дождь, поэ́тому мы оста́лись до́ма."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Пла́стик вре́ден, поэ́тому я ношу́ свою́ су́мку.",
+              "vi": "Nhựa có hại, nên mình mang túi riêng."
+            },
+            {
+              "ru": "Я люблю́ приро́ду, поэ́тому и ста́ла волонтёром.",
+              "vi": "Mình yêu thiên nhiên, chính vì vậy mà trở thành tình nguyện viên."
+            },
+            {
+              "ru": "Вот почему́ пла́стик на́до сортирова́ть.",
+              "vi": "Đó là lý do phải phân loại nhựa."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Cặp «vì… nên…» của tiếng Việt quen đến mức người Việt hay dịch thành «так как… поэ́тому…». Đây là lỗi: tiếng Nga chỉ giữ một vế có từ nối (giống quy tắc хотя́ không đi với но ở B1-21).",
+        "Người Việt cũng hay nhầm потому́ что (vì) với поэ́тому (nên) vì hai từ nghe giống nhau. Mẹo: поэ́тому có по + э́тому = «theo điều này» → kết quả."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm của danh từ trừu tượng",
+    "id": "b1-24.pr.abstract-nouns",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Danh từ đuôi -е́ние từ động từ có đuôi -и́ть thường nhấn ở е́: загрязне́ние, потепле́ние, реше́ние. Danh từ đuôi -ство giữ trọng âm của gốc: электри́чество, строи́тельство. Đuôi -ия thường nhấn trước -ия: эколо́гия, эне́ргия."
+      },
+      {
+        "kind": "p",
+        "text": "Nguyên âm không nhấn trong từ dài bị giảm mạnh: перерабо́тка [pʲɪrʲɪrɐˈbotkə], электри́чество [ɪlʲɪkˈtrʲit͡ɕɪstvə]. Đọc rõ âm tiết được nhấn, lướt nhanh các âm tiết còn lại."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Mỗi tiếng trong tiếng Việt dài gần bằng nhau. Trong từ Nga dài như электри́чество, chỉ -три́- dài và rõ; các âm tiết khác ngắn, nguyên âm gần như [ɪ] hoặc [ə]."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "загрязне́ние во́здуха",
+        "vi": "ô nhiễm không khí"
+      },
+      {
+        "ru": "глоба́льное потепле́ние",
+        "vi": "sự nóng lên toàn cầu"
+      },
+      {
+        "ru": "перерабо́тка пла́стика",
+        "vi": "tái chế nhựa"
+      },
+      {
+        "ru": "Мы эконо́мим электри́чество.",
+        "vi": "Chúng mình tiết kiệm điện."
+      }
+    ],
+    "exercises": ["b1-24.p16", "b1-24.p17", "b1-24.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-24.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "эколо́гия",
+          "right": "môi trường, sinh thái"
+        },
+        {
+          "left": "перерабо́тка",
+          "right": "sự tái chế"
+        },
+        {
+          "left": "загрязне́ние",
+          "right": "sự ô nhiễm"
+        },
+        {
+          "left": "во́здух",
+          "right": "không khí"
+        },
+        {
+          "left": "стекло́",
+          "right": "thuỷ tinh"
+        },
+        {
+          "left": "волонтёр",
+          "right": "tình nguyện viên"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "сортирова́ть",
+          "right": "phân loại"
+        },
+        {
+          "left": "защища́ть",
+          "right": "bảo vệ"
+        },
+        {
+          "left": "эконо́мить",
+          "right": "tiết kiệm"
+        },
+        {
+          "left": "исчеза́ть",
+          "right": "biến mất"
+        },
+        {
+          "left": "вре́дный",
+          "right": "có hại"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p03",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.cause",
+      "difficulty": 1,
+      "text": "[[0]] дождя́ мы оста́лись до́ма.",
+      "translation": "Vì mưa nên chúng mình ở nhà.",
+      "gaps": [
+        {
+          "answers": ["Из-за"],
+          "options": ["Из-за", "Благодаря́", "Потому́ что"],
+          "traps": [
+            {
+              "answer": "Благодаря́",
+              "explain": "Kết quả xấu (phải ở nhà), và дождя́ là cách 2 → из-за."
+            },
+            {
+              "answer": "Потому́ что",
+              "explain": "Sau потому́ что cần mệnh đề có động từ, không phải danh từ."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p04",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.cause",
+      "difficulty": 1,
+      "text": "[[0]] волонтёрам парк стал чи́стым.",
+      "translation": "Nhờ các tình nguyện viên mà công viên sạch sẽ.",
+      "gaps": [
+        {
+          "answers": ["Благодаря́"],
+          "options": ["Благодаря́", "Из-за", "Так как"],
+          "traps": [
+            {
+              "answer": "Из-за",
+              "explain": "Kết quả tốt, và волонтёрам là cách 3 → благодаря́."
+            },
+            {
+              "answer": "Так как",
+              "explain": "Sau так как cần mệnh đề."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p05",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.cause",
+      "difficulty": 2,
+      "text": "Благодаря́ [[0]] я сдала́ экза́мен.",
+      "translation": "Nhờ bạn mình mà mình thi đỗ.",
+      "gaps": [
+        {
+          "answers": ["подру́ге"],
+          "options": ["подру́ге", "подру́ги", "подру́гу"],
+          "traps": [
+            {
+              "answer": "подру́ги",
+              "explain": "благодаря́ + cách 3: подру́ге. Cách 2 dùng với из-за."
+            },
+            {
+              "answer": "подру́гу",
+              "explain": "благодаря́ + cách 3, không phải cách 4."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p06",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.cause",
+      "difficulty": 2,
+      "text": "Из-за [[0]] ре́ки ста́ли гря́зными.",
+      "translation": "Vì nhựa mà sông trở nên bẩn.",
+      "gaps": [
+        {
+          "answers": ["пла́стика"],
+          "options": ["пла́стика", "пла́стику", "пла́стик"],
+          "traps": [
+            {
+              "answer": "пла́стику",
+              "explain": "из-за + cách 2: пла́стика."
+            },
+            {
+              "answer": "пла́стик",
+              "explain": "из-за + cách 2: пла́стика."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p07",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.result",
+      "difficulty": 2,
+      "text": "Пла́стик вре́ден, [[0]] я ношу́ свою́ су́мку.",
+      "translation": "Nhựa có hại, nên mình mang túi riêng.",
+      "gaps": [
+        {
+          "answers": ["поэ́тому"],
+          "options": ["поэ́тому", "потому́ что", "так как"],
+          "traps": [
+            {
+              "answer": "потому́ что",
+              "explain": "Vế sau là KẾT QUẢ (mang túi riêng) → поэ́тому."
+            },
+            {
+              "answer": "так как",
+              "explain": "так как đứng trước nguyên nhân, không phải kết quả."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.result",
+      "difficulty": 2,
+      "text": "Я ношу́ свою́ су́мку, [[0]] пла́стик вре́ден.",
+      "translation": "Mình mang túi riêng vì nhựa có hại.",
+      "gaps": [
+        {
+          "answers": ["потому́ что", "так как"],
+          "options": ["потому́ что", "поэ́тому", "благодаря́"],
+          "traps": [
+            {
+              "answer": "поэ́тому",
+              "explain": "Vế sau là NGUYÊN NHÂN → потому́ что."
+            },
+            {
+              "answer": "благодаря́",
+              "explain": "благодаря́ đi với danh từ cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p09",
+      "type": "mcq",
+      "instruction": "Chọn câu đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.result",
+      "difficulty": 2,
+      "prompt": "Câu nào đúng chuẩn?",
+      "options": [
+        {
+          "text": "Так как шёл дождь, мы оста́лись до́ма.",
+          "correct": true,
+          "explain": "Chỉ một từ nối."
+        },
+        {
+          "text": "Так как шёл дождь, поэ́тому мы оста́лись до́ма.",
+          "correct": false,
+          "explain": "Không dùng так как và поэ́тому trong cùng một câu."
+        },
+        {
+          "text": "Поэ́тому шёл дождь, мы оста́лись до́ма.",
+          "correct": false,
+          "explain": "поэ́тому đứng trước kết quả, không phải nguyên nhân."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p10",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.cause",
+      "difficulty": 2,
+      "source": "Мы оста́лись до́ма, потому́ что шёл дождь.",
+      "task": "Viết lại với из-за + danh từ.",
+      "answers": ["Из-за дождя́ мы оста́лись до́ма.", "Мы оста́лись до́ма из-за дождя́."],
+      "traps": [
+        {
+          "answer": "Благодаря́ дождю́ мы оста́лись до́ма.",
+          "explain": "Kết quả không tốt → из-за."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p11",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-24.g.result",
+      "difficulty": 2,
+      "source": "Мы сортиру́ем му́сор, потому́ что хоти́м защища́ть приро́ду.",
+      "task": "Viết lại với поэ́тому.",
+      "answers": [
+        "Мы хоти́м защища́ть приро́ду, поэ́тому сортиру́ем му́сор.",
+        "Мы хоти́м защища́ть приро́ду, поэ́тому мы сортиру́ем му́сор."
+      ],
+      "traps": [
+        {
+          "answer": "Поэ́тому мы хоти́м защища́ть приро́ду, мы сортиру́ем му́сор.",
+          "explain": "поэ́тому đứng ở đầu vế KẾT QUẢ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p12",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-24.g.cause",
+      "difficulty": 2,
+      "explain": "благодаря́ + cách 3: дру́гу.",
+      "sentence": "Благодаря́ дру́га я нашла́ рабо́ту.",
+      "errorIndex": 1,
+      "corrections": ["дру́гу"],
+      "translation": "Nhờ bạn mà mình tìm được việc.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p13",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-24.g.cause",
+      "difficulty": 2,
+      "prompt": "Vì ô nhiễm mà các loài chim hiếm biến mất.",
+      "answers": [
+        "Из-за загрязне́ния исчеза́ют ре́дкие пти́цы.",
+        "Ре́дкие пти́цы исчеза́ют из-за загрязне́ния."
+      ],
+      "traps": [
+        {
+          "answer": "Благодаря́ загрязне́нию исчеза́ют ре́дкие пти́цы.",
+          "explain": "Kết quả xấu → из-за + cách 2."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-24.g.result",
+      "difficulty": 2,
+      "prompt": "Vì trời mưa nên buổi lao động tình nguyện được dời lại.",
+      "answers": [
+        "Так как шёл дождь, суббо́тник перенесли́.",
+        "Шёл дождь, поэ́тому суббо́тник перенесли́.",
+        "Из-за дождя́ суббо́тник перенесли́."
+      ],
+      "traps": [
+        {
+          "answer": "Так как шёл дождь, поэ́тому суббо́тник перенесли́.",
+          "explain": "Bỏ một từ nối: так как HOẶC поэ́тому."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p15",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "загрязне́ние во́здуха"
+      },
+      "prompt": "Âm tiết nào được nhấn trong từ đầu?",
+      "options": [
+        {
+          "text": "-не́-",
+          "correct": true,
+          "explain": "загрязне́ние: nhấn ở е́ trước -ние."
+        },
+        {
+          "text": "за-",
+          "correct": false,
+          "explain": "за- không nhấn, đọc [zə]."
+        },
+        {
+          "text": "-ни-",
+          "correct": false,
+          "explain": "Đuôi -ние không nhấn."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p16",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "эколо́гия, эне́ргия, загрязне́ние, потепле́ние, электри́чество, перерабо́тка, благодаря́, конте́йнер.",
+      "words": [
+        "эколо́гия",
+        "эне́ргия",
+        "загрязне́ние",
+        "потепле́ние",
+        "электри́чество",
+        "перерабо́тка",
+        "благодаря́",
+        "конте́йнер"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p17",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Trong электри́чество, những nguyên âm không nhấn được đọc thế nào?",
+      "options": [
+        {
+          "text": "Ngắn, giảm thành [ɪ] hoặc [ə]",
+          "correct": true,
+          "explain": "Chỉ -три́- rõ và dài."
+        },
+        {
+          "text": "Rõ như nhau, mỗi âm tiết một nhịp",
+          "correct": false,
+          "explain": "Đó là cách đọc theo kiểu tiếng Việt, nghe không tự nhiên."
+        },
+        {
+          "text": "Bỏ hẳn không đọc",
+          "correct": false,
+          "explain": "Vẫn đọc, chỉ ngắn và nhẹ."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p18",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Жёлтый [[0]] — для пла́стика.",
+      "translation": "Thùng màu vàng dành cho nhựa.",
+      "gaps": [
+        {
+          "answers": ["конте́йнер"],
+          "options": ["конте́йнер", "волонтёр", "во́здух"],
+          "traps": [
+            {
+              "answer": "волонтёр",
+              "explain": "волонтёр: tình nguyện viên."
+            },
+            {
+              "answer": "во́здух",
+              "explain": "во́здух: không khí."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p19",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Мы эконо́мим электри́чество» nghĩa là:",
+      "options": [
+        {
+          "text": "Chúng mình tiết kiệm điện.",
+          "correct": true,
+          "explain": "эконо́мить: tiết kiệm."
+        },
+        {
+          "text": "Chúng mình tái chế điện.",
+          "correct": false,
+          "explain": "Không có nghĩa này."
+        },
+        {
+          "text": "Chúng mình sản xuất điện.",
+          "correct": false,
+          "explain": "Không phải."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p20",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Лан, что ты де́лаешь? Э́то же пла́стик!",
+        "Ой, извини́. А куда́ на́до?",
+        "Во дворе́ есть жёлтый конте́йнер для пла́стика.",
+        "А в суббо́ту у нас суббо́тник в па́рке.",
+        "Отли́чно! Тогда́ я приглашу́ и Ди́му."
+      ],
+      "translation": [
+        "Lan, cậu làm gì thế? Đó là nhựa mà!",
+        "Ôi, xin lỗi. Thế phải vứt vào đâu?",
+        "Ngoài sân có thùng vàng cho nhựa.",
+        "Thứ bảy này bọn mình có buổi lao động tình nguyện ở công viên.",
+        "Tuyệt! Vậy mình sẽ rủ cả Dima."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p21",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "В на́шем общежи́тии тепе́рь сортиру́ют му́сор. Во дворе́ поста́вили три конте́йнера: для пла́стика, бума́ги и стекла́. Благодаря́ э́тому о́бщего му́сора ста́ло в два ра́за ме́ньше. Батаре́йки нельзя́ выбра́сывать в конте́йнеры, их на́до сдава́ть на ва́хту.",
+      "translation": "Ký túc xá của chúng tôi giờ đã phân loại rác. Ngoài sân đặt ba thùng: cho nhựa, giấy và thuỷ tinh. Nhờ vậy mà rác chung giảm một nửa. Pin không được vứt vào thùng, phải nộp ở quầy trực.",
+      "statements": [
+        {
+          "text": "Ngoài sân có ba thùng rác phân loại.",
+          "answer": "true",
+          "explain": "поста́вили три конте́йнера."
+        },
+        {
+          "text": "Pin được vứt vào thùng nhựa.",
+          "answer": "false",
+          "explain": "Батаре́йки нельзя́ выбра́сывать в конте́йнеры."
+        },
+        {
+          "text": "Sinh viên được thưởng khi phân loại rác.",
+          "answer": "ni",
+          "explain": "Bài không nói về thưởng."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p22",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-24.g.cause",
+      "difficulty": 2,
+      "prompt": "Nhờ các tình nguyện viên mà công viên sạch sẽ.",
+      "answers": [
+        "Благодаря́ волонтёрам парк стал чи́стым.",
+        "Благодаря́ волонтёрам парк чи́стый.",
+        "Парк стал чи́стым благодаря́ волонтёрам."
+      ],
+      "traps": [
+        {
+          "answer": "Благодаря́ волонтёров парк стал чи́стым.",
+          "explain": "благодаря́ + cách 3: волонтёрам."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p23",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn muốn giải thích vì sao mình mang túi riêng đi chợ. Bạn nói:",
+      "options": [
+        {
+          "text": "Я ношу́ свою́ су́мку, потому́ что пла́стик вре́ден для приро́ды.",
+          "correct": true,
+          "explain": "Kết quả trước, nguyên nhân sau với потому́ что."
+        },
+        {
+          "text": "Я ношу́ свою́ су́мку, поэ́тому пла́стик вре́ден.",
+          "correct": false,
+          "explain": "Nhựa có hại không phải là kết quả của việc mang túi."
+        },
+        {
+          "text": "Благодаря́ пла́стику я ношу́ су́мку.",
+          "correct": false,
+          "explain": "Sai ý: «nhờ nhựa» là kết quả tốt."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-24.p24",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "text": "Не [[0]] батаре́йки в му́сор.",
+      "translation": "Đừng vứt pin vào thùng rác.",
+      "gaps": [
+        {
+          "answers": ["выбра́сывай"],
+          "options": ["выбра́сывай", "вы́брось", "эконо́мь"],
+          "traps": [
+            {
+              "answer": "вы́брось",
+              "explain": "Lời khuyên chung với не → НСВ: не выбра́сывай (B1-14)."
+            },
+            {
+              "answer": "эконо́мь",
+              "explain": "эконо́мить: tiết kiệm."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: lời kêu gọi của một tình nguyện viên",
+    "intro": "Anna, một tình nguyện viên, kể về buổi lao động tình nguyện ở công viên thành phố.",
+    "audio": [
+      {
+        "ru": "Здра́вствуйте! Меня́ зову́т А́нна, я волонтёр. Мы ка́ждую весну́ прово́дим суббо́тник в городско́м па́рке. В э́том году́ пришло́ бо́льше двухсо́т челове́к. Благодаря́ им мы собра́ли сто мешко́в му́сора и посади́ли пятьдеся́т дере́вьев. К сожале́нию, бо́льше всего́ в па́рке пла́стика. Из-за него́ в пруду́ почти́ не оста́лось рыб. Поэ́тому у меня́ про́сьба: не выбра́сывайте буты́лки в па́рке и сортиру́йте му́сор до́ма. Спаси́бо!",
+        "voice": "baya"
+      }
+    ],
+    "translation": "Xin chào! Tôi tên là Anna, tôi là tình nguyện viên. Mùa xuân nào chúng tôi cũng tổ chức buổi lao động tình nguyện ở công viên thành phố. Năm nay có hơn hai trăm người đến. Nhờ họ, chúng tôi đã gom được một trăm bao rác và trồng năm mươi cây. Đáng tiếc là trong công viên nhiều nhất là nhựa. Vì nó mà trong ao gần như không còn cá. Vì vậy tôi có một đề nghị: đừng vứt chai lọ trong công viên và hãy phân loại rác ở nhà. Cảm ơn!",
+    "exercises": [
+      {
+        "id": "b1-24.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т А́нна, я волонтёр. Мы ка́ждую весну́ прово́дим суббо́тник в городско́м па́рке. В э́том году́ пришло́ бо́льше двухсо́т челове́к. Благодаря́ им мы собра́ли сто мешко́в му́сора и посади́ли пятьдеся́т дере́вьев. К сожале́нию, бо́льше всего́ в па́рке пла́стика. Из-за него́ в пруду́ почти́ не оста́лось рыб. Поэ́тому у меня́ про́сьба: не выбра́сывайте буты́лки в па́рке и сортиру́йте му́сор до́ма. Спаси́бо!",
+          "voice": "baya"
+        },
+        "prompt": "Năm nay có bao nhiêu người đến buổi lao động?",
+        "options": [
+          {
+            "text": "Hơn 200 người",
+            "correct": true,
+            "explain": "бо́льше двухсо́т челове́к."
+          },
+          {
+            "text": "100 người",
+            "correct": false,
+            "explain": "100 là số bao rác."
+          },
+          {
+            "text": "50 người",
+            "correct": false,
+            "explain": "50 là số cây trồng."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т А́нна, я волонтёр. Мы ка́ждую весну́ прово́дим суббо́тник в городско́м па́рке. В э́том году́ пришло́ бо́льше двухсо́т челове́к. Благодаря́ им мы собра́ли сто мешко́в му́сора и посади́ли пятьдеся́т дере́вьев. К сожале́нию, бо́льше всего́ в па́рке пла́стика. Из-за него́ в пруду́ почти́ не оста́лось рыб. Поэ́тому у меня́ про́сьба: не выбра́сывайте буты́лки в па́рке и сортиру́йте му́сор до́ма. Спаси́бо!",
+          "voice": "baya"
+        },
+        "prompt": "Vì sao trong ao gần như không còn cá?",
+        "options": [
+          {
+            "text": "Vì nhựa",
+            "correct": true,
+            "explain": "Из-за него́ (пла́стика)."
+          },
+          {
+            "text": "Vì trời nóng",
+            "correct": false,
+            "explain": "Không nói về thời tiết."
+          },
+          {
+            "text": "Vì có nhiều người câu",
+            "correct": false,
+            "explain": "Không có ý này."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Здра́вствуйте! Меня́ зову́т А́нна, я волонтёр. Мы ка́ждую весну́ прово́дим суббо́тник в городско́м па́рке. В э́том году́ пришло́ бо́льше двухсо́т челове́к. Благодаря́ им мы собра́ли сто мешко́в му́сора и посади́ли пятьдеся́т дере́вьев. К сожале́нию, бо́льше всего́ в па́рке пла́стика. Из-за него́ в пруду́ почти́ не оста́лось рыб. Поэ́тому у меня́ про́сьба: не выбра́сывайте буты́лки в па́рке и сортиру́йте му́сор до́ма. Спаси́бо!",
+          "voice": "baya"
+        },
+        "prompt": "Anna đề nghị gì?",
+        "options": [
+          {
+            "text": "Không vứt chai trong công viên và phân loại rác ở nhà",
+            "correct": true,
+            "explain": "не выбра́сывайте буты́лки… сортиру́йте му́сор до́ма."
+          },
+          {
+            "text": "Trồng thêm cây ở nhà",
+            "correct": false,
+            "explain": "Không có đề nghị này."
+          },
+          {
+            "text": "Đến công viên mỗi tuần",
+            "correct": false,
+            "explain": "Không có đề nghị này."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Благодаря́ волонтёрам парк стал чи́стым.",
+          "voice": "baya"
+        },
+        "answers": ["Благодаря́ волонтёрам парк стал чи́стым."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: thói quen xanh",
+    "intro": "Nghe mẫu rồi đọc theo. Đọc rõ âm tiết được nhấn trong từ dài.",
+    "lines": [
+      {
+        "ru": "Мы сортиру́ем му́сор.",
+        "vi": "Chúng mình phân loại rác."
+      },
+      {
+        "ru": "Из-за пла́стика загрязня́ются ре́ки.",
+        "vi": "Vì nhựa mà sông bị ô nhiễm."
+      },
+      {
+        "ru": "Благодаря́ перерабо́тке му́сора стано́вится ме́ньше.",
+        "vi": "Nhờ tái chế mà rác ít đi."
+      },
+      {
+        "ru": "Поэ́тому я ношу́ свою́ су́мку.",
+        "vi": "Vì vậy mình mang túi riêng."
+      },
+      {
+        "ru": "Мы эконо́мим во́ду и электри́чество.",
+        "vi": "Chúng mình tiết kiệm nước và điện."
+      }
+    ],
+    "tasks": [
+      "Kể ba việc bạn làm để bảo vệ môi trường. Với mỗi việc, nói lý do bằng потому́ что hoặc так как.",
+      "So sánh: ở thành phố của bạn tại Việt Nam và ở Nga, vấn đề môi trường nào lớn nhất? Dùng из-за và благодаря́ ít nhất một lần mỗi từ.",
+      "Thuyết phục bạn cùng phòng phân loại rác: nêu lý do và kết quả (поэ́тому)."
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: bài ngắn về môi trường",
+    "exercises": [
+      {
+        "id": "b1-24.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 80–120 từ về một vấn đề môi trường ở thành phố của bạn: vấn đề là gì, nguyên nhân (из-за, так как), kết quả (поэ́тому), và bạn có thể làm gì. Dùng благодаря́ ít nhất một lần.",
+        "sample": "В моём родно́м го́роде во Вьетна́ме серьёзная пробле́ма — загрязне́ние во́здуха. Так как на у́лицах о́чень мно́го мотоци́клов и маши́н, во́здух гря́зный. Из-за э́того лю́ди ча́сто боле́ют, поэ́тому мно́гие но́сят ма́ски. Ещё одна́ пробле́ма — пла́стик: его́ выбра́сывают пря́мо в ре́ки. Что мо́жно сде́лать? Во-пе́рвых, е́здить на метро́ и на велосипе́де. Во-вторы́х, сортирова́ть му́сор. Благодаря́ волонтёрам в на́шем райо́не уже́ ста́ло чи́ще, но ну́жно, что́бы ка́ждый по́мнил о приро́де.",
+        "sampleTranslation": "Ở thành phố quê mình tại Việt Nam có một vấn đề nghiêm trọng: ô nhiễm không khí. Vì trên đường có rất nhiều xe máy và ô tô nên không khí bẩn. Vì thế người ta hay ốm, nên nhiều người đeo khẩu trang. Một vấn đề khác là nhựa: người ta vứt thẳng xuống sông. Có thể làm gì? Thứ nhất, đi tàu điện ngầm và xe đạp. Thứ hai, phân loại rác. Nhờ các tình nguyện viên mà quận mình đã sạch hơn, nhưng cần mỗi người đều nhớ đến thiên nhiên.",
+        "criteria": [
+          "Nêu rõ vấn đề, nguyên nhân và kết quả.",
+          "Dùng đúng из-за + cách 2 và благодаря́ + cách 3.",
+          "Không dùng hai từ nối trong một câu (так как… поэ́тому…).",
+          "Có đề xuất giải pháp; từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-24.g.result",
+        "difficulty": 2,
+        "prompt": "Mình yêu thiên nhiên, chính vì vậy mà trở thành tình nguyện viên.",
+        "answers": [
+          "Я люблю́ приро́ду, поэ́тому и ста́ла волонтёром.",
+          "Я люблю́ приро́ду, поэ́тому и стал волонтёром.",
+          "Я люблю́ приро́ду, поэ́тому ста́ла волонтёром."
+        ],
+        "traps": [
+          {
+            "answer": "Я люблю́ приро́ду, потому́ что ста́ла волонтёром.",
+            "explain": "Vế sau là kết quả → поэ́тому."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: суббо́тник và phân loại rác",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Суббо́тник là buổi lao động tình nguyện, thường vào thứ bảy mùa xuân sau khi tuyết tan: mọi người dọn sân, nhặt rác, quét lá, sơn ghế, trồng cây. Truyền thống này có từ thời Xô Viết và đến nay nhiều trường học, cơ quan, khu dân cư vẫn tổ chức."
+      },
+      {
+        "kind": "p",
+        "text": "Việc phân loại rác ở Nga đang dần phổ biến. Ở nhiều thành phố lớn, trong sân có thùng riêng cho rác tái chế; pin và đèn cũ được thu gom ở các điểm riêng, ví dụ trong siêu thị."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Việt Nam cũng có phong trào «Ngày Chủ nhật xanh» và các nhóm tình nguyện nhặt rác. Khác biệt lớn là ở Nga, суббо́тник gắn với mùa xuân, khi tuyết tan để lộ rác tích lại suốt mùa đông."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        ["из-за + cách 2", "vì (kết quả xấu)", "из-за дождя́"],
+        ["благодаря́ + cách 3", "nhờ (kết quả tốt)", "благодаря́ волонтёрам"],
+        ["потому́ что + mệnh đề", "vì (sau ý chính)", "…, потому́ что шёл дождь."],
+        ["так как + mệnh đề", "vì (đầu câu được)", "Так как шёл дождь, …"],
+        ["поэ́тому, поэ́тому и", "nên, chính vì vậy mà", "…, поэ́тому я ношу́ свою́ су́мку."],
+        ["вот почему́", "đó là lý do", "Вот почему́ на́до сортирова́ть му́сор."],
+        ["chỉ MỘT từ nối", "không nói так как… поэ́тому…", "Так как шёл дождь, мы оста́лись до́ма."]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-24.t01",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-24.g.cause",
+        "difficulty": 1,
+        "text": "[[0]] сне́га авто́бус опозда́л.",
+        "translation": "Vì tuyết nên xe buýt đến muộn.",
+        "gaps": [
+          {
+            "answers": ["Из-за"],
+            "options": ["Из-за", "Благодаря́"],
+            "traps": [
+              {
+                "answer": "Благодаря́",
+                "explain": "Kết quả xấu, và сне́га là cách 2 → из-за."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t02",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-24.g.cause",
+        "difficulty": 1,
+        "text": "Благодаря́ [[0]] я всё поняла́.",
+        "translation": "Nhờ cô giáo mà mình hiểu hết.",
+        "gaps": [
+          {
+            "answers": ["преподава́телю"],
+            "options": ["преподава́телю", "преподава́теля"],
+            "traps": [
+              {
+                "answer": "преподава́теля",
+                "explain": "благодаря́ + cách 3."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-24.g.result",
+        "difficulty": 2,
+        "text": "Шёл дождь, [[0]] мы оста́лись до́ма.",
+        "translation": "Trời mưa nên chúng mình ở nhà.",
+        "gaps": [
+          {
+            "answers": ["поэ́тому"],
+            "options": ["поэ́тому", "потому́ что"],
+            "traps": [
+              {
+                "answer": "потому́ что",
+                "explain": "Vế sau là kết quả → поэ́тому."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-24.g.cause",
+        "difficulty": 2,
+        "text": "[[0]] прогно́з хоро́ший, суббо́тник бу́дет.",
+        "translation": "Vì dự báo tốt nên buổi lao động sẽ diễn ra.",
+        "gaps": [
+          {
+            "answers": ["Так как"],
+            "options": ["Так как", "Поэ́тому"],
+            "traps": [
+              {
+                "answer": "Поэ́тому",
+                "explain": "Vế đầu là nguyên nhân → так как."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t05",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-24.g.cause",
+        "difficulty": 2,
+        "text": "Из-за [[0]] ре́ки ста́ли гря́зными.",
+        "translation": "Vì ô nhiễm mà sông trở nên bẩn.",
+        "gaps": [
+          {
+            "answers": ["загрязне́ния"],
+            "options": ["загрязне́ния", "загрязне́нию"],
+            "traps": [
+              {
+                "answer": "загрязне́нию",
+                "explain": "из-за + cách 2."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«перерабо́тка» là:",
+        "options": [
+          {
+            "text": "sự tái chế",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "sự ô nhiễm",
+            "correct": false,
+            "explain": "Ô nhiễm là загрязне́ние."
+          },
+          {
+            "text": "sự ấm lên",
+            "correct": false,
+            "explain": "Ấm lên là потепле́ние."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t07",
+        "type": "mcq",
+        "instruction": "Chọn câu đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-24.g.result",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng chuẩn?",
+        "options": [
+          {
+            "text": "Так как бы́ло хо́лодно, мы не пошли́ гуля́ть.",
+            "correct": true,
+            "explain": "Chỉ một từ nối."
+          },
+          {
+            "text": "Так как бы́ло хо́лодно, поэ́тому мы не пошли́ гуля́ть.",
+            "correct": false,
+            "explain": "Bỏ поэ́тому."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-24.g.cause",
+        "difficulty": 2,
+        "source": "Мы опозда́ли, потому́ что бы́ли про́бки.",
+        "task": "Viết lại với из-за + danh từ.",
+        "answers": ["Мы опозда́ли из-за про́бок.", "Из-за про́бок мы опозда́ли."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-24.g.cause",
+        "difficulty": 2,
+        "prompt": "Nhờ tái chế mà rác ít đi.",
+        "answers": [
+          "Благодаря́ перерабо́тке му́сора стано́вится ме́ньше.",
+          "Благодаря́ перерабо́тке му́сора ста́ло ме́ньше."
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-24.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-24.g.cause",
+        "difficulty": 2,
+        "explain": "из-за + cách 2: дождя́.",
+        "sentence": "Из-за дождём мы оста́лись до́ма.",
+        "errorIndex": 1,
+        "corrections": ["дождя́"],
+        "translation": "Vì mưa nên chúng mình ở nhà.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}

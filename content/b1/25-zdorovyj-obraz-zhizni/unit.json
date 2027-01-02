@@ -1,0 +1,1887 @@
+{
+  "$schema": "../../schema/json/unit.schema.json",
+  "id": "b1-25",
+  "level": "b1",
+  "order": 25,
+  "titleRu": "Здоро́вый о́браз жи́зни",
+  "titleVi": "Lối sống lành mạnh · so sánh đầy đủ, -е́йший",
+  "minutes": 60,
+  "art": "food",
+  "topics": ["sức khoẻ", "ăn uống", "thể thao"],
+  "goals": [
+    "Nói về giấc ngủ, ăn uống, vận động và thói quen của mình.",
+    "So sánh bằng cách 2 và чем; nói «càng… càng tốt», «ngày càng», «càng… càng…».",
+    "Nhận biết dạng nhất -е́йший trong văn viết; nói «nhất» bằng всех / всего́.",
+    "Đọc đúng trọng âm so sánh hơn: быстре́е, интере́снее."
+  ],
+  "vocab": [
+    {
+      "id": "obraz",
+      "ru": "о́браз",
+      "ipa": "ˈobrəs",
+      "vi": ["hình ảnh; cách thức"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "о́браза",
+        "nomPl": "о́бразы"
+      },
+      "note": "здоро́вый о́браз жи́зни: lối sống lành mạnh.",
+      "examples": [
+        {
+          "ru": "Я веду́ здоро́вый о́браз жи́зни.",
+          "vi": "Mình sống lành mạnh."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pitanie",
+      "ru": "пита́ние",
+      "ipa": "pʲɪˈtanʲɪje",
+      "vi": ["chế độ ăn, sự ăn uống"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "пита́ния"
+      },
+      "examples": [
+        {
+          "ru": "Пра́вильное пита́ние — осно́ва здоро́вья.",
+          "vi": "Ăn uống đúng cách là nền tảng của sức khoẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pitatsya",
+      "ru": "пита́ться",
+      "ipa": "pʲɪˈtat͡sə",
+      "vi": ["ăn uống (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "пита́юсь",
+        "pres2sg": "пита́ешься",
+        "pres3pl": "пита́ются",
+        "pastM": "пита́лся",
+        "pastF": "пита́лась",
+        "pastPl": "пита́лись"
+      },
+      "note": "пита́юсь, пита́ешься.",
+      "examples": [
+        {
+          "ru": "Я стара́юсь пра́вильно пита́ться.",
+          "vi": "Mình cố gắng ăn uống đúng cách."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "dieta",
+      "ru": "дие́та",
+      "ipa": "dʲɪˈjetə",
+      "vi": ["chế độ ăn kiêng"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "дие́ты",
+        "nomPl": "дие́ты"
+      },
+      "note": "сиде́ть на дие́те: ăn kiêng.",
+      "examples": [
+        {
+          "ru": "Она́ сиди́т на дие́те.",
+          "vi": "Cô ấy đang ăn kiêng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "ves-massa",
+      "ru": "вес",
+      "ipa": "vʲes",
+      "vi": ["cân nặng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "ве́са"
+      },
+      "examples": [
+        {
+          "ru": "Я слежу́ за ве́сом.",
+          "vi": "Mình theo dõi cân nặng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "pokhudet",
+      "ru": "похуде́ть",
+      "ipa": "pəxʊˈdʲetʲ",
+      "vi": ["gầy đi, giảm cân (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "похуде́ю",
+        "pres2sg": "похуде́ешь",
+        "pres3pl": "похуде́ют",
+        "pastM": "похуде́л",
+        "pastF": "похуде́ла",
+        "pastPl": "похуде́ли"
+      },
+      "note": "похуде́ю, похуде́ешь. похуде́ть на (cách 4): на три килогра́мма.",
+      "examples": [
+        {
+          "ru": "За ме́сяц я похуде́ла на три килогра́мма.",
+          "vi": "Trong một tháng mình giảm được ba cân."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nabrat",
+      "ru": "набра́ть",
+      "ipa": "nɐˈbratʲ",
+      "vi": ["tăng (cân); gom được (СВ)"],
+      "pos": "verb",
+      "aspect": "pf",
+      "forms": {
+        "pres1sg": "наберу́",
+        "pres2sg": "наберёшь",
+        "pres3pl": "наберу́т",
+        "pastM": "набра́л",
+        "pastF": "набрала́",
+        "pastPl": "набра́ли"
+      },
+      "note": "наберу́, наберёшь. набра́ть вес: tăng cân.",
+      "examples": [
+        {
+          "ru": "Зимо́й я набрала́ два килогра́мма.",
+          "vi": "Mùa đông mình tăng hai cân."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kaloriya",
+      "ru": "кало́рия",
+      "ipa": "kɐˈɫorʲɪjə",
+      "vi": ["calo"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "кало́рии",
+        "nomPl": "кало́рии"
+      },
+      "examples": [
+        {
+          "ru": "В э́том то́рте мно́го кало́рий.",
+          "vi": "Cái bánh này nhiều calo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "rezhim",
+      "ru": "режи́м",
+      "ipa": "rʲɪˈʐɨm",
+      "vi": ["chế độ (sinh hoạt)"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "режи́ма"
+      },
+      "note": "режи́м дня: nếp sinh hoạt, giờ giấc trong ngày.",
+      "examples": [
+        {
+          "ru": "Ну́жно держа́ть режи́м дня.",
+          "vi": "Cần giữ nếp sinh hoạt hằng ngày."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "alkogol",
+      "ru": "алкого́ль",
+      "ipa": "əɫkɐˈɡolʲ",
+      "vi": ["rượu bia, đồ uống có cồn"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "алкого́ля"
+      },
+      "examples": [
+        {
+          "ru": "Алкого́ль вре́ден для здоро́вья.",
+          "vi": "Rượu bia có hại cho sức khoẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "stress",
+      "ru": "стресс",
+      "ipa": "strɛs",
+      "vi": ["căng thẳng"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "стре́сса"
+      },
+      "note": "е đọc [ɛ], т không mềm.",
+      "examples": [
+        {
+          "ru": "Пе́ред экза́менами у студе́нтов стресс.",
+          "vi": "Trước kỳ thi sinh viên bị căng thẳng."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "bodryj",
+      "ru": "бо́дрый",
+      "ipa": "ˈbodrɨj",
+      "vi": ["tỉnh táo, khoẻ khoắn"],
+      "pos": "adj",
+      "forms": {
+        "fem": "бо́драя",
+        "neut": "бо́дрое",
+        "plural": "бо́дрые"
+      },
+      "examples": [
+        {
+          "ru": "По́сле заря́дки я чу́вствую себя́ бо́дрой.",
+          "vi": "Sau khi tập thể dục, mình thấy tỉnh táo."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vysypatsya",
+      "ru": "высыпа́ться",
+      "ipa": "vɨsɨˈpat͡sə",
+      "vi": ["ngủ đủ giấc (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "высыпа́юсь",
+        "pres2sg": "высыпа́ешься",
+        "pres3pl": "высыпа́ются",
+        "pastM": "высыпа́лся",
+        "pastF": "высыпа́лась",
+        "pastPl": "высыпа́лись"
+      },
+      "note": "высыпа́юсь, высыпа́ешься. СВ: вы́спаться.",
+      "examples": [
+        {
+          "ru": "Я не высыпа́юсь, потому́ что по́здно ложу́сь спать.",
+          "vi": "Mình không ngủ đủ vì đi ngủ muộn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "kak-mozhno",
+      "ru": "как мо́жно",
+      "ipa": "kak ˈmoʐnə",
+      "vi": ["càng… càng tốt (+ so sánh hơn)"],
+      "pos": "phrase",
+      "note": "как мо́жно + so sánh hơn: как мо́жно бо́льше, как мо́жно ра́ньше.",
+      "examples": [
+        {
+          "ru": "Пе́йте как мо́жно бо́льше воды́.",
+          "vi": "Hãy uống càng nhiều nước càng tốt."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "chem-tem",
+      "ru": "чем…, тем…",
+      "ipa": "t͡ɕem tʲem",
+      "vi": ["càng… càng…"],
+      "pos": "conj",
+      "note": "Cả hai vế đều có so sánh hơn.",
+      "examples": [
+        {
+          "ru": "Чем бо́льше спишь, тем лу́чше себя́ чу́вствуешь.",
+          "vi": "Càng ngủ đủ, càng thấy khoẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vazhnejshij",
+      "ru": "важне́йший",
+      "ipa": "vɐʐˈnʲejʂɨj",
+      "vi": ["quan trọng nhất"],
+      "pos": "adj",
+      "forms": {
+        "fem": "важне́йшая",
+        "neut": "важне́йшее",
+        "plural": "важне́йшие"
+      },
+      "note": "Dạng nhất kiểu sách vở = са́мый ва́жный. Trọng âm chuyển: ва́жный → важне́йший.",
+      "examples": [
+        {
+          "ru": "Сон — важне́йшая часть здоро́вья.",
+          "vi": "Giấc ngủ là phần quan trọng nhất của sức khoẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "interesnejshij",
+      "ru": "интере́снейший",
+      "ipa": "ɪntʲɪˈrʲesnʲɪjʂɨj",
+      "vi": ["thú vị nhất, vô cùng thú vị"],
+      "pos": "adj",
+      "forms": {
+        "fem": "интере́снейшая",
+        "neut": "интере́снейшее",
+        "plural": "интере́снейшие"
+      },
+      "note": "= са́мый интере́сный hoặc о́чень интере́сный.",
+      "examples": [
+        {
+          "ru": "Э́то интере́снейшая кни́га о пита́нии.",
+          "vi": "Đây là một cuốn sách vô cùng thú vị về ăn uống."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "postoyanno",
+      "ru": "постоя́нно",
+      "ipa": "pəstɐˈjanːə",
+      "vi": ["liên tục, lúc nào cũng"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Он постоя́нно сиди́т в телефо́не.",
+          "vi": "Cậu ấy lúc nào cũng dán mắt vào điện thoại."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "regulyarno",
+      "ru": "регуля́рно",
+      "ipa": "rʲɪɡʊˈlʲarnə",
+      "vi": ["đều đặn"],
+      "pos": "adv",
+      "examples": [
+        {
+          "ru": "Я регуля́рно хожу́ в спортза́л.",
+          "vi": "Mình đi phòng tập đều đặn."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "immunitet",
+      "ru": "иммуните́т",
+      "ipa": "ɪmʊnʲɪˈtʲet",
+      "vi": ["hệ miễn dịch"],
+      "pos": "noun",
+      "gender": "m",
+      "forms": {
+        "genSg": "иммуните́та"
+      },
+      "examples": [
+        {
+          "ru": "Витами́ны помога́ют иммуните́т.",
+          "vi": "Vi-ta-min có ích cho hệ miễn dịch."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "khodba",
+      "ru": "ходьба́",
+      "ipa": "xɐdʲˈba",
+      "vi": ["việc đi bộ"],
+      "pos": "noun",
+      "gender": "f",
+      "forms": {
+        "genSg": "ходьбы́"
+      },
+      "examples": [
+        {
+          "ru": "Ходьба́ — просто́й спорт.",
+          "vi": "Đi bộ là môn thể thao đơn giản."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "zhirnyj",
+      "ru": "жи́рный",
+      "ipa": "ˈʐɨrnɨj",
+      "vi": ["nhiều mỡ, béo"],
+      "pos": "adj",
+      "forms": {
+        "fem": "жи́рная",
+        "neut": "жи́рное",
+        "plural": "жи́рные"
+      },
+      "examples": [
+        {
+          "ru": "Жи́рная еда́ вредна́ для се́рдца.",
+          "vi": "Đồ ăn nhiều mỡ có hại cho tim."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "nastroenie",
+      "ru": "настрое́ние",
+      "ipa": "nəstrɐˈjenʲɪje",
+      "vi": ["tâm trạng"],
+      "pos": "noun",
+      "gender": "n",
+      "forms": {
+        "genSg": "настрое́ния"
+      },
+      "examples": [
+        {
+          "ru": "По́сле пробе́жки у меня́ хоро́шее настрое́ние.",
+          "vi": "Sau khi chạy bộ mình thấy vui vẻ."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "vsyo-bolshe",
+      "ru": "всё бо́льше",
+      "ipa": "fsʲo ˈbolʲʂɨ",
+      "vi": ["ngày càng nhiều hơn"],
+      "pos": "phrase",
+      "note": "всё + so sánh hơn: ngày càng…: всё лу́чше, всё ча́ще.",
+      "examples": [
+        {
+          "ru": "Всё бо́льше люде́й занима́ются спо́ртом.",
+          "vi": "Ngày càng nhiều người tập thể thao."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "sledit",
+      "ru": "следи́ть",
+      "ipa": "slʲɪˈdʲitʲ",
+      "vi": ["theo dõi, để ý (НСВ)"],
+      "pos": "verb",
+      "aspect": "ipf",
+      "forms": {
+        "pres1sg": "слежу́",
+        "pres2sg": "следи́шь",
+        "pres3pl": "следя́т",
+        "pastM": "следи́л",
+        "pastF": "следи́ла",
+        "pastPl": "следи́ли"
+      },
+      "note": "слежу́, следи́шь. следи́ть за (cách 5). Chú ý д → ж.",
+      "examples": [
+        {
+          "ru": "Я слежу́ за пита́нием.",
+          "vi": "Mình để ý đến chuyện ăn uống."
+        }
+      ],
+      "tags": [],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "dialogue": {
+    "title": "Dậy sớm chạy bộ",
+    "situation": "Sáu giờ sáng, Masha chuẩn bị đi chạy. Lan vừa tỉnh dậy, than mệt mỏi và tăng cân.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Лан",
+        "role": "sinh viên Việt Nam",
+        "voice": "kseniya"
+      },
+      {
+        "id": "masha",
+        "name": "Ма́ша",
+        "role": "bạn cùng phòng",
+        "voice": "baya"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "lan",
+        "ru": "Ма́ша, ты так ра́но вста́ла? Ещё то́лько шесть часо́в!",
+        "vi": "Masha, cậu dậy sớm thế? Mới có sáu giờ!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Я тепе́рь бе́гаю по утра́м. Реши́ла вести́ здоро́вый о́браз жи́зни.",
+        "vi": "Giờ mình chạy bộ buổi sáng. Mình quyết định sống lành mạnh."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Молоде́ц! А мне ка́жется, я всё ху́же себя́ чу́вствую. Постоя́нно хочу́ спать.",
+        "vi": "Giỏi quá! Còn mình thấy người ngày càng mệt. Lúc nào cũng buồn ngủ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Ты про́сто не высыпа́ешься. Во ско́лько ты ложи́шься?",
+        "vi": "Cậu chỉ là ngủ không đủ thôi. Cậu đi ngủ lúc mấy giờ?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "В два и́ли в три. Пе́ред сном я смотрю́ сериа́лы.",
+        "vi": "Hai hay ba giờ. Trước khi ngủ mình xem phim bộ."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Вот! Чем по́зже ложи́шься, тем трудне́е встава́ть. Ложи́сь как мо́жно ра́ньше.",
+        "vi": "Đấy! Càng ngủ muộn thì càng khó dậy. Đi ngủ càng sớm càng tốt."
+      },
+      {
+        "speaker": "lan",
+        "ru": "А ещё я набрала́ три килогра́мма. Здесь так мно́го вку́сного хле́ба!",
+        "vi": "Mình còn tăng ba cân. Ở đây bánh mì ngon quá!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Хлеб — не пробле́ма. Про́сто ешь бо́льше овоще́й и ме́ньше сла́дкого.",
+        "vi": "Bánh mì không phải vấn đề. Cậu chỉ cần ăn nhiều rau hơn và ít đồ ngọt hơn."
+      },
+      {
+        "speaker": "lan",
+        "ru": "Сла́дкого? Но ру́сские конфе́ты вкусне́е всех!",
+        "vi": "Đồ ngọt á? Nhưng kẹo Nga ngon nhất mà!"
+      },
+      {
+        "speaker": "masha",
+        "ru": "Зна́ю. Но сон и пита́ние — важне́йшие ве́щи. Пойдёшь за́втра со мной бе́гать?",
+        "vi": "Mình biết. Nhưng giấc ngủ và ăn uống là những thứ quan trọng nhất. Mai cậu chạy với mình không?"
+      },
+      {
+        "speaker": "lan",
+        "ru": "В шесть утра́? Дава́й лу́чше в семь.",
+        "vi": "Sáu giờ sáng á? Thôi bảy giờ đi."
+      },
+      {
+        "speaker": "masha",
+        "ru": "Договори́лись! Для нача́ла и э́то хорошо́.",
+        "vi": "Đồng ý! Lúc đầu như thế cũng tốt rồi."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "grammar": [
+    {
+      "title": "So sánh đầy đủ: чем / cách 2, как мо́жно, всё, чем… тем…",
+      "id": "b1-25.g.comparison",
+      "summary": "Ôn A2: so sánh hơn ngắn (поле́знее, лу́чше, бо́льше) và dài (бо́лее поле́зный). Ở B1 thêm: (1) đối tượng so sánh: поле́знее, чем конфе́ты HOẶC поле́знее конфе́т (cách 2, không có чем). (2) как мо́жно + so sánh hơn: càng… càng tốt: как мо́жно ра́ньше. (3) всё + so sánh hơn: ngày càng: всё ху́же, всё бо́льше. (4) чем + so sánh hơn…, тем + so sánh hơn…: càng… càng…: Чем по́зже ложи́шься, тем трудне́е встава́ть. (5) chênh lệch bao nhiêu: на + cách 4: на три килогра́мма бо́льше.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Các mẫu so sánh",
+          "head": ["Mẫu", "Ví dụ", "Nghĩa"],
+          "rows": [
+            [
+              "so sánh hơn + чем + cách 1",
+              "Фру́кты поле́знее, чем конфе́ты.",
+              "Hoa quả có lợi hơn kẹo."
+            ],
+            ["so sánh hơn + cách 2", "Фру́кты поле́знее конфе́т.", "Hoa quả có lợi hơn kẹo."],
+            ["как мо́жно + so sánh hơn", "Ложи́сь как мо́жно ра́ньше.", "Đi ngủ càng sớm càng tốt."],
+            ["всё + so sánh hơn", "Я всё ху́же себя́ чу́вствую.", "Mình thấy người ngày càng mệt."],
+            [
+              "чем…, тем…",
+              "Чем бо́льше спишь, тем лу́чше себя́ чу́вствуешь.",
+              "Càng ngủ đủ, càng thấy khoẻ."
+            ],
+            ["на + số lượng", "Я ста́ла на три килогра́мма тяжеле́е.", "Mình nặng hơn ba cân."]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "Cách 2 chỉ dùng với so sánh hơn ngắn",
+          "text": "Nói được: поле́знее конфе́т. KHÔNG nói: бо́лее поле́зный конфе́т. Với dạng dài luôn dùng чем: бо́лее поле́зный, чем конфе́ты."
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Dấu phẩy trước чем",
+          "text": "Luôn có dấu phẩy trước чем khi nó nối hai vế: поле́знее, чем конфе́ты. Trong mẫu чем…, тем… cũng có dấu phẩy giữa hai vế."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Ходи́ пешко́м как мо́жно ча́ще.",
+              "vi": "Đi bộ càng thường xuyên càng tốt."
+            },
+            {
+              "ru": "Всё бо́льше люде́й занима́ются спо́ртом.",
+              "vi": "Ngày càng nhiều người tập thể thao."
+            },
+            {
+              "ru": "Чем по́зже ложи́шься, тем трудне́е встава́ть.",
+              "vi": "Càng ngủ muộn càng khó dậy."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "«Càng… càng…» của tiếng Việt tương ứng với чем…, тем…, nhưng tiếng Nga bắt buộc cả hai vế phải có từ so sánh hơn: Чем бо́льше…, тем лу́чше…",
+        "«Ngày càng» không dịch từng chữ: dùng всё + so sánh hơn (всё ху́же), không cần chữ «ngày»."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "title": "So sánh nhất: са́мый, -е́йший, … всех / всего́",
+      "id": "b1-25.g.superlative",
+      "summary": "Ôn: са́мый + tính từ (са́мый поле́зный). Ở B1 học NHẬN BIẾT dạng nhất kiểu sách vở -е́йший / -а́йший: важне́йший = са́мый ва́жный, интере́снейший = са́мый (hoặc о́чень) интере́сный, кратча́йший = са́мый коро́ткий. Dạng này hay gặp trong báo chí, văn bản khoa học, ít dùng khi nói chuyện. Cách nói nhất khác: so sánh hơn + всех (hơn mọi người) / всего́ (hơn mọi thứ): Она́ бе́гает быстре́е всех. Бо́льше всего́ я люблю́ пла́вать.",
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Ba cách nói «nhất»",
+          "head": ["Cách", "Ví dụ", "Nghĩa"],
+          "rows": [
+            ["са́мый + tính từ", "Э́то са́мый поле́зный за́втрак.", "Đây là bữa sáng có lợi nhất."],
+            [
+              "-е́йший / -а́йший (văn viết)",
+              "Сон — важне́йшая часть здоро́вья.",
+              "Giấc ngủ là phần quan trọng nhất của sức khoẻ."
+            ],
+            [
+              "so sánh hơn + всех",
+              "Ма́ша бе́гает быстре́е всех.",
+              "Masha chạy nhanh nhất (nhanh hơn mọi người)."
+            ],
+            [
+              "so sánh hơn + всего́",
+              "Бо́льше всего́ я люблю́ пла́вать.",
+              "Mình thích bơi nhất (hơn mọi thứ)."
+            ]
+          ]
+        },
+        {
+          "kind": "note",
+          "tone": "info",
+          "title": "Hai nghĩa của -е́йший",
+          "text": "интере́снейшая кни́га có thể là «cuốn sách thú vị nhất» hoặc «cuốn sách vô cùng thú vị». Thường là nghĩa thứ hai nếu không có so sánh với vật khác."
+        },
+        {
+          "kind": "note",
+          "tone": "warn",
+          "title": "всех hay всего́?",
+          "text": "всех: so với NGƯỜI (быстре́е всех — nhanh hơn mọi người). всего́: so với VẬT, VIỆC (бо́льше всего́ — hơn mọi thứ)."
+        },
+        {
+          "kind": "examples",
+          "items": [
+            {
+              "ru": "Сон и пита́ние — важне́йшие ве́щи.",
+              "vi": "Giấc ngủ và ăn uống là những thứ quan trọng nhất."
+            },
+            {
+              "ru": "Ру́сские конфе́ты вкусне́е всех!",
+              "vi": "Kẹo Nga ngon nhất!"
+            },
+            {
+              "ru": "Бо́льше всего́ я люблю́ ходи́ть пешко́м.",
+              "vi": "Mình thích đi bộ nhất."
+            }
+          ]
+        }
+      ],
+      "compareVi": [
+        "Tiếng Việt chỉ cần thêm «nhất» sau tính từ. Tiếng Nga có nhiều cách; khi nói chuyện dùng са́мый, còn -е́йший chủ yếu gặp khi đọc báo, sách."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "pronunciation": {
+    "title": "Trọng âm của so sánh hơn và -е́йший (ôn)",
+    "id": "b1-25.pr.comparative-stress",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Quy tắc dễ nhớ: nếu dạng ngắn giống cái nhấn ở đuôi (быстра́, умна́, тепла́), so sánh hơn nhấn ở -е́е: быстре́е, умне́е, тепле́е. Nếu dạng ngắn giống cái nhấn ở gốc (интере́сна, поле́зна), so sánh hơn giữ trọng âm ở gốc: интере́снее, поле́знее."
+      },
+      {
+        "kind": "p",
+        "text": "-е́йший theo cùng quy tắc: важне́йший, нове́йший (nhấn ở е́); интере́снейший (giữ trọng âm gốc). Dạng bất quy tắc luôn nhấn ở gốc: лу́чше, ху́же, бо́льше, ме́ньше, по́зже."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với tiếng Việt",
+        "text": "Người Việt hay đọc mọi đuôi -ее như nhau. Nghe kỹ: быстре́е [bɨˈstrʲejə] nhấn ở cuối, còn интере́снее [ɪntʲɪˈrʲesnʲɪjə] nhấn ở giữa, đuôi -ее đọc rất nhẹ."
+      }
+    ],
+    "drill": [
+      {
+        "ru": "быстре́е — интере́снее",
+        "vi": "nhanh hơn — thú vị hơn"
+      },
+      {
+        "ru": "ва́жный — важне́йший",
+        "vi": "quan trọng — quan trọng nhất"
+      },
+      {
+        "ru": "Ложи́сь как мо́жно ра́ньше.",
+        "vi": "Đi ngủ càng sớm càng tốt."
+      },
+      {
+        "ru": "Чем по́зже ложи́шься, тем трудне́е встава́ть.",
+        "vi": "Càng ngủ muộn càng khó dậy."
+      }
+    ],
+    "exercises": ["b1-25.p16", "b1-25.p17", "b1-25.p18"],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "practice": [
+    {
+      "id": "b1-25.p01",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "пита́ние",
+          "right": "chế độ ăn"
+        },
+        {
+          "left": "дие́та",
+          "right": "ăn kiêng"
+        },
+        {
+          "left": "вес",
+          "right": "cân nặng"
+        },
+        {
+          "left": "режи́м",
+          "right": "nếp sinh hoạt"
+        },
+        {
+          "left": "ходьба́",
+          "right": "việc đi bộ"
+        },
+        {
+          "left": "иммуните́т",
+          "right": "hệ miễn dịch"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p02",
+      "type": "match",
+      "instruction": "Nối từ với nghĩa.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "похуде́ть",
+          "right": "giảm cân"
+        },
+        {
+          "left": "набра́ть",
+          "right": "tăng (cân)"
+        },
+        {
+          "left": "высыпа́ться",
+          "right": "ngủ đủ giấc"
+        },
+        {
+          "left": "следи́ть",
+          "right": "theo dõi"
+        },
+        {
+          "left": "регуля́рно",
+          "right": "đều đặn"
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p03",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 1,
+      "text": "Фру́кты поле́знее [[0]].",
+      "translation": "Hoa quả có lợi hơn kẹo.",
+      "gaps": [
+        {
+          "answers": ["конфе́т"],
+          "options": ["конфе́т", "конфе́ты", "конфе́там"],
+          "traps": [
+            {
+              "answer": "конфе́ты",
+              "explain": "Không có чем thì dùng cách 2: конфе́т. Có чем mới dùng cách 1: чем конфе́ты."
+            },
+            {
+              "answer": "конфе́там",
+              "explain": "So sánh hơn + cách 2, không phải cách 3."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p04",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 1,
+      "text": "Ложи́сь как мо́жно [[0]].",
+      "translation": "Đi ngủ càng sớm càng tốt.",
+      "gaps": [
+        {
+          "answers": ["ра́ньше"],
+          "options": ["ра́ньше", "ра́но", "са́мый ра́нний"],
+          "traps": [
+            {
+              "answer": "ра́но",
+              "explain": "как мо́жно + so sánh hơn: ра́ньше."
+            },
+            {
+              "answer": "са́мый ра́нний",
+              "explain": "Không dùng dạng nhất sau как мо́жно."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p05",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 2,
+      "text": "[[0]] бо́льше спишь, тем лу́чше себя́ чу́вствуешь.",
+      "translation": "Càng ngủ đủ, càng thấy khoẻ.",
+      "gaps": [
+        {
+          "answers": ["Чем"],
+          "options": ["Чем", "Как", "Всё"],
+          "traps": [
+            {
+              "answer": "Как",
+              "explain": "Mẫu cố định: чем…, тем…"
+            },
+            {
+              "answer": "Всё",
+              "explain": "всё + so sánh hơn nghĩa là «ngày càng», không đi với тем."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p06",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 2,
+      "text": "Я [[0]] ху́же себя́ чу́вствую.",
+      "translation": "Mình thấy người ngày càng mệt.",
+      "gaps": [
+        {
+          "answers": ["всё"],
+          "options": ["всё", "чем", "как мо́жно"],
+          "traps": [
+            {
+              "answer": "чем",
+              "explain": "чем cần vế тем đi kèm."
+            },
+            {
+              "answer": "как мо́жно",
+              "explain": "как мо́жно ху́же = tệ nhất có thể, sai nghĩa."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p07",
+      "type": "gap",
+      "instruction": "Chọn dạng đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 2,
+      "text": "Я ста́ла на три [[0]] тяжеле́е.",
+      "translation": "Mình nặng hơn ba cân.",
+      "gaps": [
+        {
+          "answers": ["килогра́мма"],
+          "options": ["килогра́мма", "килогра́ммов", "килогра́мм"],
+          "traps": [
+            {
+              "answer": "килогра́ммов",
+              "explain": "Sau три dùng cách 2 số ít: килогра́мма."
+            },
+            {
+              "answer": "килогра́мм",
+              "explain": "Sau три dùng cách 2 số ít: килогра́мма."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p08",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.superlative",
+      "difficulty": 2,
+      "text": "Ма́ша бе́гает быстре́е [[0]].",
+      "translation": "Masha chạy nhanh nhất (nhanh hơn mọi người).",
+      "gaps": [
+        {
+          "answers": ["всех"],
+          "options": ["всех", "всего́", "все"],
+          "traps": [
+            {
+              "answer": "всего́",
+              "explain": "So với NGƯỜI → всех."
+            },
+            {
+              "answer": "все",
+              "explain": "So sánh hơn + cách 2: всех."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p09",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.superlative",
+      "difficulty": 2,
+      "text": "Бо́льше [[0]] я люблю́ пла́вать.",
+      "translation": "Mình thích bơi nhất.",
+      "gaps": [
+        {
+          "answers": ["всего́"],
+          "options": ["всего́", "всех"],
+          "traps": [
+            {
+              "answer": "всех",
+              "explain": "So với mọi VIỆC khác → всего́."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p10",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.superlative",
+      "difficulty": 2,
+      "prompt": "«важне́йшая пробле́ма» có nghĩa giống cụm nào?",
+      "options": [
+        {
+          "text": "са́мая ва́жная пробле́ма",
+          "correct": true,
+          "explain": "-е́йший = са́мый + tính từ."
+        },
+        {
+          "text": "бо́лее ва́жная пробле́ма",
+          "correct": false,
+          "explain": "бо́лее là so sánh hơn, không phải nhất."
+        },
+        {
+          "text": "не о́чень ва́жная пробле́ма",
+          "correct": false,
+          "explain": "Nghĩa ngược lại."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p11",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 2,
+      "source": "Фру́кты поле́знее, чем конфе́ты.",
+      "task": "Viết lại không dùng чем.",
+      "answers": ["Фру́кты поле́знее конфе́т."],
+      "traps": [
+        {
+          "answer": "Фру́кты поле́знее конфе́ты.",
+          "explain": "Bỏ чем thì danh từ sau phải ở cách 2: конфе́т."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p12",
+      "type": "transform",
+      "instruction": "Biến đổi câu.",
+      "skill": "grammar",
+      "grammarPoint": "b1-25.g.superlative",
+      "difficulty": 2,
+      "source": "Э́то са́мый ва́жный сове́т.",
+      "task": "Viết lại bằng dạng -е́йший.",
+      "answers": ["Э́то важне́йший сове́т."],
+      "traps": [
+        {
+          "answer": "Э́то са́мый важне́йший сове́т.",
+          "explain": "Không dùng са́мый cùng -е́йший."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p13",
+      "type": "fix-error",
+      "instruction": "Bấm vào từ sai rồi sửa lại.",
+      "skill": "writing",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 2,
+      "explain": "Mẫu чем…, тем…: cả hai vế đều cần so sánh hơn: бо́льше.",
+      "sentence": "Чем мно́го спишь, тем лу́чше себя́ чу́вствуешь.",
+      "errorIndex": 1,
+      "corrections": ["бо́льше"],
+      "translation": "Càng ngủ nhiều, càng thấy khoẻ.",
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p14",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 2,
+      "prompt": "Hãy uống càng nhiều nước càng tốt.",
+      "answers": ["Пе́йте как мо́жно бо́льше воды́.", "Пей как мо́жно бо́льше воды́."],
+      "traps": [
+        {
+          "answer": "Пе́йте как мо́жно мно́го воды́.",
+          "explain": "как мо́жно + so sánh hơn: бо́льше."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p15",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-25.g.comparison",
+      "difficulty": 2,
+      "prompt": "Ngày càng nhiều người tập thể thao.",
+      "answers": ["Всё бо́льше люде́й занима́ются спо́ртом.", "Всё бо́льше люде́й занима́ется спо́ртом."],
+      "traps": [
+        {
+          "answer": "День всё бо́льше люде́й занима́ются спо́ртом.",
+          "explain": "«Ngày càng» = всё + so sánh hơn, không dịch chữ «ngày»."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p16",
+      "type": "listen-choose",
+      "instruction": "Nghe và chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "audio": {
+        "ru": "быстре́е — интере́снее"
+      },
+      "prompt": "Trong hai từ bạn nghe, từ nào nhấn ở đuôi -е́е?",
+      "options": [
+        {
+          "text": "быстре́е",
+          "correct": true,
+          "explain": "быстра́ nhấn ở đuôi → быстре́е."
+        },
+        {
+          "text": "интере́снее",
+          "correct": false,
+          "explain": "интере́сна nhấn ở gốc → интере́снее giữ trọng âm ở -ре́-."
+        },
+        {
+          "text": "Cả hai",
+          "correct": false,
+          "explain": "интере́снее nhấn ở gốc."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p17",
+      "type": "stress",
+      "instruction": "Bấm vào nguyên âm được nhấn trong mỗi từ.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "explain": "быстре́е, интере́снее, поле́знее, важне́йший, интере́снейший, лу́чше, по́зже, тяжеле́е.",
+      "words": [
+        "быстре́е",
+        "интере́снее",
+        "поле́знее",
+        "важне́йший",
+        "интере́снейший",
+        "лу́чше",
+        "по́зже",
+        "тяжеле́е"
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p18",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "pronunciation",
+      "difficulty": 2,
+      "prompt": "Tính từ у́мный có dạng ngắn giống cái умна́. So sánh hơn đọc thế nào?",
+      "options": [
+        {
+          "text": "Nhấn ở -е́е: умне́е",
+          "correct": true,
+          "explain": "Dạng ngắn giống cái nhấn ở đuôi → -е́е."
+        },
+        {
+          "text": "Nhấn ở gốc: у́мнее",
+          "correct": false,
+          "explain": "Sẽ đúng nếu dạng ngắn nhấn ở gốc."
+        },
+        {
+          "text": "Nhấn ở nguyên âm cuối cùng",
+          "correct": false,
+          "explain": "Đuôi -ее không bao giờ nhấn ở nguyên âm cuối."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p19",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "text": "Она́ сиди́т на [[0]].",
+      "translation": "Cô ấy đang ăn kiêng.",
+      "gaps": [
+        {
+          "answers": ["дие́те"],
+          "options": ["дие́те", "пита́нии", "ве́се"],
+          "traps": [
+            {
+              "answer": "пита́нии",
+              "explain": "сиде́ть на дие́те là cụm cố định."
+            },
+            {
+              "answer": "ве́се",
+              "explain": "вес: cân nặng."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p20",
+      "type": "mcq",
+      "instruction": "Chọn đáp án đúng.",
+      "skill": "vocab",
+      "difficulty": 1,
+      "prompt": "«Я не высыпа́юсь» nghĩa là:",
+      "options": [
+        {
+          "text": "Mình ngủ không đủ giấc.",
+          "correct": true,
+          "explain": "высыпа́ться: ngủ đủ."
+        },
+        {
+          "text": "Mình không ngủ được chút nào.",
+          "correct": false,
+          "explain": "Đó là Я не могу́ засну́ть."
+        },
+        {
+          "text": "Mình ngủ quá nhiều.",
+          "correct": false,
+          "explain": "Nghĩa ngược lại."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p21",
+      "type": "order-paragraph",
+      "instruction": "Sắp xếp các câu theo đúng thứ tự trong hội thoại.",
+      "skill": "reading",
+      "difficulty": 2,
+      "items": [
+        "Ма́ша, ты так ра́но вста́ла?",
+        "Я тепе́рь бе́гаю по утра́м.",
+        "Ты про́сто не высыпа́ешься. Во ско́лько ты ложи́шься?",
+        "А ещё я набрала́ три килогра́мма.",
+        "В шесть утра́? Дава́й лу́чше в семь."
+      ],
+      "translation": [
+        "Masha, cậu dậy sớm thế?",
+        "Giờ mình chạy bộ buổi sáng.",
+        "Cậu chỉ là ngủ không đủ thôi. Cậu đi ngủ lúc mấy giờ?",
+        "Mình còn tăng ba cân.",
+        "Sáu giờ sáng á? Thôi bảy giờ đi."
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p22",
+      "type": "reading-tf",
+      "instruction": "Đọc và chọn Đúng, Sai hoặc Không có thông tin.",
+      "skill": "reading",
+      "difficulty": 2,
+      "text": "По да́нным иссле́дования, студе́нты спят всё ме́ньше: в сре́днем шесть часо́в в день. Врачи́ сове́туют спать не ме́нее восьми́ часо́в и ложи́ться как мо́жно ра́ньше. Чем ме́ньше челове́к спит, тем ху́же он по́мнит но́вую информа́цию. Поэ́тому пе́ред экза́меном поле́знее не сиде́ть всю ночь, а вы́спаться.",
+      "translation": "Theo số liệu nghiên cứu, sinh viên ngủ ngày càng ít: trung bình sáu tiếng một ngày. Bác sĩ khuyên ngủ không ít hơn tám tiếng và đi ngủ càng sớm càng tốt. Người càng ngủ ít thì càng khó nhớ thông tin mới. Vì vậy trước kỳ thi, ngủ đủ có lợi hơn thức cả đêm.",
+      "statements": [
+        {
+          "text": "Sinh viên ngủ trung bình tám tiếng.",
+          "answer": "false",
+          "explain": "в сре́днем шесть часо́в; tám tiếng là lời khuyên của bác sĩ."
+        },
+        {
+          "text": "Ngủ ít làm khó nhớ thông tin mới.",
+          "answer": "true",
+          "explain": "Чем ме́ньше… спит, тем ху́же… по́мнит."
+        },
+        {
+          "text": "Sinh viên năm nhất ngủ ít nhất.",
+          "answer": "ni",
+          "explain": "Bài không so sánh các năm học."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p23",
+      "type": "translate",
+      "instruction": "Dịch sang tiếng Nga.",
+      "skill": "writing",
+      "grammarPoint": "b1-25.g.superlative",
+      "difficulty": 2,
+      "prompt": "Masha chạy nhanh nhất.",
+      "answers": ["Ма́ша бе́гает быстре́е всех.", "Ма́ша бе́гает быстре́е всех на́ших друзе́й."],
+      "traps": [
+        {
+          "answer": "Ма́ша бе́гает быстре́е всего́.",
+          "explain": "So với người → всех."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p24",
+      "type": "mcq",
+      "instruction": "Chọn câu phù hợp.",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Bạn khuyên bạn mình ăn uống lành mạnh hơn. Bạn nói:",
+      "options": [
+        {
+          "text": "Ешь как мо́жно бо́льше овоще́й и ме́ньше сла́дкого.",
+          "correct": true,
+          "explain": "как мо́жно + so sánh hơn."
+        },
+        {
+          "text": "Ешь са́мый бо́льше овоще́й.",
+          "correct": false,
+          "explain": "Không dùng са́мый với бо́льше."
+        },
+        {
+          "text": "Ешь всё ме́ньше овоще́й.",
+          "correct": false,
+          "explain": "Nghĩa là «ngày càng ít rau», ngược ý."
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    },
+    {
+      "id": "b1-25.p25",
+      "type": "gap",
+      "instruction": "Chọn từ đúng.",
+      "skill": "vocab",
+      "difficulty": 2,
+      "text": "Я стара́юсь [[0]] за пита́нием.",
+      "translation": "Mình cố gắng để ý đến chuyện ăn uống.",
+      "gaps": [
+        {
+          "answers": ["следи́ть"],
+          "options": ["следи́ть", "похуде́ть", "набра́ть"],
+          "traps": [
+            {
+              "answer": "похуде́ть",
+              "explain": "похуде́ть không đi với за."
+            },
+            {
+              "answer": "набра́ть",
+              "explain": "набра́ть: tăng cân, không đi với за."
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "reviewer": null
+    }
+  ],
+  "listening": {
+    "title": "Nghe: lời khuyên của bác sĩ",
+    "intro": "Chương trình phát thanh «Sức khoẻ»: một bác sĩ cho sinh viên ba lời khuyên.",
+    "audio": [
+      {
+        "ru": "До́брый день! В на́шей переда́че «Здоро́вье» сего́дня врач Еле́на Серге́евна. Вот её сове́ты студе́нтам. Пе́рвое: высыпа́йтесь. Чем бо́льше вы спи́те, тем лу́чше рабо́тает па́мять. Второ́е: пе́йте как мо́жно бо́льше воды́ и е́шьте бо́льше овоще́й. Фру́кты поле́знее конфе́т, а ходьба́ поле́знее, чем лифт. Тре́тье: дви́гайтесь. Всё бо́льше студе́нтов сидя́т за компью́тером по де́сять часо́в. По слова́м врача́, э́то важне́йшая пробле́ма молодёжи. Береги́те себя́!",
+        "voice": "xenia"
+      }
+    ],
+    "translation": "Xin chào! Hôm nay chương trình «Sức khoẻ» có bác sĩ Elena Sergeevna. Đây là lời khuyên của bà cho sinh viên. Thứ nhất: hãy ngủ đủ. Càng ngủ nhiều thì trí nhớ càng tốt. Thứ hai: hãy uống càng nhiều nước càng tốt và ăn nhiều rau hơn. Hoa quả có lợi hơn kẹo, còn đi bộ có lợi hơn đi thang máy. Thứ ba: hãy vận động. Ngày càng nhiều sinh viên ngồi máy tính mười tiếng. Theo lời bác sĩ, đó là vấn đề quan trọng nhất của giới trẻ. Hãy giữ gìn sức khoẻ!",
+    "exercises": [
+      {
+        "id": "b1-25.l01",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 1,
+        "audio": {
+          "ru": "До́брый день! В на́шей переда́че «Здоро́вье» сего́дня врач Еле́на Серге́евна. Вот её сове́ты студе́нтам. Пе́рвое: высыпа́йтесь. Чем бо́льше вы спи́те, тем лу́чше рабо́тает па́мять. Второ́е: пе́йте как мо́жно бо́льше воды́ и е́шьте бо́льше овоще́й. Фру́кты поле́знее конфе́т, а ходьба́ поле́знее, чем лифт. Тре́тье: дви́гайтесь. Всё бо́льше студе́нтов сидя́т за компью́тером по де́сять часо́в. По слова́м врача́, э́то важне́йшая пробле́ма молодёжи. Береги́те себя́!",
+          "voice": "xenia"
+        },
+        "prompt": "Lời khuyên đầu tiên là gì?",
+        "options": [
+          {
+            "text": "Ngủ đủ giấc",
+            "correct": true,
+            "explain": "Пе́рвое: высыпа́йтесь."
+          },
+          {
+            "text": "Uống nhiều nước",
+            "correct": false,
+            "explain": "Đó là lời khuyên thứ hai."
+          },
+          {
+            "text": "Vận động",
+            "correct": false,
+            "explain": "Đó là lời khuyên thứ ba."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.l02",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "До́брый день! В на́шей переда́че «Здоро́вье» сего́дня врач Еле́на Серге́евна. Вот её сове́ты студе́нтам. Пе́рвое: высыпа́йтесь. Чем бо́льше вы спи́те, тем лу́чше рабо́тает па́мять. Второ́е: пе́йте как мо́жно бо́льше воды́ и е́шьте бо́льше овоще́й. Фру́кты поле́знее конфе́т, а ходьба́ поле́знее, чем лифт. Тре́тье: дви́гайтесь. Всё бо́льше студе́нтов сидя́т за компью́тером по де́сять часо́в. По слова́м врача́, э́то важне́йшая пробле́ма молодёжи. Береги́те себя́!",
+          "voice": "xenia"
+        },
+        "prompt": "Theo bác sĩ, ngủ nhiều giúp gì?",
+        "options": [
+          {
+            "text": "Trí nhớ tốt hơn",
+            "correct": true,
+            "explain": "тем лу́чше рабо́тает па́мять."
+          },
+          {
+            "text": "Giảm cân",
+            "correct": false,
+            "explain": "Không nói về cân nặng."
+          },
+          {
+            "text": "Ăn ít hơn",
+            "correct": false,
+            "explain": "Không có ý này."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.l03",
+        "type": "listen-choose",
+        "instruction": "Nghe và chọn đáp án đúng.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "До́брый день! В на́шей переда́че «Здоро́вье» сего́дня врач Еле́на Серге́евна. Вот её сове́ты студе́нтам. Пе́рвое: высыпа́йтесь. Чем бо́льше вы спи́те, тем лу́чше рабо́тает па́мять. Второ́е: пе́йте как мо́жно бо́льше воды́ и е́шьте бо́льше овоще́й. Фру́кты поле́знее конфе́т, а ходьба́ поле́знее, чем лифт. Тре́тье: дви́гайтесь. Всё бо́льше студе́нтов сидя́т за компью́тером по де́сять часо́в. По слова́м врача́, э́то важне́йшая пробле́ма молодёжи. Береги́те себя́!",
+          "voice": "xenia"
+        },
+        "prompt": "Bác sĩ cho rằng vấn đề quan trọng nhất của giới trẻ là gì?",
+        "options": [
+          {
+            "text": "Ngồi máy tính quá lâu",
+            "correct": true,
+            "explain": "сидя́т за компью́тером… важне́йшая пробле́ма."
+          },
+          {
+            "text": "Ăn nhiều kẹo",
+            "correct": false,
+            "explain": "Bác sĩ chỉ so sánh hoa quả với kẹo."
+          },
+          {
+            "text": "Uống ít nước",
+            "correct": false,
+            "explain": "Không phải vấn đề được gọi là quan trọng nhất."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.l04",
+        "type": "dictation",
+        "instruction": "Nghe và chép lại câu.",
+        "skill": "listening",
+        "difficulty": 2,
+        "audio": {
+          "ru": "Фру́кты поле́знее конфе́т.",
+          "voice": "xenia"
+        },
+        "answers": ["Фру́кты поле́знее конфе́т."],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "speaking": {
+    "title": "Nói: lối sống của bạn",
+    "intro": "Nghe mẫu rồi đọc theo. Chú ý trọng âm: быстре́е nhấn ở cuối, интере́снее nhấn ở giữa.",
+    "lines": [
+      {
+        "ru": "Я реши́ла вести́ здоро́вый о́браз жи́зни.",
+        "vi": "Mình quyết định sống lành mạnh."
+      },
+      {
+        "ru": "Ложи́сь как мо́жно ра́ньше.",
+        "vi": "Đi ngủ càng sớm càng tốt."
+      },
+      {
+        "ru": "Чем по́зже ложи́шься, тем трудне́е встава́ть.",
+        "vi": "Càng ngủ muộn càng khó dậy."
+      },
+      {
+        "ru": "Фру́кты поле́знее конфе́т.",
+        "vi": "Hoa quả có lợi hơn kẹo."
+      },
+      {
+        "ru": "Сон и пита́ние — важне́йшие ве́щи.",
+        "vi": "Giấc ngủ và ăn uống là những thứ quan trọng nhất."
+      }
+    ],
+    "tasks": [
+      "Kể về thói quen của bạn: ngủ mấy tiếng, ăn gì, có tập thể thao không. Dùng всё + so sánh hơn ít nhất một lần.",
+      "So sánh lối sống của bạn ở Việt Nam và ở Nga (ăn, ngủ, đi lại): dùng so sánh hơn + cách 2 và + чем.",
+      "Cho bạn ba lời khuyên với как мо́жно và một câu чем…, тем…"
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "writing": {
+    "title": "Viết: lối sống lành mạnh",
+    "exercises": [
+      {
+        "id": "b1-25.w01",
+        "type": "writing",
+        "instruction": "Viết theo gợi ý.",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Viết 80–120 từ về chủ đề «Мой о́браз жи́зни»: bạn ngủ, ăn, vận động thế nào; điều gì đã thay đổi từ khi sang Nga; bạn muốn thay đổi gì. Dùng ít nhất ba mẫu so sánh khác nhau (cách 2, чем, как мо́жно, всё, чем… тем…).",
+        "sample": "С тех пор как я живу́ в Росси́и, мой о́браз жи́зни стал други́м. Во-пе́рвых, я сплю ме́ньше, чем до́ма: всё ча́ще сижу́ за компью́тером до ночи́. Во-вторы́х, здесь хо́лодно, поэ́тому я ма́ло гуля́ю и набрала́ три килогра́мма. Ру́сский хлеб вкусне́е вьетна́мского, и я ем его́ сли́шком мно́го. Тепе́рь я хочу́ всё поменя́ть. Я бу́ду ложи́ться как мо́жно ра́ньше и ходи́ть пешко́м вме́сто метро́. Моя́ подру́га говори́т: «Чем бо́льше дви́гаешься, тем лу́чше настрое́ние». Ду́маю, она́ права́.",
+        "sampleTranslation": "Từ khi sống ở Nga, lối sống của mình đã thay đổi. Thứ nhất, mình ngủ ít hơn ở nhà: ngày càng hay ngồi máy tính đến đêm. Thứ hai, ở đây lạnh nên mình ít đi dạo và đã tăng ba cân. Bánh mì Nga ngon hơn bánh mì Việt, và mình ăn nó quá nhiều. Giờ mình muốn thay đổi tất cả. Mình sẽ đi ngủ càng sớm càng tốt và đi bộ thay vì đi tàu điện ngầm. Bạn mình nói: «Càng vận động nhiều thì tâm trạng càng tốt». Mình nghĩ bạn ấy đúng.",
+        "criteria": [
+          "Có so sánh trước và sau khi sang Nga.",
+          "Dùng đúng ít nhất ba mẫu so sánh (cách 2, чем, как мо́жно, всё, чем… тем…).",
+          "Có dự định cụ thể cho tương lai.",
+          "Từ 80 từ trở lên."
+        ],
+        "minWords": 80,
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.w02",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-25.g.comparison",
+        "difficulty": 2,
+        "prompt": "Càng ngủ muộn càng khó dậy.",
+        "answers": [
+          "Чем по́зже ложи́шься, тем трудне́е встава́ть.",
+          "Чем по́зже ложи́ться, тем трудне́е встава́ть."
+        ],
+        "traps": [
+          {
+            "answer": "Чем по́здно ложи́шься, тем тру́дно встава́ть.",
+            "explain": "Cả hai vế cần so sánh hơn: по́зже, трудне́е."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "culture": {
+    "title": "Văn hoá: sức khoẻ theo kiểu Nga",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Nhiều gia đình Nga tin vào những cách giữ sức khoẻ truyền thống: đi ба́ня (nhà tắm hơi), uống trà với mật ong và chanh khi cảm, ăn súp nóng hằng ngày. Trẻ em thường được «tôi luyện» (закаля́ть) bằng cách cho ra ngoài trời cả khi lạnh."
+      },
+      {
+        "kind": "p",
+        "text": "Những năm gần đây, chạy bộ, đạp xe và tập ở phòng gym trở nên phổ biến ở các thành phố lớn. Nhiều công viên có đường chạy, khu tập thể dục ngoài trời miễn phí, mùa đông có đường trượt tuyết."
+      },
+      {
+        "kind": "note",
+        "tone": "vi",
+        "title": "So với Việt Nam",
+        "text": "Người Việt hay tập thể dục buổi sáng sớm ở công viên, đi bộ quanh hồ. Ở Nga, nhất là mùa đông, người ta thường tập trong nhà hoặc đi trượt tuyết, vì buổi sáng trời tối và rất lạnh."
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "summary": {
+    "title": "Tổng kết",
+    "table": {
+      "head": ["Mẫu", "Nghĩa", "Ví dụ"],
+      "rows": [
+        [
+          "so sánh hơn + cách 2 / + чем + cách 1",
+          "hơn cái gì",
+          "поле́знее конфе́т / поле́знее, чем конфе́ты"
+        ],
+        ["как мо́жно + so sánh hơn", "càng… càng tốt", "как мо́жно ра́ньше"],
+        ["всё + so sánh hơn", "ngày càng", "всё ху́же, всё бо́льше"],
+        ["чем…, тем…", "càng… càng…", "Чем бо́льше спишь, тем лу́чше."],
+        ["на + số lượng", "hơn bao nhiêu", "на три килогра́мма тяжеле́е"],
+        ["-е́йший / -а́йший", "nhất (văn viết)", "важне́йший = са́мый ва́жный"],
+        ["so sánh hơn + всех / всего́", "nhất (so với người / vật)", "быстре́е всех, бо́льше всего́"]
+      ]
+    },
+    "passPercent": 80,
+    "test": [
+      {
+        "id": "b1-25.t01",
+        "type": "gap",
+        "instruction": "Chọn dạng đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-25.g.comparison",
+        "difficulty": 1,
+        "text": "Вода́ поле́знее [[0]].",
+        "translation": "Nước lọc có lợi hơn nước ép.",
+        "gaps": [
+          {
+            "answers": ["со́ка"],
+            "options": ["со́ка", "сок"],
+            "traps": [
+              {
+                "answer": "сок",
+                "explain": "So sánh hơn không có чем + cách 2: со́ка."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t02",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-25.g.comparison",
+        "difficulty": 1,
+        "text": "Приходи́ как мо́жно [[0]].",
+        "translation": "Đến càng sớm càng tốt.",
+        "gaps": [
+          {
+            "answers": ["ра́ньше"],
+            "options": ["ра́ньше", "ра́но"],
+            "traps": [
+              {
+                "answer": "ра́но",
+                "explain": "как мо́жно + so sánh hơn."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t03",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-25.g.comparison",
+        "difficulty": 2,
+        "text": "Чем бо́льше чита́ешь, [[0]] бо́льше зна́ешь.",
+        "translation": "Càng đọc nhiều, càng biết nhiều.",
+        "gaps": [
+          {
+            "answers": ["тем"],
+            "options": ["тем", "чем"],
+            "traps": [
+              {
+                "answer": "чем",
+                "explain": "Vế sau của mẫu là тем."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t04",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-25.g.superlative",
+        "difficulty": 2,
+        "text": "Он у́чится лу́чше [[0]] в гру́ппе.",
+        "translation": "Cậu ấy học giỏi nhất nhóm.",
+        "gaps": [
+          {
+            "answers": ["всех"],
+            "options": ["всех", "всего́"],
+            "traps": [
+              {
+                "answer": "всего́",
+                "explain": "So với người → всех."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t05",
+        "type": "gap",
+        "instruction": "Chọn từ đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-25.g.comparison",
+        "difficulty": 2,
+        "text": "Ста́ло [[0]] тепле́е.",
+        "translation": "Trời ngày càng ấm hơn.",
+        "gaps": [
+          {
+            "answers": ["всё"],
+            "options": ["всё", "са́мый"],
+            "traps": [
+              {
+                "answer": "са́мый",
+                "explain": "Ngày càng = всё + so sánh hơn."
+              }
+            ]
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t06",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "vocab",
+        "difficulty": 1,
+        "prompt": "«похуде́ть» là:",
+        "options": [
+          {
+            "text": "giảm cân",
+            "correct": true,
+            "explain": "Đúng."
+          },
+          {
+            "text": "tăng cân",
+            "correct": false,
+            "explain": "Tăng cân là набра́ть вес."
+          },
+          {
+            "text": "ăn kiêng",
+            "correct": false,
+            "explain": "Ăn kiêng là сиде́ть на дие́те."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t07",
+        "type": "mcq",
+        "instruction": "Chọn đáp án đúng.",
+        "skill": "grammar",
+        "grammarPoint": "b1-25.g.superlative",
+        "difficulty": 2,
+        "prompt": "«нове́йший телефо́н» nghĩa là:",
+        "options": [
+          {
+            "text": "chiếc điện thoại mới nhất",
+            "correct": true,
+            "explain": "-е́йший = са́мый."
+          },
+          {
+            "text": "chiếc điện thoại mới hơn",
+            "correct": false,
+            "explain": "Mới hơn là нове́е."
+          }
+        ],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t08",
+        "type": "transform",
+        "instruction": "Biến đổi câu.",
+        "skill": "grammar",
+        "grammarPoint": "b1-25.g.comparison",
+        "difficulty": 2,
+        "source": "Ходьба́ поле́знее, чем бег.",
+        "task": "Viết lại không dùng чем.",
+        "answers": ["Ходьба́ поле́знее бе́га."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t09",
+        "type": "translate",
+        "instruction": "Dịch sang tiếng Nga.",
+        "skill": "writing",
+        "grammarPoint": "b1-25.g.comparison",
+        "difficulty": 2,
+        "prompt": "Mình thấy người ngày càng khoẻ hơn.",
+        "answers": ["Я всё лу́чше себя́ чу́вствую.", "Я чу́вствую себя́ всё лу́чше."],
+        "reviewed": false,
+        "reviewer": null
+      },
+      {
+        "id": "b1-25.t10",
+        "type": "fix-error",
+        "instruction": "Bấm vào từ sai rồi sửa lại.",
+        "skill": "writing",
+        "grammarPoint": "b1-25.g.comparison",
+        "difficulty": 2,
+        "explain": "Có чем thì danh từ ở cách 1: чем конфе́ты.",
+        "sentence": "Фру́кты поле́знее, чем конфе́т.",
+        "errorIndex": 3,
+        "corrections": ["конфе́ты"],
+        "translation": "Hoa quả có lợi hơn kẹo.",
+        "reviewed": false,
+        "reviewer": null
+      }
+    ],
+    "reviewed": false,
+    "reviewer": null
+  },
+  "reviewed": false,
+  "reviewer": null
+}
