@@ -1,3 +1,4 @@
+import { SpeedControls } from '../../components/SpeedControl';
 import type { ComponentType } from 'preact';
 import { useRef, useState } from 'preact/hooks';
 import type { PageProps } from '../../app/routes';
@@ -370,6 +371,16 @@ export default function SettingsPage(_: PageProps) {
               bạn đã nhập).
             </p>
           )}
+        </section>
+      </Card>
+      <Card>
+        <section aria-labelledby="speed-h" class="stack" style={{ gap: 'var(--sp-2)' }}>
+          <h2 id="speed-h">Tốc độ audio</h2>
+          <p class={p.sub}>
+            Áp dụng cho mọi chỗ phát audio: bài học, bài nghe, test xếp lớp, từ điển, trò chơi.
+            Giọng vẫn giữ nguyên cao độ khi nghe chậm. Mặc định 0.75× cho A0–A1, 1× từ A2.
+          </p>
+          <SpeedControls />
         </section>
       </Card>
       <Card>

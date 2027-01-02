@@ -1,13 +1,7 @@
 import { Snail, Square, Volume2 } from 'lucide-preact';
-import { useEffect, useState } from 'preact/hooks';
-import {
-  SLOW_RATE,
-  onAudioState,
-  play,
-  requestId,
-  stopAudio,
-  type PlayRequest,
-} from '../lib/audio';
+import { useContext, useEffect, useState } from 'preact/hooks';
+import { onAudioState, play, requestId, stopAudio, type PlayRequest } from '../lib/audio';
+import { SpeedLockContext, slowerThan, useAudioSpeed } from '../lib/audioSpeed';
 import { t } from '../lib/i18n';
 import { Button } from './ui';
 
@@ -18,14 +12,17 @@ interface Props extends PlayRequest {
   small?: boolean;
   /** Nút tròn lớn, nền nhạt màu chính (Từ của ngày, thẻ tra từ). */
   round?: boolean;
-  /** Nghe chậm (SLOW_RATE, giữ cao độ), biểu tượng con ốc sên. */
+  /** Nghe chậm: chậm hơn một nấc so với tốc độ đang chọn (giữ cao độ), biểu tượng con ốc sên. */
   slow?: boolean;
   /** Nút «nghe lại» của câu: phím Space ở màn hình bài tập bấm nút này. */
   replayHotkey?: boolean;
 }
 
 export function AudioButton({ label, withText, small, round, slow, replayHotkey, ...rest }: Props) {
-  const req: PlayRequest = slow ? { ...rest, rate: SLOW_RATE } : rest;
+  const speed = useAudioSpeed(rest.level ?? rest.bucket);
+  const lock = useContext(SpeedLockContext);
+  const rate = lock ?? (slow ? slowerThan(speed) : rest.rate);
+  const req: PlayRequest = rate === undefined ? rest : { ...rest, rate };
   const id = requestId(req);
   const [playing, setPlaying] = useState(false);
   useEffect(() => onAudioState((s) => setPlaying(s.playing === id)), [id]);

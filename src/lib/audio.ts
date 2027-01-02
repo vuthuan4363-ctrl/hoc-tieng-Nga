@@ -8,6 +8,7 @@ import { loadCatalog } from './data';
 import { audioKey } from './hash';
 import { stripStress } from './russian';
 import { coarseDevice, track } from './analytics';
+import { applyRate, speedFor } from './audioSpeed';
 
 export type AudioBucket = string; // 'a0'…'c2' | 'common'
 
@@ -15,7 +16,15 @@ export interface PlayRequest {
   text: string;
   voice?: string;
   bucket: AudioBucket;
+  /** Tốc độ cố định (ví dụ nút «nghe chậm»). Bỏ trống: theo lựa chọn tốc độ của người học cho cấp này. */
   rate?: number;
+  /** Cấp dùng để chọn tốc độ mặc định khi `bucket` không phải cấp (ví dụ 'common' ở test xếp lớp). */
+  level?: string;
+}
+
+/** Tốc độ thực sự phát: `rate` cố định nếu có, không thì lựa chọn của người học (audioSpeed.ts). */
+export function rateOf(req: Pick<PlayRequest, 'rate' | 'bucket' | 'level'>): number {
+  return req.rate ?? speedFor(req.level ?? req.bucket);
 }
 
 const BASE = import.meta.env.BASE_URL;
@@ -71,9 +80,6 @@ export function audioUrl(req: PlayRequest): string {
   return hasHumanAudio(req) ? `${BASE}audio/human/${keyOf(req)}.mp3` : machineUrl(req);
 }
 
-/** Tốc độ «nghe chậm» dùng chung cho cả ứng dụng. */
-export const SLOW_RATE = 0.75;
-
 export function requestId(req: PlayRequest): string {
   return `${req.bucket}|${req.voice ?? 'kseniya'}|${req.rate ?? 1}|${req.text}`;
 }
@@ -99,7 +105,7 @@ function speakFallback(req: PlayRequest): Promise<boolean> {
     if (!('speechSynthesis' in window)) return resolve(false);
     const u = new SpeechSynthesisUtterance(stripStress(req.text));
     u.lang = 'ru-RU';
-    u.rate = req.rate ?? 0.9;
+    u.rate = rateOf(req) * 0.9;
     const ru = speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith('ru'));
     if (ru) u.voice = ru;
     u.onend = () => resolve(true);
@@ -124,9 +130,8 @@ export async function play(req: PlayRequest): Promise<boolean> {
   let fileOk = false;
   for (const url of urls) {
     const el = new Audio(url);
-    el.playbackRate = req.rate ?? 1;
-    // Nghe chậm: giữ nguyên cao độ giọng.
-    el.preservesPitch = true;
+    // Đổi tốc độ nhưng giữ nguyên cao độ giọng.
+    applyRate(el, rateOf(req));
     current = el;
     fileOk = await new Promise<boolean>((resolve) => {
       el.onended = () => resolve(true);

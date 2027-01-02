@@ -2,6 +2,7 @@
  * "Ôn hôm nay": thẻ đến hạn (FSRS) → câu đã làm sai → từ mới của bài vừa học.
  * Thẻ từ hai chiều; chế độ tự đánh giá hoặc gõ đáp án (Cài đặt).
  */
+import { SpeedControls } from '../../components/SpeedControl';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { DictEntry, Exercise } from '../../../content/schema';
 import { href } from '../../app/router';
@@ -309,6 +310,7 @@ export default function ReviewPage() {
         <p class={p.lead}>
           Thẻ đến hạn được ưu tiên trước, rồi câu đã làm sai và từ mới của bài vừa học.
         </p>
+        <SpeedControls />
       </div>
       <fieldset class={p.field}>
         <legend>Cách ôn thẻ từ</legend>

@@ -7,6 +7,7 @@ import { href, navigate } from '../../app/router';
 import { AudioButton } from '../../components/AudioButton';
 import { Blocks } from '../../components/Blocks';
 import { RuText } from '../../components/RuText';
+import { SpeedControl } from '../../components/SpeedControl';
 import { Illustration } from '../../components/Illustration';
 import { EntryDetails } from '../../components/WordPopup';
 import {
@@ -589,6 +590,7 @@ export default function UnitPage({ route }: PageProps) {
           <span lang="ru">{noBreakHyphens(unit.titleRu)}</span>
           <span class={p.unitTitleVi}>{unit.titleVi}</span>
         </h1>
+        {!locked && <SpeedControl level={unit.level} />}
         {!locked && (
           <ProgressBar
             tone="ok"

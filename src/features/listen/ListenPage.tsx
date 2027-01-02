@@ -10,7 +10,9 @@ import type { Level, Unit } from '../../../content/schema';
 import type { PageProps } from '../../app/routes';
 import { href } from '../../app/router';
 import { Button, Card, ErrorState, LinkButton, Loading, Note } from '../../components/ui';
-import { audioUrl, loadHumanAudio, SLOW_RATE, stopAudio } from '../../lib/audio';
+import { audioUrl, loadHumanAudio, stopAudio } from '../../lib/audio';
+import { applyRate, useAudioSpeed } from '../../lib/audioSpeed';
+import { SpeedControl } from '../../components/SpeedControl';
 import { downloadUnit, levelOfUnit, loadUnit } from '../../lib/data';
 import {
   buildPlaylist,
@@ -84,7 +86,6 @@ function Player({ units }: { units: Unit[] }) {
   const [mode, setMode] = useState<PodcastMode>('dialogue');
   const [examples, setExamples] = useState(true);
   const [shadow, setShadow] = useState(false);
-  const [slow, setSlow] = useState(false);
   const [loop, setLoop] = useState(false);
   const [showVi, setShowVi] = useState(true);
   const [idx, setIdx] = useState(0);
@@ -110,7 +111,7 @@ function Player({ units }: { units: Unit[] }) {
     [units, selected, mode, examples],
   );
   const track = list[idx];
-  const rate = slow ? SLOW_RATE : 1;
+  const rate = useAudioSpeed(track?.bucket);
 
   const audio = useRef<HTMLAudioElement | null>(null);
   const timer = useRef<number | undefined>(undefined);
@@ -137,7 +138,6 @@ function Player({ units }: { units: Unit[] }) {
   useEffect(() => {
     const el = new Audio();
     el.preload = 'auto';
-    el.preservesPitch = true;
     audio.current = el;
     el.onended = () => {
       const s = live.current;
@@ -175,7 +175,7 @@ function Player({ units }: { units: Unit[] }) {
     const url = audioUrl({ text: track.ru, voice: track.voice, bucket: track.bucket });
     if (!el.src.endsWith(url)) el.src = url;
     else el.currentTime = 0;
-    el.playbackRate = rate;
+    applyRate(el, rate);
     el.play().catch(() => {
       /* lỗi tải file được xử lý ở onerror; trình duyệt chặn tự phát thì dừng */
       if (el.error === null) setPlaying(false);
@@ -185,7 +185,7 @@ function Player({ units }: { units: Unit[] }) {
   }, [idx, playing, track?.id]);
 
   useEffect(() => {
-    if (audio.current) audio.current.playbackRate = rate;
+    if (audio.current) applyRate(audio.current, rate);
   }, [rate]);
 
   // Điều khiển từ màn hình khoá / tai nghe.
@@ -319,6 +319,7 @@ function Player({ units }: { units: Unit[] }) {
         </fieldset>
         <fieldset class={p.field}>
           <legend>Cách nghe</legend>
+          <SpeedControl level={track?.bucket} />
           <div class={p.choiceRow}>
             {mode !== 'dialogue' && (
               <label class={p.choice}>
@@ -329,10 +330,6 @@ function Player({ units }: { units: Unit[] }) {
             <label class={p.choice}>
               <input type="checkbox" checked={shadow} onChange={() => setShadow((v) => !v)} />
               Chừa khoảng lặng để nhại theo
-            </label>
-            <label class={p.choice}>
-              <input type="checkbox" checked={slow} onChange={() => setSlow((v) => !v)} />
-              Nghe chậm 0,75×
             </label>
             <label class={p.choice}>
               <input type="checkbox" checked={showVi} onChange={() => setShowVi((v) => !v)} />

@@ -1101,8 +1101,7 @@ Mỗi mục: quyết định — lý do — hệ quả.
     - **Soát:** xem `docs/PROGRESS.md` mục 3b-4. **Duyệt mẫu:** thêm khối `b1-menh-lenh`; Unit đầu khối (B1-14) duyệt
       toàn bộ.
 
-73. **B1 khối «Công việc»: B1-18…B1-21** (PR 3b-5, 2026-12-27; theo `docs/PLAN-B1.md`). Mục 73 dành cho nhánh
-    `toc-do-audio-de-bai` (tốc độ audio, đề bài tiếng Nga) tách từ `main`.
+73. **B1 khối «Công việc»: B1-18…B1-21** (PR 3b-5, 2026-12-27; theo `docs/PLAN-B1.md`).
     - **Bốn Unit** đủ 11 phần, mỗi Unit 25 từ mới, 25 bài luyện, kiểm tra cuối 10 câu, chỉ giọng nữ: B1-18 «Ищу́
       рабо́ту» (-ся mang nghĩa bị động: здесь говоря́т → говори́тся, дом стро́ится; hậu tố chỉ người -тель, -ница, -чик /
       -щик, -ист; trọng âm của danh từ -тель), B1-19 «В о́фисе» (стоя́ть – ста́вить, лежа́ть – класть, висе́ть – ве́шать;
@@ -1186,3 +1185,35 @@ Mỗi mục: quyết định — lý do — hệ quả.
       trên nhánh tách từ `b1-van-hoa` có gộp `toc-do-audio-de-bai`.
     - **Soát:** xem `docs/PROGRESS.md` mục 3b-7. **Duyệt mẫu:** thêm khối `b1-van-hoa`; Unit đầu khối (B1-26) duyệt
       toàn bộ.
+76. **Tốc độ audio, đề bài tiếng Nga tăng dần, dạng bài «Nghe tốc độ tự nhiên»** (2026-12-27; góp ý của một người học
+    đang sống ở Nga, chủ dự án chuyển tiếp; nhánh `toc-do-audio-de-bai` tách từ `main`. Số 68–75 đã dùng ở các nhánh B1
+    nên mục này lấy số 76; bản nháp trước ghi 73, trùng với mục khối 3b-5).
+    - **Tốc độ audio 0.5× / 0.75× / 1×** (`src/lib/audioSpeed.ts`, `src/components/SpeedControl.tsx`):
+      - một chỗ quyết định tốc độ cho mọi audio: hàm `play()` dùng lựa chọn của người học khi nút không đặt tốc độ cố
+        định; trang Nghe liên tục dùng cùng lựa chọn. Luôn giữ cao độ giọng (`preservesPitch`, thêm
+        `webkitPreservesPitch` cho Safari cũ); Web Speech dự phòng cũng theo tốc độ đã chọn;
+      - **hai nhóm lựa chọn**: A0–A1 (mặc định 0.75×) và từ A2 (mặc định 1×). Lưu riêng từng nhóm để người học chọn
+        0.75× ở A1 không làm chậm audio B1 về sau. Lưu ở localStorage (`htn-audio-speed`), không gửi đi đâu, không cần
+        sao lưu;
+      - bộ chọn hiện ở: đầu trang Unit, bài tập có audio, câu nghe của test xếp lớp, trang Nghe liên tục, thư viện đọc,
+        trò «Nghe và gõ»; trang có audio nhiều cấp (Từ điển, Ôn hôm nay, Trò chơi, Cài đặt) hiện hai bộ chọn A0–A1 và từ
+        A2. Nút «nghe chậm» (ốc sên) nay chậm hơn một nấc so với tốc độ đang chọn (1× → 0.75×, 0.75× → 0.5×);
+      - **chế độ «thi như thật» khoá 1×** như phòng thi ТРКИ (`SpeedLockContext`); thi thử dạng luyện tập vẫn chọn được;
+      - nhóm nút là `radiogroup`, mỗi nút cao 44px, đổi bằng phím mũi tên.
+    - **Ngôn ngữ đề bài theo cấp** (`src/lib/taskLang.ts`, `src/components/TaskText.tsx`):
+      - A0–A1: đề tiếng Việt, dưới có dòng tiếng Nga nhỏ; A2: song ngữ, có nút «Đề bằng tiếng Nga» (lưu
+        `htn-ru-tasks`); B1 trở lên: chỉ tiếng Nga như ТРКИ, nút «Xem nghĩa tiếng Việt» mở từng đề. Áp dụng cho đề bài
+        tập (cả thi thử, ôn lỗi sai, bài đọc thư viện) và câu hỏi test xếp lớp (theo cấp của từng câu);
+      - đề tiếng Nga lấy từ trường mới `instructionRu` / `promptRu`; không có thì tra **bảng đề chuẩn** (mẫu regex,
+        lời đề kiểu ТРКИ tự soạn, có trọng âm). Bảng phủ hết đề của A0–A2, thi thử, thư viện trên `main` và 51 đề của
+        B1-01…B1-17; test đơn vị báo lỗi nếu có đề chưa dịch hoặc thiếu trọng âm;
+      - câu hỏi test xếp lớp: 4 mẫu lặp lại dịch bằng code, 66 câu riêng có `promptRu` trong dữ liệu;
+      - `validate:content` chỉ kiểm trọng âm và ё của `instructionRu` / `promptRu`, **không** kiểm từ điển hay cấp từ:
+        lời đề là ngôn ngữ chỉ dẫn, cố ý cao hơn cấp của bài (người học thi ТРКИ phải quen lời đề thật);
+      - đề có thông tin tình huống bằng tiếng Việt («Bạn đang hỏi một thầy giáo…») dịch theo mẫu chung nên mất phần
+        tình huống ở bản tiếng Nga; ở A0–A1 tiếng Việt vẫn là dòng chính, ở B1+ người học bấm «Xem nghĩa». Từ nay đề có
+        tình huống cần viết `instructionRu` riêng;
+      - câu hỏi trắc nghiệm (`prompt`) của Unit chưa có `promptRu`; phần lớn câu ở A0–A2 hỏi nghĩa tiếng Việt nên giữ
+        tiếng Việt. B1 bổ sung dần (PLAN-B1 mục 7).
+    - **Dạng bài «Nghe tốc độ tự nhiên»** (có nuốt âm) từ B1, chỉ mở sau khi học xong từ của Unit: ghi vào PLAN-B1 mục 7,
+      làm ở khối 3b-7 cho cả B1; PLAN-B2 (soạn sau khi xong B1) có dạng bài này từ Unit đầu tiên.

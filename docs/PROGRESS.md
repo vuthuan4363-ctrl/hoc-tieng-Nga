@@ -162,6 +162,19 @@ mới nhất sau mỗi 2–3 khối để mở một PR gộp (DECISIONS mục 7
 - [ ] Chờ người đọc mẫu khối B1 (B1-01 duyệt toàn bộ theo PLAN-B1 mục 8.3).
 - Tiếp theo: 3b-2 (đã làm, xem trên).
 
+### PR «Tốc độ audio và đề bài tiếng Nga» (nhánh `toc-do-audio-de-bai`, tách từ `main`; góp ý người học ở Nga)
+
+- [x] Bộ chọn tốc độ audio 0.5× / 0.75× / 1× cho mọi chỗ phát audio, giữ cao độ giọng; lưu trên máy theo hai nhóm
+      (A0–A1 mặc định 0.75×, từ A2 mặc định 1×); «thi như thật» khoá 1× (DECISIONS mục 76).
+- [x] Đề bài theo cấp: A0–A1 tiếng Việt + dòng Nga nhỏ, A2 song ngữ có nút «Đề bằng tiếng Nga», B1+ chỉ tiếng Nga có
+      nút xem nghĩa; cả test xếp lớp. Bảng đề chuẩn Việt → Nga phủ hết đề hiện có (kể cả B1-01…B1-17 ở nhánh B1).
+- [x] «Nghe tốc độ tự nhiên» (nuốt âm) ghi vào PLAN-B1 mục 7, làm ở 3b-7b; PLAN-B2 sẽ có từ đầu.
+- [x] Kiểm thử: tsc, lint, prettier sạch; validate --strict 0 lỗi; vitest 570 test qua (có `audio-speed`,
+      `task-lang`); e2e 393 qua, 1 bỏ qua (6 test mới hỏng ở lần chạy đầu vì Unit còn khoá; đã sửa test và chạy lại cả 3 file liên quan), khổ 375 và
+      1280 px. Ảnh `docs/screenshots/toc-do-audio/`.
+- Sau khi gộp: các nhánh B1 cần gộp `main` (xung đột nhỏ có thể ở DECISIONS/PROGRESS); câu hỏi `prompt` của Unit B1
+  bổ sung `promptRu` dần.
+
 ### PR 3b-0 «Công cụ soát câu» (PR #44, đã gộp)
 
 - [x] Bước 6 LanguageTool 6.8 tiếng Nga (cục bộ), bước 7 kho câu Wikipedia, bước 8 dịch ngược opus-mt, bước 9 độ khó

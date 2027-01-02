@@ -173,6 +173,13 @@ const exerciseBase = {
   id,
   /** Đề bài bằng tiếng Việt. */
   instruction: z.string().min(1),
+  /**
+   * Đề bài bằng tiếng Nga (kiểu ТРКИ), có trọng âm. Bỏ trống: lấy theo bảng đề chuẩn
+   * (src/lib/taskLang.ts). Hiện theo cấp: A0–A1 dòng nhỏ dưới đề Việt, A2 song ngữ, B1+ chỉ tiếng Nga.
+   */
+  instructionRu: ru.optional(),
+  /** Câu hỏi (prompt) bằng tiếng Nga, dùng như instructionRu. Chỉ có ở dạng bài có prompt. */
+  promptRu: ru.optional(),
   skill: z.enum([
     'vocab',
     'grammar',
@@ -756,6 +763,8 @@ export const placementQuestionSchema = z
     skill: z.enum(PLACEMENT_SKILLS),
     /** Câu hỏi hoặc yêu cầu (tiếng Việt, có thể kèm từ Nga). Dùng ___ cho chỗ trống. */
     prompt: z.string().min(1),
+    /** Câu hỏi bằng tiếng Nga (có trọng âm); bỏ trống thì lấy theo mẫu chuẩn (src/lib/taskLang.ts). */
+    promptRu: ru.optional(),
     /** Đoạn văn tiếng Nga cho câu đọc hiểu. */
     text: ru.optional(),
     /** Câu nghe: văn bản được đọc (có audio sinh sẵn). Văn bản KHÔNG hiện cho người học. */

@@ -5,6 +5,7 @@
 import { RuInput } from '../../components/RuInput';
 import { ChevronLeft, ChevronRight } from 'lucide-preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { SpeedControls } from '../../components/SpeedControl';
 import type { CatalogUnit, DictEntry, Level } from '../../../content/schema';
 import type { PageProps } from '../../app/routes';
 import { EntryDetails } from '../../components/WordPopup';
@@ -152,6 +153,7 @@ export default function DictionaryPage({ route }: PageProps) {
           Tìm bằng tiếng Việt (có hoặc không dấu), tiếng Nga (có hoặc không trọng âm), dạng biến đổi
           (студе́нта), hoặc gõ Latin (privet).
         </p>
+        <SpeedControls />
       </div>
       <form role="search" onSubmit={(e) => e.preventDefault()}>
         <RuInput id="dict-q" type="search" mixed label="Từ cần tìm" value={q} onInput={setQ} />

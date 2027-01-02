@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  SLOW_RATE,
+  rateOf,
   audioUrl,
   hasHumanAudio,
   keyOf,
@@ -26,8 +26,10 @@ describe('audio: ưu tiên bản thu người thật', () => {
     expect(hasHumanAudio({ ...req, voice: 'xenia' })).toBe(false);
     setHumanAudio([]);
   });
-  it('nghe chậm 0,75× là một yêu cầu phát riêng', () => {
-    expect(SLOW_RATE).toBe(0.75);
-    expect(requestId({ ...req, rate: SLOW_RATE })).not.toBe(requestId(req));
+  it('nghe chậm là một yêu cầu phát riêng', () => {
+    expect(requestId({ ...req, rate: 0.75 })).not.toBe(requestId(req));
+  });
+  it('tốc độ cố định thắng lựa chọn của người học', () => {
+    expect(rateOf({ ...req, rate: 0.5 })).toBe(0.5);
   });
 });

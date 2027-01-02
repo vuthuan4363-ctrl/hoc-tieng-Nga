@@ -3,6 +3,7 @@
  * Truyện tự soạn hoặc tác phẩm hết bản quyền; đọc song ngữ, bấm từ để tra, nghe từng đoạn hoặc cả bài,
  * câu hỏi đọc hiểu cuối truyện.
  */
+import { SpeedControl } from '../../components/SpeedControl';
 import { CheckCircle2, Lock } from 'lucide-preact';
 import { Fragment } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
@@ -190,6 +191,7 @@ function Story({
         <span>{SOURCE_LABEL[src.kind]}</span>
       </p>
       <OfflineUnit level={story.level} group={story.id} />
+      <SpeedControl level={story.level} />
       <div class="row">
         <Button
           variant="primary"
